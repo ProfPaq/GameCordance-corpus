@@ -1,0 +1,1401 @@
+x
+<?null?>
+<?null?>
+Choose revival location
+Stake of Marika
+Last site of grace visited
+Use
+Leave
+Discard
+Use selected
+Leave selected
+Discard selected
+Use how many?
+Leave how many?
+Discard how many?
+Purchase how many?
+Sell how many?
+Store how many?
+Take how many?
+Make how many?
+Explanation
+View Controls
+Menu Explanation
+Toggle multiplayer status display
+Toggle multiplayer status display
+Default Order
+Item Type
+Number Held
+Weight
+FP Cost
+Slots Used
+Attack Power
+Guarded Damage Negation
+Damage Negation
+Resistance
+Order of Acquisition
+Name
+Body Type
+Origin
+Keepsake
+Level
+Runes Held
+Runes Needed
+Great Runes
+Faction
+Age
+Vigor
+Endurance
+Mind
+Strength
+Dexterity
+Intelligence
+Faith
+Arcane
+HP
+FP
+Stamina
+Equip Load
+Max Equip Load
+Light Load
+Med. Load
+Heavy Load
+Overloaded
+R Armament 1
+R Armament 2
+R Armament 3
+L Armament 1
+L Armament 2
+L Armament 3
+Physical
+VS Strike
+VS Slash
+VS Pierce
+Magic
+Fire
+Lightning
+Holy
+Immunity
+Robustness
+Focus
+Vitality
+Memory Slots
+Discovery
+Poise
+Armament Type
+Spell Type
+Attack Affinity
+No. Held
+Stored
+Skill
+Held
+Containers
+Physical
+Magic
+Fire
+Lightning
+Holy
+Physical
+Magic
+Fire
+Lightning
+Holy
+Critical
+Guard Boost
+Range
+FP Cost
+Sorcery Scaling
+Incant Scaling
+Slots Used
+FP Cost
+FP Cost
+HP Cost
+Physical
+VS Strike
+VS Slash
+VS Pierce
+Magic
+Fire
+Lightning
+Holy
+Immunity
+Robustness
+Focus
+Vitality
+Poise
+Str
+Dex
+Int
+Fai
+Arc
+Str
+Dex
+Int
+Fai
+Str
+Dex
+Int
+Fai
+Arc
+Arc
+-
+S
+A
+B
+C
+D
+E
+Consumable
+Reusable
+Weight
+Item Type
+Containers Held
+Runes Required
+Runes Offered
+Attack Power
+Guarded Damage Negation
+Attributes Required
+Attribute Scaling
+Passive Effects
+Item Effect
+Obtained
+Attribute Points
+Base Stats
+Defense/Dmg Negation
+Defense Power
+Damage Negation
+Protection
+Body
+Lineage
+Equipment
+Resistance
+Damage Negation
+Resistance
+Mixing Status
+Necessary Stats
+This character's name
+This character's body type
+This character's background\nWhat winding paths brought them here
+The keepsake held by this character\nEach a reflection of its owner
+A cumulative figure that represents overall\nattribute strength.\nYou can level up using runes.
+Total runes in possession.\nUpon dying, you will drop any runes in your possession at the site of your death.
+Number of runes required to raise a level.\nWhen you level up, you can choose an attribute to increase.
+The number of Great Runes in your possession
+Character's apparent age
+Attribute governing HP.\nAlso affects fire resistance\nand immunity.
+Attribute governing stamina.\nAlso affects robustness.\nThis attribute also determines how\nheavy your equipment can be.
+Attribute that determines FP.\nAlso affects focus.
+Attribute required to wield heavy armaments.\nAlso boosts attack power of strength-scaling\narmaments and affects your physical defense.
+Attribute required to wield advanced armaments.\nAlso boosts attack power of dexterity-scaling\narmaments, reduces casting time of spells,\nsoftens fall damage, and makes it harder to\nbe knocked off your horse.
+Attribute required to perform glintstone\nsorceries. Also boosts magic power of\nintelligence-scaling sorceries and improves\nmagic resistance.
+Attribute required to perform sacred\nincantations. Also boosts magic power\nof faith-scaling incantations.
+Attribute governing discovery.\nAlso affects holy defense, vitality,\nand certain sorceries and incantations.
+Your life. If reduced to nothing, you die.\nReplenish it by drinking from the Flask of\nCrimson Tears or resting at a site of grace.
+Energy consumed to use spells and skills.\nReplenish it by drinking from the Flask of\nCerulean Tears or resting at a site of grace.
+Required for various actions.\nDepletes when certain actions are taken,\nbut recovers automatically.
+Total weight of equipped armaments and\narmor. Movement slows as load increases.\nThe rightmost number is the maximum\nweight that can be equipped; exceed it\nand movement slows dramatically.
+Max weight of equippable\narmaments and armor.\nMovement slows as load\nincreases. Exceed this number and\nmovement slows dramatically.
+Attack power of the armament\nequipped in right hand slot 1
+Attack power of the armament\nequipped in right hand slot 2
+Attack power of the armament\nequipped in right hand slot 3
+Attack power of the armament\nequipped in left hand slot 1
+Attack power of the armament\nequipped in left hand slot 2
+Attack power of the armament\nequipped in left hand slot 3
+The body's capacity to endure\nstandard physical damage
+The body's capacity to endure\nstriking physical damage
+The body's capacity to endure\nslashing physical damage
+The body's capacity to endure\npiercing physical damage
+The body's capacity to endure\nmagical damage
+The body's capacity to endure\nfire damage
+The body's capacity to endure\nlightning damage
+The body's capacity to endure\nholy damage
+The body's capacity to resist various\npoisons and rot.\nHigher values make it more difficult to succumb to these ailments.
+The body's capacity to resist\nblood loss and frostbite.\nHigher values make it more difficult to succumb to these ailments.
+The body's capacity to resist\nsleep and bouts of madness.\nHigher values make it more difficult to succumb to these ailments.
+The body's capacity to resist death.\nHigher values make it more difficult to be afflicted with instant death.
+The number of slots available for\nmemorizing sorceries and incantations
+Governs likelihood of finding items\non the corpses of defeated foes
+The degree to which you can resist\ncollapsing under enemy attacks
+Your defense power and damage negation\nagainst standard physical attacks. The\nformer is calculated via attributes, while\nthe latter is calculated via defensive gear\nand any additional effects.
+Your defense power and damage negation\nagainst striking physical attacks. The\nformer is calculated via attributes, while\nthe latter is calculated via defensive gear\nand any additional effects.
+Your defense power and damage negation\nagainst slashing physical attacks. The\nformer is calculated via attributes, while\nthe latter is calculated via defensive gear\nand any additional effects.
+Your defense power and damage negation\nagainst piercing physical attacks. The\nformer is calculated via attributes, while\nthe latter is calculated via defensive gear\nand any additional effects.
+Your defense power and damage negation\nagainst magical attacks. The former is\ncalculated via attributes, while the latter\nis calculated via defensive gear\nand any additional effects.
+Your defense power and damage negation\nagainst fire attacks. The former is\ncalculated via attributes, while the latter\nis calculated via defensive gear\nand any additional effects.
+Your defense power and damage negation\nagainst lightning attacks. The former is\ncalculated via attributes, while the latter\nis calculated via defensive gear\nand any additional effects.
+Your defense power and damage negation\nagainst holy attacks. The former is\ncalculated via attributes, while the\nlatter is calculated via defensive gear\nand any additional effects.
+Your resistance to various poisons and\nrot. The higher the number, the\nlower your susceptibility. Governed by\nyour attributes, as well as defensive\ngear and any additional effects.
+Your resistance to blood loss and\nfrostbite. The higher the number, the\nlower your susceptibility. Governed by\nyour attributes, as well as defensive\ngear and any additional effects.
+Your resistance to sleep and bouts of\nmadness. The higher the number, the\nlower your susceptibility. Governed by\nyour attributes, as well as defensive\ngear and any additional effects.
+Your resistance to death. The higher the\nnumber, the lower your susceptibility to\ninstant death. Governed by your attributes,\nas well as defensive gear and any additional effects.
+Armament category.\nArmaments belonging to the same\ncategory exhibit similar properties.
+Sorceries and incantations
+The types of physical damage dealt\nby this armament. Other than standard\nphysical damage, striking, slashing,\nand piercing damage can also be dealt.
+Number of this item currently held.\nThe rightmost number indicates\nthe maximum you may hold at one time.
+Number of this item currently\nstored in chest. The rightmost number\nindicates the maximum you may hold\nat one time.
+The names of skills you can use.\nUsing most skills consumes FP.
+Number of containers currently held
+Container items, essential to crafting, come in various forms, such as cracked pots and perfume bottles. The left number indicates how many containers are currently in use. The right number indicates how many you possess.
+Number of containers remaining\nto use in crafting
+Physical attack power
+Magic attack power
+Fire attack power
+Lightning attack power
+Holy attack power
+The degree to which physical damage\nis negated while guarding
+The degree to which magic damage\nis negated while guarding
+The degree to which fire damage\nis negated while guarding
+The degree to which lightning damage\nis negated while guarding
+The degree to which holy damage\nis negated while guarding
+The strength of critical hits,\nwhich can be performed on enemies\nyou have got behind or stance-broken.
+The stability of character's defense.\nThe higher this value, the smaller\nthe amount of stamina consumed\nwhen guarding attacks.
+Distance of ranged weapons
+The amount of FP required to\nperform this skill
+The degree to which sorceries\nincrease in power
+The degree to which incantations\nincrease in power
+The number of slots needed to memorize\nsorceries and incantations
+The amount of FP required to\ncast this spell
+The amount of FP required to\nuse this item
+The amount of HP required to use this item
+The degree to which incoming\nstandard physical damage is negated
+The degree to which incoming\nstriking physical damage is negated
+The degree to which incoming\nslashing physical damage is negated
+The degree to which incoming\npiercing physical damage is negated
+The degree to which incoming\nmagic damage is negated
+The degree to which incoming\nfire damage is negated
+The degree to which incoming\nlightning damage is negated
+The degree to which incoming\nholy damage is negated
+The resistance your armor offers to various poisons and rot. Higher values make it more difficult to succumb to these ailments.
+The resistance your armor offers to blood loss and frostbite. Higher values make it more difficult to succumb to these ailments.
+The resistance your armor offers to sleep and bouts of madness. Higher values make it more difficult to succumb to these ailments.
+The resistance your armor offers to death. Higher values make it more difficult to be afflicted with instant death.
+The degree to which you can resist\ncollapsing under enemy attacks
+Strength required to master this armament.\nWithout sufficient strength, this armament's\ndamage is greatly reduced.
+Dexterity required to master this armament.\nWithout sufficient dexterity, this\narmament's damage is greatly reduced.
+Intelligence required to master this\narmament. Without sufficient intelligence,\nthis armament's damage is greatly reduced.
+Faith required to master this armament.\nWithout sufficient faith, this armament's\ndamage is greatly reduced.
+Arcane required to master this armament.\nWithout sufficient arcane, this armament's\ndamage is greatly reduced.
+Intelligence required to cast this sorcery\nor incantation.\nWithout sufficient intelligence, it cannot\nbe used.
+Faith required to cast this sorcery\nor incantation.\nWithout sufficient faith, it cannot\nbe used.
+Arcane required to cast this sorcery\nor incantation.\nWithout sufficient arcane, it cannot\nbe used.
+The degree to which this armament's \nattacks scale with strength
+The degree to which this armament's\nattacks scale with dexterity
+The degree to which this armament's\nattacks scale with intelligence
+The degree to which this armament's\nattacks scale with faith
+The degree to which this armament's power\nor passive effects scale with strength
+The degree to which this armament's power\nor passive effects scale with dexterity
+The degree to which this armament's power\nor passive effects scale with intelligence
+The degree to which this armament's power\nor passive effects scale with faith
+The degree to which this armament's power\nor passive effects scale with arcane
+The degree to which this armament's \nattacks scale with arcane
+Weight of this equipment
+Type of item.\nShows whether or not\nit will be consumed with use.
+This armament's innate effects
+Skill granted by these Ashes of War
+Armament types that these Ashes of War can alter
+Affinity that these Ashes of War can grant.\nThis can be expanded with whetblades.
+Number of runes required to buy
+Number of runes required to upgrade
+Number of runes required to grant
+Number of runes required to receive power\nfrom remembrances
+Number of runes gained when sold
+Confirm
+None entered
+On
+Off
+Mild
+Auto
+Normal
+Reversed
+Allowed
+Restricted
+Defaults
+Next
+Perform Matchmaking
+No Matchmaking
+No Password
+Play Online
+Play Offline
+Asynchronous Online Play
+Disable
+Enable
+Agree
+Decline
+Prioritize Quality
+Prioritize Frame Rate
+Game Pad
+Keyboard and Mouse
+Fullscreen
+Windowed
+Borderless Windowed
+x
+Custom
+Low
+Medium
+High
+Maximum
+On
+Off
+Tools
+Melee Armaments
+Shields
+Head
+Chest
+Arms
+Legs
+Talismans
+Sorceries/Incantations
+Arrows/Bolts
+Bolstering Materials
+Key Items
+Crafting Materials
+Info
+Crystal Tears
+Ranged Weapons / Catalysts
+Ashes
+Sorceries
+Incantations
+Ashes of War
+Equipped Armaments
+Equipped Ashes
+Equipped Armaments
+Armaments
+Armor
+All Items
+Consumables
+Throwing Pots
+Perfume Arts
+Ashes
+Special Ashes
+Sorceries/Incantations
+Offensive Sorceries
+Support Sorceries
+Offensive Incantations
+Support Incantations
+Character Status
+None
+Standard
+Strike
+Standard/Strike
+Slash
+Standard/Slash
+Strike/Slash
+Standard/Strike/Slash
+Pierce
+Standard/Pierce
+Strike/Pierce
+Standard/Strike/Pierce
+Slash/Pierce
+Standard/Slash/Pierce
+Strike/Slash/Pierce
+Standard/Strike/Slash/Pierce
+All Armaments
+, 
+Dagger
+Straight Sword
+Greatsword
+Colossal Sword
+Curved Sword
+Curved Greatsword
+Katana
+Twinblade
+Thrusting Sword
+Heavy Thrusting Sword
+Axe
+Greataxe
+Hammer
+Warhammer
+Flail
+Spear
+Great Spear
+Halberd
+Reaper
+Fist
+Claw
+Colossal Weapon
+Light Bow
+Bow
+Greatbow
+Crossbow
+Ballista
+Glintstone Staff
+Tattoo
+Sacred Seal
+Small Shield
+Medium Shield
+Greatshield
+Whip
+Arrow
+Greatarrow
+Bolt
+Greatbolt
+Torch
+Sorcery
+Incantation
+Standard
+Heavy
+Keen
+Quality
+Fire
+Flame Art
+Lightning
+Sacred
+Magic
+Occult
+Cold
+Poison
+Blood
+Usable on swords, axes, and\nhammers (small armaments and\nthrusting swords excepted)
+Usable on medium and large armaments capable of thrusting
+Usable on swords, axes, and polearms (colossal weapons excepted)
+Usable on swords, axes, and\nhammers (small and medium\nswords excepted)
+Usable on armaments capable of thrusting (colossal weapons excepted)
+Usable on axes and hammers,\nas well as curved swords,\ngreatswords, and reapers\n(colossal weapons excepted)
+Usable on swords and polearms capable of slashing (colossal weapons excepted)
+Usable on large and colossal\naxes and hammers
+Usable on katana
+Usable on straight swords
+Usable on large and colossal weapons capable of thrusting, spears, and twinblades
+Usable on small and medium swords (twinblades excepted)
+Usable on small and medium swords, axes, and hammers, as well as polearms and staves (great spears excepted)
+Usable on polearms capable of thrusting, heavy thrusting swords, and twinblades
+Usable on swords capable of slashing, axes, hammers, and polearms (small and colossal weapons excepted)
+Usable on swords, axes, and polearms capable of slashing (colossal weapons and great spears excepted)
+Usable on polearms capable of thrusting and twinblades
+Usable on fists and claws
+Usable on axes and hammers
+Usable on melee armaments\n(small armaments and whips excepted)
+Usable on swords (colossal weapons and twinblades excepted)
+Usable on swords, axes, and hammers
+Usable on swords\n(colossal weapons excepted)
+Usable on swords and axes\n(small and colossal axes excepted)
+Usable on polearms and twinblades
+Usable on polearms\n(great spears excepted)
+Usable on small and medium swords
+Usable on polearms and twinblades\n(great spears excepted)
+Usable on polearms\n(reapers excepted)
+Usable on small melee armaments\nand curved swords
+Usable on small and medium shields
+Usable on shields and torches
+Usable on greatbows
+Usable on light bows and longbows
+Usable on all bows
+Usable on greataxes, warhammers,\nand colossal weapons
+Usable on small and medium\nstraight swords and thrusting\nswords
+Usable on swords as well as polearms capable of thrusting (colossal weapons excepted)
+Usable on melee armaments\n(whips excepted)
+Usable on large and colossal\nswords, axes, and hammers
+Usable on melee armaments\n(daggers, thrusting swords,\nand whips excepted)
+Usable on all shields
+Usable on all melee armaments
+Usable on axes and hammers as well as curved swords and greatswords\n(colossal weapons excepted)
+Usable on melee armaments\n(whips, fists, and claws excepted)
+Usable on melee armaments (colossal weapons and whips excepted)
+Usable on swords as well as polearms capable of thrusting (small and colossal weapons excepted)
+Usable on daggers, curved swords,\nthrusting swords, fists, claws,\nand small and medium shields
+Usable on light bows
+Usable on large thrusting weapons
+Usable on all thrusting weapons
+Usable on standard slashing weapons
+Usable on all melee weapons
+Usable on large melee weapons
+Usable on all swords
+Usable on all shields
+Cracked Pot
+Perfume Bottle
+Ritual Pot
+Morning
+Early Day
+Late Day
+Evening
+Night
+Late Night
+Equipment
+Inventory
+Status
+System
+Messages
+Pouch
+Gestures
+Multiplayer
+Item Crafting
+Right Hand Armament 1
+Right Hand Armament 2
+Right Hand Armament 3
+Left Hand Armament 1
+Left Hand Armament 2
+Left Hand Armament 3
+Arrows 1
+Arrows 2
+Bolts 1
+Bolts 2
+Quick Item 1
+Quick Item 2
+Quick Item 3
+Quick Item 4
+Quick Item 5
+Quick Item 6
+Quick Item 7
+Quick Item 8
+Quick Item 9
+Quick Item 10
+Talisman 1
+Talisman 2
+Talisman 3
+Talisman 4
+Pouch 1
+Pouch 2
+Pouch 3
+Pouch 4
+Pouch 5
+Pouch 6
+Gesture 1
+Gesture 2
+Gesture 3
+Gesture 4
+Gesture 5
+Gesture 6
+Game Options
+Camera Options
+Camera Y-Axis
+Camera X-Axis
+Reset Camera Y-Axis
+Camera Speed
+Toggle Auto Lock-On
+Auto-Target
+Camera Auto Wall Recovery
+Jump Controls
+Manual Attack Aiming
+Performance Settings
+Sound and Display
+Display Blood
+Subtitles
+HUD
+Cinematic Effects
+Music
+Sound Effects
+Voice
+Master Volume
+Camera Auto Rotation
+Brightness
+Adjust brightness until the image on the right is barely visible
+Adjust brightness to your liking
+Adjust TV brightness to the highest setting
+Adjust saturation to your liking
+HDR
+Adjust Brightness
+Adjust Image Quality
+Maximum Brightness
+Adjust Saturation
+Adjust Brightness
+Network
+Voice Chat
+Cross-Region Play
+Display Player Names
+Launch Setting
+Send Summon Sign
+Data Usage Agreement
+Quit Game
+Level
+Quit Game
+Controls
+Keyboard/Mouse Settings
+Controls
+Device for On-Screen Prompts
+Show Tutorials
+Mouse Sensitivity
+Mouse X-Axis
+Mouse Y-Axis
+Key Bindings
+Graphics
+Changes applied from title screen
+Screen Mode
+Resolution
+Auto-Detect Best Rendering Settings
+Quality Settings
+Advanced Settings
+Texture Quality
+Antialiasing Quality
+SSAO
+Depth of Field
+Motion Blur
+Shadow Quality
+Lighting Quality
+Effects Quality
+Volumetric Quality
+Reflection Quality
+Water Surface Quality
+Shader Quality
+Ray Tracing Quality
+Global Illumination Quality
+Grass Quality
+Multiplayer Password Setting
+Group Password Setting
+If you set a multiplayer password, you'll only be matched with other players using the same password for most multiplayer features.\n\nHowever, multiplayer passwords do not apply to invasion or support multiplayer.
+If you set a group password, you'll be more likely to see messages, summon signs, bloodstains, phantoms, and so on from others using the same password.\n\nElements given this special priority will appear differently from others.
+With a Furlcalling Finger Remedy, you can see summon signs, which can be used to summon players from other worlds.\n(Finger Remedies are consumed with use.)\n\nThere are various types of summon signs.\nGold signs summon Furled Finger cooperators.\nRed signs summon duelist adversaries.\n(For either type of multiplayer, the summoning player becomes Host of Fingers.)
+With a Furlcalling Finger Remedy, you can see summon signs, which can be used to summon players from other worlds.\n(Finger Remedies are consumed with use.)\n\nThere are various types of summon signs.\nGold signs summon Furled Finger cooperators.\nRed signs summon duelist adversaries.\n(For either type of multiplayer, the summoning player becomes Host of Fingers.)
+You can leave a gold summon sign to play cooperative multiplayer.\n\nThis sign will appear in other players' worlds and allow them to summon you as a Furled Finger for cooperative multiplayer.\nMultiplayer begins once you are summoned.\n(Your objective will be to defeat the area boss.)\n\nIf you leave a second summon sign, the older sign will vanish.
+You can leave a gold summon sign to play cooperative multiplayer.\n\nThis sign will appear in other players' worlds and allow them to summon you as a Furled Finger for cooperative multiplayer.\nMultiplayer begins once you are summoned.\n(Your objective will be to defeat the area boss.)\n\nIf you leave a second summon sign, the older sign will vanish.
+You can leave a red summon sign to play competitive multiplayer.\n\nThis sign will appear in other players' worlds and allow them to summon you as a duelist adversary for competitive multiplayer.\nMultiplayer begins once you are summoned.\n(Your objective will be to defeat the Host of Fingers.)\n\nIf you leave a second summon sign, the older sign will vanish.
+You can leave a red summon sign to play competitive multiplayer.\n\nThis sign will appear in other players' worlds and allow them to summon you as a duelist adversary for competitive multiplayer.\nMultiplayer begins once you are summoned.\n(Your objective will be to defeat the Host of Fingers.)\n\nIf you leave a second summon sign, the older sign will vanish.
+Attempt to invade another player's world as a Bloody Finger.\n\nIf you successfully invade, invasion multiplayer will begin. (Your objective will be to defeat the Host of Fingers.)\n\nYou can attempt another invasion of the same world by using a Phantom Finger item. (These items are consumed upon use.)
+Cancel invasion of other world
+Choose a summoned player to\nsend back to their own world.\n\nThis player will be removed\nfrom the multiplayer session.
+Removed from multiplayer session.\nReturning to own world.
+Lures in invaders.\n\nThis allows your world to be invaded without any Furled Finger cooperators present, and it also shortens the interval between windows of opportunity for invasion.\n\nAdditionally, enables the arrival of a second invader to join when a cooperator is present. (With two invaders, the maximum number of cooperators becomes one.)
+Stop beckoning invaders to your world
+Puts you into a ready state to answer, should\nsomeone in another world call for rescue.\nYou will be summoned to their world as a hunter.\n\nMultiplayer will begin once you are summoned.\n(Your objective will be to defeat invaders.)
+Stop accepting summons requests
+Allows you to automatically request for a hunter from another world to come to your rescue when your world is invaded.\n\nYou can also use this after being invaded to summon a hunter for help.\n(Summoning rescuers may not always be possible.)
+Cancel summons request
+Send a cooperative summon sign to several nearby summoning pools (activated pools only).\n\nIf you are summoned, you will be transported to that summoning pool's location in the host player's world and multiplayer will begin.\n(Your objective will be to help the host player defeat the area boss.)
+Remove co-op summon sign from summoning pool
+Send a competitive summon sign to several nearby summoning pools (activated pools only).\n\nIf you are summoned, you will be transported to that summoning pool's location in the host player's world and multiplayer will begin.\n(Your objective will be to defeat the Host of Fingers.)
+Remove hostile summon sign from summoning pool
+Attempt to invade another player's world as a Bloody Finger.\n\nIf you successfully invade, your Festering Bloody Finger will be spent and invasion multiplayer will begin. (Your objective will be to defeat the Host of Fingers.)\n\nYou can attempt another invasion of the same world by using a Phantom Finger item. (These items are consumed upon use.)
+Stop invading another world
+Attempt to invade another player's world as a recusant.\n\nIf you successfully invade, invasion multiplayer will begin. (Your objective will be to defeat the Host of Fingers.)\n\nYou can attempt another invasion of the same world by using a Phantom Finger item. (These items are consumed upon use.)
+Stop invading another world
+Furled Finger Rank
+1.0
+2.0
+3.0
+Duelist Rank
+1.0
+2.0
+3.0
+Bloody Finger Rank
+1.0
+2.0
+3.0
+Recusant Rank
+1.0
+2.0
+3.0
+Hunter Rank
+1.0
+2.0
+3.0
+Contribution
+Multiplayer Password
+Group Password
+None set
+None set
+Please set multiplayer password
+Please set group password
+Password
+Level Up
+Rebirth
+Blacksmith
+Required Items
+Smithing Table
+Ashes of War
+To be Enhanced
+Affinity Granted
+Undo Enhancement
+Great Runes
+Spirit Tuning
+Required Items
+Dragon Communion
+Offerings
+No. Required (No. Held)
+Puppet
+Exchange
+Ash of War Duplication
+Consumable Material
+Puppet
+Remembrance Duplication
+Purchase Item
+Runes Required
+Limit
+Sorcery Instruction
+Incantation Instruction
+Skill Instruction
+Sell Item
+Runes Offered
+Memorize Spells
+Memory Slots
+Empty Slots
+FP
+----
+Please allocate your flask uses
+Item Crafting
+Required Items
+No. Required (No. Held)
+Created Items
+Power of Remembrance
+Usable Remembrances
+Received Power
+Alter Garments
+Before Alterations
+After Alterations
+Wondrous Physick Mix
+Map
+Markers
+Remove All Markers
+Sites of Grace
+Marked Sites of Grace
+Stormveil Castle
+Chapel of Anticipation
+Leyndell, Royal Capital
+Leyndell, Ashen Capital
+Roundtable Hold
+Ainsel River Main
+Lake of Rot
+Ainsel River
+Nokron, Eternal City
+Siofra River
+Deeproot Depths
+Mohgwyn Palace
+Crumbling Farum Azula
+Academy of Raya Lucaria
+Miquella's Haligtree
+Elphael, Brace of the Haligtree
+Volcano Manor
+Stranded Graveyard
+Stone Platform
+Subterranean Shunning-Grounds
+Ruin-Strewn Precipice
+Limgrave
+Stormhill
+Weeping Peninsula
+Liurnia of the Lakes
+Bellum Highway
+Moonlight Altar
+Altus Plateau
+Mt. Gelmir
+Leyndell, Royal Capital
+Forbidden Lands
+Caelid
+Greyoll's Dragonbarrow
+Mountaintops of the Giants
+Flame Peak
+Consecrated Snowfield
+Swamp of Aeonia
+Roundtable Hold
+Stormveil Castle
+Leyndell, Royal Capital
+Crumbling Farum Azula
+Academy of Raya Lucaria
+Miquella's Haligtree
+Volcano Manor
+Ainsel River
+Siofra River
+Deeproot Depths
+Limgrave
+Liurnia of the Lakes
+Altus Plateau
+Caelid
+Mountaintops of the Giants
+Giants' Peak
+Consecrated Snowfield
+Sort Chest
+Inventory
+Chest
+Key Bindings
+Keyboard
+Mouse
+Move
+Camera Controls
+Switch Armament
+Attack
+No Key Binding
+Movement Control
+Move Forwards
+Move Backwards
+Move Left
+Move Right
+Backstep, Dodge Roll, Dash
+Jump
+Crouch / Stand Up
+Movement
+Move Camera / Change Target
+Move Camera / Change Target (Up)
+Move Camera / Change Target (Down)
+Move Camera / Change Target (Left)
+Move Camera / Change Target (Right)
+Reset Camera, Lock-On/Remove Target
+Switch Item
+Switch Right-Hand Armament
+Switch Left-Hand Armament
+Switch Sorcery/Incantation
+Attack (RH & Two-Handed Armament)
+Strong Attack (RH & 2H Armament)
+Guard (LH Armament)
+Skill
+Event Action (Examine, Open, etc.)
+Use Item
+Two-Hand Current Armament
+Main Menu
+Map
+Character Selection
+Select Character Base
+Knight
+Enchanted Knight
+Prophet
+Champion
+Bloody Wolf
+Knight
+Enchanted Knight
+Prophet
+Champion
+Bloody Wolf
+Vagabond
+Warrior
+Hero
+Bandit
+Astrologer
+Prophet
+Confessor
+Samurai
+Prisoner
+Wretch
+Please choose a body type
+Type A
+Type B
+Create Character
+Cosmetics
+Cosmetics
+ > 
+Enter name
+Name
+Body Type
+Age
+Voice
+Origin
+Keepsake
+Choose Base Template
+Alter Face & Hair
+Alter Body
+Alter Skin Color
+Detailed Appearance
+Save to Favorites
+Load Favorite
+Finish
+Finish Cosmetics
+Finish Cosmetics
+Adjust Face Template
+Face Structure
+Hair
+Eyebrows
+Facial Hair
+Eyelashes
+Eyes
+Skin Features
+Cosmetics
+Tattoo/Mark/Eyepatch
+Similar Face
+Head
+Chest
+Abdomen
+Arms
+Legs
+Body Hair
+Body Hair Color
+Musculature
+Burn Marks
+Bone Structure
+Form Emphasis
+Apparent Age
+Facial Aesthetic
+Facial Balance
+Forehead/Glabella
+Brow Ridge
+Eyes
+Nose Ridge
+Nostrils
+Cheeks
+Lips
+Mouth
+Chin
+Jaw
+Hair
+Hair Color
+Luster
+Root Darkness
+White Hairs
+Brow
+Brow Color
+Luster
+Root Darkness
+White Hairs
+Beard
+Beard Color
+Luster
+Root Darkness
+White Hairs
+Stubble
+Eyelashes
+Eyelash Color
+Right Iris Size
+Right Iris Color
+R Eye Clouding
+R Clouding Color
+R Eye White Color
+R Eye Position
+Left Iris Size
+Left Iris Color
+L Eye Clouding
+L Clouding Color
+L Eye White Color
+L Eye Position
+Eye Alteration
+Pores
+Skin Luster
+Dark Circles
+Dark Circle Color
+Cheeks
+Cheek Color
+Eyeliner
+Eyeliner Color
+Eyeshadow (Upper)
+Eyeshadow Color (Upper)
+Eyeshadow (Lower)
+Eyeshadow Color (Lower)
+Lipstick
+Lipstick Color
+Tattoo/Mark
+Tattoo/Mark Color
+Tweak Tattoo/Mark
+Eyepatch
+Eyepatch Color
+Nose Size
+Nose/Forehead Ratio
+Face Protrusion
+Vert. Face Ratio
+Facial Feature Slant
+Horiz. Face Ratio
+Forehead Depth
+Forehead Protrusion
+Nose Bridge Height
+Bridge Protrusion 1
+Bridge Protrusion 2
+Nose Bridge Width
+Brow Ridge Height
+Inner Brow Ridge
+Outer Brow Ridge
+Eye Position
+Eye Size
+Eye Slant
+Eye Spacing
+Nose Ridge Depth
+Nose Ridge Length
+Nose Position
+Nose Tip Height
+Nose Protrusion
+Nose Height
+Nose Slant
+Nostril Slant
+Nostril Size
+Nostril Width
+Cheekbone Height
+Cheekbone Depth
+Cheekbone Width
+Cheekbone Protrusion
+Cheeks
+Lip Shape
+Mouth Expression
+Lip Fullness
+Lip Size
+Lip Protrusion
+Lip Thickness
+Mouth Protrusion
+Mouth Slant
+Occlusion
+Mouth Position
+Mouth Width
+Mouth-Chin Distance
+Chin Tip Position
+Chin Length
+Chin Protrusion
+Chin Depth
+Chin Size
+Chin Height
+Chin Width
+Jaw Protrusion
+Jaw Width
+Lower Jaw
+Jaw Contour
+Position (Vert.)
+Position (Horiz.)
+Angle
+Expansion
+Flip
+Change Value
+Match Right Eye
+Match Left Eye
+Small
+Large
+Small
+Large
+Small
+Large
+Small
+Large
+Small
+Large
+Sparse
+Abundant
+Weak
+Strong
+Young
+Aged
+Masculine
+Feminine
+Gentle
+Strong
+Light
+Dark
+Sparse
+Abundant
+Gentle
+Strong
+Light
+Dark
+Sparse
+Abundant
+Gentle
+Strong
+Light
+Dark
+Sparse
+Abundant
+Thin
+Thick
+Small
+Large
+Clear
+Opaque
+Close
+Far
+Small
+Large
+Clear
+Opaque
+Close
+Far
+Closed
+Open
+Plain
+Lustrous
+Light
+Dark
+Light
+Dark
+Light
+Dark
+Light
+Dark
+Light
+Dark
+Subtle
+Vibrant
+Narrow
+Wide
+Nose
+Forehead
+Concave
+Convex
+Narrow
+Wide
+Down
+Up
+Narrow
+Wide
+Slight
+Deep
+Concave
+Convex
+Low
+High
+Concave
+Convex
+Concave
+Convex
+Narrow
+Wide
+Low
+High
+Low
+High
+Low
+High
+Down
+Up
+Small
+Large
+In
+Out
+Narrow
+Wide
+Slight
+Deep
+Short
+Long
+Down
+Up
+Low
+High
+Concave
+Convex
+Low
+High
+Down
+Up
+Down
+Up
+Small
+Large
+Narrow
+Wide
+Small
+Large
+Low
+High
+Slight
+Deep
+Narrow
+Wide
+Concave
+Convex
+Thin
+Thick
+Purse
+Open
+Sad
+Happy
+Small
+Large
+Small
+Large
+Concave
+Convex
+Thin
+Thick
+Concave
+Convex
+Down
+Up
+Down
+Up
+Down
+Up
+Narrow
+Wide
+Short
+Long
+Front
+Back
+Short
+Long
+Small
+Large
+Slight
+Deep
+Small
+Large
+Low
+High
+Narrow
+Wide
+Small
+Large
+Narrow
+Wide
+Low
+High
+Thin
+Thick
+Down
+Up
+Left
+Right
+Rotate Left
+Rotate Right
+Small
+Large
+Type A
+Type B
+Young
+Mature
+Aged
+Young Voice 1
+Mature Voice 1
+Aged Voice 1
+Young Voice 2
+Mature Voice 2
+Aged Voice 2
+Vagabond
+Warrior
+Hero
+Bandit
+Astrologer
+Prophet
+Samurai
+Prisoner
+Confessor
+Wretch
+%null%
+%null%
+%null%
+None
+Crimson Amber Medallion
+Lands Between Rune
+Golden Seed
+Fanged Imp Ashes
+Cracked Pot
+Stonesword Key
+Bewitching Branch
+Boiled Prawn
+Shabriri's Woe
+Standard
+Muscular
+ON
+OFF
+ON
+OFF
+ON
+OFF
+Warrior
+Truth-Seeker
+Aristocrat
+Loner
+Northerner
+Seafarer
+Reedlander
+Draconian
+Nightfolk
+Numen
+Warrior
+Truth-Seeker
+Aristocrat
+Loner
+Northerner
+Seafarer
+Reedlander
+Draconian
+Nightfolk
+Numen
+Temporary Colors
+Preset Colors
+Change Color
+Match Right Eye
+Match Left Eye
+Match Hair
+Color Adjustment
+R
+G
+B
+Gestures
+NEW
+%null%
+%null%
+%null%
+%null%
+%null%
+%null%
+Write Message
+Messages Written
+Messages Discovered
+Appraisals
+Good
+Poor
+Rated Good
+Rated Poor
+Templates
+Words
+Conjunctions
+Templates (2nd Line)
+Words (2nd Line)
+Gestures
+Finish
+Good
+Poor
+Appraisals
+Host of Fingers
+Furled Finger
+Bloody Finger
+Duelist
+Recusant
+Hunter
+Furled Finger
+Furled Finger
+Duelist
+Duelist
+Bloody Finger
+Bloody Finger
+Recusant
+Recusant
+Hunter
+Hunter
+FROSTBITE
+BLOOD LOSS
+POISON
+SCARLET ROT
+SLEEP
+MADNESS
+DEATH BLIGHTED
+! WEAPON BROKEN !
+! ARMOR AT RISK !
+! ARMOR BROKEN !
+DEMIGOD FELLED
+LEGEND FELLED
+GREAT ENEMY FELLED
+ENEMY FELLED
+YOU DIED
+Enemy Defeated 
+HOST VANQUISHED
+BLOODY FINGER VANQUISHED
+DUTY FULFILLED
+LOST GRACE DISCOVERED
+Enemy Defeated 
+Enemy Defeated 
+Enemy Defeated 
+Enemy Defeated 
+MAP FOUND
+REDEEMER DIED
+GREAT RUNE RESTORED
+GOD SLAIN
+DUELIST VANQUISHED
+RECUSANT VANQUISHED
+INVADER VANQUISHED
+FURLED FINGER RANK ADVANCED
+FURLED FINGER RANK ADVANCED
+DUELIST RANK ADVANCED
+DUELIST RANK ADVANCED
+BLOODY FINGER RANK ADVANCED
+BLOODY FINGER RANK ADVANCED
+RECUSANT RANK ADVANCED
+RECUSANT RANK ADVANCED
+HUNTER RANK ADVANCED
+HUNTER RANK ADVANCED
+©2022 BANDAI NAMCO Entertainment Inc. / ©2022 FromSoftware, Inc.
+ELDEN RING™ & ©2022 BANDAI NAMCO Entertainment Inc. / ©2022 FromSoftware, Inc.
+™
+CONTINUE
+LOAD GAME
+NEW GAME
+SYSTEM
+INFORMATION
+LOG IN
+SWITCH PROFILE
+QUIT GAME
+ONLINE
+OFFLINE
+PRE-ORDER
+CONVERT SAVE DATA
+App Ver.
+Server Ver.
+Calibrations Ver.
+INFORMATION
+There is no new information
+TERMS OF SERVICE FOR ONLINE SERVICES FOR ELDEN RING
+Accept
+Decline
+Network Test
+This game is still under development
+An internet connection is required to play the Network Test
+LOAD GAME
+NEW GAME
+Send selected player back home
