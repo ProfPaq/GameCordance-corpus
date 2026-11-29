@@ -1,0 +1,274 @@
+OK
+CANCEL
+YES
+NO
+Accept
+Do Not Accept
+<?selectUD?>:Select <?conclusion?>:Details <?commando?>:Gamer card <?cancel?>:Close <?categoryChangeL?>:Previous 100 <?categoryChangeR?>:Next 100 <?shortCutL?>:Show top <?shortCutR?>:Your Grades
+<?selectUD?>:Select <?selectLR?>Change level tier <?conclusion?>:Details <?commando?>:Steam User Info <?cancel?>:Close <?categoryChangeL?>:Above 100 <?categoryChangeR?>:Below 100 <?shortCutL?>:Show leaders <?shortCutR?>:Your rank
+This will delete selected save data. Is this OK?
+This game uses an autosave function. Do not turn off the power or quit the game while the save indicator is seen at upper-right of screen.
+Save file version differs from game version. Quit game, sign in to Steam, and download update.
+Insufficient free space on hard drive. At least 9 MB is required to play Dark Souls.
+Insufficient free space on hard drive. At least 9 MB is required to play Dark Souls.
+SAVE DATA was corrupted.
+SAVE DATA was corrupted. Would you like to create new SAVE DATA? The current SAVE DATA will be overwritten.\nSelect OK to overwrite SAVE DATA. Select CANCEL to reload current SAVE DATA.
+Failed to load SAVE DATA.
+Failed to load SAVE DATA Would you like to create new SAVE DATA? The current SAVE DATA will be overwritten.\nPress the CANCEL button to reload SAVE DATA
+Last time, the game may not have been closed using Quit Game in the System menu. To quit the game, always select Quit Game from the System menu.\nFailing to quit the game properly can result in losing some progress.
+Failed to save SAVE DATA
+Failed to save SAVE DATA
+Failed to install Trophy Set Quit the game and reload DARK SOULS to reinstall
+You can't create any more characters. Delete an existing character and create a new one?\n*You can create up to 10 characters.
+Checking number of files
+Loading save data. Do not turn off the power or quit the game.
+Checking save data. Do not turn off the power or quit the game.
+Loading... Do not turn off the power or quit the game.
+Updating save data. Do not turn off the power or quit the game.
+Updating save data. Do not turn off the power or quit the game.
+Creating save data. Do not turn off the power or quit the game.
+Deleting character... Do not turn off the power or quit the game.
+Discard changes and return
+Acquiring Ranking Data
+Ranking Data cannot be acquired in Offline Mode
+Game will start in offline mode.
+You are not connected to Steam. You are not able to access online mode.
+Your Steam account is restricted by a parental lock, preventing access to online play.
+You are not signed in You must sign in to access Steam multiplayer. Would you like to sign in?
+A network error has occurred. Cannot use Steam multiplayer.
+Steam multiplayer cannot be used with this version.
+You are not signed in. Do you still wish to start the game? You will only be able to play offline.
+Service not available at this time You will only be able to play offline
+Service not yet available You will only be able to play offline
+Currently undergoing maintenance You will only be able to play offline
+No response from server You will only be able to play offline
+Cannot use server at this time You will only be able to play offline
+Cannot use server at this time You will only be able to play offline
+You were signed out Returning to Main Menu
+You are not signed in and will be unable to save the game. Is this OK? If you continue playing without signing in, your progress will not be saved.
+You are not signed in. Game will start in single-player mode. Data will not be saved.
+Save file version differs from game version. Sign in to Steam and acquire newest version of the game. Closing game.
+Your multiplayer privileges are blocked. Unable to access Steam multiplayer.
+You are in a party session. Online Mode is inaccessible.
+A sign-in change has occurred...
+You cannot use online play because you are not connected to Steam.
+This gamer profile does not have permission to access Steam multiplayer.
+No storage device is selected. Game cannot be saved. Is this OK? If you continue playing, your progress will not be saved, and you will be unable to use online play.
+Not enough free space on the hard drive. At least <?dataSize?> MB of free space is required to save data.
+Failed to load save data. The data may be corrupted.\nDo you wish to create new save data? This will overwrite your old save data.\nSelect \No\"to attempt to load again."
+Failed to load save data. The data may be corrupted.\nDo you wish to create new save data? This will overwrite your old save data.\nSelect \No\"to attempt to load again."
+No storage device selected. Failed to load save data.
+Unable to access selected storage device. Failed to create save data.
+Unable to access selected storage device.  Failed to load the selected character.
+Cannot create a new character because  a sign-in change has occurred...
+Cannot load an existing character because a sign-in change has occurred...
+You have signed out of the gamer profile. Returning to the Title Screen. 
+Failed to create save data due to disconnection from Steam.
+Failed to load save data due to disconnection from Steam.
+Failed to load save data due to disconnection from Steam.
+You cannot create any more profiles. Do you wish to erase existing profile data and create a new profile?
+No save data found. Create save data? - Note - This game supports autosave. Data will be overwritten automatically to the hard drive.
+Add this character to rankings? If a previous character has already been added, its rankings will be overwritten.
+Remove this character from rankings?
+Downloading advanced data
+Failed to download advanced data\n*Advanced data is only tallied for players near top
+Acquiring your data
+Your data was not found
+Save failed. Unable to locate hard drive. Returning to title screen...
+Disconnected from master of world. Returning to your world.
+Network connection has become unstable. Leaving session.
+You have been disconnected from Steam. Exiting online mode...
+Failed to create session.
+Failed to join session.
+You have been disconnected from Steam. Exiting online mode...
+A sign-in change has occurred. Exiting game session...
+Cannot continue game because you are in party chat. Returning to title screen...
+P2P connection has been lost Returning to Main Menu
+Dark Souls ROM not detected. Insert Dark Souls ROM into drive.
+This game requires DirectX 9. Please install DirectX 9 to play.
+This computer is running an older version of Windows. To play this game, install version xxx or higher.
+An error occurred while reading game data. Closing game.
+PC settings
+Display
+Resolution
+Vertical sync
+Full screen
+FPS display
+Quality
+Anti-Aliasing
+Motion Blur
+Frequency
+<?pcenvValue01?>
+<?pcenvValue02?>
+<?pcenvValue03?>
+<?pcenvValue04?>
+<?pcenvValue05?>
+<?pcenvValue06?>
+<?pcenvValue07?>
+ON
+OFF
+Hz
+x
+bit
+<?pcenvInitValue01?>
+Key settings
+Run (forward)
+Run (backward)
+Run (right)
+Run (left)
+Walk (forward)
+Walk (backward)
+Walk (right)
+Walk (left)
+Move forward
+Move backward
+Move right
+Move left
+Lock target on or off/Reset camera
+Switch right weapon
+Switch left weapon
+Switch item
+Switch magic
+Right weapon action (attack)
+Right weapon action (heavy attack)
+Left weapon action (block)
+Left weapon action (parry)
+Use item
+Dash/Roll/Backstep
+Action/Gesture
+Toggle one-hand/two-hand grip
+Open Start Menu
+Open Gesture Menu
+Open Steam Overlay
+Select (up)
+Select (down)
+Select (left)
+Select (right)
+Confirm
+Cancel
+Menu function 1: switch status, etc.
+Menu func. 2: toggle disp./remove equip., etc.
+Switch menu (R)
+Switch menu (L)
+Movement
+Camera
+Switch equipment
+Actions
+Menu display
+Menu control
+<?keyCategory?>
+<?keyAction1?>
+<?keyAction2?>
+<?keyAction3?>
+<?keyAction4?>
+<?keyAction5?>
+<?keyAction6?>
+<?keyAction7?>
+<?keyAction8?>
+<?keyAction9?>
+<?keyAction10?>
+<?key1?>
+<?key2?>
+<?key3?>
+<?key4?>
+<?key5?>
+<?key6?>
+<?key7?>
+<?key8?>
+<?key9?>
+<?key10?>
+Left click
+Right click
+L.
+R.
+(Num.Key)
++
+Backspace
+Tab
+Enter
+Shift
+Ctrl
+Alt
+Caps Lock
+Esc
+Space
+Page Up
+Page Down
+End
+Home
+←
+↑
+→
+↓
+Insert
+Delete
+0
+1
+2
+3
+4
+5
+6
+7
+8
+9
+A
+B
+C
+D
+E
+F
+G
+H
+I
+J
+K
+L
+M
+N
+O
+P
+Q
+R
+S
+T
+U
+V
+W
+X
+Y
+Z
+Shift + left click
+Shift + right click
+Shift+A
+Shift+B
+Shift+C
+Shift+D
+Shift+E
+Shift+F
+Shift+G
+Shift+H
+Shift+I
+Shift+J
+Shift+K
+Shift+L
+Shift+M
+Shift+N
+Shift+O
+Shift+P
+Shift+Q
+Shift+R
+Shift+S
+Shift+T
+Shift+U
+Shift+V
+Shift+W
+Shift+X
+Shift+Y
+Shift+Z
+L.Ctrl+W
+L.Ctrl+S
+L.Ctrl+D
+L.Ctrl+A
+L.Shift
+L.Alt

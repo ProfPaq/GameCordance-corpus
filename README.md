@@ -29,6 +29,13 @@ The pattern is a Python regular expression. Output is tab-separated: game, messa
 |---|---|---|---|
 | `EldenRing` | Elden Ring, base game | [Carian Archive](https://github.com/AsteriskAmpersand/Carian-Archive) by AsteriskAmpersand (files without a suffix) | 45,089 in total |
 | `EldenRing` | Elden Ring: Shadow of the Erdtree | [Impaler's Archive](https://github.com/ividyon/Impalers-Archive) by ividyon (files ending `_dlc01`, `_dlc02`) | (included above) |
+| `DarkSouls1` | Dark Souls: Prepare to Die Edition, with Artorias of the Abyss (files ending `_Patch`) | "Dark Souls Text English/Japanese" sheet by u/kymojo, ripped with MeowMaritus' TextVessel (tab AllData_Unorganized) | 22,506 |
+
+### Dark Souls 1 notes
+
+- PC release (Prepare to Die Edition), not Remastered. `_Patch` files hold the text the DLC patch added or changed.
+- `WeaponNames` lists every upgrade level ("Dagger+1", "Dagger+2" …), as the game files do.
+- Dropped: rows that are `<null>` or `<empty>` in both languages, and the sheet's machine-translation column.
 
 ### Elden Ring notes
 
