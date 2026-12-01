@@ -1,0 +1,1113 @@
+<?null?>
+<?null?>
+<?null?>
+<?null?>
+Use
+Leave
+Discard
+Use selected
+Leave selected
+Discard selected
+Use how many?
+Leave how many?
+Discard how many?
+Purchase how many?
+Sell how many?
+Store how many?
+Take how many?
+Transpose how many?
+Explanation
+View Controls
+Default order
+Number held
+Weight
+FP consumed
+Slots used
+Attack power
+Guard absorption
+By Effect
+Absorption
+Resistance
+Name
+Sex
+Class
+Burial gift
+Level
+Souls
+Required souls
+Hollowing
+Covenant
+Age
+Vigor
+Endurance
+Attunement
+Strength
+Dexterity
+Vitality
+Intelligence
+Faith
+Luck
+HP
+FP
+Stamina
+Equip Load
+Weight Ratio
+R Weapon 1
+R Weapon 2
+R Weapon 3
+L Weapon 1
+L Weapon 2
+L Weapon 3
+Physical
+VS strike
+VS slash
+VS thrust
+Magic
+Fire
+Lightning
+Dark
+Poison
+Bleed
+Curse
+Frost
+Attunement Slots
+Item Discovery
+Weapon category
+Spell category
+Attack type
+No. Held
+Stored
+Skill Type
+Physical
+Magic
+Fire
+Lightning
+Dark
+Physical
+Magic
+Fire
+Lightning
+Dark
+Critical
+Stability
+Range
+Spell Buff
+FP cost
+Slots used
+FP cost
+Physical
+VS strike
+VS slash
+VS thrust
+Magic
+Fire
+Lightning
+Dark
+Poison
+Bleed
+Curse
+Frost
+Poise
+-
+S
+A
+B
+C
+D
+E
+Consumable
+Unlimited use
+Durability
+Weight
+Item Type
+Required souls
+Soul value
+Attack power
+Guard absorption
+Attribute requirement
+Attribute bonus
+Additional effects
+Resistances
+Item Effect
+Attributes
+Base power
+Defense
+Absorption
+Armor resistances
+Character's name
+Character's gender
+Character's former occupation
+Item buried with this character
+Value indicating the general strength\nof one's combined attributes.\nUse souls to level up.
+Total souls in possession.\nSouls have various uses,\nbut are left behind\nat the spot of one's death.
+Required number of souls to level up.\nLeveling up raises an attribute.
+The degree to which\nthis character is cursed.\nThe character will turn hollow\nif the curse grows too severe.
+Name of presently affiliated Covenant
+Character's age bracket
+Attribute governing HP.\nAlso governs resistance to frost.
+Attribute governing stamina.\nAlso governs resistance to\nlightning and bleeding.
+Attribute governing FP.\nAlso determines number of\nattunement slots.
+Attribute required to wield powerful and\nheavy weapons. Also governs resistance\nto fire and improves attack strength.
+Attribute required to wield advanced\nweapons. Also improves attack strength,\nreduces spellcasting time, and reduces\ndamage taken when falling.
+Attribute governing physical defense,\nthough this is also affected by other\nattributes. Also governs maximum\nequip load and poison resistance.
+Attribute required to cast sorceries and\npyromancies. Increases spell potency.\n(Pyromancy is affected by both faith\nand intelligence.) Magic defense is\nalso calculated from this attribute.
+Attribute required to cast miracles and\npyromancies. Increases spell potency.\n(Pyromancy is affected by both faith\nand intelligence.) Dark defense is\nalso calculated from this attribute.
+Attribute governing item discovery.\nUps bleeding and poison capabilities.\nAlso governs resistance to curses.
+One's mettle, or will to live.\nCharacter dies when this reaches zero.\nUse the Estus Flask,\nor rest at a bonfire to replenish.
+Required to use spells and Skills. \nUse the Ashen Estus Flask,\nor rest at a bonfire to replenish.
+Required for various actions.\nDepletes when actions are taken,\nbut recovers automatically.
+Total weight of equipped weapons and\narmor. Movement slows as load\nincreases. Exceed the rightmost number\nand movement slows dramatically.
+Calculated by dividing overall weight\nof equipped armor and weapons by the\nmax equippable load. A greater value\nresults in slow movement. Over 100%\nresults in extremely slow movement.
+Max weight value of equippable weapons\nand armor. Movement slows as load\nincreases. Exceed this number and\nmovement slows dramatically.
+Attack power of weapon equipped \nin right hand Slot 1
+Attack power of weapon equipped \nin right hand Slot 2
+Attack power of weapon equipped \nin right hand Slot 3
+Attack power of weapon equipped \nin left hand Slot 1
+Attack power of weapon equipped \nin left hand Slot 2
+Attack power of weapon equipped \nin left hand Slot 3
+Character's defense against\nstandard physical attacks
+Character's defense against\nstriking physical attacks
+Character's defense against\nslashing physical attacks
+Character's defense against\nthrusting physical attacks
+Character's defense against\nmagic attacks
+Character's defense against\nfire attacks
+Character's defense against\nlightning attacks
+Character's defense against\ndark attacks
+Character's resistance to various\npoisons. The higher this value, the\nlonger one can resist poisoning.
+Character's resistance to bleed effect.\nThe higher this value, the\nlonger one can resist bleeding.
+Character's resistance to curse effect.\nThe higher this value, the\nlonger one can resist being cursed.
+Character's resistance to frost.\nThe higher this value, the\nlonger one can resist frostbite.
+Number of attunement slots for spells.\nSpells take the form of sorceries,\npyromancies, and miracles.
+Governs likelihood of finding items\non the corpses of defeated foes
+Defense against and absorption of\nstandard physical damage. Defense is\ncalculated by character attributes, and\nabsorption is the combined value of all\nequipped armor and additional effects.
+Defense against and absorption of\nstriking physical damage. Defense is\ncalculated by character attributes, and\nabsorption is the combined value of all\nequipped armor and additional effects.
+Defense against and absorption of\nslashing physical damage. Defense is\ncalculated by character attributes, and\nabsorption is the combined value of all\nequipped armor and additional effects.
+Defense against and absorption of\nthrusting physical damage. Defense is\ncalculated by character attributes, and\nabsorption is the combined value of all\nequipped armor and additional effects.
+Defense against and absorption of\nmagic damage. Defense is calculated\nby character attributes, and absorption\nis the combined value of all equipped\narmor and additional effects.
+Defense against and absorption of\nfire damage. Defense is calculated\nby character attributes, and absorption\nis the combined value of all equipped\narmor and additional effects.
+Defense against and absorption of\nlightning damage. Defense is calculated\nby character attributes, and absorption\nis the combined value of all equipped\narmor and additional effects.
+Defense against and absorption of\ndark damage. Defense is calculated\nby character attributes, and absorption\nis the combined value of all equipped\narmor and additional effects.
+Combined total value of all equipped armor's resistance to various poisons.\nThe higher this value, the more difficult it is to become poisoned.
+Combined total value of all equipped armor's resistance to bleeding.\nThe higher this value, the more difficult it is to start bleeding.
+Combined total value of all equipped armor's resistance to curse effect.\nThe higher this value, the more difficult it is to become cursed.
+Combined total value of all equipped armor's resistance to frostbite.\nThe higher this value, the more difficult it is to get frostbite.
+Weapon category.\nWeapons belonging to the\nsame category exhibit\nsimilar properties.
+Spell category.\nSpells take the form of sorceries,\npyromancies, and miracles.
+The types of physical damage inflicted\nby a weapon. Other than standard\nphysical damage, strike, slash or thrust\ndamage can also be dealt.
+Number of this item currently held.\nThe rightmost number indicates\nthe maximum you may hold at one time.
+Number of this item in storage.\nThe rightmost number indicates\nthe maximum you may hold at one time.
+Types of Skill you may perform.\nPerforming Skills consumes FP.
+Physical damage inflicted\nby your attacks
+Magic damage inflicted\nby your attacks
+Fire damage inflicted\nby your attacks
+Lightning damage inflicted\nby your attacks
+Dark damage inflicted\nby your attacks
+Degree to which physical damage\nis reduced when guarding
+Degree to which magic damage\nis reduced when guarding
+Degree to which fire damage\nis reduced when guarding
+Degree to which lightning damage\nis reduced when guarding
+Degree to which dark damage\nis reduced when guarding
+Determines power of critical attacks\nsuch as backstabs and\nripostes after parrying
+The stability of player defense.\nThe higher this value, the smaller\nthe amount of stamina consumed\nwhen guarding attacks.
+Distance of ranged weapons
+Degree to which spells are strengthened.\nSpells take the form of sorceries,\npyromancies, and miracles.
+Amount of FP consumed by\nperforming a Skill
+Number of slots required to attune spell
+Amount of FP consumed by\ncasting spell
+Poison effect's strength.\nThe higher this value, the quicker\nthe poison will take effect.
+Bleed effect's strength.\nThe higher this value, the quicker\nthe bleeding will come into effect.
+Frost effect's strength.\nThe higher this value, the quicker\nthe frostbite will come into effect.
+The degree to which regular physical\ndamage will be reduced
+The degree to which striking physical\ndamage will be reduced
+The degree to which slashing physical\ndamage will be reduced
+The degree to which thrusting physical\ndamage will be reduced
+The degree to which magic\ndamage will be reduced
+The degree to which fire\ndamage will be reduced
+The degree to which lightning\ndamage will be reduced
+The degree to which dark\ndamage will be reduced
+Resistance to various poisons.\nThe higher this value, the\nlonger one can resist poisoning.
+Resistance to bleeding.\nThe higher this value, the\nlonger one can resist bleeding.
+Resistance to being cursed.\nThe higher this value, the\nlonger one can resist being cursed.
+Resistance to frost.\nThe higher this value, the\nlonger one can resist frostbite.
+The ability to withstand attacks\nwithout breaking form
+Minimum strength required\nto equip this item
+Minimum dexterity required\nto equip this item
+Minimum intelligence required\nto equip this item
+Minimum faith required\nto equip this item
+Degree to which strength boosts\nthe attack power of your weapon
+Degree to which dexterity boosts\nthe attack power of your weapon
+Degree to which intelligence boosts\nthe attack power of your weapon
+Degree to which faith boosts\nthe attack power of your weapon
+Degree to which power or effect\nis boosted by strength
+Degree to which power or effect\nis boosted by dexterity
+Degree to which power or effect\nis boosted by intelligence
+Degree to which power or effect\nis boosted by faith
+Durability. Degrades with use.\nEffectiveness greatly reduced\npast a certain threshold.
+Weight of equipped\nweapons and armor
+Type of item.\nShows whether or not\nit will be consumed with use.
+Souls required to purchase item
+Souls required to reinforce
+Souls required to infuse
+Souls required to repair
+Souls required to transpose
+Souls earned from sold item
+Confirm
+Entry incomplete
+On
+Off
+Mild
+Auto
+Normal
+Reversed
+Allowed
+Restricted
+Defaults
+Next
+Matchmaking ON
+Matchmaking OFF
+No Password
+Play Online
+Play Offline
+Restricted
+Unrestricted
+Tools
+Melee Weapons
+Ranged Weapons
+Catalysts
+Shields
+Head
+Chest
+Hands
+Legs
+Rings
+Spells
+Arrows/Bolts
+Materials
+Key Items
+Ritual Blades
+Covenant
+Weapons
+Armor
+All Items
+Equipment Status
+Item Status
+Player Status
+Item Info
+Blade of the Darkmoon
+Warrior of Sunlight
+Mound-makers
+Rosaria's Fingers
+Watchdogs of Farron
+Aldrich Faithful
+Way of Blue
+Blue Sentinels
+None
+Standard
+Strike
+Standard/Strike
+Slash
+Standard/Slash
+Strike/Slash
+Standard/Strike/Slash
+Thrust
+Standard/Thrust
+Strike/Thrust
+Standard/Strike/Thrust
+Slash/Thrust
+Standard/Slash/Thrust
+Strike/Slash/Thrust
+Standard/Strike/Slash/Thrust
+Dagger
+Dagger (Paired)
+Straight Sword
+Sword (Paired)
+Greatsword
+Ultra Greatsword
+Ultra Greatsword (Unique)
+Curved Sword
+Curved Sword (Paired)
+Curved Greatsword
+Katana
+Katana (Paired)
+Thrusting Sword
+Axe
+Axe (Paired)
+Greataxe
+Hammer
+Hammer (Paired)
+Great Hammer
+Spear
+Spear (Paired)
+Pike
+Halberd
+Reaper
+Fist
+Claw
+Bow
+Greatbow
+Crossbow
+Staff
+Pyromancy Flame
+Talisman
+Sacred Chime
+Small Shield
+Shield
+Greatshield
+Whip
+Arrow
+Greatarrow
+Bolt
+Torch
+Sorcery
+Pyromancy
+Miracle
+None
+Parry
+Stance
+Warcry
+Shield Bash
+Spin Slash
+Weapon Skill
+Steady Chant
+Charge
+Perseverance
+Stomp
+Quickstep
+Tackle
+Gentle Prayer
+Shield Splitter
+Unfaltering Prayer
+Spin Sweep
+Hold
+Spin Bash
+Impact
+Rapid Fire
+Galvanize
+Puncture
+Blind Spot
+Neck Swipe
+Sharpen
+Guiding Light
+Combustion
+Spell Parry
+Falling Bolt
+Unleash Dragon
+Chain Spin
+Demonic Flare
+Pharis Triple-shot
+Leaping Slash
+Morne's Rage
+Ricard's Lunge and Press
+Flame of Lorian
+Sacred Lothric Light
+Darkmoon Arrow
+Darkdrift
+Wheel of Fate
+Champion's Charge
+Flame Whirlwind
+Flame Whip
+Punitive Flame
+Molten Perseverance
+Puncturing Arrow
+Stone Flesh
+Onislayer
+Lifedrain
+Crescent Blade
+Bloodlust
+Moonlight Vortex
+Stance of Judgment
+Profaned Flame
+Ember
+Shield Strike
+Feast Bell
+Wrath of the Gods
+Sacred Light and Flame
+Oath of Sunlight
+Kindled Charge
+Kindled Flurry
+Poison Spores
+Chained Dance
+Pacify
+Dancer's Grace
+Lightning Charge
+Storm King
+Tornado
+Frost
+Frost Blade
+Wolf Sword
+Wolf Leap
+Moan
+Equipment
+Inventory
+Status
+System
+Message
+Toolbelt
+Right Hand Weapon 1
+Right Hand Weapon 2
+Right Hand Weapon 3
+Left Hand Weapon 1
+Left Hand Weapon 2
+Left Hand Weapon 3
+Arrows 1
+Arrows 2
+Bolts 1
+Bolts 2
+Quick Item 1
+Quick Item 2
+Quick Item 3
+Quick Item 4
+Quick Item 5
+Quick Item 6
+Quick Item 7
+Quick Item 8
+Quick Item 9
+Quick Item 10
+Ring 1
+Ring 2
+Ring 3
+Ring 4
+Toolbelt 1
+Toolbelt 2
+Toolbelt 3
+Toolbelt 4
+Toolbelt 5
+Covenant
+Game Options
+Camera Options
+Camera Y-axis
+Camera X-axis
+Reset camera Y-axis
+Camera speed
+Toggle auto lock-on
+Auto-target
+Camera auto wall recovery
+Controller vibration
+Jump controls
+Manual attack aiming
+Sound and display
+Blood
+Subtitles
+HUD
+Cinematic effects
+Music
+Sound effects
+Voice
+Brightness
+Adjust brightness until flame is visible and dragon invisible.
+Adjust Brightness
+Network
+Voice chat
+Cross-region play
+Password Matching
+Player Name Display
+Launch Setting
+Summon sign visibility
+Enter password
+Quit Game
+Location
+Level
+Play time
+Quit Game
+Bonfire level
+Travel
+Cemetery of Ash
+High Wall of Lothric
+Undead Settlement
+Road of Sacrifices
+Cathedral of the Deep
+Catacombs of Carthus
+Irithyll of the Boreal Valley
+Irithyll Dungeon
+Lothric Castle
+Archdragon Peak
+Kiln of the First Flame
+Firelink Shrine
+Cemetery of Ash
+Untended Graves
+Iudex Gundyr
+Champion Gundyr
+High Wall of Lothric
+Tower on the Wall
+Dancer of the Boreal Valley
+Vordt of the Boreal Valley
+Oceiros, the Consumed King
+Lothric Castle
+Dragon Barracks
+Grand Archives
+Dragonslayer Armour
+Twin Princes
+Undead Settlement
+Cliff Underside
+Dilapidated Bridge
+Foot of the High Wall
+Pit of Hollows
+Archdragon Peak
+Great Belfry
+Dragon-Kin Mausoleum
+Nameless King
+Halfway Fortress
+Farron Keep
+Keep Ruins
+Old Wolf of Farron
+Grave of a Decayed Divine Wolf
+Crystal Sage
+Road of Sacrifices
+Crucifixion Woods
+Farron Keep Perimeter
+Abyss Watchers
+Cleansing Chapel
+Cathedral of the Deep
+Deacons of the Deep
+Rosaria's Bed Chamber
+Church of Yorshka
+Anor Londo
+Central Irithyll
+Distant Manor
+Water Reserve
+Pontiff Sulyvahn
+Irithyll of the Boreal Valley
+Prison Tower
+Aldrich, Devourer of Gods
+Abandoned Tomb
+Old King's Antechamber
+Demon Ruins
+Catacombs of Carthus
+?
+Old Demon King
+High Lord Wolnir
+Irithyll Dungeon
+Profaned Capital
+Yhorm the Giant
+Flameless Shrine
+Kiln of the First Flame
+The First Flame
+Level up
+Level up
+Level up
+Reallocate attributes
+Reinforce
+Required Items
+Infuse
+Repair
+Purchase items
+Required souls
+Purchase limit
+Sell items
+Souls received
+Attune spells
+Attunement Slots
+Empty Slots
+FP
+Roster of Knights
+Knight's Number
+Contribution rate
+----
+Allot uses for each Estus Flask
+Soul Transposition
+Required Items
+Organize storage box
+Inventory
+Storage box
+Gestures
+Beckon
+Point forward
+Hurrah!
+Bow
+Jump for joy
+Shrug
+Wave
+Praise the Sun
+Point up
+Point down
+Look skyward
+Well! What is it!
+Prostration
+Proper bow
+Prayer
+Duel bow
+My thanks!
+Rejoice
+Rest
+By my sword
+Dignified bow
+Lord of Cinder
+Curl up
+Stretch out
+Call over
+Collapse
+Quiet Resolve
+Patches Squat
+Applause
+Path of the Dragon
+Legion Etiquette
+Welcome
+Joy
+Darkmoon Loyalty
+Unmannered bow
+Sleep
+Toast
+Silent Ally
+Create message
+Written History
+Read History
+Appraisals
+Good
+Poor
+Rated Good
+Rated Poor
+Templates
+Words
+Conjunctions
+Templates (2nd Line)
+Words (2nd Line)
+Gestures
+Finish
+Good
+Poor
+Appraisals
+Host of Embers
+Phantom
+Dark Spirit
+Blade of the Darkmoon
+Blue Sentinels
+Warrior of Sunlight
+Warrior of Sunlight
+Mound-makers
+Mound-makers
+Watchdogs of Farron
+Aldrich Faithful
+Way of Blue
+Rosaria's Fingers
+Summoner
+DARK SOULS™ Ⅲ NETWORK STRESS TEST VER. uses Havok™\n©Copyright 1999-2015. Havok.com Inc. (or its licensors). All Rights Reserved. See www.havok.com for details.
+PRESS ANY BUTTON
+Dark Souls™ Ⅲ & ©2016 BANDAI NAMCO Entertainment Inc. / ©2011-2016 FromSoftware, Inc.
+Play Offline
+Play Online
+™
+Continue
+Load Game
+New Game
+System
+Information
+Log In
+Switch Profile
+Help
+Quit Game
+Online
+Offline
+App ver.
+Server ver.
+Regulation ver.
+Information
+There is no new information.
+Dark Souls™ Ⅲ Online Service user agreement
+Accept
+Decline
+CLOSED BETA
+This game is still under development
+Dark Souls™ Ⅲ & ©BANDAI NAMCO Entertainment Inc. / ©2011-2015 FromSoftware, Inc.
+DEMO version
+Online connection required to play CLOSED BETA.
+Create Character
+Alter appearance
+Name
+Gender
+Age
+Class
+Burial Gift
+Appearance
+Finalize creation
+Rebirth
+Male
+Female
+Young
+Mature
+Aged
+Commoner
+Northern Warrior
+Astora Noble
+Dragon Academy Student
+Carim Novice
+Catarina Merrymaker
+Serpentine Traveler
+Great Swamp Outcast
+Londor Shadow of Death
+Irithyllian
+Commoner
+Northern Warrior
+Astora Noble
+Dragon Academy Student
+Carim Novice
+Catarina Merrymaker
+Serpentine Traveler
+Great Swamp Outcast
+Londor Shadow of Death
+Irithyllian
+Knight
+Mercenary
+Warrior
+Herald
+Thief
+Assassin
+Sorcerer
+Pyromancer
+Cleric
+Deprived
+None
+Life Ring
+Divine Blessing
+Hidden Blessing
+Black Firebomb
+A Feast of Dung Pies
+Fire Gem
+Sovereignless Soul
+Cracked Red Eye Orb
+Young White Branch
+Rusted Gold Coin
+Please Enter Name
+LOAD GAME
+NEW GAME
+Appearance
+Voice
+Build
+Build Detail
+Base Skin Color
+Skin Color
+Face Presets
+Face Detail
+Save to Favorites
+Load Favorite
+Physique
+Features
+Face Shape
+Eye Area
+Lipstick
+Hair/Facial Hair
+Pupils
+Tattoo/Mark
+Facial Balance
+Forehead/Glabella
+Brow Ridge
+Eyes
+Nose Ridge
+Nostrils
+Cheeks
+Lips
+Mouth
+Chin
+Jaw
+Hair/Brow/Beard Color
+Hair
+Hair Color
+Brow
+Brow Color
+Beard
+Beard Color
+Eyelashes
+Eyelash Color
+Pupils
+Color of Pupils
+Right Pupil
+Right Pupil Color
+Left Pupil
+Left Pupil Color
+Tattoo/Mark
+Tattoo/Mark Color
+Tweak Tattoo/Mark
+Similar Face
+Cosmetics
+Musculature
+Body Hair
+Defaults
+Defaults
+Young Voice
+Mature Voice
+Aged Voice
+Standard
+Slim
+Very Slim
+Burly
+Very Burly
+Burly Upper-body
+Burly Lower-body
+Small Head
+Large Head
+Standard
+Muscular
+Standard
+Thick
+Small
+Large
+Small
+Large
+Small
+Large
+Small
+Large
+Small
+Large
+Dark
+Light
+Orange
+Blue
+Purple
+Yellow
+Red
+Green
+Pallid
+Rosy
+Pale
+Red
+White
+Red
+Dark
+Light
+Young
+Aged
+Masculine
+Feminine
+Weak
+Strong
+Dark
+Light
+Dark
+Light
+Dark
+Light
+Pale
+Red
+Dark
+Light
+Dark
+Light
+Powder Blue
+Dark Red
+Dark Blue
+Bright Red
+Narrow
+Wide
+Nose
+Forehead
+Concave
+Convex
+Narrow
+Wide
+Down
+Up
+Narrow
+Wide
+Slight
+Deep
+Concave
+Convex
+Low
+High
+Concave
+Convex
+Concave
+Convex
+Narrow
+Wide
+Low
+High
+Low
+High
+Low
+High
+Down
+Up
+Small
+Large
+In
+Out
+Narrow
+Wide
+Slight
+Deep
+Short
+Long
+Down
+Up
+Low
+High
+Concave
+Convex
+Low
+High
+Down
+Up
+Down
+Up
+Small
+Large
+Narrow
+Wide
+Small
+Large
+Low
+High
+Slight
+Deep
+Narrow
+Wide
+Concave
+Convex
+Thin
+Thick
+Purse
+Open
+Sad
+Happy
+Small
+Large
+Small
+Large
+Concave
+Convex
+Thin
+Thick
+Concave
+Convex
+Down
+Up
+Down
+Up
+Down
+Up
+Narrow
+Wide
+Short
+Long
+Front
+Back
+Short
+Long
+Small
+Large
+Slight
+Deep
+Small
+Large
+Low
+High
+Narrow
+Wide
+Small
+Large
+Narrow
+Wide
+Low
+High
+Thin
+Thick
+Down
+Up
+Left
+Right
+Rotate Left
+Rotate Right
+Small
+Large
+Head
+Chest
+Abdomen
+Arms
+Legs
+Skin Tone
+Skin Color Layer 1
+Skin Color Layer 2
+Skin Color Layer 3
+Nose Bridge Color
+Cheek Color
+Laugh Lines
+Skin Color Layer 4
+Apparent Age
+Facial Aesthetic
+Form Emphasis
+Tone around eyes
+Eye Socket Brightness
+Eyelid Brightness
+Eyelid Color
+Eyeliner
+Eye Shadow
+Lipstick 1
+Lipstick 2
+Nose Size
+Nose/Forehead Ratio
+Face Protrusion
+Vert. Facial Spacing
+Facial Feature Slant
+Horiz. Facial Spacing
+Forehead Depth
+Forehead Protrusion
+Nose Bridge Height
+Bridge Protrusion 1
+Bridge Protrusion 2
+Nose Bridge Width
+Brow Ridge Height
+Inner Brow Ridge
+Outer Brow Ridge
+Eye Position
+Eye Size
+Eye Slant
+Eye Spacing
+Nose Ridge Depth
+Nose Ridge Length
+Nose Position
+Nose Tip Height
+Nose Protrusion
+Nose Height
+Nose Slant
+Nostril Slant
+Nostril Size
+Nostril Width
+Nasal Size
+Cheekbone Height
+Cheekbone Depth
+Cheekbone Width
+Cheekbone Protrusion
+Cheeks
+Lip Shape
+Mouth Expression
+Lip Fullness
+Lip Size
+Lip Protrusion
+Lip Thickness
+Mouth Protrusion
+Mouth Slant
+Occlusion
+Mouth Position
+Mouth Width
+Mouth-Chin Distance
+Chin Tip Position
+Chin Length
+Chin Protrusion
+Chin Depth
+Chin Size
+Chin Height
+Chin Width
+Jaw Protrusion
+Jaw Width
+Lower Jaw
+Jaw Contour
+Position (Vertical)
+Position (Horizontal)
+Angle
+Expansion
+Send phantom home
+Multiplayer Successes
+CHARACTER SELECT
+Wandering Knight
+Northern Warrior
+Magic Academy Executioner
+Way of White Apostle
+Wandering Knight
+Northern Warrior
+Herald of White
+Academy Assassin
+Wandering Knight
+Northern Warrior
+Herald of White
+Academy Assassin

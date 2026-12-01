@@ -1,0 +1,5910 @@
+****
+<?kgRun?><?kgDash?><?kgCamera?><?kgLock?><?kgAttackL?><?kgAttackR?><?kgArts?><?kgStrongAttackR?><?kgChangeEquStyle?><?kgChangeWeaponBoth?><?kgChangeWeaponL?><?kgChangeWeaponR?>
+<?kgRun?><?kgDash?><?kgCamera?><?kgLock?><?kgAttackL?><?kgAttackR?><?kgArts?><?kgStrongAttackR?><?kgChangeEquStyle?><?kgChangeWeaponBoth?>\n<?kgChangeWeaponL?><?kgChangeWeaponR?><?kgChangeMagic?><?kgUseItem?><?kgChangeItem?><?kgStartAction?><?kgPrecisionFireMode?><?kgZoomIn?><?kgZoomOut?><?kgGesture?><?kgMenu?>
+Peer over the cliff,\nand hold up the banner
+Place the basin at the statue\nof the beheading knight
+Great curse-ridden tree ahead
+A transposing kiln\nlies within the belly
+Arrows of a giant rain down\nbeside the white birch
+Plunging attack
+The path to the archdragons\nlies through meditation
+To travel the Path of the Dragon,\ndo not ring the great bell
+Nothing will remain\nonce the bell has tolled
+Try plunging attack
+Plunging attack!
+Weakness: Head
+Warriors slumber ahead
+Turn back
+Extinguish three flames,\nand open the door to Wolf's Blood
+Wear wax before nearing the tome
+Try jumping off
+Bring a doll\nto be granted passage
+Who treads across thin air?
+Suspended bridge\nis wearing thin
+Even broken, it still has a use
+The path to the archdragons\nlies through meditation
+Only a storm\ncan fell a Greatwood
+To vanquish a giant, bring\nthe sword that rules storms
+Skill
+Turn back!
+It would be wise to turn back and search,\nif you possess not an Estus Flask
+The bonfire will deliver\nthee to Lothric
+To soothe the dark sigil,\npillage the Fire Keeper's grave
+<?kgCamera?>: Control Camera
+<?kgMenu?>: Open menu
+<?kgAttackR?>: Regular attack
+<?kgStrongAttackR?> : Strong Attack
+Move + <?kgDash?> : Dash
+<?kgDash?> : Backstep\n<?kgRun?>＋<?kgDash?> : Roll
+<?kgLock?> : Target Lock/Release
+<?kgAttackL?>: Guard
+<?kgUseItem?> : Use Item
+Rest at bonfire : Replenish Estus Flask
+<?kgArts?>: Parry (repel attack)\n<?kgAttackR?>: Riposte (after a successful parry)
+<?kgChangeWeaponBoth?> : Change Weapons\n<?kgChangeItem?> : Toggle Items
+<?categoryChangeR?> with staff equipped : Use Sorcery\n<?selectU?> : Change Sorcery
+<?categoryChangeR?> with Pyromancy Flame equipped : Use Pyromancy\n<?selectU?> : Change Pyromancy
+With Bow equipped <?categoryChangeR?> : Use Bow (Shoot)\n<?shortCutL?><?shortCutR?> : Change Arrows
+With Bow pulled <?categoryChangeL?> : Precision Fire Mode/Release\nIn Precision Fire Mode <?selectUD?> : Zoom
+<?categoryChangeL?> with left weapon equipped : Left Weapon Attack
+<?categoryChangeR?> : Attack\n<?shortCutR?> : Strong Attack
+Rest at bonfire: Restore HP and Estus supply
+With Talisman equipped <?categoryChangeR?> : Use Miracle\n<?selectU?> : Toggle Miracles
+Resting at bonfire revives enemies
+<?kgRun?>＋<?kgAttackR?> : Kick
+<?kgAttackR?> behind an enemy : Critical Hit
+<?kgChangeEquStyle?>: Two-hand right weapon\n<?kgArts?> while two-handing : Use right weapon Skills
+<?kgAttackR?> while falling: Plunging Attack
+<?kgStrongAttackR?> while dashing: Jumping Attack
+<?kgJump?> while dashing: Jump
+<?bmsg?> ahead
+No <?bmsg?> ahead
+<?bmsg?> required ahead
+be wary of <?bmsg?>
+try <?bmsg?>
+Could this be a <?bmsg?>?
+If only I had a <?bmsg?>...
+visions of <?bmsg?>...
+Time for <?bmsg?>
+<?bmsg?>
+<?bmsg?>!
+<?bmsg?>?
+<?bmsg?>...
+Huh. It's a <?bmsg?>...
+praise the <?bmsg?>!
+Let there be <?bmsg?>
+Ahh, <?bmsg?>...
+Creatures
+enemy
+monster
+mob enemy
+tough enemy
+critical foe
+Hollow
+pilgrim
+prisoner
+monstrosity
+skeleton
+ghost
+beast
+lizard
+bug
+grub
+crab
+dwarf
+giant
+demon
+dragon
+knight
+sellsword
+warrior
+herald
+bandit
+assassin
+sorcerer
+pyromancer
+cleric
+deprived
+sniper
+duo
+trio
+you
+you bastard
+good fellow
+saint
+wretch
+charmer
+poor soul
+oddball
+nimble one
+laggard
+moneybags
+beggar
+miscreant
+liar
+fatty
+beanpole
+youth
+elder
+old codger
+old dear
+merchant
+artisan
+master
+sage
+champion
+Lord of Cinder
+king
+queen
+prince
+princess
+angel
+god
+friend
+ally
+spouse
+covenantor
+Phantom
+Dark Spirit
+Objects
+bonfire
+ember
+fog wall
+lever
+contraption
+key
+trap
+torch
+door
+treasure
+chest
+something
+quite something
+rubbish
+filth
+weapon
+shield
+projectile
+armor
+item
+ring
+ore
+coal
+transposing kiln
+scroll
+umbral ash
+throne
+rite
+coffin
+cinder
+ash
+moon
+eye
+brew
+soup
+message
+bloodstain
+illusion
+Techniques
+close-ranged battle
+ranged battle
+eliminating one at a time
+luring it out
+beating to a pulp
+ambush
+pincer attack
+hitting them in one swoop
+dual-wielding
+stealth
+mimicry
+fleeing
+charging
+jumping off
+dashing through
+circling around
+trapping inside
+rescue
+Skill
+sorcery
+pyromancy
+miracles
+pure luck
+prudence
+brief respite
+play dead
+Actions
+jog
+dash
+rolling
+backstepping
+jumping
+attacking
+jump attack
+dash attack
+counter attack
+stabbing in the back
+guard stun & stab
+plunging attack
+sweeping attack
+shield breaking
+blocking
+parrying
+locking-on
+no lock-on
+two-handing
+gesture
+control
+destroy
+Geography
+boulder
+lava
+poison gas
+enemy horde
+forest
+swamp
+cave
+shortcut
+detour
+hidden path
+secret passage
+dead end
+labyrinth
+hole
+bright spot
+dark spot
+open area
+tight spot
+safe zone
+danger zone
+sniper spot
+hiding place
+illusory wall
+ladder
+lift
+gorgeous view
+looking away
+overconfidence
+slip-up
+oversight
+fatigue
+bad luck
+inattention
+loss of stamina
+chance encounter
+planned encounter
+Orientation
+front
+back
+left
+right
+up
+down
+below
+above
+behind
+Body parts
+head
+neck
+stomach
+back
+arm
+finger
+leg
+rear
+tail
+wings
+anywhere
+tongue
+right arm
+left arm
+thumb
+indexfinger
+longfinger
+ringfinger
+smallfinger
+right leg
+left leg
+right side
+left side
+pincer
+wheel
+core
+mount
+Attribute
+regular
+strike
+thrust
+slash
+magic
+crystal
+fire
+chaos
+lightning
+blessing
+dark
+critical hits
+bleeding
+poison
+toxic
+frost
+curse
+equipment breakage
+Concepts
+chance
+quagmire
+hint
+secret
+sleeptalk
+happiness
+misfortune
+life
+death
+demise
+joy
+fury
+agony
+sadness
+tears
+loyalty
+betrayal
+hope
+despair
+fear
+losing sanity
+victory
+defeat
+sacrifice
+light
+dark
+bravery
+confidence
+vigor
+revenge
+resignation
+overwhelming
+regret
+pointless
+man
+woman
+friendship
+love
+recklessness
+composure
+guts
+comfort
+silence
+deep
+dregs
+Musings
+good luck
+fine work
+I did it!
+I've failed...
+here!
+not here!
+I can't take this...
+lonely...
+don't you dare!
+do it!
+look carefully
+listen carefully
+think carefully
+this place again?
+now the real fight begins
+you don't deserve this
+keep moving
+pull back
+give it up
+don't give up
+help me...
+impossible...
+bloody expensive...
+let me out of here...
+stay calm
+like a dream...
+seems familiar...
+are you ready?
+it'll happen to you too
+praise the Sun!
+may the flames guide thee
+and then
+but
+therefore
+in short
+or
+only
+by the way
+so to speak
+all the more
+<?belongMsg?>,
+enemy ahead
+monster ahead
+mob enemy ahead
+tough enemy ahead
+critical foe ahead
+Hollow ahead
+pilgrim ahead
+prisoner ahead
+monstrosity ahead
+skeleton ahead
+ghost ahead
+beast ahead
+lizard ahead
+bug ahead
+grub ahead
+crab ahead
+dwarf ahead
+giant ahead
+demon ahead
+dragon ahead
+knight ahead
+sellsword ahead
+warrior ahead
+herald ahead
+bandit ahead
+assassin ahead
+sorcerer ahead
+pyromancer ahead
+cleric ahead
+deprived ahead
+sniper ahead
+duo ahead
+trio ahead
+you ahead
+you bastard ahead
+good fellow ahead
+saint ahead
+wretch ahead
+charmer ahead
+poor soul ahead
+oddball ahead
+nimble one ahead
+laggard ahead
+moneybags ahead
+beggar ahead
+miscreant ahead
+liar ahead
+fatty ahead
+beanpole ahead
+youth ahead
+elder ahead
+old codger ahead
+old dear ahead
+merchant ahead
+artisan ahead
+master ahead
+sage ahead
+champion ahead
+Lord of Cinder ahead
+king ahead
+queen ahead
+prince ahead
+princess ahead
+angel ahead
+god ahead
+friend ahead
+ally ahead
+spouse ahead
+covenantor ahead
+Phantom ahead
+Dark Spirit ahead
+bonfire ahead
+ember ahead
+fog wall ahead
+lever ahead
+contraption ahead
+key ahead
+trap ahead
+torch ahead
+door ahead
+treasure ahead
+chest ahead
+something ahead
+quite something ahead
+rubbish ahead
+filth ahead
+weapon ahead
+shield ahead
+projectile ahead
+armor ahead
+item ahead
+ring ahead
+ore ahead
+coal ahead
+transposing kiln ahead
+scroll ahead
+umbral ash ahead
+throne ahead
+rite ahead
+coffin ahead
+cinder ahead
+ash ahead
+moon ahead
+eye ahead
+brew ahead
+soup ahead
+message ahead
+bloodstain ahead
+illusion ahead
+close-ranged battle ahead
+ranged battle ahead
+eliminating one at a time ahead
+luring it out ahead
+beating to a pulp ahead
+ambush ahead
+pincer attack ahead
+hitting them in one swoop ahead
+dual-wielding ahead
+stealth ahead
+mimicry ahead
+fleeing ahead
+charging ahead
+jumping off ahead
+dashing through ahead
+circling around ahead
+trapping inside ahead
+rescue ahead
+Skill ahead
+sorcery ahead
+pyromancy ahead
+miracles ahead
+pure luck ahead
+prudence ahead
+brief respite ahead
+play dead ahead
+jog ahead
+dash ahead
+rolling ahead
+backstepping ahead
+jumping ahead
+attacking ahead
+jump attack ahead
+dash attack ahead
+counter attack ahead
+stabbing in the back ahead
+guard stun & stab ahead
+plunging attack ahead
+sweeping attack ahead
+shield breaking ahead
+blocking ahead
+parrying ahead
+locking-on ahead
+no lock-on ahead
+two-handing ahead
+gesture ahead
+control ahead
+destroy ahead
+boulder ahead
+lava ahead
+poison gas ahead
+enemy horde ahead
+forest ahead
+swamp ahead
+cave ahead
+shortcut ahead
+detour ahead
+hidden path ahead
+secret passage ahead
+dead end ahead
+labyrinth ahead
+hole ahead
+bright spot ahead
+dark spot ahead
+open area ahead
+tight spot ahead
+safe zone ahead
+danger zone ahead
+sniper spot ahead
+hiding place ahead
+illusory wall ahead
+ladder ahead
+lift ahead
+gorgeous view ahead
+looking away ahead
+overconfidence ahead
+slip-up ahead
+oversight ahead
+fatigue ahead
+bad luck ahead
+inattention ahead
+loss of stamina ahead
+chance encounter ahead
+planned encounter ahead
+front ahead
+back ahead
+left ahead
+right ahead
+up ahead
+down ahead
+below ahead
+above ahead
+behind ahead
+head ahead
+neck ahead
+stomach ahead
+back ahead
+arm ahead
+finger ahead
+leg ahead
+rear ahead
+tail ahead
+wings ahead
+anywhere ahead
+tongue ahead
+right arm ahead
+left arm ahead
+thumb ahead
+indexfinger ahead
+longfinger ahead
+ringfinger ahead
+smallfinger ahead
+right leg ahead
+left leg ahead
+right side ahead
+left side ahead
+pincer ahead
+wheel ahead
+core ahead
+mount ahead
+regular ahead
+strike ahead
+thrust ahead
+slash ahead
+magic ahead
+crystal ahead
+fire ahead
+chaos ahead
+lightning ahead
+blessing ahead
+dark ahead
+critical hits ahead
+bleeding ahead
+poison ahead
+toxic ahead
+frost ahead
+curse ahead
+equipment breakage ahead
+chance ahead
+quagmire ahead
+hint ahead
+secret ahead
+sleeptalk ahead
+happiness ahead
+misfortune ahead
+life ahead
+death ahead
+demise ahead
+joy ahead
+fury ahead
+agony ahead
+sadness ahead
+tears ahead
+loyalty ahead
+betrayal ahead
+hope ahead
+despair ahead
+fear ahead
+losing sanity ahead
+victory ahead
+defeat ahead
+sacrifice ahead
+light ahead
+dark ahead
+bravery ahead
+confidence ahead
+vigor ahead
+revenge ahead
+resignation ahead
+overwhelming ahead
+regret ahead
+pointless ahead
+man ahead
+woman ahead
+friendship ahead
+love ahead
+recklessness ahead
+composure ahead
+guts ahead
+comfort ahead
+silence ahead
+deep ahead
+dregs ahead
+good luck ahead
+fine work ahead
+I did it! ahead
+I've failed... ahead
+here! ahead
+not here! ahead
+I can't take this... ahead
+lonely... ahead
+don't you dare! ahead
+do it! ahead
+look carefully ahead
+listen carefully ahead
+think carefully ahead
+this place again? ahead
+now the real fight begins ahead
+you don't deserve this ahead
+keep moving ahead
+pull back ahead
+give it up ahead
+don't give up ahead
+help me... ahead
+impossible... ahead
+bloody expensive... ahead
+let me out of here... ahead
+stay calm ahead
+like a dream... ahead
+seems familiar... ahead
+are you ready? ahead
+it'll happen to you too ahead
+praise the Sun! ahead
+may the flames guide thee ahead
+No enemy ahead
+No monster ahead
+No mob enemy ahead
+No tough enemy ahead
+No critical foe ahead
+No Hollow ahead
+No pilgrim ahead
+No prisoner ahead
+No monstrosity ahead
+No skeleton ahead
+No ghost ahead
+No beast ahead
+No lizard ahead
+No bug ahead
+No grub ahead
+No crab ahead
+No dwarf ahead
+No giant ahead
+No demon ahead
+No dragon ahead
+No knight ahead
+No sellsword ahead
+No warrior ahead
+No herald ahead
+No bandit ahead
+No assassin ahead
+No sorcerer ahead
+No pyromancer ahead
+No cleric ahead
+No deprived ahead
+No sniper ahead
+No duo ahead
+No trio ahead
+No you ahead
+No you bastard ahead
+No good fellow ahead
+No saint ahead
+No wretch ahead
+No charmer ahead
+No poor soul ahead
+No oddball ahead
+No nimble one ahead
+No laggard ahead
+No moneybags ahead
+No beggar ahead
+No miscreant ahead
+No liar ahead
+No fatty ahead
+No beanpole ahead
+No youth ahead
+No elder ahead
+No old codger ahead
+No old dear ahead
+No merchant ahead
+No artisan ahead
+No master ahead
+No sage ahead
+No champion ahead
+No Lord of Cinder ahead
+No king ahead
+No queen ahead
+No prince ahead
+No princess ahead
+No angel ahead
+No god ahead
+No friend ahead
+No ally ahead
+No spouse ahead
+No covenantor ahead
+No Phantom ahead
+No Dark Spirit ahead
+No bonfire ahead
+No ember ahead
+No fog wall ahead
+No lever ahead
+No contraption ahead
+No key ahead
+No trap ahead
+No torch ahead
+No door ahead
+No treasure ahead
+No chest ahead
+No something ahead
+No quite something ahead
+No rubbish ahead
+No filth ahead
+No weapon ahead
+No shield ahead
+No projectile ahead
+No armor ahead
+No item ahead
+No ring ahead
+No ore ahead
+No coal ahead
+No transposing kiln ahead
+No scroll ahead
+No umbral ash ahead
+No throne ahead
+No rite ahead
+No coffin ahead
+No cinder ahead
+No ash ahead
+No moon ahead
+No eye ahead
+No brew ahead
+No soup ahead
+No message ahead
+No bloodstain ahead
+No illusion ahead
+No close-ranged battle ahead
+No ranged battle ahead
+No eliminating one at a time ahead
+No luring it out ahead
+No beating to a pulp ahead
+No ambush ahead
+No pincer attack ahead
+No hitting them in one swoop ahead
+No dual-wielding ahead
+No stealth ahead
+No mimicry ahead
+No fleeing ahead
+No charging ahead
+No jumping off ahead
+No dashing through ahead
+No circling around ahead
+No trapping inside ahead
+No rescue ahead
+No Skill ahead
+No sorcery ahead
+No pyromancy ahead
+No miracles ahead
+No pure luck ahead
+No prudence ahead
+No brief respite ahead
+No play dead ahead
+No jog ahead
+No dash ahead
+No rolling ahead
+No backstepping ahead
+No jumping ahead
+No attacking ahead
+No jump attack ahead
+No dash attack ahead
+No counter attack ahead
+No stabbing in the back ahead
+No guard stun & stab ahead
+No plunging attack ahead
+No sweeping attack ahead
+No shield breaking ahead
+No blocking ahead
+No parrying ahead
+No locking-on ahead
+No no lock-on ahead
+No two-handing ahead
+No gesture ahead
+No control ahead
+No destroy ahead
+No boulder ahead
+No lava ahead
+No poison gas ahead
+No enemy horde ahead
+No forest ahead
+No swamp ahead
+No cave ahead
+No shortcut ahead
+No detour ahead
+No hidden path ahead
+No secret passage ahead
+No dead end ahead
+No labyrinth ahead
+No hole ahead
+No bright spot ahead
+No dark spot ahead
+No open area ahead
+No tight spot ahead
+No safe zone ahead
+No danger zone ahead
+No sniper spot ahead
+No hiding place ahead
+No illusory wall ahead
+No ladder ahead
+No lift ahead
+No gorgeous view ahead
+No looking away ahead
+No overconfidence ahead
+No slip-up ahead
+No oversight ahead
+No fatigue ahead
+No bad luck ahead
+No inattention ahead
+No loss of stamina ahead
+No chance encounter ahead
+No planned encounter ahead
+No front ahead
+No back ahead
+No left ahead
+No right ahead
+No up ahead
+No down ahead
+No below ahead
+No above ahead
+No behind ahead
+No head ahead
+No neck ahead
+No stomach ahead
+No back ahead
+No arm ahead
+No finger ahead
+No leg ahead
+No rear ahead
+No tail ahead
+No wings ahead
+No anywhere ahead
+No tongue ahead
+No right arm ahead
+No left arm ahead
+No thumb ahead
+No indexfinger ahead
+No longfinger ahead
+No ringfinger ahead
+No smallfinger ahead
+No right leg ahead
+No left leg ahead
+No right side ahead
+No left side ahead
+No pincer ahead
+No wheel ahead
+No core ahead
+No mount ahead
+No regular ahead
+No strike ahead
+No thrust ahead
+No slash ahead
+No magic ahead
+No crystal ahead
+No fire ahead
+No chaos ahead
+No lightning ahead
+No blessing ahead
+No dark ahead
+No critical hits ahead
+No bleeding ahead
+No poison ahead
+No toxic ahead
+No frost ahead
+No curse ahead
+No equipment breakage ahead
+No chance ahead
+No quagmire ahead
+No hint ahead
+No secret ahead
+No sleeptalk ahead
+No happiness ahead
+No misfortune ahead
+No life ahead
+No death ahead
+No demise ahead
+No joy ahead
+No fury ahead
+No agony ahead
+No sadness ahead
+No tears ahead
+No loyalty ahead
+No betrayal ahead
+No hope ahead
+No despair ahead
+No fear ahead
+No losing sanity ahead
+No victory ahead
+No defeat ahead
+No sacrifice ahead
+No light ahead
+No dark ahead
+No bravery ahead
+No confidence ahead
+No vigor ahead
+No revenge ahead
+No resignation ahead
+No overwhelming ahead
+No regret ahead
+No pointless ahead
+No man ahead
+No woman ahead
+No friendship ahead
+No love ahead
+No recklessness ahead
+No composure ahead
+No guts ahead
+No comfort ahead
+No silence ahead
+No deep ahead
+No dregs ahead
+No good luck ahead
+No fine work ahead
+No I did it! ahead
+No I've failed... ahead
+No here! ahead
+No not here! ahead
+No I can't take this... ahead
+No lonely... ahead
+No don't you dare! ahead
+No do it! ahead
+No look carefully ahead
+No listen carefully ahead
+No think carefully ahead
+No this place again? ahead
+No now the real fight begins ahead
+No you don't deserve this ahead
+No keep moving ahead
+No pull back ahead
+No give it up ahead
+No don't give up ahead
+No help me... ahead
+No impossible... ahead
+No bloody expensive... ahead
+No let me out of here... ahead
+No stay calm ahead
+No like a dream... ahead
+No seems familiar... ahead
+No are you ready? ahead
+No it'll happen to you too ahead
+No praise the Sun! ahead
+No may the flames guide thee ahead
+enemy required ahead
+monster required ahead
+mob enemy required ahead
+tough enemy required ahead
+critical foe required ahead
+Hollow required ahead
+pilgrim required ahead
+prisoner required ahead
+monstrosity required ahead
+skeleton required ahead
+ghost required ahead
+beast required ahead
+lizard required ahead
+bug required ahead
+grub required ahead
+crab required ahead
+dwarf required ahead
+giant required ahead
+demon required ahead
+dragon required ahead
+knight required ahead
+sellsword required ahead
+warrior required ahead
+herald required ahead
+bandit required ahead
+assassin required ahead
+sorcerer required ahead
+pyromancer required ahead
+cleric required ahead
+deprived required ahead
+sniper required ahead
+duo required ahead
+trio required ahead
+you required ahead
+you bastard required ahead
+good fellow required ahead
+saint required ahead
+wretch required ahead
+charmer required ahead
+poor soul required ahead
+oddball required ahead
+nimble one required ahead
+laggard required ahead
+moneybags required ahead
+beggar required ahead
+miscreant required ahead
+liar required ahead
+fatty required ahead
+beanpole required ahead
+youth required ahead
+elder required ahead
+old codger required ahead
+old dear required ahead
+merchant required ahead
+artisan required ahead
+master required ahead
+sage required ahead
+champion required ahead
+Lord of Cinder required ahead
+king required ahead
+queen required ahead
+prince required ahead
+princess required ahead
+angel required ahead
+god required ahead
+friend required ahead
+ally required ahead
+spouse required ahead
+covenantor required ahead
+Phantom required ahead
+Dark Spirit required ahead
+bonfire required ahead
+ember required ahead
+fog wall required ahead
+lever required ahead
+contraption required ahead
+key required ahead
+trap required ahead
+torch required ahead
+door required ahead
+treasure required ahead
+chest required ahead
+something required ahead
+quite something required ahead
+rubbish required ahead
+filth required ahead
+weapon required ahead
+shield required ahead
+projectile required ahead
+armor required ahead
+item required ahead
+ring required ahead
+ore required ahead
+coal required ahead
+transposing kiln required ahead
+scroll required ahead
+umbral ash required ahead
+throne required ahead
+rite required ahead
+coffin required ahead
+cinder required ahead
+ash required ahead
+moon required ahead
+eye required ahead
+brew required ahead
+soup required ahead
+message required ahead
+bloodstain required ahead
+illusion required ahead
+close-ranged battle required ahead
+ranged battle required ahead
+eliminating one at a time required ahead
+luring it out required ahead
+beating to a pulp required ahead
+ambush required ahead
+pincer attack required ahead
+hitting them in one swoop required ahead
+dual-wielding required ahead
+stealth required ahead
+mimicry required ahead
+fleeing required ahead
+charging required ahead
+jumping off required ahead
+dashing through required ahead
+circling around required ahead
+trapping inside required ahead
+rescue required ahead
+Skill required ahead
+sorcery required ahead
+pyromancy required ahead
+miracles required ahead
+pure luck required ahead
+prudence required ahead
+brief respite required ahead
+play dead required ahead
+jog required ahead
+dash required ahead
+rolling required ahead
+backstepping required ahead
+jumping required ahead
+attacking required ahead
+jump attack required ahead
+dash attack required ahead
+counter attack required ahead
+stabbing in the back required ahead
+guard stun & stab required ahead
+plunging attack required ahead
+sweeping attack required ahead
+shield breaking required ahead
+blocking required ahead
+parrying required ahead
+locking-on required ahead
+no lock-on required ahead
+two-handing required ahead
+gesture required ahead
+control required ahead
+destroy required ahead
+boulder required ahead
+lava required ahead
+poison gas required ahead
+enemy horde required ahead
+forest required ahead
+swamp required ahead
+cave required ahead
+shortcut required ahead
+detour required ahead
+hidden path required ahead
+secret passage required ahead
+dead end required ahead
+labyrinth required ahead
+hole required ahead
+bright spot required ahead
+dark spot required ahead
+open area required ahead
+tight spot required ahead
+safe zone required ahead
+danger zone required ahead
+sniper spot required ahead
+hiding place required ahead
+illusory wall required ahead
+ladder required ahead
+lift required ahead
+gorgeous view required ahead
+looking away required ahead
+overconfidence required ahead
+slip-up required ahead
+oversight required ahead
+fatigue required ahead
+bad luck required ahead
+inattention required ahead
+loss of stamina required ahead
+chance encounter required ahead
+planned encounter required ahead
+front required ahead
+back required ahead
+left required ahead
+right required ahead
+up required ahead
+down required ahead
+below required ahead
+above required ahead
+behind required ahead
+head required ahead
+neck required ahead
+stomach required ahead
+back required ahead
+arm required ahead
+finger required ahead
+leg required ahead
+rear required ahead
+tail required ahead
+wings required ahead
+anywhere required ahead
+tongue required ahead
+right arm required ahead
+left arm required ahead
+thumb required ahead
+indexfinger required ahead
+longfinger required ahead
+ringfinger required ahead
+smallfinger required ahead
+right leg required ahead
+left leg required ahead
+right side required ahead
+left side required ahead
+pincer required ahead
+wheel required ahead
+core required ahead
+mount required ahead
+regular required ahead
+strike required ahead
+thrust required ahead
+slash required ahead
+magic required ahead
+crystal required ahead
+fire required ahead
+chaos required ahead
+lightning required ahead
+blessing required ahead
+dark required ahead
+critical hits required ahead
+bleeding required ahead
+poison required ahead
+toxic required ahead
+frost required ahead
+curse required ahead
+equipment breakage required ahead
+chance required ahead
+quagmire required ahead
+hint required ahead
+secret required ahead
+sleeptalk required ahead
+happiness required ahead
+misfortune required ahead
+life required ahead
+death required ahead
+demise required ahead
+joy required ahead
+fury required ahead
+agony required ahead
+sadness required ahead
+tears required ahead
+loyalty required ahead
+betrayal required ahead
+hope required ahead
+despair required ahead
+fear required ahead
+losing sanity required ahead
+victory required ahead
+defeat required ahead
+sacrifice required ahead
+light required ahead
+dark required ahead
+bravery required ahead
+confidence required ahead
+vigor required ahead
+revenge required ahead
+resignation required ahead
+overwhelming required ahead
+regret required ahead
+pointless required ahead
+man required ahead
+woman required ahead
+friendship required ahead
+love required ahead
+recklessness required ahead
+composure required ahead
+guts required ahead
+comfort required ahead
+silence required ahead
+deep required ahead
+dregs required ahead
+good luck required ahead
+fine work required ahead
+I did it! required ahead
+I've failed... required ahead
+here! required ahead
+not here! required ahead
+I can't take this... required ahead
+lonely... required ahead
+don't you dare! required ahead
+do it! required ahead
+look carefully required ahead
+listen carefully required ahead
+think carefully required ahead
+this place again? required ahead
+now the real fight begins required ahead
+you don't deserve this required ahead
+keep moving required ahead
+pull back required ahead
+give it up required ahead
+don't give up required ahead
+help me... required ahead
+impossible... required ahead
+bloody expensive... required ahead
+let me out of here... required ahead
+stay calm required ahead
+like a dream... required ahead
+seems familiar... required ahead
+are you ready? required ahead
+it'll happen to you too required ahead
+praise the Sun! required ahead
+may the flames guide thee required ahead
+be wary of enemy
+be wary of monster
+be wary of mob enemy
+be wary of tough enemy
+be wary of critical foe
+be wary of Hollow
+be wary of pilgrim
+be wary of prisoner
+be wary of monstrosity
+be wary of skeleton
+be wary of ghost
+be wary of beast
+be wary of lizard
+be wary of bug
+be wary of grub
+be wary of crab
+be wary of dwarf
+be wary of giant
+be wary of demon
+be wary of dragon
+be wary of knight
+be wary of sellsword
+be wary of warrior
+be wary of herald
+be wary of bandit
+be wary of assassin
+be wary of sorcerer
+be wary of pyromancer
+be wary of cleric
+be wary of deprived
+be wary of sniper
+be wary of duo
+be wary of trio
+be wary of you
+be wary of you bastard
+be wary of good fellow
+be wary of saint
+be wary of wretch
+be wary of charmer
+be wary of poor soul
+be wary of oddball
+be wary of nimble one
+be wary of laggard
+be wary of moneybags
+be wary of beggar
+be wary of miscreant
+be wary of liar
+be wary of fatty
+be wary of beanpole
+be wary of youth
+be wary of elder
+be wary of old codger
+be wary of old dear
+be wary of merchant
+be wary of artisan
+be wary of master
+be wary of sage
+be wary of champion
+be wary of Lord of Cinder
+be wary of king
+be wary of queen
+be wary of prince
+be wary of princess
+be wary of angel
+be wary of god
+be wary of friend
+be wary of ally
+be wary of spouse
+be wary of covenantor
+be wary of Phantom
+be wary of Dark Spirit
+be wary of bonfire
+be wary of ember
+be wary of fog wall
+be wary of lever
+be wary of contraption
+be wary of key
+be wary of trap
+be wary of torch
+be wary of door
+be wary of treasure
+be wary of chest
+be wary of something
+be wary of quite something
+be wary of rubbish
+be wary of filth
+be wary of weapon
+be wary of shield
+be wary of projectile
+be wary of armor
+be wary of item
+be wary of ring
+be wary of ore
+be wary of coal
+be wary of transposing kiln
+be wary of scroll
+be wary of umbral ash
+be wary of throne
+be wary of rite
+be wary of coffin
+be wary of cinder
+be wary of ash
+be wary of moon
+be wary of eye
+be wary of brew
+be wary of soup
+be wary of message
+be wary of bloodstain
+be wary of illusion
+be wary of close-ranged battle
+be wary of ranged battle
+be wary of eliminating one at a time
+be wary of luring it out
+be wary of beating to a pulp
+be wary of ambush
+be wary of pincer attack
+be wary of hitting them in one swoop
+be wary of dual-wielding
+be wary of stealth
+be wary of mimicry
+be wary of fleeing
+be wary of charging
+be wary of jumping off
+be wary of dashing through
+be wary of circling around
+be wary of trapping inside
+be wary of rescue
+be wary of Skill
+be wary of sorcery
+be wary of pyromancy
+be wary of miracles
+be wary of pure luck
+be wary of prudence
+be wary of brief respite
+be wary of play dead
+be wary of jog
+be wary of dash
+be wary of rolling
+be wary of backstepping
+be wary of jumping
+be wary of attacking
+be wary of jump attack
+be wary of dash attack
+be wary of counter attack
+be wary of stabbing in the back
+be wary of guard stun & stab
+be wary of plunging attack
+be wary of sweeping attack
+be wary of shield breaking
+be wary of blocking
+be wary of parrying
+be wary of locking-on
+be wary of no lock-on
+be wary of two-handing
+be wary of gesture
+be wary of control
+be wary of destroy
+be wary of boulder
+be wary of lava
+be wary of poison gas
+be wary of enemy horde
+be wary of forest
+be wary of swamp
+be wary of cave
+be wary of shortcut
+be wary of detour
+be wary of hidden path
+be wary of secret passage
+be wary of dead end
+be wary of labyrinth
+be wary of hole
+be wary of bright spot
+be wary of dark spot
+be wary of open area
+be wary of tight spot
+be wary of safe zone
+be wary of danger zone
+be wary of sniper spot
+be wary of hiding place
+be wary of illusory wall
+be wary of ladder
+be wary of lift
+be wary of gorgeous view
+be wary of looking away
+be wary of overconfidence
+be wary of slip-up
+be wary of oversight
+be wary of fatigue
+be wary of bad luck
+be wary of inattention
+be wary of loss of stamina
+be wary of chance encounter
+be wary of planned encounter
+be wary of front
+be wary of back
+be wary of left
+be wary of right
+be wary of up
+be wary of down
+be wary of below
+be wary of above
+be wary of behind
+be wary of head
+be wary of neck
+be wary of stomach
+be wary of back
+be wary of arm
+be wary of finger
+be wary of leg
+be wary of rear
+be wary of tail
+be wary of wings
+be wary of anywhere
+be wary of tongue
+be wary of right arm
+be wary of left arm
+be wary of thumb
+be wary of indexfinger
+be wary of longfinger
+be wary of ringfinger
+be wary of smallfinger
+be wary of right leg
+be wary of left leg
+be wary of right side
+be wary of left side
+be wary of pincer
+be wary of wheel
+be wary of core
+be wary of mount
+be wary of regular
+be wary of strike
+be wary of thrust
+be wary of slash
+be wary of magic
+be wary of crystal
+be wary of fire
+be wary of chaos
+be wary of lightning
+be wary of blessing
+be wary of dark
+be wary of critical hits
+be wary of bleeding
+be wary of poison
+be wary of toxic
+be wary of frost
+be wary of curse
+be wary of equipment breakage
+be wary of chance
+be wary of quagmire
+be wary of hint
+be wary of secret
+be wary of sleeptalk
+be wary of happiness
+be wary of misfortune
+be wary of life
+be wary of death
+be wary of demise
+be wary of joy
+be wary of fury
+be wary of agony
+be wary of sadness
+be wary of tears
+be wary of loyalty
+be wary of betrayal
+be wary of hope
+be wary of despair
+be wary of fear
+be wary of losing sanity
+be wary of victory
+be wary of defeat
+be wary of sacrifice
+be wary of light
+be wary of dark
+be wary of bravery
+be wary of confidence
+be wary of vigor
+be wary of revenge
+be wary of resignation
+be wary of overwhelming
+be wary of regret
+be wary of pointless
+be wary of man
+be wary of woman
+be wary of friendship
+be wary of love
+be wary of recklessness
+be wary of composure
+be wary of guts
+be wary of comfort
+be wary of silence
+be wary of deep
+be wary of dregs
+be wary of good luck
+be wary of fine work
+be wary of I did it!
+be wary of I've failed...
+be wary of here!
+be wary of not here!
+be wary of I can't take this...
+be wary of lonely...
+be wary of don't you dare!
+be wary of do it!
+be wary of look carefully
+be wary of listen carefully
+be wary of think carefully
+be wary of this place again?
+be wary of now the real fight begins
+be wary of you don't deserve this
+be wary of keep moving
+be wary of pull back
+be wary of give it up
+be wary of don't give up
+be wary of help me...
+be wary of impossible...
+be wary of bloody expensive...
+be wary of let me out of here...
+be wary of stay calm
+be wary of like a dream...
+be wary of seems familiar...
+be wary of are you ready?
+be wary of it'll happen to you too
+be wary of praise the Sun!
+be wary of may the flames guide thee
+try enemy
+try monster
+try mob enemy
+try tough enemy
+try critical foe
+try Hollow
+try pilgrim
+try prisoner
+try monstrosity
+try skeleton
+try ghost
+try beast
+try lizard
+try bug
+try grub
+try crab
+try dwarf
+try giant
+try demon
+try dragon
+try knight
+try sellsword
+try warrior
+try herald
+try bandit
+try assassin
+try sorcerer
+try pyromancer
+try cleric
+try deprived
+try sniper
+try duo
+try trio
+try you
+try you bastard
+try good fellow
+try saint
+try wretch
+try charmer
+try poor soul
+try oddball
+try nimble one
+try laggard
+try moneybags
+try beggar
+try miscreant
+try liar
+try fatty
+try beanpole
+try youth
+try elder
+try old codger
+try old dear
+try merchant
+try artisan
+try master
+try sage
+try champion
+try Lord of Cinder
+try king
+try queen
+try prince
+try princess
+try angel
+try god
+try friend
+try ally
+try spouse
+try covenantor
+try Phantom
+try Dark Spirit
+try bonfire
+try ember
+try fog wall
+try lever
+try contraption
+try key
+try trap
+try torch
+try door
+try treasure
+try chest
+try something
+try quite something
+try rubbish
+try filth
+try weapon
+try shield
+try projectile
+try armor
+try item
+try ring
+try ore
+try coal
+try transposing kiln
+try scroll
+try umbral ash
+try throne
+try rite
+try coffin
+try cinder
+try ash
+try moon
+try eye
+try brew
+try soup
+try message
+try bloodstain
+try illusion
+try close-ranged battle
+try ranged battle
+try eliminating one at a time
+try luring it out
+try beating to a pulp
+try ambush
+try pincer attack
+try hitting them in one swoop
+try dual-wielding
+try stealth
+try mimicry
+try fleeing
+try charging
+try jumping off
+try dashing through
+try circling around
+try trapping inside
+try rescue
+try Skill
+try sorcery
+try pyromancy
+try miracles
+try pure luck
+try prudence
+try brief respite
+try play dead
+try jog
+try dash
+try rolling
+try backstepping
+try jumping
+try attacking
+try jump attack
+try dash attack
+try counter attack
+try stabbing in the back
+try guard stun & stab
+try plunging attack
+try sweeping attack
+try shield breaking
+try blocking
+try parrying
+try locking-on
+try no lock-on
+try two-handing
+try gesture
+try control
+try destroy
+try boulder
+try lava
+try poison gas
+try enemy horde
+try forest
+try swamp
+try cave
+try shortcut
+try detour
+try hidden path
+try secret passage
+try dead end
+try labyrinth
+try hole
+try bright spot
+try dark spot
+try open area
+try tight spot
+try safe zone
+try danger zone
+try sniper spot
+try hiding place
+try illusory wall
+try ladder
+try lift
+try gorgeous view
+try looking away
+try overconfidence
+try slip-up
+try oversight
+try fatigue
+try bad luck
+try inattention
+try loss of stamina
+try chance encounter
+try planned encounter
+try front
+try back
+try left
+try right
+try up
+try down
+try below
+try above
+try behind
+try head
+try neck
+try stomach
+try back
+try arm
+try finger
+try leg
+try rear
+try tail
+try wings
+try anywhere
+try tongue
+try right arm
+try left arm
+try thumb
+try indexfinger
+try longfinger
+try ringfinger
+try smallfinger
+try right leg
+try left leg
+try right side
+try left side
+try pincer
+try wheel
+try core
+try mount
+try regular
+try strike
+try thrust
+try slash
+try magic
+try crystal
+try fire
+try chaos
+try lightning
+try blessing
+try dark
+try critical hits
+try bleeding
+try poison
+try toxic
+try frost
+try curse
+try equipment breakage
+try chance
+try quagmire
+try hint
+try secret
+try sleeptalk
+try happiness
+try misfortune
+try life
+try death
+try demise
+try joy
+try fury
+try agony
+try sadness
+try tears
+try loyalty
+try betrayal
+try hope
+try despair
+try fear
+try losing sanity
+try victory
+try defeat
+try sacrifice
+try light
+try dark
+try bravery
+try confidence
+try vigor
+try revenge
+try resignation
+try overwhelming
+try regret
+try pointless
+try man
+try woman
+try friendship
+try love
+try recklessness
+try composure
+try guts
+try comfort
+try silence
+try deep
+try dregs
+try good luck
+try fine work
+try I did it!
+try I've failed...
+try here!
+try not here!
+try I can't take this...
+try lonely...
+try don't you dare!
+try do it!
+try look carefully
+try listen carefully
+try think carefully
+try this place again?
+try now the real fight begins
+try you don't deserve this
+try keep moving
+try pull back
+try give it up
+try don't give up
+try help me...
+try impossible...
+try bloody expensive...
+try let me out of here...
+try stay calm
+try like a dream...
+try seems familiar...
+try are you ready?
+try it'll happen to you too
+try praise the Sun!
+try may the flames guide thee
+Could this be a enemy?
+Could this be a monster?
+Could this be a mob enemy?
+Could this be a tough enemy?
+Could this be a critical foe?
+Could this be a Hollow?
+Could this be a pilgrim?
+Could this be a prisoner?
+Could this be a monstrosity?
+Could this be a skeleton?
+Could this be a ghost?
+Could this be a beast?
+Could this be a lizard?
+Could this be a bug?
+Could this be a grub?
+Could this be a crab?
+Could this be a dwarf?
+Could this be a giant?
+Could this be a demon?
+Could this be a dragon?
+Could this be a knight?
+Could this be a sellsword?
+Could this be a warrior?
+Could this be a herald?
+Could this be a bandit?
+Could this be a assassin?
+Could this be a sorcerer?
+Could this be a pyromancer?
+Could this be a cleric?
+Could this be a deprived?
+Could this be a sniper?
+Could this be a duo?
+Could this be a trio?
+Could this be a you?
+Could this be a you bastard?
+Could this be a good fellow?
+Could this be a saint?
+Could this be a wretch?
+Could this be a charmer?
+Could this be a poor soul?
+Could this be a oddball?
+Could this be a nimble one?
+Could this be a laggard?
+Could this be a moneybags?
+Could this be a beggar?
+Could this be a miscreant?
+Could this be a liar?
+Could this be a fatty?
+Could this be a beanpole?
+Could this be a youth?
+Could this be a elder?
+Could this be a old codger?
+Could this be a old dear?
+Could this be a merchant?
+Could this be a artisan?
+Could this be a master?
+Could this be a sage?
+Could this be a champion?
+Could this be a Lord of Cinder?
+Could this be a king?
+Could this be a queen?
+Could this be a prince?
+Could this be a princess?
+Could this be a angel?
+Could this be a god?
+Could this be a friend?
+Could this be a ally?
+Could this be a spouse?
+Could this be a covenantor?
+Could this be a Phantom?
+Could this be a Dark Spirit?
+Could this be a bonfire?
+Could this be a ember?
+Could this be a fog wall?
+Could this be a lever?
+Could this be a contraption?
+Could this be a key?
+Could this be a trap?
+Could this be a torch?
+Could this be a door?
+Could this be a treasure?
+Could this be a chest?
+Could this be a something?
+Could this be a quite something?
+Could this be a rubbish?
+Could this be a filth?
+Could this be a weapon?
+Could this be a shield?
+Could this be a projectile?
+Could this be a armor?
+Could this be a item?
+Could this be a ring?
+Could this be a ore?
+Could this be a coal?
+Could this be a transposing kiln?
+Could this be a scroll?
+Could this be a umbral ash?
+Could this be a throne?
+Could this be a rite?
+Could this be a coffin?
+Could this be a cinder?
+Could this be a ash?
+Could this be a moon?
+Could this be a eye?
+Could this be a brew?
+Could this be a soup?
+Could this be a message?
+Could this be a bloodstain?
+Could this be a illusion?
+Could this be a close-ranged battle?
+Could this be a ranged battle?
+Could this be a eliminating one at a time?
+Could this be a luring it out?
+Could this be a beating to a pulp?
+Could this be a ambush?
+Could this be a pincer attack?
+Could this be a hitting them in one swoop?
+Could this be a dual-wielding?
+Could this be a stealth?
+Could this be a mimicry?
+Could this be a fleeing?
+Could this be a charging?
+Could this be a jumping off?
+Could this be a dashing through?
+Could this be a circling around?
+Could this be a trapping inside?
+Could this be a rescue?
+Could this be a Skill?
+Could this be a sorcery?
+Could this be a pyromancy?
+Could this be a miracles?
+Could this be a pure luck?
+Could this be a prudence?
+Could this be a brief respite?
+Could this be a play dead?
+Could this be a jog?
+Could this be a dash?
+Could this be a rolling?
+Could this be a backstepping?
+Could this be a jumping?
+Could this be a attacking?
+Could this be a jump attack?
+Could this be a dash attack?
+Could this be a counter attack?
+Could this be a stabbing in the back?
+Could this be a guard stun & stab?
+Could this be a plunging attack?
+Could this be a sweeping attack?
+Could this be a shield breaking?
+Could this be a blocking?
+Could this be a parrying?
+Could this be a locking-on?
+Could this be a no lock-on?
+Could this be a two-handing?
+Could this be a gesture?
+Could this be a control?
+Could this be a destroy?
+Could this be a boulder?
+Could this be a lava?
+Could this be a poison gas?
+Could this be a enemy horde?
+Could this be a forest?
+Could this be a swamp?
+Could this be a cave?
+Could this be a shortcut?
+Could this be a detour?
+Could this be a hidden path?
+Could this be a secret passage?
+Could this be a dead end?
+Could this be a labyrinth?
+Could this be a hole?
+Could this be a bright spot?
+Could this be a dark spot?
+Could this be a open area?
+Could this be a tight spot?
+Could this be a safe zone?
+Could this be a danger zone?
+Could this be a sniper spot?
+Could this be a hiding place?
+Could this be a illusory wall?
+Could this be a ladder?
+Could this be a lift?
+Could this be a gorgeous view?
+Could this be a looking away?
+Could this be a overconfidence?
+Could this be a slip-up?
+Could this be a oversight?
+Could this be a fatigue?
+Could this be a bad luck?
+Could this be a inattention?
+Could this be a loss of stamina?
+Could this be a chance encounter?
+Could this be a planned encounter?
+Could this be a front?
+Could this be a back?
+Could this be a left?
+Could this be a right?
+Could this be a up?
+Could this be a down?
+Could this be a below?
+Could this be a above?
+Could this be a behind?
+Could this be a head?
+Could this be a neck?
+Could this be a stomach?
+Could this be a back?
+Could this be a arm?
+Could this be a finger?
+Could this be a leg?
+Could this be a rear?
+Could this be a tail?
+Could this be a wings?
+Could this be a anywhere?
+Could this be a tongue?
+Could this be a right arm?
+Could this be a left arm?
+Could this be a thumb?
+Could this be a indexfinger?
+Could this be a longfinger?
+Could this be a ringfinger?
+Could this be a smallfinger?
+Could this be a right leg?
+Could this be a left leg?
+Could this be a right side?
+Could this be a left side?
+Could this be a pincer?
+Could this be a wheel?
+Could this be a core?
+Could this be a mount?
+Could this be a regular?
+Could this be a strike?
+Could this be a thrust?
+Could this be a slash?
+Could this be a magic?
+Could this be a crystal?
+Could this be a fire?
+Could this be a chaos?
+Could this be a lightning?
+Could this be a blessing?
+Could this be a dark?
+Could this be a critical hits?
+Could this be a bleeding?
+Could this be a poison?
+Could this be a toxic?
+Could this be a frost?
+Could this be a curse?
+Could this be a equipment breakage?
+Could this be a chance?
+Could this be a quagmire?
+Could this be a hint?
+Could this be a secret?
+Could this be a sleeptalk?
+Could this be a happiness?
+Could this be a misfortune?
+Could this be a life?
+Could this be a death?
+Could this be a demise?
+Could this be a joy?
+Could this be a fury?
+Could this be a agony?
+Could this be a sadness?
+Could this be a tears?
+Could this be a loyalty?
+Could this be a betrayal?
+Could this be a hope?
+Could this be a despair?
+Could this be a fear?
+Could this be a losing sanity?
+Could this be a victory?
+Could this be a defeat?
+Could this be a sacrifice?
+Could this be a light?
+Could this be a dark?
+Could this be a bravery?
+Could this be a confidence?
+Could this be a vigor?
+Could this be a revenge?
+Could this be a resignation?
+Could this be a overwhelming?
+Could this be a regret?
+Could this be a pointless?
+Could this be a man?
+Could this be a woman?
+Could this be a friendship?
+Could this be a love?
+Could this be a recklessness?
+Could this be a composure?
+Could this be a guts?
+Could this be a comfort?
+Could this be a silence?
+Could this be a deep?
+Could this be a dregs?
+Could this be a good luck?
+Could this be a fine work?
+Could this be a I did it!?
+Could this be a I've failed...?
+Could this be a here!?
+Could this be a not here!?
+Could this be a I can't take this...?
+Could this be a lonely...?
+Could this be a don't you dare!?
+Could this be a do it!?
+Could this be a look carefully?
+Could this be a listen carefully?
+Could this be a think carefully?
+Could this be a this place again??
+Could this be a now the real fight begins?
+Could this be a you don't deserve this?
+Could this be a keep moving?
+Could this be a pull back?
+Could this be a give it up?
+Could this be a don't give up?
+Could this be a help me...?
+Could this be a impossible...?
+Could this be a bloody expensive...?
+Could this be a let me out of here...?
+Could this be a stay calm?
+Could this be a like a dream...?
+Could this be a seems familiar...?
+Could this be a are you ready??
+Could this be a it'll happen to you too?
+Could this be a praise the Sun!?
+Could this be a may the flames guide thee?
+If only I had a enemy...
+If only I had a monster...
+If only I had a mob enemy...
+If only I had a tough enemy...
+If only I had a critical foe...
+If only I had a Hollow...
+If only I had a pilgrim...
+If only I had a prisoner...
+If only I had a monstrosity...
+If only I had a skeleton...
+If only I had a ghost...
+If only I had a beast...
+If only I had a lizard...
+If only I had a bug...
+If only I had a grub...
+If only I had a crab...
+If only I had a dwarf...
+If only I had a giant...
+If only I had a demon...
+If only I had a dragon...
+If only I had a knight...
+If only I had a sellsword...
+If only I had a warrior...
+If only I had a herald...
+If only I had a bandit...
+If only I had a assassin...
+If only I had a sorcerer...
+If only I had a pyromancer...
+If only I had a cleric...
+If only I had a deprived...
+If only I had a sniper...
+If only I had a duo...
+If only I had a trio...
+If only I had a you...
+If only I had a you bastard...
+If only I had a good fellow...
+If only I had a saint...
+If only I had a wretch...
+If only I had a charmer...
+If only I had a poor soul...
+If only I had a oddball...
+If only I had a nimble one...
+If only I had a laggard...
+If only I had a moneybags...
+If only I had a beggar...
+If only I had a miscreant...
+If only I had a liar...
+If only I had a fatty...
+If only I had a beanpole...
+If only I had a youth...
+If only I had a elder...
+If only I had a old codger...
+If only I had a old dear...
+If only I had a merchant...
+If only I had a artisan...
+If only I had a master...
+If only I had a sage...
+If only I had a champion...
+If only I had a Lord of Cinder...
+If only I had a king...
+If only I had a queen...
+If only I had a prince...
+If only I had a princess...
+If only I had a angel...
+If only I had a god...
+If only I had a friend...
+If only I had a ally...
+If only I had a spouse...
+If only I had a covenantor...
+If only I had a Phantom...
+If only I had a Dark Spirit...
+If only I had a bonfire...
+If only I had a ember...
+If only I had a fog wall...
+If only I had a lever...
+If only I had a contraption...
+If only I had a key...
+If only I had a trap...
+If only I had a torch...
+If only I had a door...
+If only I had a treasure...
+If only I had a chest...
+If only I had a something...
+If only I had a quite something...
+If only I had a rubbish...
+If only I had a filth...
+If only I had a weapon...
+If only I had a shield...
+If only I had a projectile...
+If only I had a armor...
+If only I had a item...
+If only I had a ring...
+If only I had a ore...
+If only I had a coal...
+If only I had a transposing kiln...
+If only I had a scroll...
+If only I had a umbral ash...
+If only I had a throne...
+If only I had a rite...
+If only I had a coffin...
+If only I had a cinder...
+If only I had a ash...
+If only I had a moon...
+If only I had a eye...
+If only I had a brew...
+If only I had a soup...
+If only I had a message...
+If only I had a bloodstain...
+If only I had a illusion...
+If only I had a close-ranged battle...
+If only I had a ranged battle...
+If only I had a eliminating one at a time...
+If only I had a luring it out...
+If only I had a beating to a pulp...
+If only I had a ambush...
+If only I had a pincer attack...
+If only I had a hitting them in one swoop...
+If only I had a dual-wielding...
+If only I had a stealth...
+If only I had a mimicry...
+If only I had a fleeing...
+If only I had a charging...
+If only I had a jumping off...
+If only I had a dashing through...
+If only I had a circling around...
+If only I had a trapping inside...
+If only I had a rescue...
+If only I had a Skill...
+If only I had a sorcery...
+If only I had a pyromancy...
+If only I had a miracles...
+If only I had a pure luck...
+If only I had a prudence...
+If only I had a brief respite...
+If only I had a play dead...
+If only I had a jog...
+If only I had a dash...
+If only I had a rolling...
+If only I had a backstepping...
+If only I had a jumping...
+If only I had a attacking...
+If only I had a jump attack...
+If only I had a dash attack...
+If only I had a counter attack...
+If only I had a stabbing in the back...
+If only I had a guard stun & stab...
+If only I had a plunging attack...
+If only I had a sweeping attack...
+If only I had a shield breaking...
+If only I had a blocking...
+If only I had a parrying...
+If only I had a locking-on...
+If only I had a no lock-on...
+If only I had a two-handing...
+If only I had a gesture...
+If only I had a control...
+If only I had a destroy...
+If only I had a boulder...
+If only I had a lava...
+If only I had a poison gas...
+If only I had a enemy horde...
+If only I had a forest...
+If only I had a swamp...
+If only I had a cave...
+If only I had a shortcut...
+If only I had a detour...
+If only I had a hidden path...
+If only I had a secret passage...
+If only I had a dead end...
+If only I had a labyrinth...
+If only I had a hole...
+If only I had a bright spot...
+If only I had a dark spot...
+If only I had a open area...
+If only I had a tight spot...
+If only I had a safe zone...
+If only I had a danger zone...
+If only I had a sniper spot...
+If only I had a hiding place...
+If only I had a illusory wall...
+If only I had a ladder...
+If only I had a lift...
+If only I had a gorgeous view...
+If only I had a looking away...
+If only I had a overconfidence...
+If only I had a slip-up...
+If only I had a oversight...
+If only I had a fatigue...
+If only I had a bad luck...
+If only I had a inattention...
+If only I had a loss of stamina...
+If only I had a chance encounter...
+If only I had a planned encounter...
+If only I had a front...
+If only I had a back...
+If only I had a left...
+If only I had a right...
+If only I had a up...
+If only I had a down...
+If only I had a below...
+If only I had a above...
+If only I had a behind...
+If only I had a head...
+If only I had a neck...
+If only I had a stomach...
+If only I had a back...
+If only I had a arm...
+If only I had a finger...
+If only I had a leg...
+If only I had a rear...
+If only I had a tail...
+If only I had a wings...
+If only I had a anywhere...
+If only I had a tongue...
+If only I had a right arm...
+If only I had a left arm...
+If only I had a thumb...
+If only I had a indexfinger...
+If only I had a longfinger...
+If only I had a ringfinger...
+If only I had a smallfinger...
+If only I had a right leg...
+If only I had a left leg...
+If only I had a right side...
+If only I had a left side...
+If only I had a pincer...
+If only I had a wheel...
+If only I had a core...
+If only I had a mount...
+If only I had a regular...
+If only I had a strike...
+If only I had a thrust...
+If only I had a slash...
+If only I had a magic...
+If only I had a crystal...
+If only I had a fire...
+If only I had a chaos...
+If only I had a lightning...
+If only I had a blessing...
+If only I had a dark...
+If only I had a critical hits...
+If only I had a bleeding...
+If only I had a poison...
+If only I had a toxic...
+If only I had a frost...
+If only I had a curse...
+If only I had a equipment breakage...
+If only I had a chance...
+If only I had a quagmire...
+If only I had a hint...
+If only I had a secret...
+If only I had a sleeptalk...
+If only I had a happiness...
+If only I had a misfortune...
+If only I had a life...
+If only I had a death...
+If only I had a demise...
+If only I had a joy...
+If only I had a fury...
+If only I had a agony...
+If only I had a sadness...
+If only I had a tears...
+If only I had a loyalty...
+If only I had a betrayal...
+If only I had a hope...
+If only I had a despair...
+If only I had a fear...
+If only I had a losing sanity...
+If only I had a victory...
+If only I had a defeat...
+If only I had a sacrifice...
+If only I had a light...
+If only I had a dark...
+If only I had a bravery...
+If only I had a confidence...
+If only I had a vigor...
+If only I had a revenge...
+If only I had a resignation...
+If only I had a overwhelming...
+If only I had a regret...
+If only I had a pointless...
+If only I had a man...
+If only I had a woman...
+If only I had a friendship...
+If only I had a love...
+If only I had a recklessness...
+If only I had a composure...
+If only I had a guts...
+If only I had a comfort...
+If only I had a silence...
+If only I had a deep...
+If only I had a dregs...
+If only I had a good luck...
+If only I had a fine work...
+If only I had a I did it!...
+If only I had a I've failed......
+If only I had a here!...
+If only I had a not here!...
+If only I had a I can't take this......
+If only I had a lonely......
+If only I had a don't you dare!...
+If only I had a do it!...
+If only I had a look carefully...
+If only I had a listen carefully...
+If only I had a think carefully...
+If only I had a this place again?...
+If only I had a now the real fight begins...
+If only I had a you don't deserve this...
+If only I had a keep moving...
+If only I had a pull back...
+If only I had a give it up...
+If only I had a don't give up...
+If only I had a help me......
+If only I had a impossible......
+If only I had a bloody expensive......
+If only I had a let me out of here......
+If only I had a stay calm...
+If only I had a like a dream......
+If only I had a seems familiar......
+If only I had a are you ready?...
+If only I had a it'll happen to you too...
+If only I had a praise the Sun!...
+If only I had a may the flames guide thee...
+visions of enemy...
+visions of monster...
+visions of mob enemy...
+visions of tough enemy...
+visions of critical foe...
+visions of Hollow...
+visions of pilgrim...
+visions of prisoner...
+visions of monstrosity...
+visions of skeleton...
+visions of ghost...
+visions of beast...
+visions of lizard...
+visions of bug...
+visions of grub...
+visions of crab...
+visions of dwarf...
+visions of giant...
+visions of demon...
+visions of dragon...
+visions of knight...
+visions of sellsword...
+visions of warrior...
+visions of herald...
+visions of bandit...
+visions of assassin...
+visions of sorcerer...
+visions of pyromancer...
+visions of cleric...
+visions of deprived...
+visions of sniper...
+visions of duo...
+visions of trio...
+visions of you...
+visions of you bastard...
+visions of good fellow...
+visions of saint...
+visions of wretch...
+visions of charmer...
+visions of poor soul...
+visions of oddball...
+visions of nimble one...
+visions of laggard...
+visions of moneybags...
+visions of beggar...
+visions of miscreant...
+visions of liar...
+visions of fatty...
+visions of beanpole...
+visions of youth...
+visions of elder...
+visions of old codger...
+visions of old dear...
+visions of merchant...
+visions of artisan...
+visions of master...
+visions of sage...
+visions of champion...
+visions of Lord of Cinder...
+visions of king...
+visions of queen...
+visions of prince...
+visions of princess...
+visions of angel...
+visions of god...
+visions of friend...
+visions of ally...
+visions of spouse...
+visions of covenantor...
+visions of Phantom...
+visions of Dark Spirit...
+visions of bonfire...
+visions of ember...
+visions of fog wall...
+visions of lever...
+visions of contraption...
+visions of key...
+visions of trap...
+visions of torch...
+visions of door...
+visions of treasure...
+visions of chest...
+visions of something...
+visions of quite something...
+visions of rubbish...
+visions of filth...
+visions of weapon...
+visions of shield...
+visions of projectile...
+visions of armor...
+visions of item...
+visions of ring...
+visions of ore...
+visions of coal...
+visions of transposing kiln...
+visions of scroll...
+visions of umbral ash...
+visions of throne...
+visions of rite...
+visions of coffin...
+visions of cinder...
+visions of ash...
+visions of moon...
+visions of eye...
+visions of brew...
+visions of soup...
+visions of message...
+visions of bloodstain...
+visions of illusion...
+visions of close-ranged battle...
+visions of ranged battle...
+visions of eliminating one at a time...
+visions of luring it out...
+visions of beating to a pulp...
+visions of ambush...
+visions of pincer attack...
+visions of hitting them in one swoop...
+visions of dual-wielding...
+visions of stealth...
+visions of mimicry...
+visions of fleeing...
+visions of charging...
+visions of jumping off...
+visions of dashing through...
+visions of circling around...
+visions of trapping inside...
+visions of rescue...
+visions of Skill...
+visions of sorcery...
+visions of pyromancy...
+visions of miracles...
+visions of pure luck...
+visions of prudence...
+visions of brief respite...
+visions of play dead...
+visions of jog...
+visions of dash...
+visions of rolling...
+visions of backstepping...
+visions of jumping...
+visions of attacking...
+visions of jump attack...
+visions of dash attack...
+visions of counter attack...
+visions of stabbing in the back...
+visions of guard stun & stab...
+visions of plunging attack...
+visions of sweeping attack...
+visions of shield breaking...
+visions of blocking...
+visions of parrying...
+visions of locking-on...
+visions of no lock-on...
+visions of two-handing...
+visions of gesture...
+visions of control...
+visions of destroy...
+visions of boulder...
+visions of lava...
+visions of poison gas...
+visions of enemy horde...
+visions of forest...
+visions of swamp...
+visions of cave...
+visions of shortcut...
+visions of detour...
+visions of hidden path...
+visions of secret passage...
+visions of dead end...
+visions of labyrinth...
+visions of hole...
+visions of bright spot...
+visions of dark spot...
+visions of open area...
+visions of tight spot...
+visions of safe zone...
+visions of danger zone...
+visions of sniper spot...
+visions of hiding place...
+visions of illusory wall...
+visions of ladder...
+visions of lift...
+visions of gorgeous view...
+visions of looking away...
+visions of overconfidence...
+visions of slip-up...
+visions of oversight...
+visions of fatigue...
+visions of bad luck...
+visions of inattention...
+visions of loss of stamina...
+visions of chance encounter...
+visions of planned encounter...
+visions of front...
+visions of back...
+visions of left...
+visions of right...
+visions of up...
+visions of down...
+visions of below...
+visions of above...
+visions of behind...
+visions of head...
+visions of neck...
+visions of stomach...
+visions of back...
+visions of arm...
+visions of finger...
+visions of leg...
+visions of rear...
+visions of tail...
+visions of wings...
+visions of anywhere...
+visions of tongue...
+visions of right arm...
+visions of left arm...
+visions of thumb...
+visions of indexfinger...
+visions of longfinger...
+visions of ringfinger...
+visions of smallfinger...
+visions of right leg...
+visions of left leg...
+visions of right side...
+visions of left side...
+visions of pincer...
+visions of wheel...
+visions of core...
+visions of mount...
+visions of regular...
+visions of strike...
+visions of thrust...
+visions of slash...
+visions of magic...
+visions of crystal...
+visions of fire...
+visions of chaos...
+visions of lightning...
+visions of blessing...
+visions of dark...
+visions of critical hits...
+visions of bleeding...
+visions of poison...
+visions of toxic...
+visions of frost...
+visions of curse...
+visions of equipment breakage...
+visions of chance...
+visions of quagmire...
+visions of hint...
+visions of secret...
+visions of sleeptalk...
+visions of happiness...
+visions of misfortune...
+visions of life...
+visions of death...
+visions of demise...
+visions of joy...
+visions of fury...
+visions of agony...
+visions of sadness...
+visions of tears...
+visions of loyalty...
+visions of betrayal...
+visions of hope...
+visions of despair...
+visions of fear...
+visions of losing sanity...
+visions of victory...
+visions of defeat...
+visions of sacrifice...
+visions of light...
+visions of dark...
+visions of bravery...
+visions of confidence...
+visions of vigor...
+visions of revenge...
+visions of resignation...
+visions of overwhelming...
+visions of regret...
+visions of pointless...
+visions of man...
+visions of woman...
+visions of friendship...
+visions of love...
+visions of recklessness...
+visions of composure...
+visions of guts...
+visions of comfort...
+visions of silence...
+visions of deep...
+visions of dregs...
+visions of good luck...
+visions of fine work...
+visions of I did it!...
+visions of I've failed......
+visions of here!...
+visions of not here!...
+visions of I can't take this......
+visions of lonely......
+visions of don't you dare!...
+visions of do it!...
+visions of look carefully...
+visions of listen carefully...
+visions of think carefully...
+visions of this place again?...
+visions of now the real fight begins...
+visions of you don't deserve this...
+visions of keep moving...
+visions of pull back...
+visions of give it up...
+visions of don't give up...
+visions of help me......
+visions of impossible......
+visions of bloody expensive......
+visions of let me out of here......
+visions of stay calm...
+visions of like a dream......
+visions of seems familiar......
+visions of are you ready?...
+visions of it'll happen to you too...
+visions of praise the Sun!...
+visions of may the flames guide thee...
+Time for enemy
+Time for monster
+Time for mob enemy
+Time for tough enemy
+Time for critical foe
+Time for Hollow
+Time for pilgrim
+Time for prisoner
+Time for monstrosity
+Time for skeleton
+Time for ghost
+Time for beast
+Time for lizard
+Time for bug
+Time for grub
+Time for crab
+Time for dwarf
+Time for giant
+Time for demon
+Time for dragon
+Time for knight
+Time for sellsword
+Time for warrior
+Time for herald
+Time for bandit
+Time for assassin
+Time for sorcerer
+Time for pyromancer
+Time for cleric
+Time for deprived
+Time for sniper
+Time for duo
+Time for trio
+Time for you
+Time for you bastard
+Time for good fellow
+Time for saint
+Time for wretch
+Time for charmer
+Time for poor soul
+Time for oddball
+Time for nimble one
+Time for laggard
+Time for moneybags
+Time for beggar
+Time for miscreant
+Time for liar
+Time for fatty
+Time for beanpole
+Time for youth
+Time for elder
+Time for old codger
+Time for old dear
+Time for merchant
+Time for artisan
+Time for master
+Time for sage
+Time for champion
+Time for Lord of Cinder
+Time for king
+Time for queen
+Time for prince
+Time for princess
+Time for angel
+Time for god
+Time for friend
+Time for ally
+Time for spouse
+Time for covenantor
+Time for Phantom
+Time for Dark Spirit
+Time for bonfire
+Time for ember
+Time for fog wall
+Time for lever
+Time for contraption
+Time for key
+Time for trap
+Time for torch
+Time for door
+Time for treasure
+Time for chest
+Time for something
+Time for quite something
+Time for rubbish
+Time for filth
+Time for weapon
+Time for shield
+Time for projectile
+Time for armor
+Time for item
+Time for ring
+Time for ore
+Time for coal
+Time for transposing kiln
+Time for scroll
+Time for umbral ash
+Time for throne
+Time for rite
+Time for coffin
+Time for cinder
+Time for ash
+Time for moon
+Time for eye
+Time for brew
+Time for soup
+Time for message
+Time for bloodstain
+Time for illusion
+Time for close-ranged battle
+Time for ranged battle
+Time for eliminating one at a time
+Time for luring it out
+Time for beating to a pulp
+Time for ambush
+Time for pincer attack
+Time for hitting them in one swoop
+Time for dual-wielding
+Time for stealth
+Time for mimicry
+Time for fleeing
+Time for charging
+Time for jumping off
+Time for dashing through
+Time for circling around
+Time for trapping inside
+Time for rescue
+Time for Skill
+Time for sorcery
+Time for pyromancy
+Time for miracles
+Time for pure luck
+Time for prudence
+Time for brief respite
+Time for play dead
+Time for jog
+Time for dash
+Time for rolling
+Time for backstepping
+Time for jumping
+Time for attacking
+Time for jump attack
+Time for dash attack
+Time for counter attack
+Time for stabbing in the back
+Time for guard stun & stab
+Time for plunging attack
+Time for sweeping attack
+Time for shield breaking
+Time for blocking
+Time for parrying
+Time for locking-on
+Time for no lock-on
+Time for two-handing
+Time for gesture
+Time for control
+Time for destroy
+Time for boulder
+Time for lava
+Time for poison gas
+Time for enemy horde
+Time for forest
+Time for swamp
+Time for cave
+Time for shortcut
+Time for detour
+Time for hidden path
+Time for secret passage
+Time for dead end
+Time for labyrinth
+Time for hole
+Time for bright spot
+Time for dark spot
+Time for open area
+Time for tight spot
+Time for safe zone
+Time for danger zone
+Time for sniper spot
+Time for hiding place
+Time for illusory wall
+Time for ladder
+Time for lift
+Time for gorgeous view
+Time for looking away
+Time for overconfidence
+Time for slip-up
+Time for oversight
+Time for fatigue
+Time for bad luck
+Time for inattention
+Time for loss of stamina
+Time for chance encounter
+Time for planned encounter
+Time for front
+Time for back
+Time for left
+Time for right
+Time for up
+Time for down
+Time for below
+Time for above
+Time for behind
+Time for head
+Time for neck
+Time for stomach
+Time for back
+Time for arm
+Time for finger
+Time for leg
+Time for rear
+Time for tail
+Time for wings
+Time for anywhere
+Time for tongue
+Time for right arm
+Time for left arm
+Time for thumb
+Time for indexfinger
+Time for longfinger
+Time for ringfinger
+Time for smallfinger
+Time for right leg
+Time for left leg
+Time for right side
+Time for left side
+Time for pincer
+Time for wheel
+Time for core
+Time for mount
+Time for regular
+Time for strike
+Time for thrust
+Time for slash
+Time for magic
+Time for crystal
+Time for fire
+Time for chaos
+Time for lightning
+Time for blessing
+Time for dark
+Time for critical hits
+Time for bleeding
+Time for poison
+Time for toxic
+Time for frost
+Time for curse
+Time for equipment breakage
+Time for chance
+Time for quagmire
+Time for hint
+Time for secret
+Time for sleeptalk
+Time for happiness
+Time for misfortune
+Time for life
+Time for death
+Time for demise
+Time for joy
+Time for fury
+Time for agony
+Time for sadness
+Time for tears
+Time for loyalty
+Time for betrayal
+Time for hope
+Time for despair
+Time for fear
+Time for losing sanity
+Time for victory
+Time for defeat
+Time for sacrifice
+Time for light
+Time for dark
+Time for bravery
+Time for confidence
+Time for vigor
+Time for revenge
+Time for resignation
+Time for overwhelming
+Time for regret
+Time for pointless
+Time for man
+Time for woman
+Time for friendship
+Time for love
+Time for recklessness
+Time for composure
+Time for guts
+Time for comfort
+Time for silence
+Time for deep
+Time for dregs
+Time for good luck
+Time for fine work
+Time for I did it!
+Time for I've failed...
+Time for here!
+Time for not here!
+Time for I can't take this...
+Time for lonely...
+Time for don't you dare!
+Time for do it!
+Time for look carefully
+Time for listen carefully
+Time for think carefully
+Time for this place again?
+Time for now the real fight begins
+Time for you don't deserve this
+Time for keep moving
+Time for pull back
+Time for give it up
+Time for don't give up
+Time for help me...
+Time for impossible...
+Time for bloody expensive...
+Time for let me out of here...
+Time for stay calm
+Time for like a dream...
+Time for seems familiar...
+Time for are you ready?
+Time for it'll happen to you too
+Time for praise the Sun!
+Time for may the flames guide thee
+enemy
+monster
+mob enemy
+tough enemy
+critical foe
+Hollow
+pilgrim
+prisoner
+monstrosity
+skeleton
+ghost
+beast
+lizard
+bug
+grub
+crab
+dwarf
+giant
+demon
+dragon
+knight
+sellsword
+warrior
+herald
+bandit
+assassin
+sorcerer
+pyromancer
+cleric
+deprived
+sniper
+duo
+trio
+you
+you bastard
+good fellow
+saint
+wretch
+charmer
+poor soul
+oddball
+nimble one
+laggard
+moneybags
+beggar
+miscreant
+liar
+fatty
+beanpole
+youth
+elder
+old codger
+old dear
+merchant
+artisan
+master
+sage
+champion
+Lord of Cinder
+king
+queen
+prince
+princess
+angel
+god
+friend
+ally
+spouse
+covenantor
+Phantom
+Dark Spirit
+bonfire
+ember
+fog wall
+lever
+contraption
+key
+trap
+torch
+door
+treasure
+chest
+something
+quite something
+rubbish
+filth
+weapon
+shield
+projectile
+armor
+item
+ring
+ore
+coal
+transposing kiln
+scroll
+umbral ash
+throne
+rite
+coffin
+cinder
+ash
+moon
+eye
+brew
+soup
+message
+bloodstain
+illusion
+close-ranged battle
+ranged battle
+eliminating one at a time
+luring it out
+beating to a pulp
+ambush
+pincer attack
+hitting them in one swoop
+dual-wielding
+stealth
+mimicry
+fleeing
+charging
+jumping off
+dashing through
+circling around
+trapping inside
+rescue
+Skill
+sorcery
+pyromancy
+miracles
+pure luck
+prudence
+brief respite
+play dead
+jog
+dash
+rolling
+backstepping
+jumping
+attacking
+jump attack
+dash attack
+counter attack
+stabbing in the back
+guard stun & stab
+plunging attack
+sweeping attack
+shield breaking
+blocking
+parrying
+locking-on
+no lock-on
+two-handing
+gesture
+control
+destroy
+boulder
+lava
+poison gas
+enemy horde
+forest
+swamp
+cave
+shortcut
+detour
+hidden path
+secret passage
+dead end
+labyrinth
+hole
+bright spot
+dark spot
+open area
+tight spot
+safe zone
+danger zone
+sniper spot
+hiding place
+illusory wall
+ladder
+lift
+gorgeous view
+looking away
+overconfidence
+slip-up
+oversight
+fatigue
+bad luck
+inattention
+loss of stamina
+chance encounter
+planned encounter
+front
+back
+left
+right
+up
+down
+below
+above
+behind
+head
+neck
+stomach
+back
+arm
+finger
+leg
+rear
+tail
+wings
+anywhere
+tongue
+right arm
+left arm
+thumb
+indexfinger
+longfinger
+ringfinger
+smallfinger
+right leg
+left leg
+right side
+left side
+pincer
+wheel
+core
+mount
+regular
+strike
+thrust
+slash
+magic
+crystal
+fire
+chaos
+lightning
+blessing
+dark
+critical hits
+bleeding
+poison
+toxic
+frost
+curse
+equipment breakage
+chance
+quagmire
+hint
+secret
+sleeptalk
+happiness
+misfortune
+life
+death
+demise
+joy
+fury
+agony
+sadness
+tears
+loyalty
+betrayal
+hope
+despair
+fear
+losing sanity
+victory
+defeat
+sacrifice
+light
+dark
+bravery
+confidence
+vigor
+revenge
+resignation
+overwhelming
+regret
+pointless
+man
+woman
+friendship
+love
+recklessness
+composure
+guts
+comfort
+silence
+deep
+dregs
+good luck
+fine work
+I did it!
+I've failed...
+here!
+not here!
+I can't take this...
+lonely...
+don't you dare!
+do it!
+look carefully
+listen carefully
+think carefully
+this place again?
+now the real fight begins
+you don't deserve this
+keep moving
+pull back
+give it up
+don't give up
+help me...
+impossible...
+bloody expensive...
+let me out of here...
+stay calm
+like a dream...
+seems familiar...
+are you ready?
+it'll happen to you too
+praise the Sun!
+may the flames guide thee
+enemy!
+monster!
+mob enemy!
+tough enemy!
+critical foe!
+Hollow!
+pilgrim!
+prisoner!
+monstrosity!
+skeleton!
+ghost!
+beast!
+lizard!
+bug!
+grub!
+crab!
+dwarf!
+giant!
+demon!
+dragon!
+knight!
+sellsword!
+warrior!
+herald!
+bandit!
+assassin!
+sorcerer!
+pyromancer!
+cleric!
+deprived!
+sniper!
+duo!
+trio!
+you!
+you bastard!
+good fellow!
+saint!
+wretch!
+charmer!
+poor soul!
+oddball!
+nimble one!
+laggard!
+moneybags!
+beggar!
+miscreant!
+liar!
+fatty!
+beanpole!
+youth!
+elder!
+old codger!
+old dear!
+merchant!
+artisan!
+master!
+sage!
+champion!
+Lord of Cinder!
+king!
+queen!
+prince!
+princess!
+angel!
+god!
+friend!
+ally!
+spouse!
+covenantor!
+Phantom!
+Dark Spirit!
+bonfire!
+ember!
+fog wall!
+lever!
+contraption!
+key!
+trap!
+torch!
+door!
+treasure!
+chest!
+something!
+quite something!
+rubbish!
+filth!
+weapon!
+shield!
+projectile!
+armor!
+item!
+ring!
+ore!
+coal!
+transposing kiln!
+scroll!
+umbral ash!
+throne!
+rite!
+coffin!
+cinder!
+ash!
+moon!
+eye!
+brew!
+soup!
+message!
+bloodstain!
+illusion!
+close-ranged battle!
+ranged battle!
+eliminating one at a time!
+luring it out!
+beating to a pulp!
+ambush!
+pincer attack!
+hitting them in one swoop!
+dual-wielding!
+stealth!
+mimicry!
+fleeing!
+charging!
+jumping off!
+dashing through!
+circling around!
+trapping inside!
+rescue!
+Skill!
+sorcery!
+pyromancy!
+miracles!
+pure luck!
+prudence!
+brief respite!
+play dead!
+jog!
+dash!
+rolling!
+backstepping!
+jumping!
+attacking!
+jump attack!
+dash attack!
+counter attack!
+stabbing in the back!
+guard stun & stab!
+plunging attack!
+sweeping attack!
+shield breaking!
+blocking!
+parrying!
+locking-on!
+no lock-on!
+two-handing!
+gesture!
+control!
+destroy!
+boulder!
+lava!
+poison gas!
+enemy horde!
+forest!
+swamp!
+cave!
+shortcut!
+detour!
+hidden path!
+secret passage!
+dead end!
+labyrinth!
+hole!
+bright spot!
+dark spot!
+open area!
+tight spot!
+safe zone!
+danger zone!
+sniper spot!
+hiding place!
+illusory wall!
+ladder!
+lift!
+gorgeous view!
+looking away!
+overconfidence!
+slip-up!
+oversight!
+fatigue!
+bad luck!
+inattention!
+loss of stamina!
+chance encounter!
+planned encounter!
+front!
+back!
+left!
+right!
+up!
+down!
+below!
+above!
+behind!
+head!
+neck!
+stomach!
+back!
+arm!
+finger!
+leg!
+rear!
+tail!
+wings!
+anywhere!
+tongue!
+right arm!
+left arm!
+thumb!
+indexfinger!
+longfinger!
+ringfinger!
+smallfinger!
+right leg!
+left leg!
+right side!
+left side!
+pincer!
+wheel!
+core!
+mount!
+regular!
+strike!
+thrust!
+slash!
+magic!
+crystal!
+fire!
+chaos!
+lightning!
+blessing!
+dark!
+critical hits!
+bleeding!
+poison!
+toxic!
+frost!
+curse!
+equipment breakage!
+chance!
+quagmire!
+hint!
+secret!
+sleeptalk!
+happiness!
+misfortune!
+life!
+death!
+demise!
+joy!
+fury!
+agony!
+sadness!
+tears!
+loyalty!
+betrayal!
+hope!
+despair!
+fear!
+losing sanity!
+victory!
+defeat!
+sacrifice!
+light!
+dark!
+bravery!
+confidence!
+vigor!
+revenge!
+resignation!
+overwhelming!
+regret!
+pointless!
+man!
+woman!
+friendship!
+love!
+recklessness!
+composure!
+guts!
+comfort!
+silence!
+deep!
+dregs!
+good luck!
+fine work!
+I did it!!
+I've failed...!
+here!!
+not here!!
+I can't take this...!
+lonely...!
+don't you dare!!
+do it!!
+look carefully!
+listen carefully!
+think carefully!
+this place again?!
+now the real fight begins!
+you don't deserve this!
+keep moving!
+pull back!
+give it up!
+don't give up!
+help me...!
+impossible...!
+bloody expensive...!
+let me out of here...!
+stay calm!
+like a dream...!
+seems familiar...!
+are you ready?!
+it'll happen to you too!
+praise the Sun!!
+may the flames guide thee!
+enemy?
+monster?
+mob enemy?
+tough enemy?
+critical foe?
+Hollow?
+pilgrim?
+prisoner?
+monstrosity?
+skeleton?
+ghost?
+beast?
+lizard?
+bug?
+grub?
+crab?
+dwarf?
+giant?
+demon?
+dragon?
+knight?
+sellsword?
+warrior?
+herald?
+bandit?
+assassin?
+sorcerer?
+pyromancer?
+cleric?
+deprived?
+sniper?
+duo?
+trio?
+you?
+you bastard?
+good fellow?
+saint?
+wretch?
+charmer?
+poor soul?
+oddball?
+nimble one?
+laggard?
+moneybags?
+beggar?
+miscreant?
+liar?
+fatty?
+beanpole?
+youth?
+elder?
+old codger?
+old dear?
+merchant?
+artisan?
+master?
+sage?
+champion?
+Lord of Cinder?
+king?
+queen?
+prince?
+princess?
+angel?
+god?
+friend?
+ally?
+spouse?
+covenantor?
+Phantom?
+Dark Spirit?
+bonfire?
+ember?
+fog wall?
+lever?
+contraption?
+key?
+trap?
+torch?
+door?
+treasure?
+chest?
+something?
+quite something?
+rubbish?
+filth?
+weapon?
+shield?
+projectile?
+armor?
+item?
+ring?
+ore?
+coal?
+transposing kiln?
+scroll?
+umbral ash?
+throne?
+rite?
+coffin?
+cinder?
+ash?
+moon?
+eye?
+brew?
+soup?
+message?
+bloodstain?
+illusion?
+close-ranged battle?
+ranged battle?
+eliminating one at a time?
+luring it out?
+beating to a pulp?
+ambush?
+pincer attack?
+hitting them in one swoop?
+dual-wielding?
+stealth?
+mimicry?
+fleeing?
+charging?
+jumping off?
+dashing through?
+circling around?
+trapping inside?
+rescue?
+Skill?
+sorcery?
+pyromancy?
+miracles?
+pure luck?
+prudence?
+brief respite?
+play dead?
+jog?
+dash?
+rolling?
+backstepping?
+jumping?
+attacking?
+jump attack?
+dash attack?
+counter attack?
+stabbing in the back?
+guard stun & stab?
+plunging attack?
+sweeping attack?
+shield breaking?
+blocking?
+parrying?
+locking-on?
+no lock-on?
+two-handing?
+gesture?
+control?
+destroy?
+boulder?
+lava?
+poison gas?
+enemy horde?
+forest?
+swamp?
+cave?
+shortcut?
+detour?
+hidden path?
+secret passage?
+dead end?
+labyrinth?
+hole?
+bright spot?
+dark spot?
+open area?
+tight spot?
+safe zone?
+danger zone?
+sniper spot?
+hiding place?
+illusory wall?
+ladder?
+lift?
+gorgeous view?
+looking away?
+overconfidence?
+slip-up?
+oversight?
+fatigue?
+bad luck?
+inattention?
+loss of stamina?
+chance encounter?
+planned encounter?
+front?
+back?
+left?
+right?
+up?
+down?
+below?
+above?
+behind?
+head?
+neck?
+stomach?
+back?
+arm?
+finger?
+leg?
+rear?
+tail?
+wings?
+anywhere?
+tongue?
+right arm?
+left arm?
+thumb?
+indexfinger?
+longfinger?
+ringfinger?
+smallfinger?
+right leg?
+left leg?
+right side?
+left side?
+pincer?
+wheel?
+core?
+mount?
+regular?
+strike?
+thrust?
+slash?
+magic?
+crystal?
+fire?
+chaos?
+lightning?
+blessing?
+dark?
+critical hits?
+bleeding?
+poison?
+toxic?
+frost?
+curse?
+equipment breakage?
+chance?
+quagmire?
+hint?
+secret?
+sleeptalk?
+happiness?
+misfortune?
+life?
+death?
+demise?
+joy?
+fury?
+agony?
+sadness?
+tears?
+loyalty?
+betrayal?
+hope?
+despair?
+fear?
+losing sanity?
+victory?
+defeat?
+sacrifice?
+light?
+dark?
+bravery?
+confidence?
+vigor?
+revenge?
+resignation?
+overwhelming?
+regret?
+pointless?
+man?
+woman?
+friendship?
+love?
+recklessness?
+composure?
+guts?
+comfort?
+silence?
+deep?
+dregs?
+good luck?
+fine work?
+I did it!?
+I've failed...?
+here!?
+not here!?
+I can't take this...?
+lonely...?
+don't you dare!?
+do it!?
+look carefully?
+listen carefully?
+think carefully?
+this place again??
+now the real fight begins?
+you don't deserve this?
+keep moving?
+pull back?
+give it up?
+don't give up?
+help me...?
+impossible...?
+bloody expensive...?
+let me out of here...?
+stay calm?
+like a dream...?
+seems familiar...?
+are you ready??
+it'll happen to you too?
+praise the Sun!?
+may the flames guide thee?
+enemy...
+monster...
+mob enemy...
+tough enemy...
+critical foe...
+Hollow...
+pilgrim...
+prisoner...
+monstrosity...
+skeleton...
+ghost...
+beast...
+lizard...
+bug...
+grub...
+crab...
+dwarf...
+giant...
+demon...
+dragon...
+knight...
+sellsword...
+warrior...
+herald...
+bandit...
+assassin...
+sorcerer...
+pyromancer...
+cleric...
+deprived...
+sniper...
+duo...
+trio...
+you...
+you bastard...
+good fellow...
+saint...
+wretch...
+charmer...
+poor soul...
+oddball...
+nimble one...
+laggard...
+moneybags...
+beggar...
+miscreant...
+liar...
+fatty...
+beanpole...
+youth...
+elder...
+old codger...
+old dear...
+merchant...
+artisan...
+master...
+sage...
+champion...
+Lord of Cinder...
+king...
+queen...
+prince...
+princess...
+angel...
+god...
+friend...
+ally...
+spouse...
+covenantor...
+Phantom...
+Dark Spirit...
+bonfire...
+ember...
+fog wall...
+lever...
+contraption...
+key...
+trap...
+torch...
+door...
+treasure...
+chest...
+something...
+quite something...
+rubbish...
+filth...
+weapon...
+shield...
+projectile...
+armor...
+item...
+ring...
+ore...
+coal...
+transposing kiln...
+scroll...
+umbral ash...
+throne...
+rite...
+coffin...
+cinder...
+ash...
+moon...
+eye...
+brew...
+soup...
+message...
+bloodstain...
+illusion...
+close-ranged battle...
+ranged battle...
+eliminating one at a time...
+luring it out...
+beating to a pulp...
+ambush...
+pincer attack...
+hitting them in one swoop...
+dual-wielding...
+stealth...
+mimicry...
+fleeing...
+charging...
+jumping off...
+dashing through...
+circling around...
+trapping inside...
+rescue...
+Skill...
+sorcery...
+pyromancy...
+miracles...
+pure luck...
+prudence...
+brief respite...
+play dead...
+jog...
+dash...
+rolling...
+backstepping...
+jumping...
+attacking...
+jump attack...
+dash attack...
+counter attack...
+stabbing in the back...
+guard stun & stab...
+plunging attack...
+sweeping attack...
+shield breaking...
+blocking...
+parrying...
+locking-on...
+no lock-on...
+two-handing...
+gesture...
+control...
+destroy...
+boulder...
+lava...
+poison gas...
+enemy horde...
+forest...
+swamp...
+cave...
+shortcut...
+detour...
+hidden path...
+secret passage...
+dead end...
+labyrinth...
+hole...
+bright spot...
+dark spot...
+open area...
+tight spot...
+safe zone...
+danger zone...
+sniper spot...
+hiding place...
+illusory wall...
+ladder...
+lift...
+gorgeous view...
+looking away...
+overconfidence...
+slip-up...
+oversight...
+fatigue...
+bad luck...
+inattention...
+loss of stamina...
+chance encounter...
+planned encounter...
+front...
+back...
+left...
+right...
+up...
+down...
+below...
+above...
+behind...
+head...
+neck...
+stomach...
+back...
+arm...
+finger...
+leg...
+rear...
+tail...
+wings...
+anywhere...
+tongue...
+right arm...
+left arm...
+thumb...
+indexfinger...
+longfinger...
+ringfinger...
+smallfinger...
+right leg...
+left leg...
+right side...
+left side...
+pincer...
+wheel...
+core...
+mount...
+regular...
+strike...
+thrust...
+slash...
+magic...
+crystal...
+fire...
+chaos...
+lightning...
+blessing...
+dark...
+critical hits...
+bleeding...
+poison...
+toxic...
+frost...
+curse...
+equipment breakage...
+chance...
+quagmire...
+hint...
+secret...
+sleeptalk...
+happiness...
+misfortune...
+life...
+death...
+demise...
+joy...
+fury...
+agony...
+sadness...
+tears...
+loyalty...
+betrayal...
+hope...
+despair...
+fear...
+losing sanity...
+victory...
+defeat...
+sacrifice...
+light...
+dark...
+bravery...
+confidence...
+vigor...
+revenge...
+resignation...
+overwhelming...
+regret...
+pointless...
+man...
+woman...
+friendship...
+love...
+recklessness...
+composure...
+guts...
+comfort...
+silence...
+deep...
+dregs...
+good luck...
+fine work...
+I did it!...
+I've failed......
+here!...
+not here!...
+I can't take this......
+lonely......
+don't you dare!...
+do it!...
+look carefully...
+listen carefully...
+think carefully...
+this place again?...
+now the real fight begins...
+you don't deserve this...
+keep moving...
+pull back...
+give it up...
+don't give up...
+help me......
+impossible......
+bloody expensive......
+let me out of here......
+stay calm...
+like a dream......
+seems familiar......
+are you ready?...
+it'll happen to you too...
+praise the Sun!...
+may the flames guide thee...
+Huh. It's a enemy...
+Huh. It's a monster...
+Huh. It's a mob enemy...
+Huh. It's a tough enemy...
+Huh. It's a critical foe...
+Huh. It's a Hollow...
+Huh. It's a pilgrim...
+Huh. It's a prisoner...
+Huh. It's a monstrosity...
+Huh. It's a skeleton...
+Huh. It's a ghost...
+Huh. It's a beast...
+Huh. It's a lizard...
+Huh. It's a bug...
+Huh. It's a grub...
+Huh. It's a crab...
+Huh. It's a dwarf...
+Huh. It's a giant...
+Huh. It's a demon...
+Huh. It's a dragon...
+Huh. It's a knight...
+Huh. It's a sellsword...
+Huh. It's a warrior...
+Huh. It's a herald...
+Huh. It's a bandit...
+Huh. It's a assassin...
+Huh. It's a sorcerer...
+Huh. It's a pyromancer...
+Huh. It's a cleric...
+Huh. It's a deprived...
+Huh. It's a sniper...
+Huh. It's a duo...
+Huh. It's a trio...
+Huh. It's a you...
+Huh. It's a you bastard...
+Huh. It's a good fellow...
+Huh. It's a saint...
+Huh. It's a wretch...
+Huh. It's a charmer...
+Huh. It's a poor soul...
+Huh. It's a oddball...
+Huh. It's a nimble one...
+Huh. It's a laggard...
+Huh. It's a moneybags...
+Huh. It's a beggar...
+Huh. It's a miscreant...
+Huh. It's a liar...
+Huh. It's a fatty...
+Huh. It's a beanpole...
+Huh. It's a youth...
+Huh. It's a elder...
+Huh. It's a old codger...
+Huh. It's a old dear...
+Huh. It's a merchant...
+Huh. It's a artisan...
+Huh. It's a master...
+Huh. It's a sage...
+Huh. It's a champion...
+Huh. It's a Lord of Cinder...
+Huh. It's a king...
+Huh. It's a queen...
+Huh. It's a prince...
+Huh. It's a princess...
+Huh. It's a angel...
+Huh. It's a god...
+Huh. It's a friend...
+Huh. It's a ally...
+Huh. It's a spouse...
+Huh. It's a covenantor...
+Huh. It's a Phantom...
+Huh. It's a Dark Spirit...
+Huh. It's a bonfire...
+Huh. It's a ember...
+Huh. It's a fog wall...
+Huh. It's a lever...
+Huh. It's a contraption...
+Huh. It's a key...
+Huh. It's a trap...
+Huh. It's a torch...
+Huh. It's a door...
+Huh. It's a treasure...
+Huh. It's a chest...
+Huh. It's a something...
+Huh. It's a quite something...
+Huh. It's a rubbish...
+Huh. It's a filth...
+Huh. It's a weapon...
+Huh. It's a shield...
+Huh. It's a projectile...
+Huh. It's a armor...
+Huh. It's a item...
+Huh. It's a ring...
+Huh. It's a ore...
+Huh. It's a coal...
+Huh. It's a transposing kiln...
+Huh. It's a scroll...
+Huh. It's a umbral ash...
+Huh. It's a throne...
+Huh. It's a rite...
+Huh. It's a coffin...
+Huh. It's a cinder...
+Huh. It's a ash...
+Huh. It's a moon...
+Huh. It's a eye...
+Huh. It's a brew...
+Huh. It's a soup...
+Huh. It's a message...
+Huh. It's a bloodstain...
+Huh. It's a illusion...
+Huh. It's a close-ranged battle...
+Huh. It's a ranged battle...
+Huh. It's a eliminating one at a time...
+Huh. It's a luring it out...
+Huh. It's a beating to a pulp...
+Huh. It's a ambush...
+Huh. It's a pincer attack...
+Huh. It's a hitting them in one swoop...
+Huh. It's a dual-wielding...
+Huh. It's a stealth...
+Huh. It's a mimicry...
+Huh. It's a fleeing...
+Huh. It's a charging...
+Huh. It's a jumping off...
+Huh. It's a dashing through...
+Huh. It's a circling around...
+Huh. It's a trapping inside...
+Huh. It's a rescue...
+Huh. It's a Skill...
+Huh. It's a sorcery...
+Huh. It's a pyromancy...
+Huh. It's a miracles...
+Huh. It's a pure luck...
+Huh. It's a prudence...
+Huh. It's a brief respite...
+Huh. It's a play dead...
+Huh. It's a jog...
+Huh. It's a dash...
+Huh. It's a rolling...
+Huh. It's a backstepping...
+Huh. It's a jumping...
+Huh. It's a attacking...
+Huh. It's a jump attack...
+Huh. It's a dash attack...
+Huh. It's a counter attack...
+Huh. It's a stabbing in the back...
+Huh. It's a guard stun & stab...
+Huh. It's a plunging attack...
+Huh. It's a sweeping attack...
+Huh. It's a shield breaking...
+Huh. It's a blocking...
+Huh. It's a parrying...
+Huh. It's a locking-on...
+Huh. It's a no lock-on...
+Huh. It's a two-handing...
+Huh. It's a gesture...
+Huh. It's a control...
+Huh. It's a destroy...
+Huh. It's a boulder...
+Huh. It's a lava...
+Huh. It's a poison gas...
+Huh. It's a enemy horde...
+Huh. It's a forest...
+Huh. It's a swamp...
+Huh. It's a cave...
+Huh. It's a shortcut...
+Huh. It's a detour...
+Huh. It's a hidden path...
+Huh. It's a secret passage...
+Huh. It's a dead end...
+Huh. It's a labyrinth...
+Huh. It's a hole...
+Huh. It's a bright spot...
+Huh. It's a dark spot...
+Huh. It's a open area...
+Huh. It's a tight spot...
+Huh. It's a safe zone...
+Huh. It's a danger zone...
+Huh. It's a sniper spot...
+Huh. It's a hiding place...
+Huh. It's a illusory wall...
+Huh. It's a ladder...
+Huh. It's a lift...
+Huh. It's a gorgeous view...
+Huh. It's a looking away...
+Huh. It's a overconfidence...
+Huh. It's a slip-up...
+Huh. It's a oversight...
+Huh. It's a fatigue...
+Huh. It's a bad luck...
+Huh. It's a inattention...
+Huh. It's a loss of stamina...
+Huh. It's a chance encounter...
+Huh. It's a planned encounter...
+Huh. It's a front...
+Huh. It's a back...
+Huh. It's a left...
+Huh. It's a right...
+Huh. It's a up...
+Huh. It's a down...
+Huh. It's a below...
+Huh. It's a above...
+Huh. It's a behind...
+Huh. It's a head...
+Huh. It's a neck...
+Huh. It's a stomach...
+Huh. It's a back...
+Huh. It's a arm...
+Huh. It's a finger...
+Huh. It's a leg...
+Huh. It's a rear...
+Huh. It's a tail...
+Huh. It's a wings...
+Huh. It's a anywhere...
+Huh. It's a tongue...
+Huh. It's a right arm...
+Huh. It's a left arm...
+Huh. It's a thumb...
+Huh. It's a indexfinger...
+Huh. It's a longfinger...
+Huh. It's a ringfinger...
+Huh. It's a smallfinger...
+Huh. It's a right leg...
+Huh. It's a left leg...
+Huh. It's a right side...
+Huh. It's a left side...
+Huh. It's a pincer...
+Huh. It's a wheel...
+Huh. It's a core...
+Huh. It's a mount...
+Huh. It's a regular...
+Huh. It's a strike...
+Huh. It's a thrust...
+Huh. It's a slash...
+Huh. It's a magic...
+Huh. It's a crystal...
+Huh. It's a fire...
+Huh. It's a chaos...
+Huh. It's a lightning...
+Huh. It's a blessing...
+Huh. It's a dark...
+Huh. It's a critical hits...
+Huh. It's a bleeding...
+Huh. It's a poison...
+Huh. It's a toxic...
+Huh. It's a frost...
+Huh. It's a curse...
+Huh. It's a equipment breakage...
+Huh. It's a chance...
+Huh. It's a quagmire...
+Huh. It's a hint...
+Huh. It's a secret...
+Huh. It's a sleeptalk...
+Huh. It's a happiness...
+Huh. It's a misfortune...
+Huh. It's a life...
+Huh. It's a death...
+Huh. It's a demise...
+Huh. It's a joy...
+Huh. It's a fury...
+Huh. It's a agony...
+Huh. It's a sadness...
+Huh. It's a tears...
+Huh. It's a loyalty...
+Huh. It's a betrayal...
+Huh. It's a hope...
+Huh. It's a despair...
+Huh. It's a fear...
+Huh. It's a losing sanity...
+Huh. It's a victory...
+Huh. It's a defeat...
+Huh. It's a sacrifice...
+Huh. It's a light...
+Huh. It's a dark...
+Huh. It's a bravery...
+Huh. It's a confidence...
+Huh. It's a vigor...
+Huh. It's a revenge...
+Huh. It's a resignation...
+Huh. It's a overwhelming...
+Huh. It's a regret...
+Huh. It's a pointless...
+Huh. It's a man...
+Huh. It's a woman...
+Huh. It's a friendship...
+Huh. It's a love...
+Huh. It's a recklessness...
+Huh. It's a composure...
+Huh. It's a guts...
+Huh. It's a comfort...
+Huh. It's a silence...
+Huh. It's a deep...
+Huh. It's a dregs...
+Huh. It's a good luck...
+Huh. It's a fine work...
+Huh. It's a I did it!...
+Huh. It's a I've failed......
+Huh. It's a here!...
+Huh. It's a not here!...
+Huh. It's a I can't take this......
+Huh. It's a lonely......
+Huh. It's a don't you dare!...
+Huh. It's a do it!...
+Huh. It's a look carefully...
+Huh. It's a listen carefully...
+Huh. It's a think carefully...
+Huh. It's a this place again?...
+Huh. It's a now the real fight begins...
+Huh. It's a you don't deserve this...
+Huh. It's a keep moving...
+Huh. It's a pull back...
+Huh. It's a give it up...
+Huh. It's a don't give up...
+Huh. It's a help me......
+Huh. It's a impossible......
+Huh. It's a bloody expensive......
+Huh. It's a let me out of here......
+Huh. It's a stay calm...
+Huh. It's a like a dream......
+Huh. It's a seems familiar......
+Huh. It's a are you ready?...
+Huh. It's a it'll happen to you too...
+Huh. It's a praise the Sun!...
+Huh. It's a may the flames guide thee...
+praise the enemy!
+praise the monster!
+praise the mob enemy!
+praise the tough enemy!
+praise the critical foe!
+praise the Hollow!
+praise the pilgrim!
+praise the prisoner!
+praise the monstrosity!
+praise the skeleton!
+praise the ghost!
+praise the beast!
+praise the lizard!
+praise the bug!
+praise the grub!
+praise the crab!
+praise the dwarf!
+praise the giant!
+praise the demon!
+praise the dragon!
+praise the knight!
+praise the sellsword!
+praise the warrior!
+praise the herald!
+praise the bandit!
+praise the assassin!
+praise the sorcerer!
+praise the pyromancer!
+praise the cleric!
+praise the deprived!
+praise the sniper!
+praise the duo!
+praise the trio!
+praise the you!
+praise the you bastard!
+praise the good fellow!
+praise the saint!
+praise the wretch!
+praise the charmer!
+praise the poor soul!
+praise the oddball!
+praise the nimble one!
+praise the laggard!
+praise the moneybags!
+praise the beggar!
+praise the miscreant!
+praise the liar!
+praise the fatty!
+praise the beanpole!
+praise the youth!
+praise the elder!
+praise the old codger!
+praise the old dear!
+praise the merchant!
+praise the artisan!
+praise the master!
+praise the sage!
+praise the champion!
+praise the Lord of Cinder!
+praise the king!
+praise the queen!
+praise the prince!
+praise the princess!
+praise the angel!
+praise the god!
+praise the friend!
+praise the ally!
+praise the spouse!
+praise the covenantor!
+praise the Phantom!
+praise the Dark Spirit!
+praise the bonfire!
+praise the ember!
+praise the fog wall!
+praise the lever!
+praise the contraption!
+praise the key!
+praise the trap!
+praise the torch!
+praise the door!
+praise the treasure!
+praise the chest!
+praise the something!
+praise the quite something!
+praise the rubbish!
+praise the filth!
+praise the weapon!
+praise the shield!
+praise the projectile!
+praise the armor!
+praise the item!
+praise the ring!
+praise the ore!
+praise the coal!
+praise the transposing kiln!
+praise the scroll!
+praise the umbral ash!
+praise the throne!
+praise the rite!
+praise the coffin!
+praise the cinder!
+praise the ash!
+praise the moon!
+praise the eye!
+praise the brew!
+praise the soup!
+praise the message!
+praise the bloodstain!
+praise the illusion!
+praise the close-ranged battle!
+praise the ranged battle!
+praise the eliminating one at a time!
+praise the luring it out!
+praise the beating to a pulp!
+praise the ambush!
+praise the pincer attack!
+praise the hitting them in one swoop!
+praise the dual-wielding!
+praise the stealth!
+praise the mimicry!
+praise the fleeing!
+praise the charging!
+praise the jumping off!
+praise the dashing through!
+praise the circling around!
+praise the trapping inside!
+praise the rescue!
+praise the Skill!
+praise the sorcery!
+praise the pyromancy!
+praise the miracles!
+praise the pure luck!
+praise the prudence!
+praise the brief respite!
+praise the play dead!
+praise the jog!
+praise the dash!
+praise the rolling!
+praise the backstepping!
+praise the jumping!
+praise the attacking!
+praise the jump attack!
+praise the dash attack!
+praise the counter attack!
+praise the stabbing in the back!
+praise the guard stun & stab!
+praise the plunging attack!
+praise the sweeping attack!
+praise the shield breaking!
+praise the blocking!
+praise the parrying!
+praise the locking-on!
+praise the no lock-on!
+praise the two-handing!
+praise the gesture!
+praise the control!
+praise the destroy!
+praise the boulder!
+praise the lava!
+praise the poison gas!
+praise the enemy horde!
+praise the forest!
+praise the swamp!
+praise the cave!
+praise the shortcut!
+praise the detour!
+praise the hidden path!
+praise the secret passage!
+praise the dead end!
+praise the labyrinth!
+praise the hole!
+praise the bright spot!
+praise the dark spot!
+praise the open area!
+praise the tight spot!
+praise the safe zone!
+praise the danger zone!
+praise the sniper spot!
+praise the hiding place!
+praise the illusory wall!
+praise the ladder!
+praise the lift!
+praise the gorgeous view!
+praise the looking away!
+praise the overconfidence!
+praise the slip-up!
+praise the oversight!
+praise the fatigue!
+praise the bad luck!
+praise the inattention!
+praise the loss of stamina!
+praise the chance encounter!
+praise the planned encounter!
+praise the front!
+praise the back!
+praise the left!
+praise the right!
+praise the up!
+praise the down!
+praise the below!
+praise the above!
+praise the behind!
+praise the head!
+praise the neck!
+praise the stomach!
+praise the back!
+praise the arm!
+praise the finger!
+praise the leg!
+praise the rear!
+praise the tail!
+praise the wings!
+praise the anywhere!
+praise the tongue!
+praise the right arm!
+praise the left arm!
+praise the thumb!
+praise the indexfinger!
+praise the longfinger!
+praise the ringfinger!
+praise the smallfinger!
+praise the right leg!
+praise the left leg!
+praise the right side!
+praise the left side!
+praise the pincer!
+praise the wheel!
+praise the core!
+praise the mount!
+praise the regular!
+praise the strike!
+praise the thrust!
+praise the slash!
+praise the magic!
+praise the crystal!
+praise the fire!
+praise the chaos!
+praise the lightning!
+praise the blessing!
+praise the dark!
+praise the critical hits!
+praise the bleeding!
+praise the poison!
+praise the toxic!
+praise the frost!
+praise the curse!
+praise the equipment breakage!
+praise the chance!
+praise the quagmire!
+praise the hint!
+praise the secret!
+praise the sleeptalk!
+praise the happiness!
+praise the misfortune!
+praise the life!
+praise the death!
+praise the demise!
+praise the joy!
+praise the fury!
+praise the agony!
+praise the sadness!
+praise the tears!
+praise the loyalty!
+praise the betrayal!
+praise the hope!
+praise the despair!
+praise the fear!
+praise the losing sanity!
+praise the victory!
+praise the defeat!
+praise the sacrifice!
+praise the light!
+praise the dark!
+praise the bravery!
+praise the confidence!
+praise the vigor!
+praise the revenge!
+praise the resignation!
+praise the overwhelming!
+praise the regret!
+praise the pointless!
+praise the man!
+praise the woman!
+praise the friendship!
+praise the love!
+praise the recklessness!
+praise the composure!
+praise the guts!
+praise the comfort!
+praise the silence!
+praise the deep!
+praise the dregs!
+praise the good luck!
+praise the fine work!
+praise the I did it!!
+praise the I've failed...!
+praise the here!!
+praise the not here!!
+praise the I can't take this...!
+praise the lonely...!
+praise the don't you dare!!
+praise the do it!!
+praise the look carefully!
+praise the listen carefully!
+praise the think carefully!
+praise the this place again?!
+praise the now the real fight begins!
+praise the you don't deserve this!
+praise the keep moving!
+praise the pull back!
+praise the give it up!
+praise the don't give up!
+praise the help me...!
+praise the impossible...!
+praise the bloody expensive...!
+praise the let me out of here...!
+praise the stay calm!
+praise the like a dream...!
+praise the seems familiar...!
+praise the are you ready?!
+praise the it'll happen to you too!
+praise the praise the Sun!!
+praise the may the flames guide thee!
+Let there be enemy
+Let there be monster
+Let there be mob enemy
+Let there be tough enemy
+Let there be critical foe
+Let there be Hollow
+Let there be pilgrim
+Let there be prisoner
+Let there be monstrosity
+Let there be skeleton
+Let there be ghost
+Let there be beast
+Let there be lizard
+Let there be bug
+Let there be grub
+Let there be crab
+Let there be dwarf
+Let there be giant
+Let there be demon
+Let there be dragon
+Let there be knight
+Let there be sellsword
+Let there be warrior
+Let there be herald
+Let there be bandit
+Let there be assassin
+Let there be sorcerer
+Let there be pyromancer
+Let there be cleric
+Let there be deprived
+Let there be sniper
+Let there be duo
+Let there be trio
+Let there be you
+Let there be you bastard
+Let there be good fellow
+Let there be saint
+Let there be wretch
+Let there be charmer
+Let there be poor soul
+Let there be oddball
+Let there be nimble one
+Let there be laggard
+Let there be moneybags
+Let there be beggar
+Let there be miscreant
+Let there be liar
+Let there be fatty
+Let there be beanpole
+Let there be youth
+Let there be elder
+Let there be old codger
+Let there be old dear
+Let there be merchant
+Let there be artisan
+Let there be master
+Let there be sage
+Let there be champion
+Let there be Lord of Cinder
+Let there be king
+Let there be queen
+Let there be prince
+Let there be princess
+Let there be angel
+Let there be god
+Let there be friend
+Let there be ally
+Let there be spouse
+Let there be covenantor
+Let there be Phantom
+Let there be Dark Spirit
+Let there be bonfire
+Let there be ember
+Let there be fog wall
+Let there be lever
+Let there be contraption
+Let there be key
+Let there be trap
+Let there be torch
+Let there be door
+Let there be treasure
+Let there be chest
+Let there be something
+Let there be quite something
+Let there be rubbish
+Let there be filth
+Let there be weapon
+Let there be shield
+Let there be projectile
+Let there be armor
+Let there be item
+Let there be ring
+Let there be ore
+Let there be coal
+Let there be transposing kiln
+Let there be scroll
+Let there be umbral ash
+Let there be throne
+Let there be rite
+Let there be coffin
+Let there be cinder
+Let there be ash
+Let there be moon
+Let there be eye
+Let there be brew
+Let there be soup
+Let there be message
+Let there be bloodstain
+Let there be illusion
+Let there be close-ranged battle
+Let there be ranged battle
+Let there be eliminating one at a time
+Let there be luring it out
+Let there be beating to a pulp
+Let there be ambush
+Let there be pincer attack
+Let there be hitting them in one swoop
+Let there be dual-wielding
+Let there be stealth
+Let there be mimicry
+Let there be fleeing
+Let there be charging
+Let there be jumping off
+Let there be dashing through
+Let there be circling around
+Let there be trapping inside
+Let there be rescue
+Let there be Skill
+Let there be sorcery
+Let there be pyromancy
+Let there be miracles
+Let there be pure luck
+Let there be prudence
+Let there be brief respite
+Let there be play dead
+Let there be jog
+Let there be dash
+Let there be rolling
+Let there be backstepping
+Let there be jumping
+Let there be attacking
+Let there be jump attack
+Let there be dash attack
+Let there be counter attack
+Let there be stabbing in the back
+Let there be guard stun & stab
+Let there be plunging attack
+Let there be sweeping attack
+Let there be shield breaking
+Let there be blocking
+Let there be parrying
+Let there be locking-on
+Let there be no lock-on
+Let there be two-handing
+Let there be gesture
+Let there be control
+Let there be destroy
+Let there be boulder
+Let there be lava
+Let there be poison gas
+Let there be enemy horde
+Let there be forest
+Let there be swamp
+Let there be cave
+Let there be shortcut
+Let there be detour
+Let there be hidden path
+Let there be secret passage
+Let there be dead end
+Let there be labyrinth
+Let there be hole
+Let there be bright spot
+Let there be dark spot
+Let there be open area
+Let there be tight spot
+Let there be safe zone
+Let there be danger zone
+Let there be sniper spot
+Let there be hiding place
+Let there be illusory wall
+Let there be ladder
+Let there be lift
+Let there be gorgeous view
+Let there be looking away
+Let there be overconfidence
+Let there be slip-up
+Let there be oversight
+Let there be fatigue
+Let there be bad luck
+Let there be inattention
+Let there be loss of stamina
+Let there be chance encounter
+Let there be planned encounter
+Let there be front
+Let there be back
+Let there be left
+Let there be right
+Let there be up
+Let there be down
+Let there be below
+Let there be above
+Let there be behind
+Let there be head
+Let there be neck
+Let there be stomach
+Let there be back
+Let there be arm
+Let there be finger
+Let there be leg
+Let there be rear
+Let there be tail
+Let there be wings
+Let there be anywhere
+Let there be tongue
+Let there be right arm
+Let there be left arm
+Let there be thumb
+Let there be indexfinger
+Let there be longfinger
+Let there be ringfinger
+Let there be smallfinger
+Let there be right leg
+Let there be left leg
+Let there be right side
+Let there be left side
+Let there be pincer
+Let there be wheel
+Let there be core
+Let there be mount
+Let there be regular
+Let there be strike
+Let there be thrust
+Let there be slash
+Let there be magic
+Let there be crystal
+Let there be fire
+Let there be chaos
+Let there be lightning
+Let there be blessing
+Let there be dark
+Let there be critical hits
+Let there be bleeding
+Let there be poison
+Let there be toxic
+Let there be frost
+Let there be curse
+Let there be equipment breakage
+Let there be chance
+Let there be quagmire
+Let there be hint
+Let there be secret
+Let there be sleeptalk
+Let there be happiness
+Let there be misfortune
+Let there be life
+Let there be death
+Let there be demise
+Let there be joy
+Let there be fury
+Let there be agony
+Let there be sadness
+Let there be tears
+Let there be loyalty
+Let there be betrayal
+Let there be hope
+Let there be despair
+Let there be fear
+Let there be losing sanity
+Let there be victory
+Let there be defeat
+Let there be sacrifice
+Let there be light
+Let there be dark
+Let there be bravery
+Let there be confidence
+Let there be vigor
+Let there be revenge
+Let there be resignation
+Let there be overwhelming
+Let there be regret
+Let there be pointless
+Let there be man
+Let there be woman
+Let there be friendship
+Let there be love
+Let there be recklessness
+Let there be composure
+Let there be guts
+Let there be comfort
+Let there be silence
+Let there be deep
+Let there be dregs
+Let there be good luck
+Let there be fine work
+Let there be I did it!
+Let there be I've failed...
+Let there be here!
+Let there be not here!
+Let there be I can't take this...
+Let there be lonely...
+Let there be don't you dare!
+Let there be do it!
+Let there be look carefully
+Let there be listen carefully
+Let there be think carefully
+Let there be this place again?
+Let there be now the real fight begins
+Let there be you don't deserve this
+Let there be keep moving
+Let there be pull back
+Let there be give it up
+Let there be don't give up
+Let there be help me...
+Let there be impossible...
+Let there be bloody expensive...
+Let there be let me out of here...
+Let there be stay calm
+Let there be like a dream...
+Let there be seems familiar...
+Let there be are you ready?
+Let there be it'll happen to you too
+Let there be praise the Sun!
+Let there be may the flames guide thee
+Ahh, enemy...
+Ahh, monster...
+Ahh, mob enemy...
+Ahh, tough enemy...
+Ahh, critical foe...
+Ahh, Hollow...
+Ahh, pilgrim...
+Ahh, prisoner...
+Ahh, monstrosity...
+Ahh, skeleton...
+Ahh, ghost...
+Ahh, beast...
+Ahh, lizard...
+Ahh, bug...
+Ahh, grub...
+Ahh, crab...
+Ahh, dwarf...
+Ahh, giant...
+Ahh, demon...
+Ahh, dragon...
+Ahh, knight...
+Ahh, sellsword...
+Ahh, warrior...
+Ahh, herald...
+Ahh, bandit...
+Ahh, assassin...
+Ahh, sorcerer...
+Ahh, pyromancer...
+Ahh, cleric...
+Ahh, deprived...
+Ahh, sniper...
+Ahh, duo...
+Ahh, trio...
+Ahh, you...
+Ahh, you bastard...
+Ahh, good fellow...
+Ahh, saint...
+Ahh, wretch...
+Ahh, charmer...
+Ahh, poor soul...
+Ahh, oddball...
+Ahh, nimble one...
+Ahh, laggard...
+Ahh, moneybags...
+Ahh, beggar...
+Ahh, miscreant...
+Ahh, liar...
+Ahh, fatty...
+Ahh, beanpole...
+Ahh, youth...
+Ahh, elder...
+Ahh, old codger...
+Ahh, old dear...
+Ahh, merchant...
+Ahh, artisan...
+Ahh, master...
+Ahh, sage...
+Ahh, champion...
+Ahh, Lord of Cinder...
+Ahh, king...
+Ahh, queen...
+Ahh, prince...
+Ahh, princess...
+Ahh, angel...
+Ahh, god...
+Ahh, friend...
+Ahh, ally...
+Ahh, spouse...
+Ahh, covenantor...
+Ahh, Phantom...
+Ahh, Dark Spirit...
+Ahh, bonfire...
+Ahh, ember...
+Ahh, fog wall...
+Ahh, lever...
+Ahh, contraption...
+Ahh, key...
+Ahh, trap...
+Ahh, torch...
+Ahh, door...
+Ahh, treasure...
+Ahh, chest...
+Ahh, something...
+Ahh, quite something...
+Ahh, rubbish...
+Ahh, filth...
+Ahh, weapon...
+Ahh, shield...
+Ahh, projectile...
+Ahh, armor...
+Ahh, item...
+Ahh, ring...
+Ahh, ore...
+Ahh, coal...
+Ahh, transposing kiln...
+Ahh, scroll...
+Ahh, umbral ash...
+Ahh, throne...
+Ahh, rite...
+Ahh, coffin...
+Ahh, cinder...
+Ahh, ash...
+Ahh, moon...
+Ahh, eye...
+Ahh, brew...
+Ahh, soup...
+Ahh, message...
+Ahh, bloodstain...
+Ahh, illusion...
+Ahh, close-ranged battle...
+Ahh, ranged battle...
+Ahh, eliminating one at a time...
+Ahh, luring it out...
+Ahh, beating to a pulp...
+Ahh, ambush...
+Ahh, pincer attack...
+Ahh, hitting them in one swoop...
+Ahh, dual-wielding...
+Ahh, stealth...
+Ahh, mimicry...
+Ahh, fleeing...
+Ahh, charging...
+Ahh, jumping off...
+Ahh, dashing through...
+Ahh, circling around...
+Ahh, trapping inside...
+Ahh, rescue...
+Ahh, Skill...
+Ahh, sorcery...
+Ahh, pyromancy...
+Ahh, miracles...
+Ahh, pure luck...
+Ahh, prudence...
+Ahh, brief respite...
+Ahh, play dead...
+Ahh, jog...
+Ahh, dash...
+Ahh, rolling...
+Ahh, backstepping...
+Ahh, jumping...
+Ahh, attacking...
+Ahh, jump attack...
+Ahh, dash attack...
+Ahh, counter attack...
+Ahh, stabbing in the back...
+Ahh, guard stun & stab...
+Ahh, plunging attack...
+Ahh, sweeping attack...
+Ahh, shield breaking...
+Ahh, blocking...
+Ahh, parrying...
+Ahh, locking-on...
+Ahh, no lock-on...
+Ahh, two-handing...
+Ahh, gesture...
+Ahh, control...
+Ahh, destroy...
+Ahh, boulder...
+Ahh, lava...
+Ahh, poison gas...
+Ahh, enemy horde...
+Ahh, forest...
+Ahh, swamp...
+Ahh, cave...
+Ahh, shortcut...
+Ahh, detour...
+Ahh, hidden path...
+Ahh, secret passage...
+Ahh, dead end...
+Ahh, labyrinth...
+Ahh, hole...
+Ahh, bright spot...
+Ahh, dark spot...
+Ahh, open area...
+Ahh, tight spot...
+Ahh, safe zone...
+Ahh, danger zone...
+Ahh, sniper spot...
+Ahh, hiding place...
+Ahh, illusory wall...
+Ahh, ladder...
+Ahh, lift...
+Ahh, gorgeous view...
+Ahh, looking away...
+Ahh, overconfidence...
+Ahh, slip-up...
+Ahh, oversight...
+Ahh, fatigue...
+Ahh, bad luck...
+Ahh, inattention...
+Ahh, loss of stamina...
+Ahh, chance encounter...
+Ahh, planned encounter...
+Ahh, front...
+Ahh, back...
+Ahh, left...
+Ahh, right...
+Ahh, up...
+Ahh, down...
+Ahh, below...
+Ahh, above...
+Ahh, behind...
+Ahh, head...
+Ahh, neck...
+Ahh, stomach...
+Ahh, back...
+Ahh, arm...
+Ahh, finger...
+Ahh, leg...
+Ahh, rear...
+Ahh, tail...
+Ahh, wings...
+Ahh, anywhere...
+Ahh, tongue...
+Ahh, right arm...
+Ahh, left arm...
+Ahh, thumb...
+Ahh, indexfinger...
+Ahh, longfinger...
+Ahh, ringfinger...
+Ahh, smallfinger...
+Ahh, right leg...
+Ahh, left leg...
+Ahh, right side...
+Ahh, left side...
+Ahh, pincer...
+Ahh, wheel...
+Ahh, core...
+Ahh, mount...
+Ahh, regular...
+Ahh, strike...
+Ahh, thrust...
+Ahh, slash...
+Ahh, magic...
+Ahh, crystal...
+Ahh, fire...
+Ahh, chaos...
+Ahh, lightning...
+Ahh, blessing...
+Ahh, dark...
+Ahh, critical hits...
+Ahh, bleeding...
+Ahh, poison...
+Ahh, toxic...
+Ahh, frost...
+Ahh, curse...
+Ahh, equipment breakage...
+Ahh, chance...
+Ahh, quagmire...
+Ahh, hint...
+Ahh, secret...
+Ahh, sleeptalk...
+Ahh, happiness...
+Ahh, misfortune...
+Ahh, life...
+Ahh, death...
+Ahh, demise...
+Ahh, joy...
+Ahh, fury...
+Ahh, agony...
+Ahh, sadness...
+Ahh, tears...
+Ahh, loyalty...
+Ahh, betrayal...
+Ahh, hope...
+Ahh, despair...
+Ahh, fear...
+Ahh, losing sanity...
+Ahh, victory...
+Ahh, defeat...
+Ahh, sacrifice...
+Ahh, light...
+Ahh, dark...
+Ahh, bravery...
+Ahh, confidence...
+Ahh, vigor...
+Ahh, revenge...
+Ahh, resignation...
+Ahh, overwhelming...
+Ahh, regret...
+Ahh, pointless...
+Ahh, man...
+Ahh, woman...
+Ahh, friendship...
+Ahh, love...
+Ahh, recklessness...
+Ahh, composure...
+Ahh, guts...
+Ahh, comfort...
+Ahh, silence...
+Ahh, deep...
+Ahh, dregs...
+Ahh, good luck...
+Ahh, fine work...
+Ahh, I did it!...
+Ahh, I've failed......
+Ahh, here!...
+Ahh, not here!...
+Ahh, I can't take this......
+Ahh, lonely......
+Ahh, don't you dare!...
+Ahh, do it!...
+Ahh, look carefully...
+Ahh, listen carefully...
+Ahh, think carefully...
+Ahh, this place again?...
+Ahh, now the real fight begins...
+Ahh, you don't deserve this...
+Ahh, keep moving...
+Ahh, pull back...
+Ahh, give it up...
+Ahh, don't give up...
+Ahh, help me......
+Ahh, impossible......
+Ahh, bloody expensive......
+Ahh, let me out of here......
+Ahh, stay calm...
+Ahh, like a dream......
+Ahh, seems familiar......
+Ahh, are you ready?...
+Ahh, it'll happen to you too...
+Ahh, praise the Sun!...
+Ahh, may the flames guide thee...
