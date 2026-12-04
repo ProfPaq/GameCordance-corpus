@@ -25,6 +25,14 @@ counted: a message is skipped when any of them is empty or %null% (unused and
 developer text),
 or when the Japanese is a ローカライズテスト (rōkaraizu tesuto, localization test) row.
 
+--compounds katakana (Japanese only) joins runs of katakana into one word
+(メス+メル -> メスメル, ビッ+パ -> ビッパ). Output goes to <LANG>.kata.tsv.
+--compounds all keeps all compounds whole: runs of nouns, prefixes and
+suffixes (honorifics such as さま excluded), runs of katakana, and a verb stem
+followed by a noun become one word, keyed by its written form (黄金律, 褪せ人,
+ビッパ). Output goes to <LANG>.cmp.tsv. Tested 2026-12-04 on Elden Ring: it
+spreads one name over many compounds and lowers agreement; katakana is better.
+
 --key orth (Japanese only) counts UniDic's written dictionary form (orthBase,
 e.g. この) instead of the lemma (此の); use it with references keyed by written
 form, such as wordfreq. Output then goes to <LANG>.orth.tsv.
@@ -44,11 +52,58 @@ def clean(line):
     return TAG.sub(" ", line).replace("\u3000", " ").strip()
 
 
-def tokens_ja(text, tagger, key="lemma"):
-    for w in tagger(text):
+KATAKANA = re.compile(r"[\u30A0-\u30FF]+")
+HONORIFICS = {"さま", "様", "さん", "くん", "君", "ちゃん", "殿", "どの"}
+
+
+def _joins(f, surface):
+    """Can this token be part of a compound (--compounds)?"""
+    if f.pos1 == "名詞" and f.pos2 != "数詞":
+        return True
+    if f.pos1 == "接頭辞":
+        return True
+    if f.pos1 == "接尾辞" and surface not in HONORIFICS:
+        return True
+    return False
+
+
+def tokens_ja(text, tagger, key="lemma", compounds=False):
+    words = [w for w in tagger(text) if w.feature.pos1 not in SKIP_POS_JA or KATAKANA.fullmatch(w.surface)]
+    i = 0
+    while i < len(words):
+        w = words[i]
         f = w.feature
-        pos = f.pos1
-        if pos in SKIP_POS_JA:
+        j = i + 1
+        if compounds:
+            # join runs of nouns / prefixes / suffixes (黄金+律, 王都+ローデイル),
+            # runs of katakana whatever their tagged part of speech (ビッ+パ, メス+メル),
+            # and a verb stem directly followed by a noun (褪せ+人)
+            while j < len(words):
+                g, prev = words[j], words[j - 1]
+                kata = KATAKANA.fullmatch(prev.surface) and KATAKANA.fullmatch(g.surface)
+                if compounds == "katakana":
+                    if kata:
+                        j += 1
+                        continue
+                    break
+                noun_run = _joins(prev.feature, prev.surface) and _joins(g.feature, g.surface) \
+                    and g.feature.pos1 != "接頭辞"
+                stem = prev.feature.pos1 == "動詞" and (prev.feature.cForm or "").startswith("連用形") \
+                    and g.feature.pos1 == "名詞" and g.feature.pos2 != "数詞" and j - 1 == i
+                if kata or noun_run or stem:
+                    j += 1
+                else:
+                    break
+        if j - i > 1:
+            part = words[i:j]
+            lemma = unicodedata.normalize("NFKC", "".join(x.surface for x in part))
+            if key == "orth":
+                lemma = lemma.lower()
+            yield lemma, "複合", int(any(x.feature.pos2 == "固有名詞" for x in part)), False
+            i = j
+            continue
+        i = j
+        if f.pos1 in SKIP_POS_JA:
             continue
         if key == "orth":
             lemma = unicodedata.normalize("NFKC", f.orthBase or w.surface).lower()
@@ -56,7 +111,7 @@ def tokens_ja(text, tagger, key="lemma"):
             lemma = (f.lemma or w.surface).split("-")[0]  # "ゴールデン-golden" -> "ゴールデン"
         if re.fullmatch(r"[\d０-９.,]+", lemma):
             continue
-        yield lemma, pos, int(f.pos2 == "固有名詞"), False
+        yield lemma, f.pos1, int(f.pos2 == "固有名詞"), False
 
 
 WORD = re.compile(r"[^\W\d_]+")
@@ -122,6 +177,8 @@ def main():
     ap.add_argument("--corpus", default="corpus")
     ap.add_argument("--out", default="keyness/freq")
     ap.add_argument("--key", choices=["lemma", "orth"], default="lemma")
+    ap.add_argument("--compounds", choices=["katakana", "all"],
+                    help="Japanese: join katakana runs (<LANG>.kata.tsv) or all compounds (<LANG>.cmp.tsv)")
     ap.add_argument("--require", default="ja,en",
                     help="languages a message must have to be counted (default ja,en)")
     a = ap.parse_args()
@@ -136,7 +193,7 @@ def main():
     if a.lang == "ja":
         import fugashi
         tagger = fugashi.Tagger()
-        tok = lambda t: tokens_ja(t, tagger, a.key)
+        tok = lambda t: tokens_ja(t, tagger, a.key, a.compounds)
     else:
         tok = tokens_latin
 
@@ -155,7 +212,8 @@ def main():
                 meta[word] = (pos, proper)
 
     os.makedirs(os.path.join(a.out, a.game), exist_ok=True)
-    path = os.path.join(a.out, a.game, a.lang + (".orth" if a.key == "orth" else "") + ".tsv")
+    path = os.path.join(a.out, a.game, a.lang + (".orth" if a.key == "orth" else "")
+                        + {None: "", "katakana": ".kata", "all": ".cmp"}[a.compounds] + ".tsv")
     with open(path, "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, delimiter="\t", lineterminator="\n")
         w.writerow(["word", "pos", "proper", "freq", "texts", "cap_share"])
