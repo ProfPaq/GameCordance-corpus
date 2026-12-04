@@ -36,7 +36,8 @@ def main():
     ap.add_argument("--corpus", default="corpus")
     ap.add_argument("--out", default="keyness/agreement")
     ap.add_argument("--min-co", type=int, default=3)
-    ap.add_argument("--compounds", choices=["katakana", "all"], help="match freq.py --compounds")
+    ap.add_argument("--compounds", choices=["none", "katakana", "all"], default="katakana",
+                    help="must match freq.py --compounds (default katakana)")
     a = ap.parse_args()
 
     hs, rs = read_result(a.src_result)
@@ -49,7 +50,7 @@ def main():
         if lang == "ja":
             import fugashi
             tagger = fugashi.Tagger()
-            toks[lang] = lambda t, tg=tagger: {w for w, *_ in tokens_ja(clean(t), tg, "lemma", a.compounds)}
+            toks[lang] = lambda t, tg=tagger: {w for w, *_ in tokens_ja(clean(t), tg, "lemma", None if a.compounds == "none" else a.compounds)}
         else:
             toks[lang] = lambda t: {w for w, *_ in tokens_latin(clean(t))}
 
@@ -92,7 +93,7 @@ def main():
 
     refname = os.path.basename(a.src_result).split("__vs__")[1][:-4]
     os.makedirs(os.path.join(a.out, a.game), exist_ok=True)
-    path = os.path.join(a.out, a.game, f"{a.src}{ {None: '', 'katakana': '.kata', 'all': '.cmp'}[a.compounds] }-{a.tgt}__{refname}.tsv")
+    path = os.path.join(a.out, a.game, f"{a.src}{ {'none': '.split', 'katakana': '', 'all': '.cmp'}[a.compounds] }-{a.tgt}__{refname}.tsv")
     with open(path, "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, delimiter="\t", lineterminator="\n")
         w.writerow([f"# {a.src}: {hs}"]); w.writerow([f"# {a.tgt}: {ht}"])

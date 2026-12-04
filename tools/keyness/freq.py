@@ -25,8 +25,9 @@ counted: a message is skipped when any of them is empty or %null% (unused and
 developer text),
 or when the Japanese is a ローカライズテスト (rōkaraizu tesuto, localization test) row.
 
---compounds katakana (Japanese only) joins runs of katakana into one word
-(メス+メル -> メスメル, ビッ+パ -> ビッパ). Output goes to <LANG>.kata.tsv.
+--compounds katakana (Japanese only; the default from 2026-12-04, agreed by the
+user) joins runs of katakana into one word (メス+メル -> メスメル, ビッ+パ -> ビッパ).
+--compounds none counts UniDic short units as they come (<LANG>.split.tsv).
 --compounds all keeps all compounds whole: runs of nouns, prefixes and
 suffixes (honorifics such as さま excluded), runs of katakana, and a verb stem
 followed by a noun become one word, keyed by its written form (黄金律, 褪せ人,
@@ -80,6 +81,8 @@ def tokens_ja(text, tagger, key="lemma", compounds=False):
             # and a verb stem directly followed by a noun (褪せ+人)
             while j < len(words):
                 g, prev = words[j], words[j - 1]
+                if g.white_space:  # never join across a space (kana-only games space their words)
+                    break
                 kata = KATAKANA.fullmatch(prev.surface) and KATAKANA.fullmatch(g.surface)
                 if compounds == "katakana":
                     if kata:
@@ -177,8 +180,9 @@ def main():
     ap.add_argument("--corpus", default="corpus")
     ap.add_argument("--out", default="keyness/freq")
     ap.add_argument("--key", choices=["lemma", "orth"], default="lemma")
-    ap.add_argument("--compounds", choices=["katakana", "all"],
-                    help="Japanese: join katakana runs (<LANG>.kata.tsv) or all compounds (<LANG>.cmp.tsv)")
+    ap.add_argument("--compounds", choices=["none", "katakana", "all"], default="katakana",
+                    help="Japanese: katakana runs joined (default, <LANG>.tsv), none (<LANG>.split.tsv) "
+                         "or all compounds (<LANG>.cmp.tsv)")
     ap.add_argument("--require", default="ja,en",
                     help="languages a message must have to be counted (default ja,en)")
     a = ap.parse_args()
@@ -193,7 +197,7 @@ def main():
     if a.lang == "ja":
         import fugashi
         tagger = fugashi.Tagger()
-        tok = lambda t: tokens_ja(t, tagger, a.key, a.compounds)
+        tok = lambda t: tokens_ja(t, tagger, a.key, None if a.compounds == "none" else a.compounds)
     else:
         tok = tokens_latin
 
@@ -213,7 +217,7 @@ def main():
 
     os.makedirs(os.path.join(a.out, a.game), exist_ok=True)
     path = os.path.join(a.out, a.game, a.lang + (".orth" if a.key == "orth" else "")
-                        + {None: "", "katakana": ".kata", "all": ".cmp"}[a.compounds] + ".tsv")
+                        + {"none": ".split", "katakana": "", "all": ".cmp"}[a.compounds] + ".tsv")
     with open(path, "w", encoding="utf-8", newline="") as fh:
         w = csv.writer(fh, delimiter="\t", lineterminator="\n")
         w.writerow(["word", "pos", "proper", "freq", "texts", "cap_share"])
