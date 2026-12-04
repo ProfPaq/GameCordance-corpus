@@ -1,0 +1,102 @@
+name: Keyness
+
+# Computes keyness for every game in this repo (FromSoftware) and in PokéCorpus,
+# against the other games of each collection and against general-language
+# lists (BCCWJ for Japanese, OpenSubtitles for English, French and German).
+# Tables are kept as a run artifact; the site is published to GitHub Pages
+# from main once the repository is public.
+
+on:
+  push:
+    branches: [main, keyness]
+    paths: ["tools/keyness/**", "corpus/**", ".github/workflows/keyness.yml"]
+  workflow_dispatch:
+  schedule:
+    - cron: "17 3 * * 1"  # Mondays, to pick up PokéCorpus updates
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: keyness
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: tools/keyness/requirements.txt
+
+      - name: Install
+        run: pip install -r tools/keyness/requirements.txt
+
+      - name: Get PokéCorpus
+        run: |
+          git clone --depth 1 https://github.com/abcboy101/poke-corpus ../poke-corpus
+          echo "POKECORPUS_COMMIT=$(git -C ../poke-corpus rev-parse --short HEAD)" >> "$GITHUB_ENV"
+
+      - name: Reference lists
+        run: bash tools/keyness/fetch_refs.sh refs
+
+      - name: FromSoftware games (against each other)
+        run: python3 tools/keyness/run_corpus.py corpus --out keyness/fromsoft --langs ja,en --config none
+
+      - name: Pokémon games (against the other Pokémon games)
+        run: python3 tools/keyness/run_corpus.py ../poke-corpus/corpus --out keyness/pokemon
+
+      - name: Against general language
+        run: |
+          for run in fromsoft pokemon; do
+            for d in keyness/$run/freq/*/; do
+              g=$(basename "$d")
+              if [ -f "$d/ja.tsv" ] && [ -s refs/bccwj_suw.tsv ]; then
+                python3 tools/keyness/keyness.py "$g" ja --ref bccwj:refs/bccwj_suw.tsv \
+                  --freq keyness/$run/freq --out keyness/$run/results || true
+              fi
+              for l in en fr de; do
+                if [ -f "$d/$l.tsv" ] && [ -s refs/${l}_full.txt ]; then
+                  python3 tools/keyness/keyness.py "$g" $l --ref hermitdave:refs/${l}_full.txt \
+                    --freq keyness/$run/freq --out keyness/$run/results || true
+                fi
+              done
+            done
+          done
+
+      - name: Site
+        run: python3 tools/keyness/site.py site "Pokémon=keyness/pokemon" "FromSoftware=keyness/fromsoft"
+
+      - name: Keep the tables
+        uses: actions/upload-artifact@v4
+        with:
+          name: keyness-tables
+          path: |
+            keyness/*/results
+            keyness/*/agreement
+            keyness/*/summary.tsv
+          retention-days: 30
+
+      - name: Upload site
+        if: github.ref == 'refs/heads/main' && !github.event.repository.private
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main' && !github.event.repository.private
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

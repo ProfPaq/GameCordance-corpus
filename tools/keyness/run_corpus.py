@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-"""Run keyness and agreement for every PokéCorpus game.
+"""Run keyness and agreement for every game in a corpus folder.
 
-Usage: python3 tools/keyness/run_pokecorpus.py POKE_CORPUS_DIR [--out keyness/pokemon]
-           [--langs ja,en,fr,de] [--games A,B] [--skip-freq]
+Usage: python3 tools/keyness/run_corpus.py CORPUS_DIR [--out keyness/pokemon]
+           [--langs ja,en,fr,de] [--games A,B] [--skip-freq] [--config FILE|none]
 
-Each game is compared with all other games minus HOME, Bank, Champions and the
-game's own remakes and sequels (pokemon_reference.json). Writes
+Each game is compared with all other games in the folder, minus the config's
+'always_exclude' and the game's own family. The default config is
+pokemon_reference.json (HOME, Bank, Champions and each game's remakes and
+sequels left out); --config none compares with all other games. Examples:
+  python3 tools/keyness/run_corpus.py ../poke-corpus/corpus --out keyness/pokemon
+  python3 tools/keyness/run_corpus.py corpus --out keyness/fromsoft --langs ja,en --config none
+Writes
   <out>/freq/<Game>/<lang>.tsv, <out>/results/..., <out>/agreement/...
 and <out>/summary.tsv (keywords per language; share of Japanese keywords whose
 partner is key, and Spearman, per target language).
@@ -31,10 +36,12 @@ def main():
     ap.add_argument("--games")
     ap.add_argument("--skip-freq", action="store_true")
     ap.add_argument("--jobs", type=int, default=os.cpu_count())
+    ap.add_argument("--config", default=os.path.join(HERE, "pokemon_reference.json"))
     a = ap.parse_args()
 
     langs = a.langs.split(",")
-    cfg = json.load(open(os.path.join(HERE, "pokemon_reference.json"), encoding="utf-8"))
+    cfg = {"always_exclude": [], "families": []} if a.config == "none" else \
+        json.load(open(a.config, encoding="utf-8"))
     all_games = sorted(os.listdir(a.corpus))
     games = a.games.split(",") if a.games else all_games
     freq = os.path.join(a.out, "freq")
@@ -54,7 +61,8 @@ def main():
     def one(g):
         if g in cfg["always_exclude"]:
             return None
-        ref = "games:*-" + ",".join(exclusions(g))
+        ex = exclusions(g)
+        ref = "games:*-" + ",".join(ex) if ex else "games:*"
         res = {}
         for l in langs:
             if not os.path.exists(os.path.join(freq, g, l + ".tsv")):

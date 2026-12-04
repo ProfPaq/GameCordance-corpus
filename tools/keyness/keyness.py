@@ -54,12 +54,20 @@ def ref_wordfreq(lang, nominal):
 
 
 def ref_bccwj(path):
+    """BCCWJ short-unit list (TSV). Column names are matched loosely
+    (lemma / 語彙素; frequency / 頻度) so v1.0 and v1.1 both load."""
     counts = {}
     with open(path, encoding="utf-8-sig") as fh:
         rd = csv.DictReader(fh, delimiter="\t")
+        cols = {c.lower(): c for c in rd.fieldnames}
+        lem = next(cols[c] for c in ("lemma", "語彙素") if c in cols)
+        frq = next(cols[c] for c in ("frequency", "頻度", "freq") if c in cols)
         for r in rd:
-            w = r["lemma"].split("-")[0]
-            counts[w] = counts.get(w, 0) + int(r["frequency"])
+            w = r[lem].split("-")[0]
+            try:
+                counts[w] = counts.get(w, 0) + int(r[frq])
+            except ValueError:
+                continue
     return counts, sum(counts.values())
 
 
