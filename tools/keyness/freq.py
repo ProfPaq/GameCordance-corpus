@@ -13,10 +13,12 @@ Writes keyness/freq/<GAME>/<LANG>.tsv with one row per word:
   for names.
 - texts = number of text units the word occurs in, for the dispersion filter.
   A text unit is the message ID minus its last part: a file for FromSoftware
-  games (TalkMsg), a script file for Pokémon (sv.bg_event, dp.196).
+  games (TalkMsg), a script file for Pokémon (sv.bg_event, dp.196). A game with
+  fewer than 10 such units (TCG Pocket, Battle Revolution) is split finer, in
+  blocks of 500 consecutive messages.
 Works on this repo and on PokéCorpus (abcboy101/poke-corpus) via --corpus.
-Japanese falls back to ja-Hrkt for kana-only games; ruby {kanji|reading} is
-reduced to the kanji, and [VAR …], [~ N], \\n, \\r, \\c codes are removed.
+Japanese falls back to ja-Hrkt for kana-only games; ruby {kanji|reading} and
+<kanji:reading> (Pokopia) are reduced to the kanji, and [VAR …], [~ N], \\n, \\r, \\c codes are removed.
 Inline control tags (<?...?>) and literal \\n are removed before counting.
 Only messages present in LANG and every --require language (default ja,en) are
 counted: a message is skipped when any of them is empty or %null% (unused and
@@ -31,11 +33,12 @@ import argparse, collections, csv, os, re, sys, unicodedata
 
 TAG = re.compile(r"<\?[^>]*\?>|<[^>]+>|\[(?:VAR|VNR|WNIT|~)[^\]]*\]")
 RUBY = re.compile(r"\{([^|{}]*)\|[^{}]*\}")  # PokéCorpus ruby {kanji|reading}
+RUBY_ANGLE = re.compile(r"<([^<>:$;/=]+):[^<>]*>")  # Pokopia ruby <kanji:reading>
 SKIP_POS_JA = {"補助記号", "記号", "空白"}
 
 
 def clean(line):
-    line = RUBY.sub(r"\1", line)
+    line = RUBY_ANGLE.sub(r"\1", RUBY.sub(r"\1", line))
     for code in ("\\n", "\\r", "\\c"):
         line = line.replace(code, " ")
     return TAG.sub(" ", line).replace("\u3000", " ").strip()
@@ -75,10 +78,25 @@ def resolve(gdir, lang):
     return None
 
 
-def messages(gdir, langs):
+def coarse_unit(qid, name):
+    return qid.rsplit(".", 1)[0] if "." in qid else name
+
+
+def fine_unit(qid, name, i):
+    """Finer unit for games with few script files: blocks of 500 consecutive
+    messages within a file (pbr.1.2 -> pbr.1#0)."""
+    return f"{coarse_unit(qid, name)}#{i // 500}"
+
+
+def messages(gdir, langs, fine=None):
     """Yield (text_unit, [message per language]) for messages present in every
     language of langs. text_unit = the message ID without its last part
-    (TalkMsg.1000 -> TalkMsg; sv.bg_event.x -> sv.bg_event; dp.196.3 -> dp.196)."""
+    (TalkMsg.1000 -> TalkMsg; sv.bg_event.x -> sv.bg_event; dp.196.3 -> dp.196).
+    Games with fewer than 10 such units use fine_unit instead (fine=None: decide
+    automatically)."""
+    if fine is None:
+        units = {u for u, _ in messages(gdir, langs, fine=False)}
+        fine = len(units) < 10
     names = sorted(f[len(langs[0]) + 1:-4] for f in os.listdir(gdir) if f.startswith(langs[0] + "_"))
     for name in names:
         paths = [os.path.join(gdir, f"{l}_{name}.txt") for l in langs]
@@ -94,8 +112,7 @@ def messages(gdir, langs):
                 continue
             if any("ローカライズテスト" in m for m in msgs):
                 continue
-            unit = qid.rsplit(".", 1)[0] if "." in qid else name
-            yield unit, msgs
+            yield (fine_unit(qid, name, i) if fine else coarse_unit(qid, name)), msgs
 
 
 def main():

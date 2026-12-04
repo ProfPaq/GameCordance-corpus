@@ -1,0 +1,15 @@
+{
+  "_note": "Reference for each PokéCorpus game: all other games, minus 'always_exclude' and the game's own family (remakes and sequels). Agreed by the user 2026-12-04.",
+  "always_exclude": ["HOME", "Bank", "Champions"],
+  "families": [
+    ["RedBlue", "Yellow", "FireRedLeafGreen", "LetsGoPikachuLetsGoEevee"],
+    ["GoldSilver", "Crystal", "HeartGoldSoulSilver"],
+    ["RubySapphire", "Emerald", "OmegaRubyAlphaSapphire"],
+    ["DiamondPearl", "Platinum", "BrilliantDiamondShiningPearl"],
+    ["BlackWhite", "Black2White2"],
+    ["XY", "LegendsZA"],
+    ["SunMoon", "UltraSunUltraMoon"],
+    ["Colosseum", "XD"],
+    ["Stadium", "Stadium2"]
+  ]
+}
