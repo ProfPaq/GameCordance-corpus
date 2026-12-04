@@ -8,7 +8,8 @@ Reference SPECs:
   bccwj:PATH            BCCWJ short-unit frequency list (TSV, NINJAL); keyed by lemma
   hermitdave:PATH       OpenSubtitles 2018 list "word count" (hermitdave/FrequencyWords)
   wordfreq:LANG         wordfreq package; counts estimated from a nominal size (--nominal)
-  games:A,B,...         other games' tables in keyness/freq (run freq.py on them first)
+  games:A,B,...         other games' tables in --freq (run freq.py on them first)
+  games:*               every other game in --freq; games:*-A,B leaves A and B out too
 
 Statistics per word (f1, n1 = study counts; f2, n2 = reference counts):
   G2        log-likelihood (Rayson & Garside 2000), signed: + = more frequent in the game
@@ -62,10 +63,10 @@ def ref_bccwj(path):
     return counts, sum(counts.values())
 
 
-def ref_games(names, lang, freqdir):
+def ref_games(names, table, freqdir):
     counts = {}
     for g in names:
-        for w, r in read_freq(os.path.join(freqdir, g, lang + ".tsv")).items():
+        for w, r in read_freq(os.path.join(freqdir, g, table + ".tsv")).items():
             counts[w] = counts.get(w, 0) + r["freq"]
     return counts, sum(counts.values())
 
@@ -119,8 +120,16 @@ def main():
     elif kind == "bccwj":
         ref, n2 = ref_bccwj(arg); refname = "bccwj"
     elif kind == "games":
-        names = [g for g in arg.split(",") if g != a.game]
-        ref, n2 = ref_games(names, a.lang, a.freq); refname = "games-" + "+".join(names)
+        table = a.table or a.lang
+        if arg.startswith("*"):
+            skip = set(arg[2:].split(",")) if arg.startswith("*-") else set()
+            names = sorted(g for g in os.listdir(a.freq) if g != a.game and g not in skip
+                           and os.path.exists(os.path.join(a.freq, g, table + ".tsv")))
+            refname = "games-all" + ("-minus-" + "+".join(sorted(skip)) if skip else "")
+        else:
+            names = [g for g in arg.split(",") if g != a.game]
+            refname = "games-" + "+".join(names)
+        ref, n2 = ref_games(names, table, a.freq)
     else:
         sys.exit("unknown --ref kind: " + kind)
 

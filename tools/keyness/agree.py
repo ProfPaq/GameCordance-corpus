@@ -19,7 +19,7 @@ import argparse, collections, csv, os, sys
 from scipy.stats import spearmanr
 
 sys.path.insert(0, os.path.dirname(__file__))
-from freq import clean, tokens_ja, tokens_latin  # noqa: E402
+from freq import clean, messages, resolve, tokens_ja, tokens_latin  # noqa: E402
 
 
 def read_result(path):
@@ -27,21 +27,6 @@ def read_result(path):
         header = fh.readline().strip("# \n")
         rows = {r["word"]: r for r in csv.DictReader(fh, delimiter="\t")}
     return header, rows
-
-
-def aligned_messages(gdir, src, tgt):
-    names = sorted(f[len(src) + 1:-4] for f in os.listdir(gdir) if f.startswith(src + "_"))
-    for name in names:
-        ps, pt = (os.path.join(gdir, f"{l}_{name}.txt") for l in (src, tgt))
-        if not os.path.exists(pt):
-            continue
-        a = open(ps, encoding="utf-8").read().split("\n")
-        b = open(pt, encoding="utf-8").read().split("\n")
-        for x, y in zip(a, b):
-            x, y = x.strip(), y.strip()
-            if x in ("", "%null%") or y in ("", "%null%") or "ローカライズテスト" in x + y:
-                continue
-            yield x, y
 
 
 def main():
@@ -70,7 +55,8 @@ def main():
     df_s, df_t = collections.Counter(), collections.Counter()
     co_st = collections.defaultdict(collections.Counter)  # src key -> tgt word
     co_ts = collections.defaultdict(collections.Counter)  # tgt key -> src word
-    for x, y in aligned_messages(os.path.join(a.corpus, a.game), a.src, a.tgt):
+    gdir = os.path.join(a.corpus, a.game)
+    for _, (x, y) in messages(gdir, [resolve(gdir, a.src), resolve(gdir, a.tgt)]):
         S, T = toks[a.src](x), toks[a.tgt](y)
         df_s.update(S); df_t.update(T)
         for w in S & keys_s:
