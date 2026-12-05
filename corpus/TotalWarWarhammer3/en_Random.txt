@@ -1,0 +1,1686 @@
+- AP
+text_rejected
+text_rejected
+Adopt
+Assassinate
+Assassinate Wife
+Bribe
+Divorce
+Secure Promotion
+Marriage
+Spread Rumours
+Best ladder placement 1v1 naval
+Best all-time skill rating 1v1 naval
+Best ladder placement 2v2 naval
+Best all-time skill rating 2v2 naval
+Best ladder placement 3v3 naval
+Best all-time skill rating 3v3 naval
+Best ladder placement 4v4 naval
+Best all-time skill rating 4v4 naval
+Cancelled
+Siege weapons cannot join the battle as reinforcements
+Capture Point Battle
+Children:
+Land Battle
+Completed
+Construction Site
+DX11
+DX12 (BETA)
+text_rejected
+Construction slot||You can construct new buildings here.
+\\n\\nIf you leave this site undeveloped for too long, slums will appear.
+Units
+Base Food
+Settlements
+Characters
+Edicts
+Events
+Fertility
+Hordes
+Settlements
+Units
+Technologies
+Raiding
+Recent Battles
+Technology
+Units
+Base food
+Settlements
+Characters
+Edicts
+Province Events
+Region Events
+Fertility
+Hordes
+Settlements
+Units
+Raiding
+Recent Battles
+Technology
+Failed
+Unavailable in this campaign
+text_rejected
+Historic Battle
+text_rejected
+text_rejected
+text_rejected
+Base Food
+Settlements
+Characters
+Events
+Fertility
+Horde Buildings
+Horde Armies
+Raiding
+Stance
+Technology
+Units
+text_rejected
+text_rejected
+text_rejected
+text_rejected
+Naval Battle
+text_rejected
+text_rejected
+Base Food
+Settlements
+Events
+Fertility
+Hordes
+Settlements
+Raiding
+Recent Battles
+Technology
+Recruitment turns||The left-hand number shows the number of turns needed to recruit this unit.||The right-hand number shows the number of turns this unit takes to reach its recruiting Lord.||Lords can recruit units in the field. Recruited units are transported directly to his location.
+Scupper||Scupper unused ships to save upkeep costs. 
+September
+This ship is suffering attrition as it is on the high seas. Move the ship outside of the attritional area to prevent this from happening.
+Siege Battle
+Single
+[[col:red]]You cannot afford to demolish this building.[[/col]]
+[[col:red]]You cannot demolish settlements and ports, roads, or speciality buildings at their base levels.[[/col]]
+No recruitment points available
+Left-click to remove this building from the queue, right-click for further information.
+Left-click to remove this building from the queue.
+Left-click to construct this building, right-click for further information.
+Left-click to construct this building.
+Left-click to remove unit from queue, right-click for further information.
+Left-click to recruit this unit, right-click for further information.
+Left-click to recruit this unit
+[[col:red]]Cannot build[[/col]]
+You cannot afford to construct this. Cost:
+[[col:red]]Cannot build. This settlement is under siege.[[/col]]
+[[col:red]]You must repair the first building in the chain before constructing another.[[/col]]
+Cannot embark/disembark
+The land here is inaccessible.
+This fleet is too far from the shore or port.
+Cannot enlist Lord
+You have the maximum number of Lords already.
+There are no candidates from which to pick a Lord.
+Your fleet is already full, to recruit an admiral  you must scupper one of your ships.
+Your army is already full, to recruit a general  you must disband one of your units.
+You cannot afford to recruit a general. Cost:
+[[col:red]]Cannot recruit unit.[[/col]]
+There is no path available from this unit's place of recruitment to the recruiting force.
+You haven't got the required resource for recruiting this unit.
+[[col:red]]You have insufficient funds.[[/col]]
+You cannot recruit a unit here while you are under siege
+The recruitment building for this unit is damaged and must be repaired first.
+The population number is too low to recruit from, you will have to wait until it grows.
+{{tr:wh3_dlc23_cannot_recruit_unit_text}}
+You cannot recruit this unit until you have studied and mastered the required art for it.
+Undeveloped land||You can create new construction sites here.
+Damaged Building\\n\\n[[col:yellow]]Until repaired, this building's effects are diminished and it cannot be upgraded.[[/col]]
+Ruined Building\\n\\n[[col:yellow]]Until repaired, this building is ineffective.[[/col]]
+[[col:red]]You cannot demolish settlements and ports, roads, or speciality buildings at their base levels.[[/col]]
+Cannot disembark||You cannot disembark here, the land is inaccessible.
+Cannot enlist Lord||You already have a full quota of Lords.
+Cannot enlist a general||You have insufficient funds.
+Cannot repair||You have insufficient funds.||Disband an unused unit or increase taxes to raise funds. 
+Cannot repair||You can only repair ships at a port.
+Cannot repair||You have insufficient funds.||Disband an unused unit or increase taxes to raise funds. 
+Demolish building
+You can only own a limited number of these items. You currently have %d of %d.
+Left-click to select, right-click for further information
+In winter, units in enemy territory will suffer losses due to attrition. Move the unit outside of the enemy area to stop further attrition.
+[[col:red]]This unit is not replenishing because:[[/col]]
+[[col:red]]- Local effects[[/col]]
+[[col:red]]- There is no [[img:icon_general]][[/img]]Lord leading this army.[[/col]]
+[[col:red]]- It is under siege.[[/col]]
+[[col:red]]- You are bankrupt.[[/col]]
+[[col:red]]- There is a local food shortage.[[/col]]
+[[col:red]]- This army is in foreign territory.[[/col]]
+[[col:red]]- This navy is in hostile waters.[[/col]]
+{{tr:Unit_not_replenishing_09}}
+[[col:red]]- Enemy army in region is blocking replenishment.[[/col]]
+Disabled by low supply of
+[[col:green]]This army is in a friendly province.[[/col]]
+[[col:green]]This army is in a replenishment-boosting stance.[[/col]]
+Turns until this unit is fully replenished: 
+Turns until next entity added: 
+Troops replenished per turn: 
+Abandon settlement
+Abandon settlement||This will provide: {{tr:icon_treasury}} %d
+Abandon settlement||This will provide: [[img:%s]][[/img]]%d
+Drop Artillery or Engines||Drops your current siege engine or artillery piece.
+Blocked
+Board Ship||Your troops carry out a boarding action against the enemy ship.
+Loose Spacing||Loose spacing minimises casualties when under heavy fire, but makes the unit more vulnerable in melee and to charges. 
+Toggle Guard Mode||This will put your troops on the defensive. Guard mode makes your unit hold position. Even if an enemy unit routs, it will remain in position and hold the line.
+Ability details
+Disembark||Disembark from your ship.
+Toggle Mount||Mounted units will need to dismount to completely capture victory points.
+Drop Siege Equipment||Drops your current siege equipment.
+Instantly affects targets in area
+Only acts on targets when in area
+Toggle fire-at-will||Fire-at-will allows units to fire at enemies within range whenever they see fit. The effort of constantly firing and reloading quickly tires your troops, they will use their ammunition quickly, but not wisely.
+Formation attack||The unit will try to stay in formation when in melee. Melee defence will be slightly increased.
+Left-click to cancel targeting
+\\n[[col:red]](Cannot currently afford overcast)[[/col]]
+Left-click to activate
+Left-click to enable targeting
+Left-click to enable [[col:magic]]overcast[[/col]] targeting
+Toggle Loose Formation||Loose formation spreads units out, making them much harder to hit with missiles, but greatly reduces their ability to resist charges.
+Toggle Fire On/Off||When toggled off, the selected ship will stop firing and be unable to fire until toggled on again.
+[[col:red]][[img:ui/skins/default/ua_arrow_decrease_1.png]] Cannot move[[/col]]
+[[col:green]][[img:ui/skins/default/ua_arrow_increase_1.png]][[/img]] Freeze vigour[[/col]]
+[[col:red]]Kill Self[[/col]]
+[[col:red]]Major Casualties[[/col]]
+[[col:red]]Minor Casualties[[/col]]
+[[col:green]][[img:ui/skins/default/ua_arrow_increase_1.png]][[/img]] Unbreakable[[/col]]
+Release Animals||Unleash the beasts of war! The animals can only be released when you are close enough to the enemy, and will attack the closest unit to them.
+Toggle skirmish mode||In skirmish mode, units will keep a safe distance from the enemy. Skirmish tactics can be employed to slow an advancing enemy or distract specific units. Skirmish units are vulnerable to cavalry charges.
+Cannot target if
+Target if
+Disabled if
+Active if
+Cannot use if
+Can use if
+%d seconds / [[img:ui/skins/default/icon_cooldown.png]][[/img]]%d seconds
+Recharge if
+Achievement required
+Critical Failure
+Critical Success
+Failure
+[Placeholder]
+Opportune Failure
+Success
+Additional Content Required
+Affects
+Affects self
+Affects all %s within radius
+[[col:red]]Cannot embed [[img:icon_hero]][[/img]]Hero. This army already has the maximum number of units within it.[[/col]]
+PLACEHOLDER
+{{tr:agent_deployment_effects_warning}}
+[[col:red]]Cannot recruit. You are already fielding the current maximum number of this type of [[img:icon_hero]][[/img]]Hero.[[/col]]
+{{tr:agent_recruitment_click_to_recruit}}
+[[col:red]]You do not have enough population surplus here to raise a new host.[[/col]]
+[[col:red]]Cannot recruit. You have insufficient funds.[[/col]]
+[[col:red]]You have insufficient funds.[[/col]]
+[[col:red]]There are no agent candidates available to recruit.[[/col]]
+No settlement selected in which to recruit an agent.
+Not enough money - bodyguard will be depleted.
+Not enough money to commission full new bodyguard - the current one will be depleted.
+AI Control
+All
+All Units
+Allied
+Your Alliance
+Allied Winds of Magic recharge
+Allied troop count
+This unit is provided to them by their ally: %s
+This unit is provided to you by your ally: %s. If your alliance ends as a result of you or your ally breaking it, the unit will be disbanded.
+Ally
+Your allies at war with each other!
+Your ally declares war!
+Your ally has been attacked!
+Always
+This item or follower is currently assigned to %S.
+[[col:yellow]]Household member/object in transit. It will take effect as of the next turn.[[/col]]
+[[img:ui/skins/default/icon_vortex_damage_ap.png]][[/img]] Armour-piercing Vortex Damage: %d
+[[col:red]]You have recruited the maximum number of units into this army.[[/col]]
+\\n[[col:yellow]]This army is inside an enemy zone of control and cannot move. Attacking the enemy is its only option.[[/col]]
+Around self
+Left-click to research this technology. 
+You have already researched this technology.
+You are currently researching this technology.
+Left-click to set a goal for this technology.||The technologies required to unlock this will be researched automatically.
+Decreased cooldown for %S spells: %d%%
+At Peace
+At War
+Attacker
+East
+North
+South
+West
+In winter, armies will suffer losses due to attrition if they are in enemy territory. 
+Units in your army are immune from Winter attrition.
+This is an area of ATTRITION. Armies will suffer losses here due to the extreme heat.
+Units in your army are immune from desert attrition.
+Resilience||This unit is immune to the following types of [[img:icon_attrition]][[/img]]attrition:
+Ships that move here will suffer attrition
+4.0 discrete
+5.1 discrete
+6.1 discrete
+7.1 discrete
+8.1 discrete
+DirectSound 3D hardware
+Dolby surround
+Mono
+SRS Circle Surround
+Stereo headphones
+Stereo speakers
+Windows default
+Auto-resolve
+Auto-save
+Auto-save (Ironman)
+Auto-saving...
+[[img:ui/campaign ui/effect_bundles/barrier.png]][[/img]] Barrier
+Barrier health is depleted before unit health when taking damage. The barrier health will slowly replenish when not taking damage. Maximum barrier health is proportional to remaining unit health. 
+[[img:ui/skins/default/icon_vortex_damage.png]][[/img]] Base Vortex Damage: %d
+[[col:magic_barrier]]%.1f BP/s[[/col]]
+[[col:red]]Buildings cannot be dismantled after the deployment phase[[/col]]
+Dismantle||Dismantle this building for a refund of %d supplies
+Draw||The only winner here is the Blood God.
+%.1f HP/s
+Another ship is already heading to this destination. You will have to find an alternate landing point.
+%d/[[col:red]]%d[[/col]]
+Regroup position
+%d minutes
+Time remaining:
+Build Location||Select this location to build a defensive structure.
+Harmony: Yang
+Harmony: Yin
+Exiting battle in:
+Average CPU Framerate (main thread)
+Average CPU Framerate (render thread)
+Average GPU Framerate
+Do you want to exit the current benchmark?
+Exit Benchmark
+[[col:red]]Obstructed[[/col]]
+Bonus:
+You are attempting to manipulate a non-hostile agent into joining your faction. This is an act of war.\\nHow will you proceed?
+Manipulation Attempt
+Unable to expand. You must ensure you have a building in the previous slot and check there are no nearby characters blocking the expansion.
+{{tr:building_construction_requires_main_slot_upgrade}}
+Conversion cost due to local culture
+[[img:ui/skins/default/weapon_building_damage_modifier.png]][[/img]] This unit causes a large amount damage against buildings.
+[[img:ui/skins/default/weapon_building_damage_modifier.png]][[/img]] This unit causes a small amount damage against buildings.
+[[img:ui/skins/default/weapon_building_damage_modifier.png]][[/img]] This unit causes a medium amount damage against buildings.
+[[img:ui/skins/default/weapon_building_damage_modifier.png]][[/img]] This unit has a [[col:%s]]%+d%%[[/col]] damage multiplier against buildings.
+[[img:ui/skins/default/weapon_building_damage_modifier.png]][[/img]] This unit causes a very large amount damage against buildings.
+You don’t have enough [[img:icon_pop_surplus]][[/img]]population surplus.||Upgrade your settlements to increase your [[img:icon_growth]][[/img]]growth rate.
+[[col:red]]You need %n [[img:icon_pop_surplus]][[/img]]population surplus to order this construction.[[/col]]
+This unfinished building is damaged and all construction on it has halted. Select it and click the Repair button to fix it and continue the construction.
+[[col:yellow]]Cancelling the repair of this unfinished building will leave it in a damaged state. Construction on it will not start again until it has been repaired.[[/col]]
+No unfinished buildings are damaged 
+Click here to cancel repair of unfinished buildings.
+Repair unfinished building.
+Shots per volley
+Click this button to cancel any action on the currently selected item.
+You must select an item before using this button.
+Protective Stance||Your units will assume a defensive position, and will attempt to retreat if things get out of control.\\n\\nThis stance is usually more effective when you have missile superiority.\\n\\nExpect lower casualties on both sides.
+Aggressive Stance||Your units will try to rush the enemy. This stance is usually more effective when the enemy has missile superiority.\\n\\nRetreat will be more difficult for both sides.\\n\\nExpect higher casualties.
+Balanced Stance||When using the balanced battle stance, units will receive no bonuses or penalties.
+Aggressive Stance||Your units will try to rush the enemy. This stance is usually more effective when the enemy has missile superiority.\\n\\nRetreat will be more difficult for both sides.\\n\\nExpect higher casualties.
+Balanced Stance||When using the balanced battle stance, units will receive no bonuses or penalties.
+Protective Stance||Your units will assume a defensive position, and will attempt to retreat if things get out of control.\\n\\nThis stance is usually more effective when you have missile superiority.\\n\\nExpect lower casualties on both sides.
+Aggressive Stance||Your units will try to rush the enemy. This stance is usually more effective when the enemy has missile superiority.\\n\\nRetreat will be more difficult for both sides\\n\\nExpect higher casualties.
+Balanced Stance||When using the balanced battle stance, units will receive no bonuses or penalties.
+Protective Stance||Your units will assume a defensive position, and will attempt to retreat if things get out of control.\\n\\nThis stance is usually more effective when you have missile superiority.\\n\\nExpect lower casualties on both sides.
+This Lord's campaign does not feature an opening battle, are you sure you want to continue?\\n\\nSelect a Lord with a campaign introduction to learn the basics of Total War: WARHAMMER II.
+Sort by speciality
+Co-op
+Co-operative Long
+Co-operative Short
+Long Campaign
+Head to Head
+Prestige Victory
+Short Campaign
+Domination Campaign
+{{tr:public_order}} Details
+Siege Attacker||This unit can attack city gates, allowing you to instantly launch a siege battle without having to wait for towers or battering rams to be built.
+Can target
+Cancel
+This building is still being constructed, are you sure you wish to cancel construction?
+Cancel construction
+This building will be demolished once your turn has ended. Left-click to cancel the order.
+{{tr:cancel_demolish_building_once_settled}}
+This unit is in the process of being recruited, are you sure you wish to cancel recruiting it?
+Cancel Recruitment
+This building will be repaired once your turn has ended. Left-click to cancel repair order.
+[[col:red]]You cannot afford to repair this building.\\nCost: [[img:%s]][[/img]] %d [[/col]]
+You cannot start the game until the map has finished downloading.
+{{tr:cannot_build_insufficient_food}}
+[[col:red]]You have insufficient funds to order this construction.[[/col]]
+Required technology needs to be researched before this building can be constructed.
+[[col:red]]Main UI theme cannot be changed in this game mode.[[/col]]
+[[col:red]]This building cannot be demolished.[[/col]]
+\\n[[col:yellow]]You cannot enter an enemy zone of control unless making an attack.[[/col]]
+This [[img:icon_hero]][[/img]]Hero does not have enough movement range to reach the other army.
+You have insufficient funds to recruit this unit.
+Your recruitment queue is full, remove other items in order to queue this unit.
+[[col:red]]This army cannot reinforce during a lightning strike battle.[[/col]]
+\\n\\n(Cannot display projectile stats when multiple units are selected with different projectiles.)
+Faction Capital
+[[col:red]]You are losing control of '%s'. If control is lost, you will no longer be able to contest or gain victory tickets from this location[[/col]]
+[[col:yellow]]You must have '%s' under control to contest and gain victory tickets from this location[[/col]]
+[[col:yellow]]While '%s' is under your control, attackers will not be able to contest or gain victory tickets from this location[[/col]]
+[[col:red]]You are losing control of this location. If control is lost, you will no longer be able to contest or gain victory tickets from '%s'[[/col]]
+[[col:yellow]]You must have this location under control to contest and gain victory tickets from '%s'[[/col]]
+[[col:yellow]]While this location is under your control, attackers will not be able to contest or gain victory tickets from '%s'[[/col]]
+[[img:ui/skins/default/icon_distance_to_target.png]][[/img]]
+Maximum distance the spell can be cast.
+Imbues
+Maximum
+Minimum
+Current rank: 1 (maximum 6)||A character's rank shows their overall level of skill, with each star representing one rank level.||New rank levels are achieved by gaining experience. With each new level you will be able to pick additional skills.
+Current rank: 2 (maximum 6)||A character's rank shows their overall level of skill, with each star representing one rank level.||New rank levels are achieved by gaining experience. With each new level you will be able to pick additional skills.
+Current rank: 3 (maximum 6)||A character's rank shows their overall level of skill, with each star representing one rank level.||New rank levels are achieved by gaining experience. With each new level you will be able to pick additional skills.
+Current rank: 4 (maximum 6)||A character's rank shows their overall level of skill, with each star representing one rank level.||New rank levels are achieved by gaining experience. With each new level you will be able to pick additional skills.
+Current rank: 5 (maximum 6)||A character's rank shows their overall level of skill, with each star representing one rank level.||New rank levels are achieved by gaining experience. With each new level you will be able to pick additional skills.
+Current rank: 6 (maximum 6)||A character's rank shows their overall level of skill, with each star representing one rank level.||New rank levels are achieved by gaining experience. With each new level you will be able to pick additional skills.
+Experience gained at this level:
+Negative Factors
+Positive Factors
+[[img:icon_admiral]][[/img]]Admiral
+PLACEHOLDER
+PLACEHOLDER
+Deceased Character
+[[img:icon_general]][[/img]]Lord
+[[img:icon_overseer]][[/img]]Overseer
+[[img:icon_protagonist]][[/img]]Protagonist
+Retainer
+PLACEHOLDER
+PLACEHOLDER
+Province Conversion
+Province Conversion
+Bribery
+Counter-spying
+Apprehension
+Overseeing Army
+Overseeing Settlement
+Entertaining Lords
+Entertaining nobles
+Ambushes
+Coastal Assaults
+Field Attacks
+Field Defence
+Siege Attacks
+Siege Defence
+Paying Off
+Requesting Allegiance
+Naval Attacks
+Naval Defence
+Seducing
+Assassinations
+Scouting
+Army Sabotage
+Building Sabotage
+Spy Networks
+Spying
+Character Conversion
+Demoralising Armies
+Inciting Unrest
+Inspiring Armies
+Brother
+Lord
+Son
+Son & Heir
+HELP\\nCommand format: /command argument1 argument2 \\nYou can cycle through suggestions with the UP/DOWN keys, and press TAB to select a suggestion (for chat commands and player names).\\n\\nAvailable commands:\\n
+Type /help for a list of available chat shortcuts for your current game area.
+Ping placed
+[to team]
+Telestration message sent
+You are about to clear your advice history. Are you sure?
+Demolish
+Click to show on map
+The game failed to save to the cloud, is there enough space remaining?
+Game Save Failed
+Cloud storage remaining: %u%
+Changing to this battle type will result in kicking some players.\\n\\nAre you sure you wish to proceed?
+This will delete all selected files. Continue?
+This will only delete saves that currently display in the list for the selected playthrough. Continue?\\n\\nTo display all existing save files, cancel and use the Display All Saves button.
+Confirm Deletion
+You are about to exit a ranked battle lobby.\\n\\nAre you sure you wish to proceed?
+Are you sure you want to rematch this battle?
+Constant
+Contact
+Content Locked
+\\n\\n[[col:red]]This command has mandatory arguments so cannot simply be pressed.\\nYou must use the expression test text input at the bottom of the context viewer to test it out, entering the command and passing the correct parameters.[[/col]]
+Commands
+Context shortcuts:
+Database tables:
+Queries
+Search results:
+<Empty>
+Load Keys List
+Save Key List
+Cooldown
+text_rejected
+Corruption Details
+{{tr:corruption_tooltip}}
+Cost: {{tr:icon_money}}
+{{tr:public_order}} cost: [[img:icon_public_order]][[/img]]
+CPU
+CPU %d
+Created by
+Automatic
+by %s
+[[col:red]]Unable to recruit with unit caps enabled.[[/col]]
+\\n[[col:red]]Cannot recruit. Cannot overspend in match-made battles.[[/col]]
+\\n[[col:red]]Cannot recruit. Army is full.[[/col]]
+\\nDouble left-click to recruit
+\\n[[col:red]]Cannot recruit. Reinforcing army is full.[[/col]]
+\\nDouble left-click to remove unit
+Units in the army with the Mark of Slaanesh receive the following bonuses:
+Daemonic Influence
+Damage
+Damage Per Second
+Damaged
+Damages all %s within radius
+Day
+This ally has not requested your assistance in this war.
+Decline (breaks alliance with defender)
+Decrease experience
+Deteriorating
+Default
+Defeat
+Defender
+Delayed
+This option is limited to key battles in the demo. You must autoresolve this battle.
+Saving is temporarily disabled.||The game will autosave throughout the campaign.
+Demolish building||This will refund: {{tr:icon_treasury}} %d
+Demolish building||This will provide: [[img:%s]][[/img]]%d
+Description
+Ruins
+\\n\\n{{tr:disband_loyalty_explanation}}
+Disbanding
+Are you sure you wish to disband the selection?\\n\\nAny [[img:icon_general]][[/img]]Lords will be returned to the recruitment pool. Any [[img:icon_hero]][[/img]]Heroes will be permanently disbanded, regardless of immortality.
+Are you sure you want to change difficulty?
+Enemy forces have their AI disabled, but automatic behaviours such as melee combat reactions and fire-at-will still behave as normal.
+Easy
+Enemy forces have poor reaction times.\\n Thus making them easier to defeat.
+Your faction will gain [[img:icon_public_order]][[/img]]control and [[img:icon_money]][[/img]]upkeep bonuses, and enemy armies may attack rashly when you outnumber them.
+Enemy forces have very low reaction times, making them easier to defeat.
+Your faction will gain [[img:icon_public_order]][[/img]]control and [[img:icon_money]][[/img]]upkeep bonuses, and enemy armies may attack rashly when you outnumber them.
+Normal
+Enemy forces have lower reaction times.\\n Will try and evade Spells.\\n Offering a reasonable level of challenge.
+Enemy factions are not affected by significant penalties or bonuses and plan their moves with greater care.
+Enemy forces have low reaction times but try to evade Spells and offer a reasonable level of challenge.
+Enemy factions are not affected by significant penalties or bonuses and plan their moves with greater care.
+Hard
+Enemy forces are smarter, have decent reaction times.\\n Have a basic ranged targeting selection by differentiating between soft and armoured targets.\\n Will try and evade Spells.\\n Good tactics are essential.
+Enemy factions pay less for [[img:icon_money]][[/img]]upkeep and unit recruitment along with various additional bonuses.
+Enemy forces have normal reaction times and are smarter. They will try to evade Spells and use basic ranged targeting selection by differentiating between soft and armoured targets.
+Enemy factions pay less for [[img:icon_money]][[/img]]upkeep and unit recruitment along with various additional bonuses.
+Very Hard
+Even the lowliest enemy soldier is formidable.\\n Enemy forces have good reaction times.\\n A robust ranged targeting selection.\\n Will try and evade Spells and Artillery projectiles.\\n  Prepare for the fight of your life.
+With significantly lower [[img:icon_money]][[/img]]upkeep costs, enemy factions will field more armies and make swifter campaign progress while enjoying many other bonuses.
+Enemy forces have good reaction times, making even the lowliest soldier formidable! They will try to evade Spells and artillery projectiles, and use robust ranged targeting selection to pose a higher threat.
+With significantly lower [[img:icon_money]][[/img]]upkeep costs, enemy factions will field more armies and make swifter campaign progress while enjoying many other bonuses.
+Legendary
+With significantly lower [[img:icon_money]][[/img]]upkeep costs, enemy factions will field more armies and make swifter campaign progress while enjoying many other bonuses.\\n\\n[[col:red]]Orders cannot be issued when a battle is paused.[[/col]]
+With significantly lower [[img:icon_money]][[/img]]upkeep costs, enemy factions will field more armies and make swifter campaign progress while enjoying many other bonuses.\\n\\n[[col:red]]Orders cannot be issued when a battle is paused.[[/col]]
+Difficulty modifier
+There are no trade routes to declare an embargo against.
+There is no military access to cancel.
+There is no alliance to cancel.
+There is no trade agreement to cancel.
+Their hostage given:
+Your hostage held:
+Undiscovered Faction
+DirectX version changed. This will be applied when you next restart Total War: WARHAMMER II.
+You must be online to view DLC packs.
+You own all available DLC packs.
+To unlock %s you must own all products listed in one of the following collections:
+To unlock %s you must own all products listed in the following collection:
+Thank you. Please restart Total War: WARHAMMER II to download and play this DLC pack.
+DLC acquired
+Double left-click to zoom to this location.
+Duration
+To run DirectX® 12 (BETA) you must be running Windows 10 and have a DirectX® 12 compatible graphics card.
+Early
+Easy
+Event:
+Province:
+Seasons Remaining
+Current effects||Successfully completing missions and facing certain game events will trigger short-term effects upon your Clan or provinces.
+Effects
+enemy entities
+Enemy
+Enemy Winds of Magic recharge
+Enemy troop count
+entities
+Restricted for first turn
+Invalid chat command
+Chat Error||Failed to connect to chat room.
+Chat Error||Failed to create chat room.
+Chat Error||Invalid chat room.
+Quick save/load is now disabled as Ironman mode is enabled
+Concede Defeat
+End Trial
+You cannot save games when playing in Ironman mode; instead, the game will automatically save during the end turn process.
+Valiant Defeat
+Crushing Defeat
+Decisive Defeat
+Close Defeat
+Draw
+Pyrrhic Victory
+Heroic Victory
+Decisive Victory
+Close Victory
+(every second)
+(every %ds)
+[[col:yellow]] (EXCLUSIVE CONTENT)[[/col]]
+Exit theatre here
+Experience
+Unit experience required for next rank: %d
+Very Hard
+Explosive
+Exporting:
+Common
+Battle of
+Defeated by:
+Victory over:
+Farm
+[[img:ui/skins/default/fatigue.png]][[/img]] Vigour per second
+[[col:green]]Active[[/col]]
+[[col:green]]Active[[/col]]
+[[col:green]]Active[[/col]]
+[[col:red]]Exhausted[[/col]]
+[[col:red]]Debilitated[[/col]]
+[[col:red]]Debilitated[[/col]]
+[[col:green]]Fresh[[/col]]
+[[col:green]]Animated[[/col]]
+[[col:green]]Animated[[/col]]
+[[col:fatigue_tired]]Tired[[/col]]
+[[col:fatigue_tired]]Diminished[[/col]]
+[[col:fatigue_tired]]Diminished[[/col]]
+[[col:red]]Very tired[[/col]]
+[[col:red]]Drained[[/col]]
+[[col:red]]Drained[[/col]]
+[[col:fatigue_winded]]Winded[[/col]]
+[[col:fatigue_winded]]Fading[[/col]]
+[[col:fatigue_winded]]Fading[[/col]]
+You are unable to add anymore units of this type as you have reached the limit of %d per army.
+You cannot recruit this unit until you have a general in your army
+Left-click to select.\\nRight-click for information.\\nDouble left-click or drag to force to add.
+It is not possible to add any more units of this category as you have reached the limit of %d per army.
+This unit also counts towards the following unit caps:
+Units of this type are capped to %d per army.
+Left-click to select. \\nDouble left-click to remove.\\nRight-click for information.||Cards can be dragged to a new location to reorder them within the army.
+Left-click to select. \\nRight-click for information.||Cards can be dragged to a new location to re-order them within the army.
+Left-click to select. \\nDouble left-click to remove.||Cards can be dragged to a new location to reorder them within the army.
+The unit counts towards the following unit caps:
+You cannot add further units from the following sets as you have reached their cap:
+Load failed
+Other
+Any other miscellaneous sources.
+[[img:icon_hero]][[/img]]Hero Actions
+Building upkeep
+Civic
+Raiding
+Construction
+Diplomacy
+Expenses
+Fleet Upkeep
+Income
+Master
+Looting
+Military
+Mines
+Background income
+Event Outcomes
+Post-Battle Loot
+Raiding
+[PLACEHOLDER]
+Captives
+Recruitment
+{{tr:taxes}}
+Total Expenses
+Total Income
+Total Upkeep
+Trade
+Tribute
+Unit Upkeep
+Upkeep
+Vassals
+Expenses on covert actions initiated by your [[img:icon_hero]][[/img]]Heroes.
+Expenses on maintaining buildings.
+Income from armies using [[img:icon_raiding_stance]][[/img]]Raiding stance.
+Expenses on constructing and upgrading buildings.
+Expenses paid to your master of which you are a vassal.
+Income from plundering settlements.
+Income from other sources.
+Income from missions, random incidents and dilemmas.
+Income from winning battles.
+Income lost from enemy armies using [[img:icon_raiding_stance]][[/img]]Raiding stance.
+Income from ransoming captives.
+Expenses on recruiting new units.
+Income from buildings.
+Income from trade agreements made with other factions.
+Expenses on tributes paid to other factions.
+Expenses on maintaining units.
+Income from factions that are your vassals.
+Base income
+From trade route raiding
+Income from other sources.
+To others
+%S (turns remaining %d)
+Total from vassals
+%S
+Find Match
+[[img:ui/skins/default/modifier_icon_flaming.png]][[/img]]Fire Damage
+Flaming Attacks
+In transit
+En route to:
+{{tr:food_breakdown_header}}
+Consumption
+Production percent
+Production
+Forbidden Knowledge
+Transforms into: %s
+%d minutes
+Fortification
+[[col:yellow]] (FREE CONTENT)[[/col]]
+Friendly
+Friends
+{{tr:ownership_products_description_TW_WH3_BASE_GAME}}
+{{tr:ownership_products_description_TW_WH2_BASE_GAME}}
+{{tr:ownership_products_description_TW_WH2_BASE_GAME}} – {{tr:ownership_products_description_TW_WH2_DLC10_QUEEN_CRONE}}
+{{tr:ownership_products_description_TW_WH2_BASE_GAME}} – {{tr:ownership_products_description_TW_WH2_DLC11_VAMPIRE_COAST}}
+{{tr:ownership_products_description_TW_WH2_BASE_GAME}} – {{tr:ownership_products_description_TW_WH2_DLC12_PROPHET}}
+{{tr:ownership_products_description_TW_WH2_BASE_GAME}} – {{tr:ownership_products_description_TW_WH2_DLC13_HUNTER}}
+{{tr:ownership_products_description_TW_WH2_BASE_GAME}} – {{tr:ownership_products_description_TW_WH2_DLC14_SHADOW}}
+{{tr:ownership_products_description_TW_WH2_BASE_GAME}} – {{tr:ownership_products_description_TW_WH2_DLC15_WARDEN}}
+{{tr:ownership_products_description_TW_WH2_BASE_GAME}} – {{tr:ownership_products_description_TW_WH2_DLC16_TWILIGHT}}
+{{tr:ownership_products_description_TW_WH2_BASE_GAME}} – {{tr:ownership_products_description_TW_WH2_DLC17_SILENCE}}
+{{tr:ownership_products_description_TW_WH2_BASE_GAME}} – {{tr:ownership_products_description_TW_WH2_TOMB_KINGS}}
+Total War: Warhammer - 10th Anniversary
+{{tr:ownership_products_description_TW_WH3_BASE_GAME}} – {{tr:ownership_products_description_TW_WH3_CHAOS_DWARFS}}
+Total War: WARHAMMER III - Bhashiva
+{{tr:ownership_products_description_TW_WH3_BASE_GAME}} – {{tr:ownership_products_description_TW_WH3_DLC20_CHAMPIONS}}
+Total War: WARHAMMER III - Lords of the End Times
+{{tr:ownership_products_description_TW_WH3_BASE_GAME}} – {{tr:random_localisation_strings_string_mirror_of_madness}}
+{{tr:ownership_products_description_TW_WH3_BASE_GAME}} – Omens of Destruction
+{{tr:ownership_products_description_TW_WH3_BASE_GAME}} – {{tr:ownership_products_description_TW_WH3_SHADOWS_OF_CHANGE}}
+{{tr:ownership_products_description_TW_WH3_BASE_GAME}} – Thrones of Decay
+{{tr:ownership_products_description_TW_WH3_BASE_GAME}} – Tides of Torment
+{{tr:ownership_products_description_TW_WH1_BASE_GAME}}
+{{tr:ownership_products_description_TW_WH1_BASE_GAME}} – {{tr:ownership_products_description_TW_WH1_BEASTMEN}}
+{{tr:ownership_products_description_TW_WH1_BASE_GAME}} – {{tr:ownership_products_description_TW_WH3_BLOODPACK}}
+{{tr:ownership_products_description_TW_WH1_BASE_GAME}} – {{tr:ownership_products_description_TW_WH1_BRETONNIA_FREE}}
+{{tr:ownership_products_description_TW_WH1_BASE_GAME}} – {{tr:ownership_products_description_TW_WH1_LORDS_AND_UNITS_1}}
+{{tr:ownership_products_description_TW_WH1_BASE_GAME}} – {{tr:ownership_products_description_TW_WH1_LORDS_AND_UNITS_2}}
+{{tr:ownership_products_description_TW_WH1_BASE_GAME}} – {{tr:ownership_products_description_TW_WH1_NORSCA}}
+{{tr:ownership_products_description_TW_WH2_BASE_GAME}} – {{tr:ownership_products_description_TW_WH2_TWA_03_RAKARTH}}
+{{tr:ownership_products_description_TW_WH1_BASE_GAME}} – {{tr:ownership_products_description_TW_WH1_WOOD_ELVES}}
+Full
+Left-click to order upgrade, right-click for further information.
+Left-click to select, right-click for further information.
+Game aborted
+(with oil)
+[[col:red]]The Legendary Lord's name must be set before starting the campaign.[[/col]]
+16x
+2x
+4x
+8x
+FXAA
+FXAA
+TAA
+TAA High
+Customised
+WARNING! Graphics memory is running low. The graphics are being downgraded for this session. You can tick the “unlimited video memory” box in advanced graphics options to override the downgrade by using system memory for graphics, but slowdowns may happen if you don’t have much system memory. If that happens, un-tick the box and reduce the texture quality setting.
+Low
+Ultra
+Extreme
+Anisotropic 16x
+Anisotropic 2x
+Anisotropic 4x
+Anisotropic 8x
+Bilinear
+Trilinear
+High
+Low
+Medium
+Off
+On
+Ultra
+Very High
+Go to store page
+Go to Microsoft Store
+Go to store page
+In order to play the Mortal Empires campaign, you must have Total War: WARHAMMER in your Steam library. 
+The new settings will be applied once the game has been re-started.
+Ground
+Terrain
+Growth per turn
+Only [[img:vanguard]][[/img]]vanguard units can deploy outside your army's deployment area.
+text_rejected
+Happy
+Hard
+Heir
+Race-Specific Mechanics
+Warhammer 1
+Warhammer 2
+Warhammer 3
+???
+Permanent
+High
+This is the placeholder unit caps highlight text. If this is still here see Sean Macdonald.
+New to Total War: WARHAMMER II, some characters have a selection of mounts and upgrades available to them. Selecting these icons will assign the chosen mount and upgrades for the battle ahead.
+[[img:icon_hp]][[/img]]Hit points replenished per turn: 
+Affects 1 Entity
+Affects %d Entities
+Studying:
+Turns until completion:
+Imbued
+Imperium
+Importing
+Host's game version differs from yours, you will not be able to join this game
+Increase experience
+Improving
+Indestructible
+Influence:
+You can still experience offline features.\\nTo experience all features of Total War: WARHAMMER III, please connect to the internet and restart the game.
+If you need assistance, please visit the support page: https://www.totalwar.com/support
+YOU APPEAR TO BE OFFLINE
+A player has an invalid army setup
+Your army setup is invalid.
+[[col:red]]Invalid target.[[/col]]Valid targets: 
+[[col:red]]Target too close.[[/col]]
+[[col:red]]Manual saves are not allowed during a campaign. [[/col]]
+Ironman mode will remove the ability to manually save the game.
+combat even
+Unit losing
+Unit losing decisively
+Unit losing slightly
+Unit winning
+Unit winning decisively
+Unit winning slightly
+Not in combat
+Large
+{{tr:uied_component_texts_localised_string_dy_men_large_Tooltip_1f001c}}
+{{tr:uied_component_texts_localised_string_dy_men_large_Tooltip_1f001c}}
+Late
+Left-click to view in Building Browser.
+Left-click to copy message
+\\nLeft-click to pin info panel
+Level
+Limited
+Load Campaign Game
+Loading characters has been disabled for this battle. This can be enabled in map setup by the host.
+Load failed
+Load Hero
+Load Settings
+Load Lord
+Load Preset
+Load succeeded
+This unit is a loaded character
+Lock in Race
+text_rejected
+Low
+[[img:ui/skins/default/modifier_icon_magical.png]][[/img]]Magical Damage
+Main Army
+Map-wide
+Marked for demolishing
+Mass
+[[col:red]]You must select a game mode before searching for a match[[/col]]
+max:
+Medium
+Melee Attack
+Melee Defence
+m
+m/s
+Mid-day
+Garrison Army
+Garrison Fleet
+Pirate Fleet
+Legio
+Classis
+Rebel Army
+Transport Fleet
+Mirror of Madness
+Miscast chance
+There is a chance that when an upgrade spell is cast, a miscast will occur, damaging the caster.
+\\n\\nDamage value shown is damage over %u seconds
+You cannot load this save game. You require DLC to access the following faction: %s
+You cannot load this save game. You are missing the following mods:\\n\\n
+Armour Piercing||The damage of armour-piercing weapons mostly ignores the target's armour, making them the ideal choice against heavily-armoured enemies. They often inflict less damage in total though, making them less efficient against weakly armoured targets.
+Bonus vs. Infantry||This unit inflicts additional damage and has an increased chance of a hit when fighting enemies that are man-sized or smaller.
+Bonus vs. Large||This unit inflicts additional damage and has an increased chance of hitting enemies that are cavalry-sized or larger.
+Directional Shield||This unit has a 360 degree [[img:ui/skins/default/modifier_icon_directional_shield.png]][[/img]]Directional Shield which blocks small arms missile fire based on which side the unit has been hit from:\\n\\nThe [[b]][[col:white]][[img:icon_missile_block_chance]][[/img]] Missile Block Chance[[/col]][[/b]] of each side is:\\n[[img:icon_shield_gold]][[/img]]%d%% at the front\\n[[img:icon_shield_silver]][[/img]]%d%% at the sides\\n[[img:icon_shield_bronze]][[/img]]%d%% at the rear
+Flaming Attacks||This unit inflicts flaming attacks. Units hit by flaming attacks heal at half the usual rate whilst [[img:UI/skins/default/modifier_icon_flaming.png]][[/img]] 'on fire’ and sustain additional damage if vulnerable to fire. \\n It also adds a [[img:ui/skins/default/weapon_building_damage_modifier.png]][[/img]] [[col:green]]+50%[[/col]] damage multiplier against buildings.
+Magical Attacks||This unit inflicts magical attacks which can harm units that are protected from regular physical attacks.
+Shielded||This unit has a shield and will block %d%% of all small-arms missile fire hitting it from the front.
+This character will modify the following unit caps:
+{{tr:morale}}
+[[col:red]]Deserting[[/col]]
+[[col:red]]Deserting[[/col]]
+[[col:red]]Disparate[[/col]]
+[[col:green]]Amassing[[/col]]
+[[col:green]]The Raucous Host![[/col]]
+[[col:green]]The Raucous Host![[/col]]
+[[col:red]]Running Amok[[/col]]
+[[col:red]]Broken[[/col]]
+[[col:red]]Unstable[[/col]]
+[[col:red]]Crumbling[[/col]]
+[[col:red]]Unstable[[/col]]
+[[col:red]]Unstable[[/col]]
+[[col:red]]Crumbling[[/col]]
+[[col:green]]{{tr:confident}}[[/col]]
+[[col:green]]{{tr:confident_daemonic}}[[/col]]
+[[col:green]]{{tr:confident_undead}}[[/col]]
+[[col:green]]{{tr:confident_daemonic}}[[/col]]
+[[col:green]]{{tr:confident_daemonic}}[[/col]]
+[[col:green]]{{tr:confident_undead}}[[/col]]
+[[col:green]]Eager[[/col]]
+[[col:green]]Eager[[/col]]
+[[col:green]]Strong Binding[[/col]]
+[[col:green]]Eager[[/col]]
+[[col:green]]Eager[[/col]]
+[[col:green]]Strong Binding[[/col]]
+[[col:red]]Fighting to the death[[/col]]
+[[col:green]]Impetuous[[/col]]
+[[col:green]]Impetuous[[/col]]
+[[col:green]]Impetuous[[/col]]
+[[col:green]]Impetuous[[/col]]
+[[col:green]]Impetuous[[/col]]
+[[col:green]]Impetuous[[/col]]
+[[col:red]]Routing[[/col]]
+[[col:red]]Unstable[[/col]]
+[[col:red]]Unstable[[/col]]
+[[col:red]]Shaken[[/col]]
+[[col:red]]Shaken[[/col]]
+[[col:red]]Weak Binding[[/col]]
+[[col:red]]Shaken[[/col]]
+[[col:red]]Shaken[[/col]]
+[[col:red]]Weak Binding[[/col]]
+[[col:red]]Shattered[[/col]]
+[[col:red]]Shattered[[/col]]
+[[col:red]]Disintegrating[[/col]]
+[[col:red]]Banished[[/col]]
+[[col:red]]Banished[[/col]]
+[[col:red]]Disintegrating[[/col]]
+[[col:green]]{{tr:steady}}[[/col]]
+[[col:green]]{{tr:steady_daemonic}}[[/col]]
+[[col:green]]{{tr:steady_undead}}[[/col]]
+[[col:green]]{{tr:steady_daemonic}}[[/col]]
+[[col:green]]{{tr:steady_daemonic}}[[/col]]
+[[col:green]]{{tr:steady_undead}}[[/col]]
+[[col:red]]Surrendered[[/col]]
+At the current rate of decline, this army will rebel in %n turns.
+{{tr:morale_waaagh}}
+{{tr:morale_waagh_army_tooltip}}
+[[col:red]]{{tr:wavering}}[[/col]]
+[[col:red]]{{tr:wavering_bound_fire_daemon}}[[/col]]
+[[col:red]]{{tr:wavering_undead}}[[/col]]
+[[col:red]]{{tr:wavering_daemonic}}[[/col]]
+[[col:red]]{{tr:wavering_daemonic}}[[/col]]
+[[col:red]]{{tr:wavering_undead}}[[/col]]
+Mouse-over
+You cannot declare war against your multiplayer co-op partner.
+text_rejected
+Your co-op partner has been defeated, the game will end now.
+Members of each team will take their turns simultaneously
+To change this setting you must have multiple teams where at least one has multiple players
+Players preventing ready up:
+\\n[[img:ui/skins/default/fe_news_navigation.png]][[/img]] %s
+Ready
+[[col:red]]An AI player has been assigned an army that is already taken. Please assign it another before declaring readiness.[[/col]]
+[[col:red]]AI players must have some infantry or artillery units capable of assaulting fortifications.[[/col]]
+[[col:red]]Army has no units that can capture victory points[[/col]]
+[[col:red]]The battle type selected doesn't match the map selected.[[/col]]
+[[col:red]]Your selected faction can not be on the same team as the following factions currently in this team:[[/col]]
+\\n\\n[[col:red]]These are the factions that are valid for you to select to be on this team currently:[[/col]]
+[[col:red]]You cannot start the game with an empty player slot[[/col]]
+[[col:red]] A player has selected a faction which has been defeated. Campaign games cannot be resumed with a defeated faction.[[/col]]
+[[col:red]]Multiple players have the same faction selected. All faction selections must be unique.[[/col]]
+[[col:red]]A player has selected a faction that cannot participate in this campaign type. All faction selections must be able to play the campaign.[[/col]]
+[[col:red]]Free-For-All requires 4 teams[[/col]]
+[[col:red]]You must have at least one human player involved in the battle.[[/col]]
+[[col:red]]The selected army is already taken. Please select another before declaring readiness.[[/col]]
+[[col:red]]You cannot declare readiness as your army containes a loaded character. Loading characters has been disabled for this battle.[[/col]]
+[[col:red]]You cannot declare readiness as you have too many units for this battle.[[/col]]
+[[col:red]]You cannot declare readiness as your army has more than one Lord.[[/col]]
+[[col:red]]AI faction not set[[/col]]
+[[col:red]]You must select units for the AI armies before declaring readiness.[[/col]]
+[[col:red]]You must add a Lord before starting the battle.
+[[col:red]]Player faction set[[/col]]
+[[col:red]]No map has been selected[[/col]]
+[[col:red]]You cannot declare ready as you have no opposition[[/col]]
+[[col:red]]You must select some reinforcing units.[[/col]]
+[[col:red]]You must select some infantry or artillery units capable of assaulting fortifications.[[/col]]
+[[col:red]]You must select some units before declaring readiness.[[/col]]
+[[col:red]]Unable to declare readiness as a player has spent too much on their army setup.[[/col]]
+[[col:red]]You cannot ready up as a spectator, you must wait for the participating players.[[/col]]
+[[col:red]]You cannot declare ready as there are not enough players to begin this battle.[[/col]]
+[[col:red]]You cannot declare readiness as there are too many players for the selected map.\\nEither change the map or remove some players.[[/col]]
+[[col:red]]You cannot declare readiness as your army exceeds the unit caps.[[/col]]
+The Realm of Chaos (Sandbox)
+Play Battle
+You have run out of time and your turn is over.
+Time's up!
+Waiting for players...
+Can only request this action through this faction's master: 
+Affects allies in range
+Affects enemies in range
+You are not authorised to play
+You cannot join this game as the host does not have permission to play on this map.
+There was a desync in the game, exiting...
+You cannot join this game as you do not own the necessary content.
+You have lost connection to the game. 
+Failed to host game
+The host has left the game
+Failed to host game
+Incompatible data
+Incompatible executable version
+Incorrect version of map
+Map not found
+Incompatible mod version
+There is a disconnection to the online service
+Failed to join the selected game
+Failed to join game: Game in progress
+Failed to join game: Unspecified error
+Failed to join game: Game full
+Failed to join game: Game not found
+Failed to join game: Incompatible versions
+Failed to join game: Incompatible avatar product
+Failed to join game: Invalid game code
+Failed to join game. Failed to find required save game.
+Failed to join game: No response from host
+Failed to join game: Player statistics unavailable
+Failed to join game: Invalid password specified
+Failed to join game: Rejected by host
+Failed to join game: System busy
+Failed to join game: Connection timed out
+Sorry, you’re currently prevented from playing the online multiplayer game.
+The host kicked you from the game.
+text_rejected
+Sorry, you’re currently prevented from playing with people on platforms other than Xbox Live.
+text_rejected
+You have been disconnected from Steam. Please restart Steam to continue.
+Error
+You cannot resume a game in which you were not originally involved.
+Confirm quit?
+Confirm quit? The game will end for everyone.
+You were kicked from the game due to the host selecting a DLC-specific map you do not own.
+A synchronisation error has occurred; the game will now end.
+The host has left the game.
+If you choose not to wait, the game will end for everyone
+You were kicked by the host.
+Client left the game
+One or more players are not responding; would you like to continue waiting or leave the game?
+One or more players are not responding; would you like to continue waiting or drop them?
+has been defeated.
+has been dropped from the game.
+has been dropped from the game; the game will now end.
+has left the game.
+\\n\\nWarning: This player will no longer be able to join any future saves made from this point onwards!
+has left the game; the game will now end.
+Failed to load multiplayer save.
+Connection to platform was lost.
+has been kicked from the game due to VAC authentication failure.
+You were kicked from the game due to VAC authentication failure.
+Waiting for a response from a network player.
+You have lost connection to the game. 
+Neutral
+Never
+[[col:link]]Click here for more information about this new content.[[/col]]
+New Objective
+Night
+No
+No repairs required
+Minimal
+Normal
+Number of breaches
+Number of Projectiles
+Occupied building
+Disabled
+Enabled
+1 minute
+The defending force has complied with your demand of surrender!
+Surrender Accepted
+The attacking force demands that you surrender!
+Surrender Demanded
+The defending force refuses to comply with your demand of surrender!
+Surrender Refused
+Feels oppressed by
+Other
+Outbreak chance
+(over %ds)
+Starting a new game on legendary will overwrite your current legendary save. Do you still want to continue?
+Overwrite existing legendary save?
+You are attempting to save over an existing file, overwrite it?
+Overwrite File?
+Owner:
+Recharges in %d seconds
+[[col:link]]Click here for more information about this patch.[[/col]]
+Per Entity
+Per Second
+Performer
+Phase
+Destroys Ammunition
+Replenishes Ammunition
+Ping added by: 
+Attack here!
+Defend here!
+Move here!
+No ping
+Attention!
+Look here!
+Play Battle
+has disconnected.
+Cannot attack your multiplayer cooperative ally.
+text_rejected
+Battles finished
+Battles lost
+Battles started
+Battles won
+Total troops killed or captured
+Best ladder placement 1v1 land
+Best all time skill rating 1v1 land
+Best ladder placement 2v2 land
+Best all time skill rating 2v2 land
+Best ladder placement 3v3 land
+Best all time skill rating 3v3 land
+Best ladder placement 4v4 land
+Best all time skill rating 4v4 land
+text_rejected
+Best streak
+Campaign battles fought personally
+Campaign land battles lost
+Campaign land battles won
+Campaign naval battles lost
+Campaign naval battles won
+Campaigns completed
+Number of decisive victories
+Enemy Lords killed
+Enemy ships sunk
+Most enemy units wiped out
+Most friendly units rallied
+Lords lost
+Troops lost
+Most troops killed in a battle
+Most troops lost in a battle
+Number of consecutive land battles won
+Number of consecutive naval battles won
+Ranked land battles lost
+Ranked land battles won
+Ranked naval battles lost
+Ranked naval battles won
+Ships lost
+Troops killed in battle (friend or foe)
+Total multiplayer land battles completed
+Total multiplayer land battles won
+Total multiplayer naval battles completed
+Total multiplayer naval battles won
+This player has withdrawn. Their units have been shared amongst the remaining players in the team.
+This player has withdrawn, the AI will take control of their army.
+Points needed for next ability: %d/%d
+%s cost:
+Port
+Terrifying
+Mighty
+Strong
+Moderate
+Weak
+Feeble
+Strength Rank
+This is their faction's strength ranking, rated against all existing factions.
+This is your faction's strength ranking, rated against all existing factions.
+Auto-resolve
+Dismiss
+Maintain Siege
+Play as AI
+Play Battle
+Retreat
+Spectate
+Support Attacker
+Support Defender
+Undecided
+Constructing siege items: %d\\nConstructed siege items: %d
+\\nCap: %d
+{{tr:prebattle_banners}}
+{{tr:prebattle_description_tunnel_intercept}}
+{{tr:prebattle_description_tunnel_intercepted}}
+Settlement garrison
+You cannot save before a battle when playing Ironman mode
+Defection!
+Some of your armies have defected and will now oppose you on the battlefield!
+Some of the enemy's armies have defected and will now join you on the battlefield!
+Some of the enemy's armies have defected and will join you on the battlefield, however some of yours have also defected and will now oppose you!
+reinforcements
+{{tr:prebattle_title_ambush}}
+{{tr:prebattle_title_default}}
+Discovered!
+{{tr:prebattle_title_intercept}}
+{{tr:prebattle_title_intercepted}}
+Intercepted by Settlement!
+{{tr:prebattle_title_tunnel_intercept}}
+{{tr:prebattle_title_tunnel_intercepted}}
+{{tr:prebattle_underground_terrain_type}}
+Predicted income
+This is the amount of {{tr:icon_income}}income you are expected to receive in the next turn.
+Sublime
+Majestic
+Respected
+Moderate
+Weak
+Feeble
+Producing
+Projectile Range
+Province:
+Current {{tr:public_order}}
+Extra downloadable content is required to join this game.
+{{tr:queued_building_blocked_by_stance}}
+Quick Save
+You are about to quit this battle. Are you sure?
+Quit Battle
+Quit Replay
+Skip Battle
+[[col:dark_r]]As you cannot withdraw from this battle, conceding defeat will lose the entirety of this force![[/col]]
+This will exit to the main menu. Are you sure?
+You are about to quit the game. Are you sure?
+If you quit now you will lose all unsaved progress
+If you quit now, the game will continue in your absence and you will no longer be able to join any future saves made from this point onwards!
+Raided
+Random
+Effect Range
+Ranged Damage
+Reason:
+{{tr:rebel_faction_name_override}}
+[[col:red]]Recharge blocked[[/col]]
+[[img:ui/skins/default/icon_cooldown.png]][[/img]]Ability Recharge (seconds)
+\\n\\n[[col:red]]Recharge blocked[[/col]]
+\\n\\n[[col:green]]Recharge improved[[/col]]
+[[col:red]]Charge depleted[[/col]]
+Recharge: 1 power per %S seconds
+Recharges while %s
+Recruitment Cost
+This unit can be recruited from:
+Once recruited, joining this army will take additional turns:
+This unit is unavailable for the following reasons:
+Recycling these units will award %d [[img:icon_growth_juice]][[/img]]Growth Juice
+Recycling
+Are you sure you wish to recycle the selection?
+The host has reduced the maximum unit setting causing some to be removed from your setup.
+You have reduced the maximum unit setting, causing some to be removed from your setup.
+Settlement
+Region:
+Any arrows indicate forces that can reinforce this army in battle.
+Default funds for battles involving reinforcements are scaled based on the number of players in a team
+Reinforcements
+The balance of total available Magic for each alliance.
+Trustworthiness
+Repair\\n\\nIf you do not repair this building, it will slowly repair itself over time.\\n\\nCost to repair: {{tr:icon_treasury}} %d
+Repair\\n\\nIf you do not repair this building, it will slowly repair itself over time.\\n\\nCost to repair: [[img:%s]][[/img]] %d
+This unit can replenish %d %s (up to [[col:red]]%d[[/col]])
+Requires Ally Target
+Requires Enemy Target
+Requires Ground Target
+Requires Self Target
+Requires target
+Fire Resistance: [[col:green]]%+d%%[[/col]]||Damage of [[img:ui/skins/default/modifier_icon_flaming.png]][[/img]]flaming attacks is reduced by this amount.
+Spell resistance: [[col:%s]]%+d%%[[/col]]||Damage of [[img:ui/skins/default/modifier_icon_magical.png]][[/img]]spells and magical abilities is reduced by this amount.
+Spell Resistance: [[col:%s]]%+d%%[[/col]]||Damage of [[img:ui/skins/default/modifier_icon_magical.png]][[/img]]spells and magical abilities is increased by this amount.
+Missile Resistance: [[col:%s]]%+d%%[[/col]]||Damage of missile attacks is reduced by this amount.
+Missile Resistance: [[col:%s]]%+d%%[[/col]]||Damage of missile attacks is increased by this amount.
+Physical Resistance: [[col:%s]]%+d%%[[/col]]||Damage of non-magical attacks is reduced by this amount.
+Physical Resistance: [[col:%s]]%+d%%[[/col]]||Damage of non-magical attacks is increased by this amount.
+Ward save: [[col:%s]]%+d%%[[/col]]||Any type of damage is reduced by this amount.
+Ward save: [[col:%s]]%+d%%[[/col]]||Any type of damage is increased by this amount.
+Resource
+Exporting:
+Increasing trade routes will increase the percentage of this resource you can export.
+A trade route is required to export this resource.
+Importing from:
+Long term partnership: {{tr:icon_income}}%n||As this trade agreement is long-standing, a bonus to the trade income is being supplied. This will slowly increase over time.
+[[col:red]]This resource has not yet been acquired.[[/col]]
+Tariffs: {{tr:icon_income}} %n||Tariffs are taxes imposed on foreign merchants that visit your realm to trade. These are not affected by tradable resources and provide a base income from every trade agreement you have.
+Resource value: {{tr:icon_money}}
+Restart demo
+resync
+Retreat
+Reveal
+Right-click to view in Building Browser
+Right-click for further information.
+\\nRight-click to pin info panel
+Right-click to view in the [[img:ui/skins/default/icon_spell_browser_02.png]][[/img]]Unit & Spell Browser.
+Ritual Completed
+Road
+April
+August
+December
+Early April
+Early August
+Early December
+Early February
+Early January
+Early July
+Early June
+Early March
+Early May
+Early November
+Early October
+Early September
+February
+January
+July
+June
+Late April
+Late August
+Late December
+Late February
+Late January
+Late July
+Late June
+Late March
+Late May
+Late November
+Late October
+Late September
+March
+May
+November
+October
+September
+Ruined
+Sanitation
+Save Failed
+Save Settings
+[[col:yellow]]This save file was made on an older version of the game. It will function, but you may experience odd or unexpected behaviour due to recent updates to the game.[[/col]]
+Save Preset
+Save succeeded
+Insufficient suitable enemy units to take this tour.
+Insufficient suitable player units to take this tour.
+Tour cannot be taken in an ambush battle.
+Tour can only be taken in a standard land battle.
+Tour can only be taken in battle.
+Tour cannot be taken if main battle phase is not underway.
+Tour cannot be taken if battle is not in deployment or main combat phase.
+Tour can only be taken in a major siege battle.
+Tour can only be taken in a minor settlement battle.
+Tour can only be taken in a standard land battle.
+Tour cannot be taken in multiplayer mode.
+Tour can only be taken if the player is attacking.
+Tour can only be taken if the player is defending.
+Tour can only be taken during deployment.
+Suitable combat area not found.
+[[col:red]](Contested)[[/col]]
+(Controlled)
+[[col:red]](Hostile)[[/col]]
+(Neutral)
+(Shared)
+text_rejected
+seconds
+s
+Self
+Settlement:
+No spy information available
+Settlement Strength
+text_rejected
+This ship was captured by the enemy!
+This ship was destroyed in battle.
+The general of this ship was killed in battle.
+Shortcut
+[[img:ui/skins/default/icon_stat_reload_time.png]][[/img]] Reload Time
+Shots per volley
+This settlement's garrison has run out of supplies and is suffering [[img:icon_attrition]][[/img]]attrition.
+Turns remaining before garrison will run out of supplies:
+\\nTurns remaining before surrender:
+The number of siege vehicles available is based on the number of infantry units you have. \\n Overall:
+%+d%
+Current level:
+\\n\\n[[col:red]]Automatically granted at rank %d.[[/col]]
+\\n\\n[[col:red]]Available after spending %d skill points in the previous group.[[/col]]
+\\n\\n[[col:red]]Available at rank %d.[[/col]]
+\\n\\n[[col:red]]This quest will automatically begin at rank %d.[[/col]]
+\\n\\n[[col:red]]Available after unlocking "%S".[[/col]]
+\\n\\n[[col:red]]Available after spending %d skill points on the previous skill.[[/col]]
+Next level:
+points in
+Requires
+Skip Battle
+Immigrant percent
+Small
+{{tr:uied_component_texts_localised_string_dy_men_small_Tooltip_180019a}}
+{{tr:uied_component_texts_localised_string_dy_men_small_Tooltip_180019a}}
+(max: %d)
+all
+Spectators
+Spell details
+Spell Mastery: %d%%||How adept this unit is at casting spells
+The target is outside of range of the ability
+Spread over %d Entities
+Food consumption from region: %n
+Food stolen from region: %n
+Start Battle
+[[img:ui/skins/default/modifier_icon_armour_piercing.png]][[/img]]Armour-piercing damage
+Base damage
+Base reload time
+Base value
+Bonus vs. Cavalry
+[[img:ui/skins/default/modifier_icon_bonus_vs_large.png]][[/img]]Bonus vs. Large
+[[img:ui/skins/default/modifier_icon_bonus_vs_infantry.png]][[/img]]Bonus vs. Infantry
+(can damage buildings)
+[[img:ui/skins/default/icon_explosive_damage.png]][[/img]] Base Explosive Damage
+[[img:ui/skins/default/icon_stat_explosive_armour_piercing_damage.png]][[/img]] Armour-piercing Explosive Damage
+Troop HP
+Mount HP
+Reload Time
+Shield value
+Total Missile Damage
+XP bonus
+Can change religion
+Already changed religion
+Cannot change religion, not enough support
+Target
+Minimal
+Low
+Normal
+High
+Extortionate
+text_rejected
+Requires 1 technology
+Research rate:
+Disabled by
+Required buildings
+Requires additional technologies
+Requires technology
+Requires %d or more technologies
+test
+[[col:red]]The selected item may not be demolished.[[/col]]
+Encampment
+None
+Escalation level 1
+Escalation level 2
+Level 01
+Level 02
+Level 03
+Level 04
+No escalation
+days
+hours
+This setup is too expensive.
+This setup contains too many units of a particular type.
+Additional Content Available
+Replace Lord
+{{tr:disband_tooltip}}
+Expand your Total War: WARHAMMER II experience with: %S\\n\\nLeft-click to go to the Steam store page.
+Free content available!
+Incoming Healing Modifier||[[img:icon_healing_power]][[/img]] Incoming Healing Modifier alters the effectiveness of all healing received from spells and abilities.\\n\\n[[img:bullet_point]][[/img]]100% is the default healing rate.\\n[[img:bullet_point]][[/img]]Modifying this stat affects the default healing rate.\\nFor example: [[i]]200% doubles the effectiveness of healing received.[[/i]]\\n[[img:bullet_point]][[/img]][[img:icon_dmg_flaming]][[/img]]Flaming Attacks halve the Incoming Healing Modifier of affected units.
+[[col:red]]You cannot replace a Lord with another Lord if either of them has horde buildings.[[/col]]
+Kills: %d\\nDamage dealt: %d\\nDamage dealt as gold value: %d||The number of kills this unit has made in this battle. Kills will count toward a unit's XP.
+[[col:red]]This Black Ark was recently disbanded. It will be available for recruitment in %d turns.[[/col]]
+[[col:red]]You have already recruited a Black Ark in this province this turn. Only one Black Ark may be recruited in a province each turn.[[/col]]
+[[col:red]]This character cannot be recruited here. They must be recruited from a valid location.[[/col]]
+[[col:red]]This [[img:icon_hero]][[/img]]Hero has been imprisoned.[[/col]]
+[[col:red]]Cannot recruit [[img:icon_hero]][[/img]]Hero\\n\\nYou have insufficient [[img:icon_influence]][[/img]]influence.[[/col]]
+[[col:red]]This character was recently wounded in an assassination attempt. They will be available for recruitment in %d turns.[[/col]]
+[[col:red]]This character was recently wounded in battle. They will be available for recruitment in %d turns.[[/col]]
+PLACEHOLDER
+PLACEHOLDER
+[[col:red]]This [[img:icon_general]][[/img]]Lord has been imprisoned.[[/col]]
+[[col:red]]This [[img:icon_general]][[/img]]Lord was recently replaced. They will be available for recruitment in %d turns.[[/col]]
+[[col:red]]Cannot recruit [[img:icon_general]][[/img]]Lord\\n\\nYou have insufficient [[img:icon_influence]][[/img]]influence.[[/col]]
+{{tr:tooltip_raise_lord_once_per_turn_per_province_limit_reached}}
+[[col:red]]This character is currently recovering and is convalescing. They will be available for recruitment in %d turns.[[/col]]
+[[col:red]]This Legendary Lord will be available for recruitment at a later time.[[/col]]
+[[col:red]]This character is currently wounded and is convalescing. They will be available for recruitment in %d turns.[[/col]]
+Every unit has limited hit point regeneration in battle
+Vehicle health
+Total funds available: [[img:ui/skins/default/icon_income.png]][[/img]]%d
+Total funds available for %s: [[img:ui/skins/default/icon_income.png]][[/img]]%d
+Total
+Income: {{tr:icon_income}}
+Town
+Embargo prevents trade agreement
+One of your current sea trade routes is eligible for diversion over land.||Another sea route from your capital may be established.
+Sea export routes remaining – You: %d/%d, Them: %d/%d ||This is based on trade ports in the capital's province.
+An overland trade route will link your two capitals.
+[[col:red]]The ports in your home province are at full capacity.||A sea route from your capital cannot be established.[[/col]]
+[[col:red]]A route from their capital cannot be established.[[/col]]
+[[col:red]]The ports in your home province are at full capacity.||A sea route from your capital cannot be established.[[/col]]
+[[col:red]]The ports in their capital are at full capacity.||A sea route from their capital cannot be established.[[/col]]
+A sea trade route will link your two capitals.
+Not exported. Upgrade your ports to earn more money by exporting these commodities.
+supplies to be gained from first trade ship
+estimated supplies to be gained
+supplied to their capital
+supplied to your capital
+Trade post
+Trade route
+(Enemy)
+(Neutral)
+(Yours)
+(Shared)
+(enemy)
+(yours shared with enemy)
+(yours shared with others)
+(others)
+Others
+Trade route raid value:
+Already trading
+Can trade
+[[col:red]]Cannot trade[[/col]]
+[[col:red]]Cannot trade\\nYou are at war with this faction.[[/col]]
+[[col:red]]Cannot trade\\nThis faction does not trade.[[/col]]
+\\nCurrent value:
+\\nPotential value:
+No award held for current battle
+|| Reach a score of %d to receive this award.
+This will provide Daemon Prince parts as a reward.
+Maximum award tier achieved.
+Reach a score of %d to receive the next award.
+Bronze Award
+Gold Award
+Platinum Award
+|| Reach a score of %d to receive this award.
+Silver Award
+Blood-Ground Region||This region is part of an active Blood-ground. The number displayed indicates the Devastation earned from razing this settlement. Devastation is also earned by winning battles in the region.
+Blood-Ground Region||This region is part of an active Blood-ground. The number displayed indicates the Devastation earned from razing this settlement. Devastation is also earned by winning battles in the region.\\n\\nCreating a new Herdstone at the currently selected settlement will remove this region from its current Blood-ground and add it to the new Herdstone's Blood-ground.
+Defiled Blood-Ground Region||This razed region is in a Blood-ground where a Ritual of Ruin has already been performed, so is now Defiled. It cannot be colonised by any faction until the local Herdstone has been destroyed.
+Defiled Blood-Ground Region||This razed region is in a Blood-ground where a Ritual of Ruin has already been performed, so is now Defiled. It cannot be colonised by any faction until the local Herdstone has been destroyed.\\n\\nCreating a new Herdstone at the currently selected settlement will remove this region from its current Blood-ground and add it to the new Herdstone's Blood-ground. If so, this region will no longer be considered Defiled until the Ritual of Ruin is performed again.
+Current Devastation||This is the current Devastation already earned from the surrounding Blood-ground for winning battles and razing settlements within it.\\n\\nOnce Devastation here reaches 10, the Ritual of Ruin can be performed to convert all gained Devastation into [[img:icon_marks_of_ruination]][[/img]]Marks of Ruination. More Devastation leads to more [[img:icon_marks_of_ruination]][[/img]]Marks of Ruination earned, however.
+Potential Herdstone Region||Raising a Herdstone here will create a Blood-ground and grant the indicated Devastation, and all marked regions will also be added to its Blood-ground. Razing settlements in Blood-ground regions will grant additional Devastation, which is also granted from winning battles within them.
+Potential Blood-Ground Region||If a Herdstone is created at the currently selected settlement, this region will be added to its Blood-ground and the indicated amount of Devastation will be earned from razing it. Devastation would also be earned by winning battles in the region.
+[[col:red]]This Blood-ground belongs to another Beastmen faction[[/col]]
+Ritual of Ruin Available||A Ritual of Ruin can now be performed here to convert the currently earned Devastation into [[img:icon_marks_of_ruination]][[/img]]Marks of Ruination. Once the ritual has been performed, other factions will be unable to colonise any ruins in the area until the Herdstone is destroyed.
+Ritual of Ruin Complete||The Ritual of Ruin has already been performed for this Blood-ground. Other factions will be unable to colonise any ruins in the area until the Herdstone is destroyed.
+Ritual of Ruin Unavailable||You are unable to perform a Ritual of Ruin here until you earn 10 Devastation.\\n\\nThe Ritual of Ruin will convert local Devastation into [[img:icon_marks_of_ruination]][[/img]]Marks of Ruination. Once the ritual has been performed, other factions will be unable to colonise any ruins in the area until the Herdstone is destroyed.
+Sequential
+Simultaneous
+Type
+Ultra
+Unaffordable
+[[col:red]]Not available to play in demo[[/col]]
+Undecided
+Under repair
+Unhappy
+Custom
+Capture weight:
+Capture weight is how effective this unit is at capturing objectives. This number will reduce to zero as the unit loses entities.
+This [[img:icon_general]][[/img]]Lord has been killed.
+text_rejected
+This unit has been captured by the enemy.
+The unit has suffered too many casualties and has been disbanded.
+[[col:red]]Army losses[[/col]]
+[[col:red]]Attacked by artillery[[/col]]
+[[col:red]]Under missile fire[[/col]]
+[[col:red]]Casualties sustained[[/col]]
+[[col:red]]Damage sustained[[/col]]
+[[col:red]]Damaged by artillery[[/col]]
+[[col:red]]Discouraged by ability[[/col]]
+[[col:red]]The enemy is in control of the battlefield - you must attack by land![[/col]]
+[[col:red]]Faster and stronger enemies nearby[[/col]]
+[[col:red]]Casualties sustained [[/col]]
+[[col:red]]Damage sustained[[/col]]
+[[col:red]]Exhaustion[[/col]]
+[[col:red]]Debilitated[[/col]]
+[[col:red]]Debilitated[[/col]]
+[[col:red]]Tired[[/col]]
+[[col:red]]Diminished[[/col]]
+[[col:red]]Diminished[[/col]]
+[[col:red]]Very tired[[/col]]
+[[col:red]]Drained[[/col]]
+[[col:red]]Drained[[/col]]
+[[col:red]]Frightened by enemy unit[[/col]]
+[[col:red]]Fighting cavalry[[/col]]
+[[col:red]]Attacked in flank[[/col]]
+[[col:red]]Flanks exposed[[/col]]
+[[col:red]]Exposed flank[[/col]]
+[[col:red]]Friends routing[[/col]]
+[[col:red]]Frightened horses[[/col]]
+[[col:red]]Lord dead[[/col]]
+[[col:red]]Lord fled recently[[/col]]
+[[col:red]]Lord incapacitated[[/col]]
+[[col:red]]Lord recently died[[/col]]
+[[col:red]]Losing currently[[/col]]
+[[col:red]]Melee contact[[/col]]
+[[col:red]]Unprepared for Lightning Strike battle[[/col]]
+[[col:red]]Projectiles overhead[[/col]]
+[[col:red]]Attacked in the rear[[/col]]
+[[col:red]]Recent casualties[[/col]]
+[[col:red]]Recent damage[[/col]]
+[[col:red]]Surprised by revealed enemy[[/col]]
+[[col:red]]Under friendly fire[[/col]]
+Unit Default
+[[col:green]]Supporting army[[/col]]
+[[col:green]]Charging[[/col]]
+[[col:green]]Enemy routing[[/col]]
+[[col:green]]Flanks secure[[/col]]
+[[col:green]]Inside fort[[/col]]
+[[col:green]]Position still defensible[[/col]]
+[[col:green]]Lord alive[[/col]]
+[[col:green]]Lord nearby[[/col]]
+[[col:green]]Lord rallying nearby[[/col]]
+[[col:green]]In column formation[[/col]]
+[[col:green]]Encouraged by nearby unit[[/col]]
+[[col:green]]Inspired by ability[[/col]]
+[[col:green]]Kills inflicted on enemy[[/col]]
+[[col:green]]On high ground[[/col]]
+[[col:green]]Superior local force[[/col]]
+[[col:green]]Rallied by ability[[/col]]
+[[col:green]]Defending a city[[/col]]
+[[col:green]]Defending a victory point[[/col]]
+[[col:green]]Winning current combat[[/col]]
+Left-click to select
+Right-click for further information
+This unit is nearing the health threshold whereby they could be executed by a nearby enemy.
+Experience required for next rank
+Unit rank
+replace
+Exceptional accuracy
+Improved accuracy
+Superior accuracy
+Exceptional armour
+Improved armour
+Superior armour
+Exceptional charge
+Improved charge
+Superior charge
+Exceptional melee
+Improved melee
+Superior melee
+Exceptional morale
+Improved morale
+Superior morale
+Mass determines the weight of an entity for collisions and knockbacks. 
+You cannot upgrade this unit as your army is not in the correct stance.
+You do not have enough funds in your treasury to upgrade this unit.
+[[col:red]]You cannot afford this upgrade.[[/col]]
+[[col:red]]You have reached the maximum number of abilities (6) for this unit.[[/col]]
+This unit is vulnerable to execution by a nearby enemy.
+The number of entities indicates the current unit size compared to the maximum possible unit size.
+{{tr:random_localisation_strings_string_unit_weight_large}}
+units
+There are no upgrades for this unit available.
+Unknown
+Some of this squadron's details are unknown. Moving closer may reveal more information.
+Some of this unit's details are unknown. Moving closer may reveal more information. [[img:icon_hero]][[/img]]Heroes have a higher chance of discerning army details.
+???
+Unlimited
+[[col:red]]This [[img:icon_hero]][[/img]]Hero cannot embed into armies.[[/col]]
+%s: %s (up to %s)
+up to %d
+%s (up to %s)
+Upkeep Cost
+Uses: %d
+Left-click to activate, Right-click to cancel.
+Can replenish [[col:green]]%d[[/col]] more [[img:icon_hp]][[/img]]hit points of target.
+Hold down ALT to manually aim.
+Hold left mouse button and drag to rotate.
+Version
+vs.
+Very Hard
+Victory
+Waaagh! Unit||This unit has responded to a Call to Waaagh! and will only be present for the duration of the Waaagh!
+Wall strength
+This item or follower is currently assigned to %S. Are you sure want to remove and reassign it to this character?
+Players who repeatedly drop out of quick battles might be exploiting the game to avoid a loss.\\nIf you quit out of quick battles too often or too frequently you will suffer a loss of points.
+[[col:dark_r]]Warning: The last quick battle was quit irregularly or crashed[[/col]]
+Some settings may not be applied until the next time a campaign or battle is launched. Continue?
+You are about to select map containing DLC content that some players in the lobby do not own. This will result in them being kicked. Do you wish to proceed?
+The character will be taken off the map for a few turns, if leading an army the character will have to be replaced. Are you sure you want to send this character on this action?
+Fire Weakness: %d%%||Damage of [[img:ui/skins/default/modifier_icon_flaming.png]][[/img]]flaming attacks is increased by this amount.
+Fire Weakness: [[col:red]]%d%%[[/col]]||Damage of [[img:ui/skins/default/modifier_icon_flaming.png]][[/img]]flaming attacks is increased by this amount.
+Wealth
+Spectacular
+Rich
+Affluent
+Moderate
+Meagre
+Destitute
+Sandstorm
+Dry||No adverse effects.
+Fog||Reduced visibility. All ships and missile units fire with reduced accuracy and range, and enemy units are concealed by fog at long distances.
+Rain||Archers may not use flaming arrows. It is more difficult to set fire to buildings and ships, and units take longer to recover from fatigue when idle.
+Snow||Units take longer to recover from fatigue when idle.
+Sandstorm|| It takes more to ignite ships, buildings, and deployable defences.
+[[col:red]]This unit will become available after performing the Rite of the Great Incantation of Tahoth.[[/col]]
+[[col:red]]This unit will become available after first crafting it in the Mortuary Cult.[[/col]]
+No Forms to Show
+Search Forms
+Devastated Major settlement
+Devastated Minor settlement
+This settlement cannot be interacted with while devastated.
+Settlement Discovered
+The Beacon is under attack. Kislevites loyal to the Motherland are within. Our army is small, but we can sway the battle if we are as wise as Ursun. We approach from the south, while Skollden's Northmen assault the barricades. Their backs are to us. We should take advantage.
+The Beacon is safe. Many lives have been spared. The survivors look to me for leadership. I will need them, for the Wolf still lurks in the shadows.
+The Wolf is cunning. He waited, knowing we would come this way. Now he means to face us in open battle with renewed strength. We deploy on the high ground and make him come to us!
+The Wolf routs from the battlefield! He takes the remnants of his tattered force and flees north, into the wilderness.
+While Khorne cares not from whom the blood flows, the Daemonic guardians of the Brazen Altar want it to be ours. Hungry for war, they will come at us directly. This knowledge must inform my strategy.
+Who cares if my soldiers conspire and whisper doubts … I descend… and approach the Brazen Altar alone.
+Dervingard was built to defy the Dark Powers and prevent another Great War Against Chaos. But the stronghold has fallen into ruin, blackened by those that defile its halls. It has become the den of the Wolf.
+As the last enemy drew their final breath, a single ray of sunlight broke through the greyest of clouds. Dervingard was free.
+Kurnz, once a Boyar of Dervingard, now a Warlord of Chaos, marshals an alliance of tribes dedicated to the Dark Powers. They will stop at nothing to prevent me from taking the Howling Citadel. The Chaos forces surround us – I must fight.
+The traitor dies. The path to the Howling Citadel is open…
+The knowledge to reach Ursun lies hidden in the Lucent Maze. The servants of Tzeentch defend it, but it's not them I fear. Mortals that enter the labyrinth rarely emerge with their minds intact. I pray Ursun protects me.
+With Tzeentch’s forces scattered, I can walk willingly into the Lucent Maze. The knowledge within can lead us to the Howling Citadel.
+New Objective
+Missions
+Battle is upon us! The Wolf unleashes his pack of savages against Kislevian brothers and sisters. Save the Beacon and slay these northern dogs!
+The Battle of the Beacon
+Skollden Attacks! 
+The Brazen Altar
+Battle for Dervingard
+The Howling Citadel
+The Lucent Maze
+Private Message
+You will draw if the time runs out
+You will lose if the time runs out
+You will win if the time runs out
+High
+Low
+Moderate
+None
+Very High
+[[img:ui/skins/default/icon_mana.png]][[/img]]Winds of Magic
+%d/%d
+(%ds)
+Yes
+You
+[[col:red]]You cannot afford to repair this building.\\nCost: {{tr:icon_treasury}} %d [[/col]]
+Your ally: 

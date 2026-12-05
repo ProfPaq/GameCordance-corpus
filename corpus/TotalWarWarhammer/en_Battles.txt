@@ -1,0 +1,620 @@
+[TEST] wef coast infield A 01
+[TEST] wef coast infield A 02
+[TEST] wef coast infield A 03
+[TEST] wef coast infield A 04
+[TEST] wef coast infield A 05
+[TEST] wef forest infield A 01
+[TEST] wef forest infield A 02
+[TEST] wef forest infield A 03
+[TEST] wef forest infield A 04
+[TEST] wef coast infield A 05
+[TEST] wef coast infield A 06
+[TEST] wef coast infield A 07
+[TEST] wef coast infield A 08
+[TEST] wef coast infield A 09
+[TEST] wef forest infield B 01
+[TEST] wef forest infield B 02
+[TEST] wef forest infield B 03
+[TEST] wef forest infield B 04
+[TEST] wef forest infield B 05
+[TEST] wef coast infield B 06
+[TEST] wef coast infield B 07
+[TEST] wef coast infield B 08
+[TEST] wef hills infield A 01
+[TEST] wef hills infield A 01
+[TEST] wef hills infield A 02
+[TEST] wef hills infield A 02
+[TEST] wef hills infield A 03
+[TEST] wef hills infield A 03
+[TEST] wef hills infield A 04
+[TEST] wef hills infield A 04
+[TEST] wef hills infield A 05
+[TEST] wef hills infield A 05
+[TEST] wef hills infield B 01
+[TEST] wef hills infield B 01
+[TEST] wef hills infield B 02
+[TEST] wef hills infield B 02
+[TEST] wef hills infield B 03
+[TEST] wef hills infield B 03
+[TEST] wef hills infield B 04
+[TEST] wef hills infield B 04
+[TEST] wef hills infield C 01
+[TEST] wef hills infield C 01
+[TEST] wef hills infield C 02
+[TEST] wef hills infield C 02
+[TEST] wef hills infield C 03
+[TEST] wef hills infield C 03
+[TEST] wef hills infield C 04
+[TEST] wef hills infield C 04
+[TEST] wef coast infield C 05
+[TEST] wef coast infield C 05
+[TEST] wef lakes infield A 01
+[TEST] wef lakes infield A 02
+[TEST] wef lakes infield A 03
+[TEST] wef lakes infield A 04
+[TEST] wef coast infield A 05
+[TEST] wef coast infield A 06
+[TEST] wef coast infield A 07
+[TEST] wef coast infield A 08
+[TEST] wef lakes infield B 01
+[TEST] wef lakes infield B 02
+[TEST] wef lakes infield B 03
+[TEST] wef lakes infield B 04
+[TEST] wef lakes infield C 01
+[TEST] wef lakes infield C 02
+[TEST] wef lakes infield C 03
+[TEST] wef lakes infield C 04
+[TEST] wef plains infield A 01
+[TEST] wef plains infield A 02
+[TEST] wef plains infield A 03
+[TEST] wef plains infield A 04
+[TEST] wef plains infield A 05
+[TEST] wef plains infield B 01
+[TEST] wef plains infield B 02
+[TEST] wef plains infield B 03
+[TEST] wef plains infield B 04
+[TEST] wef plains infield B 05
+[TEST] wef plains infield C 01
+[TEST] wef plains infield C 02
+[TEST] wef plains infield C 03
+[TEST] wef plains infield C 04
+[TEST] wef ravine infield A 01
+[TEST] wef ravine infield A 02
+[TEST] wef ravine infield A 03
+[TEST] wef ravine infield B 01
+[TEST] wef ravine infield B 02
+[TEST] wef river infield A 01
+[TEST] wef river infield A 02
+[TEST] wef river infield A 03
+[TEST] wef river infield A 04
+[TEST] wef river infield B 01
+[TEST] wef river infield B 02
+[TEST] wef river infield B 03
+[TEST] wef river infield C 01
+[TEST] wef river infield C 02
+[TEST] wef river infield C 03
+[PH] .
+[PH] terrain\battles\beast_path_A\
+[PH] terrain\battles\beast_path_B\
+[PH] terrain\battles\beast_path_C\
+[PH] terrain\battles\beast_path_A\
+[PH] terrain\battles\beast_path_B\
+[PH] terrain\battles\beast_path_C\
+Quest Battle
+[PH] terrain\battles\dwf_outfield_city_battle_01
+[PH] terrain\battles\dwf_outfield_city_battle_02
+[PH] terrain\battles\dwf_outfield_city_battle_03
+[PH] terrain\battles\dwf_outfield_city_battle_04
+[PH] terrain\battles\dwf_outfield_city_battle_05
+[PH] terrain\battles\dwf_outfield_karak_kardin
+[PH] terrain\battles\dwf_outfield_karaz_a_karak
+[PH] terrain\battles\grn_outfield_city_battle_01
+[PH] terrain\battles\grn_outfield_city_battle_02
+[PH] terrain\battles\grn_outfield_city_battle_03
+[PH] terrain\battles\grn_outfield_city_battle_04
+[PH] terrain\battles\grn_outfield_city_battle_05
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+[PH] .
+[PH] .
+[PH] .
+[PH] terrain\battles\mtn_pass_badlands_battle_01\
+[PH] terrain\battles\mtn_pass_badlands_battle_02\
+[PH] terrain\battles\mtn_pass_badlands_battle_03\
+[PH] terrain\battles\mtn_pass_badlands_battle_04\
+[PH] terrain\battles\mtn_pass_badlands_battle_05\
+[PH] terrain\battles\mtn_pass_badlands_battle_06\
+[PH] terrain\battles\mtn_pass_badlands_battle_07\
+[PH] terrain\battles\mtn_pass_badlands_battle_08\
+[PH] terrain\battles\mtn_pass_badlands_battle_09\
+[PH] terrain\battles\mtn_pass_badlands_battle_10\
+[PH] terrain\battles\mtn_pass_battle_01\
+[PH] terrain\battles\mtn_pass_battle_02\
+[PH] terrain\battles\mtn_pass_battle_03\
+[PH] terrain\battles\mtn_pass_battle_04\
+[PH] terrain\battles\mtn_pass_battle_05\
+[PH] terrain\battles\mtn_pass_battle_06\
+[PH] terrain\battles\mtn_pass_battle_07\
+[PH] terrain\battles\mtn_pass_battle_08\
+[PH] terrain\battles\mtn_pass_battle_09\
+[PH] terrain\battles\mtn_pass_battle_10\
+[PH] terrain\battles\mtn_pass_lava_dwf_battle_01\
+[PH] terrain\battles\mtn_pass_lava_grn_battle_01\
+[PH] terrain\battles\mtn_pass_lava_nor_battle_01\
+[PH] terrain\battles\mtn_pass_snow_dwf_battle_01\
+[PH] terrain\battles\mtn_pass_snow_dwf_battle_02\
+[PH] terrain\battles\mtn_pass_snow_dwf_battle_03\
+[PH] terrain\battles\mtn_pass_snow_dwf_battle_04\
+[PH] terrain\battles\mtn_pass_snow_dwf_battle_05\
+[PH] terrain\battles\mtn_pass_snow_dwf_battle_06\
+[PH] terrain\battles\mtn_pass_snow_dwf_battle_07\
+[PH] terrain\battles\mtn_pass_snow_dwf_battle_08\
+[PH] terrain\battles\mtn_pass_snow_dwf_battle_09\
+[PH] terrain\battles\mtn_pass_snow_dwf_battle_10\
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+Quest Battle
+[PH] Internal siege test map: zTest: City A Brt
+[PH] Internal siege test map: zTest: City A Dwf
+[PH] Internal siege test map: zTest: City A Emp
+[PH] Internal siege test map: zTest: City A Grn
+[PH] Internal siege test map: zTest: City A Vmp
+[PH] Internal siege test map: zTest: City B Brt
+[PH] Internal siege test map: zTest: City B Dwf
+[PH] Internal siege test map: zTest: City B Emp
+[PH] Internal siege test map: zTest: City B Grn
+[PH] Internal siege test map: zTest: City B Vmp
+[PH] Internal siege test map: zTest: City C Brt
+[PH] Internal siege test map: zTest: City C Dwf
+[PH] Internal siege test map: zTest: City C Emp
+[PH] Internal siege test map: zTest: City C Grn
+[PH] Internal siege test map: zTest: City C Vmp
+[PH] Internal siege test map: zTest: City D Brt
+[PH] Internal siege test map: zTest: City D Dwf
+[PH] Internal siege test map: zTest: City D Emp
+[PH] Internal siege test map: zTest: City D Grn
+[PH] Internal siege test map: zTest: City D Vmp
+[PH] Internal siege test map: zTest: City E Brt
+[PH] Internal siege test map: zTest: City E Dwf
+[PH] Internal siege test map: zTest: City E Emp
+[PH] Internal siege test map: zTest: City E Grn
+[PH] Internal siege test map: zTest: City E Vmp
+[PH] Internal siege test map: zTest: City F Brt
+[PH] Internal siege test map: zTest: City F Dwf
+[PH] Internal siege test map: zTest: City F Emp
+[PH] Internal siege test map: zTest: City F Grn
+[PH] Internal siege test map: zTest: City F Vmp
+[PH] Internal siege test map: zTest: City G Brt
+[PH] Internal siege test map: zTest: City G Dwf
+[PH] Internal siege test map: zTest: City G Emp
+[PH] Internal siege test map: zTest: City G Grn
+[PH] Internal siege test map: zTest: City G Vmp
+Subterranean Battle
+Subterranean Battle
+Subterranean Battle
+Subterranean Battle
+Subterranean Battle
+[PH] terrain\battles\tech_artist_testbed\
+[PH] .
+[PH] Minor Outfield Test 01
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+Land Battle
+[PH] terrain\battles\mtn_outfield_city_battle_01
+[PH] terrain\battles\mtn_outfield_city_battle_02
+[PH] terrain\battles\mtn_outfield_city_battle_03
+[PH] terrain\battles\mtn_outfield_city_battle_04
+[PH] terrain\battles\mtn_outfield_city_battle_05
+for testing
+Custom Battle entry for testing
+for testing
+for testing
+for testing
+for testing
+.
+.
+.
+.
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+Testing new tile variations
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+[TEST] wef coast infield A 01
+[TEST] wef coast infield A 02
+[TEST] wef coast infield A 03
+[TEST] wef coast infield A 04
+[TEST] wef coast infield A 05
+[TEST] wef forest infield A 01
+[TEST] wef forest infield A 02
+[TEST] wef forest infield A 03
+[TEST] wef forest infield A 04
+[TEST] wef forest infield A 05
+[TEST] wef forest infield A 06
+[TEST] wef forest infield A 07
+[TEST] wef forest infield A 08
+[TEST] wef forest infield A 09
+[TEST] wef forest infield B 01
+[TEST] wef forest infield B 02
+[TEST] wef forest infield B 03
+[TEST] wef forest infield B 04
+[TEST] wef forest infield B 05
+[TEST] wef forest infield B 06
+[TEST] wef forest infield B 07
+[TEST] wef forest infield B 08
+[TEST] wef hills infield A 01
+[TEST] wef hills infield A 01
+[TEST] wef hills infield A 02
+[TEST] wef hills infield A 02
+[TEST] wef hills infield A 03
+[TEST] wef hills infield A 03
+[TEST] wef hills infield A 04
+[TEST] wef hills infield A 04
+[TEST] wef hills infield A 05
+[TEST] wef hills infield A 05
+[TEST] wef hills infield B 01
+[TEST] wef hills infield B 01
+[TEST] wef hills infield B 02
+[TEST] wef hills infield B 02
+[TEST] wef hills infield B 03
+[TEST] wef hills infield B 03
+[TEST] wef hills infield B 04
+[TEST] wef hills infield B 04
+[TEST] wef hills infield C 01
+[TEST] wef hills infield C 01
+[TEST] wef hills infield C 02
+[TEST] wef hills infield C 02
+[TEST] wef hills infield C 03
+[TEST] wef hills infield C 03
+[TEST] wef hills infield C 04
+[TEST] wef hills infield C 04
+[TEST] wef hills infield C 05
+[TEST] wef hills infield C 05
+[TEST] wef lakes infield A 01
+[TEST] wef lakes infield A 02
+[TEST] wef lakes infield A 03
+[TEST] wef lakes infield A 04
+[TEST] wef lakes infield A 05
+[TEST] wef lakes infield A 06
+[TEST] wef lakes infield A 07
+[TEST] wef lakes infield A 08
+[TEST] wef lakes infield B 01
+[TEST] wef lakes infield B 02
+[TEST] wef lakes infield B 03
+[TEST] wef lakes infield B 04
+[TEST] wef lakes infield C 01
+[TEST] wef lakes infield C 02
+[TEST] wef lakes infield C 03
+[TEST] wef lakes infield C 04
+[TEST] wef plains infield A 01
+[TEST] wef plains infield A 02
+[TEST] wef plains infield A 03
+[TEST] wef plains infield A 04
+[TEST] wef plains infield A 05
+[TEST] wef plains infield B 01
+[TEST] wef plains infield B 02
+[TEST] wef plains infield B 03
+[TEST] wef plains infield B 04
+[TEST] wef plains infield B 05
+[TEST] wef plains infield C 01
+[TEST] wef plains infield C 02
+[TEST] wef plains infield C 03
+[TEST] wef plains infield C 04
+[TEST] wef ravine infield A 01
+[TEST] wef ravine infield A 02
+[TEST] wef ravine infield A 03
+[TEST] wef ravine infield B 01
+[TEST] wef ravine infield B 02
+[TEST] wef river infield A 01
+[TEST] wef river infield A 02
+[TEST] wef river infield A 03
+[TEST] wef river infield A 04
+[TEST] wef river infield B 01
+[TEST] wef river infield B 02
+[TEST] wef river infield B 03
+[TEST] wef river infield C 01
+[TEST] wef river infield C 02
+[TEST] wef river infield C 03
+[PH] _TEST: City A Brt OUT
+The Heart of the Dark 
+The Great Forest
+The Black Deeps
+The Heart of the Dark 
+The Great Forest
+The Black Deeps
+Shadow Forest
+[PH] Dwarf Outfield Minor City Battle 01
+[PH] Dwarf Outfield Minor City Battle 02
+[PH] Dwarf Outfield Minor City Battle 03
+[PH] Dwarf Outfield Minor City Battle 04
+[PH] Dwarf Outfield Minor City Battle 05
+[PH] Dwarf Outfield Minor Karak Kardin
+[PH] Dwarf Outfield Minor Karaz a Karak
+[PH] Greenskin Outfield Minor City Battle 01
+[PH] Greenskin Outfield Minor City Battle 02
+[PH] Greenskin Outfield Minor City Battle 03
+[PH] Greenskin Outfield Minor City Battle 04
+[PH] Greenskin Outfield Minor City Battle 05
+Altdorf Outskirts
+Excavation Site
+The Void of Hel Fenn
+Devastation of Ostermark
+Warpstone Mine
+[PH] Dwarf Intro
+[PH] The Siege of Altdorf
+[PH] The Siege of Iron Rock
+[PH] Mountain Pass - Badlands - 01
+[PH] Mountain Pass - Badlands - 02
+[PH] Mountain Pass - Badlands - 03
+[PH] Mountain Pass - Badlands - 04
+[PH] Mountain Pass - Badlands - 05
+[PH] Mountain Pass - Badlands - 06
+[PH] Mountain Pass - Badlands - 07
+[PH] Mountain Pass - Badlands - 08
+[PH] Mountain Pass - Badlands - 09
+[PH] Mountain Pass - Badlands - 10
+[PH] Mountain Pass - 01
+[PH] Mountain Pass - 02
+[PH] Mountain Pass - 03
+[PH] Mountain Pass - 04
+[PH] Mountain Pass - 05
+[PH] Mountain Pass - 06
+[PH] Mountain Pass - 07
+[PH] Mountain Pass - 08
+[PH] Mountain Pass - 09
+[PH] Mountain Pass - 10
+[PH] Mountain Pass - Dwf Volcano - 01
+[PH] Mountain Pass - Grn Volcano - 01
+[PH] Mountain Pass - Nor Volcano - 01
+[PH] Mountain Pass - Dwf - 01
+[PH] Mountain Pass - Dwf - 02
+[PH] Mountain Pass - Dwf - 03
+[PH] Mountain Pass - Dwf - 04
+[PH] Mountain Pass - Dwf - 05
+[PH] Mountain Pass - Dwf - 06
+[PH] Mountain Pass - Dwf - 07
+[PH] Mountain Pass - Dwf - 08
+[PH] Mountain Pass - Dwf - 09
+[PH] Mountain Pass - Dwf - 10
+Ancient Dragon Cave
+Barrier Idols
+The Lost Idols
+Black Fire Pass
+Mouth of the Pass
+Bloodpine Woods
+Bloodpine Woods
+Broken Leg Gully
+Broken Leg Gully
+Burial Mound Of Grudsnik
+Central Chaos Wastes
+Cliff Of Beasts
+Death Pass
+Estalian Tomb
+Fall of Man
+Glacial Lake
+Golden Monolith
+Grimminhagen
+Grimminhagen
+Halls of Karak Azul
+Hel Fenn
+Hel Fenn
+High Pass
+Kelp and Koldust
+La Maisontaal Abbey
+Leitziger Ford
+Lost Vault of King Lunn
+Marbad's Tomb
+Marbad's Tomb
+Mushroom Cave
+Northern Chaos Wastes
+Pillar Of Bone
+Shrine Of Ill Omen
+Southern Chaos Wastes
+Stir River
+The Northern Threat
+Todtheim
+Troll Country
+[PH] _Test: City A Brt
+[PH] _Test: City A Dwf
+[PH] _Test: City A Emp
+[PH] _Test: City A Grn
+[PH] _Test: City A Vmp
+[PH] _Test: City B Brt
+[PH] _Test: City B Dwf
+[PH] _Test: City B Emp
+[PH] _Test: City B Grn
+[PH] _Test: City B Vmp
+[PH] _Test: City C Brt
+[PH] _Test: City C Dwf
+[PH] _Test: City C Emp
+[PH] _Test: City C Grn
+[PH] _Test: City C Vmp
+[PH] _Test: City D Brt
+[PH] _Test: City D Dwf
+[PH] _Test: City D Emp
+[PH] _Test: City D Grn
+[PH] _Test: City D Vmp
+[PH] _Test: City E Brt
+[PH] _Test: City E Dwf
+[PH] _Test: City E Emp
+[PH] _Test: City E Grn
+[PH] _Test: City E Vmp
+[PH] _Test: City F Brt
+[PH] _Test: City F Dwf
+[PH] _Test: City F Emp
+[PH] _Test: City F Grn
+[PH] _Test: City F Vmp
+[PH] _Test: City G Brt
+[PH] _Test: City G Dwf
+[PH] _Test: City G Emp
+[PH] _Test: City G Grn
+[PH] _Test: City G Vmp
+The Thundering Falls
+The Black Mountains
+Volcanic Channels
+The Death Pass Deeps
+Coldfire Cavern
+[PH] Tech Artist Testbed
+The Siege of Castle Drakenhof
+[PH] Minor Outfield Test 01
+MP Alpine Ridge
+Bjornling's Gathering
+Castle Drakenhof
+MP Crossroads
+Dok Karaz
+Eschen
+MP Heorot Ridge
+Galbaraz
+Gor Gazan
+Karag Dron
+Karak Azgal
+Karak Bhufdar
+Karak Ungor
+L'Anguille
+Norden
+Oakenhammer
+MP Peak Pass
+MP Blue Reach River
+Praag
+Schwartzhafen
+Volksgrad
+Waldenhof
+[PH] Mountain Outfield Minor City Battle 01
+[PH] Mountain Outfield Minor City Battle 02
+[PH] Mountain Outfield Minor City Battle 03
+[PH] Mountain Outfield Minor City Battle 04
+[PH] Mountain Outfield Minor City Battle 05
+[TEST] QB - DLC05 WE - battle of the cairns
+[PH] test - qb morghur
+[TEST] QB - DLC05 WE - night glens
+[TEST] QB - DLC05 WE -spear of kurnous
+[TEST] QB - DLC05 WE -the ashenhall
+[TEST] QB - DLc05 We - the silver spire
+Sword of Torgald
+Wintertooth Crown
+Passages of the Asrai
+Nexus of the Oak
+[PH] test - wef_infield_a_01
+[PH] test - wef_infield_a_02
+[PH] test - wef_infield_a_03
+[PH] test - wef_infield_a_04
+[PH] test - wef_infield_a_05
+[PH] test - wef_infield_b_01
+[PH] test - wef_infield_b_02
+[PH] test - wef_infield_b_03
+[PH] test - wef_infield_b_04
+[PH] test - wef_infield_b_05
+[PH] test - wef_infield_c_01
+[PH] test - wef_infield_c_02
+[PH] test - wef_infield_c_03
+[PH] test - wef_infield_c_04
+[PH] test - wef_infield_c_05
+[PH] test - wef_infield_d_01
+[PH] test - wef_infield_d_02
+[PH] test - wef_infield_d_03
+[PH] test - wef_infield_d_04
+[PH] test - wef_infield_d_05
+[PH] test - wef_infield_e_01
+[PH] test - wef_infield_e_02
+[PH] test - wef_infield_e_03
+[PH] test - wef_infield_e_04
+[PH] test - wef_infield_e_05
+Battle of the Cairns
+The Essence of Chaos
+The Night Glens
+The Silver Spire
+The Oak of Ages
+The Ashenhall
+The Skymark Reaches
+Ruins of Parravon
+The King's Glade
+Glade of the Lost
+Council of Beasts
