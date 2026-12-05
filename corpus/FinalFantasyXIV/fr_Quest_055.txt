@@ -1,0 +1,1091 @@
+* <Emphasis>Cette quête est un événement à durée limitée.</Emphasis>\n\nLe ménestrel errant semble préoccupé.
+Cette quête ne peut être commencée et effectuée que pendant la durée de l'événement saisonnier correspondant. Pour plus de détails, veuillez consulter The Lodestone.\n\nAlors que vous déambuliez dans les rues de Limsa Lominsa pendant la fête de la Commémoration, vous êtes tombé<If(PlayerParameter(4))>e<Else/></If> sur le ménestrel errant. Le musicien itinérant aimerait que vous aidiez une jeune voyageuse à retrouver une connaissance et que vous lui racontiez vos péripéties par la suite. Vous acceptez cette mission comme à votre habitude. Rendez-vous à La Dunette et adressez-vous à la Miqo'te en pleine recherche.
+Vous avez rapidement retrouvé Bathu Molkoh, qui vous a expliqué être à la recherche de sa rivale musicienne, et vous avez accepté de lui prêter main-forte. Rendez-vous au Dauphin noyé et parlez à la jeune Miqo'te afin de tenter de trouver une piste.
+Après avoir discuté avec Baderon, vous avez obtenu des informations sur A'nimuili, qui travaillerait désormais en tant qu'aventurière. Le patron du Dauphin noyé vous a conseillé d'aller voir Lyngsath, pour qui A'nimuili aurait récemment effectué une mission. Parlez à Bathu Molkoh.
+Bathu Molkoh vous a demandé de la guider jusqu'au Bismarck afin d'y trouver Lyngsath. Avec un peu de chance, il pourra vous indiquer où se trouve A'nimuili.\n* Si vous vous retrouvez <If(PlayerParameter(4))>séparée<Else/>séparé</If> de Bathu Molkoh, reparlez-lui au Dauphin noyé pour qu'elle vous accompagne à nouveau.
+Lyngsath vous a appris qu'A'nimuili l'avait aidé à monter son stand pour la fête de la Commémoration. Accompagnez Bathu Molkoh jusqu'à la tour de Corail afin de parler à Ayoyo.
+D'après Ayoyo, A'nimuili passe beaucoup de temps à aider au Foyer de Llymlaen. Rendez-vous à l'endroit indiqué avec Bathu Molkoh, à La Dunette, et essayez de trouver Dorathia, la directrice de l'orphelinat.
+Au cours de la discussion avec Dorathia, celle-ci vous a appris où se trouvait A'nimuili. Parlez avec Bathu Molkoh, devant L'Escale du pêcheur.
+Après avoir découvert ce que faisait A'nimuili depuis qu'elle avait choisi de devenir aventurière, Bathu Molkoh a fini par abandonner l'idée de convaincre son amie de rentrer avec elle. Allez parler à Bathu Molkoh, à Port-aux-Ales.
+Peu après votre arrivée à Port-aux-Ales, Bathu Molkoh a entendu la voix d'A'nimuili. Les deux amies enfin réunies, votre mission est désormais accomplie. Retournez à La Dunette pour raconter votre aventure au ménestrel errant.
+Inspiré par le récit de votre petite épopée, le ménestrel errant a composé quelques vers en votre honneur. Alors que ses doigts commençaient à caresser les cordes de sa harpe, vous avez été <If(PlayerParameter(4))>transportée<Else/>transporté</If> dans une dimension parallèle où vous avez rencontré Naoki Yoshida. Cet énigmatique personnage vous a <If(PlayerParameter(4))>félicitée<Else/>félicité</If> pour le chemin parcouru, tout en vous exprimant son excitation pour vos exploits à venir. De retour à la réalité, vous avez été <If(PlayerParameter(4))>accueillie<Else/>accueilli</If> par la nouvelle chanson du ménestrel errant, et un magnifique spectacle de feux d'artifice multicolores. Un signe que vos prochaines aventures seront plus variées et passionnantes que jamais<Indent/>!
+Parler à la Miqo'te en pleine recherche
+Parler à Bathu Molkoh
+Parler à Bathu Molkoh afin qu'elle vous accompagne
+<If(PlayerParameter(4))>Accompagnée<Else/>Accompagné</If> par Bathu Molkoh, parler à Lyngsath
+<If(PlayerParameter(4))>Accompagnée<Else/>Accompagné</If> par Bathu Molkoh, parler à Ayoyo
+<If(PlayerParameter(4))>Accompagnée<Else/>Accompagné</If> par Bathu Molkoh, inspecter l'endroit indiqué
+Parler à Bathu Molkoh, près de la guilde des pêcheurs
+Parler à Bathu Molkoh, à Port-aux-Ales
+Parler au ménestrel errant à La Dunette
+Tiens, mais ne serait-ce pas <If(PlayerParameter(4))>ma chère amie<Else/>mon cher ami</If> <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/><Indent/>? Quel plaisir de vous revoir. Auriez-vous quelques instants à m'accorder, par hasard<Indent/>?
+Dites-moi, vous êtes <If(PlayerParameter(4))>une aventurière<Else/>un aventurier</If>, n'est-ce pas<Indent/>? Auriez-vous quelques instants à m'accorder, par hasard<Indent/>?
+Il se trouve qu'il y a peu, je suis tombé sur une voyageuse qui cherchait une amie à elle. Mais elle ne connaît pas bien la région, ce qui ne lui facilite pas la tâche, comme vous vous en doutez. Pourriez-vous lui prêter main-forte, en tant qu'<If(PlayerParameter(4))>aventurière accomplie<Else/>aventurier accompli</If><Indent/>?
+Bien entendu, je vous promets une récompense à la clef... Tout ce que je vous demande, c'est que vous veniez me trouver après pour me raconter comment cela s'est passé. Pour un ménestrel tel que moi, les récits d'aventures ont la saveur des mets les plus exquis.
+Et justement, en cette période de fête de la Commémoration, où l'on honore les victimes du Fléau et où chacun cherche à aller de l'avant, je trépigne d'impatience d'en apprendre plus sur le monde d'après et sur la façon dont les gens vivent désormais.
+Vous avez toute ma reconnaissance. Bien, la voyageuse dont je vous ai parlé est une Miqo'te habillée de rouge. Elle est sans doute encore en train d'interroger les passants à La Dunette.
+Pendant que vous lui portez assistance, je demeurerai non loin pour observer les préparations de la fête de la Commémoration. J'attends avec intérêt votre récit une fois votre mission accomplie.
+La voyageuse en rouge dont je vous ai parlé doit probablement encore être en train d'interroger les passants à La Dunette. Je compte sur vous pour lui apporter votre aide.
+Hah... Je n'ai toujourrrs aucun indice... Si ça se trouve, il lui est arrivé quelque chose.
+Oui<Indent/>? Je peux fairrre quelque chose pour toi<Indent/>?
+C'est le ménestrel errant qui t'a demandé de m'aider<Indent/>? Eh bien c'est gentil de sa part... Je dois avouer que je commençais à ne plus savoir vers qui me tourrrner<Indent/>!
+(-Bathu Molkoh-)Laisse-moi me présenter<Indent/>: mon nom est Bathu Molkoh, et je fais partie de l'orchestre philharmonique de Gridania. Comme le ménestrel a dû te le dirrre, je cherche quelqu'un. Tu voudrais bien m'aider<Indent/>?
+(-Bathu Molkoh-)Merci beaucoup<Indent/>! La personne que je cherche s'appelle A'nimuili, et c'est une Miqo'te de la Tribu du Soleil. Je dois absolument la retrrrouver.
+Que dites-vous<Indent/>?
+Pourquoi te donner autant de peine<Indent/>?
+C'est quelqu'un qui t'est cher<Indent/>?
+(-Bathu Molkoh-)Parce que c'est ma rrrivale, mon ennemie jurée<Indent/>! Et parce que je veux en finir une bonne fois pour toutes<Indent/>!
+(-Bathu Molkoh-)Pardon<Indent/>? Qui m'est cher<Indent/>!? Jamais de la vie<Indent/>! C'est ma rrrivale, mon ennemie jurée<Indent/>! Et je veux en finir une bonne fois pour toutes<Indent/>!
+(-Bathu Molkoh-)Elle joue d'un instrument, elle aussi, et en tant que jeunes musiciennes, nous nous sommes disputé les prrremières places aux examens et aux concours pendant des années.
+(-Bathu Molkoh-)Elle est extrrrêmement douée, en plus... D'habitude, c'est une fille plutôt nonchalante, mais dès qu'il s'agit de musique, son expressivité est hors du commun. Il lui arrivait même de faire mieux que moi, alors que je suis celle qui travaille le plus.
+(-Bathu Molkoh-)Et puis, soudainement, elle a disparu. Juste après le septième fléau. J'ai entendu dire qu'elle était devenue aventurière, mais je ne peux pas y croirrre. Elle a passé tant de temps à travailler sa musique, pourquoi l'abandonner complètement ainsi<Indent/>?
+(-Bathu Molkoh-)Personne ne l'avait revue à Gridania depuis des années, et je commençais à craindre le pirrre...
+(-Bathu Molkoh-)Et puis une connaissance m'a appris que Nimuili était à Limsa Lominsa, alorrrs je suis venue ici aussi vite que possible.
+(-Bathu Molkoh-)P-pas que je me préoccupe d'elle ou quoi que ce soit, hein<Indent/>! Je veux juste lui dire ce que j'ai sur le cœurrr... Elle devrait retourner à la musique et ne pas gâcher son talent, c'est tout<Indent/>!
+(-Bathu Molkoh-)Mais depuis que je suis arrivée ici, je n'ai pas trouvé la moindre trace de sa prrrésence. Je ne sais même pas par où commencer...
+Que dites-vous<Indent/>?
+Les tavernes sont souvent l'endroit idéal pour glaner des informations.
+Si elle est devenue aventurière, peut-être que la guilde sait quelque chose.
+Il y a sans doute de meilleurs endroits pour recueillir des témoignages.
+(-Bathu Molkoh-)Je vois<Indent/>! Dans ce cas, commençons par aller voir dans cette espèce de grand restaurant, là, la Baleine noyée ou un truc du genrrre. Dépêchons-nous<Indent/>!
+(-Bathu Molkoh-)Je vois<Indent/>! Dans ce cas, commençons par aller dans cette taverne, là, la Baleine noyée ou un truc du genrrre. Il y a l'air d'avoir plein de gens<Indent/>! Dépêchons-nous<Indent/>!
+Ah oui, c'était ça le nom<Indent/>! Le “Dauphin noyé”. Bref, essayons de voir si le patron a quelque chose d'intéressant à nous dirrre.
+Salut, et bienvenue au Dauphin noyé. Hum, vous êtes pas là pour boire ou manger quoi que ce soit, vous, je me trompe<Indent/>? Vous venez pour la guilde des aventuriers<Indent/>?
+Tiens<Indent/>! Salut, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/><Indent/>! Je me doute que t'es pas là pour boire ou manger, hein<Indent/>? Qu'est-ce que je peux faire pour toi<Indent/>?
+Une aventurière de Gridania<Indent/>? Ancienne musicienne, du nom d'A'nimuili, tu dis<Indent/>?
+Ah, mais c'est l'archère<Indent/>! Je me souviens l'avoir vue courir partout quand elle débutait, oui.
+En principe, je n'ai pas vraiment le droit de divulguer les informations concernant les aventuriers de la guilde...
+Mais j'imagine qu'il n'y a pas de mal à partager quelques détails. Après le Fléau, nous avons reçu quantité de demandes au sujet de personnes disparues, et je comprends trop bien la douleur de ne pas savoir ce qu'il est advenu des siens.
+Depuis qu'elle s'est inscrite à la guilde, A'nimuili s'est surtout occupée de petites missions. Des livraisons de colis, du déblayage de débris, et même de la recherche de personnes disparues.
+C'est assez inattendu... Je pensais que les aventuriers accomplissaient des tâches plus grrrandioses, comme explorer de nouvelles contrées ou résoudre des affaires criminelles. Pourquoi Nimuili aurait-elle laissé de côté la passion de sa vie, sinon<Indent/>?
+Il est vrai que <Emphasis>certains</Emphasis> se lancent dans des aventures extraordinaires, tandis que d'autres en rêvent toute leur vie.
+Mais la plupart des aventuriers ordinaires se contentent d'améliorer un peu le quotidien des gens, et A'nimuili m'a semblé être du genre à simplement aimer aider les autres.
+Et il ne faut pas oublier que le Fléau a bouleversé la vie d'énormément de personnes. Si elle a mis de côté la musique pour devenir aventurière, c'est sans doute qu'elle avait ses raisons.
+Enfin bon, si vous voulez retrouver A'nimuili, vous devriez chercher du côté de son travail.
+Je sais qu'elle a accepté plein de petites missions pour aider les habitants à l'approche de la fête de la Commémoration. Vous devriez demander à Lyngsath, il me semble qu'il a fait appel à ses services, justement.
+Le Bismarck n'est pas vraiment à côté, et ce serait dommage que ton amie se perde en route et tombe sur des pirates ou autres voyous<Indent/>! Assure-toi de l'escorter jusqu'au restaurant, d'accord<Indent/>?
+Merci beaucoup<Indent/>! Votre aide nous sera sans doute trrrès utile<Indent/>!
+Mais avec plaisir. J'espère que tu pourras retrouver ton amie et lui exprimer ce que tu as sur le cœur.
+Je voulais lui dirrre de laisser tomber sa carrière d'aventurière et de retourner à la musique... Mais maintenant, je ne sais plus si je devrais...
+Qu'est-ce qui l'a poussée à choisir cette voie<Indent/>? Si je retrace ses pas, je pourrai peut-être le comprendrrre.
+Quoi qu'il en soit, je suis ravie d'avoir trouvé si vite un indice sur l'endroit où se trrrouve A'nimuili<Indent/>! Je ne pensais pas que les représentants de la guilde se souvenaient de chaque aventurier qu'ils avaient rencontré.
+Bien, allons tout de suite trrrouver ce Lyngsath<Indent/>! Tu m'accompagnes, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, hein<Indent/>!
+
+
+
+Que voulez-vous faire<Indent/>?
+Discuter
+Vous séparer
+Rien en particulier
+Le célèbrrre Bismarck... J'avais toujours rêvé de le visiter, mais je ne pensais pas que cela arriverait pendant que j'étais à la recherche d'A'nimuili.
+J'espèrrre que Lyngsath pourra nous dire où se trouve Nimuili<Indent/>!
+Voulez-vous vraiment vous séparer de Bathu Molkoh<Indent/>?
+Ah, tu as une autre affaire urgente à rrrégler<Indent/>? Bon, ben je t'attends au Dauphin noyé<Indent/>!
+Ah, je t'attendais<Indent/>! Allons essayer de trrrouver Nimuili<Indent/>!
+Bathu Molkoh ne se trouve pas à proximité. Retournez la chercher.
+Pour progresser dans cette quête, vous devez être <If(PlayerParameter(4))>accompagnée<Else/>accompagné</If> de Bathu Molkoh et rester proche d'elle en tout temps.
+<UIForeground>F20224</UIForeground>Parler des aventuriers<UIForeground>01</UIForeground>
+<UIForeground>F20224</UIForeground>Parler du restaurant Le Bismarck<UIForeground>01</UIForeground>
+Il y a des aventuriers dans cette drrroguerie. Ils sont là pour livrer des plantes médicinales, tu penses<Indent/>?
+Quand j'y pense, c'est vrai que nous dépendons des aventurrriers pour beaucoup de tâches du quotidien.
+Cependant, même si c'est un trrravail très important, je ne peux m'empêcher de me demander pourquoi ce serait à Nimuili de s'en charger...
+C'est une musicienne talentueuse et passionnée. Je me demande ce qui a changé aprrrès le Fléau.
+Oh, c'est le Bismarck<Indent/>!
+Dis, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, tu savais que ce restaurant n'est pas seulement célèbre pour sa cuisine, mais aussi pour ses banquets auxquels participent des musiciens rrrenommés<Indent/>?
+C'est un grand honneurrr de se produire ici, et Nimuili et moi avions l'habitude de nous chamailler pour savoir laquelle de nous deux serait contactée en premier.
+Tiens, qu'est-ce qui vous faut, à vous deux<Indent/>? Votre expression me dit clairement que vous avez des questions.
+A'nimuili<Indent/>? Ah, oui<Indent/>! C'est l'aventurière qui nous a aidés à préparer l'installation de notre stand pour la fête de la Commémoration.
+La fête semble lui tenir très à cœur, et elle a travaillé tellement dur qu'on a fini bien plus vite que prévu.
+Je vois... Est-ce qu'elle vous a dit où elle logeait, parrr hasard<Indent/>?
+Non, en tout cas... pas à moi. Mais je sais qu'elle devait aussi aider les casaques jaunes avec les feux d'artifice, donc vous devriez peut-être aller voir Ayoyo, à la tour de Corail.
+Les casaques jaunes<Indent/>? C'est l'unité chargée de la sécurité publique, non<Indent/>? Merrrci<Indent/>! Allons-y de ce pas<Indent/>!
+Je suis contente de savoir que Nimuili va bien... je veux dirrre, qu'elle fait quelque chose de sa vie, au moins<Indent/>!
+Mais c'est quand même un soulagement de pouvoir parrrler avec des gens qui la connaissent personnellement. Je me demande pourquoi Nimuili s'est portée volontaire pour jouer les apprenties artificières...
+Ce sont les casaques jaunes qui s'occupent des feux d'artifice pour la fête de la Commémoration, et A'nimuili devait les aider. Vous devriez donc peut-être aller voir Ayoyo, à la tour de Corail.
+Bien le bonjour. Vous êtes ici dans la tour de Corail, le quartier général des casaques jaunes. Avez-vous une plainte à déposer<Indent/>?
+Quelle joie de vous voir, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>. Qu'est-ce qui vous amène à la tour de Corail, aujourd'hui<Indent/>?
+Oui, A'nimuili nous a déniché les ingrédients dont nous avions besoin pour le spectacle pyrotechnique, car nous manquons souvent d'agents colorants en cette période de l'année.
+Si j'ai bien compris, elle veut aider ceux qui souffrent encore des conséquences du Fléau, et elle était très enthousiaste à l'idée de participer à tout ce qui touche à la fête de la Commémoration.
+Je vois...
+Si vous voulez savoir où elle est, je vous conseille d'aller parler à Dorathia, la directrice du Foyer de Llymlaen. C'est un orphelinat, et A'nimuili y donne souvent un coup de main.
+Quand j'ai croisé Dorathia tout à l'heure, elle m'a dit qu'elle allait boire un thé au Membre manquant, donc elle doit être du côté de La Dunette. Si vous la trouvez, elle pourra sans doute vous indiquer où est votre amie.
+Ce n'est pas mon amie... C'est ma rrrivale<Indent/>! Mais je vais suivre votre conseil et aller trouver Dorathia. Merci<Indent/>!
+Comme je vous l'ai dit, A'nimuili aide souvent au Foyer de Llymlaen. S'il y a une personne capable de vous dire où elle se trouve, c'est Dorathia.
+Votre amie a l'air très inquiète pour sa... rivale. J'espère que vous la retrouverez rapidement.
+Je suis désolée de te fairrre courir partout avec moi, mais grâce à toi, je sens que je vais bientôt pouvoir retrouver Nimuili.
+Mais je dois avouer que je suis surprise de savoir ce qu'elle accomplit en tant qu'aventurrrière... Elle se démène pour aider ceux qui ont souffert du Fléau, alors...
+Excusez-moi, mais serrriez-vous Dorathia, du Foyer de Llymlaen<Indent/>?
+C'est bien moi, oui. Et qui êtes-vous<Indent/>?
+Je vois, j'ai bien compris la situation. Nimuili nous rend toutes sortes de petits services, des réparations ou des livraisons, par exemple. Tous les enfants l'adorent<Indent/>! Pas vrai, R'tcha<Indent/>?
+Nimuili joue souvent de la musique pour nous<Indent/>! Ses morrrceaux sont toujours doux et réconfortants.
+Elle... joue encorrre<Indent/>?
+La plupart des enfants du Foyer ont perdu leur famille à cause du Fléau. Même des années plus tard, ils font encore des cauchemars et des crises d'angoisse.
+La musique de Nimuili les réconforte et leur fait beaucoup de bien. Pour être capable de jouer ainsi, c'est qu'elle a sans doute connu, elle aussi, des tragédies.
+Elle n'a donc pas abandonné sa passion... Et elle la parrrtage.
+Tu sais, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>... Au début, j'avais l'intention de pousser Nimuili à reprrrendre la musique...
+Mais maintenant, je comprrrends son choix. Son nouveau rôle compte beaucoup, et ce ne serait pas juste de lui demander d'y renoncer.
+Je ne sais même plus ce que je devrais lui dirrre quand je la verrai... Je suis complètement perdue.
+T'es une copine de Nimuili, alorrrs<Indent/>? Elle te manque, c'est ça<Indent/>?
+Quoi<Indent/>? Non, pas du tout<Indent/>! Nous sommes rivales<Indent/>! Pas amies, rrrivales<Indent/>!
+Bon... à quoi bon m'entêter...<Indent/>?
+C'est vrai, tu as raison. Elle a disparrru du jour au lendemain, et pour couronner le tout, elle se met en danger quotidiennement à cause de son travail d'aventurière...
+Je me sentais seule, et j'avais peurrr. Peur qu'on ne puisse plus jamais jouer ensemble, peur de ne plus jamais pouvoir entendre sa musique...
+Et ça me hérrrisse de devoir l'admettre à voix haute<Indent/>!
+Hé hé hé... Quand tu retrouverrras Nimuili, dis-lui que tu es contente de la revoir<Indent/>!
+Personne ne peut prévoir quand un être aimé nous sera arraché, alors mieux vaut lui dire ce que tu as sur le cœur. Crois-en mon expérience.
+Si tu avais vraiment voulu forcer Nimuili à nous quitter, je ne t'aurais rien dit. Mais au vu de la situation, je n'ai aucune raison de te cacher où elle se trouve. Tu la trouveras à Port-aux-Ales, dans la Noscea occidentale.
+La région a été très durement touchée par le Fléau, et elle s'y est rendue pour aider ses habitants. Prenez le bateau à L'Entrepont, devant la guilde des pêcheurs, pour rejoindre votre amie sur place.
+Entendu, on va y aller de ce pas<Indent/>! Merrrci pour les renseignements<Indent/>!
+À bientôt<Indent/>!
+Tu veux savoirrr comment j'ai deviné que c'était une amie de Nimuili<Indent/>? Hé hé, c'était facile<Indent/>!
+Une fois, je lui ai demandé comment ça se faisait qu'elle jouait aussi bien de son instrument, et elle m'a répondu qu'elle avait une copine qui s'entraînait trrrès dur et qu'elle ne voulait pas perdre face à elle. Du coup, elle s'exerce tous les jours<Indent/>!
+C'était Bathu, cette fameuse copine, pas vrrrai<Indent/>? Je l'ai tout de suite deviné<Indent/>!
+La mère de cette enfant était une de mes plus anciennes amies. Malheureusement, elle a perdu la vie dans le Fléau...
+Ce que je lui ai dit, je l'ai appris à mes dépens. S'obstiner ne mène qu'aux regrets.
+J'ai vraiment beaucoup appris, pendant mes recherches pour retrrrouver Nimuili.
+Déjà, je sais que même si j'avais essayé de la forrrcer à rentrer avec moi, elle ne m'aurait jamais écoutée. On aurait sans doute fini par se disputer et on se serait quittées en mauvais termes.
+J'aurais été très malheureuse que ça arrive, et j'ai beaucoup de chance de t'avoir rencontré<If(PlayerParameter(4))>e<Else/></If>, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, et d'avoir pu parrrler à tous ces gens qui nous ont aidé<If(PlayerParameter(4))>es<Else/>s</If><Indent/>!
+Enfin, on ne l'a pas encorrre trouvée, mais tu viens avec moi à Port-aux-Ales, n'est-ce pas<Indent/>? Je ne sais pas pourquoi, mais je me sens un peu nerveuse, tout à coup...
+D'après ce que nous a dit Dorathia, Nimuili devrait être en train de trrravailler par ici...
+(-???-)Et nous rrrevoilà<Indent/>! Où est-ce qu'on doit déposer ces caisses<Indent/>?
+Cette voix...<Indent/>! C'est elle<Indent/>!
+Merci pour ton aide, ma p'tite dame, comme toujours<Indent/>! Je prends le relais, va, tu peux aller chercher ta récompense. Et quand t'en auras l'occasion, repasse au village nous jouer un peu de musique, d'accord<Indent/>?
+Nimuili<Indent/>! Je t'ai enfin retrrrouvée<Indent/>!
+Bathu Molkoh<Indent/>!? Oh là là, ça faisait vrrraiment longtemps<Indent/>!
+Parrrdon<Indent/>? “Ça faisait vraiment longtemps”<Indent/>? C'est tout ce que tu as à dire alors que je me suis fait un sang d'encre<Indent/>!?
+Tu as disparu sans prévenir<Indent/>! Perrrsonne ne savait où tu étais allée<Indent/>!
+Est-ce que tu réalises à quel point je me suis inquiétée pourrr toi<Indent/>!?
+Euh... Qu'est-ce qui se passe, exactement<Indent/>?
+Je vois... Tu pensais que j'avais arrêté la musique, et tu es venue jusqu'ici pour me retrouver et me rrramener avec toi<Indent/>? Qui aurait cru que tu me tenais en si haute estime, finalement<Indent/>?
+C'est ce qui était prrrévu, mais au fil de mes recherches, j'ai appris que tu travaillais dur pour aider ceux qui avaient souffert lors du Fléau... Et que tu te servais de ta musique pour les réconforter.
+Mon père est mort sur le champ de bataille de Carteneau, et ma mèrrre malade est décédée peu de temps après. Quand je me suis posé des questions sur mon futur, j'ai réfléchi à ce que je voulais accomplir avec ma musique.
+J'ai vite comprrris que c'est à ceux qui se battent pour survivre dans un monde après le Fléau que je voulais offrir mes mélodies.
+Oui. Je comprends, désormais. Ce que tu fais est juste, et je ne chercherai plus à te rrramener.
+Malgré tout, ça me rend triste. Je pensais que tu resterais toujours ma rivale, mais tu as abandonné ce rrrôle et choisi un autre chemin.
+Je ne l'ai pas du tout abandonné<Indent/>! C'est grâce à ton perfectionnisme que j'ai progressé et que j'ai pu trouver mon prrropre style.
+J'ai envie d'exprimer en musique tout ce que j'ai vu pendant ce périple, un jour. Alorrrs si tu laisses ton talent rouiller, je ne te le pardonnerai jamais<Indent/>!
+Ha ha ha<Indent/>! Je n'en attendais pas moins de ma rrrivale<Indent/>! Moi, je n'ai fait que tourner en rond<Indent/>!
+Tu es tout à fait librrre d'agir comme bon te semble, mais... j'aimerais que tu me promettes une chose<Indent/>!
+Tu feras attention à toi, d'accord<Indent/>? Et viens me voirrr de temps en temps, quand même<Indent/>!
+C'est deux choses, ça, hein<Indent/>! Mais bon, j'accepte.
+Merci de m'avoir aidée à retrouver Nimuili, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>... J'ai l'impression d'avoir été libérrrée d'un sacré poids.
+J'ai vraiment beaucoup de chance que le ménestrrrel t'ait demandé de m'aider...
+Bon, toi et moi, on a du rrretard à rattraper. En tant qu'amie et rivale, je veux tout savoir<Indent/>: où tu es allée, ce que tu as vu, les chansons que tu as jouées... Tout<Indent/>!
+Maintenant que vous avez aidé Bathu Molkoh à retrouver son amie, retournez parler au ménestrel errant, à La Dunette.
+Qu'est-ce que tu leur joues, aux enfants de l'orrrphelinat, Nimuili<Indent/>? La petite R'tcha m'a dit qu'ils adoraient tes musiques<Indent/>!
+Oui, j'aime les voir sourire quand ils entendent mes mélodies. Le classique “On Windy Meadows” est sans doute leur morceau prrréféré. Tu devrais faire un duo avec moi, la prochaine fois<Indent/>!
+...<Indent/>!
+Eh bien... c'est que je suis quand même pas mal occupée, mais bon... Puisque tu insistes, écoute<Indent/>! Je suis d'accorrrd<Indent/>!
+(Je n'aurais jamais imaginé que Bathu vienne jusqu'ici pour me retrrrouver...)
+Heureux de vous revoir, <If(PlayerParameter(4))>ma chère<Else/>mon cher</If>. À en voir votre expression réjouie, j'en déduis que vous avez réussi à trouver la personne que vous cherchiez<Indent/>?
+Ainsi, ces deux amies dont les routes s'étaient séparées après le Fléau ont pu se retrouver durant la fête de la Commémoration, et se comprendre à nouveau... C'est une fin heureuse, et je suis fort aise de vous avoir demandé votre aide.
+Les liens entre les gens ont quelque chose de mystérieux, vous ne trouvez pas<Indent/>? Car même si chacun suit sa propre route, rencontrer quelqu'un qui avance dans le même sens peut parfois nous apporter une lumière et une chaleur inattendues.
+Qu'il s'agisse d'une simple lueur, d'une douce flamme ou d'une braise ardente<Indent/>; chacun les perçoit à sa manière. Mais peut-être est-ce justement grâce à elles que nous parvenons à voir où nous nous trouvons.
+Je vous remercie grandement pour votre aide, grâce à vous je sens que je vais pouvoir composer un magnifique poème. Avant de profiter du spectacle de feux d'artifice, peut-être pourriez-vous me conter une nouvelle fois l'aventure que vous venez de vivre, dans les moindres détails<Indent/>?
+Pour vous aider à patienter, permettez-moi de vous présenter ma dernière composition. Je la dédie à toutes les personnes qui ont souffert du Fléau, auxquelles je souhaite de retrouver tranquillité et espoir.
+(-???-)Bienvenue à vous, Guerri<If(PlayerParameter(4))>ère<Else/>er</If> de la Lumière...
+(-???-)Cette dimension existe en dehors de votre réalité. Est-ce un rêve<Indent/>? Ou peut-être une illusion, fruit de votre imagination<Indent/>? À moins que...
+(-???-)Permettez-moi de me présenter, mon nom est Naoki Yoshida. J'espère que je ne vous ai pas trop effrayé<If(PlayerParameter(4))>e<Else/></If>. Je vous ai fait venir dans ce lieu entre les dimensions pour vous exprimer toute ma gratitude. Au passage, un “charmant concert” doit avoir lieu aujourd'hui et j'ai hâte d'y assister.
+Je suis vraiment ravi de vous revoir, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>. J'espère que je ne vous ai pas trop effrayé<If(PlayerParameter(4))>e<Else/></If>. Je vous ai fait venir dans ce lieu entre les dimensions pour vous exprimer toute ma gratitude. Au passage, un “charmant concert” doit avoir lieu aujourd'hui et j'ai hâte d'y assister.
+“La musique, c'est le plaisir des sons. Chacun devrait pouvoir en profiter librement.”
+Ce sont les mots d'un ami à moi, qui est aussi musicien.
+Parfois, je repense à tout le chemin que nous avons parcouru pendant notre aventure ensemble.
+Nous avons vécu des moments joyeux et d'autres difficiles, mais tout au long du chemin, de splendides mélodies n'ont cessé de nous accompagner...
+Durant ce long intervalle, bien des événements ont également marqué le monde réel, transformant peu à peu nos valeurs et nos façons de vivre.
+Bien sûr, ceux-ci m'ont fait évoluer, et j'imagine que vous aussi.
+Ainsi, ce monde-ci doit changer, lui aussi.
+Bien entendu, ces changements sont inspirés par notre souhait que votre voyage reste toujours digne d'être vécu.
+J'espère donc que nous pourrons continuer longtemps à voyager ainsi ensemble...
+Librement, et toujours accompagnés de fabuleuse musique, bien sûr.
+... Voilà en quelques mots ce que je voulais vous dire, et je ne vais donc pas vous retenir plus longtemps. Vous allez bientôt retourner dans votre réalité, à moins qu'elle ne soit également qu'une illusion...
+Ce monde perdure, encore et toujours... Et pendant que nous continuerons à le parcourir, j'espère que les mélodies qui résonnent en chacun de nous aient un jour l'occasion de s'unir à nouveau en toute harmonie.
+Jusqu'à ce jour, je vous souhaite le plus heureux et passionnant des voyages. Que les Douze vous gardent<Indent/>!
+D'innombrables âmes peuplent ce monde, et les liens que nous tissons les uns avec les autres donnent naissance à la symphonie de la vie. Au fil de vos voyages, vous avez sans doute déjà eu le loisir d'entendre cette musique.
+Vous aussi, vous avez composé votre propre air avec ceux qui vous entouraient. En gage de remerciement, je souhaite vous dédier un autre vers, afin que vos pas résonnent pour tous.
+♪ Porté par le vent, l'écho de ses mélodies,\n♪ Parcourt le monde tout entier.\n♪ La terre garde la trace de ses pas,\n♪ Qui résonneront jusqu'à demain.
+♪ Là où marchent les étoiles, au bout de la nuit,\n♪ Le soleil s'éteint après le crépuscule.\n♪ Pourtant les chants ravivent les braises du feu,\n♪ Et appellent à une aube nouvelle.
+Dans le grand voyage de la vie, nous choisissons nos compagnons d'aventure. Parfois, cependant, une âme surgit sans crier gare et nous entraîne vers des chemins que nous n'aurions jamais imaginé parcourir.
+Aujourd'hui, par exemple, si vous n'aviez pas été là, jamais Bathu et A'nimuili n'auraient pu découvrir le lien qui les unit à présent.
+Je me demande ce que vous allez encore voir et entendre prochainement. J'espère que vous me confierez à nouveau le récit de vos voyages lorsque nous nous reverrons.
+Des mini-jeux sont disponibles dans votre chambre d'auberge. Vous pouvez y accéder à partir de la boîte à mini-jeux.
+* <Emphasis>Cette quête est un événement à durée limitée.</Emphasis>\n\nLe ménestrel errant semble avoir quelque chose à vous dire.
+Le ménestrel errant vous a invité<If(PlayerParameter(4))>e<Else/></If> à un fabuleux concert. Retrouvez-le devant l'amphithéâtre de Mih Khetto et parlez-lui à nouveau.
+Vous avez profité du concert interprété par le musicien détendu aux côtés du ménestrel errant et des visiteurs du festival. Le virtuose vous a exprimé sa gratitude, avant de vous confier quelques énigmatiques mots d'adieu. Heureusement, la mélodie qui résonne encore continuera de vous pousser à avancer, car votre quête n'est pas encore terminée.
+Parler au ménestrel errant, à l'amphithéâtre de Mih Khetto
+Tout va bien<Indent/>? Les feux d'artifice résonneraient-ils encore en vous<Indent/>? Vous avez l'air de sortir d'un doux rêve.
+Pardon<Indent/>? Vous avez réellement fait un rêve<Indent/>? Et vous y avez rencontré quelqu'un qui me ressemblait beaucoup, vous dites<Indent/>?
+J'ignore ce que signifie la vision que vous avez eue, mais j'ai peut-être une idée concernant le “charmant concert” que vous mentionnez...
+Que diriez-vous de m'y accompagner, si vous avez le temps<Indent/>?
+Merveilleux. Mettons-nous en route pour l'amphithéâtre de Mih Khetto sans plus tarder.
+Nous y sommes. Il semblerait que nous soyons arrivés pile pendant l'entracte.
+Avez-vous vu le piano sur la scène<Indent/>?
+Il a été installé là spécialement pour la fête de la Commémoration, et n'importe qui peut en jouer.
+La musique a le pouvoir de réconforter et d'inspirer. D'après ce que vous m'avez raconté, A'nimuili l'a bien compris, elle aussi.
+Elle peut même ranimer des lointains souvenirs, en même temps que toutes les émotions qu'ils éveillaient jadis.
+Il n'est donc pas étonnant qu'un piano ait été installé pour la fête de la Commémoration, n'est-ce pas<Indent/>?
+Tiens, quelqu'un vient justement de monter sur scène.
+Mais...<Indent/>! Ce morceau, c'est...<Indent/>!
+Je reconnais cette mélodie. Ce musicien masqué... serait-ce l'un de mes vénérables mentors<Indent/>?
+Je... je vais attendre qu'il ait fini et tenter d'aller lui parler.
+Veuillez m'excuser pour l'attente.
+J'avais vu juste. Laissez-moi donc vous présenter le compositeur légendaire...
+Non... En fait, je ne peux me permettre de dévoiler son identité. Il s'est donné tant de mal pour préserver son anonymat et profiter de la musique avec nous.
+Mais sachez que vous avez forcément entendu ses œuvres quelque part, car tout aventurier finit par tomber dessus un jour ou l'autre.
+Voici <If(PlayerParameter(4))>une jeune aventurière<Else/>un jeune aventurier</If> en devenir. Auriez-vous quelque message à lui transmettre<Indent/>?
+Voici <If(PlayerParameter(4))>une jeune aventurière expérimentée<Else/>un jeune aventurier expérimenté</If>. Auriez-vous quelque message à lui transmettre<Indent/>?
+Salutations, aventuri<If(PlayerParameter(4))>ère<Else/>er</If><Indent/>! J'espère que vous prenez plaisir à écouter les mélodies qui accompagnent votre voyage.
+Et... <If(LessThan(PlayerParameter(11),12))><If(LessThan(PlayerParameter(11),4))>bonsoir<Else/>bonjour</If><Else/><If(LessThan(PlayerParameter(11),17))>bonjour<Else/>bonsoir</If></If> à vous aussi, derrière votre écran.
+À mes yeux, l'expérience d'un jeu se tisse à partir des combats, du récit, de la musique qui les exalte, et de vos actions qui leur donnent vie.
+Merci du fond du cœur d'avoir parcouru si longtemps l'aventure de Final Fantasy, cette histoire éternelle. J'espère que vous continuerez à avancer à nos côtés<Indent/>!
+Tenez, un petit cadeau de ma part.
+(Cela me ferait très plaisir que vous gardiez un œil sur mes projets à venir. N'oubliez pas le mot-clef<Indent/>: “con TIKI”.)
+(Mais c'est un secret, alors ne dites rien au ménestrel errant, s'il vous plaît<Indent/>!)
+Qu'est-ce que c'est que ces cachotteries<Indent/>? Enfin... j'imagine que je ferais mieux de ne pas fourrer mon nez dans des affaires qui ne me concernent pas<Indent/>!
+Mais revenons tranquillement sur le chemin de notre périple, portés par les notes de cette sublime mélodie...
+Car notre aventure est loin d'être terminée.
+Pour progresser dans cette quête, il est nécessaire de remplir les conditions suivantes<Indent/>:
+1. Avoir accès à l'extension FINAL FANTASY XIV<Indent/>: Dawntrail\n2. Être dresseur\n3. Avoir capturé au moins 25 bêtes différentes
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, vous tombez bien<Indent/>! Saviez-vous que Lauda a créé un nouveau plateau pour le Dédale bestial<Indent/>?
+Et il s'annonce bien plus ardu que tous les autres. Comme il est réservé aux dresseurs les plus aguerris, il a été baptisé “premier plateau expert”<Indent/>!
+C'est peut-être parce que Lauda est en paix avec elle-même que les bêtes du Dédale semblent déborder d'énergie. Préparez-vous à des affrontements fougueux<Indent/>!
+Entre nous, je l'ai surprise à parler de la gardienne du plateau, une créature draconique appelée Borgny l'empoisonneuse... Méfiez-vous de ses morsures<Indent/>!
+Vous vous sentez prêt<If(PlayerParameter(4))>e<Else/></If> à relever ce défi<Indent/>? J'ai beau être un novice du dressage, je peux vous dire qu'il vous faudra tout donner pour réussir la traversée.
+Prenez donc le temps de bien vous préparer. J'ai hâte de voir ce qu'un<If(PlayerParameter(4))>e<Else/></If> expert<If(PlayerParameter(4))>e<Else/></If> de l'école du cornago a dans le ventre... 
+Vous pouvez désormais accéder au premier plateau expert du Dédale bestial. Veuillez parler à Lauda, au ranch de Brancharquée afin de relever cette épreuve.
+De plus, le marchand du cornago propose de nouveaux objets à la vente<Indent/>!
+Pour progresser dans cette quête, il est nécessaire de remplir les conditions suivantes<Indent/>:
+1. Avoir accès à l'extension FINAL FANTASY XIV<Indent/>: Dawntrail\n2. Être dresseur
+3. Avoir terminé “Dédale bestial - 1er plateau expert”\n4. Avoir capturé au moins 30 bêtes différentes
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, je vous attendais<Indent/>! Ce plateau expert du Dédale n'aura pas su vous arrêter dans votre avancée à ce que je vois<Indent/>!
+Sachez que Lauda est très frustrée de n'avoir pas réussi à vous faire sourciller... si bien qu'elle a conçu en secret un second plateau expert<Indent/>!
+Et je tiens de source sûre qu'elle compte vous attendre tout au bout. Depuis qu'elle a pactisé avec Dévoreuse, elle s'est entraînée dur pour vous affronter.
+Comprenez que ce nouveau plateau est une sorte de revanche du troisième, conçu rien que pour vos yeux<Indent/>!
+Restez sur vos gardes, même si vous avez triomphé une première fois, rien ne dit que Dévoreuse et Lauda n'ont pas énormément progressé depuis votre dernier combat. Ensemble, elles risquent bien de vous en faire voir de toutes les couleurs<Indent/>!
+Mais j'ai confiance en vous<Indent/>! Personne ne peut vous arriver à la cheville, ni à celle de vos bêtes d'ailleurs... Bon courage, tout de même<Indent/>!
+Vous pouvez désormais accéder au deuxième plateau expert du Dédale bestial. Veuillez parler à Lauda, au ranch de Brancharquée afin de relever cette épreuve.
+Pour progresser dans cette quête, il est nécessaire de remplir les conditions suivantes<Indent/>:
+1. Avoir accès à l'extension FINAL FANTASY XIV<Indent/>: Dawntrail\n2. Être dresseur\n3. Avoir terminé “Dédale bestial - 2e plateau expert”
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/><Indent/>! Je savais que vous sortiriez <If(PlayerParameter(4))>victorieuse<Else/>victorieux</If> de ce plateau<Indent/>!
+Mon petit doigt me dit que c'est Dévoreuse qui est la plus vexée des deux à l'issue de votre combat. Je l'ai entendue grommeler de sa voix rauque<Indent/>: “Comment pourrions-nous renforcer notre lien<Indent/>?”. Croyez-moi que Lauda a eu bien du mal à la calmer.
+Mais passons<Indent/>! Le Dédale bestial vous réserve encore des surprises<Indent/>: Lauda a trouvé le moyen de vous proposer des affrontements encore plus ardus<Indent/>!
+Ce n'est pas si surprenant... Après tout, le Dédale est un outil conçu pour former les dresseurs<Indent/>! Et puisque vous avez terminé le plus difficile de tous les plateaux, il faut bien vous offrir de quoi vous dégourdir avec vos bêtes<Indent/>!
+Trois nouveaux degrés de difficulté vous attendent à présent. Et croyez-moi que chaque palier va vous demander de vous entraîner d'arrache-pied pour réussir à traverser les plateaux. Moi aussi, je dois penser à m'améliorer<Indent/>!
+Vous pouvez désormais choisir le niveau de difficulté du Dédale<Indent/>: trois degrés supplémentaires appelés “Sentier bestial” ont été ajoutés. Veuillez parler à Lauda, au ranch de Brancharquée afin de choisir le niveau qui vous convient.
+En outre, vous pouvez désormais enregistrer votre score lors de la traversée du Dédale afin de concourir contre les joueurs du monde entier. Donnez-vous au maximum afin d'obtenir une place dans le classement.
+Seul le niveau de difficulté “Sentier bestial III” permet d'enregistrer son score. Pour davantage d'informations, adressez-vous à Lauda au ranch de Brancharquée.
+Le messager de l'expédition souhaite s'adresser à vous.
+Après vous avoir lu son résumé de vos aventures sur l'île de Lunule, le messager de l'expédition vous a demandé de vous rendre sur place pour prendre des nouvelles de ses camarades. Allez à la ville fantôme et parlez à Ketenramm.
+Ketenramm vous a annoncé qu'un nouveau camp de base avait été installé dans la partie nord de l'île de Lunule. Pour en savoir plus, parlez à Jeffroy, à la ville fantôme.
+Avec la participation d'Archive et d'Iris, votre groupe est désormais prêt à partir pour le camp de base nord. Il ne vous reste plus qu'à parler à Jeffroy pour vous mettre en route.
+Parler à Ketenramm, à la ville fantôme
+Parler à Jeffroy
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/><Indent/>! Tu pouvais pas mieux tomber, j'étais justement en train de relire mon rapport sur l'expédition. Très important, la relecture.
+Avec tout ce qui s'est passé depuis que vous avez foulé le sol de Lunule, le contenu est assez costaud... Tu veux bien qu'on le parcoure ensemble<Indent/>?
+Parfait, je me lance.
+“L'illustre explorateur Ketenramm s'était mis en tête de résoudre l'énigme du Triangle de la mort, théâtre d'innombrables naufrages inexpliqués. Une fois son équipage formé de membres triés sur le volet, il a pris la mer vers l'est depuis Tuliyollal.”
+“Après quelques jours de navigation, l'expédition a aperçu l'île de Lunule, au beau milieu de la zone. Tel un mirage, celle-ci disparaissait mystérieusement à chaque tentative d'approche, jusqu'à ce qu'une force surnaturelle attire le bateau jusqu'à elle.”
+“D'après <Highlight>ObjectParameter(1)</Highlight>, <If(PlayerParameter(4))>la célèbre aventurière<Else/>le célèbre aventurier</If>, qui faisait partie du voyage, ceci s'est produit après qu'une étrange voix s'est fait entendre. Si cela reste encore à prouver, il est probable que les deux phénomènes soient liés.”
+“Après avoir posé le pied sur l'île, Ketenramm et ses hommes ont trouvé un hameau inhabité aussitôt baptisé ”ville fantôme“. Là, ils ont rencontré Archive, un vieil homme victime de la lèpre du tomberry et se présentant comme un érudit éminent.”
+“En apprenant les projets de l'équipage fraîchement débarqué, Archive a offert de partager son immense savoir. Malheureusement, il a vite réalisé que celui-ci était scellé, et ne lui reviendrait qu'à travers les pérégrinations de <Highlight>ObjectParameter(1)</Highlight> à Lunule.”
+“Plus tard, l'expédition a fait connaissance avec Iris, une petite fée se présentant comme un familier invoqué par le ”maître“ de l'île. Outre ces informations, elle se refuse depuis à communiquer et se contente d'observer les activités du groupe.”
+“L'exploration progressant, il s'est avéré que Lunule est en fait une sorte de musée à ciel ouvert, un sanctuaire servant à conserver les plus précieuses connaissances et reliques des civilisations disparues lors de la 5e ère astrale.”
+“Afin de protéger ce trésor inestimable, l'île est enveloppée dans une barrière magique qui empêche toute chose d'en sortir. C'est probablement la raison pour laquelle le navire de l'expédition refuse de bouger d'un ilm depuis son arrivée.”
+“Parmi les ruines diverses et variées qui parsèment Lunule, les plus remarquables sont sans doute les deux immenses ”Tours fourchues“, celle de la ”Force“ qui se dresse au sud de l'île, et celle de la ”Magie“, au nord.”
+“Tout porte à croire que cette dernière est le repaire du maître des lieux, et la source du puissant sortilège qui lui permet de garder les curieux à distance de son précieux domaine.”
+“Quel est donc le cerveau qui se cache derrière ce projet à l'échelle titanesque<Indent/>? Et que se passera-t-il lorsque son identité sera révélée<Indent/>? Pour répondre à ces questions, Ketenramm et ses hommes poursuivent en ce moment même leur exploration.”
+... Voilà à peu près où on en est. Ça te paraît correct<Indent/>?
+Merci, ça valait le coup de m'appliquer<Indent/>! J'espère qu'on pourra bientôt apporter une conclusion heureuse à cette histoire.
+Au fait, ça fait longtemps qu'on a pas eu de nouvelles de nos amis bloqués là-bas...
+Et si tu leur rendais une petite visite<Indent/>? Il y a peut-être du nouveau sur l'île, et si c'est le cas, ils ont sûrement besoin de toi.
+Au cas où tu aurais oublié, tu es <If(PlayerParameter(4))>la seule<Else/>le seul</If> à pouvoir aller et venir de Lunule grâce aux courants éthérés. Profites-en<Indent/>!
+Passe le bonjour de ma part au vieux Ketenramm<Indent/>!
+Il y a peut-être du nouveau sur l'île, et si c'est le cas, Ketenramm a sûrement besoin de toi. Passe-lui le bonjour de ma part quand tu le verras<Indent/>!
+Salutations, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>. C'est bon de te revoir.
+Le petit gars s'inquiète pour nous, hein<Indent/>? Il devrait pas<Indent/>! Même si on est toujours bloqués ici, le moral est au beau fixe.
+D'ailleurs, j'ai une bonne nouvelle à t'annoncer. On a réussi à sécuriser un passage vers le nord de l'île<Indent/>!
+Dis-toi que c'était loin d'être une partie de plaisir. On a dû escalader des falaises escarpées, remonter des courants déchaînés, avancer à tâtons dans des grottes tortueuses...
+Finalement, on a trouvé des ruines entre deux montagnes, où on a décidé de s'installer. Et après quelques allers-retours jusqu'à la ville fantôme, le trajet peut désormais s'effectuer sans danger... ou presque.
+Puisque tu es là, qu'est-ce que tu dirais d'aller ensemble à ce nouveau camp de base<Indent/>? Il est grand temps de reprendre notre exploration de Lunule.
+Très bien, je vais prévenir Archive. On se retrouve près de Jeffroy<Indent/>!
+Grâce aux ponts suspendus et aux échelles de corde qu'on a installés sur le chemin, le voyage jusqu'au nouveau camp de base est facilité. Enfin, il vaut mieux garder l'œil ouvert, et le bon.
+Malheureusement, mes connaissances sont toujours scellées... J'attendais avec impatience que tu reprennes l'exploration pour me rafraîchir la mémoire.
+Le camp de base nord est désormais parfaitement fonctionnel. Il ne manquait plus que toi pour reprendre l'exploration, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>.
+Cela dit, la route n'est pas non plus sans danger. Je vous recommande de vous rendre sur place tous ensemble, c'est plus sûr.
+Je n'ai pas le moindre souvenir de la partie septentrionale de l'île. J'ai hâte de voir ce que nous allons y découvrir, et j'espère que cela me permettra de recouvrer mon savoir<Indent/>!
+Je vous accompagne...
+Tiens donc, tu as décidé de changer de camp<Indent/>? À moins qu'il s'agisse d'un nouvel ordre de ton maître...
+...
+J'observe <If(PlayerParameter(4))>cette humaine<Else/>cet humain</If>, rien de plus.
+Bah, puisqu'elle nous surveille depuis le début... Je vois pas d'objection à ce qu'elle nous suive.
+Ça y est, l'équipe est au complet<Indent/>? Quand vous serez prêts à partir, faites-moi signe<Indent/>!
+De nouveaux jobs de soutien peuvent être appris sur l'île de Lunule septentrionale.
+（★未使用／削除予定★）
+Ketenramm vous attend.
+Parler à Archive
+On entrera dans les détails quand on sera arrivés au nouveau camp de base. En attendant, adresse-toi à Jeffroy quand tu seras <If(PlayerParameter(4))>prête<Else/>prêt</If> à partir.
+Je n'en démords pas<Indent/>: pour un familier, cette Iris est toujours aussi inutile<Indent/>! Je me demande bien ce que nous cache cette petite peste...
+Tu as été <If(PlayerParameter(4))>invitée<Else/>invité</If> sur cette île...
+Nous nous trouvons sur une sorte de plateau, à flanc de montagne... D'ici, la vue est imprenable sur la partie septentrionale de l'île.
+Que trouveras-tu, par ici<Indent/>?
+Pour ce deuxième volet de notre mission d'exploration, nous avons deux objectifs<Indent/>: découvrir le secret de Lunule, et rentrer sains et saufs.
+Le maître de l'île détient probablement la clef du problème, et d'après Archive, il se cache dans la Tour fourchue de la Magie. Nous devons donc commencer par trouver un moyen d'y entrer.
+Nos éclaireurs rapportent que les monstres de la région sont plus coriaces que ceux que nous avons combattus jusqu'à maintenant. Si nécessaire, n'hésite pas à retourner t'entraîner dans la partie sud de l'île.
+Je dois aussi te dire que mes hommes n'ont pas chômé en attendant notre arrivée ici. Il y a eu quelques découvertes intéressantes, donc je te conseille de leur parler pour voir ce qu'ils proposent.
+Ah, j'allais oublier le plus important<Indent/>! Si ce n'est pas déjà fait, pense à t'harmoniser avec l'éthérite au centre du camp.
+J'aimerais échanger quelques mots avec toi, moi aussi. Je ne bouge pas d'ici, donc viens me trouver lorsque tu seras <If(PlayerParameter(4))>disposée<Else/>disposé</If> à m'écouter.
+Assure-toi d'être parfaitement <If(PlayerParameter(4))>préparée<Else/>préparé</If> avant de t'aventurer à l'extérieur du camp. On ne sait jamais ce qui pourrait rôder par ici.
+Cette éthérite n'est pas reliée au sud de l'île...
+Je voulais te parler des éclats d'âme. Tu sais, ces petits cristaux qui renferment les arcanes de disciplines martiales et magiques de la 5e ère astrale...
+Si tu te souviens bien, j'avais supposé qu'il te serait impossible d'en faire usage au-delà de la barrière magique... Avais-je vu juste<Indent/>?
+Sachant que tu es capable d'aller et venir sur l'île comme bon te semble, j'espérais m'être trompé, mais je vois que ce n'est pas le cas...
+Pour tout te dire, je n'ai eu de cesse de réfléchir à la raison pour laquelle tu as été <If(PlayerParameter(4))>guidée<Else/>guidé</If> jusqu'ici par cette voix mystérieuse.
+Si c'est bien le maître de l'île qui t'a <If(PlayerParameter(4))>invitée<Else/>invité</If>, voilà un mystère de plus qui sera résolu lorsque tu croiseras son chemin...
+（★未使用／削除予定★）
+Mais chaque chose en son temps. Pour l'instant, l'heure est à l'exploration de l'île de Lunule septentrionale<Indent/>!
+Ketenramm est prêt à commencer l'exploration.
+Examiner le nœud éthéré
+Parler à Archive
+Rassure-moi, tu n'as pas oublié de t'équiper d'un de tes éclats d'âme<Indent/>? Si tu les gardes dans ton sac, ils n'ont aucune utilité<Indent/>!
+Par essence, le savoir est neutre. Le bien et le mal n'existent que dans le cœur de son détenteur...
+Dans la partie sud de l'île, la Tour fourchue t'est apparue alors que le temps était aux mirages, et tu pouvais utiliser un nœud éthéré pour t'y téléporter.
+En supposant que la méthode soit la même ici, on devrait commencer par chercher une petite construction isolée, et on trouvera un nœud éthéré à proximité.
+Tiens, et si on faisait équipe, cette fois<Indent/>? Je vais aller explorer le coin, moi aussi. Celui qui découvre quelque chose contactera l'autre par linkperle.
+Les Tours fourchues sont dissimulées au milieu de l'île, qui est elle-même invisible aux yeux du monde. Le savoir qui y est conservé est forcément d'une importance capitale.
+Les tours ne se montreront pas facilement à toi et tes amis...
+Il s'agit bien d'un nœud éthéré, mais les courants que vous ressentez à proximité semblent très affaiblis.
+Même si cet endroit ne vous permettra peut-être pas d'accéder à la Tour fourchue de la Magie, vous devriez mettre Ketenramm au courant.
+Aucun doute, c'est un nœud éthéré.
+Quant à cette construction, elle ressemble comme deux gouttes d'eau au pavillon solitaire du sud de l'île. Tout porte à croire que le passage vers la tour part d'ici.
+Et pourtant...
+Je ne ressens absolument rien. J'ignore s'il s'agit d'un autre sortilège, mais cet endroit est totalement inerte.
+Inutile de rester ici plus longtemps, retournons au camp. Cette découverte aura peut-être eu un effet sur les connaissances d'Archive.
+Le sceau sur la mémoire d'Archive réagit à ce que tu as vu et appris. Tu devrais lui demander s'il a retrouvé une partie de ses connaissances.
+Tu as trouvé le pavillon solitaire<Indent/>?
+Ketenramm m'a dit que tu avais trouvé un nœud éthéré, près d'un pavillon solitaire similaire à celui du sud. Tu veux bien m'en dire plus<Indent/>?
+Hmm... D'après ton témoignage, je suis convaincu qu'il s'agit bel et bien d'un passage vers la Tour fourchue de la Magie.
+Oh, et je sens aussi une partie de mon savoir revenir peu à peu...
+Tu saurais expliquer pourquoi il n'y a pas le moindre signe de portail magique, ou de mécanisme d'activation<Indent/>? L'endroit paraît totalement inerte...
+J'ai ma petite idée, en effet. Mais avant cela, j'aimerais vous parler des Tours fourchues elles-mêmes.
+Il y a plus de mille cinq cents ans, le maître de l'île prédit une calamité sans précédent et décida de préserver le patrimoine des nations sur le point de disparaître.
+Cependant, concentrer en un seul lieu le savoir qui mena ces civilisations à leur perte impliquait aussi de prendre des mesures pour empêcher toute utilisation à mauvais escient.
+D'où les tempêtes dans le Triangle de la mort, et la barrière magique autour de l'île.
+Exactement. Et à la source de ces phénomènes, nous avons les deux Tours fourchues.
+Celle de la Force sert à créer les tempêtes qui maintiennent les navires éloignés, et celle de la Magie entretient la barrière qui protège le trésor de l'île.
+Les sortilèges mis à exécution sont d'une grande complexité et requièrent une attention de tous les instants, ce pourquoi le maître de l'île a élu domicile dans la Tour fourchue de la Magie.
+Je vois, les deux tours sont en même temps les émetteurs de son pouvoir, et le repaire d'où il observe les éventuels visiteurs indésirables.
+Quoi qu'on en dise, je trouve que ça fait quand même beaucoup pour protéger un petit bout de terre des yeux indiscrets...
+Que dites-vous<Indent/>?
+Pour protéger un tel savoir destructeur, ce n'est pas si étonnant.
+Rien n'excuse d'emprisonner des personnes contre leur volonté.
+Oui... Tu l'as compris, toi aussi...
+Ah... C'est donc ce que tu penses...
+Tout ce qui compte, c'est que la Tour fourchue de la Magie est la source de la barrière, c'est-à-dire la convergence de tous les courants éthérés de l'île.
+Le nœud éthéré que tu as découvert y est forcément relié, mais il nous faut maintenant découvrir pourquoi il est aussi affaibli. Voilà ta prochaine mission<Indent/>!
+Ketenramm réfléchit aux révélations d'Archive.
+Examiner des nœuds éthérés
+Parler à Archive
+Les Tours fourchues sont les édifices les plus imposants de l'île. Elles abritent d'innombrables ouvrages et artefacts uniques au monde.
+Sans les tours, l'île ne serait pas ce qu'elle est aujourd'hui. Mais il y a autre chose... 
+Il y aurait donc une anomalie dans les courants éthérés de l'île...
+C'est vrai que le paysage ici ne ressemble en rien à celui du sud. Il ne me paraît pas naturel, comme s'il avait été... altéré.
+Pourquoi une telle différence<Indent/>? Je propose qu'on enquête sur les causes de ce phénomène.
+En essayant de découvrir d'autres nœuds éthérés à travers la région, par exemple. Rien ne dit qu'ils sont tous perturbés de la même façon, en fin de compte.
+Tu permets que je t'accompagne pour cette sortie<Indent/>? Si tu couvres un large périmètre, ce sera plus simple que je partage avec toi sur place les connaissances qui me seront revenues.
+Ne t'inquiète pas pour moi, je te suivrai discrètement tout en évitant soigneusement de m'attirer les foudres des créatures qui rôdent.
+Dans ce cas, j'attendrai votre retour ici. Allez chercher d'autres nœuds éthérés près des ruines de la région, et tâchez de rentrer sains et saufs.
+D'après nos éclaireurs, les flux éthérés sont plus intenses autour des ruines. Je compte sur toi pour ouvrir l'œil, et le bon<Indent/>!
+J'ignore pourquoi, mais depuis que j'ai cette apparence, je suis plutôt doué pour me faufiler discrètement sans être remarqué. Sois tranquille, je ne serai jamais bien loin de toi.
+Puisque c'est ça, je viens avec vous...
+Le style de ces constructions est indubitablement skallien, mais ce qui est encore plus frappant, ce sont les inondations dont elles ont été victimes...
+Il semblerait qu'un soudain excédent de l'élément eau ait perturbé l'équilibre éthéré des environs.
+Maintenant que j'y pense, un membre de votre expédition m'a appris que les vestiges de la véritable Skalla se trouvaient aujourd'hui au fond d'un lac.
+De toute évidence, cela n'a pas toujours été le cas. Jusqu'à ce qu'elle soit engloutie par une terrible catastrophe, cette cité était parfaitement au sec.
+En d'autres termes, si le but était de conserver une reproduction fidèle de Skalla lors de la 5e ère astrale, c'est raté. À moins que...
+Bon, au moins, nous avons un exemple supplémentaire d'anomalie éthérée. Continuons, en route pour les prochaines ruines<Indent/>!
+Bien, je pense en avoir vu suffisamment pour confirmer ma théorie. Retournons au camp pour partager nos découvertes avec Ketenramm.
+Cette beauté immuable, malgré le poids des années... Je reconnaîtrais l'architecture de ma cité natale entre mille.
+Cependant, si la Nym que j'ai connue se trouvait bien sur une île, je n'ai pas le souvenir qu'elle était aussi... aérienne.
+On peut supposer que ces bâtiments ont pris de la hauteur <Emphasis>après</Emphasis> leur création. D'ailleurs, en examinant l'éther ambiant, on devine aisément ce qui est arrivé.
+L'élément vent est particulièrement intense ici, et il a affaibli la gravité naturelle. L'attraction de la terre s'est réduite, ce qui a donné le paysage que nous avons sous les yeux.
+On pourrait presque croire que c'est intentionnel... Ce qui serait aux antipodes de l'objet premier de Lunule, à savoir la préservation des civilisations de l'époque.
+Je doute que ce nœud éthéré nous en apprenne davantage. Mettons-nous en route pour les prochaines ruines, si tu le veux bien<Indent/>!
+Bien, je pense en avoir vu suffisamment pour confirmer ma théorie. Retournons au camp pour partager nos découvertes avec Ketenramm.
+(tousse) Essayons de ne pas faire de vieux os par ici, s'il te plaît...
+Pour faire vite, les courants éthérés que j'ai ressentis en arrivant ici m'ont paru pauvres en élément terre. Les propriétés purificatrices du sol ont disparu, ce qui a permis la propagation de cette ignoble moisissure<Indent/>!
+Au détour d'une discussion avec Ketenramm, j'ai appris que la véritable Amdapor était aujourd'hui dans un état semblable... Si c'est un hasard, il est de taille<Indent/>!
+La partie septentrionale de Lunule est entourée de montagnes, et l'île elle-même est isolée au milieu de l'océan. Et si un champignon identique s'était bel et bien répandu ici, il ne se serait pas arrêté à ces ruines...
+Bon, le principal, c'est que nous ayons un autre aperçu des anomalies environnementales qui existent dans la région. Par chance, les courants éthérés ne sont pas totalement taris<Indent/>!
+Sur ce, je te propose de nous mettre en quête d'un autre nœud éthéré. Nous avons déjà assez moisi ici, si tu me passes l'expression<Indent/>! (tousse)
+Bien, je pense en avoir vu suffisamment pour confirmer ma théorie. Retournons au camp pour partager nos découvertes avec Ketenramm.
+Ici, j'aurais pu te dire ce qui est arrivé sans même examiner le nœud éthéré. Au vu des entités qui ont envahi ces ruines, il est évident que l'endroit est sous l'emprise du néant.
+Avant la chute de leur cité, les mages mhachois étaient devenus capables de manipuler l'éther de leurs chambres rituelles pour faciliter leurs invocations.
+（★未使用／削除予定★）
+Pour autant, leurs sortilèges étaient parfaitement contrôlés, et Mhach n'a jamais été submergée par les créatures du néant. Si c'est le cas pour la reproduction que nous avons sous les yeux, ça veut dire que...
+（★未使用／削除予定★）
+J'ai ma petite idée sur les causes des anomalies éthérées, mais j'ai besoin d'en voir davantage pour confirmer ma théorie. Poursuivons notre exploration<Indent/>!
+Bien, je pense en avoir vu suffisamment pour confirmer ma théorie. Retournons au camp pour partager nos découvertes avec Ketenramm.
+J'ai observé notre ami Archive, d'ici. Tu sais qu'il se débrouille vraiment bien pour se faufiler entre les meutes de monstres sans se faire remarquer<Indent/>?
+L'<Emphasis>ignorant</Emphasis> retrouve peu à peu ses connaissances...
+Ouf, retour au bercail<Indent/>! Grâce à toi, j'ai pu constater de mes propres yeux la situation dans la partie nord de l'île.
+Tous les endroits que nous avons observés présentaient une certaine anomalie dans les flux éthérés ambiants.
+Un trop-plein de vent pour les ruines nymiennes, une inondation pour les skalliennes, un sol gangrené pour les amdaporiennes et une domination du néant pour les mhachoises.
+Je remarque aussi que les environs de ce camp sont asséchés, sûrement à cause d'un excès de l'élément feu. On peut dire que l'équilibre éthéré de toute la partie nord de Lunule est déréglé.
+Ma théorie est que le maître de l'île s'est servi de cette région pour démontrer les effets spectaculaires des perturbations de l'éther environnant.
+Que dites-vous<Indent/>?
+Les ruines d'ici sont dans état similaire à leurs homologues d'Éorzéa.
+Comme pour montrer les ravages de la Guerre de la magie<Indent/>?
+J'ignore quelles étaient ses intentions exactes, mais on dirait qu'il a recréé fidèlement aussi bien les constructions de l'époque que les conditions extrêmes auxquelles elles ont été soumises par la suite.
+Dans ce cas, peut-être que les perturbations autour du pavillon solitaire et la faiblesse des courants environnants sont voulues, elles aussi<Indent/>? Mais dans quel but...<Indent/>?
+Une bonne question... J'étais moi-même convaincu que l'objet de cette île était de préserver l'héritage des civilisations disparues lors de la 5e ère astrale, alors pourquoi les endommager volontairement<Indent/>?
+Quoi qu'il en soit, parvenir à entrer dans la Tour fourchue de la Magie semble encore bien hypothétique pour le moment. Même si l'existence d'un pavillon solitaire, comme c'était le cas au sud, nous procure une lueur d'espoir.
+Tu penses qu'il cacherait malgré tout un système de téléportation<Indent/>?
+Tout ceci est bien mystérieux...  Mais par chance, résoudre des énigmes, c'est le fort de notre <If(PlayerParameter(4))>amie aventurière<Else/>ami aventurier</If><Indent/>!
+Mais avant de repartir explorer, je vous propose de réfléchir à ce que nous venons d'apprendre pour établir d'éventuelles nouvelles pistes.
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+Ketenramm est plongé dans ses pensées.
+Remporter la confrontation critique “Défi<Indent/>: alerte enlèvement” pour obtenir <SheetFr(EventItem,1,2003838,1,1)/>
+Apporter <SheetFr(EventItem,2,2003838,1,1)/> Archive
+Qu'est-ce qui a donc bien pu arriver à cette île pendant mon sommeil<Indent/>?
+Je n'ai rien à dire de plus...
+J'ai envoyé mes éclaireurs examiner plus précisément les courants éthérés du nord de l'île. En attendant leur retour, je propose qu'on aborde notre problème sous un angle différent.
+On sait que Lunule sert à préserver l'héritage des civilisations disparues lors de la Guerre de la magie. Dans ce cas, pourquoi est-ce que les ruines du nord sont endommagées comme si elles avaient traversé des fléaux<Indent/>?
+On a de la chance, il y a justement quelqu'un ici qui devrait pouvoir répondre à cette question.
+Ma petite Iris, tu voudrais bien nous en dire davantage au sujet de ton maître<Indent/>?
+Au risque de me répéter, je ne suis ici que pour observer. Je n'ai rien de plus à vous communiquer.
+Très bien. Dans ce cas, permets-moi au moins de revenir sur une conversation que nous avons déjà eue.
+Lors de notre première rencontre, j'ai demandé à Archive si c'était lui qui t'avait invoquée. Tu t'en souviens<Indent/>?
+Tu t'es empressée d'affirmer que tu ne répondais pas à un “avorton totalement ignorant” comme lui...
+Tu as dit vrai<Indent/>?
+... Oui. Ça, c'était la vérité.
+“Ça”, hein...
+Même si on s'en doutait déjà, le maître de l'île est aussi très certainement celui d'Iris.
+Si je ne me trompe pas, un familier et celui qui l'invoque sont liés par les flux éthérés... Est-ce qu'elle ne serait pas là, notre clef pour la Tour fourchue de la Magie<Indent/>?
+Que répondez-vous<Indent/>?
+On devrait examiner Iris d'un peu plus près.
+Iris n'est peut-être pas le seul familier...
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+Pour conduire un examen poussé, il nous faudrait réduire Iris à l'état d'éther... Même si je ne la porte pas dans mon cœur, je ne voudrais pas lui infliger un tel traitement.
+À la place, je propose que nous trouvions un autre familier du maître de l'île. Une créature qui représente une menace, par exemple, et que nous n'aurions aucun scrupule à neutraliser...
+Tu as raison. On aurait besoin de réduire Iris à l'état d'éther pour savoir de quoi il retourne, et la pauvre ne mérite pas ça. Peut-être qu'en trouvant une autre créature invoquée par le maître de l'île...
+Si le nord de Lunule est aussi fourni en cibles majeures que le sud, on aura aucun mal à dénicher le candidat idéal.
+J'espère que l'éther de ces monstres pourra nous apporter les réponses que nous cherchons...
+Pour mettre toutes les chances de notre côté, il faudra choisir un adversaire particulièrement redoutable. Heureusement, rien ne fait peur à notre <If(PlayerParameter(4))>amie<Else/>ami</If> <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/><Indent/>!
+Au fait, en traversant une forêt lors de notre dernière excursion, j'ai aperçu un monstre ailé à la crinière verte, son aura était impressionnante... Peut-être qu'il ferait l'affaire<Indent/>?
+（★未使用／削除予定★）
+Je suppose qu'il s'agit des bois au nord du lac. <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, tu sais ce qu'il te reste à faire. N'oublie pas de ramener un échantillon de la bête pour qu'on puisse l'analyser<Indent/>!
+L'objet réclamé par Ketenramm peut être obtenu en remportant une certaine confrontation critique.
+Pour en savoir plus sur ce type d'affrontement particulier, veuillez vous adresser à la conseillère de l'expédition.
+Ce genre de créature dominante ne se montre pas facilement. Patrouille sur son territoire et saisis l'occasion dès qu'elle sortira de sa cachette.
+Surtout, pense à rapporter une partie du corps de ton ennemi, comme une griffe, ou un croc. C'est ce qui servira de base à notre analyse.
+À part moi, il y a de nombreux autres familiers sur l'île...
+Tu es <If(PlayerParameter(4))>venue<Else/>venu</If> à bout de la créature<Indent/>? Bon travail<Indent/>! Maintenant, remets à Archive la preuve de ta victoire.
+Ne fais pas attention à moi.
+Surtout, pense à rapporter une partie du corps de ton ennemi, comme une griffe, ou un croc. C'est ce qui servira de base à notre analyse.
+Une corne<Indent/>? Mais oui, elle fera parfaitement l'affaire<Indent/>! Maintenant, voyons voir si elle peut nous mettre sur la trace du maître de l'île...
+Hmm, je ressens une énergie éthérée intense... Aucun doute, cette créature occupait un rang élevé parmi les familiers du maître de l'île. Dis-nous-en plus sur ce que tu as vu.
+Comment, des cages accrochées aux arbres<Indent/>!? Elles devaient servir à cacher des prisonniers dans la forêt...
+Ça expliquerait la ville fantôme déserte, et plus généralement, l'absence de tout survivant sur l'île.
+Au sujet de l'éther de cette créature... C'est étrange, sa composition semble différente de l'énergie d'Iris.
+Je ne peux pas l'affirmer avec certitude, mais je soupçonne que ces familiers ont été invoqués par deux personnes différentes.
+Tu veux dire que le maître de l'île ne serait pas le seul habitant de Lunule<Indent/>?
+Ou même... qu'il y aurait plusieurs maîtres<Indent/>?
+Et toi, qu'en penses-tu<Indent/>?
+Que répondez-vous<Indent/>?
+Il est possible que l'île ait changé de mains entre temps.
+En quinze cents ans, le maître a peut-être subi une profonde mutation...
+...<Indent/>!
+Comme tu le sais, l'île abrite un savoir destructeur.
+J'ai le sentiment que tu serais capable de l'emporter loin d'ici...
+Réponds-moi. Qu'est-ce qui te motive à rencontrer le maître de l'île, dans la Tour fourchue de la Magie<Indent/>?
+Que répondez-vous<Indent/>?
+Je veux que l'île retrouve sa vocation première de musée à ciel ouvert.
+S'il tente d'utiliser un pouvoir aussi dangereux, je dois l'en empêcher.
+C'est ce que je pensais... Après t'avoir <If(PlayerParameter(4))>observée<Else/>observé</If>, ça ne faisait aucun doute.
+Dans ce cas...
+Pardonne-moi... Je dois ignorer tes ordres, une fois de plus... et aider <If(PlayerParameter(4))>cette aventurière<Else/>cet aventurier</If>.
+Mes ordres<Indent/>!? Mais qu'est-ce qui te prend<Indent/>?
+Décidément, tu n'es vraiment pas perspicace...
+Avant que tu prennes cette apparence, c'est <Emphasis>toi</Emphasis> qui m'as invoquée.
+Iris a encore des révélations à vous faire.
+Parler à Iris, à la ville fantôme
+Reparler à Iris
+Parler à nouveau à Iris
+Parler encore une à fois à Iris
+Archive serait le maître de l'île<Indent/>? Mais alors, qui se trouve au sommet de la Tour fourchue de la Magie<Indent/>?
+Crois-moi, je suis le premier surpris. J'espère qu'Iris va vite nous expliquer le pourquoi du comment.
+Désobéir aux ordres de mon maître n'est pas une décision que j'ai prise à la légère.
+Je vais tout vous raconter, mais j'ai besoin d'un endroit plus calme. Venez me retrouver près de la fontaine de votre “ville fantôme”.
+Le moment d'apprendre la vérité est enfin arrivé.
+Quand on a des jambes aussi courtes, parcourir une longue distance n'est pas chose aisée. J'espère que le voyage en valait la chandelle.
+Merci de vous être déplacés. Pour commencer, sachez que cet endroit a été construit sur le modèle d'un village portuaire de Nym, la patrie de mon maître.
+C'est sûrement la raison pour laquelle je me sens en paix ici... Je vous invite à profiter du paysage, pendant que je vous raconte toute l'histoire.
+Ce ne sont pas les questions qui me manquent, mais je vais me contenter d'écouter pour le moment.
+Mon maître était un illustre savant nymien. S'il se qualifiait lui-même de “vieil érudit”, son immense savoir lui valait d'être surnommé “Archive” par ses pairs.
+Lorsqu'il a senti que le monde était menacé de destruction par la Guerre de la magie, il a navigué jusqu'à l'île de Lunule afin de mener à bien son projet de conserver le patrimoine culturel de l'humanité.
+C'est à ce moment qu'il m'a invoquée, pour lui servir de témoin. J'avais pour ordre d'observer le développement de son plan, sans jamais intervenir.
+Je suis donc restée à tes côtés, contemplant tes prodigieux efforts pour préserver ce précieux savoir de la disparition à laquelle il était destiné...
+Je comprends mieux pourquoi Iris se contentait de nous observer, maintenant. Elle obéissait simplement aux ordres de son maître.
+Donc ce savant a invoqué Iris en tant que témoin de son projet<Indent/>? Enfin, ce savant... moi<Indent/>!? J'ai la tête qui tourne...
+Arrivé à un certain stade de son projet, mon maître a construit les deux Tours fourchues afin de protéger le trésor de Lunule.
+Il a d'abord résolu de s'en occuper lui-même, heureux de passer son temps au milieu d'une telle mine de savoir. Mais il se sentait aussi terriblement seul.
+Un jour, je lui ai demandé s'il avait déjà eu l'occasion de faire usage du terrible pouvoir qui était préservé dans les tours...
+Ah, cette discussion me rappelle vaguement quelque chose... Il semblerait que je retrouve à nouveau quelques bribes de mémoire.
+Je t'avais répondu qu'il m'était arrivé de me servir de ce pouvoir, mais qu'il était bien trop dangereux... Et que l'utilisation de certaines connaissances redoutables doit rester proscrite...
+Oui, et tu as respecté ta parole. Plus jamais tu n'as recouru aux terribles sorts inscrits dans les grimoires que tu avais décidé de sauvegarder.
+Puis est arrivé le jour où tu as voulu donner une forme physique à ton propre savoir. Une entité qui serait capable de s'occuper des tours pour toujours, même après ta mort.
+Tu étais bien loin de te douter des conséquences que cette décision allait engendrer...
+C'est le bâtiment dans lequel nous avons trouvé Archive. J'ai hâte de savoir comment il a fini dans ce sarcophage...
+Je commence à avoir peur d'en savoir davantage... Mais ce n'est pas le moment de reculer.
+Alors que tu récitais l'incantation qui allait donner une forme tangible à tes connaissances, ton esprit a été traversé d'une pensée...
+N'était-ce pas malheureux de préserver un tel trésor... sans jamais en profiter<Indent/>?
+Ce sentiment a disparu aussi vite qu'il était arrivé, mais le mal était fait...
+Ô, puits de savoir dormant au plus profond de moi,\nTelle une fontaine jaillit, et dans ce monde incarne-toi<Indent/>!
+Ce serait malheureux...
+De ne pas profiter de ce pouvoir...
+Nooon<Indent/>!
+(-???-)Mon nom est Index. Je suis l'omniscience incarnée.
+La somme des connaissances de ce monde est mienne, et ma puissance est sans limite<Indent/>!
+Malheur, ma faiblesse a corrompu l'incantation<Indent/>! Je dois détruire cette abomination...
+C-cette forme...<Indent/>! Je devrais savoir, mais... Qu'est-ce qui m'arrive<Indent/>!?
+J'ai scellé tes connaissances, tu ne peux rien pour m'arrêter<Indent/>!
+Je ne peux pas abandonner...
+Aaaah<Indent/>!
+Ô, toi dont le cœur est incorruptible et pur...\nEntends ma voix et protège le savoir de ce monde...
+Mes instructions étaient claires, mais je ne pouvais pas supporter de te voir dans un tel état.
+J'ai volé à ton secours, mais comme tu peux le constater encore aujourd'hui, j'ai été incapable de dissiper cette malédiction.
+Ça me revient, maintenant... Après avoir échappé de peu à la mort, écrasé par le désespoir, j'ai trouvé le sommeil dans ce sarcophage.
+J'ai toujours pensé avoir gagné l'île pour m'isoler à cause de la lèpre du tomberry, mais il faut croire que j'étais désorienté à cause du sortilège d'Index.
+Tout ce qui est arrivé est de ma faute... Et dire que je l'ai ignoré pendant toutes ces années...
+Voilà, vous savez presque tout. Il ne me reste plus qu'à vous raconter la fin de l'histoire...
+C'est donc Index, l'incarnation du savoir d'Archive corrompue par sa faiblesse, qui se trouve au sommet de la Tour fourchue de la Magie...
+Ainsi, Index se targue d'être “l'omniscience incarnée”... Il n'est rien de plus qu'une monstruosité née de ma propre vanité.
+C'est ainsi qu'Index est devenu le nouveau maître de Lunule.
+Depuis, il se sert du savoir conservé dans les tours pour mener ses expériences sur les possibles futurs des civilisations de la 5e ère astrale.
+Le résultat, vous l'avez constaté dans la partie nord de l'île<Indent/>: dérèglement climatique, catastrophes, et invasion du néant...
+Bientôt, le sud de l'île subira le même sort. Le cycle des saisons sera rompu, la faune et la flore périront... Le triste spectacle d'une mort lente auquel je suis contrainte d'assister.
+Mais je refuse de rester les bras croisés<Indent/>! Le souhait de mon maître était de créer un musée des riches heures de l'humanité, pas un sinistre étalage de sa ruine<Indent/>!
+C'est pourquoi je t'en prie... Aide-moi à sauver Lunule du funeste destin qui lui est promis<Indent/>!
+Que dites-vous<Indent/>?
+Tu peux compter sur moi<Indent/>!
+Tu veux désobéir à tes ordres, une fois de plus<Indent/>?
+Merci<Indent/>! Mon maître ne s'était pas trompé en t'invitant sur l'île<Indent/>!
+Ah oui... La voix que tu as entendue en mer était certainement un écho de mon cri de désespoir, après avoir été vaincu par Index...
+Inutile de t'inquiéter pour cela. Après tout, c'est mon maître qui t'a <If(PlayerParameter(4))>invitée<Else/>invité</If> sur l'île, n'est-ce pas<Indent/>?
+Ah oui... La voix que tu as entendue en mer était certainement un écho de mon cri de désespoir, après avoir été vaincu par Index...
+Iris... Tu as donc poursuivi ta mission d'observation pendant quinze cents ans, sans flancher...
+Pardonne-moi de t'avoir infligé un si cruel destin...
+Au moins, ma garde aura servi à quelque chose.
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, Iris et moi plaçons tous nos espoirs en toi. Tu dois trouver un moyen de t'introduire dans la Tour fourchue de la Magie pour vaincre Index<Indent/>!
+Merci infiniment. Je sais que tu en es capable<Indent/>!
+（★未使用／削除予定★）
+Ketenramm est prêt à se retrousser les manches.
+Pour trouver un moyen d'accéder à la Tour fourchue de la Magie, Ketenramm espère que ses hommes auront de nouvelles informations au sujet des flux éthérés de la région. Rendez-vous au camp de base nord et parlez au vieil explorateur.
+D'après Ketenramm, certaines créatures du nord de Lunule dégageraient une énergie si puissante qu'elle déséquilibrerait les flux éthérés de la région. Afin de restaurer l'accès à la Tour fourchue de la Magie, vous devez les abattre.\n\nRemportez les confrontations critiques suivantes<Indent/>:\n- “Défi<Indent/>: les dérives du clonage”\n- “Défi<Indent/>: l'homme à albâtre”\n- “Défi<Indent/>: vert de rancœur”
+Vous avez mis hors d'état de nuire les trois monstres désignés par Ketenramm. Allez lui annoncer la nouvelle, au camp de base nord.
+Après avoir appris votre victoire, Ketenramm vous a proposé d'aller en constater les effets sans perdre de temps. Rendez-vous au pavillon solitaire et examinez <SheetFr(EObj,2,2015450,1,1)/> à proximité.
+Grâce à vos efforts, les flux éthérés environnants semblent s'être intensifiés, mais toujours pas suffisamment pour restaurer le système de téléportation. Ketenramm s'est dévoué pour tuer davantage de créatures néfastes en compagnie de ses hommes, pendant que vous vous préparerez en vue de votre confrontation avec Index. Atteignez le niveau de savoir 40 puis parlez au vieil aventurier, au camp de base nord.
+Votre entraînement intensif a payé, et vous êtes désormais fin <If(PlayerParameter(4))>prête<Else/>prêt</If> pour l'ultime défi de Lunule. Dans le même temps, Ketenramm et ses hommes on terminé leur chasse aux monstres, et le système de téléportation fonctionne sans doute à nouveau. La Tour fourchue de la Magie et le sinistre Index n'attendent plus que vous<Indent/>!
+Parler à Ketenramm, dans l'île de Lunule septentrionale
+Remporter la confrontation critique “Défi<Indent/>: les dérives du clonage”
+Remporter la confrontation critique “Défi<Indent/>: l'homme à albâtre”
+Remporter la confrontation critique “Défi<Indent/>: vert de rancœur”
+Parler à Ketenramm
+Examiner <SheetFr(EObj,2,2015450,1,1)/>
+Atteindre le niveau de savoir 40 et parler à Ketenramm
+J'ai l'impression de voir enfin le soleil après une éternité sous un ciel couvert<Indent/>!
+Merci de m'avoir écoutée.
+Maintenant, on n'a plus le choix. On doit trouver un moyen d'accéder à la Tour fourchue de la Magie, coûte que coûte.
+Retournons à notre camp de base au nord de l'île. Nos éclaireurs auront peut-être du neuf au sujet des flux éthérés.
+Il n'y aurait rien de surprenant à ce qu'Index ait volontairement rendu inutilisables les courants éthérés menant à la tour.
+Désolée, j'ignore tout des nœuds éthérés...
+J'ai une bonne nouvelle<Indent/>! Mes hommes m'ont partagé quelques informations intéressantes au sujet des flux éthérés de la partie nord de Lunule.
+Comme on le sait, les anomalies locales sont causées par un déséquilibre de l'éther ambiant. Eh bien, il s'avère qu'une poignée de créatures de la région ont une énergie si puissante qu'elle perturbe les courants éthérés.
+De toute évidence, on est incapables d'agir directement sur l'environnement. En revanche, pour ce qui est de vaincre des monstres... Ça nous permettra peut-être de rendre les nœuds éthérés fonctionnels à nouveau.
+Je me permets de marquer l'emplacement des créatures en question sur ta carte. Tu sais ce qu'il te reste à faire, mais reste sur tes gardes, on sait jamais.
+Inutile de préciser que ces créatures sont aussi les plus redoutables de la région. Sois <If(PlayerParameter(4))>prudente<Else/>prudent</If><Indent/>!
+Des créatures si puissantes que leur énergie déséquilibre les courants éthérés de la région. Une des sinistres machinations d'Index, à n'en pas douter.
+Si je pouvais me rendre utile au combat, je serais la première à t'accompagner.
+Ça y est, la chasse est terminée<Indent/>? Dans ce cas, il ne reste plus qu'à aller constater si notre théorie était correcte.
+J'espère que l'équilibre éthéré a été rétabli, même partiellement...
+Bravo, j'en attendais pas moins de toi. Maintenant, espérons que la disparition de ces créatures aura eu un effet sur les flux éthérés...
+Allons tout de suite vérifier ce qu'il en est au pavillon solitaire. Si les monstres revenaient à la vie d'une façon ou d'une autre, ce serait retour à la case départ.
+（★未使用／削除予定★）
+Hmm... L'intensité du flux s'est effectivement améliorée, mais il reste encore instable... En l'état, on ne pourra toujours pas utiliser le nœud pour se téléporter.
+Tu veux bien me laisser essayer de régler le problème<Indent/>? J'ai déjà vécu une expérience similaire lors de mes voyages avec Gulool Ja Ja.
+Bon, on est d'accord, les courants éthérés se sont sensiblement stabilisés depuis que l'énergie de ces créatures s'est évaporée<Indent/>?
+Si ça suffit toujours pas, moi et mes hommes allons continuer à terrasser davantage de monstres<Indent/>! On continuera jusqu'à ce que le système de téléportation soit rétabli.
+Et pendant ce temps-là, j'aimerais que tu te prépares à ta future ascension de la tour, avec Index en ligne de mire. Ça te va<Indent/>?
+Nul doute que tu devras faire face à une résistance coriace, entre sortilèges dévastateurs et ennemis tout droit sortis de la Guerre de la magie.
+Pour réussir, tu devras mettre toutes les chances de ton côté, et ça commence par accumuler un maximum de savoir sur tes adversaires.
+La partie nord de l'île est encore loin de t'avoir révélé tous ses secrets, donc profites-en pour l'explorer et t'entraîner durement en vue de la bataille finale<Indent/>!
+Lorsque Ketenramm et son équipe auront définitivement stabilisé les flux éthérés de la région, le système de téléportation devrait être à nouveau opérationnel. En attendant, retournons au camp de base.
+Fais-nous confiance, on en a vu d'autres. De ton côté, tu n'auras qu'à venir me trouver quand tu te sentiras <If(PlayerParameter(4))>prête<Else/>prêt</If> pour l'incursion.
+Continuez à explorer l'île de Lunule septentrionale afin d'atteindre le niveau de savoir 40. Ketenramm vous attendra au camp de base nord.
+Avec l'expédition tout entière qui s'y met, nul doute que le nœud éthéré du pavillon solitaire sera bientôt fonctionnel<Indent/>!
+Courage, encore un effort<Indent/>!
+On met tous la main à la pâte, donc je compte sur toi pour t'entraîner sérieusement. Viens me prévenir quand tu seras <If(PlayerParameter(4))>prête<Else/>prêt</If> pour l'incursion<Indent/>!
+Pour progresser dans cette quête, vous devez atteindre le niveau de savoir 40.
+Tu as changé, ça saute aux yeux. Aucun doute, tu es <If(PlayerParameter(4))>prête<Else/>prêt</If> à relever le défi qui t'attend.
+Quant à moi et à mes hommes, sache qu'on a pas chômé. Désormais, le nœud éthéré du pavillon solitaire devrait fonctionner parfaitement.
+L'heure de braver la Tour fourchue de la Magie a sonné<Indent/>!
+Pour commencer la quête suivante, il est nécessaire de terminer la Tour fourchue de la Magie, ou la Tour fourchue de la Magie (extrême).
+Veuillez noter que le niveau de savoir 40 est requis pour participer à chacune de ces missions.
+La Tour fourchue de la Magie (extrême) nécessite également un minimum de 12 joueurs, répartis dans au moins trois alliances.
+Une fois les groupes nécessaires formés, adressez-vous à Jeffroy, à la ville fantôme, pour tenter de relever le défi.
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+Archive vous observe avec admiration.
+Suite à votre victoire sur Index, Archive a supposé que la barrière enveloppant l'île allait bientôt se dissiper. Allez trouver Ofangeim pour lui apprendre la bonne nouvelle.
+Après une rapide inspection du bateau, Ofangeim vous a confirmé que le sortilège qui l'immobilisait s'était évanoui. Ketenramm a alors convoqué tous les membres de l'expédition pour faire une annonce. Allez lui parler, à la ville fantôme.
+Afin de protéger Lunule, Ketenramm a demandé à son équipe de garder le secret sur tout ce qui s'est passé pendant la mission. Pendant que les collaborateurs du vieil explorateur continuent à rassembler leur matériel, rendez-vous à Tuliyollal et parlez au messager de l'expédition.
+Après avoir effectué son rapport au palais de Tuliyollal, Ketenramm vous a confié qu'il ne se voyait pas encore prendre sa retraite... Quelle sera la prochaine aventure de votre vieil ami<Indent/>? En attendant de le découvrir, allez parler au messager de l'expédition pour clore le chapitre de l'île de Lunule.
+Le messager de l'expédition vous a <If(PlayerParameter(4))>remerciée<Else/>remercié</If> pour votre contribution. L'île de Lunule vous est toujours accessible, et vous pouvez y retourner quand vous le désirez si vous y avez encore des affaires à régler.
+Parler à Ofangeim, à la ville fantôme
+Parler à Ketenramm
+Parler au messager de l'expédition, à Tuliyollal
+Reparler au messager de l'expédition
+On a installé des cristaux pour renforcer l'intensité des courants éthérés. Une fois les conditions réunies, le système de téléportation du pavillon solitaire devrait fonctionner<Indent/>!
+Ce sourire satisfait sur ton visage... Ça y est, tu as conquis la Tour fourchue de la Magie<Indent/>?
+J'aimerais t'accompagner pour observer, comme je l'ai toujours fait. Malheureusement, la tour abrite des ennemis beaucoup trop dangereux pour une petite fée fluette comme moi.
+Ce vil Index a enfin eu ce qu'il méritait<Indent/>! Merci<Indent/>!
+Avec l'expédition tout entière qui s'y met, nul doute que le nœud éthéré du pavillon solitaire sera bientôt fonctionnel<Indent/>!
+Pour commencer cette quête, il est nécessaire de terminer la Tour fourchue de la Magie, ou la Tour fourchue de la Magie (extrême).
+Veuillez noter que le niveau de savoir 40 est requis pour participer à chacune de ces missions.
+Ah, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/><Indent/>! Je ne ressens plus la présence d'Index... Dois-je en conclure que tu l'as vaincu<Indent/>?
+J'ose à peine imaginer l'intensité de votre affrontement... En tout cas, tout ce qui compte, c'est que tu sois de retour <If(PlayerParameter(4))>saine et sauve<Else/>sain et sauf</If><Indent/>!
+Par contre, j'ai le regret de t'annoncer que la disparition de cette vermine ne va pas rendre à l'île son aspect originel pour autant.
+La seule certitude, c'est que tu viens d'éviter à Lunule un avenir funeste, et au monde qui l'entoure d'en subir des conséquences potentiellement tragiques.
+Grâce à toi, l'espoir est revenu. Un long travail de restauration nous attend, mais j'ai hâte de voir notre île bien-aimée retrouver son lustre d'antan<Indent/>!
+Au fait, avec la chute d'Index, la barrière qui nous gardait prisonniers va sûrement se dissiper progressivement.
+Je soupçonne qu'il en va de même pour le sortilège qui immobilisait votre bateau. D'ailleurs, il est peut-être déjà libéré...
+Retournons à la ville fantôme pour trouver Ofangeim, d'accord<Indent/>?
+Je suis reconnaissant à Ofangeim d'être restée ici monter la garde, pendant tout ce temps.
+Votre navire est absolument majestueux. Tout le contraire du frêle esquif grâce auquel j'ai péniblement rallié Lunule...
+Tout va bien se passer, j'en suis sûre<Indent/>!
+Alors ça y est, vous avez botté les fesses du sacripant qui contrôlait l'île<Indent/>? Félicitations<Indent/>!
+Les gars<Indent/>! Inspection générale du bateau, immédiatement<Indent/>!
+Désolée pour l'attente. On a fini d'inspecter le bateau.
+Bonne nouvelle, plus une trace du sortilège qui nous bloquait<Indent/>! On a bien fait de jeter l'ancre en arrivant.
+Mer d'huile et vents propices... Tout est prêt pour mettre les voiles<Indent/>!
+Héhé, tout se goupille comme il faut. Notre vieux rafiot va pouvoir reprendre la mer avant de pourrir ici<Indent/>!
+Rassemble l'équipage sur la place. J'ai une annonce à faire.
+C'est compris<Indent/>!
+Vous voulez bien vous joindre à nous, vous aussi<Indent/>?
+C'est un soulagement de savoir que tout le monde va pouvoir rentrer au bercail. Même si j'ai une pensée pour tous les visiteurs passés qui n'ont pas eu cette chance...
+Lunule sera bien calme, lorsque vous serez tous partis...
+Mes amis, voilà déjà un certain temps que nous sommes bloqués ici. Après de nombreux efforts consacrés à explorer Lunule et à combattre ses menaces, j'ai le plaisir de vous annoncer que notre mission est terminée.
+Le mystère du Triangle de la mort est désormais résolu, et grâce au courage de <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, la barrière qui enveloppait l'île s'est dissipée.
+Autrement dit, on sera bientôt autour d'une table à Tuliyollal pour trinquer<Indent/>!
+Mais avant ça, j'ai une requête à vous soumettre...
+Une fois de retour, je veux que vous gardiez le secret sur notre mission. Tout ce qui est arrivé ici devra rester entre nous.
+Ça signifie qu'il n'y aura ni gloire, ni récompense en échange de tous nos sacrifices. Mais faites-moi confiance, c'est un mal nécessaire.
+Le savoir préservé sur cette île est si puissant que s'il venait à tomber entre de mauvaises mains, les conséquences seraient terribles. On ne peut pas prendre ce risque.
+Croyez-moi, je suis le premier désolé de vous demander ça... Mais vous devez comprendre que c'est pour le bien de tous.
+Tu veux dire qu'on sera les seuls à connaître la dernière aventure du grand explorateur Ketenramm<Indent/>? On est des prrrivilégiés, en fait<Indent/>!
+Mais oui<Indent/>! On est pas ici pour l'argent. La véritable récompense, c'est d'avoir vécu une expérience aussi incrrroyable avec toi<Indent/>!
+Les gars...
+Merci du fond du cœur<Indent/>! 
+A posteriori, je pense que tenter de préserver tout ce savoir et ces artefacts était une grave erreur...
+J'ai commis la même erreur que mes homologues de la 5e ère astrale, qui se sont laissé consumer par leur ambition pour provoquer la Guerre de la magie.
+Non, tu te trompes.
+Moi-même, en tant qu'explorateur au long cours, j'ai posé les yeux sur des trésors de connaissance, que j'ai toujours partagés en contant les récits de mes aventures.
+C'est ainsi que le savoir se transmet naturellement, faisant germer des idées, et donnant naissance à de nouvelles cultures.
+Le fait d'avoir apporté ma pierre à cet édifice, même modeste, est ce qui me rend le plus fier.
+Mais je n'oublie pas que si quelqu'un n'avait pas conservé ce précieux savoir, je n'aurais pas pu le découvrir et le partager. Il y a tant de civilisations dont on ne sait rien, et sûrement encore plus dont on ignore l'existence même...
+Évidemment... certaines, aveuglées par leur propre avidité, ont couru à leur perte en utilisant leurs connaissances à mauvais escient, comme tu l'as si justement dit.
+Mais à la différence de ceux qui ont mené leurs nations à la ruine, tu as toujours eu conscience du risque. Tu nous l'as aussi fait comprendre, ce qui a motivé ma décision de garder le secret de cette île et de son trésor.
+D'ailleurs, Lunule deviendra peut-être un jour la clef pour sauver notre monde d'une terrible catastrophe, qui sait<Indent/>? Et ce serait grâce à l'œuvre de ta vie, alors arrête de culpabiliser<Indent/>!
+J'étais là depuis le début, et j'ai été témoin de chacun de tes faits et gestes. Tes intentions ont toujours été honnêtes et respectables<Indent/>!
+J-je... Merci<Indent/>!
+Je vais prendre mes responsabilités et réfléchir à une nouvelle raison d'être pour l'île de Lunule<Indent/>!
+Vu qu'il va encore falloir un certain temps à mes hommes pour remballer tout le matériel, qu'est-ce que tu dirais de nous téléporter ensemble à Tuliyollal<Indent/>? Je dois au moins faire mon rapport aux Aurarques.
+Je sais que tu peux utiliser le nœud éthéré du port pour aller et venir librement, mais prends soin de toi, mon <If(PlayerParameter(4))>amie<Else/>ami</If>.
+Ne t'inquiète pas pour mon maître... pour Archive. Je continuerai à veiller sur lui.
+Ketenramm<Indent/>! Et <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/><Indent/>!
+Quel soulagement de vous revoir tous les deux en bonne santé<Indent/>!
+Désolé de t'avoir inquiété. Le reste de l'équipage va bien, ils rentreront tous bientôt avec le bateau. Je suis juste revenu plus tôt pour faire mon rapport au palais.
+La décision de garder toute cette mission secrète m'appartient. Sois sans crainte, je me charge de tout expliquer à nos Aurarques.
+Tu veux bien m'attendre ici<Indent/>? J'aimerais te parler, quand j'en aurai fini.
+Désolé de t'avoir fait attendre. On va marcher un peu<Indent/>?
+Le long du Périple doré par exemple, ça sera parfait.
+Quand je suis allé au palais, Wuk Lamat n'était pas là. Même si Koana est digne de confiance, je lui ai raconté l'histoire de notre mission, sans dévoiler le moindre secret de Lunule, comme prévu.
+Je lui ai parlé de ressources, et de l'intérêt relatif de leur exploitation en raison de la difficulté d'acheminement. Il a compris que notre mission était achevée, et qu'on se retirait complètement de l'île.
+D'ailleurs, je lui ai recommandé de nier purement et simplement l'existence de Lunule, pour éviter d'autres naufrages dans le Triangle de la mort.
+Je le soupçonne d'avoir vu clair dans mon jeu, car il a subitement arrêté de me poser des questions pour me congratuler, et m'assurer qu'il était satisfait qu'on soit rentrés sains et saufs.
+Après tout, Koana n'est pas l'Aurarque de la Raison par hasard. S'il sait que j'ai menti, je suis sûr qu'il comprendra que c'est pour la bonne cause.
+Sinon, au sujet de notre mission... Même si on est rentrés les mains vides, je suis convaincu qu'on a pas trimé pour rien.
+Bien sûr, on a résolu le mystère du Triangle de la mort, un exploit dont ont rêvé bon nombre d'explorateurs avant nous. Ce n'est pas une mince affaire.
+Mais aussi et surtout, je pense que le sel de l'aventure ne se trouve pas dans la gloire ou les récompenses. Non, pour moi, c'est l'entraide devant les obstacles, jusqu'à l'apogée de la découverte.
+Je suis simplement heureux d'avoir pu ressentir cette poussée d'adrénaline une fois de plus. Et pour ça, je voudrais te remercier.
+Ah, Koana m'a dit une dernière chose avant la fin de notre entrevue. Je te laisse deviner...
+“Puisque tu es sorti indemne de cette aventure, tu peux commencer à préparer la prochaine<Indent/>!”
+Que dites-vous<Indent/>?
+Cette aventure devait être ta dernière...
+Alors, quelle sera ta prochaine destination<Indent/>?
+Oui, tu as raison. Mais à l'instant où j'ai entendu ces paroles, mon imagination s'est emballée...
+Tu essayes de me tenter, toi aussi<Indent/>?
+Je dois bien avouer qu'à l'instant où j'ai entendu les paroles de Koana, mon imagination s'est emballée...
+Ne va pas croire que j'ai l'intention de délaisser ma mission au Tuliyollal<Indent/>! À y réfléchir, la perspective d'aider cette jeune nation à grandir est peut-être la plus stimulante qui soit.
+Quoi qu'il en soit, l'heure de la retraite n'a pas encore sonné pour moi. Mon <Emphasis>sentier de l'aurore</Emphasis> se poursuit, et ce serait dommage de ne pas découvrir ce qui m'attend au bout.
+Pas vrai, mon vieux Gulool Ja Ja<Indent/>?
+Ah oui<Indent/>!
+Malgré mes belles paroles sur l'aventure et les récompenses, mon équipe travaillera pas à l'œil indéfiniment. La prochaine fois, j'ai intérêt à nous dégoter une mission qui rapporte<Indent/>!
+Tu te souviens de ce rapport que je t'ai lu la dernière fois<Indent/>? Je l'ai brûlé dès que Ketenramm m'a tenu au courant.
+Erreur ou pas, Lunule existe, et je suis convaincu qu'Archive et Iris sauront en prendre soin. Et qui sait, peut-être qu'un jour l'île sera révélée aux yeux de tous<Indent/>?
+Ah oui, Ketenramm vient tout juste d'y retourner, pour aider les autres à finir de charger l'équipement sur le bateau.
+Si toi aussi, tu as encore des affaires en cours sur place, rien ne t'empêche de t'y téléporter.
+Mais pendant que je te tiens, laisse-moi te remercier une dernière fois. Grâce à toi, notre mission est accomplie<Indent/>!
+Vous pouvez désormais commencer une nouvelle quête d'amélioration des armes fantômes en vous adressant à Lydirceil, à la ville fantôme.
+J'atteindrai l'ultime puissance,\nau-delà des limites du savoir<Indent/>!
+Ainsi s'éteint la promesse d'un savoir illimité...
+Lydirceil veut vous parler des armes fantômes.
+* <Emphasis>Pour abandonner cette quête, il est nécessaire de s'adresser à Lydirceil.</Emphasis>\n\nD'après Lydirceil, Gerolt a besoin d'examiner votre arme fantôme obscurum. Parlez au forgeron pour lui montrer cette dernière.
+Gerolt et Brigid vous ont annoncé que votre arme fantôme était défectueuse. Afin qu'il vous dévoile les détails de son projet pour améliorer cette dernière, approchez-vous du forgeron et <Emphasis>félicitez</Emphasis>-le.
+Gerolt a décidé d'améliorer le couteau de cuisine d'Archive afin de dissiper le mirage qui empêche votre arme fantôme de révéler son véritable potentiel. Pour cela, vous aurez besoin de plusieurs objets<Indent/>: <SheetFr(Item,1,50970,1,1)/>, qui peut être acheté<If(<Sheet(Item,50970,6)/>)>e<Else/></If> dans une échoppe de Tuliyollal, puis <SheetFr(Item,1,50972,1,1)/>, <SheetFr(Item,1,50971,1,1)/> et <SheetFr(Item,1,50973,1,1)/>, qui peuvent être fabriqués à partir du carnet d'artisanat, après avoir obtenu un ouvrage de recettes expertes XII. Une fois en possession des quatre objets, apportez-les à Gerolt.\n* Ces objets peuvent aussi être achetés sur les marchés.
+Vous avez remis à Gerolt les objets qu'il réclamait, mais il préfère boire un petit coup avant de se mettre à la tâche. Reparlez-lui pour qu'il commence à travailler.
+Gerolt a fini d'aiguiser le couteau d'Archive, et d'y insuffler une forte concentration d'éther. Il est temps de passer à la prochaine étape de son plan<Indent/>: renforcer les propriétés dissipatrices de la lame.
+Parler à Gerolt en possession d'une arme fantôme obscurum
+<Emphasis>/féliciter</Emphasis> Gerolt
+Apporter les objets demandés à Gerolt
+Obtenir <SheetFr(Item,1,50970,1,1)/>
+Obtenir <SheetFr(Item,1,50972,1,1)/>
+Obtenir <SheetFr(Item,1,50971,1,1)/>
+Obtenir <SheetFr(Item,1,50973,1,1)/>
+Parler à Gerolt
+Tu tombes à pic<Indent/>! J'ai deux mots à te dire au sujet de ton arme fantôme.
+Tu te souviens que Gerolt parlait d'associer son “génie” aux techniques ancestrales pour mettre au point un nouveau procédé d'amélioration<Indent/>?
+Il se trouve qu'avant de concrétiser son idée, il aurait besoin de jeter un œil à ton arme fantôme. Tu veux bien lui montrer<Indent/>?
+La quête “Aux frontières du mirage” ne peut pas être abandonnée depuis le journal. Pour cela, il est nécessaire de s'adresser à Lydirceil.
+Si tu as d'autres affaires plus importantes à régler, je ne te retiens pas.
+Abandonner la quête “Aux frontières du mirage”<Indent/>?
+La quête “Aux frontières du mirage” va être abandonnée. Continuer<Indent/>?
+Les objets déjà livrés seront perdus et vous devrez les obtenir à nouveau si vous recommencez la quête.
+Abandonner la quête
+Gerolt a besoin de voir ton arme. Si tu veux qu'il mette au point un procédé pour l'améliorer davantage, je te conseille de la lui montrer.
+Je suis curieuse de découvrir ce que ce drôle de forgeron va inventer. Montre-lui vite ton arme fantôme, <If(PlayerParameter(4))>mortelle<Else/>mortel</If>.
+Bon, j'mets tout de suite les pieds dans l'plat. J'ai un mauvais pressentiment...
+C'est p'têtre la gnôle frelatée qui m'a tapé sur le système, mais j'préfère en avoir le cœur net. Fais voir ton arme fantôme.
+Vous devez être en possession d'une arme fantôme obscurum pour pouvoir la montrer à Gerolt.
+... C'est bon, j'en ai assez vu.
+Alors, qu'est-ce que je t'avais dit<Indent/>?
+Effectivement... J'ai bien peur que l'arme soit en quelque sorte... défectueuse.
+Si l'éther de cette île parvient à tromper ma perspicacité supérieure, c'est qu'il est vraiment très spécial...
+Bah, le principal, c'est qu'on va pouvoir mettre mon plan à exécution.
+Hé, minute<Indent/>! On a le droit d'être dans la confidence, nous aussi<Indent/>?
+Pas de problème. Mais avant ça, il va falloir vous rafraîchir la mémoire.
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, tu te souviens par quoi est passée ton arme fantôme pour être améliorée, jusqu'ici<Indent/>?
+Que répondez-vous<Indent/>?
+On s'est servi de l'énergie étrange de Lunule.
+J'ai surtout été de corvée pour la récolte d'éther<Indent/>!
+Aucune idée, je voulais juste qu'elle ait une aura...
+Exactement. Et comme un paquet de phénomènes de cette île, l'apparence de ton arme est en quelque sorte un mirage.
+Ouais, enfin si t'avais suivi, c'était pour renforcer mon marteau. C'est p'têtre un peu compliqué pour ta p'tite tête, mais tu pourrais faire un effort...
+Ah bravo... Ça confirme que c'est bien moi le cerveau ici, et que t'es juste là pour frimer ou taper des bestioles avec ton joujou.
+En gros, l'éther environnant de Lunule possède la propriété unique de créer des illusions, et c'est ce dont j'me suis servi pour renforcer ton arme.
+J'ai utilisé une technique ancienne pour incorporer l'éther en profondeur et éviter qu'il s'évapore, mais le résultat est loin d'être idéal...
+Y a-t-il un problème<Indent/>?
+J'ai bien peur que oui. L'éther de l'île a décuplé la puissance de l'arme de <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, mais son aspect illusoire nous empêche d'aller plus loin.
+C'est ce que nous avons pu constater, tout à l'heure.
+Tu veux dire que l'arme renferme un pouvoir encore plus grand, mais qu'il est inaccessible en l'état<Indent/>?
+Tout juste, Auguste<Indent/>! Heureusement, impossible n'est pas Gerolt.
+Car évidemment, j'ai un plan...
+Pour exploiter tout son potentiel, on va débarrasser l'arme fantôme de l'illusion qui l'enveloppe et révéler sa forme originelle<Indent/>!
+C'est une théorie tout à fait plausible... Mais comment comptez-vous la mettre en œuvre<Indent/>?
+C'est là qu'entre en scène le génie supérieur du plus grand forgeron d'Éorzéa<Indent/>! Mais si vous voulez tout savoir, il faudra d'abord me <Emphasis>féliciter</Emphasis>. Sinon, je risque de noyer mon chagrin dans le rhum et de tout oublier...
+En toute objectivité, c'est bien joué de la part de Gerolt d'avoir identifié le problème avec ton arme. Si seulement ses chevilles n'avaient pas autant gonflé...
+Hors de question que je laisse le forgeron avoir la vedette. Moi non plus, je n'ai pas dit mon dernier mot, et j'ai bien l'intention d'apporter ma pierre à l'édifice<Indent/>!
+Si tu veux connaître mon plan génial dans les moindres détails, tu dois me <Emphasis>féliciter</Emphasis> d'abord<Indent/>! Allez, j'attends.
+Gerolt semble refuser de partager ses projets si vous ne flattez pas son ego. <Emphasis>Félicitez</Emphasis>-le avant qu'il se noie dans l'alcool et perde tous ses moyens.
+Héhé, j'aime qu'on m'caresse dans l'sens du poil<Indent/>! Ça m'donnerait presque envie d'ouvrir une p'tite bouteille pour l'occasion.
+... Je blague, détends-toi. J'ai qu'une envie, c'est d'commencer.
+Comme je disais, ton arme est enveloppée dans une illusion qui l'empêche d'exprimer son véritable potentiel.
+Pour régler le problème, rien de plus simple<Indent/>: il suffit de se débarrasser de cette illusion pour rendre à l'arme sa forme originelle.
+Faire disparaître l'illusion, hein...
+Un peu comme effacer l'apparence d'un équipement avec un dissipateur mirage, n'est-ce pas<Indent/>? De quoi allons-nous avoir besoin pour réaliser l'opération<Indent/>?
+Bonne remarque, le gringalet. Eh bien justement, on a exactement l'ustensile qu'il nous faut sous la main<Indent/>! Tu vois de quoi je veux parler, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/><Indent/>?
+Que répondez-vous<Indent/>?
+Ça me rappelle un poisson qui paraissait plus gros qu'il ne l'était.
+Tu veux parler du couteau d'Archive<Indent/>?
+Euh, c'est-à-dire que...
+Bingo<Indent/>! Quand le tomberry a plongé la lame de son couteau dans le poisson qu'il avait pêché, sa prise a réduit de moitié en un clin d'œil. C'est exactement ce qu'il nous faut<Indent/>!
+Tu as déjà oublié<Indent/>? Quand le tomberry a plongé la lame de son couteau dans le poisson qu'il avait pêché, sa prise a réduit de moitié en un clin d'œil. C'est exactement ce qu'il nous faut<Indent/>!
+Par chance, il a accepté de me prêter le fameux couteau pour que je l'examine.
+Comme prévu, il est tout sauf ordinaire. Sa lame est imprégnée du sort Dissipation, pas vraiment le genre d'ustensile qu'on croise tous les jours dans une cuisine.
+Donc tu veux l'utiliser pour ôter l'illusion de l'arme fantôme de <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/><Indent/>?
+Ouais, mais ça suffira pas pour prendre le dessus sur la puissante énergie éthérée de l'île.
+On va donc commencer par améliorer la lame du couteau<Indent/>!
+Que dites-vous<Indent/>?
+Merci pour cette explication simple et sans détour<Indent/>!
+Est-ce vraiment raisonnable d'améliorer l'arme d'un tomberry<Indent/>?
+Décidément, tu sais vraiment pas quoi inventer...
+De rien, tu peux m'appeler “Professeur Gerolt”<Indent/>! Il faut vraiment être un savant fou pour saboter une arme surpuissante avec un couteau de cuisine, mais avec mon génie, tout est possible<Indent/>!
+Tu t'payes ma tête<Indent/>? J'vous ai vus fricoter près d'la fontaine, avec le Roegadyn et la fée. Vous êtes copains comme cochons, alors va pas m'faire croire que tu lui fais pas confiance.
+Tu vois, c'est dans ces moments que j'te trouve toujours <If(PlayerParameter(4))>coincée<Else/>coincé</If>. Lâche-toi, mets un peu de fantaisie dans ta vie, et tout se passera mieux<Indent/>!
+Bon, pour commencer, on va devoir renforcer les propriétés dissipatrices de la lame. Pas besoin d'ingrédients ou de composants rares, mais il faudra pas lésiner sur la qualité.
+Voyons voir... Déjà, <SheetFr(Item,1,50970,1,1)/>. Simple, efficace, et disponible dans les échoppes de Tuliyollal.
+Ensuite, <SheetFr(Item,1,50972,1,1)/>, <SheetFr(Item,1,50971,1,1)/> et <SheetFr(Item,1,50973,1,1)/>... À fabriquer soi-même, ou bien à acheter chez un artisan.
+Viens me trouver une fois que tu auras réuni le tout et on pourra se mettre au boulot.
+La méthode d'obtention des quatre objets nécessaires pour poursuivre cette quête peut être consultée dans le journal.
+Cette fois, on ne peut rien faire pour t'aider. Bon courage pour récupérer ce que Gerolt t'a demandé<Indent/>!
+Je suis curieuse de voir ce que le forgeron va réussir à faire de la lame d'un quelconque couteau de cuisine.
+Je compte sur toi pour réunir les bidules dont j'ai besoin. Sans eux, le couteau d'Archive nous sera d'aucune utilité.
+Un des objets nécessaires pour poursuivre la quête peut être acheté<Indent/>: <SheetFr(Item,1,50970,1,1)/>, dans une échoppe de Tuliyollal.
+Les trois autres objets nécessaires peuvent être fabriqués à partir du carnet d'artisanat, après avoir obtenu un ouvrage de recettes expertes XII<Indent/>: <SheetFr(Item,1,50972,1,1)/>, <SheetFr(Item,1,50971,1,1)/> et <SheetFr(Item,1,50973,1,1)/>.
+Ces informations peuvent être consultées à tout moment dans votre journal.
+Bien joué<Indent/>! J'ai tout ce qu'il faut pour me mettre au boulot.
+Quoique, pour fournir un travail à la hauteur de ma réputation, il vaut mieux que je siffle un petit verre avant. On est jamais trop prudent<Indent/>!
+Cette fois, il a besoin d'alcool pour mieux travailler... Il disait pas l'inverse, tout à l'heure<Indent/>?
+Le forgeron réalise un rituel de bénédiction avec un spiritueux sacré avant de commencer<Indent/>? Pour une fois, j'admire son dévouement.
+La vache, ça fait un bien fou<Indent/>! Maintenant, j'ai l'esprit clair et une poigne de fer<Indent/>!
+En avant du marteau<Indent/>!
+Hop là, un succès sur toute la ligne<Indent/>! La lame est aiguisée comme jamais, et bien gorgée d'éther<Indent/>!
+Mais notre couteau est pas encore fin prêt. Prochaine étape, renforcer ses propriétés dissipatrices<Indent/>!
+Lydirceil est plongé dans ses pensées.
+* <Emphasis>Pour abandonner cette quête, il est nécessaire de s'adresser à Lydirceil.</Emphasis>\n\nAprès une suggestion de Brigid, il a été décidé que vous deviez récupérer des catalyseurs pour renforcer les propriétés dissipatrices du couteau de cuisine d'Archive. Obtenez cent <SheetFr(Item,12,50974,2,1)/>, cent <SheetFr(Item,12,50975,2,1)/> et cent <SheetFr(Item,12,50976,2,1)/>, puis apportez-les à Gerolt.\n\nLes dissipateurs spirituels peuvent être obtenus en participant à des confrontations critiques et à des ALÉA sur l'île de Lunule septentrionale, mais pas dans la Tour fourchue de la Magie et la Tour fourchue de la Magie (extrême). Ils peuvent aussi être obtenus dans les missions aléatoires suivantes<Indent/>:\n- <Clickable(<SheetFr(Item,12,50974,2,1)/>)/><Indent/>: donjons avancés\n- <Clickable(<SheetFr(Item,12,50975,2,1)/>)/><Indent/>: défis\n- <Clickable(<SheetFr(Item,12,50976,2,1)/>)/><Indent/>: raids normaux
+Vous avez remis les dissipateurs spirituels à Gerolt, qui s'est empressé d'améliorer le couteau de cuisine d'Archive. Après un essai sur Lydirceil, transformé en cobaye de circonstance, toutes les conditions sont désormais réunies pour rendre à votre arme fantôme sa forme originelle, et ainsi lui permettre d'être renforcée encore davantage.
+Apporter 100 dissipateurs spirituels de chaque type à Gerolt
+Bon, qu'est-ce qu'on attend<Indent/>? J'ai des propriétés dissipatrices à renforcer, moi<Indent/>!
+Même si l'aspect du couteau n'a pas changé, je ressens une intense énergie éthérée émaner de sa lame. Le forgeron a l'air de savoir ce qu'il fait.
+Tu disais vouloir améliorer les propriétés magiques du couteau de cuisine dans un premier temps, mais comment tu comptes t'y prendre<Indent/>?
+C'est on ne peut plus simple. Il nous faut un catalyseur investi de capacités semblables à notre lame pour décupler sa puissance.
+Le problème, c'est que les dissipateurs de mirage classiques sont trop faiblards pour ça... On va avoir besoin d'un pouvoir bien plus grand.
+Dans ce cas, pourquoi ne pas recourir à ces petits cristaux qu'on appelle “dissipateurs spirituels”<Indent/>? Je pense qu'ils répondraient parfaitement à vos besoins.
+C'est bien la première fois que j'en entends parler<Indent/>! Et où peut-on les trouver, ces catalyseurs<Indent/>?
+En des lieux où l'éther est d'une telle intensité qu'il se matérialise sous forme tangible... c'est-à-dire le théâtre de combats d'une violence inouïe.
+Même si ces cristaux t'étaient invisibles jusqu'à maintenant, ton exposition prolongée à l'énergie si particulière de cette île devrait te permettre de les détecter.
+Je préfère vous prévenir. Avec les multiples illusions dont a été enveloppée l'arme, on va avoir besoin de plusieurs types de dissipateurs spirituels.
+Si nous pouvions en trouver des “alpha”, des “bêta” et des “gamma”, je suppose que cela devrait suffire.
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, je suis terriblement désolé de devoir vous imposer ce genre de tâche ingrate une fois de plus, mais personne ici n'est mieux qualifié que vous pour cette mission...
+Voilà<Indent/>! De l'entrain, c'est ça que j'veux voir<Indent/>! Bon, t'as entendu la mini-sorcière, il faut que tu ramènes trois types de ces petits cristaux. Cent de chaque, ça fera le job<Indent/>!
+Et pas d'entourloupe ce coup-ci, foi de Gerolt<Indent/>! Je te demanderai pas d'aller en dégoter deux cents ou trois cents de plus après coup, promis.
+Gerolt a résolu de dissiper les illusions qui enveloppent votre arme fantôme, afin de lui rendre sa forme originelle et ainsi lui permettre d'exprimer son potentiel.
+Pour cela, il lui faut dans un premier temps renforcer les propriétés dissipatrices du couteau de cuisine d'Archive grâce à des catalyseurs appelés “dissipateurs spirituels”.
+Les trois types nécessaires peuvent être obtenus en participant à des confrontations critiques et à des ALÉA sur l'île de Lunule septentrionale.
+Attention, les dissipateurs spirituels ne peuvent pas être obtenus dans la Tour fourchue de la Magie ou dans la Tour fourchue de la Magie (extrême).
+Outre l'île de Lunule septentrionale, les dissipateurs spirituels peuvent aussi être obtenus en terminant certaines missions aléatoires. Les missions concernées et le type d'objet correspondant peuvent être consultés dans le journal.
+Par ailleurs, la quête “Les dissipateurs spirituels” ne peut pas être abandonnée depuis le journal. Pour cela, il est nécessaire de s'adresser à Lydirceil.
+Si tu as d'autres affaires plus importantes à régler, je ne te retiens pas.
+Abandonner la quête “Les dissipateurs spirituels”<Indent/>?
+La quête “Les dissipateurs spirituels” va être abandonnée. Continuer<Indent/>?
+Vous ne pourrez obtenir les objets demandés et les livrer que si la quête est en cours.
+Abandonner la quête
+Brigid a l'air d'en connaître un rayon sur les mirages. Je suppose que dans le néant, les créatures trompant leurs ennemis avec des illusions sont monnaie courante...
+Rien ne t'oblige à me <Emphasis>féliciter</Emphasis> pour remplir ta mission, mais ça ne coûte rien<Indent/>!
+J'ai besoin de trois types de dissipateurs spirituels pour travailler sur le couteau d'Archive. Cent de chaque, ni plus, ni moins.
+C'est donc à ça que ces machins ressemblent, hein<Indent/>? Ils ont beau être minuscules, ils dégagent un pouvoir immense<Indent/>!
+Pour être honnête, j'ai un peu exagéré la quantité à réunir, histoire d'avoir de la marge. Mais au moins, avec un paquet pareil, aucune chance de se rater<Indent/>!
+Bon, le moment est venu d'apporter la dernière touche à ce couteau. Les illusions n'ont qu'à bien se tenir<Indent/>!
+Yaaahaaaaa<Indent/>!!!
+Admirez-moi un peu cette beauté<Indent/>! Vous avez sous les yeux la seule lame capable de fendre les mirages, j'ai nommé... le couteau de cuisine fantôme<Indent/>!
+Si l'on omet le nom à l'inspiration plutôt douteuse, l'aura de l'arme est encourageante... Comment va-t-on savoir si elle possède les capacités promises<Indent/>?
+Bah avec un p'tit coup d'essai, pardi.
+L'armoire à glace, amène tes fesses.
+J'ai ajouté à ton armure une résistance au feu élevée, et une illusion similaire à celles des armes fantômes. Avec ça, on va vite savoir si notre nouveau couteau est à la hauteur.
+Ah, à part ça, je lui ai pas donné d'attributs particuliers. Il me faudrait une tonz de matériaux supplémentaires, et c'est pas le but.
+Pour cet essai, on veut juste dissiper le mirage de ton armure. Si on lui enlève aussi sa résistance au feu, on est dans la mouise.
+Ouais, ça voudrait dire qu'on pourrait pas dissiper le mirage de l'arme fantôme de <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> sans la priver de son pouvoir... et ça serait retour à la case départ.
+Fantastique<Indent/>! L'illusion a complètement disparu<Indent/>!
+Mais comment allons-nous vérifier si la résistance au feu ne s'est pas dissipée, elle aussi<Indent/>?
+Vous permettez<Indent/>?
+Aaaaaaah<Indent/>!!!
+... Hé, je brûle pas<Indent/>? J'ai même pas chaud...
+En plus, mon armure est plus robuste... et aussi légère comme une plume<Indent/>! Quelle sensation incroyable<Indent/>!
+L'illusion s'est dissipée, et les améliorations sont restées intactes. Autrement dit, notre couteau de cuisine fonctionne parfaitement.
+Cette fois, tout est prêt pour rendre à ton arme fantôme sa forme originelle<Indent/>!
+<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Règle spéciale<Indent/>:  classe ou job fixe<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nLydirceil est impatient de revoir le couteau de cuisine fantôme en action.
+* <Emphasis>Cette quête fait l'objet de la règle spéciale <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow> classe ou job fixe<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Il n'est possible de progresser qu'avec la classe ou le job qui a servi à la commencer.</Emphasis>\n\nAlors que tout semblait enfin prêt, Gerolt a décidé de fabriquer un noyau afin de préserver l'équilibre éthéré de votre arme fantôme. Réunissez les mémoquartz nécessaires pour obtenir trois <SheetFr(Item,12,50977,2,1)/> auprès d'Ermina, à la ville fantôme, puis apportez-les à Dodokkuli.
+Une fois le nouveau noyau ajouté à votre arme fantôme, Gerolt a finalement pu dissiper les illusions qui empêchaient celle-ci d'exprimer tout son potentiel. Maintenant que l'arme a retrouvé sa forme originelle, le forgeron semble convaincu que vos souvenirs de combats les plus marquants sont la clef d'une future amélioration... Quelle idée farfelue a-t-elle encore germé dans son esprit<Indent/>?
+<If(LessThan(IntegerParameter(1),IntegerParameter(2)))>Obtenir <SheetFr(Item,1,50977,2,1)/><Else/>Se déséquiper <If(Equal(IntegerParameter(4),19))><SheetFr(Item,9,50032,1,1)/> et <SheetFr(Item,9,50053,1,1)/><Else/><If(Equal(IntegerParameter(4),20))><SheetFr(Item,9,50033,1,1)/><Else/><If(Equal(IntegerParameter(4),21))><SheetFr(Item,9,50034,1,1)/><Else/><If(Equal(IntegerParameter(4),22))><SheetFr(Item,9,50035,1,1)/><Else/><If(Equal(IntegerParameter(4),23))><SheetFr(Item,9,50036,1,1)/><Else/><If(Equal(IntegerParameter(4),24))><SheetFr(Item,9,50037,1,1)/><Else/><If(Equal(IntegerParameter(4),25))><SheetFr(Item,9,50038,1,1)/><Else/><If(Equal(IntegerParameter(4),27))><SheetFr(Item,9,50039,1,1)/><Else/><If(Equal(IntegerParameter(4),28))><SheetFr(Item,9,50040,1,1)/><Else/><If(Equal(IntegerParameter(4),30))><SheetFr(Item,9,50041,1,1)/><Else/><If(Equal(IntegerParameter(4),31))><SheetFr(Item,9,50043,1,1)/><Else/><If(Equal(IntegerParameter(4),32))><SheetFr(Item,9,50042,1,1)/><Else/><If(Equal(IntegerParameter(4),33))><SheetFr(Item,9,50044,1,1)/><Else/><If(Equal(IntegerParameter(4),34))><SheetFr(Item,9,50045,1,1)/><Else/><If(Equal(IntegerParameter(4),35))><SheetFr(Item,9,50046,1,1)/><Else/><If(Equal(IntegerParameter(4),37))><SheetFr(Item,9,50047,1,1)/><Else/><If(Equal(IntegerParameter(4),38))><SheetFr(Item,9,50048,1,1)/><Else/><If(Equal(IntegerParameter(4),39))><SheetFr(Item,9,50049,1,1)/><Else/><If(Equal(IntegerParameter(4),40))><SheetFr(Item,9,50050,1,1)/><Else/><If(Equal(IntegerParameter(4),41))><SheetFr(Item,9,50051,1,1)/><Else/><If(Equal(IntegerParameter(4),42))><SheetFr(Item,9,50052,1,1)/><Else/></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If> et remettre <SheetFr(Item,2,50977,2,1)/> à Dodokkuli</If>
+Alors<Indent/>? Qu'est-ce que tu penses du couteau de cuisine fantôme<Indent/>?
+Même si j'ai apprécié le spectacle de ce Roegadyn pris dans les flammes, j'ai préféré le libérer de son supplice avant qu'il mette le feu aux bâtiments alentour.
+Vous devez être en possession <SheetFr(Item,9,IntegerParameter(1),1,1)/> et <SheetFr(Item,9,IntegerParameter(2),1,1)/> pour pouvoir accepter cette quête.
+Vous devez être en possession <SheetFr(Item,9,IntegerParameter(1),1,1)/> pour pouvoir accepter cette quête.
+Ouf, j'ai cru que ces flammes allaient jamais s'éteindre... Bon, je crois qu'on va enfin pouvoir s'occuper de ton arme fantôme.
+Si vous commencez la quête “Pureté fantôme” maintenant, l'arme fantôme que vous pourrez améliorer sera celle <If(Equal(PlayerParameter(4),0))><If(Equal(PlayerParameter(68),5))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),6))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),7))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),10))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),11))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),14))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),26))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),27))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),28))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),33))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/>de <Sheet(ClassJob,PlayerParameter(68),0)/></If></If></If></If></If></If></If></If></If></If><Else/><If(Equal(PlayerParameter(68),5))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),6))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),7))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),10))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),11))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),14))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),26))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),27))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),28))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),33))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/>de <Sheet(ClassJob,PlayerParameter(68),2)/></If></If></If></If></If></If></If></If></If></If></If>.
+Que faites-vous<Indent/>?
+Prendre le temps de réfléchir
+Améliorer l'arme <If(Equal(PlayerParameter(4),0))><If(Equal(PlayerParameter(68),5))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),6))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),7))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),10))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),11))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),14))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),26))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),27))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),28))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),33))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/>de <Sheet(ClassJob,PlayerParameter(68),0)/></If></If></If></If></If></If></If></If></If></If><Else/><If(Equal(PlayerParameter(68),5))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),6))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),7))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),10))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),11))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),14))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),26))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),27))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),28))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),33))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/>de <Sheet(ClassJob,PlayerParameter(68),2)/></If></If></If></If></If></If></If></If></If></If></If>
+Changez de job si vous le désirez puis reparlez à Lydirceil pour commencer la quête.
+Ça y est, tout est en place<Indent/>? On a déjà assez attendu, commençons.
+C'était mon intention, mais... Avec l'essai du couteau un peu plus tôt, j'ai réalisé qu'on allait avoir besoin d'un tout dernier préparatif.
+Quand j'ai dissipé le mirage de l'armure, son équilibre éthéré est devenu instable. On peut pas risquer le même effet indésirable avec l'arme de <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>.
+Heureusement, j'ai pensé à une solution<Indent/>: on va reconstruire son noyau pour que l'éther s'y concentre. Avec ça, l'arme devrait retrouver sa forme originelle sans aucune perturbation.
+Je comprends le problème mais... <Emphasis>Encore</Emphasis> une étape supplémentaire<Indent/>!?
+Quand on vise la perfection, on s'embarrasse pas de concessions. D'ailleurs, je sais déjà quel matériau on va utiliser<Indent/>!
+Les gars de l'expédition ont découvert un nouveau minerai, l'écliptite. Pour notre noyau, j'aurais besoin de, disons... trois morceaux.
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, tu connais la chanson... Désolé, mais tu vas devoir recourir aux services d'Ermina une fois de plus. Quand tu auras les trois morceaux d'écliptite, donne-les à Dodokkuli.
+Tu commences à avoir l'habitude... Quand tu auras le minerai, apporte-le à Dodokkuli, pour qu'il mâche le travail de Gerolt.
+Pour obtenir <SheetFr(Item,2,50977,2,1)/>, apportez le nombre de mémoquartz requis à Ermina.
+Pas la peine de venir chouiner. Avant l'essai avec le couteau de cuisine fantôme, je savais pas qu'on aurait besoin d'une étape supplémentaire.
+J'approuve la décision du forgeron. Lorsqu'on réclame l'excellence, on doit consentir à tous les sacrifices.
+Alors, avez-vous <SheetFr(Item,2,50977,2,1)/><Indent/>?
+Avez-vous réuni les matériaux<Indent/>? Avant de continuer, il faudrait d'abord que vous enleviez votre arme.
+Une fois <SheetFr(Item,2,50977,2,1)/> <If(<Sheet(Item,50977,6)/>)>livrées<Else/>livrés</If>, votre arme fantôme sera améliorée par Gerolt.
+Veuillez noter que toute matéria sertie sera détruite pendant l'opération.
+Parfait, tout y est. Comme de coutume, je vais maintenant préparer le minerai avant de passer la main à Gerolt.
+Réjouissez-vous, nous arrivons enfin au moment tant attendu. Bientôt, votre arme sera libérée de toute illusion superflue, et prête à devenir plus puissante que jamais<Indent/>!
+Et voilà<Indent/>! L'arme fantôme de <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> est dotée d'un noyau flambant neuf. Grâce à lui, aucun risque de perturbation de l'équilibre éthéré.
+Sur ce, on a des illusions à dissiper<Indent/>!
+À l'attaaaaaque<Indent/>!!!
+Sans surprise, tout s'est passé <Emphasis>exactement</Emphasis> comme je l'avais prévu. Les illusions ont disparu, et l'arme n'a rien perdu de son pouvoir.
+Voilà à quoi ressemble la toute-puissance dans sa forme la plus pure, j'ai nommé... <SheetFr(Item,2,IntegerParameter(1),1,1)/><Indent/>!
+Voilà à quoi ressemble la toute-puissance dans sa forme la plus pure, j'ai nommé... <SheetFr(Item,2,IntegerParameter(1),1,1)/> et <SheetFr(Item,2,IntegerParameter(2),1,1)/><Indent/>!
+Vous allez dire que je me répète, mais vous avez sous les yeux mon ultime chef-d'œuvre, foi de Gerolt<Indent/>!
+Dans ces moments-là, on est forcés de s'incliner. Le mélange entre les techniques anciennes et ton ingéniosité est redoutable... Il faut bien le reconnaître, tu es le plus grand forgeron de notre époque<Indent/>!
+“De notre époque”, hein...
+Dis, toi qui as une longue expérience de mes créations, et qui leur fais toujours honneur sur le champ de bataille... Qu'est-ce que tu dirais d'insuffler tes souvenirs de combats les plus marquants dans ton arme fantôme<Indent/>?
+Mon petit doigt me dit que ce serait le meilleur moyen d'exploiter le potentiel qui y sommeille encore<Indent/>!
+Les armes fantômes des autres jobs peuvent maintenant être améliorées. Pour cela, apportez le nombre de morceaux d'écliptite requis à Dodokkuli.
+<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Règle spéciale<Indent/>:  classe ou job fixe<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nLydirceil a du mal à suivre Gerolt.
+* <Emphasis>Cette quête fait l'objet de la règle spéciale <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow> classe ou job fixe<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Il n'est possible de progresser qu'avec la classe ou le job qui a servi à la commencer.</Emphasis>\n* <Emphasis>Pour abandonner cette quête, il est nécessaire de s'adresser à Lydirceil.</Emphasis>\n\nGerolt vous a demandé de revivre vos récents épisodes glorieux sur le champ de bataille afin d'améliorer votre arme fantôme à votre mesure. Une fois que vous aurez rempli votre cristal de savoir de tous vos “mémentos martiaux”, parlez au forgeron.\n\n* Pour vérifier votre progression, utilisez l'objet-clef “<SheetFr(EventItem,12,2003836,1,1)/>” dans votre inventaire.
+Votre cristal de savoir rempli, Gerolt a retravaillé le noyau de votre arme, et Brigid s'est chargée d'y incorporer vos expériences de combat. Vous êtes désormais en possession de l'arme fantôme finale et taillée sur mesure pour vous<Indent/>! Si vous souhaitez en modifier les attributs de nouveau, adressez-vous à Brigid.\n\n* Pour découvrir la suite de l'histoire des armes fantômes, vous devez d'abord terminer la quête d'exploration de l'île de Lunule “Le dernier enseignement”.
+Se déséquiper <If(Equal(IntegerParameter(4),19))><SheetFr(Item,9,50978,1,1)/> et <SheetFr(Item,9,50999,1,1)/><Else/><If(Equal(IntegerParameter(4),20))><SheetFr(Item,9,50979,1,1)/><Else/><If(Equal(IntegerParameter(4),21))><SheetFr(Item,9,50980,1,1)/><Else/><If(Equal(IntegerParameter(4),22))><SheetFr(Item,9,50981,1,1)/><Else/><If(Equal(IntegerParameter(4),23))><SheetFr(Item,9,50982,1,1)/><Else/><If(Equal(IntegerParameter(4),24))><SheetFr(Item,9,50983,1,1)/><Else/><If(Equal(IntegerParameter(4),25))><SheetFr(Item,9,50984,1,1)/><Else/><If(Equal(IntegerParameter(4),27))><SheetFr(Item,9,50985,1,1)/><Else/><If(Equal(IntegerParameter(4),28))><SheetFr(Item,9,50986,1,1)/><Else/><If(Equal(IntegerParameter(4),30))><SheetFr(Item,9,50987,1,1)/><Else/><If(Equal(IntegerParameter(4),31))><SheetFr(Item,9,50989,1,1)/><Else/><If(Equal(IntegerParameter(4),32))><SheetFr(Item,9,50988,1,1)/><Else/><If(Equal(IntegerParameter(4),33))><SheetFr(Item,9,50990,1,1)/><Else/><If(Equal(IntegerParameter(4),34))><SheetFr(Item,9,50991,1,1)/><Else/><If(Equal(IntegerParameter(4),35))><SheetFr(Item,9,50992,1,1)/><Else/><If(Equal(IntegerParameter(4),37))><SheetFr(Item,9,50993,1,1)/><Else/><If(Equal(IntegerParameter(4),38))><SheetFr(Item,9,50994,1,1)/><Else/><If(Equal(IntegerParameter(4),39))><SheetFr(Item,9,50995,1,1)/><Else/><If(Equal(IntegerParameter(4),40))><SheetFr(Item,9,50996,1,1)/><Else/><If(Equal(IntegerParameter(4),41))><SheetFr(Item,9,50997,1,1)/><Else/><If(Equal(IntegerParameter(4),42))><SheetFr(Item,9,50998,1,1)/><Else/></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If> et remettre le cristal de savoir rempli à Gerolt
+Avec les souvenirs de tes plus grands exploits insufflés dans ton arme fantôme, elle sera plus puissante que jamais<Indent/>!
+Lorsqu'il s'agit de s'équiper pour aller risquer sa vie sur le champ de bataille, il ne faut rien laisser au hasard. Je suis curieuse de découvrir ce que le forgeron a derrière la tête cette fois<Indent/>!
+Vous devez être en possession <SheetFr(Item,9,IntegerParameter(1),1,1)/> et <SheetFr(Item,9,IntegerParameter(2),1,1)/> pour pouvoir accepter cette quête.
+Vous devez être en possession <SheetFr(Item,9,IntegerParameter(1),1,1)/> pour pouvoir accepter cette quête.
+Pour être honnête avec toi, j'ai rien pigé à ce que disait Gerolt, au sujet de tes souvenirs de combats. On devrait bientôt en savoir plus.
+Si vous commencez la quête “Les mémentos martiaux” maintenant, l'arme fantôme que vous pourrez améliorer sera celle <If(Equal(PlayerParameter(4),0))><If(Equal(PlayerParameter(68),5))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),6))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),7))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),10))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),11))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),14))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),26))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),27))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),28))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),33))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/>de <Sheet(ClassJob,PlayerParameter(68),0)/></If></If></If></If></If></If></If></If></If></If><Else/><If(Equal(PlayerParameter(68),5))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),6))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),7))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),10))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),11))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),14))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),26))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),27))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),28))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),33))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/>de <Sheet(ClassJob,PlayerParameter(68),2)/></If></If></If></If></If></If></If></If></If></If></If>.
+Que faites-vous<Indent/>?
+Prendre le temps de réfléchir
+Améliorer l'arme <If(Equal(PlayerParameter(4),0))><If(Equal(PlayerParameter(68),5))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),6))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),7))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),10))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),11))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),14))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),26))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),27))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),28))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),33))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/>de <Sheet(ClassJob,PlayerParameter(68),0)/></If></If></If></If></If></If></If></If></If></If><Else/><If(Equal(PlayerParameter(68),5))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),6))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),7))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),10))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),11))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),14))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),26))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),27))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),28))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),33))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/>de <Sheet(ClassJob,PlayerParameter(68),2)/></If></If></If></If></If></If></If></If></If></If></If>
+Changez de job si vous le désirez puis reparlez à Lydirceil pour commencer la quête.
+Écoutons les explications de la bouche du principal intéressé<Indent/>!
+Avant toute chose, tu dois savoir que ton arme fantôme est désormais proche de la perfection, maintenant qu'elle est débarrassée des illusions qui l'empêchaient d'exprimer son potentiel.
+Crois-moi, même un simple quidam ferait de sacrés ravages avec un tel bijou.
+Alors, où est le problème<Indent/>? C'est l'arme rêvée, non<Indent/>?
+C'est loin d'être aussi simple. Avec suffisamment d'entraînement, le moindre bout de bois tordu peut se révéler redoutable entre les bonnes mains.
+Inversement, cette arme fantôme est si aboutie qu'elle présente aucun défaut à compenser, aucune particularité à dompter.
+D'où mon idée d'y incorporer tes plus intenses expériences de combats, pour en faire un objet unique, en symbiose avec toi, et toi <If(PlayerParameter(4))>seule<Else/>seul</If><Indent/>! Ce sera l'arme fantôme définitive<Indent/>!
+Je comprends mieux... Dans son état actuel, l'arme serait efficace entre toutes les mains, mais en la taillant sur mesure pour <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, elle sera encore plus redoutable.
+Voilà, c'est à peu près ça. Par chance il y a justement sur cette île le réceptacle parfait pour recevoir les “mémentos martiaux” de notre <If(PlayerParameter(4))>amie aventurière<Else/>ami aventurier</If>.
+Faites-vous référence aux cristaux de savoir, qui ont été découverts dans les profondeurs de Lunule<Indent/>? Il se trouve que j'en ai justement quelques échantillons en réserve<Indent/>!
+Tenez, celui-ci est de taille modeste, et absolument vierge de toute connaissance. Il sera parfait pour emmagasiner vos souvenirs.
+Je me chargerai d'incorporer ce cristal à ton arme fantôme, lorsque tu l'auras garni de tes “mémentos martiaux”.
+Attention, tes réminiscences lointaines ne nous seront d'aucune utilité. Seuls des souvenirs frais de tes aventures les plus récentes seront à même d'incarner ta force actuelle.
+T'as bien entendu la petite créature du néant<Indent/>? Pars sur le champ de bataille revivre tes derniers triomphes, et remplis-nous ce cristal à ras bord<Indent/>!
+Accomplissez différentes missions pour remplir les différentes catégories de votre cristal de savoir.
+Pour vérifier votre progression, utilisez l'objet-clef “<SheetFr(EventItem,12,2003836,1,1)/>” dans votre inventaire.
+Par ailleurs, la quête “Les mémentos martiaux” ne peut pas être abandonnée depuis le journal. Pour cela, il est nécessaire de s'adresser à Lydirceil.
+Si tu as d'autres affaires plus importantes à régler, je ne te retiens pas.
+Votre progression sera réinitialisée et vous devrez repartir de zéro si vous recommencez la quête.
+Abandonner la quête “Les mémentos martiaux”<Indent/>?
+La quête “Les mémentos martiaux” va être abandonnée. Continuer<Indent/>?
+Les mémentos martiaux déjà accumulés seront perdus et vous devrez repartir de zéro si vous recommencez la quête.
+Abandonner la quête
+Même sans avoir compris les détails les plus techniques, je suis convaincu que ton arme sera unique une fois que tes expériences de combat y auront été intégrées.
+Lorsqu'elle ne fera qu'un avec les réminiscences de tes triomphes, ton arme fantôme sera vraiment conçue sur mesure pour toi<Indent/>!
+Il me faut ton cristal de savoir plein à craquer. C'est beaucoup de travail, mais si ça peut te motiver, pense à la merveille d'arme fantôme qui t'attend<Indent/>!
+Ça y est, le cristal est rempli<Indent/>? Parfait, commence par enlever ton arme.
+Très bien, montre-moi ce cristal, maintenant.
+Une fois <SheetFr(EventItem,2,2003836,1,1)/> remis, votre arme fantôme sera améliorée par Gerolt.
+Veuillez noter que toute matéria sertie sera détruite pendant l'opération.
+... Mais dis-moi, tu t'es <If(PlayerParameter(4))>dépassée<Else/>dépassé</If><Indent/>! Il déborde littéralement de souvenirs de victoires plus glorieuses les unes que les autres<Indent/>!
+J'vais avoir besoin d'écliptite pour adapter le noyau de ton arme, mais t'inquiète pas. Inutile de demander à Ermina, il m'en reste suffisamment de la dernière fois.
+Cette fois, ça y est. On démarre l'amélioration finale<Indent/>!
+Et voilà, j'ai reconstruit le noyau de l'arme pour qu'il puisse accueillir les expériences de <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>. À toi de jouer, maintenant.
+Héhé, vous allez voir de quoi mon orbe est capable<Indent/>!
+Pour commencer, je veux savoir quelle serait l'arme parfaite pour toi.
+Un affrontement est tout sauf linéaire, et chaque profil de combattant a une chance de briller. Selon ta spécialité, tu auras plutôt besoin de coups violents, de vitesse d'exécution ou de sorts plus efficaces... Alors, qu'en est-il<Indent/>?
+Imagine l'arme fantôme idéale pour toi, et décris-la-moi<Indent/>!
+Vous pouvez sélectionner manuellement trois attributs différents pour votre arme fantôme. L'un des trois sera toujours inférieur aux deux autres.
+Une fois les valeurs convenablement sélectionnées, choisissez “Valider” pour lancer le processus de finalisation.
+Toute nouvelle amélioration requerra l'utilisation de <SheetFr(Item,12,50977,2,1)/>. Prenez le temps de bien réfléchir avant de confirmer vos choix.
+Très bien. Maintenant, je vais reproduire les souvenirs que tu as inscrits dans le cristal de savoir et les insuffler dans ton arme fantôme.
+Hmmmm...<Indent/>!
+Et voilà<Indent/>!!!
+Une arme maintes fois améliorée, désormais dans sa forme la plus pure, dénuée de toute illusion superflue et imprégnée des souvenirs de glorieux triomphes...
+Ouvrez grand vos mirettes, voilà <SheetFr(Item,2,IntegerParameter(1),1,1)/><Indent/>!
+Ouvrez grand vos mirettes, voilà <SheetFr(Item,2,IntegerParameter(1),1,1)/> et <SheetFr(Item,2,IntegerParameter(2),1,1)/><Indent/>!
+Ça m'coûte de l'admettre, mais cette merveille aurait jamais vu le jour seulement grâce à mon génie.
+Bien sûr, tu t'es <If(PlayerParameter(4))>dévouée<Else/>dévoué</If> pour les pires corvées, comme d'habitude. Mais une fois n'est pas coutume, tout le monde ici a mis la main à la pâte...
+On forme une sacrée bonne équipe, foi de Gerolt<Indent/>!
+Hé, où est passé le forgeron aigri et imbu de sa personne qui a débarqué sur cette île<Indent/>? Finalement, Rowena a eu le nez creux de t'envoyer ici.
+D'ailleurs, si tu continues sur cette voie, tu vas peut-être même rembourser toutes tes dettes<Indent/>?
+... Mes quoi<Indent/>!?
+Bah, ça m'était complètement sorti de la tête... J'étais trop occupé à assimiler des techniques ancestrales pour atteindre des nouveaux sommets dans ma discipline.
+J'admire votre conscience professionnelle, mais il serait peut-être temps de faire face à vos responsabilités...
+<If(PlayerParameter(4))>Ma chère<Else/>Mon cher</If> <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, je crois bien qu'on a extrait jusqu'à la dernière onz de puissance pour ton arme sur ce fichu caillou. Maintenant, c'est à toi d'en profiter<Indent/>!
+Pour réajuster les attributs de votre arme fantôme, adressez-vous à Brigid.
+<Clickable(<SheetFr(Item,2,50977,1,1)/>)/> nécessaire pour l'opération peut être obtenu auprès d'Ermina, en échange du nombre de mémoquartz requis.
+Ah, maintenant que j'y pense... Je ferais peut-être mieux de rendre son couteau au tomberry.
+Pour découvrir la suite de l'histoire des armes fantômes, vous devez d'abord terminer la quête d'exploration de l'île de Lunule “Le dernier enseignement”.
+Lydirceil a une idée festive en tête.
+Alors que Lydirceil proposait d'organiser une fête en l'honneur de votre réussite, Ermina a annoncé que la maison des splendeurs de Rowena se chargerait de toutes les dépenses nécessaires. Attendez à l'endroit indiqué que les préparatifs soient terminés.
+Sa liberté financière enfin retrouvée, Gerolt se faisait une joie de retourner sur le continent, fort des techniques ancestrales apprises sur Lunule. Malheureusement pour lui, il devra laisser toutes ces connaissances derrière lui... Après une course poursuite cocasse avec Archive, il gît désormais sur le sol, essayant tant bien que mal de retrouver ses esprits. Parlez à Lydirceil.
+Lydirceil vous a <If(PlayerParameter(4))>informée<Else/>informé</If> que lui et le reste de l'équipe seraient à votre disposition pour travailler sur les armes fantômes tant que l'expédition n'aura pas quitté Lunule. Ceci clôt vos aventures sur cette île très spéciale... jusqu'à une prochaine découverte<Indent/>?
+Attendre à l'endroit indiqué
+Parler à Lydirceil
+Alors que j'étais de bonne humeur avec la sensation du travail accompli, il a fallu qu'on me rappelle mes problèmes financiers... Je m'en sortirai donc jamais<Indent/>!?
+Profite de ta belle arme fantôme pour poursuivre l'exploration de l'île<Indent/>!
+Pour découvrir la suite de l'histoire des armes fantômes, vous devez d'abord terminer la quête d'exploration de l'île de Lunule “Le dernier enseignement”.
+L'expédition a terminé sa mission sur l'île de Lunule, et ton arme fantôme a atteint sa forme définitive.
+Qu'est-ce que vous diriez d'organiser une petite sauterie pour marquer le coup, en attendant que le bateau soit prêt à lever l'ancre<Indent/>?
+Ah, en voilà enfin un qui a compris l'intérêt de se faire plaisir une fois le travail accompli<Indent/>!
+Comme si vous n'étiez pas déjà en train de boire à longueur de journée...
+Quoi qu'il en soit, tant que nous ne dérangeons pas ceux qui sont encore occupés, je suis pour<Indent/>!
+Pendant qu'on y est, invitons aussi Archive. Après tout ce qu'il a traversé, le pauvre bougre mérite bien de se changer les idées.
+Et puis ça sera aussi l'occasion de lui rendre son couteau de cuisine<Indent/>!
+Si vous organisez un banquet, la maison des splendeurs se fera un plaisir de fournir les victuailles et les boissons.
+Nous sommes au courant de la décision de Ketenramm. Même si nous ne pourrons rien rapporter de cette mission, elle s'est révélée profitable sous un tout autre aspect...
+Je veux bien sûr parler des accomplissements de Gerolt. Rowena est extrêmement satisfaite de son comportement et désire le récompenser à la hauteur de ses efforts.
+Comme quoi, cette sorcière sait être généreuse, quand elle veut.
+C'est décidé, on va boire tout l'alcool de cette île jusqu'à la dernière goutte<Indent/>! Comme ça, le bateau sera plus léger pour rentrer, héhé.
+T'es sûr que tu veux pas en garder un peu pour la traversée<Indent/>? J'ai pas envie de t'entendre râler jusqu'à Tuliyollal...
+Veuillez attendre ici pendant que je m'occupe de dresser la table.
+Ha ha<Indent/>! On dirait que cette grippe-sou de Rowena a enfin décidé de reconnaître mon suprême génie<Indent/>!
+Même bloquée sur une île coupée du monde, Ermina reste toujours professionnelle. Rowena a le nez pour s'entourer de collaborateurs efficaces.
+Tout d'abord, la maison des splendeurs de Rowena présente ses plus sincères félicitations à l'expédition pour l'accomplissement de sa mission sur l'île de Lunule.
+Je me permets aussi de saisir cette occasion pour annoncer une bonne nouvelle.
+Au regard du travail exceptionnel de Gerolt sur les armes fantômes, à ce jour, ses dettes sont considérées comme intégralement remboursées.
+Par conséquent, vos obligations contractuelles envers la maison des splendeurs sont désormais remplies. Vous pouvez quitter l'île quand bon vous semblera.
+Moi qui m'attendais à une clause sortie de nulle part ou un sombre stratagème d'intérêts à vie...
+J'vais enfin pouvoir me barrer de ce trou perdu<Indent/>!
+Votre retour sur le continent est le bienvenu. La maison des splendeurs a encore de nombreuses tâches à vous confier.
+Minute, papillon. Depuis mon arrivée ici, j'ai appris tout un catalogue de techniques ancestrales qui avaient sombré dans l'oubli.
+Quand je serai de retour aux affaires, les clients vont se bousculer pour s'attacher mes services. Tu crois vraiment que je vais continuer à trimer pour les beaux yeux de Rowena<Indent/>?
+Tiens donc...
+Êtes-vous bien sûr que tout se passera comme vous l'espérez<Indent/>?
+Gné<Indent/>? Qu'est-ce que tu veux dire par là<Indent/>?
+Mon cher Gerolt, je pensais que vous étiez au courant des restrictions portant sur les connaissances acquises au sein de Lunule...
+Tu as déjà oublié<Indent/>? Dans ce cas, je vais te rafraîchir la mémoire... hips<Indent/>!
+Les techniques de forge que tu as assimilées sont toutes dépendantes des énergies magiques très particulières de cette île.
+En résumé... hips... les orbes de la condensation éthéréenne et le marteau que tu as utilisé pour la conversion éthéréenne s'évaporeront dès que tu quitteras ces terres.
+Inutile de préciser que je ne pourrai pas t'accompagner non plus. À vrai dire, l'<If(PlayerParameter(4))>aventurière<Else/>aventurier</If> a toujours été ma seule motivation à partager mon pouvoir.
+Il y a forcément un moyen... Je sais<Indent/>! On va dissiper toutes ces foutues illusions et faire en sorte que je garde en mémoire les techniques<Indent/>!
+Héhé... J'espérais que tu proposes cette mesure...
+Grâce au couteau de cuisine fantôme, je vais faire disparaître les mirages superflus qui enveloppent ton corps<Indent/>!
+... Hips<Indent/>!
+Hé, attends<Indent/>! Combien de bouteilles t'as bues<Indent/>!? Tes mains sont toutes tremblantes<Indent/>!
+Sois tranquille, mon ami. Je possède le savoir nécessaire pour opérer une incision précise et indolore... Hips<Indent/>!
+T'approche surtout pas de moi<Indent/>! Espèce d'ivrogne<Indent/>!
+Pitié, retenez-le<Indent/>!
+(souffle) (souffle)... J'ai enfin réussi à semer ce gringalet, mais j'ai complètement dessoûlé à force de courir partout... Tu parles d'un gâchis...
+Voilà un banquet qu'on risque pas d'oublier de sitôt... Au fait, j'ai parlé avec Archive, après qu'il soit redevenu lui-même. Il m'a confié son couteau jusqu'au départ de l'expédition.
+Malheureusement, la technique d'amélioration mise au point par Gerolt sortira jamais du périmètre de cette île...
+Et pour rien arranger, la maison des splendeurs va facturer à notre ami forgeron chaque journée passée en plus ici.
+Il ferait mieux de déguerpir avant de s'endetter à nouveau, mais je suppose qu'il est pas encore prêt à faire une croix sur les techniques qu'il a apprises...
+Ah, avant que j'oublie<Indent/>! Archive m'a demandé de te donner ça.
+C'est une réplique du couteau de cuisine fantôme. Elle renferme aucun pouvoir particulier, mais ça te fera un petit souvenir de nos aventures sur Lunule.
+Quant à moi et au reste de l'équipe, on sera fidèle au poste tant que le bateau de l'expédition sera à quai. Si t'as besoin d'une autre arme fantôme, ou d'ajuster celle que tu as déjà, on sera là.
+Prends bien soin de toi, et à la prochaine<Indent/>!
+Cette quête permet de réajuster les attributs de votre arme fantôme.
+Tu désires remodeler ton arme fantôme<Indent/>? Un jeu d'enfant, à condition que tu m'apportes les matériaux nécessaires.
+Que faites-vous<Indent/>?
+Réajuster les attributs de l'arme
+En savoir plus sur cette opération
+Annuler
+Vous pouvez sélectionner manuellement trois attributs différents pour une arme fantôme déjà finalisée. L'un des trois sera toujours inférieur aux deux autres.
+Une fois les valeurs convenablement sélectionnées, choisissez “Valider” pour lancer le processus de transmutation.
+Chaque réajustement des attributs requiert <SheetFr(Item,1,50977,1,1)/>. Prenez le temps de bien réfléchir avant de confirmer vos choix.
+Pour modifier ton arme, j'ai besoin d'<SheetFr(Item,1,50977,1,1)/>. Tu sais comment te le procurer, je suppose<Indent/>?
+Vous pouvez obtenir <SheetFr(Item,2,50977,1,1)/> nécessaire auprès d'Ermina.
+Hm<Indent/>? Je ne reconnais pas cette arme... Si tu veux faire appel au pouvoir de mon orbe, tu dois d'abord t'équiper de ton arme fantôme finalisée.
+Et voilà, une arme fantôme conforme à tes désirs<Indent/>! J'espère qu'elle te plaira. Si jamais tu as besoin de la modifier à nouveau, il te suffira de me le demander.
+Les attributs de l'arme fantôme <If(Equal(PlayerParameter(4),0))><If(Equal(PlayerParameter(68),5))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),6))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),7))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),10))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),11))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),14))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),26))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),27))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),28))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),33))>d'<Sheet(ClassJob,PlayerParameter(68),0)/><Else/>de <Sheet(ClassJob,PlayerParameter(68),0)/></If></If></If></If></If></If></If></If></If></If><Else/><If(Equal(PlayerParameter(68),5))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),6))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),7))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),10))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),11))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),14))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),26))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),27))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),28))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/><If(Equal(PlayerParameter(68),33))>d'<Sheet(ClassJob,PlayerParameter(68),2)/><Else/>de <Sheet(ClassJob,PlayerParameter(68),2)/></If></If></If></If></If></If></If></If></If></If></If> ont été réajustés.

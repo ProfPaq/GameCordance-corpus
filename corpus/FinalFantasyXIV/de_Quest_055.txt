@@ -1,0 +1,1091 @@
+※ Dieser Auftrag ist nur für die Dauer des saisonalen Ereignisses verfügbar.\n\nDer Fahrende Sänger macht sich Sorgen um eine Besucherin in Vylbrand.
+※ Dieser Auftrag kann nur für die Dauer des saisonalen Ereignisses angenommen und gespielt werden. Nach Ende des saisonalen Ereignisses kann er nicht mehr abgeschlossen werden. Weitere Informationen findest du auf dem Lodestone.\n\nBei einem Spaziergang durch Limsa Lominsa während des Fests der Wiedergeburt triffst du auf den Fahrenden Sänger. Er bittet dich darum, einer Besucherin in Vylbrand bei der Suche nach einer Bekannten zu helfen. Du stimmst zu und brichst zur Achterburg auf, wo sich die besagte Mondstreunerin befinden soll.
+Es dauert nicht lange, bis du die Besucherin ausfindig gemacht hast, die gerade vergeblich Erkundigungen einholt. Die Miqo'te stellt sich dir als Bathu Molkoh vor. Sie ist Mitglied des Orchesters von Gridania und offenbart dir, dass sie nach einer Rivalin namens A'nimuili sucht. Anscheinend hat diese ihren musikalischen Beruf plötzlich an den Nagel gehängt, um eine Abenteurerin zu werden, und Bathu möchte ihr gehörig die Meinung sagen, was sie von der Verschwendung ihres Talents hält. Allerdings scheint mehr dahinterzustecken. Zunächst begebt ihr euch jedoch erst einmal zur Ertränkten Sorge, um dort nach einer Spur zu suchen.
+In der Ertränkten Sorge erfahrt ihr von Baderon, dass A'nimuili seit der Aufnahme in die Abenteurergilde überwiegend kleinere Aufträge übernommen hat. Diese Enthüllung kommt für Bathu überraschend, da sie sich nicht vorstellen kann, warum ihre Freundin ihre größte Leidenschaft für derlei triviale Dinge aufgeben sollte. Der Wirt erklärt euch, dass A'nimuili verschiedene Arbeiten für das Fest der Wiedergeburt durchgeführt hat, und schlägt euch vor, euch einmal mit Lyngsath zu unterhalten, einem ihrer kürzlichen Auftraggeber.
+Bathu bittet dich darum, ihr den Weg zum Bismarck zu zeigen, um Lyngsath zu finden. Hoffentlich kann dieser euch einen Hinweis auf A'nimuilis Aufenthaltsort geben.\n\n※ Solltest du vor Abschluss des Auftrags von Bathu Molkoh getrennt werden, kannst du sie erneut ansprechen, um den Auftrag fortzusetzen.
+Lyngsath teilt euch mit, dass A'nimuili beim Errichten eines Standes für das Fest der Wiedergeburt geholfen hat. Das Fest liegt ihr offensichtlich am Herzen und sie hat wie besessen daran gearbeitet. Der Chefkoch des Bismarck weiß zwar nicht, wo sie untergekommen ist, aber anscheinend hat sie auch die Gelbjacken unterstützt, also macht ihr euch auf den Weg zu Ayoyo am Korallenturm.
+Ayoyo zufolge hat A'nimuili jenen unter die Arme gegriffen, die durch die Katastrophe gelitten haben, und hilft regelmäßig in Llymlaens Garten aus, einem Waisenhaus in Limsa Lominsa. Dessen Leiterin, Dorathia, befindet sich gerade auf der Achterburg, also geht ihr sie aufsuchen.
+Im Gespräch mit Dorathia erfahrt ihr, dass A'nimuili für die Waisen musiziert hat, um ihnen Trost zu spenden. Bathu erkennt, dass A'nimuili ihre Leidenschaft mitnichten aufgegeben hat, sondern sie stattdessen mit anderen teilt. Zudem gesteht sie sich endlich ein, dass sie ihre Freundin vor allem vermisst und sich Sorgen um sie gemacht hat. Als Dorathia sieht, dass Bathu A'nimuili nicht länger zu einer Rückkehr nach Gridania bewegen will, teilt sie euch deren aktuellen Auftragsort mit: Bierhafen im westlichen La Noscea. Sie schlägt euch vor, die Fähre vor der Fischergilde zu nutzen, um dorthin zu gelangen.
+Am Fähranleger erklärt Bathu, wie dankbar sie über die Begegnungen mit dir und den anderen ist, durch die sie nun versteht, dass ihr ursprünglicher Plan lediglich einen Keil zwischen sie und A'nimuili geschlagen hätte. Daraufhin bricht sie nach Bierhafen auf<Indent/>- jedoch nicht, ohne dich vorher um deine Anwesenheit bei ihrem lang erwarteten Treffen mit A'nimuili zu bitten.
+Nachdem ihr in Bierhafen eingetroffen seid, hört Bathu eine vertraute Stimme<Indent/>- die von A'nimuili. Die beiden ungewöhnlichen Freundinnen sind endlich wieder vereint und sprechen offen über ihre Hoffnungen und Wünsche, wodurch sie neuen Respekt und neues Verständnis füreinander gewinnen. Dein Beitrag zu dieser Geschichte kommt somit zu einem Ende, und du machst dich auf den Rückweg nach Limsa Lominsa, um dem Fahrenden Sänger von dem glücklichen Ausgang zu berichten.
+Der Fahrende Sänger hört dir gebannt zu, während du deine Erlebnisse mit Bathu schilderst. Deine Worte regen ihn zum Nachdenken über das Wesen unserer Beziehungen zu anderen an und er trägt dir ein neues Lied vor. Kaum hat er den ersten Akkord angeschlagen, findest du dich in einem mysteriösen Amphitheater wieder, wo du dem rätselhaften Naoki Yoshida begegnest. Dieser bringt seinen aufrichtigen Dank zum Ausdruck, ehe er dich zum Ankerplatz zurückschickt. Dort erhellt ein spektakuläres Feuerwerk den Nachthimmel und der Fahrende Sänger spielt ein weiteres Lied für dich<Indent/>- ein Lied, das er dir für deinen Beitrag zur Symphonie des Lebens widmet. Wo immer deine Reise dich auch hinführt, mögen deine Schritte für alle hörbar widerhallen<Indent/>... 
+Mit der suchenden Mondstreunerin sprechen
+Mit Bathu Molkoh sprechen
+Mit Bathu Molkoh sprechen und dich von ihr begleiten lassen
+In Begleitung von Bathu Molkoh mit Lyngsath sprechen
+In Begleitung von Bathu Molkoh mit Ayoyo sprechen
+In Begleitung von Bathu Molkoh den Zielort untersuchen
+Mit Bathu Molkoh in der Nähe der Fischergilde sprechen
+Mit Bathu Molkoh in Bierhafen sprechen
+Mit dem Fahrenden Sänger in Limsa Lominsa sprechen
+Na, wenn das nicht <If(PlayerParameter(4))>meine Freundin<Else/>mein Freund</If> <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> ist. Welch eine Freude, dich wiederzusehen<Indent/>- und welch glücklicher Zufall, dass wir uns in diesem Moment begegnen.
+Du scheinst <If(PlayerParameter(4))>eine Abenteurerin<Else/>ein Abenteurer</If> zu sein, wenn mich nicht alles täuscht. Und dein Name ist <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, sagst du? Es ist mir ein Vergnügen. Ich bin ein einfacher Sänger, und es ist ein glücklicher Zufall, dass du in diesem Moment auf mich zukommst.
+Ich habe nämlich gerade eine Dame getroffen, die auf der Suche nach einer Bekannten war. Da sie lediglich zu Besuch in Vylbrand ist, tut sie sich etwas schwer und könnte die Hilfe <If(PlayerParameter(4))>einer zuverlässigen Abenteurerin<Else/>eines zuverlässigen Abenteurers</If> sicher gut gebrauchen.
+Falls du bereit bist, ihr unter die Arme zu greifen, würde ich dich für deine Mühen entlohnen. Ich bitte dich bloß darum, mir später alle Einzelheiten zu erzählen.
+Als Sänger bin ich stets auf der Suche nach Inspiration für ein Lied<Indent/>- und diese findet sich reichlich während des Fests der Wiedergeburt, wo wir der Vergangenheit gedenken und doch gleichzeitig unseren Blick in die Zukunft richten. Also, was sagst du? Erweist du mir diesen Gefallen?
+Ich danke dir vielmals. Dann würde ich dich bitten, die betreffende Dame aufzusuchen. Es handelt sich um eine rot gekleidete Mondstreunerin. Sie hat Erkundigungen auf der Achterburg eingeholt und befindet sich vermutlich noch immer dort.
+Während du dich um sie kümmerst, werde ich mir hier in der Nähe die Festlichkeiten ansehen. Ich freue mich schon auf deinen Bericht.
+Die betreffende Dame ist eine rot gekleidete Mondstreunerin und sollte auf der Achterburg Erkundigungen einholen. Bitte hilf ihr dabei, ihre Bekannte zu finden.
+<seufz> Noch immer nicht die geringste Spur<Indent/>... Wo könnte sie nur hin sein?
+Ja? Was ist denn<Indent/>...?
+Der Fahrende Sänger schickt dich, um mir zu helfen? Nun, das ist äußerst nett von ihm. Ich muss zugeben, ich bin mit meinem Allagisch am Ende. 
+(-Bathu Molkoh-)Gestatte mir, mich vorzustellen. Ich bin Bathu Molkoh, ein Mitglied des Orchesters von Gridania, und wie du bereits gehört hast, bin ich auf der Suche nach jemandem. Kann ich dabei auf deine Hilfe zählen?
+(-Bathu Molkoh-)Nun, ich bin auf der Suche nach einer Frau namens A'nimuili und ich muss sie einfach finden.
+Was möchtest du sagen?
+Warum willst du sie so unbedingt finden?
+Ist sie eine Freundin von dir?
+(-Bathu Molkoh-)Warum? Weil sie meine größte Rivalin ist, und ich muss eine Angelegenheit mit ihr klären!
+(-Bathu Molkoh-)F-Freundin!? Niemals! Sie ist meine größte Rivalin, und ich muss eine Angelegenheit mit ihr klären!
+(-Bathu Molkoh-)Nimuili ist wie ich Musikerin. Wir konkurrieren schon seit Jahren in Prüfungen und Wettbewerben.
+(-Bathu Molkoh-)Ihr Talent ist unfassbar groß. Sie mag zwar unbeschwert wirken, aber niemand taucht so tief in die Musik ein wie sie, und ihre Ausdruckskraft ist unübertroffen. So hart ich auch übe, ist sie mir doch meist überlegen.
+(-Bathu Molkoh-)Aber dann ist sie verschwunden. Einfach so, kurz nach der Katastrophe. Angeblich soll sie eine Abenteurerin geworden sein, nur ergibt das keinen Sinn. Sie hatte ihr ganzes Leben der Musik gewidmet. Warum sollte sie das alles plötzlich aufgeben?
+(-Bathu Molkoh-)Allerdings ist sie seitdem nicht mehr in Gridania gesehen worden, und für eine Weile befürchtete ich das Schlimmste<Indent/>...
+(-Bathu Molkoh-)Dann traf ich jedoch auf einen Bekannten, der beim Fest der Wiedergeburt aushilft, und erfuhr von ihm, dass sie in Limsa Lominsa gesehen worden ist. Da habe ich mich so schnell wie möglich auf den Weg gemacht!
+(-Bathu Molkoh-)N-Nicht, dass sie mir etwas bedeuten würde. Ich möchte ihr lediglich meine Meinung sagen, das ist alles<Indent/>... Sie soll sich wieder der Musik widmen und ihr Talent nicht verschwenden!
+(-Bathu Molkoh-)Doch seit ich hier angekommen bin, habe ich nicht die geringste Spur von ihr entdeckt. Ich bin mir nicht sicher, wo ich mit der Suche beginnen soll<Indent/>...
+Was möchtest du sagen?
+Schenken sind immer eine gute erste Anlaufstelle.
+Die Abenteurergilde könnte etwas über sie wissen.
+Es gibt vermutlich bessere Orte, um Nachforschungen anzustellen.
+(-Bathu Molkoh-)In der Tat<Indent/>... In dem Fall sollten wir mal in der Schenke dort drüben vorbeischauen<Indent/>- die Ertränkte irgendwas. Komm schon!
+(-Bathu Molkoh-)In der Tat<Indent/>... Wie diese Schenke dort drüben<Indent/>- die Ertränkte irgendwas. Da ist bestimmt einiges los. Versuchen wir unser Glück dort!
+Ach ja, die Ertränkte <Emphasis>Sorge</Emphasis><Indent/>- das war der Name. Wie makaber<Indent/>... Aber gut, lass uns erst mal mit dem Wirt reden.
+Willkommen in der Ertränkten Sorge. Ich würde ja fragen, was es sein darf<Indent/>... aber ihr seht nicht aus, als wärt ihr zum Vergnügen hier. Habt ihr was mit der Gilde zu bereden?
+Na, wenn das nicht <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> ist. Ich würde ja fragen, was es sein darf<Indent/>... aber ihr seht nicht aus, als wärt ihr zum Vergnügen hier. Was kann ich für euch tun?
+Eine Abenteurerin aus Gridania namens A'nimuili<Indent/>...
+Ach ja, die Waldläuferin. Ich erinnere mich noch daran, sie registriert zu haben.
+Aber eigentlich geben wir nicht einfach so Informationen zu Gildenmitgliedern heraus<Indent/>...
+Na ja, ich schätze, das ein oder andere kann ich wohl mit euch teilen. Nach der Katastrophe hatten wir zahlreiche Anfragen zu vermissten Personen, und ich verstehe, wie schmerzhaft es ist, nicht zu wissen, was mit seinen Liebsten passiert ist.
+Also ... A'nimuili hat hauptsächlich kleinere Aufträge angenommen, nachdem sie sich in der Gilde eingeschrieben hatte. Pakete ausliefern, Trümmer beseitigen und ja, auch nach Vermissten suchen.
+Das ist irgendwie<Indent/>... unerwartet. Ich habe stets angenommen, dass Abenteurer beeindruckendere Dinge tun, wie neue Länder erkunden und Mysterien auf den Grund gehen. Warum sollte Nimuili sonst ihre größte Leidenschaft aufgeben?
+Das stimmt, es gibt ein paar wenige Abenteurer, die zu ambitionierten Missionen aufbrechen und da richtige Heldentaten vollbringen.
+Aber die meisten sind damit zufrieden, da wo sie können, anderen unter die Arme zu greifen. Und A'nimuili schien mir Freude daran zu haben, Leute zu unterstützen.
+Denkt auch dran, dass die Katastrophe das Leben vieler völlig auf den Kopf gestellt hat. Wahrscheinlich hatte sie Gründe dafür, einen neuen Weg einzuschlagen.
+Also dann, wenn ihr eure Freundin finden wollt, dann geht das vermutlich am schnellsten über ihre Arbeit.
+In letzter Zeit hat sie eine Reihe von Aufgaben für das Fest der Wiedergeburt angenommen, und der gute alte Lyngsath gehört zu ihren Auftraggebern. Unterhaltet euch doch mal mit ihm.
+Bis zum Bismarck ist’s aber ganz schön weit und ich sähe es nur ungern, wenn unsere Besucherin die weniger erfreulichen Seiten von Limsa erlebt. Stell sicher, dass sie heil dort ankommt, ja?
+Vielen Dank, Gildenmeister. Ich werde deine Worte im Hinterkopf behalten.
+Gern geschehen. Ich hoffe, dass du mit A'nimuili wiedervereint wirst.
+Ich wollte Nimuili sagen, dass sie das Abenteurerleben an den Nagel hängen und wieder Musik machen soll. Aber jetzt bin ich mir da nicht mehr so sicher<Indent/>...
+Was hat sie zu ihrer Entscheidung bewegt? Wenn ich ihre Schritte nachverfolge, kann ich sie vielleicht besser verstehen<Indent/>...
+Ich muss schon sagen, es ist erstaunlich, wie schnell wir ihr mit deiner Hilfe auf die Spur gekommen sind. Und dass der Gildenmeister sich an all die Abenteurer erinnert, die er getroffen hat, ist auch äußerst beeindruckend!
+Also dann, lass uns diesen Lyngsath aufsuchen! Geh du bitte voran!
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+Was möchtest du machen?
+Ansprechen
+Begleitung beenden
+Nichts
+Das berühmte Bismarck<Indent/>... Ich habe immer davon geträumt, es einmal zu besuchen, aber eher nicht unter diesen Umständen.
+Hoffentlich kann Lyngsath uns in Nimuilis Richtung weisen!
+Bist du sicher, dass du die Begleitung beenden möchtest?
+Du hast etwas Dringendes zu erledigen? Na gut, ich werde bei der Ertränkten Sorge auf dich warten.
+Da bist du ja! Komm, lass uns Nimuili finden!
+Du hast dich zu weit von Bathu Molkoh entfernt. Gehe ihr entgegen.
+Während dieses Auftrags musst du dich stets in Begleitung von Bathu Molkoh befinden und darfst dich nicht zu weit von ihr entfernen.
+<UIForeground>F20224</UIForeground>Über die Abenteurer sprechen<UIForeground>01</UIForeground>
+<UIForeground>F20224</UIForeground>Über das Bismarck sprechen<UIForeground>01</UIForeground>
+In dieser Apotheke sind auch Abenteurer<Indent/>... Anscheinend beliefern sie sie mit Kräutern.
+Wenn man so darüber nachdenkt, verlassen wir uns in vielen Dingen des täglichen Lebens auf Abenteurer.
+Doch egal, wie wichtig die Aufgabe auch sein mag, mit Sicherheit muss sie nicht von Nimuili übernommen werden.
+Sie hat ein unglaubliches Talent als Musikerin und das Musizieren war ihre größte Leidenschaft. Was könnte nur passiert sein, dass sie diesen Pfad verlassen hat<Indent/>...?
+Das ist also das Bismarck!
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, wusstest du schon, dass dieser Ort nicht nur berühmt für seine Küche, sondern auch für Veranstaltungen mit namhaften Musikern ist?
+Es ist eine große Ehre, hier für einen Auftritt eingeladen zu werden, und Nimuili und ich haben uns immer darum gezofft, wer von uns beiden wohl als Erstes eine Einladung erhalten würde.
+Nun, ihr beide seht so aus, als hättet ihr ein paar dringende Fragen. Was liegt denn an?
+Ach ja, A'nimuili. Sie hat uns dabei geholfen, einen Stand für das Fest der Wiedergeburt zu errichten.
+Die Feierlichkeiten bedeuten ihr anscheinend eine ganze Menge, und sie hat wie besessen geschuftet. Dank ihr war die Arbeit im Nu erledigt.
+Verstehe ... Hat sie zufällig erwähnt, wo sie untergekommen ist?
+Nein, mir gegenüber nicht. Sie hat allerdings auch den Gelbjacken bei dem Feuerwerk geholfen, also solltet ihr vielleicht mal mit Ayoyo drüben beim Korallenturm sprechen.
+Die Hüter des Friedens in Limsa Lominsa? Danke! Wir brechen sofort dorthin auf!
+Es ist eine Erleichterung, zu wissen<Indent/>... Äh, ich meine, es stellen sich mir die Nackenhaare auf, wenn ich höre, wie Nimuili so herumstreift!
+Auf jeden Fall sollten wir mit Leuten reden, die sie kennen. Ich frage mich, was Nimuili wohl für die Gelbjacken macht<Indent/>...
+Die Gelbjacken sind für das Feuerwerk beim Fest der Wiedergeburt zuständig, und A'nimuili hat ihnen dabei geholfen. Vielleicht weiß Ayoyo ja, wo sie steckt.
+Oh, hallo. Ihr seid im Korallenturm, dem Hauptquartier der Gelbjacken. Habt ihr einen Vorfall zu berichten?
+Oh, wenn das nicht <If(PlayerParameter(4))>unsere freundliche Helferin<Else/>unser freundlicher Helfer</If> <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> ist. Was führt dich heute zum Korallenturm?
+Ja, A'nimuili hat für uns ein paar Materialien für das Feuerwerk besorgt. Man kann zu dieser Jahreszeit gar nicht genug feurige Farben haben, wie ihr sicher nachvollziehen könnt.
+Wenn ich es richtig verstanden habe, möchte sie jenen helfen, die durch die Katastrophe gelitten haben. Sie wollte unbedingt bei allem dabei sein, was mit dem Fest der Wiedergeburt zu tun hat.
+So ist das also<Indent/>...
+Wenn ihr wissen wollt, wo sie sich aufhält, solltet ihr mal mit Dorathia sprechen, der Leiterin von Llymlaens Garten. A'nimuili hilft ihr regelmäßig im Waisenhaus aus.
+Als ich Dorathia vorhin zufällig getroffen habe, war sie auf dem Weg zur Ewigen Jungfer, um eine Tasse Tee zu trinken. Daher befindet sie sich wahrscheinlich auf der Achterburg. Wenn ihr sie findet, kann sie euch vermutlich zu deiner Freundin führen.
+S-Sie ist eine Rivalin, keine Freundin<Indent/>... Aber wir werden deinem Rat folgen und nach Dorathia suchen. Vielen Dank!
+Wie gesagt, A'nimuili hilft regelmäßig in Llymlaens Garten aus. Wenn jemand euch sagen kann, wo sie ist, dann ist das Dorathia.
+Die Kleine scheint ziemlich besorgt um ihre Freundin, ähm, <Emphasis>Rivalin</Emphasis> zu sein. Ich hoffe, ihr findet sie bald.
+Tut mir leid, dass du wegen mir so viel herumlaufen musst, aber dank dir sind wir Nimuili endlich auf der Spur.
+Es ist eine ganz schöne Überraschung, von ihrem Leben als Abenteurerin zu hören. Sie hilft also jenen, die durch die Katastrophe gelitten haben<Indent/>... Hmm<Indent/>...
+Verzeihung, aber bist du vielleicht Dorathia von Llymlaens Garten?
+Das bin ich in der Tat. Und mit wem habe ich es zu tun?
+So ist das also. Nimuili hat allerlei Arbeiten für uns übernommen, von Reparaturen bis hin zur Warenbeschaffung. Die Kinder sind ganz vernarrt in sie<Indent/>- nicht wahr, R'tcha?
+Nimuili spielt immer Lieder für uns. Die sind wunderschön und beruhigend.
+Sie musiziert also immer noch<Indent/>...?
+Die meisten Kinder in Llymlaens Garten haben ihre Familien durch die Katastrophe verloren. Auch Jahre später werden sie noch von Albträumen und Panikattacken heimgesucht.
+Die Musik von Nimuili gibt ihnen ein Gefühl der Sicherheit. Wer ein solches Einfühlungsvermögen besitzt, muss in der Regel selbst ein paar tragische Erfahrungen gemacht haben.
+Sie hat ihre Leidenschaft also nicht aufgegeben, sondern teilt sie mit anderen<Indent/>...
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> ... Eigentlich hatte ich ja nur vor, Nimuili dazu zu bringen, sich wieder der Musik zu widmen.
+Doch jetzt wird mir klar, warum sie sich für diesen neuen Weg entschieden hat. Sie tut etwas sehr Bedeutungsvolles, und es wäre nicht richtig, sie davon abbringen zu wollen.
+Also ... was soll ich ihr sagen, wenn wir uns treffen? Ich bin völlig ratlos<Indent/>...
+Du bist Nimuilis Freundin, nicht wahr? Vermisst du sie?
+W-Wir sind keine Freundinnen, sondern Rivalinnen! J-Ja, ganz genau, Rivalinnen!
+<seufz> Wem mache ich hier was vor?
+Sie verschwindet nicht einfach nur, sondern geht auch noch diesem gefährlichen Gewerbe nach<Indent/>... Ich habe sie vermisst und mir Sorgen um sie gemacht.
+Und wenn ich mir vorstelle, dass ich nicht mehr an ihrer Seite konkurrieren oder ihre Musik hören könnte<Indent/>...
+Das könnte ich nicht ertragen!
+Dann sag Nimuili doch einfach, dass du froh bist, sie zu sehen, wenn ihr euch trefft!
+Wir können nie wissen, wann einer unserer Liebsten aus unserem Leben gerissen wird, also sollten wir nichts unausgesprochen lassen. Das habe ich im Laufe der Jahre gelernt.
+Nun gut, wenn du Nimuili unbedingt zurückschicken wolltest, dann hätte ich so getan, als wüsste ich nichts. Aber wie es aussieht, gibt es keinen Grund mehr, dir ihren Aufenthaltsort vorzuenthalten. Ihr findet sie in Bierhafen, im westlichen La Noscea.
+Die Gegend wurde von der Katastrophe schwer mitgenommen, also ging sie dorthin, um zu helfen. Nehmt die Fähre vor der Fischergilde<Indent/>- sie segelt direkt in den Hafen.
+Das werde ich! Vielen Dank euch beiden!
+Bis bald!
+Woher ich wusste, dass sie Nimuilis Freundin ist? Hihi, das ist ganz einfach.
+Ich habe Nimuili mal gefragt, warum sie ihr Instrument so gut spielen kann. Sie hat gesagt, sie hätte eine Freundin in der Heimat, die mehr als jeder andere übt. Und von ihr wolle sie sich nicht übertrumpfen lassen, deshalb übe auch sie jeden Tag.
+Als sie ihre Geschichte erzählt hat, wusste ich sofort, dass Bathu diese Freundin ist!
+Die Mutter dieser Kleinen war eine alte Freundin von mir, doch leider war sie eine der Ersten, die durch die Katastrophe ihr Leben verloren.
+Meinen Rat sprach ich also aus Erfahrung. Sturheit bringt einem nichts als Reue ein, glaub mir.
+Auf der Suche nach Nimuili ist mir so einiges klar geworden.
+Zunächst einmal würde sie wohl kaum auf mich hören, wenn ich versuchte, sie zu einer Rückkehr nach Hause zu bewegen. Wir würden uns vermutlich anschreien und im Streit auseinandergehen.
+Das ist das Letzte, was ich will, und ich bin wirklich dankbar, dass du und alle anderen mir die Augen geöffnet habt.
+Aber du kommst doch mit nach Bierhafen, oder? Ich fühle mich so langsam etwas nervös und könnte die Unterstützung gebrauchen<Indent/>...
+Laut Dorathia sollte Nimuili hier in der Gegend arbeiten<Indent/>...
+(-???-)Da sind wir wieder! Also, wo soll die Kiste hin?
+Diese Stimme! Das ist sie!
+Ab hier übernehme ich die Lieferung, also geh dir ruhig deine Belohnung abholen. Nochmals vielen Dank. Und komm doch demnächst mal in meinem Dorf vorbei, um ein paar Lieder zu spielen, ja?
+Nimuili! Endlich habe ich dich gefunden!
+Bathu!? Du meine Güte, lange nicht gesehen!
+„Lange nicht gesehen“? Das ist alles, was du zu sagen hast?
+Du bist einfach so verschwunden, ohne ein Wort zu sagen! Niemand wusste, wo du abgeblieben bist!
+Hast du überhaupt eine Ahnung, was ich mir für Sorgen gemacht habe?!
+W-Was ist denn nun los? Ich habe das Gefühl, mir entgeht hier was<Indent/>...
+Du dachtest also, ich hätte die Musik an den Nagel gehängt, und bist den weiten Weg hergekommen, um mich zurückzuholen<Indent/>... Hehe, das schmeichelt mir irgendwie.
+Das war zumindest mein Plan. Aber dann habe ich erfahren, dass du dich jenen gewidmet hast, die durch die Katastrophe gelitten haben. Dass du den Leuten mit deiner Musik Trost spendest.
+Mein Vater hat auf der Carteneauer Heide gekämpft und ist dort gefallen. Und als meine kranke Mutter kurze Zeit später starb, habe ich darüber nachgedacht, was ich mit meinen Talenten wirklich erreichen möchte.
+Mir ist daraufhin schnell klar geworden, dass ich die Freuden der Musik vor allem mit jenen teilen möchte, die von der Katastrophe betroffen sind und um ihr Überleben kämpfen.
+Ja, das verstehe ich jetzt. Deine Berufung ist inspirierend, und ich werde nicht versuchen, dich zu einer Rückkehr zu überreden.
+Dennoch fühle ich mich ein wenig traurig. Ich hatte angenommen, dass du stets meine Rivalin sein würdest, doch dann hast du aufgegeben und einen anderen Weg eingeschlagen<Indent/>...
+Aufgegeben? Auf keinen Fall! Du hast mich mit deinem unermüdlichen Streben nach Perfektion immer vorangetrieben, und ich hatte das Gefühl, dass ich meinen eigenen Klang finden musste.
+Ich hoffe, dass ich so eines Tages meine Erfahrungen in einem Lied zum Ausdruck bringen kann. Und dann solltest du lieber immer noch hier sein<Indent/>- talentiert wie eh und je!
+Haha, da spricht die wahre Rivalin in dir! Die ganze Zeit über habe ich mich nur im Kreis gedreht!
+Du kannst selbstverständlich tun und lassen, was du willst. Aber ich möchte, dass du mir eines versprichst<Indent/>...
+Wo auch immer du bist, pass auf dich auf. Und besuche mich hin und wieder mal!
+Das sind ja <Emphasis>zwei</Emphasis> Sachen! Aber na gut, das kriege ich wohl hin.
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>. Das Wiedersehen mit Nimuili hat mich von einer großen Last befreit, und ich kann dir gar nicht genug danken, dass du mich auf diesem Weg begleitet hast.
+Ich bin wirklich froh, dass der Sänger dich geschickt hat.
+Also dann, wir beide haben einiges nachzuholen. Ich will alles wissen<Indent/>- wo du gewesen bist, was du gesehen hast, welche Lieder du gespielt hast<Indent/>... Und zwar sowohl als Freundin als auch als Rivalin!
+Du hast Bathu Molkohs Suche nach ihrer Freundin zu einem glücklichen Ende gebracht. Der Fahrende Sänger wird sich sicher über deinen Bericht freuen.
+Wie ich hörte, sind die Kinder im Waisenhaus ganz vernarrt in dich. Was spielst du ihnen vor?
+Alles Mögliche, aber der alte Klassiker <Emphasis>Auf umwehten Wiesen</Emphasis> ist vermutlich ihr Lieblingslied. Es gibt kaum etwas Herzerwärmenderes, als sie lächeln zu sehen, das sage ich dir! Du solltest nächstes Mal für ein Duett dazustoßen!
+Was?!
+I-Ich bin immer ziemlich beschäftigt, weißt du<Indent/>... Aber wenn du darauf bestehst, kann ich vermutlich einen Moment entbehren!
+Kaum zu glauben, dass Bathu mich suchen würde<Indent/>...
+Willkommen zurück, <If(PlayerParameter(4))>meine Freundin<Else/>mein Freund</If>. Deinem strahlenden Gesichtsausdruck nach zu urteilen, war eure Suche von Erfolg gekrönt.
+Die Freundinnen, deren Wege sich nach der Katastrophe getrennt hatten, wurden während des Fests der Wiedergeburt also wieder glücklich vereint und haben ein neues Verständnis für einander gewonnen<Indent/>... Welch ein erfreuliches Ergebnis. Ich bin froh, dass ich dich um Hilfe gebeten habe.
+Es ist schon faszinierend, wie sehr wir uns über unsere Beziehungen definieren. Unsere Bestrebungen mögen zwar allein die unseren sein, doch gibt es oft andere Leute, die den gleichen Weg beschreiten, und ihre Anwesenheit kann als Orientierung und Inspiration dienen.
+Ob als leuchtendes Vorbild, wärmende Flamme oder verzehrendes Feuer<Indent/>- wie wir diese Personen letztlich wahrnehmen, kann ganz unterschiedlich ausfallen. Doch durch ihre Existenz sind wir in der Lage, zu erkennen, wo wir gegenwärtig stehen.
+Ja, ich glaube, ich wurde dank dir zu einem neuen Lied inspiriert. Wenn du noch etwas Zeit erübrigen könntest, würde ich deine Geschichte gerne in allen Einzelheiten hören. Warum sehen wir uns nicht zusammen das Feuerwerk an?
+Wir haben noch einen Moment Zeit, bis es beginnt. Würdest du dir währenddessen mein Lied anhören? Es handelt von Trost und Hoffnung und ist all jenen gewidmet, die nach der Katastrophe tapfer voranschreiten<Indent/>...
+(-???-)Herzlich willkommen, <If(PlayerParameter(4))>Kriegerin<Else/>Krieger</If> des Lichts.
+(-???-)So begegnen wir uns in einer Welt abseits deiner eigenen. Alles, was du hier siehst und erlebst, ist nicht mehr als ein Traum. Eine Illusion vielleicht. Oder ist es etwa doch mehr? Wer weiß das schon.
+Darf ich mich vorstellen? Mein Name ist Naoki Yoshida und ich habe mir erlaubt, dich an diesen Ort zwischen den Dimensionen zu bringen, um mich bei dir zu bedanken. Ich selbst bin hier, um mir ein außergewöhnliches Konzert anzusehen, das schon bald stattfinden wird.
+Es freut mich ungemein, dass wir uns nun wiedersehen, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>. Abermals habe ich es mir erlaubt, dich an diesen Ort zwischen den Dimensionen zu bringen, um mich bei dir zu bedanken. Ich selbst bin hier, um mir ein außergewöhnliches Konzert anzusehen, das schon bald stattfinden wird.
+„Im Japanischen schreibt man das Wort „Musik“ mit den Schriftzeichen für <Emphasis>Klang</Emphasis> und <Emphasis>Freude</Emphasis><Indent/>- und so wünsche ich mir das. Sich unbeschwert an der Musik zu erfreuen.“
+Das sind die Worte eines gewissen Komponisten, der auch ein sehr guter Freund von mir ist.
+Hin und wieder wird mir bewusst, wie lange wir uns schon auf dieser gemeinsamen Reise befinden, die ich damals mit meinen Kameraden und natürlich euch Kriegern des Lichts antrat.
+Es gab so viele Momente des Lachens und der Freude, genauso wie bittere, schwierige Zeiten<Indent/>... Aber dabei waren wir immer von wunderschönen Melodien begleitet.
+In diesen vielen Jahren haben sich diverse Geschehnisse in der echten Welt zugetragen. Sie zeigen, dass sich unsere Werte, unser Alltag und eigentlich unser ganzes Leben in einem stetigen Wandel befinden.
+Sicherlich hat sich auch bei dir selbst so einiges verändert. Mir geht es ja nicht anders.
+Und genau deswegen muss sich auch diese Welt verändern.
+Schließlich wünschen wir uns nichts mehr, als dass jede Reise, die ihr als Abenteurer antretet, noch mehr Spaß macht und euch noch mehr Freude bringt als die vorherige.
+Du hast es schon so oft von mir gehört, aber lass es mich heute ganz besonders betonen<Indent/>... Es wäre mir die größte Freude, diesen Weg auch weiterhin gemeinsam zu gehen.
+Natürlich in Begleitung von Musik, die uns Gänsehaut beschert, tief ins Mark geht und unsere Herzen berührt. Genießen wir sie unbeschwert<Indent/>- genau wie unser Abenteuer.
+Aber länger will ich dich auch gar nicht aufhalten, schließlich gilt es, das Fest der Wiedergeburt zu feiern, nicht wahr? Kehre zurück in deine Welt.
+Sie dreht sich immer noch, diese wunderschöne Welt, die du dein Eigen nennst. So bin ich mir sicher, dass sich unsere Pfade in der Zukunft ein weiteres Mal kreuzen werden.
+Bis dahin - gib gut auf dich acht. Und möge deine Reise stets eine gute sein.
+Unzählige Seelen weilen in dieser Welt, und die Verbindungen, die wir mit anderen knüpfen, bringen die Symphonie des Lebens hervor. Auf deiner Reise hast du diese Musik sicherlich gehört.
+Du selbst warst <If(PlayerParameter(4))>eine Musikerin<Else/>ein Musiker</If> und hast mit jenen, die dich umgaben, Musik gemacht. In Anerkennung dessen möchte ich dir ein weiteres Lied widmen, damit deine Schritte für alle hörbar widerhallen<Indent/>...
+♪ Vom Wind getragen schallen weit ♪\n♪ die Lieder unserer Lebenszeit. ♪\n♪ Der Pfad des Wanderers Spuren trägt ♪\n♪ und weit in die Zukunft den Planeten prägt. ♪
+♪ Geht auch die Sonne im Zwielicht unter, ♪\n♪ die Sterne strahlen weiter munter. ♪\n♪ Unsere Lieder den Weg uns werden weisen ♪\n♪ und mit uns in das Morgen reisen. ♪
+Auf unserer Reise des Lebens wählen wir unsere Begleiter selbst. Manchmal jedoch taucht unerwartet jemand auf unserem Weg auf, und wir finden uns auf Pfaden wieder, die wir uns nicht hätten vorstellen können.
+Wenn du zum Beispiel der jungen Bathu nicht geholfen hättest, würden sie und A'nimuili jetzt nicht derart einander verbunden sein.
+So vor anderen zu erscheinen, ist wohl dein Schicksal, und ich komme nicht umhin, mich zu fragen, was du auf deinen kommenden Reisen sehen und hören wirst. Wenn wir uns das nächste Mal treffen, hoffe ich, dass du mich wieder mit deinen Geschichten unterhalten wirst.
+Du hast Spielkisten freigeschaltet. Benutze sie in den Gästezimmern der Herbergen aller Stadtstaaten, um dich mit verschiedenen Minispielen zu vergnügen.
+※ Dieser Auftrag ist nur für die Dauer des saisonalen Ereignisses verfügbar.\n\nDer Fahrende Sänger scheint die Festivitäten sichtlich genossen zu haben.
+Der Fahrende Sänger lädt dich zu einem ganz besonderen Konzert ein. Triff ihn an Mih Khettos Amphitheater, um der Vorstellung beizuwohnen.
+Ein sanfter, kurios gekleideter Musiker betritt die Bühne. Dem Piano entlockt er die schönsten Klänge, die man sich nur vorstellen kann. Danach fordert dich der Fahrende Sänger dazu auf, ein paar Worte mit ihm zu wechseln. Der Musiker drückt seine Dankbarkeit für deinen Beitrag an dieser wundervollen Reise aus, gibt einen kleinen Einblick in seine eigenen Gedanken und murmelt dir ein mysteriöses Kennwort zu, ehe er von Dannen zieht. Zurück bleibt nur die Musik, mit der er euch in seinen Bann gezogen hat<Indent/>...
+Mit dem Fahrenden Sänger in Gridania sprechen
+Du schwelgst auch noch im Nachhall des prächtigen Feuerwerkes, hm? Dein verklärter Blick lässt beinahe vermuten, dass du just aus einem Traum erwacht bist.
+Also trügt mich mein Eindruck nicht. Und in diesem Traum ist dir jemand erschienen, der mir zum Verwechseln ähnlich sah?
+Ich vermag diese Erscheinung zwar nicht zu deuten, aber ich weiß, welches „außergewöhnliche Konzert“ dein Besucher gemeint haben könnte.
+Wollen wir es uns gemeinsam ansehen? Sofern du Zeit und Lust hast, natürlich.
+Das freut mich sehr. Dann auf nach Gridania<Indent/>- es findet in Mih Khettos Amphitheater statt.
+Mir scheint, wir kamen gerade mitten in einer Pause.
+Siehst du den Flügel auf der Bühne?
+Es wurde eigens zum Fest der Wiedergeburt hierher gebracht, auf dass jeder darauf spielen darf, der gerne möchte.
+Die junge A'nimuili hat diese Weisheit bereits erkannt<Indent/>... Musik vermag es, das Herz zu trösten und zu erheben.
+Auch erweckt sie längst verblasste Erinnerungen mit ihrer eigenen Koloratur zum Leben, Hand in Hand mit den Gefühlen dieser vergangenen Zeiten.
+Mit diesen Gedanken wurde der Flügel auf die Bühne gebracht. Ein kleiner Geniestreich, meinst du nicht auch?
+Aber sieh nur, da hat sich jemand auf die Bühne gewagt.
+D-Diese Klänge<Indent/>... Kann es wahrhaftig sein<Indent/>...?
+Jenes Lied ist mir wohlbekannt. Ich vermute gar, dass dieser Musiker einer meiner hochverehrtesten Vorgänger ist!
+Oh, dieser Sache <Emphasis>muss</Emphasis> ich mich vergewissern. Nach seinem Stück werde ich ihn sofort aufsuchen.
+Danke für deine Geduld.
+Mein Gefühl hat mich nicht betrogen. Darf ich dir einen der legendärsten Komponisten unserer Zeit vorstellen?
+Aber nein, dieses Recht will ich mir eigentlich gar nicht herausnehmen. Wo er doch so sehr um Anonymität bemüht war, um nicht von seiner Musik abzulenken.
+Nur so viel will ich sagen; Ich bin mir absolut sicher, dass sich eines seiner Stücke auch tief in dein Herz gebrannt hat.
+<If(PlayerParameter(4))>Diese Dame<Else/>Dieser Herr</If> ist <If(PlayerParameter(4))>eine frischgebackene Abenteurerin<Else/>ein frischgebackener Abenteurer</If>. Vielleicht hättet Ihr einige Worte der Inspiration, die Ihr <If(PlayerParameter(4))>ihr<Else/>ihm</If> mit auf den Weg geben wollt?
+<If(PlayerParameter(4))>Diese Dame<Else/>Dieser Herr</If> ist <If(PlayerParameter(4))>eine durchaus berühmte Abenteurerin<Else/>ein durchaus berühmter Abenteurer</If>. Vielleicht hättet Ihr einige Worte der Inspiration, die Ihr <If(PlayerParameter(4))>ihr<Else/>ihm</If> mit auf den Weg geben wollt?
+Schön, dich kennenzulernen, <If(PlayerParameter(4))>Frau Abenteurerin<Else/>Herr Abenteurer</If>. Ich hoffe, dass du die vielen Lieder, die deinen Abenteuern Farbe verleihen, auch genießt?
+Und auch du<Indent/>... Ja, du <Emphasis>hinter</Emphasis> dem Bildschirm.
+Es sind nicht nur die Kämpfe, die Geschichte oder die Musik, die ein Spiel zum Leben erwecken, nein, sondern die Art und Weise, wie sich dein eigenes Handeln als Spieler mit ihnen verbindet.
+Auch ich möchte dir ein herzliches Danke sagen, dass du uns schon so lange Zeit auf dieser unendlichen Reise durch die Geschichte von FINAL FANTASY begleitest!
+Hier, ich habe ein Geschenk für dich.
+Ich würde mich sehr freuen, wenn du meine kommenden Projekte weiter verfolgst. Das Schlagwort lautet „con TIKI“<Indent/>...
+Huch, das erzählen wir dem Herrn Sänger da drüben aber lieber nicht.
+Was tuschelt ihr beiden denn da so geheimnisvoll? Aber ich schätze, ich sollte meine Nase nicht in Dinge stecken, die mich nichts angehen<Indent/>...
+Aber nun lass uns langsam zurück auf den Pfad unserer eigentlichen Reise kehren, begleitet von den Tönen dieser fantastischen Melodie<Indent/>...
+Schließlich ist unser Abenteuer noch lange nicht vorbei.
+Um diesen Auftrag spielen zu können, müssen die folgenden Bedingungen erfüllt sein:
+1. Es wurde eine Spiellizenz für die Erweiterung „Dawntrail“ registriert.\n2. Der aktuelle Job ist Bestienbändiger.\n3. Es wurden mindestens 25 Bestienarten gebändigt.
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, du kommst gerade richtig. Das neue Brett ist jetzt spielbereit!
+Es ist ein sogenanntes Meisterbrett, das sich an wahre Könner richtet, denen die drei Originalbretter nicht mehr herausfordernd genug sind. 
+Keine Ahnung, ob es an Laudas Wandel liegt, aber auch die Bestien im Spiel wirken nun befreiter und noch kampflustiger als zuvor. Das Dritte Brett sei nichts dagegen, hab ich mir sagen lassen.
+Ich konnte Lauda übrigens noch entlocken, dass dich am Ende ein besonders harter Brocken namens Borgny die Giftschleuder erwartet. Ein Drache, dessen Name Programm ist, also sieh dich vor.
+Wenn du willst, kann es jederzeit losgehen.
+Bereite dich gründlich vor und dann zeige der Welt, aus welchem Hartholz wir Kornago-Bändiger geschnitzt sind.
+Das Erste Meisterbrett der Bestie wurde freigeschaltet. Sprich mit Lauda in Gut Zwieselgrund, um dich daran zu versuchen.
+Außerdem hat der Kornago-Händler sein Sortiment erweitert.
+Um diesen Auftrag spielen zu können, müssen die folgenden Bedingungen erfüllt sein:
+1. Es wurde eine Spiellizenz für die Erweiterung „Dawntrail“ registriert.\n2. Der aktuelle Job ist Bestienbändiger.
+3. Das Erste Meisterbrett der Bestie wurde abgeschlossen.\n4. Es wurden mindestens 30 Bestienarten gebändigt.
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, ich habe dich schon erwartet! Herzlichen Glückwunsch zum erfolgreichen Abschluss des Ersten Meisterbretts!
+Lauda scheint dein Siegeszug hingegen nicht so gut geschmeckt zu haben. Sie hat klammheimlich direkt ein Zweites Meisterbrett konzipiert.
+Und jetzt halt dich fest: Sie wird dir dort persönlich zusammen mit Guttler entgegentreten!
+Klingt nach eurer ganz eigenen Bühne für den Rückkampf vom Dritten Brett, nicht wahr?
+Du solltest dich übrigens nicht in Sicherheit wiegen, nur weil du Guttler schon einmal besiegt hast. Durch die Bande, die Lauda und er geknüpft haben, ist er nämlich viel, viel stärker geworden.
+Ich glaube natürlich trotzdem fest an dich und dein bestialisches Ensemble. Lasst es auf den Brettern noch mal richtig krachen!
+Das Zweite Meisterbrett der Bestie wurde freigeschaltet. Sprich mit Lauda in Gut Zwieselgrund, um dich daran zu versuchen.
+Um diesen Auftrag spielen zu können, müssen die folgenden Bedingungen erfüllt sein:
+1. Es wurde eine Spiellizenz für die Erweiterung „Dawntrail“ registriert.\n2. Der aktuelle Job ist Bestienbändiger.\n3. Das Zweite Meisterbrett der Bestie wurde abgeschlossen.
+Ich hab ja gleich gesagt, dass du es schaffst, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>! Eine meisterliche Leistung auf dem meisterlichsten aller Bretter!
+Diesmal scheint die Niederlage besonders Guttler getroffen zu haben. Lauda meinte, er hätte sie pausenlos gefragt, wie sie ihre Bande weiter festigen könnten, und sie hätte ihm glockenlang gut zureden müssen, bis er sich endlich wieder beruhigt hat.
+Aber das nur am Rande. Denn ich habe noch eine Überraschung für dich: und zwar neue Schwierigkeitsgrade für die Bretter der Bestie.
+Sie dienen schließlich dem Zweck, dass ihr Bestienbändiger dort an eurem Können feilen könnt, nicht wahr? Also muss es auch etwas für Profis geben, die schon alles geschafft haben.
+Lauda hat mir erzählt, es gäbe drei neue Schwierigkeitsgrade, die es dir ermöglichen sollten, noch stärker zu werden! Vielleicht werd ich mich ja irgendwann auch mal daran versuchen!
+Für jedes Brett der Bestie stehen ab sofort drei neue Schwierigkeitsgrade zur Verfügung. Du kannst sie bei Lauda wählen, bevor du mit einer Partie beginnst.
+Außerdem wurden Ranglisten für das Brett der Bestie freigeschaltet. Wetteifere mit Spielern aus der ganzen Welt um den Titel <If(PlayerParameter(4))>der begnadetsten Bändigerin<Else/>des begnadetsten Bändigers</If>.
+Für die Ranglisten werden ausschließlich Partien auf dem Schwierigkeitsgrad „Bestialisch III“ gewertet. Mehr über das neue System kann dir Lauda erklären.
+Der Kontakt der Expedition kratzt sich mit frustrierter Miene am Kopf.
+Was bisher geschah:\n\nUnter der Leitung von Ketenramm wurdest du als Mitglied einer Expedition in das sogenannte „Dreieck des Todes“ angeheuert, um die Rätsel dieses sagenumwobenen Meeresabschnitts zu lösen. Nach einigen fehlgeschlagenen Versuchen, die schemenhafte Insel Kreszentia zu erreichen, hörst du plötzlich eine geheimnisvolle Stimme, woraufhin das Schiff der Expedition wie von Geisterhand an die Küste gelenkt wird.\n\nIn den Überresten einer Stadt, die ihr auf der Insel vorfindet, stoßt ihr auf den Tomberry Archiv, dessen Wissen mit einem eigenartigen Siegel belegt wurde, das sich nur mit deiner Hilfe zu lösen lassen scheint. Kurze Zeit später macht ihr auch Bekanntschaft mit dem Familiar Iris, das euch jedoch lediglich zu beobachten scheint.\n\nGemeinsam mit Archiv beginnt so die Erkundung der südlichen Inselhälfte, im Laufe derer ihr eine Vielzahl an Ruinen findet, deren Baustile stark an die Zivilisationen der Fünften Ära des Lichts erinnern. Alle Indizien deuten darauf hin, dass Kreszentia als eine Art Freilichtmuseum für die Kulturgüter dieser Zeit erbaut wurde, doch welcher Sinn dahintersteckt, liegt nach wie vor im Dunkeln. Archiv jedoch hat eine Vermutung, wer die Antwort kennt: Der Erbauer und Herr der Insel, der sich an der Spitze des Turms der Magie im nördlichen Kreszentia befinden soll<Indent/>...\n\n　　　　　　　　　　　　*　*　*\n\nDu frischst gemeinsam mit dem Kontakt der Expedition dein Wissen über die bisherige Kreszentia-Expedition auf, woraufhin dieser zugibt, dass er sich um die gestrandeten Mitglieder auf der Insel Sorgen macht. Er bittet dich, dort einmal nach dem Rechten zu sehen und, falls notwendig, auszuhelfen. Reise über die Ätherströme nach Trugstadt und melde dich dort bei Ketenramm.
+Ketenramm ist erfreut, dich wiederzusehen, und erzählt aufgeregt, dass die Expedition endlich einen sicheren Weg auf die Nordhälfte der Insel gefunden und dort ein Basislager errichtet hat. Somit steht dem nächsten Kapitel der Expedition nichts mehr im Weg. Gib Jeffroy Bescheid, sobald du bereit bist, dich in das nördliche Kreszentia aufzumachen.
+Gerade, als du mit Ketenramm und Archiv aufbrechen willst, hört ihr eine Stimme hinter euch. Diese entpuppt sich als Iris, das Familiar, das ihr bereits bei eurer Ankunft in Trugstadt getroffen hattet. Es gibt sich auch dieses Mal wenig kooperativ, beharrt jedoch darauf, euch begleiten und beobachten zu wollen. Nach einem kurzen Gespräch kommt ihr zu dem Entschluss, dass von Iris keine direkte Gefahr ausgeht, und ihr erlaubt dem Familiar, mitzukommen. Mit neuer Reisebegleitung beginnt somit die Expedition in das nördliche Kreszentia!
+Mit Ketenramm in Trugstadt sprechen
+Mit Jeffroy sprechen
+<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>! Genau die Person, nach der ich gesucht habe! Ich wollte einen Bericht über die bisherigen Funde der Expedition auf Kreszentia schreiben, aber ich könnte etwas Hilfe bei den Details gebrauchen<Indent/>...
+Du hast doch auf der Insel alles hautnah miterlebt, nicht wahr? Könntest du mir vielleicht über die Schulter schauen, damit ich nicht aus Versehen etwas Falsches schreibe? Dann kannst du auch dein eigenes Wissen etwas auffrischen. Was sagst du?
+Sehr schön! Dann lass uns direkt loslegen!
+Am besten, wir fangen ganz vorne an<Indent/>... Diese Expedition wurde vom legendären Entdecker Ketenramm ins Leben gerufen, um das berühmt-berüchtigte „Dreieck des Todes“, in dem regelmäßig Schiffe spurlos verschwinden, zu erforschen.
+Einige Tage nachdem ihr in See gestochen wart, habt ihr dann die Küste von Kreszentia entdeckt. Dachtet ihr zumindest. Denn es handelte sich um ein Trugbild, und euer Schiff konnte die Insel nicht erreichen.
+Doch plötzlich ließ sich euer Schiff nicht mehr steuern und wurde wie von Geisterhand an die echte Küste gelenkt. Und du hattest auch erwähnt, kurz davor eine unbekannte Stimme vernommen zu haben, richtig? Da waren mit Sicherheit äußere Einflüsse am Werk!
+An eurer Anlegestelle habt ihr dann eine verlassene Stadt vorgefunden und diese „Trugstadt“ getauft. Dort seid ihr auch auf den selbsternannten „Herrn Besserwisser“ namens Archiv gestoßen, der zwar wie ein Tomberry aussieht, sich aber kein bisschen wie einer verhält.
+Dessen Wissen wiederum wurde aus einem bisher unbekannten Grund versiegelt und Archiv hat nur noch Zugriff auf jene Informationen, die <Emphasis>du</Emphasis> persönlich mit deinen Eindrücken und Erfahrungen aufgedeckt hast. Somit ist er ebenso wie die Expedition auf der Suche nach Antworten und hat sich euch angeschlossen.
+Neben Archiv seid ihr auch auf ein Familiar namens Iris gestoßen, das allem Anschein nach vom Herrn der Insel beschworen wurde. Leider scheint es eher unkooperativ zu sein und beobachtet euch lediglich, ohne sein Wissen mit euch zu teilen.
+Im Laufe eurer Erkundung konntet ihr bereits ein großes Geheimnis um Kreszentia lösen: Die gesamte Insel fungiert als eine Art Freilichtmuseum der Fünften Ära des Lichts, in dem all das Wissen der damaligen Zivilisationen zusammengetragen wurde.
+Jedoch ist die Insel in eine starke magische Barriere gehüllt, die verhindert, dass auch nur der kleinste Gegenstand von Kreszentia in die Außenwelt gebracht werden kann. Aus diesem Grund kann auch das Schiff der Expedition die Insel nicht verlassen.
+Momentan deutet alles darauf hin, dass die sogenannten „Fork-Türme“ der Schlüssel zu den verbleibenden Mysterien um die Insel sind. Neben dem Turm des Blutes im Süden existiert im Norden auch der Turm der Magie, an dessen Spitze Archiv den Herrn der Insel vermutet.
+Eine Person, die alles und jeden innerhalb der Barriere für immer auf Kreszentia festhält, um das dortige Wissen zu beschützen<Indent/>...
+Um eine so starke Barriere aufrechtzuerhalten, bedarf es einer gewaltigen Menge an Magie. Es ist anzunehmen, dass eine Konfrontation mit der Expedition keinen friedlichen Verlauf nehmen würde<Indent/>...
+So in etwa ist die bisherige Erkundung abgelaufen. Was meinst du, stimmt meine Zusammenfassung mit deinen Erlebnissen überein?
+Puh, da bin ich aber froh! Das hätte ich ungern noch mal umschreiben wollen<Indent/>... Dann wäre das wohl für den Moment alles, bis es neue Erkenntnisse gibt.
+Abgeschottet vom Rest der Welt auf einer so gefährlichen Insel<Indent/>... Ich muss zugeben, dass ich recht besorgt um die Mitglieder der Expedition bin.
+Könntest du mir bitte den Gefallen tun, einmal auf Kreszentia nach dem Rechten zu sehen? Die Mitglieder vor Ort freuen sich bestimmt, dich zu sehen. Und Hilfe wird eh jederzeit gebraucht.
+Vielen Dank, das beruhigt mich wirklich sehr. Verwende einfach wie bisher den Ätherstrom, um zur Insel zu reisen.
+Grüß bitte auch Ketenramm von mir, sobald du angekommen bist, ja? Und pass auf dich auf!
+Könntest du für mich einmal auf Kreszentia nach dem Rechten sehen? Grüß bitte auch Ketenramm von mir, sobald du angekommen bist. Und pass auf dich auf!
+Ooh, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>! Du hättest kaum zu einem besseren Zeitpunkt vorbeischauen können.
+Man macht sich in Tuliyollal also Sorgen um uns, was? Da kann ich euch beruhigen. Wir mögen hier zwar feststecken, aber bisher hat das der Moral keinen Abbruch getan. Ganz im Gegenteil sogar!
+Es gibt nämlich fantastische Neuigkeiten: Wir konnten endlich einen Weg in die Nordhälfte der Insel finden!
+Und lass mich dir sagen, das war kein Zuckerschlecken. Aber nach unzähligen steilen Klippen, reißenden Strömen und stockfinsteren Höhlen haben wir endlich eine von Bergen umschlossene Senke erreicht.
+Dort gelang es unserem Spähtrupp, in einer der Ruinen ein Basislager zu errichten. Kurz bevor du angekommen bist, wurde die Route zu diesem neuen Lager endlich gut genug gesichert, sodass es sich verhältnismäßig angenehm erreichen lässt.
+Wenn du jetzt auch wieder mit von der Partie bist, kann die Erkundung der Nordhälfte offiziell angestoßen werden. Was sagst du, wollen wir direkt aufbrechen?
+Sehr schön, dann gebe ich noch Archiv Bescheid. Wir treffen uns alle bei Jeffroy.
+Es wurden Hängebrücken und Strickleitern platziert, um den Weg zum nördlichen Basislager so begehbar wie möglich zu machen. Trotzdem kann man nie wissen, was passiert, also bleib auf der Hut<Indent/>...
+So sehr ich auch daran gerüttelt habe, an dem vermaledeiten Siegel in meinem Kopf hat sich bisher nichts mehr getan. Ohne dich lässt sich da wohl wirklich nichts machen, mein <If(PlayerParameter(4))>Mädel<Else/>Bursche</If>.
+Das nördliche Basislager wurde fertig errichtet. Von unserer Seite ist alles bereit für die nächste Expedition.
+Nehmt den Weg dorthin aber nicht auf die leichte Schulter. Bleibt auf jeden Fall immer als Gruppe zusammen, verstanden?
+Ich war seit meinem Schlummerstündchen auch noch nicht auf der Nordhälfte. Mein Kopf kribbelt geradezu vor Vorfreude, was für herrlich schmackhaftes Wissen dort wohl auf uns warten wird!
+Ich komme auch mit.
+Na, sieh mal einer an, wer endlich keine Lust mehr hat, nur unnütz durch die Luft zu flattern. Hat dich dein Meister etwa beauftragt, uns aufzuhalten?
+... ...
+Ihr könnt mich einfach ignorieren. <Emphasis>Tun</Emphasis> werde ich nichts. Nur zusehen.
+Nun, ich nehme an, dass sie uns ohnehin schon die ganze Zeit beobachtet hat. Da können wir sie auch genauso gut mitkommen lassen.
+Sind dann alle versammelt? Gebt mir Bescheid, sobald wir wirklich aufbrechen können.
+Im nördlichen Kreszentia können neue Phantomjobs freigeschaltet werden.
+（★未使用／削除予定★）
+Ketenramm lässt seinen Blick über das nördliche Kreszentia schweifen.
+Mit Archiv sprechen
+Die Einzelheiten zu den nächsten Schritten unserer Expedition lassen sich besser vor Ort erklären. Gib einfach Jeffroy Bescheid und wir können aufbrechen.
+Auch ohne mein Wissen kann ich dir eins felsenfest versichern: Dieses Flattervieh ist und bleibt das unnützeste Familiar, das mir je unter die Augen gekommen ist!
+Du bist nicht von selbst auf dieser Insel gelandet<Indent/>... <Emphasis>Etwas</Emphasis> hat dich hergeführt<Indent/>...
+Eine Senke umringt von himmelhohen Bergen<Indent/>... Dieses Gebiet scheint komplett vom Rest der Insel abgeschottet zu sein.
+Was siehst du in diesem Gebiet<Indent/>...?
+Die Hauptziele der diesmaligen Erkundung lauten wie folgt: Das große Rätsel um Kreszentia lösen und einen sicheren Heimweg für alle Expeditionsmitglieder finden.
+Wir gehen davon aus, dass der Herr der Insel der Schlüssel zu beiden Zielen ist und sich im Turm der Magie aufhält. Somit wäre unser erster Schritt, einen Weg in diesen Turm zu finden.
+Basierend auf den Berichten des Spähtrupps sind die Bestien, die sich auf der Nordhälfte der Insel aufhalten, um einiges gefährlicher als jene im Süden. Zögere also nicht, auf der Südhälfte noch etwas zu üben, bevor du versuchst, dich mit übermächtigen Gegnern zu messen.
+Es wurden auch bereits einige neue Fundstücke entdeckt, die dir bei der Erkundung nützlich sein könnten. Frag einfach die entsprechenden Expeditionsmitglieder, ob sie dir zeigen können, was sie so gefunden haben.
+Das wäre alles, glaube ich<Indent/>... Ah, eine wichtige Sache noch! Vergiss nicht, dich mit dem Ätheryten hier zu harmonisieren, bevor du aufbrichst.
+Der alte Seebär hier ist vielleicht fertig mit seinen Erklärungen, ich aber noch nicht! Es gibt ein paar Sachen, die ich noch mit dir besprechen will, mein <If(PlayerParameter(4))>Mädel<Else/>Bursche</If>, also renn' nicht sofort los, ja?
+Die Nordhälfte lässt sich kaum mit der Südhälfte vergleichen, so viel gefährlicher sind Flora und Fauna in diesem Gebiet. Ich kann dir wirklich nur eindringlich empfehlen, nicht unvorbereitet loszuziehen.
+Die Ätheryten der beiden Inselhälften sind nicht miteinander vernetzt. Ins südliche Kreszentia kannst du von hier also nicht reisen.
+Du erinnerst dich an die Seelensplitter, hoffe ich? Du weißt schon, diese Kristalle gefüllt mit dem verlorenen Wissen aus meiner Zeit, ja?
+Wir hatten ja vermutet, dass sich die in ihnen gespeicherten Künste nur innerhalb dieser nervigen Barriere entfalten lassen. Also, wie sah es an anderen Orten aus?
+Also hatten wir Recht<Indent/>... Scheinbar kann selbst jemand wie du, <If(PlayerParameter(4))>die<Else/>der</If> die Insel frei verlassen kann, keine Wunder wirken, wie?
+Nun gut, kommen wir zum nächsten Thema<Indent/>- diese seltsame Stimme, die dich hierhergeführt hat. Ich zerbreche mir schon die ganze Zeit darüber den Schädel, <Emphasis>warum</Emphasis> sie dich nach Kreszentia gebracht hat.
+Falls es der Herr der Insel gewesen sein sollte, der dich gerufen hat, findet sich vielleicht auch auf dieses Rätsel eine Antwort im Turm der Magie. Ein Grund mehr, so schnell wie möglich einen Weg hinein zu finden.
+（★未使用／削除予定★）
+Also dann, vom Rumstehen allein wurde noch nie jemand schlauer. Genug der Theorie, ran an die Praxis!
+Ketenramm sieht dich entschlossen an. Er scheint bereit zu sein, die Erkundung der Nordhälfte anzustoßen.
+<Clickable(<SheetDe(EObj,2,2015445,1,4,1)/>)/> untersuchen
+Mit Archiv sprechen
+Du hast deine Seelensplitter parat, hoffe ich? So schön sie auch anzusehen sind, wenn du sie nicht ausrüstest, bringen sie dir im Kampf nichts.
+Wissen selbst ist weder gut noch böse. Diese Konzepte existieren nur in den Herzen der Wissenden.
+Im südlichen Kreszentia kann man den Turm des Blutes immer dann vage ausmachen, wenn Luftspiegelungen zu sehen waren. Betreten lässt er sich unseres Wissens nur über ein Transport-Äthergramm, dass sich unter den gleichen Bedingungen aktiviert.
+Angenommen, der Turm der Magie funktioniert identisch, dann sollte sich in diesem Gebiet ebenfalls ein ähnlicher Pavillon befinden. Sofern dort auch der Knotenpunkt eines Ätherstroms existiert, könnten wir darüber einen Weg in den Turm sichern.
+Vier Augen sehen mehr als zwei, also werde ich diesmal bei der Suche mithelfen. Wer zuerst fündig wird, gibt per Kontaktperle Bescheid, ja?
+Luftspiegelungen um die Insel, Luftspiegelungen um die Türme<Indent/>... Wenn mir dieses verflixte Siegel wenigstens verraten würde, was für Wissen so enorm stark geschützt werden muss!
+Richtig, ihr könnt die Türme nicht klar sehen<Indent/>...
+Du spürst den Hauch eines Ätherstroms in der Nähe. Zwar scheint sich hier ein Knotenpunkt zu befinden, doch wirkt dieser überaus schwach.
+Es scheint fraglich, ob sich der Turm der Magie wirklich über diesen Weg betreten lässt. Am besten informierst du zunächst Ketenramm über deine Entdeckung und besprichst dich mit ihm.
+Hm, interessant<Indent/>... Wir haben hier auf jeden Fall einen Knotenpunkt vor uns, so viel ist sicher.
+Dazu noch dieser Pavillon, der dem auf der Südhälfte exakt gleicht. Auf den ersten Blick deutet alles darauf hin, dass wir am Eingang zum Turm der Magie stehen.
+Und dennoch<Indent/>...
+Genau, wie ich befürchtet hatte. In seinem jetzigen Zustand lässt er sich nicht benutzen. Womöglich muss zunächst ein anderer Mechanismus aktiviert werden. Oder aber er wurde von einer gänzlich anderen Macht versiegelt.
+Ich denke nicht, dass es viel bringen wird, sich hier weiter den Kopf zu zerbrechen. Lass uns zurück ins Lager gehen und Archiv fragen, ob sich durch diese Entdeckung vielleicht etwas an seinem Siegel getan hat.
+Jedes Mal, wenn du etwas Neues siehst oder erfährst, löst sich ein Teil des Siegels, das Archivs Wissen blockiert. Hoffentlich ist das auch dieses Mal der Fall.
+Ihr habt den Pavillon also gefunden<Indent/>...
+Oho, du hast also einen Knotenpunkt gefunden, ja? Sag schon, wo genau? Wie sieht der Ort aus? Was hast du gesehen? Lass kein Detail aus!
+Ja, ich spüre das Wissen in mir aufquellen! Kein Zweifel, diese Beschreibung passt haargenau zum Eingang des Turms der Magie.
+Ha, nimm das, du verdammtes Siegel! Diese Entdeckung hat wieder einiges an Wissen in meinem großen, grünen Schädel freigerüttelt!
+Hast du dann vielleicht auch eine Idee, weshalb das Teleport-Äthergramm nicht funktioniert?
+Mehrere sogar, aber alles der Reihe nach. Jetzt, wo die Quelle meines Wissens wieder sprudelt, will ich euch erst mal mehr über die Fork-Türme erzählen, also spitzt die Lauscher!
+Vor mehr als 1.500 Jahren sah ein gewisser Mann<Indent/>- ganz genau, der Herr der Insel<Indent/>- das Ende der Welt bevorstehen und fasste einen Entschluss: Er würde das gesamte Wissen und die Kulturgüter der Fünften Ära des Lichts auf Kreszentia für die Nachwelt bewahren. 
+Jedoch war ihm bewusst, dass auch all das gefährliche Wissen, das überhaupt erst die Zerstörung der Welt herbeigeführt hatte, sich ebenfalls darunter befand. Um einen Missbrauch zu verhindern, musste er die Insel von der Außenwelt abtrennen.
+Deshalb erschuf er also Stürme in diesem Gebiet, um Schiffe vom Kurs abzubringen? Und als Absicherung, falls es doch jemand bis an die Küste schaffen sollte, hält die magische Barriere alles und jeden in ihr gefangen<Indent/>...
+Hätte ich selbst kaum besser zusammenfassen können. Und es sind die zwei Fork-Türme, die hinter diesen beiden Kraftfeldern stecken.
+Das zur Erzeugung von Stürmen benötigte Kraftfeld unterscheidet sich so stark von dem der Barriere, dass ein Turm nicht beide Kraftfelder gleichzeitig aufrechterhalten könnte. Deshalb hat der Herr der Insel zwei Türme gebaut und speziell für ihre jeweilige Aufgabe optimiert.
+Einen Nachteil hat die ganze Sache aber<Indent/>... Solch starke Zauber können nur dann konstant bestehen, wenn sich ein mächtiges Wesen an der Spitze des jeweiligen Turms aufhält. Und beim Turm der Magie ist das niemand Geringeres als der Herr der Insel höchstpersönlich.
+Also handelt es sich bei den Fork-Türmen nicht nur um magische Einrichtungen, die für die Kraftfelder um die Insel zuständig sind, sondern auch um Wohnstätten für ihre Hüter.
+Wobei mir das immer noch zu viel Aufwand zu sein scheint, um eine einzige Insel vom Rest der Welt abzutrennen<Indent/>...
+Was sagst du?
+Um gefährliches Wissen zu schützen, ist jedes Mittel heilig.
+Leute unfreiwillig festzuhalten, geht auf jeden Fall zu weit!
+Du stimmst ihm also zu<Indent/>...
+Das ist also deine Ansicht<Indent/>...
+Der Turm der Magie ist auf jeden Fall der Dreh- und Angelpunkt der Barriere, die die ganze Insel umspannt. Sämtliche Ätherströme auf Kreszentia laufen in ihm zusammen.
+Wenn wir nicht hineingelangen können, stimmt also wahrscheinlich etwas mit den Ätherströmen selbst nicht. Zumindest wäre das der erste Ansatz, dem ich nachgehen würde.
+Ketenramm grübelt über die nächsten Schritte der Expedition.
+<Clickable(<SheetDe(EObj,2,2015446,1,4,1)/>)/> untersuchen
+Mit Archiv sprechen
+Um ihre Funktion optimal erfüllen zu können, wurden die Fork-Türme so hoch wie möglich errichtet. Dadurch ist in ihnen auch jede Menge Platz für Artefakte, Relikte und Schriften voll mit antikem Wissen.
+Es stimmt zwar, dass die Türme das jetzige Kreszentia geformt haben, aber das ist nicht die ganze Wahrheit<Indent/>...
+Hmm, es liegt also ein Problem mit den Ätherströmen selbst vor<Indent/>...
+Als ich zum ersten Mal die Nordhälfte von hier aus sah, fiel es mir ehrlich gesagt direkt auf. Im Vergleich zur Südhälfte wirkt hier alles ein bisschen<Indent/>... falsch. Als würde sich die Natur nicht in ihrem eigentlichen Zustand befinden.
+Was hat gerade diese Gegend so zugerichtet? Vielleicht kann uns die Antwort auf diese Frage Anhaltspunkte liefern.
+Am besten überprüfen wir dafür die restlichen Knotenpunkte in der Umgebung. Die sollten uns verraten, ob wirklich etwas mit den Ätherströmen nicht stimmt.
+In dem Fall wäre es wohl schlauer, wenn ich dich begleite. So fantastisch deine Beschreibungen auch sind, mein <If(PlayerParameter(4))>Mädel<Else/>Bursche</If>, aber die Dinge mit eigenen Augen zu sehen, ist immer noch am besten. Dann kann ich dir auch direkt vor Ort erzählen, was mir das Siegel preisgibt.
+Wegen der Bestien brauchst du dir keine Sorgen zu machen. Bis die mich überhaupt bemerkt haben, bin ich schon längst an ihnen vorbeigeschlichen. Konzentrier du dich also einfach auf unser Ziel, ja?
+Ich halte dann dieses Mal die Stellung im Lager. Laut dem Spähtrupp sollten sich die restlichen Knotenpunkte in der Nähe der verschiedenen Ruinen befinden. Eine kurze Überprüfung vor Ort wird ausreichen, um ihren Zustand einschätzen zu können.
+Der Äther um die Ruinen der Nachbauten ist dichter als auf dem Rest der Insel. Wenn ihr dort keine Knotenpunkte von Ätherströmen findet, die zum Pavillon fließen, dann nirgendwo.
+Den Grund will das vermaledeite Siegel zwar nicht ausspucken, aber in dieser Gestalt bin ich überaus geschickt darin, mich in den Schatten zu verstecken und unbemerkt herumzuschleichen. Mach dir also keine Sorgen um mich, ich werde dir unauffällig folgen.
+Wenn Archiv geht, komme ich auch mit.
+Kein Zweifel, diese Architektur stammt eindeutig aus Skalla. Obwohl ein Großteil scheinbar heftigen Fluten zum Opfer gefallen ist<Indent/>...
+Genau die Art Resultat, die man erwarten würde, wenn die Wasseraffinität des Umgebungsäthers zu stark zugenommen hat und so das Gleichgewicht aus den Fugen geraten ist.
+Wie ich von einigen Expeditionsmitgliedern gehört habe, liegen die echten Ruinen von Skalla nun auf dem Grund eines Sees, korrekt?
+Da kann aber etwas nicht stimmen. Skalla sollte doch erst durch die Sechste Katastrophe den Fluten zum Opfer gefallen sein, oder nicht? In <Emphasis>meinen</Emphasis> Erinnerungen zumindest war die Stadt definitiv noch nicht versunken.
+Mit anderen Worten: Für eine Insel, auf der die Kulturen der Fünften Ära des Lichts so genau wie möglich nachgebaut worden sind, passt diese Version von Skalla nicht ins Bild<Indent/>...
+Aber voreilige Schlüsse bringen uns nicht weiter. Lass uns erst noch einen Blick oder auch zwei auf die anderen Ruinen werfen.
+So langsam kann ich mir denken, was hier vor sich geht<Indent/>... Aber das sollte der alte Seebär auch mit anhören. Also hopp hopp, zurück ins Lager mit uns!
+Hach, wie sehr dir Wind und Wetter auch zusetzen, du bist und bleibst unvergleichlich schön<Indent/>... Nym, meine geliebte Heimat.
+Du kannst es dir zwar bestimmt schon denken, aber <Emphasis>mein</Emphasis> Nym war keine schwebende Insel so wie diese Ruinen hier, sondern eine stolze Hafenstadt, der selbst die geballte Gewalt des Meeres nie etwas anhaben konnte!
+Irgendwas muss also gehörig aus dem Ruder gelaufen sein, und ein einziger Blick auf den Ätherstrom genügt, um die Ursache deutlich zu machen.
+Die Windaffinität des Äthers ist viel zu hoch. Da ist es kein Wunder, dass sich die Bindung zur Erde löst.
+Würde sich der Herr der Insel die Mühe machen, die Kulturen der Fünften Ära des Lichts perfekt nachzubauen, um sie dann derart verkommen zu lassen? Nein, er muss sich was dabei gedacht haben, sie in dieser Form zu präsentieren<Indent/>...
+Hmm, viel mehr werden wir hier aber nicht in Erfahrung bringen können. Komm, es warten noch weitere Ruinen auf uns!
+So langsam kann ich mir denken, was hier vor sich geht<Indent/>... Aber das sollte der alte Seebär auch mit anhören. Also hopp hopp, zurück ins Lager mit uns!
+<hust><Indent/>...! Hier sollten wir uns wirklich nicht zu lange aufhalten. So schlimm hat mein Hals noch nie gekratzt!
+Der Ätherstrom hier ist relativ schwach und hat den Großteil seiner Erdaffinität verloren. Dadurch kann sich die Erde nicht mehr selbst reinigen und bietet allerlei Pilzen und Verschmutzungen den perfekten Nährboden.
+Soweit es meine Lauscher mitbekommen haben, befindet sich das echte Amdapor in einem ähnlichen Zustand, nicht wahr? Dort kann diese Verwesung durch die Siebte Katastrophe erklärt werden, aber die sollte auf eine solch weit entfernte Insel eigentlich keinen Einfluss haben.
+Dazu ist diese Senke komplett von Bergen umringt, und selbst vom Lager aus kann man sehen, dass die anderen Ruinen nicht unter demselben Pilzbefall leiden. Mysteriöser als mysteriös<Indent/>...
+Nun gut, wir müssen auch nicht alle Antworten auf einmal finden. Zumindest wissen wir jetzt, dass es hier einen Ätherstrom gibt, so schwach er auch sein mag.
+Das wäre für den Moment alles, was mir einfallen würde. Lass uns schnell von hier verschwinden, bevor wir noch selbst verschimmeln<Indent/>...! <keuch> <hust>
+So langsam kann ich mir denken, was hier vor sich geht<Indent/>... Aber das sollte der alte Seebär auch mit anhören. Also hopp hopp, zurück ins Lager mit uns!
+Hier braucht man sich die Ätherströme gar nicht erst ansehen. Bei all den Nichtswesen und der verzerrten Ätherpolarität könnte man glatt denken, man stünde mitten im Nichts selbst.
+Im alten Mhach hat man den Umgebungsäther seiner Zeremonialstätten absichtlich stimuliert, um die Polarität aus dem Gleichgewicht zu bringen und so die Beschwörung von Nichtswesen zu erleichtern.
+（★未使用／削除予定★）
+Trotzdem wurde Mhach nicht von Nichtswesen überrannt. Wenn die Stadt auf Kreszentia in diesem Zustand nachgebildet wurde, kann das nur eins bedeuten<Indent/>...
+（★未使用／削除予定★）
+Nein, ich muss erst die restlichen Ruinen sehen, bevor ich mir sicher sein kann. Lass uns keine Zeit verlieren.
+So langsam kann ich mir denken, was hier vor sich geht<Indent/>... Aber das sollte der alte Seebär auch mit anhören. Also hopp hopp, zurück ins Lager mit uns!
+Vielleicht können wir Archiv in Zukunft noch auf andere Feldexkursionen schicken. Beeindruckend, wie geschickt er sich an den ganzen Bestien vorbeischlängeln kann.
+Das Siegel sollte sich weiter gelöst haben.
+Puh, endlich wieder zurück. Das war ganz schön weit mit so kurzen Beinchen, weißt du? Zumindest haben wir jetzt einen guten Überblick über den Zustand der Nordhälfte.
+Und das Fazit ist ziemlich eindeutig: Jede der Ruinen in diesem Gebiet zeigt auf ihre eigene Art und Weise Anomalien auf<Indent/>- oder besser gesagt: ihr jeweiliger Umgebungsäther.
+Hier im Basislager ist es wegen der hohen Feueraffinität unnatürlich trocken. Nym schwebt in der Luft, Skalla wurde überflutet und Amdapor von Pilzen überwuchert. Von dem kompletten Polaritätschaos in Mhach ganz zu schweigen.
+An einem Ort ist die Affinität zu hoch, woanders wieder zu gering. Das ätherische Gleichgewicht im gesamten nördlichen Kreszentia ist komplett aus den Fugen geraten.
+Der Grund hierfür kann meiner Meinung nach nur einer sein: Der Herr der Insel nutzt diesen Ort, um den Einfluss von Umgebungsäther auf die Umwelt zu demonstrieren! Und das mit vollem Bewusstsein!
+Was erwiderst du?
+Die Ruinen erinnern mich an die echten Orte in Eorzea.
+Also eine Nachbildung der Städte, wie sie nach dem Krieg der Magi aussahen?
+Fest steht für mich nur, dass der jetzige Zustand der Nordhälfte die Folge von übermäßiger Äthernutzung ist. Darüber, welches Ziel hierbei verfolgt worden ist, kann ich momentan nur spekulieren.
+Hmm, in diesem Fall wurde wohl auch der Ätherstrom in den Turm der Magie bewusst vom Herrn der Insel unterbrochen. Wofür man aber solch einen Aufwand betreiben würde, verstehe ich nach wie vor nicht<Indent/>...
+In diesem Punkt bin ich genauso schlau wie ihr. Es wirkt überaus kontraproduktiv, absichtlich die fantastischen Kulturgüter der Fünften Ära des Lichts zu zerstören, nachdem diese so detailgetreu nachgebaut worden sind<Indent/>...
+Wenn die Ätherströme wirklich bewusst manipuliert werden, könnte es schwierig werden, über sie den Turm zu betreten<Indent/>... Aber wenn es gar keinen Weg gäbe, warum sollte man dann extra einen Pavillon mitsamt Transport-Äthergramm bauen?
+Das Transport-Äthergramm lässt sich also auf andere Weise aktivieren<Indent/>...
+Herrjemine, Rätsel und Geheimnisse machen ein wahres Abenteuer zwar aus, aber so langsam hätte ich auch gerne einige Antworten.
+Aber gut, nörgeln bringt uns auch nicht weiter. Wenn wir unser jetziges Wissen noch mal Schritt für Schritt sortieren, finden wir bestimmt einen neuen Ansatzpunkt.
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+Ketenramm legt die Stirn in tiefere Falten, als du je in deinem Leben gesehen hast.
+Die kritische Begegnung „Vom Winde verweht“ abschließen und <SheetDe(EventItem,1,2003838,1,4,1)/> erbeuten
+Archiv <SheetDe(EventItem,2,2003838,1,4,1)/> überreichen
+Da macht man ein kurzes Nickerchen von ein paar 1.500 Jährchen, und schon geht die ganze Insel den Bach runter<Indent/>...
+Ich sehe nur zu, mehr nicht.
+Ich habe ein paar andere Expeditionsmitglieder gebeten, die Ätherströme weiter zu untersuchen. In der Zwischenzeit sollten wir unser Wissen sortieren und die ganze Sache aus einem neuen Blickwinkel betrachten.
+Wir sind bisher davon ausgegangen, dass Kreszentia eine Art Freilichtmuseum für die Fünfte Ära des Lichts sei. Auf der Nordhälfte deutet jedoch alles darauf hin, dass die detailgetreuen Nachbauten dieser Zeit absichtlich ätherischen Katastrophen ausgesetzt worden sind. Die Frage ist offensichtlich: zu welchem Zweck?
+Neben dem Herrn der Insel fällt mir nur ein weiteres Wesen ein, das die Antwort kennen dürfte. Und das schwebt hier direkt neben uns.
+Iris. Willst du uns nicht endlich von deinem Meister erzählen?
+Ich wiederhole mich, aber ich werde nur zusehen, mehr nicht.
+Hmm, nun gut. Aber eine kleine Frage wirst du einem alten Mann hoffentlich noch beantworten können? Ich habe sie dir vor einiger Zeit schon einmal gestellt.
+Erinnerst du dich, als wir dich zum ersten Mal in Trugstadt getroffen haben? Ich hatte dich damals gefragt, ob du von Archiv beschworen worden warst.
+Du hattest so geantwortet: <räusper> <Emphasis>Ich wurde sicherlich nicht von so einem aufgeblasenen Angeber wie dem da beschworen.</Emphasis>
+Diese Antwort<Indent/>... war keine Lüge, oder?
+... Nein. Keines meiner Worte war falsch.
+Hmm, keines deiner <Emphasis>Worte</Emphasis> also<Indent/>... Verstehe.
+In diesem Fall können wir davon ausgehen, dass Iris' Meister eine Person ist, die über mehr Wissen und Intellekt als jeder sonst auf Kreszentia verfügt. Mit anderen Worten: der Herr der Insel selbst.
+Üblicherweise existiert zwischen Familiaren und ihren Meistern eine Bindung aus Äther. Wäre es vielleicht möglich, über diese Bindung einen Weg in den Turm der Magie zu finden?
+Was sagst du?
+Dann quetschen wir die Flatterfee doch endlich aus!
+Wie hoch ist die Chance, dass Iris sein einziges Familiar ist?
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+Ganz ruhig, mein <If(PlayerParameter(4))>Mädel<Else/>Bursche</If>. Nachdem sie so fürchterlich hartnäckig schweigt, müssten wir sie vermutlich in reinen Äther zurückverwandeln, um etwas herauszufinden. Da bleibt dann gar nichts mehr von ihr übrig.
+Sie ist zwar unbeschreiblich unnütz, aber <Emphasis>das</Emphasis> hat sie trotzdem nicht verdient. Lieber finden wir ein anderes Familiar desselben Meisters, das ohnehin eine Gefahr für uns darstellt.
+Hmm, gute Frage<Indent/>... Wenn wir ein weiteres finden könnten, sollte sich dessen Äther recht einfach untersuchen lassen.
+Im südlichen Kreszentia sind uns ja nicht gerade wenige Familiare über den Weg gelaufen. Einige davon waren uns auch alles andere als friedlich gesonnen.
+Kein Zweifel, über den Äther dieser fiesen Viecher könnten wir etwas über ihren Meister erfahren! Das garantiere ich bei meiner Ehre als Herr Besserwisser!
+Am besten wäre ein Exemplar mit besonders dichtem Äther, wobei solch mächtige Familiare nicht leicht zu bezwingen sind. Dafür würden wir aber zweifelsohne mit einer Unmenge neuer Erkenntnisse belohnt!
+Hm? Moment, da fällt mir ein<Indent/>... Als ich mal an einem Wald vorbeigekommen bin, hab ich zwischen den Bäumen ein großes Familiar mit Flügeln und grünen Haaren vorbeistampfen sehen. Ein perfektes Ziel, findet ihr nicht?
+（★未使用／削除予定★）
+Der einzige Wald in der Senke befindet sich nördlich vom See Finsterflamme<Indent/>... Dann bist jetzt wohl du an der Reihe, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>. Solltest du dieses Familiar finden, versuche irgendwie, an einen Teil seines Körpers zu kommen.
+Um diesen Auftrag fortzusetzen, wird ein Gegenstand benötigt, der durch Abschluss einer bestimmten kritischen Begegnung erbeutet werden kann.
+Wie du an einer solchen kritischen Begegnung teilnehmen kannst, erzählt dir die Beraterin der Expedition.
+Vor allem mächtige Familiare sehen bestimmte Gebiete als ihr Revier an. Früher oder später wird er sich blicken lassen, da bin ich mir sicher.
+Sofern der Äther dicht genug ist, kann ein Meister wie ich die Ätherstruktur eines Familiars auch aus einem kleinen Körperteil herauslesen. Also auf zur Jagd, mein <If(PlayerParameter(4))>Mädel<Else/>Bursche</If>! Wir bereiten unterdessen alles für die Untersuchung vor.
+Ich bin bei weitem nicht das einzige Familiar auf Kreszentia<Indent/>...
+Konntest du das Familiar besiegen? Fantastisch, deine Beute kannst du direkt bei Archiv abgeben.
+Beachtet mich einfach nicht. Ich sehe nur zu<Indent/>...
+Sofern der Äther dicht genug ist, kann ein Meister wie ich die Ätherstruktur eines Familiars auch aus einem kleinen Körperteil herauslesen. Ich bin jederzeit bereit!
+Oooh, was für ein prächtiges Horn! Wollen wir doch mal sehen, was der Herr der Insel uns so für Spuren hinterlassen hat<Indent/>...
+Hmm<Indent/>... Der Äther ist nicht nur dicht, sondern auch unnatürlich stark. Dieses Familiar muss einen Auftrag von enorm hoher Wichtigkeit erhalten haben. Weißt du, was es in dem Wald getrieben hat?
+In seinem Revier war eine Reihe von Käfigen aufgehangen? Ich denke, wir können davon ausgehen, dass sie nicht nur der Zierde dienen und es dort wohl seine verschleppten Opfer eingesperrt hat.
+Das erklärt, weshalb wir seit unserer Ankunft auf Kreszentia keine anderen Personen getroffen haben, obwohl so viele Schiffe in dieser Gegend verschwunden sind<Indent/>...
+Hmmm, eigenartig<Indent/>... Aber das Ergebnis ist eindeutig. Der Äther dieses Familiars ist nicht der gleiche wie der von dem unnützen Flügelvieh. Sie sind ähnlich, aber nicht identisch.
+Einhundert Prozent sicher kann ich mir zwar nicht sein, aber es scheint so, als wäre dieses Wesen von einer anderen Person beschworen worden<Indent/>...
+Dann lebt doch noch jemand anderes auf Kreszentia als der Herr der Insel?
+Nein, Moment<Indent/>... Wir sind bisher immer von nur <Emphasis>einem</Emphasis> Herrn der Insel ausgegangen. Was, wenn wir es in Wirklichkeit mit mehreren Personen zu tun haben?
+Zu welchem Schluss führt dich diese Erkenntnis?
+Was sagst du?
+Der Erbauer der Insel und der jetzige „Herr der Insel“ sind nicht die gleiche Person.
+Der Herr der Insel muss sich in den letzten 1.500 Jahren geändert haben<Indent/>...
+Oh ...!
+Du hast bereits am eigenen Leib erfahren, was für gefährliches Wissen auf dieser Insel existiert. Und welch Schaden es anrichten kann.
+Niemand war es bisher würdig, dieses Wissen in die Außenwelt zu tragen. Doch du<Indent/>... könntest dazu vielleicht in der Lage sein.
+Deshalb sag mir<Indent/>... Was wirst du tun, wenn du dem Herrn der Insel im Turm der Magie gegenüberstehst?
+Was sagst du?
+Ich will, dass Kreszentia wieder zu einem Freilichtmuseum wird. So, wie es geplant war.
+Jemand, der so gefährliches Wissen blindlings einsetzt, darf nicht am Leben bleiben.
+Ich hatte also recht. Ich wusste es eigentlich schon die ganze Zeit. Immerhin habe ich durchgehend zugesehen.
+Dann bleibt mir wohl keine Wahl<Indent/>...
+Tut mir leid, aber<Indent/>... ich habe mich entschieden, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> zu helfen. Also werde ich mich deinem Befehl doch <Emphasis>erneut</Emphasis> widersetzen müssen.
+Mein Befehl<Indent/>...? Was faselst du denn jetzt schon wieder? Und was soll die Entschuldigung?
+Dann will ich es dir offenbaren<Indent/>...
+Ich entschuldige mich, weil <Emphasis>du</Emphasis> mein Meister bist. Oder zumindest<Indent/>... warst.
+Iris lässt ihren Blick ernst zwischen euch hin- und herwandern.
+Mit Iris sprechen
+Erneut mit Iris sprechen
+Ein weiteres Mal mit Iris sprechen
+Ein letztes Mal mit Iris sprechen
+Wenn Archiv Iris beschworen hat, müsste er dann nicht der Herr der Insel sein? Aber wer hält dann im Turm der Magie die Barriere um Kreszentia aufrecht?
+Normalerweise würde ich jetzt kurzerhand mit meinem legendären Wissen Licht in diese Angelegenheit bringen, aber das vermaledeite Siegel ist immer noch nicht komplett gelöst. Lassen wir Iris also erst mal ihre Geschichte erzählen.
+Es kostet mich auch jetzt noch viel Überwindung, mich dem Auftrag meines Meisters zu widersetzen. Ich will euch die Wahrheit erzählen, aber lasst uns an einen Ort gehen, an dem weniger Trubel herrscht.
+Der Ort, den ihr „Trugstadt“ nennt<Indent/>... Ich werde bei dem Brunnen dort auf euch warten.
+Jetzt bin ich aber mal gespannt, was für Antworten Iris die ganze Zeit für sich behalten hat.
+Hat dieses Flügelvieh eine Ahnung, wie anstrengend der Weg bis hierher in diesem Körper ist<Indent/>...? Aber was tut man nicht alles<Indent/>...
+Da seid ihr ja. Diese Stadt, die ihr „Trugstadt“ getauft habt<Indent/>... Ihr ursprünglicher Name war „Kreszenz“, und sie ist die Nachbildung einer Hafenstadt aus Nym, der Heimat meines Meisters.
+Vielleicht fühle ich mich hier deshalb so sicher und entspannt<Indent/>... Für mich gibt es keinen besseren Ort, um euch zu erzählen, was ich alles gesehen habe.
+Es gibt so einige Fragen, die ich dir liebend gerne ans Köpfchen schmeißen würde, aber ich zügle mich mal und lass dich ausreden.
+Mein Meister<Indent/>... war ein überaus mächtiger und belesener Weiser aus Nym. Voller Selbstironie bezeichnete er sich gerne als „Herr Besserwisser“, aber aufgrund seines schier endlosen Wissens kannten ihn die meisten Leute nur als „Archiv“.
+Er befürchtete recht früh, dass die Welt durch den Krieg der Magi zugrunde gehen würde, und reiste kurze Zeit später hierher, nach Kreszentia, um möglichst viele der Kulturgüter seiner Zeit dort bewahren zu können.
+Um auch dieses Vorhaben selbst zu dokumentieren, beschwor er anschließend mich. Sein Auftrag war simpel: „Beobachte alles ganz genau, aber greife nicht ein.“
+Ich tat, wie mir aufgetragen wurde. Ich sah zu, wie die verschiedenen Zivilisationen sowohl einander als auch ihre Welt zerstörten. Ich sah zu, wie Traurigkeit nach und nach die Lande erfüllte. Und ich sah zu, wie mein Meister versuchte, so viele Kulturgüter wie möglich zu retten<Indent/>...
+Iris kannte den Auftrag ihres Meisters also sehr genau. Nur konnte sie nichts tun außer<Indent/>... nun ja, <Emphasis>zusehen</Emphasis>.
+Der Herr der Insel hat Iris also beschworen, um sein Vorhaben auf Kreszentia zu dokumentieren<Indent/>... und der Herr der Insel war ich<Indent/>...? Ahh, in meinem armen Kopf dreht sich alles!
+Im Laufe der Zeit errichtete mein Meister die Fork-Türme, um das gesammelte Wissen vor der Außenwelt zu schützen.
+Damals übernahm er noch persönlich die Leitung der Türme. Ich erinnere mich genau, wie er dort stand, umringt von unvorstellbar vielen Schriften, Dokumenten und Folianten. Der Stolz war ihm ins Gesicht geschrieben, doch ich sah auch<Indent/>... Einsamkeit in seinen Augen.
+Eines Tages nahm ich meinen Mut zusammen und fragte ihn, ob er die gefährlichen Zauber in seiner Sammlung jemals selbst angewendet hätte.
+Jetzt, wo du es sagst<Indent/>... Ja, zwar sehr verschwommen, aber ich erinnere mich an diesen Tag. Das Siegel muss noch weiter geschwächt worden sein.
+Ich glaube, ich weiß sogar noch meine Antwort auf deine Frage: „<Emphasis>Ja, habe ich<Indent/>... Aber das darf nie mehr geschehen. Das Wissen allein ist mir genug.</Emphasis>“
+Genau, das waren deine Worte. Und über all die Jahre, die ich dich beobachtet habe, bist du ihnen auch treu geblieben.
+Lange Zeit nahmen die Dinge einfach ihren Lauf, bis mein Meister seinem Wissen eine physische Form verleihen wollte, damit sich jemand auch nach seinem Ableben weiter um die Fork-Türme kümmern konnte.
+Zu diesem Zeitpunkt wusste er noch nicht, was für einen schrecklichen Fehler er damit begehen würde.
+In diesem Gebäude haben wir den schlafenden Archiv damals gefunden, nicht wahr? Ich bin gespannt, ob Iris auch weiß, wie er überhaupt da drin gelandet ist.
+Noch nie zuvor hatte ich solch große Angst davor, mich neuem Wissen zu stellen<Indent/>... Doch vor der Wahrheit wegzurennen, kommt auf keinen Fall in Frage! 
+Genau in jenem Moment, als mein Meister einen Körper beschwören wollte, geschah es<Indent/>... Unterdrückte Gefühle tief in seinem Herzen ließen ihn zweifeln.
+Wäre es nicht eine Verschwendung, all dieses Wissen lediglich zu bewahren, ohne es auch nur ein einziges Mal zu nutzen<Indent/>...?
+Diese Zweifel schlichen sich unbewusst in seine Beschwörungsformel. Als er es bemerkte, war es bereits zu spät<Indent/>...
+O Fluten der Weisheit, die ihr die Tiefen meines Herzens erfüllt! Findet Form und wachet über das Wissen dieser Welt auf Ewigkeit<Indent/>...!
+Schade ist es ja schon<Indent/>...
+Das gesamte Wissen der Welt habe ich auf Kreszentia zusammengetragen. Welch neue Horizonte sich mit ihm erschließen lassen würden<Indent/>... 
+Nicht!
+Ich bin Index, der Allwissende.
+Nimmer will ich rasten<Indent/>- dem alten Wissen verschrieben, soll es uns durch meine Hand in ungekannte Himmel erheben!
+Verdammt, er hat meine ganzen Zweifel aufgenommen! Ich muss die Beschwörung schnell wieder aufheben und von vorne beginnen<Indent/>...!
+D-Diese Gestalt<Indent/>...?! I-Ich kenne sie<Indent/>... oder doch nicht<Indent/>...?
+Wie töricht<Indent/>... Wer Wissen einzusperren gedenkt, ist ihm nicht würdig. Somit habe ich das deinige versiegelt.
+N-Nein<Indent/>... So darf es nicht enden<Indent/>...
+Ugh<Indent/>...!
+Du, <If(PlayerParameter(4))>die<Else/>der</If> meiner würdig ist<Indent/>... Folge meiner Weisung. Vollende, wozu ich nicht fähig war. Ich bitte dich<Indent/>...
+Mein Auftrag war mehr als deutlich<Indent/>- nur beobachten, nicht eingreifen. Aber ich konnte nicht tatenlos zusehen, wie mein Meister vor mir in Lebensgefahr schwebte.
+Also widersetzte ich mich meinem Auftrag und wich ihm nicht mehr von der Seite, aber<Indent/>... letztlich änderte das leider nichts.
+Richtig, es kommt alles wieder zu mir zurück. Nachdem ich knapp dem Tod entkommen war, kroch ich mit letzter Kraft hierher und, überwältigt von Verzweiflung, fiel in einen jahrhundertelangen Schlaf.
+Ich hätte schwören können, dass ich wegen der Tomberry-Krankheit auf diese Insel gereist bin, aber das passt nicht zur Realität. Bestimmt hatte auch hier dieses verflixte Siegel seine Finger im Spiel<Indent/>...
+Aber viel wichtiger<Indent/>... Es waren also meine eigenen Zweifel, die all dieses Unheil über Kreszentia gebracht haben<Indent/>... Und ich habe es einfach komplett vergessen<Indent/>...
+Mehr habe ich nicht zu erzählen. Das war alles, was ich beobachtet habe.
+Dieser Index ist also eine physische Form von Archivs Wissen, die von seinem inneren Konflikt verzerrt wurde<Indent/>... Und genau die wartet wohl an der Spitze des Turms der Magie auf uns.
+Dass sich dieses Wesen als „der Allwissende“ bezeichnen würde<Indent/>... Da sieht man, was für Abscheulichkeiten die eigene Arroganz in die Welt bringen kann.
+Seit jenem Tag übernahm Index die Rolle des neuen Herrn der Insel und führte die Leitung der Fork-Türme weiter.
+Es dauerte nicht lange, bis er sich mit all seinem Wissen den Zivilisationen der Fünften Ära des Lichts widmete. Der Frage, wie ihre Zukunft ausgesehen haben könnte.
+Das Ergebnis habt ihr im nördlichen Kreszentia mit eigenen Augen gesehen. Der Wind spielt verrückt, das Wasser überflutet die Lande, die Erde verfault, und Nichtswesen nisten sich ein<Indent/>...
+Mit der Zeit wird die ganze Insel so enden wie die Nordhälfte. Keine Blumen werden mehr blühen und keine Bäume mehr Früchte tragen. Und ich werde auf ewig dazu verdammt sein, eine tote Insel zu beobachten<Indent/>...
+Aber das will ich nicht! Der wahre Auftrag meines Meisters war etwas anderes! Er wollte das Wissen bewahren, das den Leuten eine bessere Zukunft schenken kann!
+Deshalb bitte ich dich: Befreie Kreszentia von diesem Fluch, der ihr auferlegt wurde!
+Was erwiderst du?
+Das hatte ich ohnehin vor!
+Gerne, aber widersetzt du dich dann nicht schon wieder deinem Auftrag?
+Ich danke dir! Ich wusste, dass es richtig von meinem Meister war, dich hierherzurufen.
+Meine Vermutung war also korrekt. Als Index mich besiegte, rief ich beinahe unbewusst nach Hilfe<Indent/>... Dieser Ruf muss all die Jahre nachgehallt und dich nun zu uns geführt haben.
+Ich glaube, das macht jetzt auch keinen Unterschied mehr. Abgesehen davon war es immerhin auch mein Meister, der dich hierher gerufen hat.
+Richtig<Indent/>... Als Index mich besiegte, rief ich beinahe unbewusst nach Hilfe<Indent/>... Dieser Ruf muss all die Jahre nachgehallt und dich nun zu uns geführt haben.
+Iris<Indent/>... Mehr als 1.500 Jahre hast du treu über mich gewacht und deinen Auftrag fortgeführt.
+Inklusive all der harschen Worte, die ich dir an dein Köpfchen geworfen habe<Indent/>... möchte ich mich aufrichtig entschuldigen. Für alles.
+Nicht doch. Das lange Warten hat sich gelohnt.
+Mein <If(PlayerParameter(4))>Mädel<Else/>Bursche</If>, ich habe die gleiche Bitte wie Iris an dich. Mach dich auf zum Turm der Magie und erledige diesen Index, bevor er das Wissen der Insel noch weiter missbrauchen kann!
+Ich danke dir<Indent/>...!
+（★未使用／削除予定★）
+Ketenramm blickt mit entschlossener Miene gen Norden.
+Während sich dein Kopf noch vor all den Enthüllungen durch Iris' Geschichte dreht, steht Ketenramms Entschluss fest: Es muss ein Weg in den Turm der Magie gefunden werden, und zwar schnell! Somit schlägt er vor, direkt wieder zum nördlichen Basislager zurückzukehren, um die anderen Expeditionsmitglieder zu den Ergebnissen ihrer Untersuchungen der Ätherströme zu befragen. 
+Von weitem bereits siehst du das Grinsen auf Ketenramms Gesicht, als du das nördliche Basislager erreichst. Wie sich herausstellt, beeinflusst nicht nur der Umgebungsäther, sondern auch der Äther drei besonders starker Bestien die Ströme in diesem Gebiet. Der alte Entdecker ist überzeugt, dass sie sich genug stabilisieren lassen würden, um den Turm der Magie betreten zu können, wenn diese drei mächtigen Wächter außer Gefecht gesetzt werden. Nun liegt es an dir, dich diesen Gegnern im Kampf zu stellen!\n\n※ Die folgenden kritischen Begegnungen müssen abgeschlossen werden:\n\n„Doppelt gehext hält besser“\n„Schwert und Stein“\n„Verflucht noch eins“
+Nach hitzigen Gefechten gelingt es dir, alle drei Wächter im nördlichen Kreszentia zu besiegen. Mach dich schnell auf ins Basislager und gib Ketenramm Bescheid.
+Ketenramm ist von deiner frohen Kunde zu gleichen Teilen beeindruckt wie erfreut. Der Entdecker möchte sofort am Pavillon im nördlichen Kreszentia überprüfen, ob deine Taten die Ätherströme auch wirklich stabilisieren konnten. Folge ihm und überprüfe den dortigen <SheetDe(EObj,5,2015450,1,4,1)/>.
+Die Untersuchung des <SheetDe(EObj,5,2015450,1,2,1)/> war erfolgreich und zeigt eine klare Verbesserung der Ätherströme, doch Archiv ist nach wie vor skeptisch, ob diese in ihrem jetzigen Zustand stabil genug sind, um den Turm betreten zu können. Ketenramm jedoch ist bereits einen Schritt voraus und plant, mit den restlichen Expeditionsmitgliedern auf Bestienjagd zu gehen, um die Ströme weiter zu stabilisieren. Mit einer Sorge weniger liegt es nun an dir, genug Wissen in dir anzusammeln, um Index dem Allwissenden, der an der Spitze des Turmes auf dich wartet, gegenübertreten zu können. Gib Ketenramm im Basislager Bescheid, sobald du Wissensstufe 40 erreicht hast und ihr euren Plan in die Tat umsetzen könnt.
+Mit deinem Kopf randvoll von uraltem Wissen blickst du in Richtung des Turms der Magie. Nutze das Teleport-Äthergramm der Stillen Laube, um den Turm zu betreten und Index das Handwerk zu legen.
+Mit Ketenramm im nördlichen Kreszentia sprechen
+Die kritische Begegnung „Doppelt gehext hält besser“ abschließen
+Die kritische Begegnung „Schwert und Stein“ abschließen
+Die kritische Begegnung „Verflucht noch eins“ abschließen
+Mit Ketenramm sprechen
+<Clickable(<SheetDe(EObj,2,2015450,1,4,1)/>)/> untersuchen
+Wissensstufe 40 erreichen und mit Ketenramm sprechen
+Endlich hat sich dieser nervige Nebel in meinem Schädel gelichtet! Du kannst dir nicht vorstellen, wie frei ich mich jetzt fühle!
+Danke, dass du mir so lange zugehört hast.
+Es wird etwas dauern, bis ich all diese Enthüllungen richtig verarbeitet habe, aber eine Sache steht fest: Wir <Emphasis>müssen</Emphasis> einen Weg in den Turm der Magie finden, und zwar so schnell wie möglich.
+Am besten machen wir uns direkt wieder zur Nordhälfte auf. Vielleicht konnten die anderen schon etwas Neues über die Ätherströme herausfinden.
+Index hat die Ätherströme sicher absichtlich derart durcheinandergebracht, damit niemand den Turm der Magie betreten kann.
+Tut mir leid, über die Ätherströme weiß ich wirklich nichts<Indent/>...
+Gute Neuigkeiten! Ich habe gerade einen Bericht vom Forschungstrupp bekommen.
+Ihr erinnert euch, dass wir dachten, die Ätherströme würden nur aufgrund des Umgebungsäthers verrücktspielen, ja? Nun, scheinbar stimmt das so nicht ganz. Es sollen auch drei besonders gefährliche Bestien ihr Unwesen in diesem Gebiet treiben. Der von ihnen ausgehende Äther ist so stark, dass er Einfluss auf die Ätherströme zu haben scheint.
+Diese Wesen zu besiegen würde die Insel vermutlich nicht in ihren ursprünglichen Zustand zurückverwandeln. Aber wir könnten dadurch den Fluss der Ätherströme so weit stabilisieren, dass sich das Teleport-Äthergramm verwenden lässt, um in den Turm zu gelangen.
+Ich kann dir auf deiner Karte markieren, wo die Kreaturen gesichtet wurden. Könntest du dich bitte um sie kümmern? Übernimm dich aber nicht, ja?
+Diese mächtigen Wesen zu besiegen könnte den Fluss der Ätherströme genug stabilisieren, um in den Turm zu gelangen. Die groben Aufenthaltsorte habe ich auf deiner Karte verzeichnet. Übernimm dich aber bitte in den Kämpfen nicht, ja?
+Index nutzt die Ungeheuer hier nicht nur als Wächter, sondern auch als eine Art lebendes Siegel für den Turm der Magie. Das war von dem selbsternannten „Allwissenden“ vielleicht auch zu erwarten<Indent/>- dumm ist er nicht<Indent/>...
+Verzeih, aber im Kampf wäre ich dir wirklich keine Hilfe.
+Ah, dieses Leuchten in deinen Augen<Indent/>- Du hast alle Wächter erledigt, was? Dann wollen wir mal sehen, ob deine Anstrengungen auch was bewirkt haben!
+Ich kann es spüren<Indent/>...! Der Fluss der Ätherströme<Indent/>...!
+Du hast schon alle besiegt? Gute Arbeit. Bleibt nur zu hoffen, dass sich das Teleport-Äthergramm jetzt auch verwenden lässt<Indent/>...
+Allzu große Sorgen mache ich mir keine, aber wir sollten uns sicherheitshalber beeilen und sofort einen Blick auf den Pavillon werfen. Nicht, dass noch neue Wächter auftauchen und erneut den Ätherfluss stören.
+（★未使用／削除予定★）
+Kein Zweifel, der Ätherfluss hat sich deutlich verbessert. Allerdings ist der Äther selbst nach wie vor so dünn und instabil, dass eine Verwendung des Teleport-Äthergramms mehr als leichtsinnig wäre.
+Dann bin jetzt wohl ich an der Reihe<Indent/>... oder besser gesagt: <Emphasis>wir</Emphasis>! Damals während meiner Reisen mit Gulool Ja Ja bin ich mal auf ein ähnliches Problem gestoßen.
+Die Ätherströme haben sich etwas stabilisiert, nachdem <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> die Wächter besiegt hat, nicht wahr?
+Dann liegt die Lösung auf der Hand. Ich werde gemeinsam mit den anderen Expeditionsmitgliedern auf die Jagd nach weiteren mächtigen Bestien gehen. Dann haben wir die Ätherströme im Handumdrehen verstärkt!
+Im Kampf mit Index können wir dir zwar nicht helfen, aber da brauche ich mir bei dir keine Sorgen machen, was?
+Unterschätze ihn lieber nicht, mein <If(PlayerParameter(4))>Mädel<Else/>Bursche</If>. Index verfügt über das gesamte Wissen der Fünften Ära des Lichts und liebt nichts mehr, als dieses auch einzusetzen. Stell dich auf einen Kampf ein, der dem Krieg der Magi in nichts nachstehen wird!
+Halbwissen ist ohnehin schon gefährlich, aber gegen ihn wäre es tödlich! Versuch also gar nicht erst, dich mit ihm anzulegen, bevor dein Wissensstand auf dem gleichen Niveau ist, ja?
+Die Weisheit der Moderne ist auf deiner Seite. Gemeinsam mit deiner Kühnheit bin ich felsenfest davon überzeugt, dass du siegreich sein wirst!
+Sobald Ketenramm mit den anderen die Ätherströme stabilisiert hat, sollte sich das Teleport-Äthergramm aktivieren lassen. Am besten bereitest du dich solange im Basislager vor.
+Gib mir auf jeden Fall Bescheid, bevor du in den Turm gehst, ja? Ich will mich persönlich versichern, dass du nicht unvorbereitet aufbrichst.
+Melde dich bei Ketenramm im Basislager des nördlichen Kreszentias, sobald du Wissensstufe 40 erreicht hast.
+Wo einer allein nicht weiterkommt, finden wir gemeinsam einen Weg. Davon bin ich überzeugt!
+Lass dich nicht entmutigen! Ich glaube an dich!
+Wir <Emphasis>werden</Emphasis> dich in diesen Turm bringen, so wahr ich hier stehe! Bereite du dich in der Zwischenzeit vor und gib mir dann bitte Bescheid, bevor du aufbrichst, ja?
+Du musst Wissensstufe 40 erreichen, um diesen Auftrag fortsetzen zu können.
+Du brauchst nichts zu sagen<Indent/>- Das Wissen in dir quillt ja geradezu über. Da sollte sich Index lieber warm anziehen.
+Ich war in der Zwischenzeit auch nicht untätig und habe mit den anderen Expeditionsmitgliedern einen Haufen Bestien erledigt. Wenn sich das Teleport-Äthergramm jetzt immer noch nicht aktivieren lässt, dann durch gar nichts.
+Index hat sich lang genug auf Kreszentia ausgetobt. Zeit, ihn im Turm der Magie zu konfrontieren!
+Um den nächsten Auftrag annehmen zu können, muss der Inhalt „Fork-Turm - Magie“ oder der Inhalt „Fork-Turm - Magie (extrem)“ erfolgreich abgeschlossen sein.
+Du benötigst mindestens Wissensstufe 40, um dich dem Inhalt „Fork-Turm - Magie“ oder „Fork-Turm - Magie (extrem)“ stellen zu können.
+Darüber hinaus müssen <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>mindestens drei Allianzen mit insgesamt mindestens 12 Spielern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> gebildet werden, um den „Fork-Turm - Magie (extrem)“ betreten zu dürfen.
+Ist diese Bedingung erfüllt, kann eine entsprechende Instanz des nördlichen Kreszentias bei Jeffroy in Trugstadt betreten werden.
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+Archiv blickt mit seinen Knopfäuglein zu dir auf.
+Archiv bedankt sich für deinen Heldenmut im Turm der Magie und bestätigt, dass sowohl Index' Aura als auch die Barriere um die Insel verschwunden sind. Erfreut über diese Nachrichten möchte sich Ketenramm direkt nach Trugstadt aufmachen und Ofangeim informieren.
+Ihr findet Ofangeim am Steg von Trugstadt und bringt sie auf den neusten Stand. Diese ist überglücklich, die Insel endlich verlassen zu können und ordnet sofort eine Runduminspektion des Schiffes an. Genau wie von Archiv erklärt, wird dieses nun nicht mehr durch Magie an die Insel gebunden und kann laut Ofangeim jederzeit wieder in See stechen. Ist die Freude hierüber auch groß, hat Ketenramm davor noch eine Ankündigung an alle Expeditionsmitglieder. Begib dich zum großen Platz in Trugstadt und höre dir an, was Ketenramm zu sagen hat. 
+Ketenramm verkündet vor versammelter Mannschaft, dass die Expedition auf Kreszentia erfolgreich abgeschlossen wurde und sie in Kürze nach Tural zurückkehren würden. Jedoch bittet er alle, kein Wort über ihre Entdeckungen und Erkenntnisse gegenüber Außenstehenden zu verlieren, um zu verhindern, dass das gefährliche Wissen der Insel in falsche Hände gerät. Nach kurzer Verwirrung versichern ihm die Mitglieder, dass es ihnen ohnehin nur um das Abenteuer selbst ging. Archiv hingegen fühlt sich schuldig, all das Wissen überhaupt auf Kreszentia bewahrt und damit so viel Unheil über die Insel gebracht zu haben. Ketenramm und Iris jedoch sind überzeugt, dass Archiv das Richtige getan und der jetzigen Generation die Möglichkeit hinterlassen hat, das Wissen auf Kreszentia eines Tages auf positive Weise einzusetzen. Im Anschluss bittet dich Ketenramm, ihn nach Tuliyollal zu begleiten, um im Voraus die Rückkehr der Expedition anzukündigen.
+Du triffst dich mit Ketenramm am Hochfluthafen, wo dieser dich bittet, auf ihn zu warten, bis er seinen „Bericht“ im Palast abgegeben hat. Anschließend lädt dich Ketenramm zu einem kleinen Spaziergang bei den Kronzeugen ein und teilt seine Gedanken zur Expedition mit dir. Auch er hat erneut erkannt, dass der Spaß und die Spannung der eigentliche Sinn von Abenteuern sind und die sonstigen Ergebnisse lediglich zweitrangigen Wert haben. Somit besteht die Möglichkeit, dass es sich bei Kreszentia doch nicht um das letzte Abenteuer des legendären Entdeckers gehandelt hat, doch wohin er als Nächstes aufbrechen will, weiß er noch nicht. Nach eurem Gespräch kehrst du zum Hochfluthafen zurück, um die Expedition offiziell beim Kontakt der Expedition zu beenden.
+Obwohl der Kontakt der Expedition auf Wunsch Ketenramms seinen Bericht zerrissen hat, hofft er, dass das Wissen auf Kreszentia eines Tages mehr Leuten zugänglich gemacht werden kann. Für den Moment jedoch beglückwünscht er dich zu deinem Einsatz und erklärt die Expedition offiziell für abgeschlossen. Solltest du aber noch etwas auf Kreszentia zu erledigen haben, kannst du jederzeit erneut über die Ätherströme dorthin reisen.
+Mit Ofangeim in Trugstadt sprechen
+Mit Ketenramm sprechen
+Mit dem Kontakt der Expedition in Tuliyollal sprechen
+Erneut mit dem Kontakt der Expedition sprechen
+Ich habe zusammen mit den restlichen Expeditionsmitgliedern noch ein paar Familiare erledigt, um den Ätherfluss weiter zu stabilisieren. Sobald die Bedingungen stimmen, müsste sich das Teleport-Äthergramm aktivieren!
+Wie es aussieht, ist alles gut gelaufen, was?
+Ich würde dich am liebsten begleiten, um alles zu beobachten, aber<Indent/>... im Kampf wäre ich dir nur im Weg, und mich selbst beschützen kann ich auch nicht.
+Ich spüre es, Index wurde besiegt! Ich danke dir<Indent/>...
+Wo einer allein nicht weiterkommt, finden wir gemeinsam einen Weg. Davon bin ich überzeugt!
+Um mit diesem Auftrag fortzufahren, muss der Inhalt „Fork-Turm - Magie“ oder der Inhalt „Fork-Turm - Magie (extrem)“ erfolgreich abgeschlossen sein.
+In jedem Fall benötigst du mindestens Wissensstufe 40, um dich dem Inhalt stellen zu können.
+Sag nichts, mein <If(PlayerParameter(4))>Mädel<Else/>Bursche</If>. Index' Aura, die bisher die Insel durchzogen hat, ist komplett verschwunden. Du hast ihn im Turm der Magie erledigt, was?
+Hier draußen haben wir nichts mitbekommen, aber ich kann mir vorstellen, dass es kein leichter Kampf gewesen sein muss. Umso erleichterter bin ich, dich in einem Stück zu sehen!
+Wie erwartet konnte auch seine Niederlage keine Wunder bewirken. Die Insel befindet sich nach wie vor in einem wirklich bemitleidenswerten Zustand<Indent/>...
+Doch zumindest konnten wir verhindern, dass er möglicherweise irgendwann auch Ziele außerhalb Kreszentias ins Visier genommen hätte.
+Dank dir kann Kreszentia endlich genesen und langsam ihre alte Schönheit wiedererlangen. Ich kann es kaum erwarten, jeden Moment dieser Zukunft zu dokumentieren!
+Ah richtig, bevor ich es vergesse: Da jetzt niemand mehr im Turm der Magie die Barriere um die Insel aufrechterhält, sollte diese schon bald vollständig zerfallen.
+Dasselbe gilt auch für die Kraft, die euer Schiff an Kreszentia gebunden hat. Es ist gut möglich, dass ihr jetzt schon mit den Vorbereitungen beginnen könnt, um wieder in See zu stechen.
+Da können wir uns vor guten Nachrichten ja kaum retten, was? Am besten gehen wir direkt zurück nach Trugstadt und sagen Ofangeim Bescheid!
+Obwohl das Schiff selbst feststeckte, hat es die Besatzung wirklich einwandfrei in Schuss gehalten. Es würde mich stark wundern, wenn die Vorbereitungen für unsere Rückreise lange dauern.
+Endlich habe ich mal Zeit, dieses prächtige Schiff aus der Nähe zu bestaunen! Wirklich kein Vergleich zu der Nussschale, in der ich damals auf der Insel ankam und mit der ich fast untergegangen wäre.
+Kreszentia steht eine strahlende Zukunft bevor. Daran möchte ich glauben<Indent/>...
+Ihr habt also den Typen erledigt, dem wir die Barriere um die Insel zu verdanken hatten? Perfekt, so langsam habe ich mich an Kreszentia auch sattgesehen.
+He, ihr faulen Säcke! Zeit für 'ne Runduminspektion, und zwar zackig!
+So, da bin ich wieder. Wir haben uns mal grob das ganze Schiff angeschaut, und<Indent/>...
+Ihr habt auf jeden Fall nicht gelogen. Die Magie, die das Schiff festgesetzt hatte, ist spurlos verschwunden. Zum Glück hatten wir zusätzlich noch den Anker ausgeworfen, sonst hätten wir jetzt ein richtiges Problem.
+Für den Moment scheint das Meer auch ruhig zu bleiben und der Wind weht günstig. Von unserer Warte aus könnten wir jederzeit ablegen.
+Genau, was wir hören wollten. Ich wette, die Gute freut sich ebenfalls, wieder in See stechen zu dürfen.
+Davor würde ich dich aber bitten, alle Expeditionsmitglieder auf dem Platz in der Stadt zu versammeln. Ich habe eine wichtige Ankündigung. 
+Zu Befehl!
+Ihr solltet auch hören, was ich zu sagen habe. Wir treffen uns dann auf dem großen Platz in Trugstadt.
+Es freut mich zwar, dass ihr die Insel unbeschadet verlassen könnt, aber wenn ich an all die unglücklichen Schiffbrüchigen vor euch denke, vergeht mir die Feierlaune etwas<Indent/>...
+Ihr werdet bald die Heimreise antreten, nicht wahr? Dann wird es auf Kreszentia wohl wieder deutlich ruhiger werden<Indent/>...
+Dank der Tapferkeit von <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> und dem unnachgiebigen Einsatz jedes Einzelnen von euch konnte diese Expedition alle Rätsel um das Dreieck des Todes erfolgreich lüften!
+In diesem Zuge ist es uns auch gelungen, die magische Barriere aufzuheben, die uns an Kreszentia gebunden hat.
+Mit anderen Worten: Die Expedition hat sämtliche ihrer Ziele erfüllt und wird in Kürze ihre Heimreise nach Tuliyollal antreten!
+Davor jedoch habe ich eine ernste Bitte an euch, die vielen sicherlich missfallen wird.
+Behaltet jegliche Entdeckungen, die auf Kreszentia gemacht worden sind, für euch. Sprecht nicht ein Wort darüber. Auch nicht zu euren engsten Freunden.
+Niemand außer uns darf je erfahren, was wir auf dieser Insel gesehen, erlebt und gelernt haben. Nach außen werden wir mit leeren Händen zurückkehren.
+Das auf Kreszentia gesammelte Wissen birgt ein zu großes Risiko. Somit kam ich zu diesem Entschluss und werde hierfür auch die volle Verantwortung übernehmen.
+Manche werden sich sicherlich über euch als Mitglieder der „gescheiterten“ Expedition lustig machen, für die ihr eure Leben aufs Spiel gesetzt habt. Ich erwarte dafür keine Vergebung<Indent/>... möchte mich aber dennoch zutiefst bei euch entschuldigen.
+Nur, damit ich das richtig verstehe<Indent/>... Außer uns wird also niemand etwas über das letzte Abenteuer des legendären Ketenramm erfahren? Und das soll eine <Emphasis>schlechte</Emphasis> Nachricht sein?
+Leere Hände? Nachdem wir so ein spannendes Abenteuer erleben durften? Also ich habe alles bekommen, was ich wollte, und noch viel mehr!
+Ach, ihr seid mir ein Haufen<Indent/>...
+Ich danke euch<Indent/>...
+... Ich hätte nie versuchen sollen, das Wissen meiner Zeit zu bewahren. Diese Insel war ein einziger, großer Fehler.
+Selbstverständlich existieren hier bahnbrechende Erkenntnisse, die positive Fortschritte bringen könnten, aber<Indent/>... der Krieg der Magi hat gezeigt, was passiert, wenn man den Hals nicht vollkriegt. Im Endeffekt war ich genauso naiv wie meine Zeitgenossen.
+Dem würde ich so nicht zustimmen.
+In meinen vielen Jahren als Entdecker habe ich immer wieder neues Wissen mit in meine Heimat gebracht und es dort mit den Leuten geteilt.
+So verbreitet es sich: Von einer Person zur nächsten, und dann wieder zur nächsten, wobei jeder es auf seine Art und Weise annimmt, formt und dabei manchmal auch etwas Neues, Einzigartiges erschafft.
+Als Entdecker bin ich sehr stolz darauf, dass ich auf meine Weise etwas zu diesem Prozess beitragen kann.
+Was aber, wenn ich an meinen Zielen keinerlei alte Weisheit oder verloren geglaubte Künste vorgefunden hätte? Wenn niemand etwas hinterlassen oder weitergereicht hätte? Stirbt eine Kultur vollkommen aus, kann sie weder wiederentdeckt noch von ihr gelernt werden.
+Du hast selbstverständlich Recht. Gier ist eine Emotion, die leicht dazu verleiten kann, die eigenen Kenntnisse auf schrecklichste Art und Weise einzusetzen.
+Doch du hast diesem Verlangen getrotzt und uns vor den Gefahren des Wissens auf Kreszentia gewarnt. Genau deshalb konnten wir ebenfalls den Entschluss fassen, es weiterhin hier ruhen zu lassen.
+Und falls eines Tages eine verheerende Katastrophe unsere Welt heimsuchen sollte, kann es uns womöglich als Rettung dienen. Ohne dein Handeln wäre diese Möglichkeit für immer verloren gewesen.
+Ich habe dich beobachtet, vom Tag meiner Beschwörung bis heute<Indent/>... Du hast Kreszentia nicht aus Gier errichtet. Dessen bin ich mir sicher.
+Ich<Indent/>... Ich danke euch<Indent/>...!
+Also gut, dann werde ich mal mein siegelfreies Köpfchen anstrengen, um mir zu überlegen, wie wir weiter mit dieser verlorenen Insel verfahren sollten.
+Es wird sicher noch eine Weile dauern, bis die letzten Mitglieder aus beiden Inselhälften in Trugstadt ankommen. Ich würde also sagen, wir beide gehen schon mal vor und erstatten in Tuliyollal Bericht.
+Du kannst zwar jederzeit über die Ätherströme hier vorbeischauen, aber verabschieden will ich mich trotzdem. Bis bald, mein <If(PlayerParameter(4))>Mädel<Else/>Bursche</If>!
+Um Archiv brauchst du dir keine Sorgen zu machen. Ich habe mehr als 1.500 Jahre Erfahrung darin, ihn im Auge zu behalten!
+Kapitän Ketenramm! Und <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>!
+Ihr habt es wirklich von Kreszentia zurückgeschafft, was? Haha, <Emphasis>das</Emphasis> nenne ich mal gute Nachrichten!
+Ich hoffe, wir haben euch nicht zu viele Kopfschmerzen bereitet. Der Rest der Expedition sollte auch bald ankommen. Wir sind nur vorgegangen, um im Palast Bescheid zu geben.
+Ich habe mir auf der Insel schon zurechtgelegt, was genau unsere „Funde“ auf Kreszentia waren. Den Bericht kannst du also mir überlassen.
+Sobald ich fertig bin, würde ich aber gerne noch etwas anderes mit dir besprechen. Könntest du bitte hier auf mich warten?
+Tut mir leid, da bin ich wieder. Ich hoffe, du hast nichts gegen einen kleinen Spaziergang?
+Mal überlegen<Indent/>... Ja, lass uns zu den Kronzeugen gehen.
+Im Palast war nur die Krone der Weisheit anwesend. In meinem Bericht habe ich nichts über das Wissen auf Kreszentia erwähnt. Nicht, dass ich Koana nicht vertrauen würde, aber versprochen ist versprochen.
+„Ein paar Rohstoffe könnte man dort abbauen, aber angesichts der schwierigen Seeroute lohnt es sich finanziell nicht. Sobald wir die letzten paar Untersuchungen abgeschlossen haben, wird die Expedition die Insel komplett verlassen.“ Das habe ich ihm erzählt.
+Darüber hinaus habe ich empfohlen, von nun an die Existenz der Insel so gut es geht geheim zu halten, um zukünftige Schiffsbrüche zu verhindern.
+Koana hat mir bestimmt angemerkt, dass ich etwas verheimliche, aber er hat mich nicht weiter darauf angesprochen. Er war nur erleichtert, alle wieder wohlbehalten in Tuliyollal zu wissen.
+Es würde mich aber auch nicht wundern, wenn er sofort erkannt hat, dass der gesamte Bericht gelogen war. Er ist immerhin die Krone der Weisheit. 
+Ich hatte auf Kreszentia gesagt, dass wir die Insel mit leeren Händen verlassen würden, richtig? Genauso wie die anderen Mitglieder bin ich mir jetzt ebenfalls sicher, dass das nicht stimmt.
+Viele meiner damaligen Entdeckergenossen hatten versucht, das Rätsel um das Dreieck des Todes zu lösen, und keiner von ihnen kam je zurück<Indent/>... Etwas vollbracht zu haben, an dem so viele gescheitert sind, ist ein fantastisches Ergebnis.
+Aber bei Abenteuern ging es mir noch nie um die Ergebnisse. Es geht um den Spaß, die Spannung, die Erinnerungen. <Emphasis>Das</Emphasis> ist es, wofür man immer wieder Kopf und Kragen riskiert.
+Deshalb kann ich mit vollster Überzeugung sagen, dass ich mehr als zufrieden mit diesem Abenteuer bin. Ich danke dir, dass du das einem alten Mann ermöglicht hast.
+Richtig, da fällt mir ein<Indent/>... Koana hat mich etwas gefragt, nachdem ich mit meinem Bericht fertig war. Kannst du dir denken, was es war?
+„Jetzt, wo du gesund zurück bist, geht es wohl direkt auf ins nächste Abenteuer, was?“
+Was erwiderst du?
+Ich dachte, das war dein letztes Abenteuer?
+Oh, wohin soll es denn gehen?
+Ja, das dachte ich auch. Bis ich diese Frage hörte, und schon war mein Kopf voller Ideen.
+Nicht so voreilig. Wir sind doch gerade erst zurückgekommen!
+Trotzdem muss ich zugeben, dass mein Kopf sofort voller Ideen war, als Koana mich das gefragt hat.
+In jedem Fall habe ich nicht vor, meine Pflichten in Tural deswegen zu vernachlässigen. Die Zukunft dieser Nation ist und bleibt das aufregendste Abenteuer von allen!
+Es scheint aber so, als wurde das letzte Kapitel meiner Geschichte noch nicht geschrieben. Und was genau am Ende meines goldenen Pfades auf mich wartet, muss ich wohl selbst herausfinden.
+Hab ich nicht recht, mein lieber Gulool Ja Ja?
+Eins ist aber auf jeden Fall sicher!
+Da es diesmal keine richtige Belohnung gab, werde ich bei meinem nächsten Abenteuer dafür sorgen, dass alle Mitglieder mit den Taschen voller Gold heimkehren können!
+Ketenramm hat mir erklärt, was ihr auf der Insel beschlossen habt. Meinen Bericht hab ich dann ganz schnell zerrissen und entsorgt.
+Wer weiß, vielleicht wird irgendwann der Tag kommen, an dem wir das Wissen auf Kreszentia ohne Sorge um Missbrauch frei zugänglich machen können.
+Übrigens, falls du nach Ketenramm suchst, der ist noch mal zurück auf die Insel, um die Abbauarbeiten zu koordinieren.
+Falls du dort auch noch irgendwas erledigen willst, kannst du jederzeit über die Ätherströme hinreisen.
+Offiziell ist die Expedition aber hiermit abgeschlossen. Deshalb einmal fürs Protokoll: Gute Arbeit da draußen!
+Ein neuer Auftrag der Phantomwaffen-Reihe ist ab sofort bei Lydirceil in Trugstadt erhältlich.
+Wissen<Indent/>... Ich muss es wissen<Indent/>...!\nWohin kann uns diese Weisheit führen?
+Das Wissen der gesamten Welt<Indent/>... Zum ewigen Schlummer verdammt<Indent/>...
+Lydirceil scheint etwas mit dir besprechen zu wollen.
+Du erfährst von Lydriceil, dass Gerolt wohl zunächst etwas an deiner Phantomwaffe überprüfen muss, bevor die nächste Runde an Verstärkungen angestoßen werden kann. Stelle sicher, dass du eine beliebige Phantomwaffe Obscurum bei dir trägst und melde dich anschließend bei Gerolt.\n\n※ Der Auftrag kann nicht aus dem Archiv entfernt werden. Sprich mit Lydirceil, um den Auftrag vorzeitig zu beenden und aus dem Archiv zu entfernen.
+Nachdem Gerolt deine Phantomwaffen mit intensiven Blicken begutachtet hat, bewahrheitet sich das schlechte Gefühl des Meisterschmieds: Die Waffen wurden durch die in ihnen eingebetteten Illusionen zwar verstärkt, aber auch gleichzeitig limitiert. Um ihre wahre Stärke freizusetzen, müssten die Illusionen von den Waffen getrennt werden. Scheinbar hat Gerolt bereits eine Idee, wie so etwas machbar wäre, doch will er zuallererst etwas Anerkennung für sein Genie. Komme seiner Bitte nach, bevor er sich seinen Plan wieder aus der Birne säuft. (Emote: Super)
+Von deinem Lob motiviert, weiht euch Gerolt in seinen Plan zur Abtrennung der Illusionen ein und zückt kurzerhand ein Küchenmesser, das er sich von Archiv ausgeliehen hat. Wie sich herausstellt, ist dieses eine Magieklinge, die mit den Künsten des Entzauberns belegt und somit genau das richtige Werkzeug für diese Aufgabe ist. Allerdings ist sowohl das Messer selbst als auch die Magie momentan zu schwach und müssen verstärkt werden. Als erstes ist das Messer selbst an der Reihe, wofür vier Gegenstände benötigt werden.\n\nLaut Dodokkuli müsste sich <SheetDe(Item,1,50970,1,1,1)/> recht leicht auf dem Markt in Tuliyollal finden lassen, wenn auch nicht billig. Darüber hinaus werden <Sheet(Item,50972,9)/>, <Sheet(Item,50971,9)/> und <Sheet(Item,50973,9)/> aus eigener oder fremder Herstellung als Rezept unter „Meister (12)“ benötigt. Liefere alles direkt bei Gerolt ab, sobald du es beisammen hast.
+Du hast Gerolt alle für die Verstärkung des Küchenmessers notwendigen Materialien überreicht, worauf dieser sich nun mit einem ordentlichen Schluck auf die Arbeit vorbereitet. Gib ihm ein paar Sekunden und sprich erneut mit ihm, sobald er die Flasche abgesetzt hat.
+Frisch gestärkt macht sich Gerolt ans Werk und verstärkt in Windeseile die Schneide und den Griff des Küchenmessers, wodurch dieses nun in der Lage ist, enorme Mengen an Äther in sich aufzunehmen. Damit ist nun alles bereit, sich der Verstärkung der Entzauberungsmagie zu widmen.
+Eine beliebige Phantomwaffe Obscurum bei sich tragen und mit Gerolt sprechen
+Gerolt Anerkennung zeigen (Emote: Super)
+Die benötigten Gegenstände bei Gerolt abliefern
+<Clickable(<SheetDe(Item,1,50970,1,4,1)/>)/> beschaffen
+<Clickable(<SheetDe(Item,1,50972,1,4,1)/>)/> beschaffen
+<Clickable(<SheetDe(Item,1,50971,1,4,1)/>)/> beschaffen
+<Clickable(<SheetDe(Item,1,50973,1,4,1)/>)/> beschaffen
+Mit Gerolt sprechen
+Na, wen hat der Wind denn da vorbeigeweht? Du kommst gerade richtig, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, es gibt Neuigkeiten zu den Phantomwaffen.
+Erinnerst du dich an Gerolts Idee nach der letzten Verstärkung? Es ging darum, uraltes Wissen mit modernen Techniken zu kombinieren, um dadurch einen brandneuen Ansatz zu finden.
+Theoretisch sollte das zwar klappen, aber um sich wirklich sicher sein zu können, muss er wohl etwas an deiner Phantomwaffe überprüfen. Könntest du sie ihm kurz geben?
+Dieser Auftrag kann nicht wie gewohnt aus dem Archiv entfernt werden. Um den Auftrag abzubrechen, sprich Lydirceil in Trugstadt an und wähle die entsprechende Dialogoption.
+Oh, ist dir was dazwischengekommen? Mach dir nichts draus, wir haben alle Zeit der Welt.
+Den Auftrag „Hinter dem Schleier der Illusionen“ entfernen?
+Möchtest du den Auftrag wirklich abbrechen?
+Wenn der Auftrag entfernt wird, gehen auch die abgegebenen Gegenstände verloren. Fängst du den Auftrag abermals an, wirst du sie erneut beschaffen müssen.
+Auftrag endgültig abbrechen
+Theoretisch sollte es zwar klappen, aber um sich wirklich sicher sein zu können, muss Gerolt wohl etwas an deiner Phantomwaffe überprüfen. Könntest du sie ihm kurz geben?
+Aah, wie die Neugier unaufhörlich in mir brennt<Indent/>... Schnell, lass uns deine Waffe begutachten, <If(PlayerParameter(4))>Abenteurerin<Else/>Abenteurer</If>.
+Du weißt Bescheid, ja? Vielleicht bild' ich's mir auch nur ein, aber ich hab seit letztem Mal einfach so'n schlechtes Gefühl im Magen.
+Nicht mal 'n Meisterschmied wie ich kann gescheit den Hammer schwingen, wenn einen 'ne Sorge nich' loslässt. Also, lass mich mal 'nen Blick auf deine Phantomwaffe werfen.
+Um Gerolt deine Waffe zeigen zu können, muss sich eine beliebige Phantomwaffe Obscurum in deinem Besitz befinden.
+Danke, passt. Kannst die Waffe wieder wegpacken.
+Da hab ich wohl den richtigen Riecher gehabt. Was denkst du?
+Fürwahr stellt dies ein Problem dar<Indent/>... In ihrem jetzigen Zustand müssen wir die Phantomwaffen als unvollendet einstufen.
+Dass es der sonderbare Äther dieser Insel gar vermögen würde, meinen Scharfsinn derart zu trüben<Indent/>... Wahrlich nervtötend!
+Na, so schlimm isses auch wieder nich'. Einmal mit unserer neuen Methode verstärkt, und schon is' alles wieder im Lot!
+Halt, Auszeit! Ich hab keinen blassen Schimmer, wovon ihr hier redet! „Unvollständig“? „Eine neue Verstärkungsmethode“? 
+Ah, 'tschuldige. Ich muss 'n bisschen weiter ausholen, um's zu erklären.
+Also, du erinnerst dich hoffentlich noch, <Emphasis>wie</Emphasis> wir die Waffen bisher verstärkt haben, ja?
+Was antwortest du?
+Wir haben Illusionen in sie eingebettet, oder?
+Mit dem ganzen Äther, den ich sammeln musste!
+Mein Kopf ist immer noch voller Kristallpaste<Indent/>...
+Treffer und versenkt! Mit and'ren Worten: Die aktuelle Form der Phantomwaffen is' nichts weiter als 'ne Illusion.
+Nee, der war für meinen Hammer und die and'ren Dinge, die ich zum Schmieden brauch. Hat mit den Waffen direkt also nichts zu tun, kannste aber trotzdem stolz drauf sein. War 'n ordentlicher Haufen Arbeit, was?
+Ach komm, so schlimm war's nun auch wieder nich'. Aber gut, zur Sicherheit fass ich's noch mal zusammen.
+Es ist so: Der Äther dieser verfluchten Insel ist speziell, als wär er selbst 'ne halbe Illusion. Deshalb bildet er die Grundlage für all die bisherigen Verstärkungen der Phantomwaffen.
+Dazu kam dann das alte Wissen über ätherische Umwandlung, mit der wir verhindern konnten, dass der Äther sofort wieder verfliegt. Ich hatte gehofft, dass sich die Waffen auf diese Weise langfristig verstärken lassen, aber<Indent/>...
+Es hat nicht funktioniert?
+Nicht so wie erwartet. Der Äther der Insel hat die in den Phantomwaffen schlummernde Macht eindeutig erhöht. Doch gleichzeitig wurde eben diese Macht aufgrund der Illusionen mit einer festen Obergrenze belegt.
+Aus diesem Grund wollte sich der Waffenschmied eine Phantomwaffe genauer ansehen. Um seine These zu überprüfen.
+Durch die Verstärkung wurde die Macht der Phantomwaffen limitiert? Anders ausgedrückt könnten sie also eigentlich noch stärker werden, aber ihre jetzige Form verhindert das?
+Das fasst's gut zusammen. Was uns endlich zum Kern der ganzen Sache bringt.
+Ich hab nämlich schon 'ne Lösung für dieses Problem gefunden<Indent/>...
+Wir werden die Waffen von den Illusionen trennen, die ihre wahre Form verschleiern, und so ihre eigentliche Stärke freisetzen!
+Klingt theoretisch ja ganz nett, aber<Indent/>... ist das praktisch überhaupt möglich?
+Für den besten Schmied der Siebten Ära des Lichts ist <Emphasis>nichts</Emphasis> unmöglich! Der Plan ist schon komplett fertig in meiner Birne, aber wer den hören will, zeigt mir gefälligst etwas Anerkennung! Sonst sauf' ich mir all die guten Ideen direkt wieder weg!
+Es ist beeindruckend, dass Gerolt selbst erkennen konnte, auf welche Weise seine letzte Verstärkung unzureichend war. Hoffen wir nur, dass sein Ego dadurch nicht noch größer wird, als es ohnehin schon ist<Indent/>...
+Diese Frustration erlaubt mir keine Ruhe, bis die Phantomwaffen ihre volle Macht entfaltet haben. Somit werde ich euch weiterhin zur Seite stehen.
+Für den besten Schmied der Siebten Ära des Lichts ist <Emphasis>nichts</Emphasis> unmöglich! Der Plan ist schon komplett fertig in meiner Birne, aber wer den hören will, zeigt mir gefälligst etwas Anerkennung! Sonst sauf' ich mir all die guten Ideen direkt wieder weg! 
+Gerolt will seinen Plan zur Verstärkung der Phantomwaffen wohl nur dann teilen, wenn ihm die angemessene Anerkennung für sein unvergleichliches Genie zuteilwird. Komm seiner Bitte nach, bevor er seine Ideen im Schnaps ertränkt. (Emote: Super)
+Hehe, so ist's richtig, da kriegt man wie von selbst gute Laune! Darauf gibt's direkt 'ne frische Pulle!
+Ha, war nur Spaß! Ich kann's ja selbst kaum mehr abwarten, wieder den Hammer zu schwingen.
+Also, noch mal für's Protokoll: Unser Problem is', dass die Illusionen um die Waffen ihre wahre Macht eindämmen.
+Die Lösung liegt also auf der Hand: Wir müssen die Illusionen von den Waffen abtrennen, damit ihre echte Form darunter zum Vorschein kommen kann.
+Die Illusionen<Indent/>... abtrennen?
+Hmm, um Projektionen von Gegenständen aufzulösen, werden Entprojizierungskristalle als Katalysator verwendet. Bräuchten wir also so etwas Ähnliches?
+Hehe, mein Genie scheint auf euch abzufärben. Ganz richtig, und wir haben auch schon 'nen Anhaltspunkt, wo sich etwas Passendes finden lässt!
+Was sagst du?
+Archiv hatte doch die Illusion um den Fisch aufgelöst!
+Meinst du etwa dieses Küchenmesser<Indent/>...?
+Wir haben einen Anhaltspunkt?
+Volltreffer! Als Archiv seinen Riesenfang mit seinem Küchenmesser filetieren wollte, ist dadurch die Illusion zerbrochen und der Fisch wurde wieder klein. Genau, was wir für die Phantomwaffen brauchen!
+Erinnerst du dich nicht dran, was Archiv uns erzählt hatte? Als er seinen Riesenfang mit seinem Küchenmesser filetieren wollte, ist dadurch die Illusion zerbrochen und er wurde wieder klein. Genau, was wir für die Phantomwaffen brauchen!
+Deshalb hab ich's mir auch direkt ausgeborgt. Wie erwartet is' es kein normales Küchenmesser, ganz im Gegenteil!
+Das Teil is' im Endeffekt 'ne besondere Art Magieklinge, die mit der uralten Kunst des Entzauberns belegt wurde.
+Lange Rede, kurzer Sinn: Mit Archivs Küchenmesser können wir die Phantomwaffen von den Illusionen trennen, richtig?
+Da verwett' ich meinen Hammer drauf! Um durch all die Schichten an Illusionen durchzukommen, brauchen wie aber 'ne ähnlich starke Magie.
+Das Küchenmesser is'n guter Anfang, aber noch viel zu schwach. Wenn wir die Magie da drauf nicht verstärken, brauchen wir gar nich' erst anfangen.
+Was sagst du?
+Ich denke, ich habe alles verstanden.
+Ist es wirklich eine gute Idee, ein Tomberry-Messer zu verstärken<Indent/>...?
+Auf ein Küchenmesser als Lösung wäre ich nie gekommen<Indent/>...
+Hehe, mit mir als Lehrer ja auch kein Wunder! Nur ein Genie wie ich würd' auf die Idee kommen, die eigenen, aus Schweiß, Blut und Tränen geschmiedeten Illusionen mit einem Küchenmesser wieder aufzuschlitzen!
+Ach, mach dir doch wegen so was nich' ins Hemd! Hier gibt's eh keine Viecher, die so'n Messer überhaupt halten könnten. Wenn du willst, kann ich aber auch deine Sorgen von dir runterschneiden?
+Heh, reines Glück im Unglück. Gäb's hier ordentliches Knabberzeugs zum Bier, hätt' ich mich bestimmt nich' an Archivs Fischgeschichte erinnert.
+Aber genug geschwatzt, ran ans Werk! Als erstes braucht das Messer selbst 'ne stabilere Schneide und 'nen stärkeren Griff, um mehr Äther in sich aufnehmen zu können. Ausgefallen müssen die Materialien dafür nich' sein, aber um gute Qualität kommen wir nicht drum rum.
+Hmm, Materialien für ein widerstandsfähiges Küchenmesser<Indent/>... <Clickable(<SheetDe(Item,1,50970,1,1,1)/>)/> müsste sich auf dem Markt in Tuliyollal finden lassen, wenn auch nicht billig.
+<Clickable(<Sheet(Item,50972,9)/>)/>, <Sheet(Item,50971,9)/> und <Sheet(Item,50973,9)/> sollten wir aber lieber entweder selbst herstellen oder nachsehen, ob sie von talentierten Gesellen auf dem Marktbrett angeboten werden.
+Wär schön, wenn wir das Zeug direkt auf der Insel besorgen könnten, aber man kann halt nich' alles haben. Bis du alles beisammen hast, kümmer ich mich um die Vorbereitungen hier.
+Welche Gegenstände du brauchst, um mit dem Auftrag fortzufahren, kannst du im Archiv einsehen.
+Tut mir leid, dass wir die anstrengenden Arbeiten immer auf dich abwälzen müssen, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>. Hoffentlich können wir dir später wieder mehr aushelfen!
+Eine armselige Klinge, wahrlich wie gegossen für ihren abstoßenden Besitzer. Doch bleibt ein Funke der Hoffnung in mir, dass diese Verstärkung ihr einen Bruchteil an Schönheit verleihen mag.
+Damit dieses Küchenmesserchen der Äthermenge widerstehen kann, die wir da reinpacken müssen, brauchen wir zur Verstärkung die vier Materialien, über die wir geredet haben.
+Um mit dem Auftrag fortzufahren, benötigst du <SheetDe(Item,1,50970,1,4,1)/> vom Markt in Tuliyollal.
+<Clickable(<Sheet(Item,50972,9)/>)/>, <Sheet(Item,50971,9)/> und <Sheet(Item,50973,9)/> kannst du entweder selbst herstellen oder herstellen lassen. Die Rezepte findest du im Meisterrezeptbuch XII.
+Im Archiv sind ebenfalls alle Gegenstände gelistet, die du brauchst.
+Alles beisammen wie's aussieht. Die Qualität scheint schon mal zu passen.
+Dann liegt's jetzt wohl an mir, was? Davor aber erst noch 'n frisches Bier für die Konzentration!
+Ich kann immer noch nicht verstehen, wie jemand betrunken besser arbeiten kann als nüchtern<Indent/>...
+Übermächtigen Gegnern stellt man sich nicht mit leerem Magen. Auf ähnliche Weise wird Alkohol vor der Durchführung bedeutsamer Rituale wertgeschätzt. Somit sehe ich im Handeln des Schmieds keinen Widerspruch.
+Aaah<Indent/>...! Oh ja, genau das hab ich gebraucht! Jetzt könnt' ich meinen Hammer bis nach Erozea schwingen!
+Dann wollen wir diesem Messer mal 'nen stärkeres Gewand verpassen!
+So, das war's schon! Da passt jetzt mehr als genug Äther rein!
+Also dann, keine Müdigkeit vorschützen, wir haben grad erst angefangen! Als nächstes wird die Magie in dieser Klinge verstärkt, damit sie die Illusionen um die Phantomwaffen zerschneiden kann!
+Lydirceil betrachtet das verstärkte Küchenmesser neugierig.
+Gerolt erklärt, dass für die Verstärkung der Magie des Küchenmessers eine große Menge an Katalysatoren benötigt wird, die einen ähnlichen Effekt besitzen wie die Magie selbst. Während die Gruppe nachdenkt, meldet sich Brigid zu Wort und enthüllt die Existenz sogenannter „Entphantomisierer“, die ihrer Meinung nach perfekt für diese Aufgabe wären. Sie empfiehlt weiterhin, drei verschiedene Arten von Entphantomisierern zu verwenden, um die mehrschichtigen Illusionen um die Phantomwaffen garantiert zerschneiden zu können. Sammle jeweils 100 <Sheet(Item,50974,9)/>, <Sheet(Item,50975,9)/> und <Sheet(Item,50976,9)/>, und liefere diese anschließen bei Gerolt ab.\n\n※ Die verschiedenen Arten von Entphantomisierern können sowohl im nördlichen Kreszentia als auch durch Abschluss bestimmter Zufallsinhalte erhalten werden.\n※ Im nördlichen Kreszentia können Entphantomisierer durch Abschluss von kritischen Begegnungen und FATEs erbeutet werden. (Ausgenommen „Fork-Turm - Magie“ und „Fork-Turm - Magie (extrem)“)\nJe nach Zufallsinhalte können in diesen die folgenden Entphantomisierer erhalten werden:\n\nZufallsinhalt: Hohe Stufen - <Sheet(Item,50974,9)/>\nZufallsinhalt: Prüfung - <Sheet(Item,50975,9)/>\nZufallsinhalt: Normaler Raid - <Sheet(Item,50976,9)/>\n\n※ Der Auftrag kann nicht aus dem Archiv entfernt werden. Sprich mit Lydirceil, um den Auftrag vorzeitig zu beenden und aus dem Archiv zu entfernen.
+Mit allen Entphantomisierern abgeliefert, macht sich Gerolt sofort ans Werk und verwandelt Archivs Küchenmesser in das illusionszerschneidende Phantom-Küchenmesser. Mit einem kleinen anschließenden Test ist sofort klar, dass die Verstärkung erfolgreich war, womit sich die Gruppe nun wieder den Phantomwaffen selbst widmen kann.
+Gerolt je 100 von drei verschiedenen Entphantomisieren überreichen
+Das war'n guter Anfang, aber mein Hammerarm zuckt schon wieder! Lass uns direkt weitermachen!
+Seine armselige Gestalt hat das Küchenmesser zwar beibehalten, doch seine Seele ist kaum wiederzuerkennen.
+Das Messer selbst haben wir verstärkt, als nächstes ist also diese Magie des Entzauberns dran. Hast du dafür auch schon einen Plan?
+Aber selbstverständlich! Is' eigentlich ganz simpel, wir brauchen nur Katalysatoren mit 'nem ähnlichen Entzauberungseffekt, den die Klinge dann absorbieren kann. Und jetzt passt in dieses Messerchen auch 'ne ordentliche Menge rein!
+Denkt aber nich', dass so was stinknormales wie'n Entprojizierungskristall ausreichen würde. Wir brauchen was viel, <Emphasis>viel</Emphasis> stärkeres, aber eingefallen is' mir bisher nichts<Indent/>...
+Es scheint, als sei mein Rat gefragt. Meinem Verständnis nach sollten Entphantomisierer genau das sein, wonach ihr sucht.
+„Entphantomisierer“?! Der Name klingt zumindest vielversprechend, wenn auch sehr direkt. Wo würden wir so etwas denn finden?
+An Orten, an denen die wahre Form aller präsenten Entitäten im Kampfe erblüht. Mit anderen Worten: Dort, wo verschiedene Seelen in erbitterten Schlachten aufeinanderprallen.
+Sicherlich warst du bereits an vielen solcher Schauplätze, aber konntest die Existenz der Entphantomisierer bisher nicht spüren. Doch nun, da du mit dem Äther dieser Insel vertraut bist, solltest du ihre Präsenz erkennen können.
+Bedenkt, dass wir starke, mehrschichtige Illusionen zu zerschneiden suchen. Um hierbei Erfolg zu garantieren, benötigen wir mehrere Arten an Entphantomisierern, und davon nicht wenige<Indent/>...
+Für unsere Zwecke kommen wohl am ehesten <Sheet(Item,50974,9)/>, <Sheet(Item,50975,9)/> und <Sheet(Item,50976,9)/> in Betracht.
+Tut mir wirklich leid, aber<Indent/>... könntest du die Beschaffung der Entphantomisierer übernehmen? Wir würden gerne helfen aber mit Kämpfen haben wir nicht viel am Hut.
+Klingt, als hätten wir 'nen Plan! Ich denk', so hundert Stück von jeder Sorte sollten ausreichen.
+Und keine Sorge, diesmal gibt's keine Extralieferungen oder so, das schwör' ich dir auf mein nächstes Bier!
+Um die wahre Form der Phantomwaffen freizulegen, müssen die Illusionen, von denen sie umgeben sind, zerschnitten werden.
+Da diese mehrschichtigen Illusionen jedoch überaus stark sind, muss dafür zunächst die Magie auf Archivs Küchenmesser verstärkt werden, was nur mithilfe von Entphantomisierern als Katalysatoren möglich ist.
+Die verschiedenen Arten von Entphantomisierern können bei kritischen Begegnungen und FATEs im nördlichen Kreszentia erbeutet werden.
+Beachte jedoch, dass im „Fork-Turm - Magie“ und „Fork-Turm - Magie (extrem)“ keine Entphantomisierer erhalten werden können.
+Darüber hinaus können sie auch durch den Abschluss von gewissen Zufallsinhalten erbeutet werden. Welche Art in welchem Zufallsinhalt erhältlich ist, lässt sich jederzeit im Archiv einsehen.
+Dieser Auftrag kann nicht wie gewohnt aus dem Archiv entfernt werden. Um ihn abzubrechen, sprich Lydirceil in Trugstadt an und wähle die entsprechende Dialogoption.
+Oh, ist dir was dazwischengekommen? Mach dir nichts draus, wir haben alle Zeit der Welt.
+Den Auftrag „Auf Küchenmessers Schneide“ entfernen?
+Möchtest du den Auftrag wirklich abbrechen?
+Wenn der Auftrag entfernt wird, können keine Entphantomisierer mehr abgeliefert werden. Der Auftrag kann nur durch Ablieferung der gewünschten Entphantomisierer fortgeführt werden.
+Auftrag endgültig abbrechen
+Sie mag zwar klein sein, aber Brigids Wissensschatz bezüglich Illusionen ist riesig. Vielleicht hatte sie es im Nichts schon einmal mit Wesen zu tun, die andere mit Illusionen täuschen?
+Es steht euch frei, euch noch tiefer vor meiner Weisheit und unbeschreiblichen Schönheit zu verneigen!
+Mir is' klar, dass dreihundert von diesen Entphantomisierern 'ne ordentliche Menge is', aber ohne die drei verschiedenen Arten kriegen wir die Magie in dem Messerchen nich' stark genug, um die Illusionen zu zerschneiden.
+Oho, das sind also Entphantomisierer, was? Selbst ich kann spür'n, was die für 'ne Kraft ausstrahlen!
+Und mit der Menge sollte sich die Magie in dem Messerchen auch ordentlich verstärken lassen. Dann wollen wir mal!
+So, einmal die Entphantomisierer platziert, und gleich kann unser Messerchen auch die stärkste Illusion zerteilen<Indent/>...!
+Nghaaaaaa!
+Hehe, nich' schlecht, was? Bestaunt, das „Phantom-Küchenmesser“!
+Eine sehr<Indent/>... naheliegende Namenswahl, aber passend. Viel wichtiger jedoch: Wie können wir testen, ob es auch funktioniert hat?
+Um 'n Messer zu testen, gibt's nur einen Weg, oder?
+Und ich seh auch schon den perfekten Assistenten. Hilf mir mal kurz.
+Ich hab deine normale Ausrüstung mit Feuerresistenz verstärkt. Damit man's leichter erkennt, hab ich sie wie bei den Phantomwaffen in die Illusion von 'ner Rüstung gehüllt.
+Ich hätt' theoretisch noch viel mehr reinpacken können, aber dafür bräucht' ich deutlich mehr Material.
+Aber darum geht's bei diesem Test nicht. Ich werd' jetzt mit dem Phantom-Küchenmesser die Illusion zerschneiden. Wenn das aber auch die Feuerresistenz entfernt, war die ganze Sache für die Tonne.
+Kurz gesagt: Die Illusionen sollen weg, die Verstärkung soll bleiben.
+Es hat geklappt! Das Messer hat die Illusion komplett aufgelöst!
+Aber ist die Ausrüstung jetzt wirklich noch feuerresistent? Wie können wir das überprüfen<Indent/>...?
+Nichts leichter als das.
+Uwaaaaaah!!
+... Moment, es ist gar nicht heiß? Als würde ich eine magische Rüstung tragen, die die Hitze komplett abfängt.
+Gleichzeitig fühlt sie sich leichter und stabiler an als vorher. Als wäre meine Ausrüstung neu geboren worden!
+Hehe, genau wie geplant! Die Illusionen sind weg, wodurch sich die Ausrüstung jetzt unbegrenzt weiter verstärken lässt.
+Damit sind die Vorbereitungen abgeschlossen! Wollen wir doch mal sehen, was diese Phantomwaffen unter ihren Illusionen noch so alles an Macht versteckt haben, was?
+Lydirceil freut sich, endlich die eigentliche Verbesserung der Phantomwaffen in Angriff nehmen zu können.\n\n※ Dies ist ein <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow> Auftrag mit festem Job<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Er kann nur mit dem Job weitergespielt werden, mit dem er angenommen wurde.
+<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow> Auftrag mit festem Job<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Freude um das erfolgreich fertigstellte Phantom-Küchenmesser verfliegt etwas, nachdem Gerolt erklärt, dass zur Sicherheit ein neuer Kern für die Phantomwaffe angefertigt werden muss, bevor sich diese verstärken lässt. Wie bisher benötigst du drei Klumpen eines besonderen Erzes, die du anschließend bei Dodokkuli zur Weiterverarbeitung abgeben sollst.\n\nDas benötigte <Sheet(Item,50977,9)/> kann bei Ermina in Trugstadt durch Tausch erworben werden.
+Du übergibst die Klumpen <Sheet(Item,50977,9)/> an Dodokkuli, der daraus ruckzuck einen neuen Kern schmiedet und an Gerolt weiterreicht. Dieser ist voll in seinem Element, und ehe du dich versiehst, erstrahlt deine Phantomwaffe in neuem Glanz, vollständig von ihren Illusionen befreit. Gerolt jedoch scheint überzeugt, dass sich selbst jetzt noch mehr Potenzial aus den Waffen herauskitzeln lässt, um sie in ihre finale Form zu bringen.
+<If(LessThan(IntegerParameter(1),IntegerParameter(2)))><Clickable(<SheetDe(Item,5,50977,2,4,1)/>)/> erhalten<Else/><If(Equal(IntegerParameter(4),19))><Clickable(<SheetDe(Item,2,50032,1,4,1)/>)/> und <SheetDe(Item,2,50053,1,4,1)/><Else/><If(Equal(IntegerParameter(4),20))><Clickable(<SheetDe(Item,2,50033,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),21))><Clickable(<SheetDe(Item,2,50034,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),22))><Clickable(<SheetDe(Item,2,50035,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),23))><Clickable(<SheetDe(Item,2,50036,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),24))><Clickable(<SheetDe(Item,2,50037,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),25))><Clickable(<SheetDe(Item,2,50038,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),27))><Clickable(<SheetDe(Item,2,50039,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),28))><Clickable(<SheetDe(Item,2,50040,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),30))><Clickable(<SheetDe(Item,2,50041,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),31))><Clickable(<SheetDe(Item,2,50043,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),32))><Clickable(<SheetDe(Item,2,50042,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),33))><Clickable(<SheetDe(Item,2,50044,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),34))><Clickable(<SheetDe(Item,2,50045,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),35))><Clickable(<SheetDe(Item,2,50046,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),37))><Clickable(<SheetDe(Item,2,50047,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),38))><Clickable(<SheetDe(Item,2,50048,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),39))><Clickable(<SheetDe(Item,2,50049,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),40))><Clickable(<SheetDe(Item,2,50050,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),41))><Clickable(<SheetDe(Item,2,50051,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),42))><Clickable(<SheetDe(Item,2,50052,1,4,1)/>)/><Else/></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If> ablegen (falls ausgerüstet) und Dodokkuli drei <SheetDe(Item,5,50977,2,4,1)/> übergeben</If>
+'ne ganz schön beeindruckende Demonstration vom Phantom-Küchenmesser hab ich da hingelegt, was?
+Ich hätte meine Flammen liebend gerne weiterbrennen lassen, doch der Natur hier unbeabsichtigt Schaden zuzufügen, liegt mir fern.
+Du musst <SheetDe(Item,2,IntegerParameter(1),1,4,1)/> und <SheetDe(Item,2,IntegerParameter(2),1,4,1)/> anlegen oder in Besitz haben, um den Auftrag „Die wahre Macht des Phantoms“ anzunehmen.
+Du musst <SheetDe(Item,2,IntegerParameter(1),1,4,1)/> anlegen oder in Besitz haben, um den Auftrag „Die wahre Macht des Phantoms“ anzunehmen.
+Puh, das müsste die letzte Flamme gewesen sein<Indent/>... Dann Augen aufs Ziel! Die Phantomwaffen haben sich lange genug unter ihren Illusionen versteckt!
+Mit diesem Auftrag kann nur die Phantomwaffe für deinen aktuell ausgewählten Job verbessert werden. Der Job kann nach Annahme des Auftrags nicht gewechselt werden. Möchtest du den Auftrag mit deinem aktuellen Job <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow><If(LessThan(PlayerParameter(68),8))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(GreaterThan(PlayerParameter(68),18))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/></If></If><UIGlow>01</UIGlow><UIForeground>01</UIForeground> annehmen?
+Möchtest du die Waffe für deinen aktuellen Job <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow><If(LessThan(PlayerParameter(68),8))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(GreaterThan(PlayerParameter(68),18))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/></If></If><UIGlow>01</UIGlow><UIForeground>01</UIForeground> verbessern?
+Nein, ich möchte den Job wechseln.
+Ja, ich will die Waffe für den Job <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow><If(LessThan(PlayerParameter(68),8))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(GreaterThan(PlayerParameter(68),18))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/></If></If><UIGlow>01</UIGlow><UIForeground>01</UIForeground> verbessern.
+Wechsle zu dem Job, für den du die Waffe verbessern möchtest, und sprich erneut mit Lydirceil, um den Auftrag zu beginnen.
+Du bist bereit, ja? Dann lass uns direkt loslegen!
+Würd' ich eigentlich gern, aber<Indent/>... Leider is' mir bei dem kleinen Test vorhin was aufgefallen.
+Wenn ich einfach blindlings drauflos schneide, könnte das die Ätherpolarisierung der Waffe aus'm Gleichgewicht bringen.
+Deshalb wär's sicherer, 'nen neuen Kern für die Waffe zu schmieden und den ganzen Äther darin zu fokussieren. Dann kann beim Illusionsschneiden auch nix schiefgehen.
+Jetzt brauchen die Waffen selbst auch noch Vorbereitung? Und ich dachte, wir wären endlich mit all dem Kram fertig<Indent/>...
+Nörgeln bringt uns auch nich' weiter. Abgesehen davon is' die Lösung auch super simpel.
+'n Trupp von der Expedition hat vor Kurzem ein neues Erz entdeckt, das sie <Sheet(Item,50977,9)/> nennen. Drei Klumpen davon wären genug, um ruckzuck 'nen neuen Kern zu schmieden.
+... Und ich nehme an, die bekommen wir mal wieder von Rowenas Handelshaus? <seufz> Tut mir leid, <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/>, aber könntest du drei Klumpen von diesem <Sheet(Item,50977,9)/> besorgen und zu Dodokkuli bringen, damit er sie für die Weiterverarbeitung aufbereiten kann?
+Sobald du Dodokkuli die drei <SheetDe(Item,5,50977,2,4,1)/> gebracht hast, kann er sie für die Weiterverarbeitung aufbereiten. Gerolt würde das vor lauter Saufen sicher eh nur wieder vergessen.
+<Sheet(Item,50977,9)/> kann bei Ermina in Trugstadt durch Tausch erworben werden.
+Hm? Warum ich dir nich' gleich gesagt hab, dass ich wieder Erz brauch? Hast du vorher nich' aufgepasst? Ich hab's auch erst nach dem Test mit dem Messer gemerkt! Selbst ich bin halt nich' allwissend!
+Ich teile die Meinung des Schmieds. In diesem Unterfangen sollte selbst dem kleinsten Detail größte Aufmerksamkeit geschenkt werden.
+Ich habe alles mitbekommen. Ein neuer Kern für die Phantomwaffe, richtig? Kein Problem, sofern du die drei <SheetDe(Item,5,50977,2,4,1)/> dabei hast?
+Die drei <SheetDe(Item,5,50977,2,4,1)/> hast du dabei, richtig? Wenn du jetzt noch deine Phantomwaffe ablegst und mir gibst, kann es direkt losgehen.
+Wenn du die benötigten <SheetDe(Item,5,50977,2,4,1)/> abgibst, kann Gerolt mit dem neuen Phantom-Küchenmesser die Illusionen von deiner Phantomwaffe trennen und sie so verstärken.
+Bitte beachte, dass dabei jedoch jegliche eingesetzte Materia verloren geht.
+Vielen Dank! Ich setze mich sofort an den neuen Kern für die Waffe und gebe danach alles an Gerolt weiter.
+Er wird dann mit dem Phantom-Küchenmesser die Illusionen von der Waffe trennen und so ihre wahre Form enthüllen!
+So, der neue Kern sieht gut aus. Da kann ich bedenkenlos mit dem Phantom-Küchenmesser schneiden, ohne, dass sich der Äther auch nur 'n bisschen verändern wird!
+Dann geht's jetzt endlich ans Eingemachte! Weg mit diesen verdammten Illusionen!
+<Emphasis>Muahahahahaha!</Emphasis>
+Hehe, ein voller Erfolg! Kein bisschen Illusion mehr übrig. Nur die Waffe selbst, mit allen Verstärkungen und komplett uneingeschränkt!
+Das ist die wahre Form deiner Phantomwaffe<Indent/>... <Clickable(<SheetDe(Item,2,IntegerParameter(1),1,1,1)/>)/>!
+Das ist die wahre Form deiner Phantomwaffe<Indent/>... <Clickable(<SheetDe(Item,2,IntegerParameter(1),1,1,1)/>)/> und <SheetDe(Item,2,IntegerParameter(2),1,1,1)/>!
+Im Vergleich zu diesem Prachtstück sind all die and'ren Waffen, die ich bisher geschmiedet hab, reiner Kinderkram!
+Du hast uraltes Wissen mit moderner Praxis kombiniert und daraus etwas vollkommen Neues entwickelt<Indent/>... Ich muss zugeben, du bist vielleicht wirklich der beste Schmied unserer Zeit!
+Der beste Schmied unserer Zeit<Indent/>...
+Wenn ich der beste Schmied bin, bist <Emphasis>du</Emphasis> <If(PlayerParameter(4))>die beste Kämpferin<Else/>der beste Kämpfer</If> unserer Zeit, würd' ich sagen. Da kannste doch bestimmt 'n paar deiner Erinnerungen mit der Waffe teilen, oder?
+Was soll der Blick? Is' doch klar, was ich meine! Diese Phantomwaffen<Indent/>... Da schlummert noch mehr Potenzial drin! Wenn wir <Emphasis>das</Emphasis> freisetzen können, sind sie wirklich vollendet! Also, was sagst du?
+Die Verstärkung von Phantomwaffen für weitere Jobs kann nun bei Dodokkuli gegen <SheetDe(Item,5,50977,2,4,1)/> beauftragt werden.
+Lydirceil blickt etwas verwirrt in die Runde.\n\n※ Dies ist ein <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow> Auftrag mit festem Job<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Er kann nur mit dem Job weitergespielt werden, mit dem er angenommen wurde.
+<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow> Auftrag mit festem Job<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGerolt erklärt euch, dass die jetzigen Phantomwaffen so perfekt sind, dass praktisch jeder sie effektiv einsetzen könnte, dafür aber keinerlei Platz für Individualität in ihnen sei. Um sie mit einem letzten Feinschliff wirklich zu deinen Waffen zu formen, hat der Meisterschmied daher die Idee, deine Kampferinnerungen in einem Wissenskristall zu speichern und so mit den Waffen zu teilen. Melde dich erneut bei Gerolt, sobald du den Wissenskristall komplett mit Erinnerungen gefüllt hast.\n\nDu kannst jederzeit deinen Wissenskristall benutzen, um deinen Fortschritt sowie die abzuschließenden Inhalte einzusehen.\n\n※ Der Auftrag kann nicht aus dem Archiv entfernt werden. Sprich mit Lydirceil, um den Auftrag vorzeitig zu beenden und aus dem Archiv zu entfernen.
+Mit deinem Wissenskristall randvoll mit Erinnerungen ergreift Brigid das Wort und fragt dich nach der idealen Form deiner Phantomwaffe, die du ihr nach kurzem Überlegen mitteilst. Nur wenig später hältst du endlich die wahre finale Form der Phantomwaffen in den Händen, perfekt angepasst an deinen Kampfstil.\nSolltest du die Parameter deiner Waffe erneut ändern wollen, kann dir Brigid jederzeit wieder aushelfen.\n\n※ Um den nächsten Auftrag freizuschalten, musst du zunächst den Kreszentia-Nebenauftrag „Wofür es sich zu träumen lohnt“ abschließen.
+<If(Equal(IntegerParameter(4),19))><Clickable(<SheetDe(Item,2,50978,1,4,1)/>)/> und <SheetDe(Item,2,50999,1,4,1)/><Else/><If(Equal(IntegerParameter(4),20))><Clickable(<SheetDe(Item,2,50979,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),21))><Clickable(<SheetDe(Item,2,50980,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),22))><Clickable(<SheetDe(Item,2,50981,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),23))><Clickable(<SheetDe(Item,2,50982,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),24))><Clickable(<SheetDe(Item,2,50983,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),25))><Clickable(<SheetDe(Item,2,50984,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),27))><Clickable(<SheetDe(Item,2,50985,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),28))><Clickable(<SheetDe(Item,2,50986,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),30))><Clickable(<SheetDe(Item,2,50987,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),31))><Clickable(<SheetDe(Item,2,50989,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),32))><Clickable(<SheetDe(Item,2,50988,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),33))><Clickable(<SheetDe(Item,2,50990,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),34))><Clickable(<SheetDe(Item,2,50991,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),35))><Clickable(<SheetDe(Item,2,50992,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),37))><Clickable(<SheetDe(Item,2,50993,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),38))><Clickable(<SheetDe(Item,2,50994,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),39))><Clickable(<SheetDe(Item,2,50995,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),40))><Clickable(<SheetDe(Item,2,50996,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),41))><Clickable(<SheetDe(Item,2,50997,1,4,1)/>)/><Else/><If(Equal(IntegerParameter(4),42))><Clickable(<SheetDe(Item,2,50998,1,4,1)/>)/><Else/></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If></If> ablegen (falls ausgerüstet) und gemeinsam mit einem Wissenskristall voller Kampferinnerungen an Gerolt in Trugstadt übergeben
+<If(PlayerParameter(4))>Die stärkste Kämpferin<Else/>Der stärkste Kämpfer</If> unserer Zeit verdient 'ne wirklich einzigartige Waffe, die niemand sonst führen kann! Genau <Emphasis>das</Emphasis> werd' ich aus deiner Phantomwaffe machen!
+Das Streben nach der perfekten Waffe kennt keinen Kompromiss. Lass uns die Macht ergründen, die in den Tiefen der Illusionen verborgen liegt.
+Du musst <SheetDe(Item,2,IntegerParameter(1),1,4,1)/> und <SheetDe(Item,2,IntegerParameter(2),1,4,1)/> anlegen oder in Besitz haben, um den Auftrag „Unzureichende Individualität“ anzunehmen.
+Du musst <SheetDe(Item,2,IntegerParameter(1),1,4,1)/> anlegen oder in Besitz haben, um den Auftrag „Unzureichende Individualität“ anzunehmen.
+Gerolt will, dass du deine Erinnerungen mit den Phantomwaffen teilst<Indent/>...? Was soll das schon wieder heißen?
+Mit diesem Auftrag kann nur die Phantomwaffe für deinen aktuell ausgewählten Job verbessert werden. Der Job kann nach Annahme des Auftrags nicht gewechselt werden. Möchtest du den Auftrag mit deinem aktuellen Job <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow><If(LessThan(PlayerParameter(68),8))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(GreaterThan(PlayerParameter(68),18))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/></If></If><UIGlow>01</UIGlow><UIForeground>01</UIForeground> annehmen?
+Möchtest du die Waffe für deinen aktuellen Job <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow><If(LessThan(PlayerParameter(68),8))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(GreaterThan(PlayerParameter(68),18))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/></If></If><UIGlow>01</UIGlow><UIForeground>01</UIForeground> verbessern?
+Nein, ich möchte den Job wechseln.
+Ja, ich will die Waffe für den Job <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow><If(LessThan(PlayerParameter(68),8))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(GreaterThan(PlayerParameter(68),18))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/></If></If><UIGlow>01</UIGlow><UIForeground>01</UIForeground> verbessern.
+Wechsle zu dem Job, für den du die Waffe verbessern möchtest, und sprich erneut mit Lydirceil, um den Auftrag zu beginnen.
+Na, so langsam kenne ich Gerolt gut genug. Er wird uns seinen Plan bestimmt eh sofort erklären. Lassen wir ihn nicht warten, hm?
+Nachdem ich die Illusionen von den Phantomwaffen runtergeschnitten hab, können sie endlich in ihrer wahren Pracht glänzen. Und die is' an sich auch perfekt. Nicht ein Krümelchen Unreinheit, wortwörtliche Meisterwerke der Waffenkunst.
+Egal ob lausiger Anfänger oder legendärer Meister, mit so 'nem Teil kann jeder ordentlich was anstellen.
+Und wo liegt das Problem? Ist das nicht genau das, was man von einer Waffe will?
+Selbst 'n stumpfes, komplett verrostetes Schrottschwert entwickelt sich zu einer tödlichen Klinge, wenn es von jemandem über lange Zeit geführt wird. Waffe und Kämpfer werden zu einer Einheit.
+Aber diese Phantomwaffen<Indent/>... Sie sind <Emphasis>zu</Emphasis> perfekt. Egal, wer oder für wie lange man sie benutzt, sie werden genau so bleiben wie jetzt. In ihnen is' kein Platz für Individualität.
+Aber du hast so viel erlebt und gegen so viele verrückte Typen gekämpft<Indent/>... Wenn die Waffen auch nur 'n Bruchteil dieser Erinnerungen abhaben könnten, würden sie wirklich zu <Emphasis>deinen</Emphasis> Waffen werden! Einzelstücke mit unvergleichlicher Macht, die nur von dir geführt werden können!
+Hmm, verstehe. Wenn wir mit den Phantomwaffen in Massenproduktion gehen würden, könnten wir hier aufhören. Aber als Waffe speziell für <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> fehlt ihnen das gewisse Etwas, ja?
+Volltreffer. Und wie es der Zufall will, sind wir an 'nem Ort, der uns alles gibt, was wir brauchen, um Erinnerungen zu speichern.
+Ah, natürlich! Die Wissenskristalle, die von der Expedition im Inselinneren entdeckt wurden! Davon haben wir hier auch welche auf Lager.
+Neben den Kristallen, in denen uraltes Wissen gespeichert ist, wurden auch einige leere Kristalle gefunden und an uns geliefert. Da sollte also mehr als genug Platz drin sein, um deine Erinnerungen zu speichern.
+Überlasse die Fusion zwischen Waffe und Erinnerungen mir. Fokussiere du dich mit Leib und Seele darauf, den Kristall bis an seinen Rand zu füllen, <If(PlayerParameter(4))>Abenteurerin<Else/>Abenteurer</If>.
+Erinnerungen sind ein Abbild des Selbst zum Zeitpunkt ihrer Entstehung. Somit sind alte Erinnerungen für unsere Zwecke ungeeignet, da diese nicht deine momentane Stärke repräsentieren.
+Heißt also, dass du 'ne kleine Erinnerungsreise durch deine neuesten Errungenschaften machen musst, um den Wissenskristall schön voll zu bekommen. Alte Kamellen bringen nichts.
+Durch den Abschluss bestimmter Inhalte wird die entsprechende Kampferinnerung in deinem Wissenskristall gespeichert.
+Die entsprechenden Inhalte sowie der aktuelle Fortschritt können jederzeit in deinem <SheetDe(EventItem,5,2003836,1,3,1)/> eingesehen werden.
+Dieser Auftrag kann nicht wie gewohnt aus dem Archiv entfernt werden. Um den Auftrag abzubrechen, sprich Lydirceil in Trugstadt an und wähle die entsprechende Dialogoption.
+Oh, ist dir was dazwischengekommen? Mach dir nichts draus, wir haben alle Zeit der Welt.
+Du kannst den Auftrag abbrechen und entfernen, wobei sämtliche bisher gesammelten Kampferinnerungen zurückgesetzt und nicht wiederhergestellt werden können.
+Den Auftrag „Unzureichende Individualität“ entfernen?
+Möchtest du den Auftrag wirklich abbrechen?
+Wenn der Auftrag entfernt wird, werden sämtliche bisher im Wissenskristall gesammelte Erinnerungen zurückgesetzt. Fängst du den Auftrag abermals an, wirst du sie erneut beschaffen müssen.
+Auftrag endgültig abbrechen
+Man kann sich leicht verleiten lassen, zu sehr nach Perfektion zu streben, so wie bei den jetzigen Phantomwaffen<Indent/>... Aber zusammen mit deinen Erinnerungen können wir aus ihnen wahre Einzelstücke machen, die nur in deiner Hand ihre volle Macht entfalten!
+Greift ein Kämpfer zur Waffe, so begleiten ihn tiefe Emotionen<Indent/>... Lass deine Gefühle und Gedanken zum Nährboden der Stärke deiner Phantomwaffe werden!
+Pack diesen Wissenskristall randvoll mit Erinnerungen, bis er fast platzt, ja? Wird sicher nich' leicht, aber nach all der Arbeit, die wir in die Phantomwaffen gesteckt haben, können wir schlecht hier aufgeben, was?
+Ich seh's dir direkt an: Du hast alle Erinnerungen beisammen, nich' wahr? Saubere Arbeit! Wenn du jetzt noch rasch deine Phantomwaffe ablegst, kann's losgehen!
+Ich seh's dir direkt an: Du hast alle Erinnerungen beisammen, nich' wahr? Saubere Arbeit! Dann lass mich mal 'nen Blick auf den Wissenskristall werfen!
+Wenn du <SheetDe(EventItem,2,2003836,1,4,1)/> abgibst, kann Gerolt die darin gespeicherten Kampferinnerungen mit deiner Phantomwaffe verbinden und sie so zu ihrer finalen Form bringen.
+Bitte beachte, dass dabei jedoch jegliche eingesetzte Materia verloren geht.
+Hehe, der Kristall ist bis zum Bersten voll mit Erinnerungen! So ist's richtig!
+Um die in die Phantomwaffe einzuflößen, müssen wir erst wieder 'nen neuen Kern aus <Sheet(Item,50977,9)/> anfertigen, aber keine Sorge! Wir haben noch genug von letztem Mal übrig, und die alte Hexe ist eh schon reich genug!
+Mit anderen Worten: Jetzt wird der Hammer gepackt und ran ans Werk!
+So, ein neuer Kern, frisch vom Amboss! Fehlen nur noch die Erinnerungen.
+Endlich ist der Moment gekommen, die Macht meiner Sphäre zu entfalten!
+Sag, <If(PlayerParameter(4))>Abenteurerin<Else/>Abenteurer</If>. Welche Eigenschaften machen <Emphasis>deine</Emphasis> Phantomwaffe aus?
+Unzählige Kämpfe, zahllose Schlachtfelder<Indent/>... Inmitten dieser stehst du, mit deinem eigenen, einzigartigen Kampfstil. Legst du Wert auf Wendigkeit und schnelle Angriffe? Vertraust du in die Stärke eines einzelnen, wuchtigen Hiebes? Oder fokussierst du dich auf die Parade gegnerischer Attacken?
+Lass es mich wissen, sobald du die ideale Form deiner Phantomwaffe vor deinem geistigen Auge sehen kannst.
+Du kannst drei Parameter auswählen, die du deiner Phantomwaffe hinzufügen möchtest. Einer dieser Parameter wird auf einen niedrigeren Wert als die beiden anderen gesetzt.
+Wähle „Bestätigen“, wenn du die Parameterwerte entsprechend angepasst hast und mit dem Verbesserungsprozess fortfahren möchtest.
+Überlege dir deine Änderungen sorgfältig, denn jede Neuverteilung kostet dich wieder <Sheet(Item,50977,9)/>.
+O Erinnerungen der Schlacht, vielfältig in eurer Pracht<Indent/>...\nWerdet eins mit dem Phantom und entfesselt seine Macht<Indent/>...!
+Hngggggh!
+Es ist vollbracht!
+Eine von Illusionen befreite Phantomwaffe, verfeinert mit den Kampferinnerungen <If(PlayerParameter(4))>der stärksten Kämpferin<Else/>des stärksten Kämpfers</If> unserer Zeit<Indent/>...
+Das ist die finale Form der Phantomwaffen! <Clickable(<SheetDe(Item,2,IntegerParameter(1),1,1,1)/>)/>!
+Das ist die finale Form der Phantomwaffen! <Clickable(<SheetDe(Item,2,IntegerParameter(1),1,1,1)/>)/> und <SheetDe(Item,2,IntegerParameter(2),1,1,1)/>!!
+Kränkt mich zwar 'n bisschen, es zugeben zu müssen, aber allein hätt' ich das nie hingekriegt.
+Auch abgesehen von der Hölle, durch die du gehen musstest, um an das ganze Material zu kommen, hätt' ich ohne jeden Einzelnen hier nie das ganze uralte Wissen gescheit anwenden können.
+Ich find', wir sind 'n ganz ordentliches Team!
+Wer bist du denn und was hast du mit dem Gerolt gemacht, der uns den ganzen Alkohol auf der Herfahrt leer gesoffen hat und sich dann aus dem Staub machen wollte? Aber ich versteh jetzt zumindest, warum du uns von Rowenas Handelshaus empfohlen wurdest.
+Bei allem, was du hier geleistet hast, sind deine Schulden schon so gut wie getilgt, was?
+Schulden<Indent/>...?
+Ha, die hatt' ich glatt vergessen! Wenn man seine Schmiedekunst mit längst verschollenen Techniken verbessern kann, verliert man so was schnell mal aus den Augen.
+Ich kann das zwar nachvollziehen, aber trotzdem<Indent/>...
+In jedem Fall war das wirklich alles, was ich auf dieser verfluchten Insel aus den Phantomwaffen rauskitzeln kann. Jetzt liegt's an dir, das Beste aus ihnen zu machen!
+Wenn du die Parameterwerte deiner Waffe erneut anpassen möchtest, kann dir Brigid in Trugstadt mit ihrer Sphäre aushelfen.
+Das hierfür benötigte <Sheet(Item,50977,9)/> kann bei Ermina in Trugstadt durch Tausch erworben werden.
+Oh, da fällt mir ein<Indent/>... Ich sollte dem Herrn Besserwisser noch sein Messer zurückgeben. Das hat seinen Dienst immerhin erfüllt.
+Um den nächsten Auftrag freizuschalten, musst du zunächst den Kreszentia-Nebenauftrag „Wofür es sich zu träumen lohnt“ abschließen.
+Lydirceil scheint etwas Besonderes geplant zu haben.
+Lydirceil möchte zur Feier der finalen Form der Phantomwaffen ein kleines Fest abhalten, sehr zur Freude von Gerolt. Diese wird noch größer, als sich plötzlich Ermina zu Wort meldet und verkündet, dass Rowenas Handelshaus die Kosten für dieses Fest übernehmen möchte. Warte am Zielort, bis Ermina mit den Vorbereitungen für das Fest fertig ist.
+Ermina verkündet feierlich, dass durch Gerolts Leistungen auf Kreszentia dessen Schulden komplett getilgt wurden und es ihm freisteht, die Insel zu verlassen. Dieser ist überglücklich und posaunt laut umher, dass er aufgrund seines neuen Talents nun nicht mehr auf Rowenas Handelshaus angewiesen sei. Hieraufhin erklärt Archiv jedoch, dass Gerolts neues Wissen und neue Techniken lediglich dank Kreszentias Äther funktionieren und nicht außerhalb der Insel angewandt werden können. Gerolt, den dieser Schock schwer trifft, bittet Archiv zunächst, mit dem Phantom-Küchenmesser die Illusionen von ihm selbst abzuschneiden, doch bereut diese Bitte schnell, als der betrunkene Archiv ihn mit seinem Messer verfolgt. Sprich mit Lydirceil, um zu erfahren, was nun mit Gerolt passieren wird.
+Lydirceil erzählt, dass sich auch mit dem Phantom-Küchenmesser Gerolts neues Talent nicht bewahren lässt und sich somit wahrscheinlich schnell ein neuer Schuldenberg anhäufen wird. Er, Dodokkuli und Brigid werden für den Moment auf Kreszentia verweilen, solltest du also weitere Phantomwaffen anfertigen wollen, kannst du dich jederzeit an sie wenden.
+Am <SheetDe(EObj,5,2015436,1,3,1)/> warten
+Mit Lydirceil sprechen
+Pah, da will man sich über sein neuestes Meisterwerk freuen und wird stattdessen an so 'nen Dreck wie Schulden erinnert<Indent/>...
+Gemeinsam mit deiner fertigen Phantomwaffe wird die weitere Erkundung von Kreszentia bestimmt ein Kinderspiel für dich!
+Um diesen Auftrag freizuschalten, musst du zunächst den Kreszentia-Nebenauftrag „Wofür es sich zu träumen lohnt“ abschließen.
+Alle Rätsel auf Kreszentia wurden gelöst, die Expedition offiziell für beendet erklärt und die Phantomwaffen haben ihre finale Form erreicht.
+Es wird sicher noch 'ne ganze Weile dauern, bis alles zusammengepackt ist, aber Grund zum Feiern haben wir schon mehr als genug. Was haltet ihr davon, wenn wir ein kleines Fest organisieren?
+Hehe, du hast also auch endlich geschnallt, dass 'n gutes Bier zum Feierabend einfach dazugehört, was?
+Bei dir ist es deutlich mehr als eins, und nicht nur zum Feierabend<Indent/>...
+Aber solange wir es nicht übertreiben und den restlichen Expeditionsmitgliedern nicht im Weg stehen, würde ich mich gerne anschließen.
+Ich denke, niemand hat etwas dagegen, wenn wir Archiv auch einladen, oder? Der Kleine hatte es auch nicht gerade leicht, so wie ich mitbekommen habe. Und das Phantom-Küchenmesser können wir ihm dann auch zurückgeben.
+Ich finde, wir haben uns 'nen Tag verdient, um mal alle Sorgen zu vergessen und einfach Spaß zu haben!
+In diesem Fall würde unser Handelshaus gerne anbieten, die Kosten für dieses Fest zu übernehmen. Inklusive Speisen und Getränke.
+Ich wurde über die Entscheidung der Expeditionsleitung bezüglich der Funde auf Kreszentia informiert. Mag es uns zwar nicht möglich sein, Wertgegenstände von der Insel zu exportieren, ist die Teilnahme an der Expedition selbst bereits von unschätzbarem Wert für uns gewesen.
+Allem voran war unsere Vorsitzende besonders über die Neuigkeit erfreut, dass Gerolt seine Leidenschaft für das Schmieden hier neu entdecken und sein Handwerkstalent vertiefen konnte. Sie versichert, dass diese Anstrengungen entsprechend entlohnt werden sollen.
+Rowena, die alte Hexe<Indent/>... Sie kann also doch nett sein, wenn sie mal will, was?
+Wie sagt man so schön: 'nem geschenkten Chocobo sieht man nich' in den Schnabel! Jetzt wird der ganze Alkoholvorrat bis auf den letzten Tropfen leer gesoffen! Je leichter das Schiff, umso schneller die Heimfahrt!
+Wehe, du beschwerst dich später, dass es auf dem Rückweg dann nichts mehr zu trinken gibt!
+Dann werde ich mich sofort an die Vorbereitungen für die Feier setzen. Ich bitte um ein wenig Geduld.
+Hat zwar viel zu lang gedauert, aber endlich hat die alte Hexe erkannt, mit was für 'nem Genie sie es hier zu tun hat!
+Obwohl Ermina vom Handelshaus auf 'ne einsame Insel mitten im Dreieck des Todes geschickt wurde, hat sie immer professionell und entspannt ihre Arbeit erledigt. Schwer vorzustellen, dass sie wirklich nur eine normale Händlerin sein soll<Indent/>...
+Im Namen von Rowenas Handelshaus möchte ich euch erneut meine Glückwünsche für die erfolgreiche Erkundung Kreszentias sowie die Fertigstellung der Phantomwaffen aussprechen.
+Darüber hinaus steht es mir nun zu, eine weitere frohe Nachricht zu verkünden.
+Basierend auf den neuesten Berechnungen wurden mit der Fertigstellung der Phantomwaffen die letzten von Gerolts Schulden vollständig getilgt.
+Somit ist der Arbeitsvertrag von beiden Seiten erfüllt und es steht ihm frei, mit dem nächsten Schiff nach Tuliyollal zurückzukehren.
+Hah, und ich dacht' schon, die alte Hexe hätt' wieder rumgemeckert und wollte Zinsen draufschlagen. Aber so ist's doch viel besser!
+Das Angebot werd' ich mehr als dankend annehmen! Endlich runter von dieser verfluchten Insel!
+Uns würde diese Entscheidung ebenfalls freuen, da wir dich gerne auch andernorts beauftragen möchten.
+Haha, das könnt ihr euch abschminken! Ich bin auf dieser Insel zum besten Meisterschmied der Welt geworden!
+Die ganze Welt wird sich drum schlagen, mich mit meinem neuen Wissen und meinen verbesserten Techniken anzuheuern! Ich hab keinen Grund mehr, mich von der alten Hexe versklaven zu lassen!
+Hmm, ich verstehe<Indent/>...
+Ich an deiner Stelle wäre allerdings etwas vorsichtig mit solchen Aussagen<Indent/>...
+Laber keinen Müll! Was soll das denn heißen?
+Ach, ich war davon ausgegangen, dass ihr euch besser mit Kreszentias Äther auskennt als ich?
+<hicks> Ahh, ihr jungen Leute könnt auch gar nix in der Birne behalten, was? Keine Sorge, Herr Besserwisser is' immer zur Stelle! <hicks>
+Die Techniken, die du auf dieser Insel gelernt hast, funktionieren nur wegen dem besonderen Äther hier.
+Wenn der nicht mehr da ist, verpufft alles wie eine Illusion. Das betrifft nicht nur die Sphären für die ätherische Attributskompression, sondern auch deinen mit ätherischer Umwandlung verstärkten Hammer.
+Es ist mir ebenfalls nicht möglich, dich über diese Insel hinweg zu begleiten, Schmied. Nur <If(PlayerParameter(4))>dieser Abenteurerin<Else/>diesem Abenteurer</If> werde ich bei der Erschaffung von Waffen meine Macht zur Verfügung stellen.
+Nein, nein, nein! Es <Emphasis>muss</Emphasis> doch 'ne Lösung dafür geben! G-Genau, wir müssen die Illusionen von mir abschneiden, wie bei den Phantomwaffen! Dann bleibt nur mein neues Können an mir!
+Ich dachte schon, der Groschen würde nie fallen! Also dann<Indent/>...!
+Lass mich die Illusionen, die deinen Körper umhüllen, mit dem Phantom-Küchenmesser von dir trennen!
+... <hicks>!
+M-Moment, halt! Wie viel hast du denn schon gesoffen?! Bist du sicher, dass du in dem Zustand auch <Emphasis>nur</Emphasis> die Illusionen erwischt?!
+Ihr jungen Leute habt zu wenig Vertrauen und Reschpekt vor der älteren Generation. Keine Sorge, ich bin der allwissende Herr Besserwisser! Und dieses Messcher tut kein bisschen weh, egal, was es trifft<Indent/>... <hicks>!
+Lass das, du Saufkopf! Hör auf, meinen Körper will ich behalten!
+He, kann mir einer diesen betrunkenen Verrückten vom Hals schaffen?!
+Haa, haa<Indent/>... Ich bin ihn irgendwie losgeworden, aber<Indent/>... dafür bin ich jetzt wieder komplett nüchtern<Indent/>... Verdammt!
+Gerolt würde wahrscheinlich widersprechen, aber ich fand, es war eine sehr schöne Feier. Ich habe danach nochmal mit Archiv gesprochen<Indent/>- im nüchternen Zustand, versteht sich<Indent/>- und er hat uns erlaubt, das Phantom-Küchenmesser zu behalten, solange die Expedition noch mit den Abbauarbeiten beschäftigt ist.
+Wir haben dann direkt versucht, die Illusionen von Gerolt zu trennen, aber wie es aussieht, lassen sich auch auf diese Weise seine neuen Techniken nicht über Kreszentia hinaus bewahren.
+Dazu kommt noch, dass er jetzt nach Erfüllung seines Vertrags selbst für seinen Aufenthalt hier aufkommen muss. Da bahnt sich also wahrscheinlich direkt ein neuer Schuldenberg an.
+Finanziell wäre es für ihn also besser, so schnell wie möglich die Insel zu verlassen, aber ich kann auch verstehen, dass er sein neues Talent nicht einfach so aufgeben will. Er wird wahrscheinlich erst mal noch 'ne Weile hierbleiben, bis er alles verdaut hat.
+Ah richtig, fast vergessen! Archiv hat mir noch was für dich mitgegeben.
+Eine Replik des Phantom-Küchenmessers. Es kann zwar keine Illusionen zerschneiden, aber ein schönes Andenken ist es allemal, findest du nicht?
+Als Teil der Expedition werden wir hierbleiben, bis auch wirklich das letzte Zelt komplett abgebaut wurde. Wenn du also 'ne neue Waffe anfertigen oder deine jetzige anpassen willst, komm gerne jederzeit vorbei.
+Also dann, man sieht sich!
+Mit der Hilfe von Brigid können die Parameter der Phantomwaffe neu verteilt werden.
+Wünschst du eine Anpassung deiner Phantomwaffe, <If(PlayerParameter(4))>Abenteurerin<Else/>Abenteurer</If>? Solange du die nötigen Materialien besitzt, ist dies eine Leichtigkeit für mich.
+Was möchtest du tun?
+Eine Phantomwaffe anpassen
+Mehr über die Anpassung erfahren
+Nichts
+Die drei Parameter, die du deiner finalen Phantomwaffe hinzugefügt hast, können neu angepasst werden. Wie zuvor wird einer dieser Parameter auf einen niedrigeren Wert als die beiden anderen gesetzt.
+Wähle „Bestätigen“, wenn du die Parameterwerte entsprechend angepasst hast und mit dem Verbesserungsprozess fortfahren möchtest.
+Um die Parameter deiner Waffe anzupassen, brauchst du <Sheet(Item,50977,9)/>. Wäge deine Auswahl daher sorgfältig ab, bevor du sie bestätigst.
+Selbst mit Macht von meinem Ausmaß benötige ich <Sheet(Item,50977,9)/>, um deine Phantomwaffe anzupassen. Die Besorgung hiervon überlasse ich dir, <If(PlayerParameter(4))>Abenteurerin<Else/>Abenteurer</If>.
+<Clickable(<Sheet(Item,50977,9)/>)/> kann bei Ermina in Trugstadt durch Tausch erworben werden.
+Meine Macht ist einzig auf Phantomwaffen beschränkt. Sprich mit mir, sobald du die Phantomwaffe ausgerüstet hast, deren Anpassung du wünschst.
+... Es ist vollbracht. Besuche mich gerne erneut, wenn meine Macht für weitere Anpassungen vonnöten ist.
+Die Parameter der Phantomwaffe für den Job <If(LessThan(PlayerParameter(68),8))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(GreaterThan(PlayerParameter(68),18))><Sheet(ClassJob,PlayerParameter(68),0)/><Else/></If></If> wurden angepasst.
