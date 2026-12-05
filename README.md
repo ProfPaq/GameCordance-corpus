@@ -1,6 +1,6 @@
 # GameCordance corpus
 
-Aligned Japanese–English game text for the GameCordance wiki.
+Aligned game text for the GameCordance wiki, in Japanese, English, French and German where the game has them.
 
 ## Layout
 
@@ -8,9 +8,11 @@ Aligned Japanese–English game text for the GameCordance wiki.
 corpus/<Game>/qid_<File>.txt   message IDs
 corpus/<Game>/ja_<File>.txt    Japanese
 corpus/<Game>/en_<File>.txt    English
+corpus/<Game>/fr_<File>.txt    French
+corpus/<Game>/de_<File>.txt    German
 ```
 
-Line *n* of the three files in a set is the same message. Message IDs are `<File>.<text id>`, using the game's own text IDs. Line breaks inside a message are written as a literal `\n`. Inline control tags such as `<?keyicon@31?>` or `<?itemName?>` are kept as they appear in the game files.
+A game has a file only for the languages it has; a missing language shows as an empty column. Line *n* of every file in a set is the same message. Message IDs are `<File>.<text id>`, using the game's own text IDs. Line breaks inside a message are written as a literal `\n`. Inline control tags such as `<?keyicon@31?>` or `<?itemName?>` are kept as they appear in the game files.
 
 ## Search
 
@@ -21,7 +23,7 @@ python3 search.py 律 --game EldenRing --file TalkMsg
 python3 search.py 黄金律 --count
 ```
 
-The pattern is a Python regular expression. Output is tab-separated: game, message ID, Japanese, English.
+The pattern is a Python regular expression; `--lang` (ja, en, fr, de, qid) limits it to one column. Output is tab-separated: game, message ID, Japanese, English, French, German.
 
 ## Games
 
@@ -30,8 +32,11 @@ The pattern is a Python regular expression. Output is tab-separated: game, messa
 | `EldenRing` | Elden Ring, base game | [Carian Archive](https://github.com/AsteriskAmpersand/Carian-Archive) by AsteriskAmpersand (files without a suffix) | 45,089 in total |
 | `EldenRing` | Elden Ring: Shadow of the Erdtree | [Impaler's Archive](https://github.com/ividyon/Impalers-Archive) by ividyon (files ending `_dlc01`, `_dlc02`) | (included above) |
 | `DarkSouls1` | Dark Souls: Prepare to Die Edition, with Artorias of the Abyss (files ending `_Patch`) | "Dark Souls Text English/Japanese" sheet by u/kymojo, ripped with MeowMaritus' TextVessel (tab AllData_Unorganized) | 22,506 |
-
 | `DarkSouls3` | Dark Souls III with Ashes of Ariandel (`_dlc1`) and The Ringed City (`_dlc2`) | [DarkSouls3.TextViewer](https://github.com/mrexodia/DarkSouls3.TextViewer) `ds3.json` by mrexodia (v1.1, 2017) | 24,310 |
+| `FinalFantasyXIV` | Final Fantasy XIV (Global client 7.x) | [ffxiv-datamining-mixed](https://github.com/InfSein/ffxiv-datamining-mixed) by InfSein (SaintCoinach CSVs), commit of 3 Dec 2026 | 882,372 |
+| `TearsOfTheKingdom` | The Legend of Zelda: Tears of the Kingdom (v1.2.1) | [TotkText](https://github.com/sh0wer1ee/TotkText) by sh0wer1ee (MSBT dump) | 47,018 |
+| `WorldOfWarcraft` | World of Warcraft: Classic (1.12) and The Burning Crusade (files ending `_tbc`) | [pfQuest](https://github.com/shagu/pfQuest) by shagu (VMaNGOS and CMaNGOS databases, translations from MaNGOS Extras) | 84,204 |
+| `TotalWarWarhammer`, `TotalWarWarhammer2`, `TotalWarWarhammer3` | Total War: Warhammer I, II, III (English only so far) | `vanilla_english.tsv` from the [Total War Translation Hub](https://github.com/Frodo45127/total_war_translation_hub) by Frodo45127 | 52,231; 120,683; 216,121 |
 
 ### Dark Souls III notes
 
@@ -54,6 +59,36 @@ The pattern is a Python regular expression. Output is tab-separated: game, messa
 - Dropped: rows that are empty or `%null%` in both languages, FromSoftware's placeholder rows (`DLC dummy`, `(dummyText)`), and the terms of service (`ToS_win64`).
 - File names follow the game: `TalkMsg` dialogue, `*Name` / `*Info` / `*Caption` item names, short and long descriptions, `PlaceName`, `NpcName`, `EventTextFor*` prompts, `BloodMsg` message templates, `GR_*` menus and system text, `LoadingText` loading tips.
 
+### Final Fantasy XIV notes
+
+- Languages: Japanese, English, French, German. French and German start from Global client 7.41 in the source.
+- Script files: `Quest_000` … (quest dialogue and journal, split by the game's numbered quest folders), `CutScene`, `Custom` (other scripted talk), `Dungeon`, `Raid`, `Opening` and the smaller folders. Message ID = the game's text label (`TEXT_CLSALC502_02065_SEQ_01`).
+- Sheet files (`Item`, `Quest`, `Achievement`, `PlaceName`, `ENpcResident`, `BNpcName`, `Status`, `Action`, `DefaultTalk`, `Balloon`, `NpcYell` …): every text column; message ID = `<Sheet>.<row>.<column>`.
+- Dropped: rows empty in every language, rows identical in all four languages (internal labels, paths, numbers), and `<SoftHyphen/>`. Other tags are kept: `<If(PlayerParameter(4))>…<Else/>…</If>` (gendered forms), `<Sheet(...)/>`, `<Emphasis>`, `<Split(...)/>`.
+- A label can carry different text in different languages: the Japanese journal entry may be a recap where the English is a step summary (`TEXT_CLSALC502_02065_SEQ_01`).
+
+### Tears of the Kingdom notes
+
+- Languages: Japanese and English (American). No French or German in the source.
+- One file set per message folder: `EventFlowMsg` (dialogue), `ActorMsg` (names and descriptions of items, characters, enemies), `LocationMsg`, `StaticMsg`, `LayoutMsg` (menus), `ChallengeMsg` (quests), `NpcTerrorMsg`, `ShoutMsg`, `StaffRollMsg`. Message ID = `<Folder>/<MSBT file>.<label>`.
+- Furigana: `ja_` has the kanji only; `ruby_<Folder>.txt` has the same lines with the game's readings in brackets after the kanji (`話[はなし]`). Search doesn't read the ruby files.
+- Colour, size and unknown control tags are dropped; page breaks are line breaks.
+
+### World of Warcraft notes
+
+- Languages: English, French, German. WoW has no official Japanese.
+- **Not Blizzard's files.** pfQuest's data comes from emulator projects (VMaNGOS for Classic, CMaNGOS for TBC; French and German from MaNGOS Extras). Check a line against the game or Wowhead before citing it.
+- `Quests` (message IDs `Quests.<id>.Title`, `.Objectives`, `.Description`), `Items`, `Units` (NPC and creature names), `Objects`, `Zones`.
+- `_tbc` files hold only what The Burning Crusade adds or changes: entries in pfQuest's English TBC file, with the French and German TBC entries for the same IDs. French and German TBC entries with no English TBC entry are left out (they don't always match the English).
+- Placeholders kept: `$N` player name, `$C` class, `$R` race, `$G male:female;`. `$B` is a line break.
+- A French or German cell identical to the English is a shared proper name or untranslated text in the source (frequent in `Units` and `Objects`).
+
+### Total War: Warhammer notes
+
+- English only so far. French and German can be added from the game's own .loc files (RPFM export to TSV) with `tools/twloc_to_corpus.py --lang fr|de`; rows match by loc key. The games have no Japanese.
+- Message ID = the loc key. Files are grouped by the key's first word (`Character`, `Diplomacy`, `Effects`, `Missions`, `Names`, `Advice` …); small groups are in `Other`.
+- Warhammer III includes much of the text of I and II (Immortal Empires), so the same key can appear in more than one game folder.
+
 ## Rights
 
-The text belongs to FromSoftware and Bandai Namco. It is collected here for research and citation. Credit for the extraction goes to the authors of the source dumps listed above.
+The text belongs to its publishers (FromSoftware and Bandai Namco; Square Enix; Nintendo; Blizzard Entertainment; Sega, Creative Assembly and Games Workshop). It is collected here for research and citation. Credit for the extraction goes to the authors of the source dumps listed above.

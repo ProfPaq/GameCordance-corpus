@@ -8,8 +8,10 @@ Examples:
   python3 search.py "^TalkMsg\\.1002$" --lang qid
 
 The pattern is a Python regular expression. By default it is matched against
-every language column; --lang limits it to one (ja, en, or qid for message IDs).
-Output is tab-separated: game, message ID, then each language in LANGS order.
+every language column; --lang limits it to one (ja, en, fr, de, or qid for
+message IDs). Output is tab-separated: game, message ID, then Japanese,
+English, French and German, in that order. A game carries only the languages
+it has files for; the other columns are empty.
 """
 import argparse
 import os
@@ -17,7 +19,7 @@ import re
 import sys
 
 ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "corpus")
-LANGS = ["ja", "en"]
+LANGS = ["ja", "en", "fr", "de"]
 
 
 def collections(game_filter, file_filter):

@@ -48,7 +48,11 @@ jobs:
         run: bash tools/keyness/fetch_refs.sh refs
 
       - name: FromSoftware games (against each other)
-        run: python3 tools/keyness/run_corpus.py corpus --out keyness/fromsoft --langs ja,en --config none
+        # Only the FromSoftware folders; the other games in corpus/ are not part of this run.
+        run: |
+          mkdir -p ../fromsoft-corpus
+          for g in DarkSouls1 DarkSouls3 EldenRing; do ln -s "$PWD/corpus/$g" ../fromsoft-corpus/$g; done
+          python3 tools/keyness/run_corpus.py ../fromsoft-corpus --out keyness/fromsoft --langs ja,en --config none
 
       - name: Pokémon games (against the other Pokémon games)
         run: python3 tools/keyness/run_corpus.py ../poke-corpus/corpus --out keyness/pokemon
