@@ -1,0 +1,29 @@
+Sammelrate +<Value>IntegerParameter(1)</Value> %
+Sammelrate × <Value>IntegerParameter(1)</Value> 
+<If(IntegerParameter(2))>Verfügbar<Else/>Sammelrate <Value>IntegerParameter(1)</Value> %</If>
+Hochstufige +<Value>IntegerParameter(1)</Value> %
+Hochstufige × <Value>IntegerParameter(1)</Value>
+Hochstufige <Value>IntegerParameter(1)</Value> %
+Unter eigener Stufe +<Value>IntegerParameter(1)</Value> %
+Unter eigener Stufe × <Value>IntegerParameter(1)</Value>
+Unter eigener Stufe <Value>IntegerParameter(1)</Value> %
+Stückzahl +<Value>IntegerParameter(1)</Value>
+Stückzahl × <Value>IntegerParameter(1)</Value>
+Stückzahl <Value>IntegerParameter(1)</Value>
+Stückzahl +<Value>IntegerParameter(1)</Value> (steigend)
+Sammelversuche/Belastbarkeit +<Value>IntegerParameter(1)</Value>
+Sammelversuche/Belastbarkeit +<Value>IntegerParameter(1)</Value> (↑)
+Verborgene × <Value>IntegerParameter(1)</Value> %
+<If(IntegerParameter(2))>Sammlerstück<Else/>Kein Sammlerstück</If>
+Chance auf Stückzahl-Bonus +<Value>IntegerParameter(1)</Value> %
+Chance auf Stückzahl-Bonus +<Value>IntegerParameter(1)</Value> % (↑)
+Bei maximalem Sammlerwert: Erhabenheitsrate +<Value>IntegerParameter(1)</Value> %
+Bei maximalem Sammlerwert: Erhabenheitsrate +<Value>IntegerParameter(1)</Value> % (↑)
+Sammlerwert +<Value>IntegerParameter(1)</Value> (↑)
+Fachkundige Lese: Effektchance +<Value>IntegerParameter(1)</Value> (↑)
+Prüfender Blick: Effektstärke +<Value>IntegerParameter(1)</Value> (↑)
+Intuition: Effektstärke +<Value>IntegerParameter(1)</Value> (↑)
+Sammlerwert +<Value>IntegerParameter(1)</Value>
+Fachkundige Lese: Effektchance +<Value>IntegerParameter(1)</Value>
+Prüfender Blick: Effektstärke +<Value>IntegerParameter(1)</Value>
+Intuition: Effektstärke +<Value>IntegerParameter(1)</Value>

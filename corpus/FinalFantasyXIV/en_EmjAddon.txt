@@ -1,0 +1,272 @@
+East
+South
+West
+North
+Toggle Score
+Calls On
+Calls Off
+Pon!
+Chi!
+Kan!
+Riichi!
+Tsumo!
+Ron!
+Riichi
+Pon
+Chi
+Kan
+Tsumo
+Ron
+Pass
+Cancel
+Close
+Drew Nine Terminals or Honors
+Four Players in Riichi
+Triple Ron
+Four Kan Called
+Same Wind Discarded by Four Players
+Four-way Stalemate
+Draw
+Abort this hand?
+Yes
+No
+Hand aborted.
+Withdraw from the match?
+Withdraw from this ranked match?\nYou will be counted as having finished in fourth place.
+You have attained the highest rank.
+Results
+Results
+Called Tsumo
+Called Ron
+East Wind
+South Wind
+West Wind
+North Wind
+Dora
+Ura Dora
+<Value>IntegerParameter(1)</Value> Han
+<Value>IntegerParameter(1)</Value> Fu
+Next
+Mangan
+Haneman
+Baiman
+Sanbaiman
+Yakuman
+Kazoe-yakuman
+Double Yakuman
+Triple Yakuman
+Time until next hand: <Value>IntegerParameter(1)</Value>:<TwoDigitValue>IntegerParameter(2)</TwoDigitValue>
+Time until final results: <Value>IntegerParameter(1)</Value>:<TwoDigitValue>IntegerParameter(2)</TwoDigitValue>
+Match Results
+Waiting for other players
+End Match
++<Value>IntegerParameter(1)</Value>
+-<Value>IntegerParameter(1)</Value>
+▲<Value>IntegerParameter(1)</Value>
+▼<Value>IntegerParameter(1)</Value>
+<Gui(11)/> Support Features
+Pass
+Discard
+Discard
+Discard
+Kan!
+Pon!
+Chi!
+Riichi!
+Ron!
+Tsumo!
+Draw nine terminals or honors
+Pon!
+Chi!
+Kan!
+Riichi!
+Tsumo!
+Ron!
+Pon!
+Chi!
+Kan!
+Riichi!
+Tsumo!
+Ron!
+Pon!
+Chi!
+Kan!
+Riichi!
+Tsumo!
+Ron!
+Pon!
+Chi!
+Kan!
+Riichi!
+Tsumo!
+Ron!
+Pon!
+Chi!
+Kan!
+Riichi!
+Tsumo!
+Ron!
+Pon!
+Chi!
+Kan!
+Riichi!
+Tsumo!
+Ron!
+Pon!
+Chi!
+Kan!
+Riichi!
+Tsumo!
+Ron!
+Pon!
+Chi!
+Kan!
+Riichi!
+Tsumo!
+Ron!
+Pon!
+Chi!
+Kan!
+Riichi!
+Tsumo!
+Ron!
+Score
+Rank
+Time remaining: <Value>IntegerParameter(1)</Value>:<TwoDigitValue>IntegerParameter(2)</TwoDigitValue>
+East 1
+East 2
+East 3
+East 4
+South 1
+South 2
+South 3
+South 4
+One player held nine or more different types of number and honor tiles including terminals.
+Four players were in riichi.
+Three players called a winning hand at the same time.
+Four kan were formed.
+Each player discarded the same wind tile on the opening turn.
+Points Gained
+In the event of a draw, <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>any players unable to call a winning hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground> must pay points to those <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>able to call a winning hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.
+Tenpai!
+Noten...
+Total Rank Points
+Current Rank
+Until Next Rank:
+Points
+<Value>IntegerParameter(1)</Value> Each
+Honba <Value>IntegerParameter(1)</Value>
+Please wait for other players to end their turns.
+Dora (Traditional)
+Dora (Doman Mahjong)
+<If(Equal(PlayerParameter(80),0))><If(Equal(PlayerParameter(78),3))>control<Else/>Ctrl</If><Else/><CommandIcon(15)/></If>:  Show Point Difference
+Rating: <Value>IntegerParameter(1)</Value>
+Time remaining until new hand: <Value>IntegerParameter(1)</Value> minutes
+Time remaining until new hand: Less than one minute
+One hand remaining
+Final hand
+<If(Equal(PlayerParameter(80),0))><If(Equal(PlayerParameter(78),3))>control<Else/>Ctrl</If><Else/><CommandIcon(15)/></If>: Check Discarded Tiles
+Quadruple Yakuman
+Time remaining:
+Furiten: Prevents you from calling ron because a tile in your discard pile could have been used\nto complete a winning hand, or you missed the chance to call a winning hand.\nYou may also be subject to furiten if you are in tenpai with an open hand but no guaranteed yaku.
+Auto-declare winning hand: ON
+Auto-declare winning hand: OFF
+Opponent List
+View Opponent List
+Rtg: <Value>IntegerParameter(1)</Value>
+Win with a drawn tile, without calling pon or chi.
+Win after calling riichi.
+Win on the turn after calling riichi.
+Win with the replacement tile after forming a kan.
+Win with a tile used by an opponent to form a kan.
+Win by drawing the last tile of the hand.
+Win by claiming the last tile of the hand.
+Win with a hand that consists of straights and a pair that does not use yaku tiles, and can be completed with two or more types of tile.
+Win with only number tiles and no terminals.
+Win with only number tiles and no terminals.
+Win with two identical straights of the same numbers in the same suit.
+Win with a yaku tile.
+Win with a triplet (or kan) of east wind yaku tiles.
+Win with a triplet (or kan) of south wind yaku tiles.
+Win with a triplet (or kan) of west wind yaku tiles.
+Win with a triplet (or kan) of north wind yaku tiles.
+Win with east round and east seat tiles.
+Win with south round and south seat tiles.
+Win with west round and west seat tiles.
+Win with north round and north seat tiles.
+Win with a triplet (or kan) of white dragon yaku tiles.
+Win with a triplet (or kan) of green dragon yaku tiles.
+Win with a triplet (or kan) of red dragon yaku tiles.
+Awards bonus han but is not a yaku by itself.
+Declare riichi on the first turn, then win immediately after.
+Win with the same straight in each suit.
+Win with three straights of the same suit, forming 1, 2, 3, and 4, 5, 6, and 7, 8, 9.
+Win with all melds containing terminals or honor tiles.
+Win with four triplets (or kan) and a pair.
+Win with three triplets of the same number in each suit.
+Win with four triplets (or kan) and a pair all containing only terminals or honor tiles.
+Win with three triplets (or kan) without calling pon. 
+Win with three kan.
+Win with two triplets and a pair of dragon tiles.
+Win with seven pairs.
+Win with terminals in each meld.
+Win with two sets of two identical straights.
+Win using only number tiles from one suit and honor tiles.
+Win using only number tiles from one suit.
+After all tiles have been drawn, win by having discarded only terminals and honor tiles.
+(Yakuman) The dealer wins on the first tile drawn.
+(Yakuman) Any non-dealer wins on the first tile drawn.
+(Yakuman) Form a hand using only number tiles from one suit, where it is possible to call a winning hand using any number.
+(Yakuman) Form a hand using only number tiles from one suit, calling a winning hand using any number.
+(Yakuman) Win with three triplets of dragon tiles.
+(Yakuman) Win with four triplets of wind tiles.
+(Yakuman) Win with three triplets and a pair of wind tiles.
+(Yakuman) Win with four triplets (or kan) without calling pon.
+(Yakuman) Win with four triplets (or kan) without calling pon, winning on the tile that completes a pair.
+(Yakuman) Win with four kan.
+(Yakuman) Win with only honor tiles.
+(Yakuman) Win with four triplets (or kan) containing only terminals.
+(Yakuman) Win using only green tiles.
+(Yakuman) Win with all terminals and each type of honor tile.
+(Yakuman) Win with all terminals and each type of honor tile, winning on the tile that completes a pair.
+Awards bonus han but is not a yaku by itself.
+Awards bonus han but is not a yaku by itself.
+(Yakuman) Win with three triplets of dragon tiles. If another player allowed the third triplet to be called, they must pay a penalty.
+(Yakuman) Win with four triplets of wind tiles. If another player allowed the fourth triplet to be called, they must pay a penalty.
+Characters (1)
+Characters (2)
+Characters (3)
+Characters (4)
+Characters (5)
+Characters (6)
+Characters (7)
+Characters (8)
+Characters (9)
+Dots (1)
+Dots (2)
+Dots (3)
+Dots (4)
+Dots (5)
+Dots (6)
+Dots (7)
+Dots (8)
+Dots (9)
+Bamboo (1)
+Bamboo (2)
+Bamboo (3)
+Bamboo (4)
+Bamboo (5)
+Bamboo (6)
+Bamboo (7)
+Bamboo (8)
+Bamboo (9)
+East Wind
+South Wind
+West Wind
+North Wind
+White Dragon
+Green Dragon
+Red Dragon
+Characters (5)
+Dots (5)
+Bamboo (5)

@@ -1,0 +1,344 @@
+テスト用トークテキスト1
+テスト用トークテキスト2
+テスト用トークテキスト3
+テスト用トークテキスト4
+テスト用トークテキスト5
+La guilde des aventuriers m'a chargé de superviser les “opérations de guilde”, des missions difficiles à accomplir par une seule personne. 
+C'est la première fois que vous entreprenez une opération de guilde<Indent/>? Il s'agit de missions délicates pour lesquelles la coopération de plusieurs personnes est nécessaire. 
+Ce sont des demandes spéciales émanant d'organismes de la Cité ou encore de particuliers vivant dans les environs. C'est l'occasion idéale de tester l'aptitude des aventuriers à collaborer et coordonner leurs efforts pour accomplir quelque chose ensemble<Indent/>!
+Bien sûr, les braves qui se portent volontaires voient leurs efforts récompensés en cas de réussite de la mission. Il y a même un petit plus lorsqu'une mission est accomplie pour la première fois. 
+La guilde des aventuriers m'a chargé de superviser les “opérations de guilde”, des missions difficiles à accomplir par une seule personne. 
+Je regrette, mais vous semblez encore manquer d'expérience pour qu'on vous confie une opération. Revenez me voir après un peu plus d'entraînement.
+Quoi<Indent/>? Nous sommes en pleine mission<Indent/>! Ne me dites pas que vous voulez abandonner et annuler votre participation<Indent/>?
+Beau travail. Voici une récompense proportionnelle à vos résultats.
+Vous avez rempli la mission haut la main. Voici votre récompense, avec un petit extra pour récompenser vos efforts.
+Hé<Indent/>! Votre sac est plein<Indent/>!
+Je distribue les récompenses. Restez ici un moment.
+Formez les rangs et tenez-vous prêts<Indent/>!
+Salutations, aventuri<If(PlayerParameter(4))>ère<Else/>er</If>. J'ai pour mission de recruter des volontaires pour des missions particulières appelées “opérations de guilde”.
+Je vois que c'est la première fois que vous y participez. Laissez-moi donc vous expliquer en quoi cela consiste.
+Les opérations de guilde mettent à l'épreuve votre capacité à coopérer avec des équipiers pour surmonter des obstacles relativement difficiles.
+La tâche est ardue, mais les récompenses en valent la peine. Et vous contribuez en même temps à préserver la sécurité des habitants d'Éorzéa. Alors, qu'en dites-vous<Indent/>?
+Salutations, aventuri<If(PlayerParameter(4))>ère<Else/>er</If>. J'ai pour mission de recruter des volontaires pour des missions particulières appelées “opérations de guilde”.
+À voir votre accoutrement, j'ai bien peur que vous ne soyez pas à la hauteur des tâches que j'ai à proposer... Je vous suggère de revenir une fois que vous aurez acquis davantage d'expérience au combat.
+Que se passe-t-il<Indent/>? Nous sommes en pleine mission<Indent/>! Ne me dites pas que vous voulez abandonner...<Indent/>?
+C'est du bon travail. Je suppose que vous désirez recevoir votre récompense immédiatement<Indent/>? Très bien, vous l'avez amplement méritée.
+Quelle performance<Indent/>! Vous alors, vous savez vous débrouiller sur le champ de bataille. Tenez, voici pour récompenser vos exploits. J'espère que vous nous ferez l'honneur de participer de nouveau<Indent/>!
+On dirait que votre sac est plein à craquer. Avez-vous déjà pensé à engager un servant<Indent/>?
+Je suis en train de m'occuper d'un de vos équipiers. Attendez donc que j'aie terminé.
+Du calme, aventuri<If(PlayerParameter(4))>ère<Else/>er</If>. Vos alliés ne sont pas encore arrivés.
+Tiroro Tiro, à votre service<Indent/>! Enfin... c'est vous qui allez être à mon service, si vous acceptez de participer à une “opération de guilde”.
+Que sont les opérations de guilde, vous dites<Indent/>? Eh bien ce sont des missions émises par la guilde des aventuriers, d'une dimension supérieure aux mandats classiques.
+Les tâches dont vous devrez vous acquitter ne sont pas aisées, loin de là. Toutes requièrent une coordination parfaite avec vos équipiers sur le champ de bataille.
+Et qu'est-ce que vous avez à y gagner, à part ma reconnaissance<Indent/>? Gloire, fortune, le topo habituel.
+Tiroro Tiro, à votre service<Indent/>! Enfin... c'est vous qui allez être à mon service, si vous acceptez de participer à une “opération de guilde”.
+Attendez un peu<Indent/>! Maintenant que je vous regarde d'un peu plus près, je ne vous pense pas en mesure d'être au service de qui que ce soit. Allez donc vous aguerrir davantage et nous en reparlerons.
+Qu'est-ce que vous faites à discuter en pleine mission<Indent/>? Non... Ne me dites pas que vous voulez jeter l'éponge<Indent/>?
+Félicitations, aventuri<If(PlayerParameter(4))>ère<Else/>er</If>, vous vous en êtes admirablement sorti<If(PlayerParameter(4))>e<Else/></If><Indent/>! Voici la récompense que je vous avais promise.
+Ça alors, quelle démonstration<Indent/>! Tenez, voici votre compensation, avec un petit supplément pour vous encourager à revenir nous prêter main-forte.
+Non mais regardez donc votre sac, les coutures sont sur le point de lâcher<Indent/>! Un conseil, allez le vider un peu.
+Je n'ai que deux bras<Indent/>! Faites la queue, comme vos compagnons. 
+La mission débutera lorsque votre équipe sera au complet.
+Pshhh... Pshhh...<Indent/>! Les amis de Brayflox sont en danger<Indent/>! Les aventuriers prennent cette clef et ouvrent la porte<Indent/>!
+Pshhh... Les aventuriers doivent ouvrir la porte<Indent/>! Vite<Indent/>!
+<If(LessThan(PlayerParameter(11),12))><If(LessThan(PlayerParameter(11),4))>Bonsoir<Else/>Bonjour</If><Else/><If(LessThan(PlayerParameter(11),17))>Bonjour<Else/>Bonsoir</If></If> <If(PlayerParameter(4))>ma<Else/>mon</If> ch<If(PlayerParameter(4))>ère<Else/>er</If> con<If(PlayerParameter(4))>sœur<Else/>frère</If>. Je suis Sidonia, il m'incombe de confier à ceux qui le désirent des opérations de guilde particulièrement difficiles, pour lesquelles il est conseillé d'agir à plusieurs.
+As-tu déjà accompli des missions de ce genre auparavant<Indent/>? Si ce n'est pas le cas, je tiens à souligner le fait qu'elles requièrent une parfaite cohésion entre les gens qui y participent pour les mener à bien. Hors de question d'agir en solitaire.
+J'en connais quelques-uns qui n'ont pas écouté mes avertissements et ont voulu faire les fiers en combattant à part. Autant te dire qu'ils n'avaient pas de quoi se pavaner lorsqu'on a dû les secourir en urgence. Non, je tiens à le répéter, la coopération entre équipiers est le maître-mot des opérations de guilde<Indent/>!
+Bien sûr, toute réussite est récompensée à la hauteur du défi qui a été relevé. La guilde des aventuriers a même prévu une prime pour ceux qui effectuent avec succès une de ces missions.
+<If(LessThan(PlayerParameter(11),12))><If(LessThan(PlayerParameter(11),4))>Bonsoir<Else/>Bonjour</If><Else/><If(LessThan(PlayerParameter(11),17))>Bonjour<Else/>Bonsoir</If></If> <If(PlayerParameter(4))>ma<Else/>mon</If> ch<If(PlayerParameter(4))>ère<Else/>er</If> con<If(PlayerParameter(4))>sœur<Else/>frère</If>. Je suis Sidonia, il m'incombe de confier à ceux qui le désirent des opérations de guilde. 
+Je crains toutefois que tu ne manques encore un peu d'expérience pour pouvoir participer à des missions aussi risquées. Reviens me voir lorsque tu te seras un peu aguerri<If(PlayerParameter(4))>e<Else/></If>.
+Hmm...<Indent/>? Y a-t-il un problème dans l'exécution de l'opération que je t'ai confiée<Indent/>? Tu peux bien sûr choisir de jeter l'éponge. Il n'est jamais trop tard pour abandonner, si on n'est pas sûr de ses chances de réussite.
+Je vois que toi et tes camarades avez mené cette opération à bien. Bravo<Indent/>! Tu amplement mérité ta récompense.
+Fantastique<Indent/>! Je savais que tu réussirais cette opération. Tu as même mérité une prime en plus de la récompense promise pour ce travail. J'espère te revoir bientôt.
+Attends un petit peu... Ton sac a l'air d'être plein à craquer. Fais donc un peu le tri là-dedans si veux que je te donne ton dû.
+Hé<Indent/>! Pas la peine de te presser autant<Indent/>! Attends un peu que tes camarades aient tous reçu leur récompense.
+Je comprends ton empressement, mais il vaut mieux que tes camarades soient tous prêts avant de te lancer dans cette opération. Laisse-leur donc le temps de se préparer comme il faut.
+Salut. Moi, c'est Archimbalt. J'suis ici pour refiler des opérations de guilde à ceux qui pensent en avoir assez dans l'pantalon pour les faire.
+Mais dis-moi, tu sais au moins c'que c'est<Indent/>? Ce genre de missions est pas pour les trouillards, ni même les têtes brûlées qui croient pouvoir tout faire tout seul.
+Non, non, tu peux m'faire confiance quand j'te dis qu'il faut un groupe soudé et bien organisé pour les effectuer. Sinon, tu peux être sûr<If(PlayerParameter(4))>e<Else/></If> qu'il y aura des bobos.
+Par contre, ce qui est chouette, c'est que ce genre de travail est bien payé en cas de réussite. Et puis, la guilde des aventuriers a même prévu un p'tit plus pour ceux qui font une opération pour la première fois.
+Salut. Moi, c'est Archimbalt. J'suis ici pour refiler des opérations de guilde à ceux qui pensent en avoir assez dans l'pantalon pour les faire.
+Écoute, t'as pas encore l'air d'être taillé<If(PlayerParameter(4))>e<Else/></If> pour ce genre de boulot. Si tu veux un conseil, va rouler ta bosse ici et là, vois du pays, et reviens me causer quand t'auras un peu plus d'expérience.
+Eh ben, cette opération de guilde, ça doit être fastoche pour toi si t'as l'temps de venir causer avec moi... Oh, mais je suis bête<Indent/>! T'es venu<If(PlayerParameter(4))>e<Else/></If> m'dire que c'était trop dur et que tu voulais abandonner, c'est ça<Indent/>?
+Y a pas à dire, j'suis impressionné par la façon dont toi et tes camarades avez su travailler la main dans la main. Tiens, voilà ta récompense. Tu l'as bien méritée.
+Chapeau<Indent/>! Tes camarades et toi, vous m'avez fait une démonstration de travail d'équipe<Indent/>! Tiens, voilà ta récompense... et aussi un petit bonus<Indent/>!
+Bon, je remarque que tu sais bien t'battre... mais pour ce qui est de ranger tes affaires, t'es pire qu'un Gobelin manchot<Indent/>! Fais-moi un peu le tri dans ton barda si tu veux ta récompense.
+Minute, papillon<Indent/>! J'ai pas fini d'filer leur récompenses à chacun. Tu vas attendre sagement ici.
+Hé, y a pas l'feu au lac<Indent/>! Attends donc que tes camarades aient fini de s'préparer.
+J'ai observé votre combat. C'est du bon boulot<Indent/>! Je consens à vous laisser avancer plus loin dans l'arène.
+Remarquable<Indent/>! À présent, continuez pour la suite des joutes<Indent/>!
+L'heure du combat a sonné<Indent/>!
+Les spectateurs du Colisée adorent les cyclopes<Indent/>! J'espère que vous les aimez, vous aussi, car vous allez avoir la chance d'en affronter un très beau spécimen, parole d'expert.
+Oh, je vois que les cyclopes ne vous posent pas de problème. Vous savez vous battre<Indent/>!
+Vous êtes allé<If(PlayerParameter(4))>e<Else/></If> plus loin que je ne l'imaginais. Maintenant, vous allez devoir affronter le terrible Catoblépas<Indent/>! Attention à son œil du malin...
+Alors comme ça, même le Catoblépas n'a pas su vous tenir tête... Beaucoup de nos gladiateurs n'ont pas demandé leur reste face à lui<Indent/>!
+Impressionnant<Indent/>! Très peu d'aventuriers arrivent jusqu'ici en vie<Indent/>! Mais attention, le pire est encore à venir<Indent/>! Cette fois, ce sera une véritable mêlée au sens martial du terme<Indent/>!
+Ça alors, je n'en reviens pas<Indent/>! Vous n'avez pas sourcillé contre ces guerriers de premier ordre. C'est remarquable<Indent/>! L'intensité du combat m'a même fait tressaillir d'excitation<Indent/>!
+Se déplacer vers le point de départ de l'aire d'entraînement n°2<Indent/>?
+Se déplacer vers le point de départ de l'aire d'entraînement n°3<Indent/>?
+Bienvenue, courageux gens d'en bas<Indent/>! Prenez <SheetFr(EventItem,6,2001568,2,1)/><Indent/>! Donnez-les en offrande aux autels des nuages et laissez le vent et l'eau vous guider<Indent/>!
+Tu es prêt<If(PlayerParameter(4))>e<Else/></If><Indent/>? On peut y aller<Indent/>?
+Laisse-moi te donner ta récompense en tout cas. Et essaie de repenser à ce que tu viens d'apprendre quand tu mèneras un vrai combat<Indent/>!
+Tu n'as qu'un mot à dirrre et on y va<Indent/>!
+Vous allez voir, tout va bien se passer. Pouvons-nous y aller<Indent/>?
+C'est sur moi que tu comptes taper ou tu as juste envie d'abandonner<Indent/>?
+Bah alorrrs, l'exercice n'est pas terminé<Indent/>! Tu préfères qu'on laisse tomber pour le moment<Indent/>?
+Vous avez mauvaise mine... Préférez-vous reporter cet exercice à plus tard<Indent/>?
+Quoi qu'il en soit, tu as bien mérité ce petit quelque chose. N'oublie pas de mettre en pratique ce que tu viens d'apprendrrre<Indent/>!
+Vous avez compris l'enseignement d'aujourd'hui<Indent/>? Dans ce cas, il ne vous reste plus qu'à reproduire ce schéma en équipe<Indent/>!
+Commencer l'exercice<Indent/>?
+Abandonner l'exercice<Indent/>?
+Tu t'es bien débrouillé<If(PlayerParameter(4))>e<Else/></If><Indent/>! J'en ai pas vu beaucoup, des novices qui ont terminé l'exercice final. Laisse-moi te faire un cadeau qui prouvera aux autres que tu as réussi.
+Tu t'es remarquablement bien battu<If(PlayerParameter(4))>e<Else/></If>. Il ne me rrreste plus qu'à te donner l'ultime récompense.
+J'étais sûre que vous triompheriez<Indent/>! Je n'ai plus qu'à vous remettre la plus belle de nos récompenses.
+Bien joué<Indent/>! Tu as compris le but de cet exercice<Indent/>? Quand on sent que l'ennemi va attaquer, il vaut mieux sortir de la zone qui va être touchée.
+Il y a même des fois où ça te sauvera la vie. Alors, ne joue pas les héros capables de tout encaisser, et n'oublie pas d'esquiver quand c'est possible<Indent/>!
+Les coups des ennemis peuvent vraiment faire trrrès mal. Un bon aventurier sait reconnaître le moment où son adversaire s'apprête à l'attaquer.
+Et heureusement parce que sinon, ça pourrait lui coûter la vie. Alors esquive les assauts lorrrsque tu le peux.
+Un bon aventurier sait quand un ennemi va l'attaquer et prend soin d'esquiver les coups. Après tout, qui sait avec quelle force l'adversaire va frapper<Indent/>?
+Certains assauts sont meurtriers... Un combattant chevronné cherche toujours à les éviter<Indent/>!
+L'enchaînement que je viens de t'apprendre permet de s'attirer beaucoup de haine de la part de ton ennemi.
+N'hésite pas à le refaire quand tu n'as qu'un adversaire. Ça te permettra de vite devenir sa bête noire.
+Les combinaisons de coups permettent de s'attirer les foudres de ses ennemis et de devenir leur bête noire. Je pense que tu l'as bien compris.
+Et ça tombe plutôt bien puisqu'un défenseur est censé encaisser les coups à la place de ses camarades<Indent/>!
+Quand tu affrontes plusieurs ennemis, il faut essayer de les rassembler à un même endroit et utiliser des attaques qui touchent la zone où ils se trouvent.
+Quand tu dois gérer plus d'un adversaire, essaie toujours de les pousser à se regrouper.
+C'est en adaptant ta tactique au nombre d'ennemis à combattre que tu seras <If(PlayerParameter(4))>la<Else/>le</If> plus efficace au sein de ton équipe.
+Tu auras parfois beaucoup d'ennemis à gérer. Ne perds pas ton temps à courir aux quatre coins du champ de bataille. Si tu peux leur faire remarquer ta présence en les attaquant à distance, ne te gêne pas. Ils rappliqueront certainement pour en découdre<Indent/>!
+En deux mots, il faut toujours s'adapter à la situation, et ne jamais oublier qu'il est parfois inutile de se jeter tête baissée dans la bataille.
+Tu n'as pas paniqué devant les renforts, et tu n'as pas oublié de t'attirer leur inimitié. Je suis fier de toi<Indent/>!
+Quand on combat au sein d'une équipe, tous les aventuriers n'ont pas le même rôle. Nous, on est des attaquants, mais il existe des défenseurs, qui sont là pour nous prrrotéger.
+Ils tapent beaucoup moins forts que nous, mais ce sont des alliés précieux. Et ce n'est qu'en travaillant en bonne entente avec eux qu'on finit par avoir le dessus sur nos adversairrres. Même quand ce sont de gros costauds. Ne l'oublie jamais<Indent/>!
+Un bon attaquant se joint toujours à ses alliés dans la bataille, car en portant des coups il peut s'attirrrer les foudres d'un adversaire et devenir sa cible.
+Un équipier efficace, c'est quelqu'un qui ne se la joue pas solo. Les combats tournent toujours au vinaigre quand on ne veut pas écouter ses camarades.
+Si on se bat sans esquiver les attaques, il ne faut pas s'étonner d'être le premier à mordre la poussièrrre.
+C'est bien de blesser l'ennemi, mais c'est encore mieux de rester en vie<Indent/>! Alors on esquive, et on attaque... On esquive, on attaque. Et on recommence autant de fois que nécessairrre<Indent/>!
+Tu l'as sans doute remarrrqué, mais les soigneurs sont au moins aussi importants que les défenseurs. Les uns nous gardent en vie pendant que les autres nous protègent... Sans eux, nous ne serions rien<Indent/>!
+Le mieux qu'on puisse faire pour leur montrer notre gratitude, c'est de combattre au maximum de nos capacités et de faire en sorte que le combat ne s'éterrrnise pas trop.
+Comme tu as pu t'en rrrendre compte, la donne peut vite changer en plein combat. Si un mécanisme permet à ton équipe de reprendre le dessus, alors il ne faut pas hésiter une seconde et aller l'activer.
+Bien se battre ne suffit pas si la situation a basculé en la faveurrr de l'adversaire. Il faut rester attenti<If(PlayerParameter(4))>ve<Else/>f</If> et réacti<If(PlayerParameter(4))>ve<Else/>f</If><Indent/>!
+Les soigneurs doivent s'assurer que leurs équipiers sont en état de se battre tout au long du combat.
+Rien ne vous empêche de vous joindre à la bataille si tout le monde va bien, mais surveillez leur état de santé, car votre priorité est de faire en sorte qu'ils se portent comme des charmes.
+Votre équipe comptera parfois plus d'un aventurier à soigner. À vous de choisir celui qui doit l'être en priorité.
+Cet exercice vous a appris à évaluer la situation et à observer comment les choses évoluent sur le champ de bataille. Faites attention, car une erreur de jugement pourrait coûter très cher à votre équipe.
+Vous rencontrerez des ennemis assez rusés pour attaquer les soigneurs qui travaillent en arrière-ligne. Dans ce cas, pas de panique. Évitez les attaques et continuez à vous occuper de vos alliés.
+Tiens, c'est une pièce d'équipement pour défenseur. Si tu en souhaites une pour attaquant ou soigneur, je te conseille de t'adresser à mes collègues et d'effectuer leurs exercices.
+Bien, pour la peine, je vais te donner une pièce d'équipement pour attaquant. Si tu en veux une pour défenseur ou soigneur, adresse-toi à mes collègues et fais les exerrrcices qu'ils proposent.
+Tous ces efforts vous ont donné le droit à une pièce d'équipement pour soigneur. Si vous en voulez une pour défenseur ou attaquant, je vous conseille de vous adresser à mes collègues et de faire leurs exercices.
+Je suis pilote d'aéronef pour le compte de la maison Haillenarte. Mon rôle est de vous assister dans votre exploration du Diadème en vous offrant des récompenses pour vous remercier de votre collaboration.
+Quelle trouvaille me rapportez-vous là<Indent/>?
+Voyons voir... Oui, c'est bien ce qu'il me faut. Un grand merci à vous, aventuriers<Indent/>!
+Merci encore pour votre aide. Le Diadème est un archipel vaste qui regorge de créatures et de matériaux dont nous ne savons pas grand-chose à ce jour. Il ne fait aucun doute que lorsque nous les connaîtrons mieux, nous pourrons en tirer un profit non négligeable.
+Les bons aventuriers ne repartent jamais les mains vides<Indent/>!
+Ce gouffre... Ce serait une manifestation de mon appréhension<Indent/>? Bon sang, je dois me rappeler, peu importe la douleur...
+Que dites-vous à Cid pour stimuler sa mémoire<Indent/>?
+À quoi ressemblait la cité en elle-même<Indent/>?
+Comment les Impériaux voyaient ces expériences<Indent/>?
+Hmm... Cette route de pavés bleus filait encore plus loin... La tour et les installations militaires mises à part, un style architectural traditionnel primait dans la cité.
+Ils avaient conscience de leur importance. Je me souviens que les soldats étaient à cran...
+Je crois... Je crois que ça commence à me revenir... Laisse-moi me concentrer un instant<Indent/>!
+Désolé. Je fais de mon mieux, mais ça ne veut pas me revenir... Hmm, si seulement je pouvais trouver quelque chose pour stimuler ma mémoire...
+Vous avez trouvé des débris d'armes magitek et des armes de fantassins usées<Indent/>? Mais oui, bien sûr<Indent/>! C'était ce jour-là<Indent/>!
+Accès au système d'entraînement autorisé...\nQuitter le guide de pilotage<Indent/>?
+Quitter la mission en cours<Indent/>?
+Tu n'as pas sué une goutte. Peu importe, cette mise en jambe t'aura fait comprendre les règles. Nous poursuivrons ainsi jusqu'au Capitole.
+Que dites-vous<Indent/>?
+Tu veux me torturer, c'est ça<Indent/>?
+C'est mal... Je n'aurais pas dû...
+Que vas-tu imaginer là<Indent/>? Ne t'ai-je pas dit que leur apparence importait peu<Indent/>? Qu'il ne s'agit que de vulgaires monstres<Indent/>?
+Des états d'âme<Indent/>? Surprenant. Tu es pourtant toujours <If(PlayerParameter(4))>la première<Else/>le premier</If> à te jeter dans la mêlée sans réfléchir.
+Nous sommes encore loin de tes limites. Hmm, tu es hors d'atteinte pour des <Emphasis>monstres</Emphasis> aussi faibles qu'eux. À vrai dire, même mes mots ne t'atteignent pas. Je comprends, tu sais<Indent/>? Après tout, tu es <If(PlayerParameter(4))>une héroïne<Else/>un héros</If>. Tes idéaux et ceux de tes ennemis vous séparent, et rien ni personne ne saurait les réconcilier. Tu as fait face à ce genre d'adversaires maintes et maintes fois, n'est-ce pas<Indent/>? Et immanquablement, tu t'es dit en les regardant<Indent/>: “Seul l'un d'entre nous peut espérer une fin heureuse. Et peu importe pour quoi eux se battent, du moment que nous sommes victorieux. Que notre idéal triomphe.”
+C-c'est faux<Indent/>! Parfois, nous nous rapprochons<Indent/>!
+Toi et moi semblons nous diriger vers cette issue...
+Pas quand ton idéal est vraiment en jeu<Indent/>! Car si un brin de compassion suffisait à y renoncer, ce serait admettre qu'il n'en vaut pas la peine<Indent/>!
+En effet... Et mon idéal triomphera, tu peux en être certain<If(PlayerParameter(4))>e<Else/></If>.
+●（しかし、これらの逆境を跳ね返してきた事実……\n精神的、肉体的強靭さは目を見張るものがある……\n侮れんな……）
+Qu'as-tu ressenti jusqu'ici en te remémorant ces moments marquants de ta vie<Indent/>? J'espère que certains de mes figurants étaient chers à tes yeux. Pense à l'affection que tu leur portes. Nous, Asciens, portons cette même affection envers les habitants du monde originel.\nNous voulons les sauver afin de ne pas les perdre à jamais... Oui... À mes yeux, ils étaient... Ils étaient...
+En profiter pour dégainer
+Attendre qu'Elidibus finisse sa phrase
+Hmpf<Indent/>! Pas si vite<Indent/>! Je veux te voir terrasser encore quelques monstres avant de t'affronter moi-même.
+Hmpf... Peu importe... Je ne suis pas venu te trouver pour discuter avec toi, mais pour évaluer ta force. Poursuivons.
+Hmpf... Peu importe... Je ne t'ai pas trouvé<If(PlayerParameter(4))>e<Else/></If> pour discuter avec toi, mais pour évaluer ta force. Poursuivons.
+Hmm, ma création a perdu forme... Pour ma défense, il est ardu de se mettre à la place d'un monstre comme lui.
+●無論、必要であればいつまでも。
+●争いをなくすためがんばっている。
+●所詮、君だって争いたいだけじゃないのか。\nあきれるぞ。
+●君が生きているうちに終わらんだろう。\n頭が悪いのか？
+Nous n'en finirons jamais si nous continuons comme ça, et nous voilà déjà au Capitole. Passons au niveau supérieur.
+●（この程度の揺さぶりでは、顔色一つ変えないか……\n少しは反応してくるものだと思ったのだがな。）
+Mais même un monstre peut compter parmi les amis de quelqu'un. Voilà ce que je voulais te faire comprendre.
+Sans même te poser la question si les monstres que tu terrasses sont chers aux yeux de qui que ce soit...
+●未使用●わかるとも、なにせ君は英雄だ。\nどうあっても意見が異なる……いくら話しても納得できない……\nそんな相手と、もう何度も向き合ってきたのだろう。
+●未使用●そこには皆が幸せな決着など在り得ない。\n斃す相手の事情など、しがらみにしかならない。\n必要なのはただ……己の譲れない信念を、護り抜くことだ。
+Je développerai au mieux mon potentiel pour accomplir mes objectifs, car tel est le rôle d'Elidibus...
+À cette fin, je vais évaluer tes capacités, te meurtrir et m'assurer que tu ne te relèves plus. Tout cela, sans jamais accorder ne serait-ce qu'une pensée pour ce que tu cherchais à accomplir...
+Nous, Asciens, portons cette même affection envers les habitants du monde originel. Nous voulons les sauver afin de ne pas les perdre à jamais... Oui... À mes yeux, ils étaient...
+Ils étaient...
+Elidibus semble perdu dans ses pensées...
+Haaa... Haaa... Quelle chance... Je ne pensais pas qu'il restait d'autres personnes saines d'esprit ici... Ils m'ont bien eu, je ne peux plus bouger...
+La faucheuse magitek endommagée dehors est à moi... Elle ne peut plus bouger mais son armement est toujours opérationnel. Tiens, voilà la clef d'activation.
+Je vais rester ici et attendre les secours... Je compte sur toi pour tracer un chemin à travers les lignes ennemies et appeler des renforts.
+Il te faudra faire le plein de céruleum pour qu'elle démarre, mais tu devrais en trouver dans les carcasses aux alentours... Allez file, je compte sur toi<Indent/>!
+Le soldat subjugué a rendu son dernier souffle...
+Inspecter la dépouille du soldat
+Offrir une prière
+Le soldat subjugué avait sur lui une potion militaire<Indent/>!
+Vous offrez un dernier hommage à cette pauvre victime des Télophores...
+Dans cette bataille, vous ne pourrez pas déployer votre force habituelle. Vous devriez éviter autant que possible les combats afin de rejoindre rapidement le camp Bris-de-glace.
+Si jamais vous vous faites repérer, les soldats ennemis et armes magitek automatiques vous traqueront sans relâche. Ces dernières sont particulièrement puissantes et pourront difficilement être vaincues dans votre état actuel.
+Vous pouvez utiliser des potions militaires pour restaurer vos PV, mais il n'est possible que d'en transporter un nombre limité. Cependant, vous pourrez en trouver d'autres en fouillant les soldats et armes magitek aux alentours.
+Que voulez-vous faire<Indent/>?
+Vous n'avez rien trouvé d'utile...
+Si seulement vous étiez dans votre propre corps, vous auriez peut-être pu le sauver...
+Voilà l'endroit parfait pour chasser cette chimère. Récupérons un peu de viande de myrmidon pour l'attirer.
+Profites-en pour t'habituer aux techniques de faucheur<Indent/>! Les âmes de tes victimes vont te servir à appeler ton avatar.
+Pour invoquer son avatar, le faucheur doit d'abord remplir sa “Jauge des âmes”.
+Pour cela, il peut réaliser des combos à partir de “Tranchage” ou utiliser “Tranchage animique”.
+La maîtrise de son avatar est la clef pour révéler toute la puissance du faucheur. Vas-y, je te regarde.
+Argh... Je suis trop blessé pour pouvoir bouger... Je compte sur toi pour tracer un chemin à travers les lignes ennemies et pour appeler des renforts.
+Si vous souhaitez revoir notre plan une dernière fois, c'est le moment ou jamais... Et si vous êtes prêt à partir, faites-le moi savoir.
+Que voulez-vous faire<Indent/>?
+Confirmer les objectifs à accomplir
+Revoir les actions spécifiques à la mission
+<UIForeground>F20224</UIForeground>Commencer la mission<UIForeground>01</UIForeground>
+Êtes-vous prêt à infiltrer l'entrepôt<Indent/>?
+Rien pour l'instant
+Aaaah<Indent/>! P-p-pitié, laisse-moi la vie sauve... En échange, je te promets d'ôter cette barrière magique de ton chemin<Indent/>!
+Que dites-vous<Indent/>?
+Marché conclu<Indent/>!
+Je ne te fais pas confiance<Indent/>!
+Que répondez-vous<Indent/>?
+Tu devrais attendre qu'on avance un peu plus.
+Fais-toi plaisir<Indent/>! Après tout, tu es venu pour ça<Indent/>!
+Que répondez-vous<Indent/>?
+Tu veux bien nous aider alors<Indent/>?
+Laisse-moi y réfléchir un moment...
+Bon, puisque c'est proposé si gentiment<Indent/>!
+Hmm... C'est bien louche, cette histoire...
+T'as gagné<Indent/>! J'ai vraiment besoin de ton aide...
+Désolé<If(PlayerParameter(4))>e<Else/></If>, mais tu ne m'inspires pas confiance...
+Merci, vous me sauvez la vie ! Vous êtes venus pour la mission d'élimination de monstres, n'est-ce pas ?
+Mais, attendez... Vous êtes <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> ? <If(PlayerParameter(4))>Celle<Else/>Celui</If> à qui l'on doit le salut de notre planète !? Quel hasard de vous croiser ici !
+J'étais en train d'inspecter ce dispositif de déplacement quand les animaux alentour se sont soudainement excités et me sont tombés dessus.
+Nous présumons que tout ceci est dû à une anomalie qui serait survenue plus loin dans cette partie de l'île. Vous connaissant, vous devriez facilement pouvoir trouver des indices. Empruntez le dispositif et retrouvez la commanditaire de la mission de l'autre côté, si vous voulez bien !
+Laissez-moi juste le temps de terminer de l'examiner, et vous pourrez vous en servir ensuite !
+Alors c'est vous qui avez accepté la mission d'élimination ? Si j'avais su que <If(PlayerParameter(4))>l'héroïne<Else/>le héros</If> de notre monde s'en chargerait en personne !
+Pour tout vous dire, nous avons constaté l'apparition d'un monstre inconnu sur l'île. Sa présence a certainement influencé les autres animaux, ce qui expliquerait leur comportement anormal.
+Ceux qui se trouvent derrière cette porte semblent particulièrement touchés... Même les plus dociles sont devenus fous, si bien qu'aucun d'entre nous n'a pu aller plus loin !
+C'est pourquoi j'aimerais vous demander de neutraliser et capturer les créatures déchaînées, et de chercher des traces de l'animal qui pourrait être responsable de toute cette agitation.
+Prévenez-moi dès que vous trouvez quelque chose. Je vous remercie par avance !
+C'est l'endroit rêvé pour pêcher, tu ne crois pas<Indent/>?
+Donner l'appât<Indent/>?
+Je connais tous les secrets de cette île, hé hé<Indent/>!
+Tu peux compter sur moi, promis<Indent/>!
+Même pas vrai... j'suis pas “louche”<Indent/>!
+Empruntez le dispositif pour traverser le ravin et retrouvez la commanditaire de la mission de l'autre côté, s'il vous plaît.
+Le comportement anormal des animaux est sûrement dû à l'influence d'un monstre inconnu. Faites attention à vous !
+Ça alors, c'est vous qui avez accepté la mission ? La commanditaire se trouve juste à côté de moi.
+Nous comptons sur vous pour continuer l'investigation au-delà de cette porte. Pendant ce temps, nous vous attendrons ici.
+Tu vas pouvoir te faire les dents sur cette piétaille. Je voudrais que tu mettes en pratique les techniques de la Posture des crochets et de la Posture du serpent.
+Pour tenir une épée dans chaque main, prends la Posture des crochets. Libre à toi de commencer avec Crochets d'acier ou Crochets mortels. Tu peux ensuite enchaîner avec Ponction prédatrice ou Ponction véloce puis terminer avec une technique de Saignée ou de Déchirement.
+Après l'utilisation de Crochets d'acier ou Crochets mortels dans la Posture des crochets, l'icone est automatiquement remplacé par la technique d'arme suivante du combo.
+Il est possible d'enchaîner avec les techniques Ponction prédatrice ou Ponction véloce, puis une technique finale pour terminer le combo. Cascabelle mortelle devient ensuite utilisable en Posture du serpent.
+Bravo, tu es parvenu<If(PlayerParameter(4))>e<Else/></If> à terminer un enchaînement de la Posture des crochets.
+Maintenant, essaye de te familiariser avec les quatre techniques finales. Les choses se corsent un peu, car chacune d'entre elles nécessite un positionnement très précis.
+Tu dois t'habituer à attaquer les points faibles de ta proie avec les bonnes bottes si tu veux l'occire efficacement. Les bêtes ici sont nombreuses, mais peu dangereuses. C'est l'occasion rêvée pour pratiquer les différents enchaînements de la Posture des crochets<Indent/>!
+Les quatre techniques finales de la Posture des crochets sont Saignée du flanc, Déchirement du flanc, Saignée de l'échine et Déchirement de l'échine.
+Utiliser l'une d'entre elles vous octroie un effet additionnel, vous permettant d'infliger plus de dégâts si vous terminez votre prochain combo de la Posture des crochets avec une technique différente.
+L'icone de la technique bénéficiant du bonus s'affiche en surbrillance. Terminer un combo de la Posture des crochets avec la bonne technique vous octroie un bonus pour la technique finale du combo suivant. Essayez d'utiliser les quatre variantes du combo les unes après les autres.
+Très bien. Passons à la suite<Indent/>! Quand un ennemi te donne du fil à retordre, pense à assembler tes lames pour prendre la puissante Posture du serpent.
+Commence par essayer d'utiliser les Anneaux de l'effroi<Indent/>! Une fois que tu seras à l'aise, continue avec Morsure vicieuse et Morsure frénétique. Ces bêtes ne vont pas comprendre ce qui leur arrive<Indent/>!
+En Posture du serpent, Anneaux de l'effroi initie un combo qui peut être suivi par Anneaux du prédateur ou Anneaux de l'écorcheur.
+Après l'une de ces techniques, Morsure vicieuse et Morsure frénétique deviennent utilisables.
+Avec tes deux crochets assemblés et la puissance de la Posture du serpent, tu peux maintenant acculer ta proie avec Cascabelle mortelle<Indent/>!
+Lorsque vous terminez un combo de la Posture des crochets, l'icone de Queue serpentine devient automatiquement Cascabelle mortelle.
+Alors voilà<Indent/>: d'abord, tu utilises un sort “Picto” pour peindre une esquisse. Puis tu la matérialises avec un sort “Imagi”<Indent/>! Ça, c'est le b.a.-ba<Indent/>!
+Exerce-toi avec “Picto Pompon” par exemple<Indent/>! Peins-nous un beau pompon tout rond, kupo<Indent/>!
+Bravo<Indent/>! Tu as ton esquisse de pompon, maintenant, il ne te reste plus qu'à la matérialiser, kupo<Indent/>!
+Tiens, il y a un vieux mannequin d'entraînement juste là. Vise-le, et lance “Imagi Pompon” pour voir<Indent/>!
+Ouah, je pensais pas que ça grouillerait autant... Commençons par faire le ménage ici, kupo<Indent/>!
+Ah, j'ai oublié de te dire<Indent/>: plus tu lances de sorts chromatiques, plus tu accumules de l'énergie dans ta palette de peintre<Indent/>!
+Tu peux ensuite la dépenser pour utiliser “Palette soustractive”, ce qui te donnera accès à des sorts plus puissants, kupo<Indent/>!
+Utilisez Feu en rouge pour démarrer un combo en trois temps. Terminez-le pour remplir votre Jauge de palette.
+Commence par attaquer avec Crochets d'acier ou Crochets mortels et continue l'enchaînement en Posture des crochets. Montre-moi de quoi tu es capable, petite vipère<Indent/>!
+Avec tes deux crochets assemblés et la puissance de la Posture du serpent, essaye d'acculer ta proie avec Cascabelle mortelle<Indent/>!
+Après l'utilisation de Crochets d'acier ou Crochets mortels dans la Posture des crochets, l'icone est automatiquement remplacé par la technique d'arme suivante du combo.
+Il est possible d'enchaîner avec les techniques Ponction prédatrice ou Ponction véloce, puis une technique finale pour terminer le combo. Cascabelle mortelle devient ensuite utilisable en Posture du serpent.
+Lorsque vous terminez un combo de la Posture des crochets, l'icone de Queue serpentine devient automatiquement Cascabelle mortelle.
+Tu as saisi comment enchaîner les deux premières techniques de la Posture des crochets. Les choses se corsent un peu, car les quatre techniques finales nécessitent un positionnement très précis.
+Les bêtes ici sont nombreuses, mais peu dangereuses. C'est l'occasion rêvée pour pratiquer les quatre enchaînements possibles<Indent/>!
+Les quatre techniques finales de la Posture des crochets sont Saignée du flanc, Déchirement du flanc, Saignée de l'échine et Déchirement de l'échine.
+Utiliser l'une d'entre elles vous octroie un effet additionnel, vous permettant d'infliger plus de dégâts si vous terminez votre prochain combo de la Posture des crochets avec une technique différente.
+L'icone de la technique bénéficiant du bonus s'affiche en surbrillance. Terminer un combo de la Posture des crochets avec la bonne technique vous octroie un bonus pour la technique finale du combo suivant. Essayez d'utiliser les quatre variantes du combo les unes après les autres.
+Très bien. Passons à la suite<Indent/>! Quand un ennemi te donne du fil à retordre, pense à assembler tes lames pour prendre la Posture du serpent.
+Commence par essayer d'utiliser les Anneaux de l'effroi<Indent/>! Une fois que tu seras à l'aise, continue avec Morsure vicieuse et Morsure frénétique. Ces bêtes ne vont pas comprendre ce qui leur arrive<Indent/>!
+En Posture du serpent, Anneaux de l'effroi initie un combo qui peut être suivi par Anneaux du prédateur ou Anneaux de l'écorcheur.
+Après l'une de ces techniques, Morsure vicieuse et Morsure frénétique deviennent utilisables.
+Et hop, ton esquisse est devenue une pluie de pompons, kupo<Indent/>!
+Tiens, on va essayer un autre motif. Utilise “Picto Ailes” cette fois<Indent/>!
+C'est bon, ton esquisse est prête<Indent/>! Utilise “Imagi Ailes” pour la matérialiser, kupo<Indent/>!
+Tu as matérialisé un pompon puis des ailes... deux attributs emblématiques des Mogs<Indent/>!
+Tu peux donc combiner ces deux sources d'inspiration pour faire apparaître ton propre Mog, kupo<Indent/>!
+Attention, c'est parti... Utilise “Mognum opus” maintenant<Indent/>!
+Q-quel ramdam, kupo...
+Vous pouvez également démarrer votre combo par Extra Feu en rouge, qui est un sort à aire d'effet.
+Une fois votre Jauge de palette à 50, vous pourrez utiliser Palette soustractive.
+Vos sorts chromatiques seront alors remplacés par des sorts plus puissants.
+Continuer<Indent/>?
+Nous voilà au sous-sol, kupo... Je sais pas toi, mais je sens qu'on va avoir de la compagnie...
+Mieux vaut que je t'inculque les bases de la pictomancie<Indent/>!
+Bordel<Indent/>! J'ai plus d'âmes... Si je me fais tuer à nouveau, je... AAAAH<Indent/>!!
+Que dites-vous<Indent/>?
+Calmez-vous, je suis là<Indent/>! Respirez un coup<Indent/>!
+Rien de cassé<Indent/>?
+Haa... Haaaa... Haa... C'est bon, je respire... Ça doit vouloir dire... que je suis toujours en vie...
+Non, ça ira... Je me suis juste fait un peu mal en tombant, tout à l'heure... Merci...
+Ouf... Grâce à vous, j'ai réussi à me calmer un peu. J'ai vraiment cru que j'allais y passer...
+Merci d'être venu<If(PlayerParameter(4))>es<Else/>s</If> à notre secours<Indent/>! Je prie pour que dame Sphene et vous en réchappiez sans une égratignure<Indent/>!
+Que dites-vous<Indent/>?
+Comment vous sentez-vous<Indent/>?
+Rassurez-vous, les monstres sont loin<Indent/>!
+Bien, j'ai juste quelques petits bobos de rien du tout<Indent/>! Ne vous inquiétez pas pour moi et sauvez les autres<Indent/>!
+M-merci pour l'info<Indent/>! On va essayer de se mettre à l'abri au plus vite<Indent/>!
+Je peux pas croire ce qui nous arrive... mais je vous fais plus que jamais confiance pour nous sortir de là<Indent/>!
+Certains d'entre nous ont réussi à s'enfuir à temps, mais d'autres n'ont pas eu cette chance... Prenez garde, les sentinelles rôdent toujours.
+
+C'est un cauchemar... Nos âmes...<Indent/>!
+On s'en sortira tous ensemble<Indent/>! Faites attention à vous<Indent/>!
+Qu'y a-t-il, <If(PlayerParameter(4))>Madame<Else/>Monsieur</If> <Split(<Highlight>ObjectParameter(1)</Highlight>, ,2)/><Indent/>? Voulez-vous arrêter ici<Indent/>?
+Abandonner l'exercice<Indent/>?
+L'examen pratique va commencer. Mettez en application ce que vous avez appris pour terminer votre formation.
+Êtes-vous <If(PlayerParameter(4))>prête<Else/>prêt</If><Indent/>? Si vous préférez réviser les bases, vous pouvez aussi reprendre l'exercice depuis le début.
+<UIForeground>F20224</UIForeground>Commencer l'examen pratique<UIForeground>01</UIForeground>
+Reprendre depuis le début
+Abandonner l'exercice
+Annuler
+Commencer l'examen pratique<Indent/>?
+Recommencer l'exercice<Indent/>?
+Abandonner l'exercice<Indent/>?\n* Vous devez réussir l'examen pratique pour terminer l'entraînement.
+Quel chemin suivre<Indent/>?
+Allons dans la direction des arbres fruitiers<Indent/>!
+L'autre chemin m'intrigue davantage...
+Il a l'air d'y avoir davantage d'algues à drrroite... Ça signifie que cette direction est plus riche en micro-organismes, non<Indent/>?
+Quel chemin suivre<Indent/>?
+Suivons les algues<Indent/>!
+Je préfère aller vers la plage...
+Merci infiniment<Indent/>! Quel soulagement de pouvoir bouger à nouveau, hé hé<Indent/>!
+Grâce à toi, ma femme et moi allons pouvoir nous mettre à l'abri à l'hôtel de ville<Indent/>!
+Porte secours à tous ceux auxquels tu peux, mais garde-toi du danger en toutes circonstances...
+C'est toi qui as éteint le feu<Indent/>!? Comment pourrions-nous te remercier...<Indent/>?
+Heureusement que l'incendie a pu être arrêté avant qu'il ne se propage... Nous pouvons maintenant évacuer en toute sécurité !
+Éteindre un incendie pareil aussi rapidement... En voilà un sort de magie à vitesse grand V<Indent/>!
+Ta magie m'intéresse, mais on remet cette discussion à plus tard, d'accord<Indent/>? Pour l'instant, il faut filer d'ici immédiatement<Indent/>!
+Un choix s'offre à nous... Quel chemin emprrrunter<Indent/>?
+Peu importe<Indent/>!
+Vers le quartier résidentiel
+Vers le marché
+Vers la Grande Porte
+Quelqu'un prrrend soin de ces pommiers... Il y a sûrement un village au bout des allées d'arbres fruitiers<Indent/>!
+Tu préfères emprunter des grottes rrremplies de champignons ou aller inspecter les pierres volantes<Indent/>?
+Quel chemin suivre<Indent/>?
+Suivons les champignons<Indent/>!
+Je veux voir les rochers flottants de plus près<Indent/>!
+Merci pour votre aide<Indent/>!
+Malheureusement, je n'ai pas encore reçu la totalité de mes marchandises. Veuillez patienter encore un peu.

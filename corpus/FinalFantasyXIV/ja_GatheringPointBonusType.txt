@@ -1,0 +1,29 @@
+獲得率＋<Value>IntegerParameter(1)</Value>％
+獲得率×<Value>IntegerParameter(1)</Value>
+<If(IntegerParameter(2))>獲得可能<Else/>獲得率 <Value>IntegerParameter(1)</Value>％</If>
+格上レベルアイテム獲得率＋<Value>IntegerParameter(1)</Value>％
+格上レベルアイテム獲得率×<Value>IntegerParameter(1)</Value>
+格上レベルアイテム獲得率 <Value>IntegerParameter(1)</Value>％
+自レベル以下のアイテム獲得率＋<Value>IntegerParameter(1)</Value>％
+自レベル以下のアイテム獲得率×<Value>IntegerParameter(1)</Value>
+自レベル以下のアイテム獲得率 <Value>IntegerParameter(1)</Value>％
+獲得数＋<Value>IntegerParameter(1)</Value>個
+獲得数×<Value>IntegerParameter(1)</Value>
+獲得数 <Value>IntegerParameter(1)</Value>個
+獲得数＋<Value>IntegerParameter(1)</Value>個（上昇タイプ）
+採集回数／耐久＋<Value>IntegerParameter(1)</Value>
+採集回数／耐久＋<Value>IntegerParameter(1)</Value>（上昇タイプ）
+HIDDENアイテム出現率×<38>E80265FF022E</38>倍
+<If(IntegerParameter(2))>収集品採集可能<Else/>収集品採集不可</If>
+獲得数ボーナス発生率＋<Value>IntegerParameter(1)</Value>%
+獲得数ボーナス発生率＋<Value>IntegerParameter(1)</Value>%（上昇タイプ）
+収集価値MAX時：昇華率＋<Value>IntegerParameter(1)</Value>%
+収集価値MAX時：昇華率＋<Value>IntegerParameter(1)</Value>%（上昇タイプ）
+収集価値＋<Value>IntegerParameter(1)</Value>（上昇タイプ）
+慎重純化：追加効果発生率＋<Value>IntegerParameter(1)</Value>%（上昇タイプ）
+集中検分：ブースト率＋<Value>IntegerParameter(1)</Value>%（上昇タイプ）
+バリューアップ効果＋<Value>IntegerParameter(1)</Value>%（上昇タイプ）
+収集価値＋<Value>IntegerParameter(1)</Value>
+慎重純化：追加効果発生率＋<Value>IntegerParameter(1)</Value>%
+集中検分：ブースト率＋<Value>IntegerParameter(1)</Value>%
+バリューアップ効果＋<Value>IntegerParameter(1)</Value>%

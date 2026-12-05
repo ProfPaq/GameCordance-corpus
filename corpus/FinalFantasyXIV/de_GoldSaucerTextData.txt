@@ -1,0 +1,88 @@
+Übungsbahn
+Sagolii-Straße
+Sonnenküste
+Pfad der Seelenruhe
+Übungslauf
+Einsteigerklasse
+Klasse 40
+Klasse 60
+Klasse 80
+Klasse 100
+Klasse 120
+Klasse 140
+Klasse 160
+Klasse 180
+Klasse 200
+Klasse 220
+Klasse 240
+Klasse 300
+Freie Klasse
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+<Sheet(GoldSaucerTextData,IntegerParameter(2),0)/>    <Sheet(GoldSaucerTextData,IntegerParameter(1),0)/>
+Strecke: <Value>IntegerParameter(1)</Value> %
+Platz: <Highlight>StringParameter(1)</Highlight>
+Achtung, zerbrechlich!
+Abgelieferte Vasen
+Schwing dein Bein!
+Das ist deine Chance, groß rauszukommen! Erklimm die Hauptbühne und folge den Anweisungen der Vortänzer!
+Kannst du dir die Tanzbewegungen merken? Führe 10 richtige Emotes hintereinander aus!
+Anzahl der Emotes (Set 1)
+Anzahl der Emotes (Set 2)
+Anzahl der Emotes (Set 3)
+Anzahl der Emotes (Set 4)
+Korrekte Emotes
+Hungaaa, Hungaaa!
+Meister Typhon macht viel Wind um nichts! Erklimm die Hauptbühne und weiche seinen gewaltigen Niesern aus!
+Weich Meister Typhons Riesenniesern aus und lass dich nicht von der Bühne fegen! Wo wird sein legendärer Nasenorkan als nächstes zuschlagen?
+Ausgewichene Nieser
+Haltet den Imp!
+Ein gestaltwandlerischer Imp ist los! Und er hat sich ausgerechnet in seinen Jäger verwandelt ... Nimm die dubiosen Abenteurer unter die Lupe und räucher den aus, der sich als exakte Kopie des Nichtsjägers entpuppt!
+Rettet meinen Begleiter!
+Ein Mini-Glückskaktor-Los kaufen
+<Sheet(GoldSaucerTextData,IntegerParameter(1),0)/> <If(GreaterThan(IntegerParameter(2),0))>(Wertung: <Value>IntegerParameter(2)</Value> - <Value>IntegerParameter(3)</Value>)<Else/></If>
+<Sheet(GoldSaucerTextData,IntegerParameter(1),0)/>
+<Sheet(ChocoboRaceChallenge,IntegerParameter(1),0)/><If(GreaterThan(IntegerParameter(2),0))> (Wertung: <Value>IntegerParameter(2)</Value> oder höher)<Else/></If>
+Willkommen auf der Übungsbahn!
+Befolge die Anweisungen!
+Übungslauf abgeschlossen!
+Beschleunigen
+Bis zur Erschöpfung beschleunigen
+Bei Erschöpfung abbremsen und erholen
+Nach links und rechts lenken
+Über ein Zauberfeld reiten
+Springen
+Eine Schatztruhe berühren
+Ein Extra benutzen (Kommandomenü)
+Lass mich dir kurz die Regeln erklären! Es ist ganz einfach: Rubble zuerst einmal drei Felder deiner Wahl frei.
+Dann kannst du eine Reihe auswählen. Die Auszahlung bestimmt sich nach der Summe der Zahlen deiner Reihe. Jede Ziffer von 1 bis 9 ist einmal vertreten.
+Wähle eine vierstellige Nummer. Diese wird nach der Auslosung mit der Gewinnzahl verglichen. Je mehr Ziffern deiner Zahl sich mit denen der Gewinnzahl decken, desto höher fällt deine Preisklasse aus. Verglichen wird ab der letzten Ziffer.
+Spitzenreiter-Rallye
+Rennen 1
+Rennen 2
+Rennen 3
+Rennen 4
+Rennen 5
+Rennen 6
+Rennen 7
+Rennen 8
+Rennen 9
+Rennen 10
+Rennen 11
+Rennen 12
+Rennen 13
+Rennen 14
+Rennen 15
+Kaktor-Kletterwand
+Luftwaffe, Feuer frei!
+Der große Yojinbo
+Überlebte Tricks
+Gesammelte MGP
+Der Fechtmeister stellt sein Können mit dem Schwert unter Beweis! Weiche allen Gefahren aus und überlebe die Darbietung!
+Weiche den Gefahren auf der Bühne aus!

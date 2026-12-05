@@ -1,0 +1,272 @@
+Osten
+Süden
+Westen
+Norden
+Punkte umschalten
+Ausrufen Ein
+Ausrufen Aus
+Pong!
+Chi!
+Kang!
+Riichi!
+Tsumo!
+Ron!
+Riichi
+Pong
+Chi
+Kang
+Tsumo
+Ron
+Passen
+Abbrechen
+Schließen
+Neun Randziegel oder Bildziegel gezogen
+Vier Spieler in Riichi
+Dreifach-Ron
+Vier Kang ausgerufen
+Gleicher Wind von vier Spielern abgelegt
+Vierfacher Patt
+Unentschieden
+Diese Hand aufgeben?
+Ja
+Nein
+Hand aufgegeben
+Aus dieser Partie zurückziehen?
+Aus dieser gewerteten Partie zurückziehen?\nSie wird dann so gewertet, als hättest du den vierten Platz belegt.
+Du hast den höchsten Rang erreicht.
+ERGEBNISSE
+
+Tsumo ausgerufen
+Ron ausgerufen
+Ostwind
+Südwind
+Westwind
+Nordwind
+Glücksziegel
+Ura-Glücksziegel
+<Value>IntegerParameter(1)</Value> Han
+<Value>IntegerParameter(1)</Value> Fu
+Weiter
+Mangan
+Haneman
+Baiman
+Sanbaiman
+Yakuman
+Kazoe-Yakuman
+Doppeltes Limit
+Dreifaches Limit
+Zeit bis zur nächsten Hand: <Value>IntegerParameter(1)</Value>:<TwoDigitValue>IntegerParameter(2)</TwoDigitValue>
+Zeit bis zu den endgültigen Ergebnissen: <Value>IntegerParameter(1)</Value>:<TwoDigitValue>IntegerParameter(2)</TwoDigitValue>
+Ergebnisse der Partie
+Wartet auf andere Spieler ...
+Partie beenden
++ <Value>IntegerParameter(1)</Value>
+- <Value>IntegerParameter(1)</Value>
+▲ <Value>IntegerParameter(1)</Value>
+▼ <Value>IntegerParameter(1)</Value>
+<Gui(11)/> Hilfsfunktionen
+Passen
+Ablegen
+Ablegen
+Ablegen
+Kang!
+Pong!
+Chi!
+Riichi!
+Ron!
+Tsumo!
+Neun Randziegel oder Bildziegel gezogen
+Pong!
+Chi!
+Kang!
+Riichi!
+Tsumo!
+Ron!
+Pong!
+Chi!
+Kang!
+Riichi!
+Tsumo!
+Ron!
+Pong!
+Chi!
+Kang!
+Riichi!
+Tsumo!
+Ron!
+Pong!
+Chi!
+Kang!
+Riichi!
+Tsumo!
+Ron!
+Pong!
+Chi!
+Kang!
+Riichi!
+Tsumo!
+Ron!
+Pong!
+Chi!
+Kang!
+Riichi!
+Tsumo!
+Ron!
+Pong!
+Chi!
+Kang!
+Riichi!
+Tsumo!
+Ron!
+Pong!
+Chi!
+Kang!
+Riichi!
+Tsumo!
+Ron!
+Pong!
+Chi!
+Kang!
+Riichi!
+Tsumo!
+Ron!
+Punkte
+Wertung
+Verbleibende Zeit: <Value>IntegerParameter(1)</Value>:<TwoDigitValue>IntegerParameter(2)</TwoDigitValue>
+Osten 1
+Osten 2
+Osten 3
+Osten 4
+Süden 1
+Süden 2
+Süden 3
+Süden 4
+Ein Spieler hatte neun oder mehr verschiedene Arten von Farbziegeln und Bildziegeln, einschließlich Randziegel.
+Vier Spieler waren in Riichi.
+Drei Spieler haben gleichzeitig eine vollständige Hand ausgerufen.
+Es wurden vier Kang gebildet.
+Alle Spieler haben in der ersten Runde den gleichen Windziegel abgelegt.
+Erhaltene Punkte
+Bei einem Unentschieden müssen <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>alle Spieler, die keine vollständige Hand ausrufen können<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, den <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Spielern, die eine vollständige Hand ausrufen können<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, Punkte bezahlen.
+Tenpai!
+Noten
+Gesamte Rangpunkte
+Derzeitiger Rang
+Bis zum nächsten Rang:
+Punkte
+<Value>IntegerParameter(1)</Value> Alle
+Honba <Value>IntegerParameter(1)</Value>
+Bitte warte darauf, dass alle Spieler ihre Runde beenden.
+Glücksziegel (Traditionell)
+Glücksziegel (Domanisches Mahjong)
+<If(Equal(PlayerParameter(80),0))><If(Equal(PlayerParameter(78),3))>control<Else/>Strg</If><Else/><CommandIcon(15)/></If>: Punktdifferenz
+Wertung: <Value>IntegerParameter(1)</Value>
+Verbleibende Zeit bis zur neuen Hand: <Value>IntegerParameter(1)</Value> Minuten
+Verbleibende Zeit bis zur neuen Hand: 
+Noch eine Hand
+Letzte Hand
+<If(Equal(PlayerParameter(80),0))><If(Equal(PlayerParameter(78),3))>control<Else/>Strg</If><Else/><CommandIcon(15)/></If>: Abgelegte Ziegel
+Vierfach-Yakuman
+Verbleibende Zeit
+Furiten: Ein abgelegter Ziegel könnte deine Hand vervollständigen. In Furiten kannst du kein Ron ausrufen.
+Automatisch vollständige Hand ausrufen: An
+Automatisch vollständige Hand ausrufen: Aus
+対戦者リスト
+Gegnerliste
+Wtg.: <Value>IntegerParameter(1)</Value>
+Sieg durch einen aufgenommenen Ziegel, ohne Pong oder Chi auszurufen.
+Sieg nach einem Ausruf von Riichi.
+Sieg in dem Zug, in dem Riichi ausgerufen wurde.
+Sieg mit dem Ersatzziegel nach einem Kang.
+Sieg mit einem Ziegel, den ein Gegner für ein Kang verwendet hat.
+Sieg bei Aufnahme des letzten Ziegels einer Hand.
+Sieg bei Anforderung des letzten Ziegels einer Hand.
+Sieg mit einer Hand, die aus Folgen und einem Paar besteht, das keine Yaku-Ziegel verwendet, und mit zwei oder mehr Arten von Ziegeln vervollständigt werden kann.
+Sieg nur mit Farbziegeln und ohne Randziegel.
+Sieg nur mit Farbziegeln und ohne Randziegel.
+Sieg mit zwei identischen Folgen mit den gleichen Nummern der gleichen Farbe.
+Sieg mit einem Yaku-Ziegel.
+Sieg mit einem Drilling (oder Kang) aus Ostwind-Yaku-Ziegeln.
+Sieg mit einem Drilling (oder Kang) aus Südwind-Yaku-Ziegeln.
+Sieg mit einem Drilling (oder Kang) aus Westwind-Yaku-Ziegeln.
+Sieg mit einem Drilling (oder Kang) aus Nordwind-Yaku-Ziegeln.
+Sieg in einer Ostwindrunde mit Ostwind-Platzziegeln.
+Sieg in einer Südwindrunde mit Südwind-Platzziegeln.
+Sieg in einer Westwindrunde mit Westwind-Platzziegeln.
+Sieg in einer Nordwindrunde mit Nordwind-Platzziegeln.
+Sieg mit einem Drilling (oder Kang) aus Weißer-Drache-Yaku-Ziegeln.
+Sieg mit einem Drilling (oder Kang) aus Grüner-Drache-Yaku-Ziegeln.
+Sieg mit einem Drilling (oder Kang) aus Roter-Drache-Yaku-Ziegeln.
+Gibt Bonus-Han, ist aber selbst kein Yaku.
+Ausruf von Riichi im ersten Zug und unmittelbarer Sieg im Anschluss. 
+Sieg mit der gleichen Folge in jeder Farbe.
+Sieg mit drei Folgen der gleichen Farbe, die sowohl 1, 2, 3 als auch 4, 5, 6 und 7, 8, 9 bilden.
+Sieg, bei dem alle Figuren Randziegel oder Bildziegel enthalten.
+Sieg mit vier Drillingen (oder Kang) und einem Paar.
+Sieg mit drei Drillingen mit der gleichen Nummer in jeder Farbe.
+Sieg mit vier Drillingen (oder Kang) und einem Paar, bei dem alle Randziegel oder Bildziegel enthalten.
+Sieg mit drei Drillingen (oder Kang) ohne Pong auszurufen.
+Sieg mit drei Kang.
+Sieg mit zwei Drillingen und einem Paar aus Drachenziegeln.
+Sieg mit sieben Paaren.
+Sieg mit Randziegeln in jeder Figur.
+Sieg mit zwei Sets aus zwei identischen Folgen.
+Sieg nur mit Farbziegeln einer Farbe und Bildziegeln.
+Sieg nur mit Farbziegeln einer Farbe.
+Sieg, nachdem alle Ziegel aufgenommen wurden und nur Randziegel und Bildziegel abgelegt wurden.
+(Yakuman) Der Spielleiter gewinnt mit dem ersten aufgenommenen Ziegel.
+(Yakuman) Ein Nicht-Spielleiter gewinnt mit dem ersten aufgenommenen Ziegel.
+(Yakuman) Bilde eine Hand, die nur aus Farbziegeln einer Farbe besteht, und bei der mit jeder Nummer eine vollständige Hand ausgerufen werden kann.
+(Yakuman) Bilde eine Hand, die nur aus Farbziegeln einer Farbe besteht, und rufe eine vollständige Hand mit einer beliebigen Nummer aus.
+(Yakuman) Sieg mit drei Drillingen aus Drachenziegeln.
+(Yakuman) Sieg mit vier Drillingen aus Windziegeln.
+(Yakuman) Sieg mit drei Drillingen und einem Paar aus Windziegeln.
+(Yakuman) Sieg mit vier Drillingen (oder Kang), ohne Pong auszurufen.
+(Yakuman) Sieg mit vier Drillingen (oder Kang), ohne Pong auszurufen. Abschluss durch Aufnahme des Ziegels, der ein Paar vervollständigt.
+(Yakuman) Sieg mit vier Kang.
+(Yakuman) Sieg mit ausschließlich Bildziegeln.
+(Yakuman) Sieg mit vier Drillingen (oder Kang), die nur Randziegel enthalten.
+(Yakuman) Sieg nur mit grünen Ziegeln.
+(Yakuman) Sieg mit allen Randziegeln und allen Arten von Bildziegeln.
+(Yakuman) Sieg mit allen Randziegeln und allen Arten von Bildziegeln. Abschluss durch Aufnahme des Ziegels, der ein Paar vervollständigt.
+Gibt Bonus-Han, ist aber selbst kein Yaku.
+Gibt Bonus-Han, ist aber selbst kein Yaku.
+(Yakuman) Sieg mit drei Drillingen aus Drachenziegeln. Der Spieler, der die Vervollständigung des dritten Drillings erlaubt hat, muss eine Punktestrafe zahlen.
+(Yakuman) Sieg mit vier Drillingen aus Windziegeln. Der Spieler, der die Vervollständigung des vierten Drillings erlaubt hat, muss eine Punktestrafe zahlen.
+Zahl (1)
+Zahl (2)
+Zahl (3)
+Zahl (4)
+Zahl (5)
+Zahl (6)
+Zahl (7)
+Zahl (8)
+Zahl (9)
+Kreis (1)
+Kreis (2)
+Kreis (3)
+Kreis (4)
+Kreis (5)
+Kreis (6)
+Kreis (7)
+Kreis (8)
+Kreis (9)
+Bambus (1)
+Bambus (2)
+Bambus (3)
+Bambus (4)
+Bambus (5)
+Bambus (6)
+Bambus (7)
+Bambus (8)
+Bambus (9)
+Ostwind
+Südwind
+Westwind
+Nordwind
+Weißer Drache
+Grüner Drache
+Roter Drache
+Zahl (5)
+Kreis (5)
+Bambus (5)

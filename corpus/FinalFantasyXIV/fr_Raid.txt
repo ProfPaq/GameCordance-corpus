@@ -1,0 +1,391 @@
+La “Marque du Météore”, surnom des galeries qui s'étendent là-dessous, est un territoire inconnu. On les prétend plus périlleuses encore que les bases impériales elles-mêmes<Indent/>! Préparez-vous bien, vous et vos compagnons.
+Que voulez-vous faire<Indent/>?
+Savoir comment accéder au Labyrinthe de Bahamut
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>”
+Annuler
+Que voulez-vous savoir<Indent/>?
+Savoir comment accéder au Labyrinthe de Bahamut
+Annuler
+D'après Mlle Alisaie, il y a de nombreuses galeries, là-dessous... un véritable dédale. C'est bien pour ça qu'on appelle ce lieu “le Labyrinthe de Bahamut”.
+Le Labyrinthe de Bahamut est composé de plusieurs donjons. Dans certains, il est impossible d'utiliser Rapatriement.
+La progression au sein du Labyrinthe est enregistrée pour chaque personnage à certains moments spécifiques. Il est possible de continuer sa progression à partir d'un de ces points sauvegardés. 
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Seules les équipes de 8 disciples de la guerre ou de la magie de niveau 50 ou plus peuvent participer à la mission “Labyrinthe de Bahamut”.
+Tous les participants doivent avoir terminé la quête “Une nouvelle menace”.
+Le point de départ de la mission est déterminé en fonction de la progression du chef d'équipe.
+Les membres de l'équipe peuvent accompagner le chef d'équipe en mission même si leur degré d'avancement était inférieur avant le début de la mission, du moment qu'ils remplissent les conditions d'accès.
+Dans ce cas, la progression des membres en question sera mise à jour pour devenir équivalente à celle du chef d'équipe. Cela signifie qu'ils pourront recommencer la mission à partir du même donjon. 
+Il est cependant impossible pour un membre plus avancé que le chef d'équipe de se joindre à la mission.
+La conquête du donjon “le Labyrinthe de Bahamut” doit être terminée dans le temps imparti de 90 minutes (temps réel).
+S'il reste des objets dans le butin en sortant du Labyrinthe de Bahamut, ils seront tous distribués automatiquement. 
+Les objets ne pouvant pas l'être seront alors perdus.
+Voulez-vous vraiment lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>”<Indent/>?
+Oui
+Non
+Impossible de lancer <Sheet(InstanceContentTextData,IntegerParameter(1),0)/> “<Sheet(InstanceContent,IntegerParameter(2),3)/>”.\nVeuillez vérifier les conditions d'accès.
+Quand je pense que les Impériaux sont juste à côté, ça me glace le sang... Et dire qu'on m'a confié ce poste alors que je viens à peine de m'enrôler<Indent/>! Je n'ai vraiment pas eu de chance...
+Vous avez terminé le Labyrinthe de Bahamut.\nVous pourrez de nouveau y pénétrer après la date de remise à zéro.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).\nVeuillez patienter jusqu'à la prochaine remise à zéro.
+Le temps est venu pour vous d'explorer les profondeurs du Labyrinthe de Bahamut, n'est-ce pas<Indent/>? Les périls sont nombreux dans cette aire inconnue. Prenez bien garde à vous et à vos compagnons d'aventure. 
+Que voulez-vous<Indent/>?
+Savoir comment accéder aux Méandres de Bahamut
+Savoir comment accéder aux Méandres de Bahamut (sadique)
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>”
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(2),3)/>”
+Annuler
+Que voulez-vous savoir<Indent/>?
+Savoir comment accéder aux Méandres de Bahamut
+Savoir comment accéder aux Méandres de Bahamut (sadique)
+Annuler
+Les systèmes de contrôle des nefs d'emprisonnement se trouvent dans la partie la plus profonde du Labyrinthe. J'ignore la nature des dangers que vous devrez affronter pour parvenir jusque-là...
+Les Méandres de Bahamut sont composés de plusieurs donjons. Dans certains, il est impossible d'utiliser Rapatriement.
+La progression au sein des Méandres est enregistrée pour chaque personnage à certains moments spécifiques. Il est possible de continuer sa progression à partir d'un de ces points sauvegardés. 
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Seules les équipes de 8 disciples de la guerre ou de la magie de niveau 50 ou plus peuvent participer à la mission “les Méandres de Bahamut”.
+Tous les participants doivent avoir terminé la quête “Replongés dans l'abîme”.
+Le point de départ de la mission est déterminé en fonction de la progression du chef d'équipe.
+Les membres de l'équipe peuvent accompagner le chef d'équipe en mission même si leur degré d'avancement était inférieur avant le début de la mission, du moment qu'ils remplissent les conditions d'accès.
+Dans ce cas, la progression des membres en question sera mise à jour pour devenir équivalente à celle du chef d'équipe. Cela signifie qu'ils pourront recommencer la mission à partir du même donjon. 
+Il est cependant impossible pour un membre plus avancé que le chef d'équipe de se joindre à la mission.
+La conquête du donjon “les Méandres de Bahamut” doit être terminée dans le temps imparti de 90 minutes (temps réel).
+S'il reste des objets dans le butin en sortant des Méandres de Bahamut, ils seront distribués automatiquement. 
+Les objets n'ayant pas été distribués seront perdus.
+Les Méandres de Bahamut (sadique) est une mission à vocation de défi.
+Tous les participants doivent avoir terminé la quête “La ballade des vainqueurs des Méandres”.
+La progression au sein des Méandres (sadique) est commune avec celle de la version normale. Quelle que soit la mission choisie, l'avancée sera donc la même. 
+Les récompenses sont également les mêmes que dans la version normale, avec en plus un haut fait lorsque la mission est réussie. 
+Les conditions d'entrée et temps limité sont les mêmes que pour la version normale de la mission.
+Voulez-vous vraiment lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>”<Indent/>?
+Oui
+Non
+Impossible de lancer <Sheet(InstanceContentTextData,IntegerParameter(1),0)/> “<Sheet(InstanceContent,IntegerParameter(2),3)/>”.\nVeuillez vérifier les conditions d'accès.
+Il y a parfois des golems qui rôdent au sud des sources de l'Aulne, échappés d'une sorte de structure géante. Prenez bien garde si vous vous rendez dans les environs. 
+Vous avez terminé les Méandres de Bahamut.\nVous pourrez de nouveau y pénétrer après la date de remise à zéro.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).\nVeuillez patienter jusqu'à la prochaine remise à zéro.
+Vérification de l'accès des membres en cours. Sélectionnez “Annuler” pour y mettre fin.
+Annuler
+Je vais vous transférer vers les derniers vaisseaux de confinement, au fin fond de l'Abîme de Bahamut. Je souhaite que tout se déroule bien... soyez très prudents. 
+Que voulez-vous<Indent/>?
+Savoir comment accéder à l'Abîme de Bahamut
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>”
+Annuler
+Que voulez-vous savoir<Indent/>?
+Savoir comment accéder à l'Abîme de Bahamut
+Annuler
+Deux vaisseaux de confinement restent encore inexplorés. Ce sont des endroits extrêmement périlleux, et nous ne savons littéralement pas ce qui se trouve à l'intérieur. 
+L'Abîme de Bahamut est composé de plusieurs donjons. Dans certains, il est impossible d'utiliser Rapatriement.
+La progression au sein de l'Abîme est enregistrée pour chaque personnage à certains moments spécifiques. Il est possible de continuer sa progression à partir d'un de ces points sauvegardés. 
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Seules les équipes de 8 disciples de la guerre ou de la magie de niveau 50 ou plus peuvent participer à la mission “l'Abîme de Bahamut”.
+Tous les participants doivent avoir terminé la quête “Réponses”.
+Le point de départ de la mission est déterminé en fonction de la progression du chef d'équipe.
+Les membres de l'équipe peuvent accompagner le chef d'équipe en mission même si leur degré d'avancement était inférieur avant le début de la mission, du moment qu'ils remplissent les conditions d'accès.
+Dans ce cas, la progression des membres en question sera mise à jour pour devenir équivalente à celle du chef d'équipe. Cela signifie qu'ils pourront recommencer la mission à partir du même donjon. 
+Il est cependant impossible pour un membre plus avancé que le chef d'équipe de se joindre à la mission.
+La conquête du donjon “l'Abîme de Bahamut” doit être terminée dans le temps imparti de 90 minutes (temps réel).
+S'il reste des objets dans le butin en sortant de l'Abîme de Bahamut, ils seront distribués automatiquement. 
+Les objets n'ayant pas été distribués seront perdus.
+Voulez-vous vraiment lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>”<Indent/>?
+Oui
+Non
+Impossible de lancer <Sheet(InstanceContentTextData,IntegerParameter(1),0)/> “<Sheet(InstanceContent,IntegerParameter(2),3)/>”.\nVeuillez vérifier les conditions d'accès.
+Les “Griffes de Dalamud” que vous apercevez dans cette région sont des fragments de la structure de Dalamud qui se sont plantés dans le sol au cours du septième fléau. 
+Vous avez terminé l'Abîme de Bahamut.\nVous pourrez de nouveau y pénétrer après la date de remise à zéro.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).\nVeuillez patienter jusqu'à la prochaine remise à zéro.
+Vérification de l'accès des membres en cours. Sélectionnez “Annuler” pour y mettre fin.
+Annuler
+Je vais vous transférer vers les derniers vaisseaux de confinement, au fin fond de l'Abîme de Bahamut. Je souhaite que tout se déroule bien... soyez très prudents. 
+Que voulez-vous<Indent/>?
+Savoir comment accéder à l'Abîme de Bahamut
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (normale)
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (cupidité totale)
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (maître du butin)
+Annuler
+Que voulez-vous savoir<Indent/>?
+Savoir comment accéder à l'Abîme de Bahamut
+Annuler
+Deux vaisseaux de confinement restent encore inexplorés. Ce sont des endroits extrêmement périlleux, et nous ne savons littéralement pas ce qui se trouve à l'intérieur. 
+L'Abîme de Bahamut est composé de plusieurs donjons. Dans certains, il est impossible d'utiliser Rapatriement.
+La progression au sein de l'Abîme est enregistrée pour chaque personnage à certains moments spécifiques. Il est possible de continuer sa progression à partir d'un de ces points sauvegardés. 
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).\nVeuillez patienter jusqu'à la prochaine remise à zéro.
+Seules les équipes de 8 disciples de la guerre ou de la magie de niveau 50 ou plus peuvent participer à la mission “l'Abîme de Bahamut”.
+Tous les participants doivent avoir terminé la quête “Réponses”.
+Le point de départ de la mission est déterminé en fonction de la progression du chef d'équipe.
+Toutefois, si les conditions sont réunies, des personnages dont la progression est différente de celle du chef d'équipe peuvent également participer à la mission.
+Ceux qui ne sont pas aussi avancés verront leur progression alignée sur celle du chef d'équipe et pourront reprendre leur incursion au même endroit que lui.
+À l'inverse, la progression des joueurs plus avancés n'évoluera pas tant que le chef d'équipe ne les aura pas dépassés.
+Ces personnages ne pourront pas recevoir de récompense pour les missions inférieures à leur niveau de progression. De ce fait, le nombre de coffres apparaissant en cas de victoire varie en fonction de celui des membres qui ont déjà accompli le raid.
+La conquête du donjon “l'Abîme de Bahamut” doit être terminée dans le temps imparti de 90 minutes (temps réel).
+S'il reste des objets dans le butin en sortant de l'instance, ils seront distribués automatiquement.
+Les objets n'ayant pas été distribués seront perdus.
+Voulez-vous vraiment lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (normale)<Indent/>?
+Voulez-vous vraiment lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (cupidité totale)<Indent/>?
+Voulez-vous vraiment lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (maître du butin)<Indent/>?
+Oui
+Non
+Impossible de lancer <Sheet(InstanceContentTextData,IntegerParameter(1),0)/> “<Sheet(InstanceContent,IntegerParameter(2),3)/>”.\nVeuillez vérifier les conditions d'accès.
+Les “griffes” que vous apercevez dans cette région sont des fragments de la structure de Dalamud qui se sont plantés dans le sol lors du septième fléau.
+Vous avez terminé l'Abîme de Bahamut.\nVous pourrez de nouveau y pénétrer après la date de remise à zéro.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).\nVeuillez patienter jusqu'à la prochaine remise à zéro.
+Vérification de l'accès des membres en cours. Sélectionnez “Annuler” pour y mettre fin.
+Annuler
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.
+Pénétrer dans le Labyrinthe de Bahamut<Indent/>?
+Savoir comment accéder au Labyrinthe de Bahamut
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>”
+Annuler
+Le Labyrinthe de Bahamut est composé de plusieurs donjons. Dans certains, il est impossible d'utiliser Rapatriement.
+La progression au sein du Labyrinthe est enregistrée pour chaque personnage à certains moments spécifiques. Il est possible de continuer sa progression à partir d'un de ces points sauvegardés. 
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Seules les équipes de 8 disciples de la guerre ou de la magie de niveau 50 ou plus peuvent participer à la mission “le Labyrinthe de Bahamut”.
+Tous les participants doivent avoir terminé la quête “Une nouvelle menace”.
+Le point de départ de la mission est déterminé en fonction de la progression du chef d'équipe.
+Les membres de l'équipe peuvent accompagner le chef d'équipe en mission même si leur degré d'avancement était inférieur avant le début de la mission, du moment qu'ils remplissent les conditions d'accès.
+Dans ce cas, la progression des membres en question sera mise à jour pour devenir équivalente à celle du chef d'équipe. Cela signifie qu'ils pourront recommencer la mission à partir du même donjon. 
+Il est cependant impossible pour un membre plus avancé que le chef d'équipe de se joindre à la mission.
+La conquête du donjon “le Labyrinthe de Bahamut” doit être terminée dans le temps imparti de 90 minutes (temps réel).
+S'il reste des objets dans le butin en sortant du Labyrinthe de Bahamut, ils seront distribués automatiquement. 
+Les objets n'ayant pas été distribués seront perdus.
+Voulez-vous vraiment lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>”<Indent/>?
+Oui
+Non
+Impossible de lancer <Sheet(InstanceContentTextData,IntegerParameter(1),0)/> “<Sheet(InstanceContent,IntegerParameter(2),3)/>”.\nVeuillez vérifier les conditions d'accès.
+Vous avez terminé le Labyrinthe de Bahamut.\nVous pourrez de nouveau y pénétrer après la date de remise à zéro.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).\nVeuillez patienter jusqu'à la prochaine remise à zéro.
+Pénétrer dans le Labyrinthe de Bahamut<Indent/>?
+Savoir comment accéder aux Méandres de Bahamut
+Savoir comment accéder aux Méandres de Bahamut (sadique)
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>”
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(2),3)/>”
+Annuler
+Les Méandres de Bahamut sont composés de plusieurs donjons. Dans certains, il est impossible d'utiliser Rapatriement.
+La progression au sein des Méandres est enregistrée pour chaque personnage à certains moments spécifiques. Il est possible de continuer sa progression à partir d'un de ces points sauvegardés. 
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Seules les équipes de 8 disciples de la guerre ou de la magie de niveau 50 ou plus peuvent participer à la mission “les Méandres de Bahamut”.
+Tous les participants doivent avoir terminé la quête “Replongés dans l'abîme”.
+Le point de départ de la mission est déterminé en fonction de la progression du chef d'équipe.
+Les membres de l'équipe peuvent accompagner le chef d'équipe en mission même si leur degré d'avancement était inférieur avant le début de la mission, du moment qu'ils remplissent les conditions d'accès.
+Dans ce cas, la progression des membres en question sera mise à jour pour devenir équivalente à celle du chef d'équipe. Cela signifie qu'ils pourront recommencer la mission à partir du même donjon. 
+Il est cependant impossible pour un membre plus avancé que le chef d'équipe de se joindre à la mission.
+La conquête du donjon “les Méandres de Bahamut” doit être terminée dans le temps imparti de 90 minutes (temps réel).
+S'il reste des objets dans le butin en sortant du Labyrinthe de Bahamut, ils seront distribués automatiquement. 
+Les objets n'ayant pas été distribués seront perdus.
+Les Méandres de Bahamut (sadique) est une mission à vocation de défi.
+Tous les participants doivent avoir terminé la quête “La ballade des vainqueurs des Méandres”.
+La progression au sein des Méandres (sadique) est commune avec celle de la version normale. Quelle que soit la mission choisie, l'avancée sera donc la même. 
+Les récompenses sont également les mêmes que dans la version normale, avec en plus un haut fait lorsque la mission est réussie. 
+Les conditions d'entrée et temps limité sont les mêmes que pour la version normale de la mission.
+Voulez-vous vraiment lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>”<Indent/>?
+Oui
+Non
+Impossible de lancer <Sheet(InstanceContentTextData,IntegerParameter(1),0)/> “<Sheet(InstanceContent,IntegerParameter(2),3)/>”.\nVeuillez vérifier les conditions d'accès.
+Vous avez terminé les Méandres de Bahamut.\nVous pourrez de nouveau y pénétrer après la date de remise à zéro.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).\nVeuillez patienter jusqu'à la prochaine remise à zéro.
+Vérification de l'accès des membres en cours. Sélectionnez “Annuler” pour y mettre fin.
+Annuler
+Pénétrer dans le Labyrinthe de Bahamut<Indent/>?
+Savoir comment accéder à l'Abîme de Bahamut
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>”
+Annuler
+L'Abîme de Bahamut est composé de plusieurs donjons. Dans certains, il est impossible d'utiliser Rapatriement.
+La progression au sein de l'Abîme est enregistrée pour chaque personnage à certains moments spécifiques. Il est possible de continuer sa progression à partir d'un de ces points sauvegardés. 
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Seules les équipes de 8 disciples de la guerre ou de la magie de niveau 50 ou plus peuvent participer à la mission “l'Abîme de Bahamut”.
+Tous les participants doivent avoir terminé la quête “Réponses”.
+Le point de départ de la mission est déterminé en fonction de la progression du chef d'équipe.
+Les membres de l'équipe peuvent accompagner le chef d'équipe en mission même si leur degré d'avancement était inférieur avant le début de la mission, du moment qu'ils remplissent les conditions d'accès.
+Dans ce cas, la progression des membres en question sera mise à jour pour devenir équivalente à celle du chef d'équipe. Cela signifie qu'ils pourront recommencer la mission à partir du même donjon. 
+Il est cependant impossible pour un membre plus avancé que le chef d'équipe de se joindre à la mission.
+La conquête du donjon “l'Abîme de Bahamut” doit être terminée dans le temps imparti de 90 minutes (temps réel).
+S'il reste des objets dans le butin en sortant de l'Abîme de Bahamut, ils seront distribués automatiquement. 
+Les objets n'ayant pas été distribués seront perdus.
+Voulez-vous vraiment lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>”<Indent/>?
+Oui
+Non
+Impossible de lancer <Sheet(InstanceContentTextData,IntegerParameter(1),0)/> “<Sheet(InstanceContent,IntegerParameter(2),3)/>”.\nVeuillez vérifier les conditions d'accès.
+Vous avez terminé l'Abîme de Bahamut.\nVous pourrez de nouveau y pénétrer après la date de remise à zéro.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).\nVeuillez patienter jusqu'à la prochaine remise à zéro.
+Vérification de l'accès des membres en cours. Sélectionnez “Annuler” pour y mettre fin.
+Annuler
+Pénétrer dans le Labyrinthe de Bahamut<Indent/>?
+Savoir comment accéder à l'Abîme de Bahamut
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (normale)
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (cupidité totale)
+Lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (maître du butin)
+Annuler
+L'Abîme de Bahamut est composé de plusieurs donjons. Dans certains, il est impossible d'utiliser Rapatriement.
+La progression au sein de l'Abîme est enregistrée pour chaque personnage à certains moments spécifiques. Il est possible de continuer sa progression à partir d'un de ces points sauvegardés. 
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Seules les équipes de 8 disciples de la guerre ou de la magie de niveau 50 ou plus peuvent participer à la mission “l'Abîme de Bahamut”.
+Tous les participants doivent avoir terminé la quête “Réponses”.
+Le point de départ de la mission est déterminé en fonction de la progression du chef d'équipe.
+Toutefois, si les conditions sont réunies, des personnages dont la progression est différente de celle du chef d'équipe peuvent également participer à la mission.
+Ceux qui ne sont pas aussi avancés verront leur progression alignée sur celle du chef d'équipe et pourront reprendre leur incursion au même endroit que lui.
+À l'inverse, la progression des joueurs plus avancés n'évoluera pas tant que le chef d'équipe ne les aura pas dépassés.
+Ces personnages ne pourront pas recevoir de récompense pour les missions inférieures à leur niveau de progression. De ce fait, le nombre de coffres apparaissant en cas de victoire varie en fonction de celui des membres qui ont déjà accompli le raid.
+La conquête du donjon “l'Abîme de Bahamut” doit être terminée dans le temps imparti de 90 minutes (temps réel).
+S'il reste des objets dans le butin en sortant de l'instance, ils seront distribués automatiquement.
+Les objets n'ayant pas été distribués seront perdus.
+Voulez-vous vraiment lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (normale)<Indent/>?
+Voulez-vous vraiment lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (cupidité totale)<Indent/>?
+Voulez-vous vraiment lancer la mission “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (maître du butin)<Indent/>?
+Oui
+Non
+Impossible de lancer <Sheet(InstanceContentTextData,IntegerParameter(1),0)/> “<Sheet(InstanceContent,IntegerParameter(2),3)/>”.\nVeuillez vérifier les conditions d'accès.
+Vous avez terminé l'Abîme de Bahamut.\nVous pourrez de nouveau y pénétrer après la date de remise à zéro.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).\nVeuillez patienter jusqu'à la prochaine remise à zéro.
+Vérification de l'accès des membres en cours. Sélectionnez “Annuler” pour y mettre fin.
+Annuler
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.
+Pshhh... Pshhh...\n<Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> veut entrer dans le géant mécanique<Indent/>? Dans ce cas, Redbrix va l<If(PlayerParameter(4))>a<Else/>e</If> guider<Indent/>!
+Que voulez-vous faire<Indent/>?
+Demander les conditions de participation à Gordias (sadique)
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle  “normale”)
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “juste cupidité”)
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “maître du butin”)
+Rien en particulier
+Que voulez-vous savoir<Indent/>?
+Les conditions de participation à Gordias (sadique)
+Rien en particulier
+Pshhh... Pshhh...\nRedbrix ignore ce qui intéresse <Split(<Highlight>ObjectParameter(1)</Highlight>, ,1)/> dans le géant mécanique, mais il veut bien l<If(PlayerParameter(4))>a<Else/>e</If> laisser entrer à l'intérieur<Indent/>!
+Gordias (sadique) est composé de plusieurs raids. Il est impossible d'utiliser Rapatriement dans certains d'entre eux.
+La progression est enregistrée indépendamment pour chaque personnage à des étapes définies, à partir desquelles ils peuvent ensuite reprendre leur incursion.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Seules les équipes composées de huit disciples de la guerre ou de la magie de niveau 60 ou plus peuvent participer aux raids de Gordias (sadique).
+Tous les participants doivent avoir terminé la quête “La ballade du géant mécanique”.
+Le point d'incursion est déterminé par la progression du chef d'équipe.
+Toutefois, si les conditions sont réunies, des personnages dont la progression est différente de celle du chef d'équipe peuvent également participer à la mission.
+Ceux qui ne sont pas aussi avancés verront leur progression alignée sur celle du chef d'équipe et pourront reprendre leur incursion au même endroit que lui.
+À l'inverse, la progression des personnages plus avancés n'évoluera pas tant que le chef d'équipe ne les aura pas dépassés.
+Ces personnages ne pourront pas recevoir de récompenses pour les missions inférieures à leur niveau de progression. De ce fait, la quantité de coffres apparaissant en cas de victoire varie en fonction du nombre de membres qui ont déjà accompli le raid.
+La conquête de chaque raid de Gordias doit être terminée dans le temps imparti de 90 minutes (temps réel), autrement les joueurs sont expulsés de l'instance.
+Si les participants d'un raid de Gordias quittent l'instance alors qu'il reste des objets de récompense dans le butin, ceux-ci sont distribués automatiquement.
+Les objets ne pouvant pas l'être sont perdus.
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “normale”)<Indent/>?
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “juste cupidité”)<Indent/>?
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “maître du butin”)<Indent/>?
+Oui
+Non
+Impossible de commencer <Sheet(InstanceContentTextData,IntegerParameter(1),0)/> “<Sheet(InstanceContent,IntegerParameter(2),3)/>”.\nVeuillez vérifier les conditions d'accès.
+Psshhh... Le géant mécanique a posé la main ici, alors Slowfix a demandé à Redbrix de le surveiller<Indent/>!
+Vous avez terminé Gordias.\nVous pourrez de nouveau y pénétrer après la date de remise à zéro.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Vérification de la participation des membres en cours.\nSélectionnez “Annuler” pour l'interrompre.
+Annuler
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>”<Indent/>?
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “normale”)<Indent/>?
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “juste cupidité”)<Indent/>?
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “maître du butin”)<Indent/>?
+（★未使用／削除予定★）
+Pshhh... Pshhh... Lightkix est guetteur<Indent/>! Alors il guette l'entrée du géant mécanique, c'est tout<Indent/>! Si l'aventuri<If(PlayerParameter(4))>ère<Else/>er</If> veut de l'aide contre les méchants Gobelins de la Main indigo, il faudra payer beaucoup d'argent à Lightkix<Indent/>!
+Que voulez-vous faire<Indent/>?
+Demander les conditions de participation à Midas (sadique)
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle  “normale”)
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “juste cupidité”)
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “maître du butin”)
+Rien en particulier
+Que voulez-vous savoir<Indent/>?
+Les conditions de participation à Midas (sadique)
+Rien en particulier
+Pshhh... Pshhh... L'aventuri<If(PlayerParameter(4))>ère<Else/>er</If> veut retourner dans le géant mécanique<Indent/>!? Lightkix ne comprend pas pourquoi, mais il ne s'y oppose pas<Indent/>!
+Midas (sadique) est composé de plusieurs raids. Il est impossible d'utiliser Rapatriement dans certains d'entre eux.
+La progression est enregistrée indépendamment pour chaque personnage à des étapes définies, à partir desquelles ils peuvent ensuite reprendre leur incursion.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Seules les équipes composées de huit disciples de la guerre ou de la magie de niveau 60 ou plus peuvent participer aux raids de Midas (sadique).
+Tous les participants doivent avoir terminé la quête “Un chant mythologico-mécanique”.
+Le point d'incursion est déterminé par la progression du chef d'équipe.
+Toutefois, si les conditions sont réunies, des personnages dont la progression est différente de celle du chef d'équipe peuvent également participer à la mission.
+Ceux qui ne sont pas aussi avancés verront leur progression alignée sur celle du chef d'équipe et pourront reprendre leur incursion au même endroit que lui.
+À l'inverse, la progression des personnages plus avancés n'évoluera pas tant que le chef d'équipe ne les aura pas dépassés.
+Ces personnages ne pourront pas recevoir de récompenses pour les missions inférieures à leur niveau de progression. De ce fait, la quantité de coffres apparaissant en cas de victoire varie en fonction du nombre de membres qui ont déjà accompli le raid.
+La conquête de chaque raid de Midas doit être terminée dans le temps imparti de 90 minutes (temps réel), autrement les joueurs sont expulsés de l'instance.
+Si les participants d'un raid de Midas quittent l'instance alors qu'il reste des objets de récompense dans le butin, ceux-ci sont distribués automatiquement.
+Les objets ne pouvant pas l'être sont perdus.
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “normale”)<Indent/>?
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “juste cupidité”)<Indent/>?
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “maître du butin”)<Indent/>?
+Oui
+Non
+Impossible de commencer <Sheet(InstanceContentTextData,IntegerParameter(1),0)/> “<Sheet(InstanceContent,IntegerParameter(2),3)/>”.\nVeuillez vérifier les conditions d'accès.
+Pshhh... Lightkix se contente de faire le guet à l'entrée du géant mécanique, c'est tout<Indent/>! Si la Main indigo fait quelque chose, il peut en avertir l'aventuri<If(PlayerParameter(4))>ère<Else/>er</If>, mais pas plus<Indent/>!
+Vous avez terminé Midas.\nVous pourrez de nouveau y pénétrer après la date de remise à zéro.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Vérification de la participation des membres en cours.\nSélectionnez “Annuler” pour l'interrompre.
+Annuler
+En cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>”<Indent/>?
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “normale”)<Indent/>?
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “juste cupidité”)<Indent/>?
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “maître du butin”)<Indent/>?
+Entrer dans Gordias<Indent/>?
+Demander les conditions de participation à Gordias (sadique)
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle  “normale”)
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle  “juste cupidité”)
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle  “maître du butin”)
+Rien en particulier
+Gordias (sadique) est composé de plusieurs raids. Il est impossible d'utiliser Rapatriement dans certains d'entre eux.
+La progression est enregistrée indépendamment pour chaque personnage à des étapes définies, à partir desquelles ils peuvent ensuite reprendre leur incursion.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Seules les équipes composées de huit disciples de la guerre ou de la magie de niveau 60 ou plus peuvent participer aux raids de Gordias (sadique).
+Tous les participants doivent avoir terminé la quête “La ballade du géant mécanique”.
+Le point d'incursion est déterminé par la progression du chef d'équipe.
+Toutefois, si les conditions sont réunies, des personnages dont la progression est différente de celle du chef d'équipe peuvent également participer à la mission.
+Ceux qui ne sont pas aussi avancés verront leur progression alignée sur celle du chef d'équipe et pourront reprendre leur incursion au même endroit que lui.
+À l'inverse, la progression des personnages plus avancés n'évoluera pas tant que le chef d'équipe ne les aura pas dépassés.
+Ces personnages ne pourront pas recevoir de récompenses pour les missions inférieures à leur niveau de progression. De ce fait, la quantité de coffres apparaissant en cas de victoire varie en fonction du nombre de membres qui ont déjà accompli le raid.
+La conquête de chaque raid de Gordias doit être terminée dans le temps imparti de 90 minutes (temps réel), autrement les joueurs sont expulsés de l'instance.
+Si les participants d'un raid de Gordias quittent l'instance alors qu'il reste des objets de récompense dans le butin, ceux-ci sont distribués automatiquement.
+Les objets ne pouvant pas l'être sont perdus.
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “normale”)<Indent/>?
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “juste cupidité”)<Indent/>?
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “maître du butin”)<Indent/>?
+Oui
+Non
+Impossible de commencer <Sheet(InstanceContentTextData,IntegerParameter(1),0)/> “<Sheet(InstanceContent,IntegerParameter(2),3)/>”.\n Veuillez vérifier les conditions d'accès.
+Vous avez terminé Gordias.\nVous pourrez de nouveau y pénétrer après la date de remise à zéro.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Vérification de la participation des membres en cours.\nSélectionnez “Annuler” pour l'interrompre.
+Annuler
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>”<Indent/>?
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “normale”)<Indent/>?
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “juste cupidité”)<Indent/>?
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “maître du butin”)<Indent/>?
+（★未使用／削除予定★）
+Entrer dans Midas<Indent/>?
+Demander les conditions de participation à Midas (sadique)
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle  “normale”)
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle  “juste cupidité”)
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle  “maître du butin”)
+Rien en particulier
+Midas (sadique) est composé de plusieurs raids. Il est impossible d'utiliser Rapatriement dans certains d'entre eux.
+La progression est enregistrée indépendamment pour chaque personnage à des étapes définies, à partir desquelles ils peuvent ensuite reprendre leur incursion.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Seules les équipes composées de huit disciples de la guerre ou de la magie de niveau 60 ou plus peuvent participer aux raids de Midas (sadique).
+Tous les participants doivent avoir terminé la quête “Un chant mythologico-mécanique”.
+Le point d'incursion est déterminé par la progression du chef d'équipe.
+Toutefois, si les conditions sont réunies, des personnages dont la progression est différente de celle du chef d'équipe peuvent également participer à la mission.
+Ceux qui ne sont pas aussi avancés verront leur progression alignée sur celle du chef d'équipe et pourront reprendre leur incursion au même endroit que lui.
+À l'inverse, la progression des personnages plus avancés n'évoluera pas tant que le chef d'équipe ne les aura pas dépassés.
+Ces personnages ne pourront pas recevoir de récompenses pour les missions inférieures à leur niveau de progression. De ce fait, la quantité de coffres apparaissant en cas de victoire varie en fonction du nombre de membres qui ont déjà accompli le raid.
+La conquête de chaque raid de Midas doit être terminée dans le temps imparti de 90 minutes (temps réel), autrement les joueurs sont expulsés de l'instance.
+Si les participants d'un raid de Midas quittent l'instance alors qu'il reste des objets de récompense dans le butin, ceux-ci sont distribués automatiquement.
+Les objets ne pouvant pas l'être sont perdus.
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “normale”)<Indent/>?
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “juste cupidité”)<Indent/>?
+Commencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “maître du butin”)<Indent/>?
+Oui
+Non
+Impossible de commencer <Sheet(InstanceContentTextData,IntegerParameter(1),0)/> “<Sheet(InstanceContent,IntegerParameter(2),3)/>”.\n Veuillez vérifier les conditions d'accès.
+Vous avez terminé Midas.\nVous pourrez de nouveau y pénétrer après la date de remise à zéro.
+La progression est réinitialisée tous les <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>dimanches</Case><Case(2)>lundis</Case><Case(3)>mardis</Case><Case(4)>mercredis</Case><Case(5)>jeudis</Case><Case(6)>vendredis</Case><Case(7)>samedis</Case></Switch> à <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>h (temps réel).
+Vérification de la participation des membres en cours.\nSélectionnez “Annuler” pour l'interrompre.
+Annuler
+En cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>”<Indent/>?
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “normale”)<Indent/>?
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “juste cupidité”)<Indent/>?
+L'équipe compte <Value>IntegerParameter(2)</Value> membre<If(LessThanOrEqualTo(IntegerParameter(2),1))><Else/>s</If> qui <If(LessThanOrEqualTo(IntegerParameter(2),1))>a<Else/>ont</If> déjà terminé cette mission.\nEn cas de victoire, seul<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> <Value>IntegerParameter(3)</Value> coffre<If(LessThanOrEqualTo(IntegerParameter(3),1))><Else/>s</If> apparaîtr<If(LessThanOrEqualTo(IntegerParameter(3),1))>a<Else/>ont</If>.\nCommencer “<Sheet(InstanceContent,IntegerParameter(1),3)/>” (règle “maître du butin”)<Indent/>?

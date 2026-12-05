@@ -1,0 +1,865 @@
+Travail de base
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),8))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nTaux de réussite<Indent/>: 100%
+Ouvrage de base
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Réparation de maître
+Restaure 30 points de solidité.
+Ouvrage standard
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 125\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Réparation de maître II
+Restaure 60 points de solidité.
+Marque du vent
+Fait progresser la synthèse au détriment de la solidité.\nL'efficacité est doublée si l'élément de la recette est le vent.\nEfficacité<Indent/>: 100 (200)\nTaux de réussite<Indent/>: 90%
+Travail standard
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Bénédiction de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100 + 20 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 90%\nMet fin à l'effet Calme intérieur.
+Observation
+Observe sans rien faire pendant un tour.
+Travail de base
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),9))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nTaux de réussite<Indent/>: 100%
+Ouvrage de base
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Réparation de maître
+Restaure 30 points de solidité.
+Ouvrage standard
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 125\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Réparation de maître II
+Restaure 60 points de solidité.
+Marque du feu
+Fait progresser la synthèse au détriment de la solidité.\nL'efficacité est doublée si l'élément de la recette est le feu.\nEfficacité<Indent/>: 100 (200)\nTaux de réussite<Indent/>: 90%
+Travail standard
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Observation
+Observe sans rien faire pendant un tour.
+Travail de base
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),10))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nTaux de réussite<Indent/>: 100%
+Ouvrage de base
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Réparation de maître
+Restaure 30 points de solidité.
+Travail rapide
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 250\nTaux de réussite<Indent/>: 50%
+Ouvrage standard
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 125\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Réparation de maître II
+Restaure 60 points de solidité.
+Marque de la glace
+Fait progresser la synthèse au détriment de la solidité.\nL'efficacité est doublée si l'élément de la recette est la glace.\nEfficacité<Indent/>: 100 (200)\nTaux de réussite<Indent/>: 90%
+Travail standard
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Pièce par pièce
+Fait progresser la synthèse d'un tiers du total restant au détriment de la solidité (maximum<Indent/>: 1000).\nTaux de réussite<Indent/>: 90%
+Observation
+Observe sans rien faire pendant un tour.
+Travail de base
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),12))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nTaux de réussite<Indent/>: 100%
+Ouvrage de base
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Réparation de maître
+Restaure 30 points de solidité.
+Ouvrage standard
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 125\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Réparation de maître II
+Restaure 60 points de solidité.
+Marque de la terre
+Fait progresser la synthèse au détriment de la solidité.\nL'efficacité est doublée si l'élément de la recette est la terre.\nEfficacité<Indent/>: 100 (200)\nTaux de réussite<Indent/>: 90%
+Travail standard
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Observation
+Observe sans rien faire pendant un tour.
+Travail de base
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),13))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nTaux de réussite<Indent/>: 100%
+Ouvrage de base
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Réparation de maître
+Restaure 30 points de solidité.
+Travail prudent
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 90\nTaux de réussite<Indent/>: 100%
+Ouvrage standard
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 125\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Réparation de maître II
+Restaure 60 points de solidité.
+Marque de la foudre
+Fait progresser la synthèse au détriment de la solidité.\nL'efficacité est doublée si l'élément de la recette est la foudre.\nEfficacité<Indent/>: 100 (200)\nTaux de réussite<Indent/>: 90%
+Travail standard
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Travail prudent II
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 120\nTaux de réussite<Indent/>: 100%
+Observation
+Observe sans rien faire pendant un tour.
+Travail de base
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),11))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nTaux de réussite<Indent/>: 100%
+Ouvrage de base
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Réparation de maître
+Restaure 30 points de solidité.
+Ouvrage standard
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 125\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Réparation de maître II
+Restaure 60 points de solidité.
+Travail standard
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Observation
+Observe sans rien faire pendant un tour.
+Travail sérieux
+Fait progresser la synthèse de 40 au détriment de la solidité.\nTaux de réussite<Indent/>: 90%
+Travail de base
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),14))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nTaux de réussite<Indent/>: 100%
+Ouvrage de base
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Réparation de maître
+Restaure 30 points de solidité.
+Ouvrage standard
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 125\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Réparation de maître II
+Restaure 60 points de solidité.
+Marque de l'eau
+Fait progresser la synthèse au détriment de la solidité.\nL'efficacité est doublée si l'élément de la recette est l'eau.\nEfficacité<Indent/>: 100 (200)\nTaux de réussite<Indent/>: 90%
+Travail standard
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Ficelles du métier
+Restaure 20 PS.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Observation
+Observe sans rien faire pendant un tour.
+Travail de base
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),15))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nTaux de réussite<Indent/>: 100%
+Ouvrage de base
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Réparation de maître
+Restaure 30 points de solidité.
+Ouvrage hâtif
+Augmente la qualité au détriment de la solidité.\nNe consomme aucun PS.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 50%
+Ouvrage standard
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 125\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Réparation de maître II
+Restaure 60 points de solidité.
+Travail standard
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 90%
+Observation
+Observe sans rien faire pendant un tour.
+Contenance de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150 + 10 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70% (Spécialiste<Indent/>: 100%)\nMet fin à l'effet Calme intérieur.\n
+Contenance de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150 + 10 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70% (Spécialiste<Indent/>: 100%)\nMet fin à l'effet Calme intérieur.\n
+Contenance de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150 + 10 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70% (Spécialiste<Indent/>: 100%)\nMet fin à l'effet Calme intérieur.\n
+Contenance de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150 + 10 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70% (Spécialiste<Indent/>: 100%)\nMet fin à l'effet Calme intérieur.\n
+Contenance de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150 + 10 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70% (Spécialiste<Indent/>: 100%)\nMet fin à l'effet Calme intérieur.\n
+Contenance de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150 + 10 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70% (Spécialiste<Indent/>: 100%)\nMet fin à l'effet Calme intérieur.\n
+Contenance de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150 + 10 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70% (Spécialiste<Indent/>: 100%)\nMet fin à l'effet Calme intérieur.\n
+Contenance de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150 + 10 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70% (Spécialiste<Indent/>: 100%)\nMet fin à l'effet Calme intérieur.\n
+Ouvrage précis
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage précis
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage précis
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage précis
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage précis
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage précis
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage précis
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage précis
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Mémoire musculaire
+Fait progresser la synthèse d'un tiers du total initial au détriment de la solidité (maximum<Indent/>: 1000).\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Toucher innovant
+Augmente la qualité au détriment de la solidité.\nConfère l'effet Innovation.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 40%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Toucher innovant
+Augmente la qualité au détriment de la solidité.\nConfère l'effet Innovation.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 40%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Toucher innovant
+Augmente la qualité au détriment de la solidité.\nConfère l'effet Innovation.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 40%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Toucher innovant
+Augmente la qualité au détriment de la solidité.\nConfère l'effet Innovation.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 40%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Toucher innovant
+Augmente la qualité au détriment de la solidité.\nConfère l'effet Innovation.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 40%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Toucher innovant
+Augmente la qualité au détriment de la solidité.\nConfère l'effet Innovation.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 40%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Toucher innovant
+Augmente la qualité au détriment de la solidité.\nConfère l'effet Innovation.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 40%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Toucher innovant
+Augmente la qualité au détriment de la solidité.\nConfère l'effet Innovation.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 40%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Miracle de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100 + 15 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70%\nRéduit de moitié le nombre de degrés de Calme intérieur.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Miracle de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100 + 15 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70%\nRéduit de moitié le nombre de degrés de Calme intérieur.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Miracle de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100 + 15 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70%\nRéduit de moitié le nombre de degrés de Calme intérieur.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Miracle de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100 + 15 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70%\nRéduit de moitié le nombre de degrés de Calme intérieur.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Miracle de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100 + 15 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70%\nRéduit de moitié le nombre de degrés de Calme intérieur.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Miracle de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100 + 15 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70%\nRéduit de moitié le nombre de degrés de Calme intérieur.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Miracle de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100 + 15 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70%\nRéduit de moitié le nombre de degrés de Calme intérieur.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Miracle de Byregot
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100 + 15 pour chaque bonus de contrôle accordé par Calme intérieur.\nTaux de réussite<Indent/>: 70%\nRéduit de moitié le nombre de degrés de Calme intérieur.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Rouet de Nymeia
+Restaure la solidité en fonction du degré de Siffler en travaillant.\nMet fin à l'effet Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Rouet de Nymeia
+Restaure la solidité en fonction du degré de Siffler en travaillant.\nMet fin à l'effet Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Rouet de Nymeia
+Restaure la solidité en fonction du degré de Siffler en travaillant.\nMet fin à l'effet Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Rouet de Nymeia
+Restaure la solidité en fonction du degré de Siffler en travaillant.\nMet fin à l'effet Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Rouet de Nymeia
+Restaure la solidité en fonction du degré de Siffler en travaillant.\nMet fin à l'effet Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Rouet de Nymeia
+Restaure la solidité en fonction du degré de Siffler en travaillant.\nMet fin à l'effet Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Rouet de Nymeia
+Restaure la solidité en fonction du degré de Siffler en travaillant.\nMet fin à l'effet Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Rouet de Nymeia
+Restaure la solidité en fonction du degré de Siffler en travaillant.\nMet fin à l'effet Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main experte
+Fait grandement progresser la synthèse et augmente beaucoup la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque Calme intérieur et Siffler en travaillant sont au même degré.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main experte
+Fait grandement progresser la synthèse et augmente beaucoup la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque Calme intérieur et Siffler en travaillant sont au même degré.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main experte
+Fait grandement progresser la synthèse et augmente beaucoup la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque Calme intérieur et Siffler en travaillant sont au même degré.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main experte
+Fait grandement progresser la synthèse et augmente beaucoup la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque Calme intérieur et Siffler en travaillant sont au même degré.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main experte
+Fait grandement progresser la synthèse et augmente beaucoup la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque Calme intérieur et Siffler en travaillant sont au même degré.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main experte
+Fait grandement progresser la synthèse et augmente beaucoup la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque Calme intérieur et Siffler en travaillant sont au même degré.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main experte
+Fait grandement progresser la synthèse et augmente beaucoup la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque Calme intérieur et Siffler en travaillant sont au même degré.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main experte
+Fait grandement progresser la synthèse et augmente beaucoup la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque Calme intérieur et Siffler en travaillant sont au même degré.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Satisfaction
+Restaure 15 PS et retire un degré de Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque le degré de Siffler en travaillant est un multiple de 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Satisfaction
+Restaure 15 PS et retire un degré de Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque le degré de Siffler en travaillant est un multiple de 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Satisfaction
+Restaure 15 PS et retire un degré de Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque le degré de Siffler en travaillant est un multiple de 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Satisfaction
+Restaure 15 PS et retire un degré de Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque le degré de Siffler en travaillant est un multiple de 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Satisfaction
+Restaure 15 PS et retire un degré de Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque le degré de Siffler en travaillant est un multiple de 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Satisfaction
+Restaure 15 PS et retire un degré de Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque le degré de Siffler en travaillant est un multiple de 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Satisfaction
+Restaure 15 PS et retire un degré de Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque le degré de Siffler en travaillant est un multiple de 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Satisfaction
+Restaure 15 PS et retire un degré de Siffler en travaillant.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque le degré de Siffler en travaillant est un multiple de 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Touche finale
+Marque du fabricant
+Réduit à 0 le coût en PS et en solidité de Travail sérieux, pendant un nombre de tours déterminé par la difficulté de la recette (maximum<Indent/>: 25 tours).\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Âme de menuisier
+Augmente les chances que l'état de la synthèse soit bon pendant 7 tours.\nUtilise une esquisse de menuiserie.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que jusqu'à 5 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Âme de forgeron
+Augmente les chances que l'état de la synthèse soit bon pendant 7 tours.\nUtilise une esquisse de métallurgie.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que jusqu'à 5 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Âme d'armurier
+Augmente les chances que l'état de la synthèse soit bon pendant 7 tours.\nUtilise une esquisse d'armurerie.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que jusqu'à 5 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Âme d'orfèvre
+Augmente les chances que l'état de la synthèse soit bon pendant 7 tours.\nUtilise une esquisse d'orfèvrerie.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que jusqu'à 5 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Âme de tanneur
+Augmente les chances que l'état de la synthèse soit bon pendant 7 tours.\nUtilise une esquisse de tannerie.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que jusqu'à 5 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Âme de couturier
+Augmente les chances que l'état de la synthèse soit bon pendant 7 tours.\nUtilise une esquisse de couture.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que jusqu'à 5 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Âme d'alchimiste
+Augmente les chances que l'état de la synthèse soit bon pendant 7 tours.\nUtilise une esquisse d'alchimie.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que jusqu'à 5 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Âme de cuisinier
+Augmente les chances que l'état de la synthèse soit bon pendant 7 tours.\nUtilise une esquisse de cuisine.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que jusqu'à 5 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Siffler en travaillant
+Confère l'effet Siffler en travaillant au 11e degré.\nUn degré est enlevé à chaque tour où l'état de la synthèse est au moins bon.\nL'efficacité de certaines actions est augmentée lorsque le degré est un multiple de 3.\nLorsque l'effet atteint le degré zéro et disparaît, l'action Touche finale (Efficacité : 200/Taux de réussite : 50%) se déclenche, faisant progresser la synthèse au détriment de la solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Siffler en travaillant
+Confère l'effet Siffler en travaillant au 11e degré.\nUn degré est enlevé à chaque tour où l'état de la synthèse est au moins bon.\nL'efficacité de certaines actions est augmentée lorsque le degré est un multiple de 3.\nLorsque l'effet atteint le degré zéro et disparaît, l'action Touche finale (Efficacité : 200/Taux de réussite : 50%) se déclenche, faisant progresser la synthèse au détriment de la solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Siffler en travaillant
+Confère l'effet Siffler en travaillant au 11e degré.\nUn degré est enlevé à chaque tour où l'état de la synthèse est au moins bon.\nL'efficacité de certaines actions est augmentée lorsque le degré est un multiple de 3.\nLorsque l'effet atteint le degré zéro et disparaît, l'action Touche finale (Efficacité : 200/Taux de réussite : 50%) se déclenche, faisant progresser la synthèse au détriment de la solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Siffler en travaillant
+Confère l'effet Siffler en travaillant au 11e degré.\nUn degré est enlevé à chaque tour où l'état de la synthèse est au moins bon.\nL'efficacité de certaines actions est augmentée lorsque le degré est un multiple de 3.\nLorsque l'effet atteint le degré zéro et disparaît, l'action Touche finale (Efficacité : 200/Taux de réussite : 50%) se déclenche, faisant progresser la synthèse au détriment de la solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Siffler en travaillant
+Confère l'effet Siffler en travaillant au 11e degré.\nUn degré est enlevé à chaque tour où l'état de la synthèse est au moins bon.\nL'efficacité de certaines actions est augmentée lorsque le degré est un multiple de 3.\nLorsque l'effet atteint le degré zéro et disparaît, l'action Touche finale (Efficacité : 200/Taux de réussite : 50%) se déclenche, faisant progresser la synthèse au détriment de la solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Siffler en travaillant
+Confère l'effet Siffler en travaillant au 11e degré.\nUn degré est enlevé à chaque tour où l'état de la synthèse est au moins bon.\nL'efficacité de certaines actions est augmentée lorsque le degré est un multiple de 3.\nLorsque l'effet atteint le degré zéro et disparaît, l'action Touche finale (Efficacité : 200/Taux de réussite : 50%) se déclenche, faisant progresser la synthèse au détriment de la solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Siffler en travaillant
+Confère l'effet Siffler en travaillant au 11e degré.\nUn degré est enlevé à chaque tour où l'état de la synthèse est au moins bon.\nL'efficacité de certaines actions est augmentée lorsque le degré est un multiple de 3.\nLorsque l'effet atteint le degré zéro et disparaît, l'action Touche finale (Efficacité : 200/Taux de réussite : 50%) se déclenche, faisant progresser la synthèse au détriment de la solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Siffler en travaillant
+Confère l'effet Siffler en travaillant au 11e degré.\nUn degré est enlevé à chaque tour où l'état de la synthèse est au moins bon.\nL'efficacité de certaines actions est augmentée lorsque le degré est un multiple de 3.\nLorsque l'effet atteint le degré zéro et disparaît, l'action Touche finale (Efficacité : 200/Taux de réussite : 50%) se déclenche, faisant progresser la synthèse au détriment de la solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage hâtif II
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 60%
+Ouvrage hâtif II
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 60%
+Ouvrage hâtif II
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 60%
+Ouvrage hâtif II
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 60%
+Ouvrage hâtif II
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 60%
+Ouvrage hâtif II
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 60%
+Ouvrage hâtif II
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 60%
+Ouvrage hâtif II
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 60%
+Travail prudent
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),8))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nTaux de réussite<Indent/>: 100%
+Travail prudent
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),9))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nTaux de réussite<Indent/>: 100%
+Travail prudent
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),10))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nTaux de réussite<Indent/>: 100%
+Travail prudent
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),11))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nTaux de réussite<Indent/>: 100%
+Travail prudent
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),12))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nTaux de réussite<Indent/>: 100%
+Travail prudent
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),13))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nTaux de réussite<Indent/>: 100%
+Travail prudent
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),14))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nTaux de réussite<Indent/>: 100%
+Travail prudent
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),15))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nTaux de réussite<Indent/>: 100%
+Travail rapide II
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 60%
+Travail rapide II
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 60%
+Travail rapide II
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 60%
+Travail rapide II
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 60%
+Travail rapide II
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 60%
+Travail rapide II
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 60%
+Travail rapide II
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 60%
+Travail rapide II
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 60%
+Ouvrage appliqué
+Augmente la qualité au détriment de la solidité.\nEn cas de réussite, double le nombre de degrés de Calme intérieur (maximum 11).\nEn cas d'échec, réduit de moitié le nombre de degrés de Calme intérieur.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 50%
+Ouvrage appliqué
+Augmente la qualité au détriment de la solidité.\nEn cas de réussite, double le nombre de degrés de Calme intérieur (maximum 11).\nEn cas d'échec, réduit de moitié le nombre de degrés de Calme intérieur.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 50%
+Ouvrage appliqué
+Augmente la qualité au détriment de la solidité.\nEn cas de réussite, double le nombre de degrés de Calme intérieur (maximum 11).\nEn cas d'échec, réduit de moitié le nombre de degrés de Calme intérieur.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 50%
+Ouvrage appliqué
+Augmente la qualité au détriment de la solidité.\nEn cas de réussite, double le nombre de degrés de Calme intérieur (maximum 11).\nEn cas d'échec, réduit de moitié le nombre de degrés de Calme intérieur.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 50%
+Ouvrage appliqué
+Augmente la qualité au détriment de la solidité.\nEn cas de réussite, double le nombre de degrés de Calme intérieur (maximum 11).\nEn cas d'échec, réduit de moitié le nombre de degrés de Calme intérieur.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 50%
+Ouvrage appliqué
+Augmente la qualité au détriment de la solidité.\nEn cas de réussite, double le nombre de degrés de Calme intérieur (maximum 11).\nEn cas d'échec, réduit de moitié le nombre de degrés de Calme intérieur.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 50%
+Ouvrage appliqué
+Augmente la qualité au détriment de la solidité.\nEn cas de réussite, double le nombre de degrés de Calme intérieur (maximum 11).\nEn cas d'échec, réduit de moitié le nombre de degrés de Calme intérieur.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 50%
+Ouvrage appliqué
+Augmente la qualité au détriment de la solidité.\nEn cas de réussite, double le nombre de degrés de Calme intérieur (maximum 11).\nEn cas d'échec, réduit de moitié le nombre de degrés de Calme intérieur.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 50%
+Ouvrage parcimonieux
+Augmente la qualité tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage parcimonieux
+Augmente la qualité tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage parcimonieux
+Augmente la qualité tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage parcimonieux
+Augmente la qualité tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage parcimonieux
+Augmente la qualité tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage parcimonieux
+Augmente la qualité tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage parcimonieux
+Augmente la qualité tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage parcimonieux
+Augmente la qualité tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail attentif
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Travail attentif
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Travail attentif
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Travail attentif
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Travail attentif
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Travail attentif
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Travail attentif
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Travail attentif
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Ouvrage attentif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Ouvrage attentif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Ouvrage attentif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Ouvrage attentif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Ouvrage attentif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Ouvrage attentif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Ouvrage attentif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Ouvrage attentif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 50%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> taux de réussite 100%
+Préparatifs initiaux
+Octroie l'effet Préparatifs initiaux, réduisant parfois le coût en PS.\nSpécialiste<Indent/>: permet d'utiliser un Atout.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Préparatifs initiaux
+Octroie l'effet Préparatifs initiaux, réduisant parfois le coût en PS.\nSpécialiste<Indent/>: permet d'utiliser un Atout.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Préparatifs initiaux
+Octroie l'effet Préparatifs initiaux, réduisant parfois le coût en PS.\nSpécialiste<Indent/>: permet d'utiliser un Atout.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Préparatifs initiaux
+Octroie l'effet Préparatifs initiaux, réduisant parfois le coût en PS.\nSpécialiste<Indent/>: permet d'utiliser un Atout.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Préparatifs initiaux
+Octroie l'effet Préparatifs initiaux, réduisant parfois le coût en PS.\nSpécialiste<Indent/>: permet d'utiliser un Atout.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Préparatifs initiaux
+Octroie l'effet Préparatifs initiaux, réduisant parfois le coût en PS.\nSpécialiste<Indent/>: permet d'utiliser un Atout.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Préparatifs initiaux
+Octroie l'effet Préparatifs initiaux, réduisant parfois le coût en PS.\nSpécialiste<Indent/>: permet d'utiliser un Atout.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Préparatifs initiaux
+Octroie l'effet Préparatifs initiaux, réduisant parfois le coût en PS.\nSpécialiste<Indent/>: permet d'utiliser un Atout.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Consolidation
+Met fin à l'effet Préparatifs initiaux et restaure 25 points de solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Consolidation
+Met fin à l'effet Préparatifs initiaux et restaure 25 points de solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Consolidation
+Met fin à l'effet Préparatifs initiaux et restaure 25 points de solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Consolidation
+Met fin à l'effet Préparatifs initiaux et restaure 25 points de solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Consolidation
+Met fin à l'effet Préparatifs initiaux et restaure 25 points de solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Consolidation
+Met fin à l'effet Préparatifs initiaux et restaure 25 points de solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Consolidation
+Met fin à l'effet Préparatifs initiaux et restaure 25 points de solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Consolidation
+Met fin à l'effet Préparatifs initiaux et restaure 25 points de solidité.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Réconfort
+Met fin à l'effet Préparatifs initiaux et restaure 65 PS.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Réconfort
+Met fin à l'effet Préparatifs initiaux et restaure 65 PS.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Réconfort
+Met fin à l'effet Préparatifs initiaux et restaure 65 PS.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Réconfort
+Met fin à l'effet Préparatifs initiaux et restaure 65 PS.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Réconfort
+Met fin à l'effet Préparatifs initiaux et restaure 65 PS.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Réconfort
+Met fin à l'effet Préparatifs initiaux et restaure 65 PS.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Réconfort
+Met fin à l'effet Préparatifs initiaux et restaure 65 PS.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Réconfort
+Met fin à l'effet Préparatifs initiaux et restaure 65 PS.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Sérénité
+Met fin à l'effet Préparatifs initiaux et ajoute 3 degrés supplémentaires à Calme intérieur (maximum 11).\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Sérénité
+Met fin à l'effet Préparatifs initiaux et ajoute 3 degrés supplémentaires à Calme intérieur (maximum 11).\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Sérénité
+Met fin à l'effet Préparatifs initiaux et ajoute 3 degrés supplémentaires à Calme intérieur (maximum 11).\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Sérénité
+Met fin à l'effet Préparatifs initiaux et ajoute 3 degrés supplémentaires à Calme intérieur (maximum 11).\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Sérénité
+Met fin à l'effet Préparatifs initiaux et ajoute 3 degrés supplémentaires à Calme intérieur (maximum 11).\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Sérénité
+Met fin à l'effet Préparatifs initiaux et ajoute 3 degrés supplémentaires à Calme intérieur (maximum 11).\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Sérénité
+Met fin à l'effet Préparatifs initiaux et ajoute 3 degrés supplémentaires à Calme intérieur (maximum 11).\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Atout : Sérénité
+Met fin à l'effet Préparatifs initiaux et ajoute 3 degrés supplémentaires à Calme intérieur (maximum 11).\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main preste
+Augmente la qualité de 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé avec les recettes avancées.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main preste
+Augmente la qualité de 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé avec les recettes avancées.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main preste
+Augmente la qualité de 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé avec les recettes avancées.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main preste
+Augmente la qualité de 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé avec les recettes avancées.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main preste
+Augmente la qualité de 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé avec les recettes avancées.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main preste
+Augmente la qualité de 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé avec les recettes avancées.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main preste
+Augmente la qualité de 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé avec les recettes avancées.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main preste
+Augmente la qualité de 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé avec les recettes avancées.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main expéditive
+Augmente la qualité de 30% à 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main expéditive
+Augmente la qualité de 30% à 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main expéditive
+Augmente la qualité de 30% à 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main expéditive
+Augmente la qualité de 30% à 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main expéditive
+Augmente la qualité de 30% à 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main expéditive
+Augmente la qualité de 30% à 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main expéditive
+Augmente la qualité de 30% à 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main expéditive
+Augmente la qualité de 30% à 100% de sa valeur maximale.\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour et seulement si le niveau de la recette est inférieur de 10 ou plus par rapport au vôtre.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage préparatoire
+Augmente la qualité au grand détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Ouvrage préparatoire
+Augmente la qualité au grand détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Ouvrage préparatoire
+Augmente la qualité au grand détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Ouvrage préparatoire
+Augmente la qualité au grand détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Ouvrage préparatoire
+Augmente la qualité au grand détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Ouvrage préparatoire
+Augmente la qualité au grand détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Ouvrage préparatoire
+Augmente la qualité au grand détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Ouvrage préparatoire
+Augmente la qualité au grand détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 200\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Travail rapide III
+Fait progresser la synthèse au grand détriment de la solidité.\nL'effet est grandement réduit si la solidité est inférieure à 20.\nEfficacité<Indent/>: 600\nTaux de réussite<Indent/>: 60%\nPerte de solidité<Indent/>: 20
+Travail rapide III
+Fait progresser la synthèse au grand détriment de la solidité.\nL'effet est grandement réduit si la solidité est inférieure à 20.\nEfficacité<Indent/>: 600\nTaux de réussite<Indent/>: 60%\nPerte de solidité<Indent/>: 20
+Travail rapide III
+Fait progresser la synthèse au grand détriment de la solidité.\nL'effet est grandement réduit si la solidité est inférieure à 20.\nEfficacité<Indent/>: 600\nTaux de réussite<Indent/>: 60%\nPerte de solidité<Indent/>: 20
+Travail rapide III
+Fait progresser la synthèse au grand détriment de la solidité.\nL'effet est grandement réduit si la solidité est inférieure à 20.\nEfficacité<Indent/>: 600\nTaux de réussite<Indent/>: 60%\nPerte de solidité<Indent/>: 20
+Travail rapide III
+Fait progresser la synthèse au grand détriment de la solidité.\nL'effet est grandement réduit si la solidité est inférieure à 20.\nEfficacité<Indent/>: 600\nTaux de réussite<Indent/>: 60%\nPerte de solidité<Indent/>: 20
+Travail rapide III
+Fait progresser la synthèse au grand détriment de la solidité.\nL'effet est grandement réduit si la solidité est inférieure à 20.\nEfficacité<Indent/>: 600\nTaux de réussite<Indent/>: 60%\nPerte de solidité<Indent/>: 20
+Travail rapide III
+Fait progresser la synthèse au grand détriment de la solidité.\nL'effet est grandement réduit si la solidité est inférieure à 20.\nEfficacité<Indent/>: 600\nTaux de réussite<Indent/>: 60%\nPerte de solidité<Indent/>: 20
+Travail rapide III
+Fait progresser la synthèse au grand détriment de la solidité.\nL'effet est grandement réduit si la solidité est inférieure à 20.\nEfficacité<Indent/>: 600\nTaux de réussite<Indent/>: 60%\nPerte de solidité<Indent/>: 20
+Travail vigilant
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 400\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail vigilant
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 400\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail vigilant
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 400\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail vigilant
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 400\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail vigilant
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 400\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail vigilant
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 400\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail vigilant
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 400\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail vigilant
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 400\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail minutieux
+Fait progresser la synthèse et augmente la qualité au détriment de la solidité.\n<If(Equal(PlayerParameter(68),8))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Efficacité sur la synthèse<Indent/>: 150\nEfficacité sur la qualité<Indent/>: 100<Else/>Efficacité<Indent/>: 100</If><Else/>Efficacité<Indent/>: 100</If>\nTaux de réussite<Indent/>: 100%
+Travail minutieux
+Fait progresser la synthèse et augmente la qualité au détriment de la solidité.\n<If(Equal(PlayerParameter(68),9))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Efficacité sur la synthèse<Indent/>: 150\nEfficacité sur la qualité<Indent/>: 100<Else/>Efficacité<Indent/>: 100</If><Else/>Efficacité<Indent/>: 100</If>\nTaux de réussite<Indent/>: 100%
+Travail minutieux
+Fait progresser la synthèse et augmente la qualité au détriment de la solidité.\n<If(Equal(PlayerParameter(68),10))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Efficacité sur la synthèse<Indent/>: 150\nEfficacité sur la qualité<Indent/>: 100<Else/>Efficacité<Indent/>: 100</If><Else/>Efficacité<Indent/>: 100</If>\nTaux de réussite<Indent/>: 100%
+Travail minutieux
+Fait progresser la synthèse et augmente la qualité au détriment de la solidité.\n<If(Equal(PlayerParameter(68),11))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Efficacité sur la synthèse<Indent/>: 150\nEfficacité sur la qualité<Indent/>: 100<Else/>Efficacité<Indent/>: 100</If><Else/>Efficacité<Indent/>: 100</If>\nTaux de réussite<Indent/>: 100%
+Travail minutieux
+Fait progresser la synthèse et augmente la qualité au détriment de la solidité.\n<If(Equal(PlayerParameter(68),12))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Efficacité sur la synthèse<Indent/>: 150\nEfficacité sur la qualité<Indent/>: 100<Else/>Efficacité<Indent/>: 100</If><Else/>Efficacité<Indent/>: 100</If>\nTaux de réussite<Indent/>: 100%
+Travail minutieux
+Fait progresser la synthèse et augmente la qualité au détriment de la solidité.\n<If(Equal(PlayerParameter(68),13))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Efficacité sur la synthèse<Indent/>: 150\nEfficacité sur la qualité<Indent/>: 100<Else/>Efficacité<Indent/>: 100</If><Else/>Efficacité<Indent/>: 100</If>\nTaux de réussite<Indent/>: 100%
+Travail minutieux
+Fait progresser la synthèse et augmente la qualité au détriment de la solidité.\n<If(Equal(PlayerParameter(68),14))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Efficacité sur la synthèse<Indent/>: 150\nEfficacité sur la qualité<Indent/>: 100<Else/>Efficacité<Indent/>: 100</If><Else/>Efficacité<Indent/>: 100</If>\nTaux de réussite<Indent/>: 100%
+Travail minutieux
+Fait progresser la synthèse et augmente la qualité au détriment de la solidité.\n<If(Equal(PlayerParameter(68),15))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Efficacité sur la synthèse<Indent/>: 150\nEfficacité sur la qualité<Indent/>: 100<Else/>Efficacité<Indent/>: 100</If><Else/>Efficacité<Indent/>: 100</If>\nTaux de réussite<Indent/>: 100%
+Marque des éléments
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Marque des éléments
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Marque des éléments
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Marque des éléments
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Marque des éléments
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Marque des éléments
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Marque des éléments
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Marque des éléments
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%
+Bénédiction de Byregot
+Augmente la qualité au détriment de la solidité.\nL'efficacité est augmentée de 20 pour chaque degré de Calme intérieur.\nEfficacité<Indent/>: 100 (maximum 300).\nTaux de réussite<Indent/>: 100%\nMet fin à l'effet Calme intérieur.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que sous l'effet Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Bénédiction de Byregot
+Augmente la qualité au détriment de la solidité.\nL'efficacité est augmentée de 20 pour chaque degré de Calme intérieur.\nEfficacité<Indent/>: 100 (maximum 300).\nTaux de réussite<Indent/>: 100%\nMet fin à l'effet Calme intérieur.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que sous l'effet Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Bénédiction de Byregot
+Augmente la qualité au détriment de la solidité.\nL'efficacité est augmentée de 20 pour chaque degré de Calme intérieur.\nEfficacité<Indent/>: 100 (maximum 300).\nTaux de réussite<Indent/>: 100%\nMet fin à l'effet Calme intérieur.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que sous l'effet Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Bénédiction de Byregot
+Augmente la qualité au détriment de la solidité.\nL'efficacité est augmentée de 20 pour chaque degré de Calme intérieur.\nEfficacité<Indent/>: 100 (maximum 300).\nTaux de réussite<Indent/>: 100%\nMet fin à l'effet Calme intérieur.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que sous l'effet Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Bénédiction de Byregot
+Augmente la qualité au détriment de la solidité.\nL'efficacité est augmentée de 20 pour chaque degré de Calme intérieur.\nEfficacité<Indent/>: 100 (maximum 300).\nTaux de réussite<Indent/>: 100%\nMet fin à l'effet Calme intérieur.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que sous l'effet Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Bénédiction de Byregot
+Augmente la qualité au détriment de la solidité.\nL'efficacité est augmentée de 20 pour chaque degré de Calme intérieur.\nEfficacité<Indent/>: 100 (maximum 300).\nTaux de réussite<Indent/>: 100%\nMet fin à l'effet Calme intérieur.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que sous l'effet Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Bénédiction de Byregot
+Augmente la qualité au détriment de la solidité.\nL'efficacité est augmentée de 20 pour chaque degré de Calme intérieur.\nEfficacité<Indent/>: 100 (maximum 300).\nTaux de réussite<Indent/>: 100%\nMet fin à l'effet Calme intérieur.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que sous l'effet Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Bénédiction de Byregot
+Augmente la qualité au détriment de la solidité.\nL'efficacité est augmentée de 20 pour chaque degré de Calme intérieur.\nEfficacité<Indent/>: 100 (maximum 300).\nTaux de réussite<Indent/>: 100%\nMet fin à l'effet Calme intérieur.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que sous l'effet Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage hâtif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%<If(Equal(PlayerParameter(68),8))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nEffet additionnel en cas de réussite<Indent/>: confère l'effet Opportunité experte pendant un tour.<Else/></If><Else/></If>
+Ouvrage hâtif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%<If(Equal(PlayerParameter(68),9))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nEffet additionnel en cas de réussite<Indent/>: confère l'effet Opportunité experte pendant un tour.<Else/></If><Else/></If>
+Ouvrage hâtif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%<If(Equal(PlayerParameter(68),10))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nEffet additionnel en cas de réussite<Indent/>: confère l'effet Opportunité experte pendant un tour.<Else/></If><Else/></If>
+Ouvrage hâtif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%<If(Equal(PlayerParameter(68),11))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nEffet additionnel en cas de réussite<Indent/>: confère l'effet Opportunité experte pendant un tour.<Else/></If><Else/></If>
+Ouvrage hâtif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%<If(Equal(PlayerParameter(68),12))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nEffet additionnel en cas de réussite<Indent/>: confère l'effet Opportunité experte pendant un tour.<Else/></If><Else/></If>
+Ouvrage hâtif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%<If(Equal(PlayerParameter(68),13))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nEffet additionnel en cas de réussite<Indent/>: confère l'effet Opportunité experte pendant un tour.<Else/></If><Else/></If>
+Ouvrage hâtif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%<If(Equal(PlayerParameter(68),14))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nEffet additionnel en cas de réussite<Indent/>: confère l'effet Opportunité experte pendant un tour.<Else/></If><Else/></If>
+Ouvrage hâtif
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%<If(Equal(PlayerParameter(68),15))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nEffet additionnel en cas de réussite<Indent/>: confère l'effet Opportunité experte pendant un tour.<Else/></If><Else/></If>
+Travail rapide
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),8))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nTaux de réussite<Indent/>: 50%
+Travail rapide
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),9))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nTaux de réussite<Indent/>: 50%
+Travail rapide
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),10))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nTaux de réussite<Indent/>: 50%
+Travail rapide
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),11))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nTaux de réussite<Indent/>: 50%
+Travail rapide
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),12))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nTaux de réussite<Indent/>: 50%
+Travail rapide
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),13))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nTaux de réussite<Indent/>: 50%
+Travail rapide
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),14))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nTaux de réussite<Indent/>: 50%
+Travail rapide
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),15))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nTaux de réussite<Indent/>: 50%
+Ficelles du métier
+Restaure 20 PS.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ficelles du métier
+Restaure 20 PS.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ficelles du métier
+Restaure 20 PS.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ficelles du métier
+Restaure 20 PS.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ficelles du métier
+Restaure 20 PS.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ficelles du métier
+Restaure 20 PS.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ficelles du métier
+Restaure 20 PS.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ficelles du métier
+Restaure 20 PS.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé que lorsque l'état de la synthèse est au moins bon.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Mémoire musculaire
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\nDouble l'efficacité de la prochaine action qui fait progresser la synthèse.\nCet effet dure 5 tours.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Mémoire musculaire
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\nDouble l'efficacité de la prochaine action qui fait progresser la synthèse.\nCet effet dure 5 tours.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Mémoire musculaire
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\nDouble l'efficacité de la prochaine action qui fait progresser la synthèse.\nCet effet dure 5 tours.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Mémoire musculaire
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\nDouble l'efficacité de la prochaine action qui fait progresser la synthèse.\nCet effet dure 5 tours.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Mémoire musculaire
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\nDouble l'efficacité de la prochaine action qui fait progresser la synthèse.\nCet effet dure 5 tours.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Mémoire musculaire
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\nDouble l'efficacité de la prochaine action qui fait progresser la synthèse.\nCet effet dure 5 tours.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Mémoire musculaire
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\nDouble l'efficacité de la prochaine action qui fait progresser la synthèse.\nCet effet dure 5 tours.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Mémoire musculaire
+Fait progresser la synthèse au détriment de la solidité.\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\nDouble l'efficacité de la prochaine action qui fait progresser la synthèse.\nCet effet dure 5 tours.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Véritable valeur
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Véritable valeur
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Véritable valeur
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Véritable valeur
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Véritable valeur
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Véritable valeur
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Véritable valeur
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Véritable valeur
+Augmente la qualité au détriment de la solidité.\nAjoute un degré supplémentaire à Calme intérieur (maximum 10).\nEfficacité<Indent/>: 300\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'au premier tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Changement de patron
+Altère l'état comme si un tour était passé.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable jusqu'à 3 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Changement de patron
+Altère l'état comme si un tour était passé.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable jusqu'à 3 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Changement de patron
+Altère l'état comme si un tour était passé.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable jusqu'à 3 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Changement de patron
+Altère l'état comme si un tour était passé.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable jusqu'à 3 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Changement de patron
+Altère l'état comme si un tour était passé.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable jusqu'à 3 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Changement de patron
+Altère l'état comme si un tour était passé.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable jusqu'à 3 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Changement de patron
+Altère l'état comme si un tour était passé.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable jusqu'à 3 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Changement de patron
+Altère l'état comme si un tour était passé.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable jusqu'à 3 fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail préparatoire
+Fait progresser la synthèse au grand détriment de la solidité.\nL'efficacité est réduite de moitié si la solidité est inférieure à la perte de solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),8))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Travail préparatoire
+Fait progresser la synthèse au grand détriment de la solidité.\nL'efficacité est réduite de moitié si la solidité est inférieure à la perte de solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),9))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Travail préparatoire
+Fait progresser la synthèse au grand détriment de la solidité.\nL'efficacité est réduite de moitié si la solidité est inférieure à la perte de solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),10))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Travail préparatoire
+Fait progresser la synthèse au grand détriment de la solidité.\nL'efficacité est réduite de moitié si la solidité est inférieure à la perte de solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),11))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Travail préparatoire
+Fait progresser la synthèse au grand détriment de la solidité.\nL'efficacité est réduite de moitié si la solidité est inférieure à la perte de solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),12))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Travail préparatoire
+Fait progresser la synthèse au grand détriment de la solidité.\nL'efficacité est réduite de moitié si la solidité est inférieure à la perte de solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),13))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Travail préparatoire
+Fait progresser la synthèse au grand détriment de la solidité.\nL'efficacité est réduite de moitié si la solidité est inférieure à la perte de solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),14))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Travail préparatoire
+Fait progresser la synthèse au grand détriment de la solidité.\nL'efficacité est réduite de moitié si la solidité est inférieure à la perte de solidité.\nEfficacité<Indent/>: <If(Equal(PlayerParameter(68),15))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nTaux de réussite<Indent/>: 100%\nPerte de solidité<Indent/>: 20
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage standard ou Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage standard ou Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage standard ou Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage standard ou Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage standard ou Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage standard ou Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage standard ou Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Ouvrage avancé
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage standard ou Observation\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> coût réduit à 18 PS.
+Attention totale
+Les actions Ouvrage précis, Travail vigilant et Ficelles du métier deviennent utilisables quel que soit l'état de la synthèse.\nL'effet prend fin si une de ces trois actions est utilisée alors que l'état de la synthèse est autre que bon ou excellent.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Attention totale
+Les actions Ouvrage précis, Travail vigilant et Ficelles du métier deviennent utilisables quel que soit l'état de la synthèse.\nL'effet prend fin si une de ces trois actions est utilisée alors que l'état de la synthèse est autre que bon ou excellent.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Attention totale
+Les actions Ouvrage précis, Travail vigilant et Ficelles du métier deviennent utilisables quel que soit l'état de la synthèse.\nL'effet prend fin si une de ces trois actions est utilisée alors que l'état de la synthèse est autre que bon ou excellent.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Attention totale
+Les actions Ouvrage précis, Travail vigilant et Ficelles du métier deviennent utilisables quel que soit l'état de la synthèse.\nL'effet prend fin si une de ces trois actions est utilisée alors que l'état de la synthèse est autre que bon ou excellent.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Attention totale
+Les actions Ouvrage précis, Travail vigilant et Ficelles du métier deviennent utilisables quel que soit l'état de la synthèse.\nL'effet prend fin si une de ces trois actions est utilisée alors que l'état de la synthèse est autre que bon ou excellent.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Attention totale
+Les actions Ouvrage précis, Travail vigilant et Ficelles du métier deviennent utilisables quel que soit l'état de la synthèse.\nL'effet prend fin si une de ces trois actions est utilisée alors que l'état de la synthèse est autre que bon ou excellent.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Attention totale
+Les actions Ouvrage précis, Travail vigilant et Ficelles du métier deviennent utilisables quel que soit l'état de la synthèse.\nL'effet prend fin si une de ces trois actions est utilisée alors que l'état de la synthèse est autre que bon ou excellent.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Attention totale
+Les actions Ouvrage précis, Travail vigilant et Ficelles du métier deviennent utilisables quel que soit l'état de la synthèse.\nL'effet prend fin si une de ces trois actions est utilisée alors que l'état de la synthèse est autre que bon ou excellent.\nUtilise une esquisse d'artisan.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail économe
+Fait progresser la synthèse tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 180\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail économe
+Fait progresser la synthèse tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 180\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail économe
+Fait progresser la synthèse tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 180\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail économe
+Fait progresser la synthèse tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 180\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail économe
+Fait progresser la synthèse tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 180\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail économe
+Fait progresser la synthèse tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 180\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail économe
+Fait progresser la synthèse tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 180\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Travail économe
+Fait progresser la synthèse tout en réduisant de moitié le coût en solidité.\nEfficacité<Indent/>: 180\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous les effets Parcimonie et Parcimonie pérenne.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main divine
+Augmente la qualité sans réduire la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'avec 10 degrés de Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main divine
+Augmente la qualité sans réduire la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'avec 10 degrés de Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main divine
+Augmente la qualité sans réduire la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'avec 10 degrés de Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main divine
+Augmente la qualité sans réduire la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'avec 10 degrés de Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main divine
+Augmente la qualité sans réduire la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'avec 10 degrés de Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main divine
+Augmente la qualité sans réduire la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'avec 10 degrés de Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main divine
+Augmente la qualité sans réduire la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'avec 10 degrés de Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main divine
+Augmente la qualité sans réduire la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut être utilisé qu'avec 10 degrés de Calme intérieur.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage raffiné
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ajoute un degré supplémentaire à Calme intérieur (maximum 10).
+Ouvrage raffiné
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ajoute un degré supplémentaire à Calme intérieur (maximum 10).
+Ouvrage raffiné
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ajoute un degré supplémentaire à Calme intérieur (maximum 10).
+Ouvrage raffiné
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ajoute un degré supplémentaire à Calme intérieur (maximum 10).
+Ouvrage raffiné
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ajoute un degré supplémentaire à Calme intérieur (maximum 10).
+Ouvrage raffiné
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ajoute un degré supplémentaire à Calme intérieur (maximum 10).
+Ouvrage raffiné
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ajoute un degré supplémentaire à Calme intérieur (maximum 10).
+Ouvrage raffiné
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 100\nTaux de réussite<Indent/>: 100%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Ouvrage de base\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Bonus du combo<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ajoute un degré supplémentaire à Calme intérieur (maximum 10).
+Ouvrage audacieux
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%\nCondition<Indent/>: Opportunité experte\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>* Cette action ne peut pas être ajoutée aux barres de raccourcis.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage audacieux
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%\nCondition<Indent/>: Opportunité experte\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>* Cette action ne peut pas être ajoutée aux barres de raccourcis.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage audacieux
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%\nCondition<Indent/>: Opportunité experte\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>* Cette action ne peut pas être ajoutée aux barres de raccourcis.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage audacieux
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%\nCondition<Indent/>: Opportunité experte\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>* Cette action ne peut pas être ajoutée aux barres de raccourcis.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage audacieux
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%\nCondition<Indent/>: Opportunité experte\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>* Cette action ne peut pas être ajoutée aux barres de raccourcis.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage audacieux
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%\nCondition<Indent/>: Opportunité experte\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>* Cette action ne peut pas être ajoutée aux barres de raccourcis.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage audacieux
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%\nCondition<Indent/>: Opportunité experte\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>* Cette action ne peut pas être ajoutée aux barres de raccourcis.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ouvrage audacieux
+Augmente la qualité au détriment de la solidité.\nEfficacité<Indent/>: 150\nNe consomme aucun PS, mais les chances de réussite sont faibles.\nTaux de réussite<Indent/>: 60%\nCondition<Indent/>: Opportunité experte\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>* Cette action ne peut pas être ajoutée aux barres de raccourcis.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovation instantanée
+Vous octroie l'effet Innovation.\nUtilise une esquisse d'artisan.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 1 tour\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous l'effet Innovation instantanée.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovation instantanée
+Vous octroie l'effet Innovation.\nUtilise une esquisse d'artisan.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 1 tour\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous l'effet Innovation instantanée.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovation instantanée
+Vous octroie l'effet Innovation.\nUtilise une esquisse d'artisan.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 1 tour\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous l'effet Innovation instantanée.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovation instantanée
+Vous octroie l'effet Innovation.\nUtilise une esquisse d'artisan.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 1 tour\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous l'effet Innovation instantanée.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovation instantanée
+Vous octroie l'effet Innovation.\nUtilise une esquisse d'artisan.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 1 tour\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous l'effet Innovation instantanée.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovation instantanée
+Vous octroie l'effet Innovation.\nUtilise une esquisse d'artisan.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 1 tour\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous l'effet Innovation instantanée.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovation instantanée
+Vous octroie l'effet Innovation.\nUtilise une esquisse d'artisan.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 1 tour\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous l'effet Innovation instantanée.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovation instantanée
+Vous octroie l'effet Innovation.\nUtilise une esquisse d'artisan.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 1 tour\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne coûte aucun tour.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Réservé aux spécialistes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Ne peut pas être utilisé sous l'effet Innovation instantanée.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Réparation totale
+Restaure intégralement la solidité.
+Réparation totale
+Restaure intégralement la solidité.
+Réparation totale
+Restaure intégralement la solidité.
+Réparation totale
+Restaure intégralement la solidité.
+Réparation totale
+Restaure intégralement la solidité.
+Réparation totale
+Restaure intégralement la solidité.
+Réparation totale
+Restaure intégralement la solidité.
+Réparation totale
+Restaure intégralement la solidité.
+Main suprême
+Le prochain coût en solidité dû à une action est réduit à 0.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main suprême
+Le prochain coût en solidité dû à une action est réduit à 0.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main suprême
+Le prochain coût en solidité dû à une action est réduit à 0.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main suprême
+Le prochain coût en solidité dû à une action est réduit à 0.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main suprême
+Le prochain coût en solidité dû à une action est réduit à 0.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main suprême
+Le prochain coût en solidité dû à une action est réduit à 0.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main suprême
+Le prochain coût en solidité dû à une action est réduit à 0.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Main suprême
+Le prochain coût en solidité dû à une action est réduit à 0.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Utilisable une seule fois par synthèse.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>

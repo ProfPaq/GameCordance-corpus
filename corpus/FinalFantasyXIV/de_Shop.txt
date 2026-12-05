@@ -1,0 +1,32 @@
+KRISTALLZERLEGUNG
+
+Du besitzt keine Kristalle, die für eine Zerlegung geeignet sind.
+ERGEBNIS
+
+Nächster Kristall
+<Clickable(<SheetDe(Item,2,IntegerParameter(1),1,4,1)/>)/> zerlegen?\n\nNoch <Value>IntegerParameter(2)</Value> Mal möglich (Im Besitz: <Value>IntegerParameter(3)</Value>)
+<Value>IntegerParameter(4)</Value> <SheetDe(Item,5,IntegerParameter(1),2,4,1)/> zerlegen?\n\nNoch <Value>IntegerParameter(2)</Value> Mal möglich (Im Besitz: <Value>IntegerParameter(3)</Value>)
+PROSPEKTION
+
+Du hast keinen Gegenstand, der für eine Begutachtung geeignet ist.
+ERGEBNIS DER PROSPEKTION
+
+Wiederholen
+Gegenstand wird begutachtet. Fortfahren?\n\nNoch <Value>IntegerParameter(2)</Value> Mal möglich (Im Besitz: <Value>IntegerParameter(3)</Value>)
+<Value>IntegerParameter(4)</Value> <Clickable(<SheetDe(Item,5,IntegerParameter(4),2,4,1)/>)/> vorgelegt. Gegenstände werden begutachtet. Fortfahren?\n \n Noch <Value>IntegerParameter(2)</Value> Mal möglich (Im Besitz: <Value>IntegerParameter(3)</Value>)
+BEGUTACHTUNG
+
+Du hast keinen Gegenstand, der für eine Begutachtung geeignet ist.
+ERGEBNIS DER BEGUTACHTUNG
+
+Wiederholen
+Gegenstand wird begutachtet. Fortfahren?\n\nNoch <Value>IntegerParameter(2)</Value> Mal möglich (Im Besitz: <Value>IntegerParameter(3)</Value>)
+<Value>IntegerParameter(4)</Value> <Clickable(<SheetDe(Item,5,IntegerParameter(4),2,4,1)/>)/> vorgelegt. Gegenstände werden begutachtet. Fortfahren?\n\nNoch <Value>IntegerParameter(2)</Value> Mal möglich (Im Besitz: <Value>IntegerParameter(3)</Value>)
+BEGUTACHTUNG DES VERGANGENEN
+
+Du hast keinen Gegenstand, der für eine Begutachtung geeignet ist.
+ERGEBNIS DER BEGUTACHTUNG
+
+Wiederholen
+Aufzeichnung wird begutachtet. Fortfahren?\n\nNoch <Value>IntegerParameter(2)</Value> Mal möglich (Im Besitz: <Value>IntegerParameter(3)</Value>)
+<Value>IntegerParameter(4)</Value> <Clickable(<SheetDe(Item,5,IntegerParameter(4),2,4,1)/>)/> vorgelegt. Gegenstände werden begutachtet. Fortfahren?\n \n Noch <Value>IntegerParameter(2)</Value> Mal möglich (Im Besitz: <Value>IntegerParameter(3)</Value>)

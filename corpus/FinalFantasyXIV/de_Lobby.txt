@@ -1,0 +1,1042 @@
+Start
+Konfiguration
+Eröffnungssequenz
+Credits
+Controller konfigurieren?\n※ Die Einstellungen können jederzeit in der Systemkonfiguration geändert werden.
+Ja
+Nein
+DIENST-ACCOUNT
+Wähle einen Dienst-Account.
+Version des Spiels: <Highlight>StringParameter(1)</Highlight>(<Highlight>StringParameter(2)</Highlight>)<If(GreaterThan(IntegerParameter(3),0))> - ex<Value>IntegerParameter(3)</Value> : <Highlight>StringParameter(4)</Highlight><Else/></If>
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Achtung:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> Du spielst mit niedriger Auflösung (480p/i 576p/i).\nWir empfehlen eine Auflösung von 720p.
+Ok
+Abbrechen
+Wähle die Merkmale, die du ändern möchtest, aus der Liste rechts aus. „???“ stehen für unbestätigte Merkmale.
+Wähle die Merkmale, die du ändern möchtest, aus der Liste rechts aus und bestätige sie mit Ok.
+Wähle die Merkmale, die du ändern möchtest, aus der Liste rechts aus. „???“ stehen für unbestätigte Merkmale. Bestätige das Aussehen, um die Anpassungen zu übernehmen.
+Charakter löschen
+<Highlight>StringParameter(1)</Highlight> löschen?\nBitte beachte, dass im Falle einer Löschung alle Gegenstände, Gil und angeheuerte Gehilfen, die noch im Besitz dieses Charakters sind, verloren gehen.\nSollte es sich bei dem Charakter um einen Meister einer Freien Gesellschaft handeln und kein rechtmäßiger Nachfolger existieren, wird die Freie Gesellschaft automatisch aufgelöst und alle mit ihr assoziierten Grundstücke und Besitztümer gehen ebenfalls verloren.
+Ja, mit der Löschung fortfahren.
+Namen ändern
+Namen des Gehilfen ändern
+Mit <Highlight>StringParameter(1)</Highlight> einloggen?
+Um dich mit diesem Charakter einloggen zu können, musst du seinen Namen ändern.
+<If(GreaterThan(IntegerParameter(1),0))>Bitte ändere den Namen des Charakters, nachdem die Charakterdaten abgerufen wurden.<Else/>Um dich mit diesem Charakter einloggen zu können, musst du seinen Namen ändern.</If>
+Charakternamen in <Highlight>StringParameter(1)</Highlight> ändern?
+Gehilfennamen in <Highlight>StringParameter(1)</Highlight> ändern?
+Neuer Charakter
+Die Charaktererschaffung abbrechen? Die aktuellen Einstellungen werden nicht gespeichert.
+Ein neues Spiel mit diesem Charakter beginnen?
+Einen neuen Charakter erschaffen?
+Areal
+<Value>IntegerParameter(2)</Value>. Sonne im <Switch(IntegerParameter(1))><Case(1)>1. Licht</Case><Case(2)>1. Schatten</Case><Case(3)>2. Licht</Case><Case(4)>2. Schatten</Case><Case(5)>3. Licht</Case><Case(6)>3. Schatten</Case><Case(7)>4. Licht</Case><Case(8)>4. Schatten</Case><Case(9)>5. Licht</Case><Case(10)>5. Schatten</Case><Case(11)>6. Licht</Case><Case(12)>6. Schatten</Case></Switch>mond
+（<Value>IntegerParameter(2)</Value>.<Value>IntegerParameter(1)</Value>.）
+1. Lichtmond
+1. Schattenmond
+2. Lichtmond
+2. Schattenmond
+3. Lichtmond
+3. Schattenmond
+4. Lichtmond
+4. Schattenmond
+5. Lichtmond
+5. Schattenmond
+6. Lichtmond
+6. Schattenmond
+<Value>IntegerParameter(3)</Value>. Sonne im <Switch(IntegerParameter(2))><Case(1)>1. Licht</Case><Case(2)>1. Schatten</Case><Case(3)>2. Licht</Case><Case(4)>2. Schatten</Case><Case(5)>3. Licht</Case><Case(6)>3. Schatten</Case><Case(7)>4. Licht</Case><Case(8)>4. Schatten</Case><Case(9)>5. Licht</Case><Case(10)>5. Schatten</Case><Case(11)>6. Licht</Case><Case(12)>6. Schatten</Case></Switch>mond
+
+<Highlight>StringParameter(1)</Highlight><If(LessThan(IntegerParameter(2),7))><Switch(IntegerParameter(2))><Case(1)></Case><Case(2)>(LEGACY)</Case><Case(3)></Case><Case(4)>(LEGACY)</Case><Case(5)></Case><Case(6)>(LEGACY)</Case></Switch><Else/></If>
+Liste der Welten wird erstellt ...
+Liste der Welten konnte nicht erstellt werden ...
+Die Welten werden aktualisiert. Danach kannst du sie erst nach <Value>IntegerParameter(1)</Value> Minute<If(Equal(IntegerParameter(1),1))><Else/>n</If> erneut aktualisieren.
+Du hast keinen freien Charakter-Slot für dieses Spielerkonto. Um einen neuen Charakter zu erschaffen, musst du erst einen bestehenden löschen. Wähle dazu im Untermenü des zu löschenden Charakters den Befehl „Löschen“.
+Du hast die Obergrenze an verfügbaren Charakter-Slots pro Weltenserver erreicht. Um einen neuen Charakter zu erschaffen, musst du erst einen bestehenden löschen. Wähle dazu im Untermenü des zu löschenden Charakters den Befehl „Löschen“.
+Diese Welt ist bereits voll. Bitte wähle eine andere.
+In dieser Welt können keine neuen Charaktere mehr erschaffen werden. Du kannst warten, bis wieder Platz frei wird, oder es in einer anderen Welt versuchen.
+Du kannst diesen Charakter mit deinem momentanen Konto nicht benutzen.
+Du hast einmalig die Gelegenheit, das Volk, den Stamm, das Geschlecht, das Aussehen und den Namen deines Charakters zu ändern.
+<If(GreaterThan(IntegerParameter(1),0))>Bitte ändere den Namen des Gehilfen, nachdem die Charakterdaten abgerufen wurden.<Else/>Um dich mit diesem Charakter einloggen zu können, musst du zunächst den Namen deines Gehilfen ändern.</If>
+Wenn du willst, kannst du das Volk, Geschlecht und Aussehen deines Charakters verändern. <If(GreaterThan(IntegerParameter(1),0))>(Noch <Value>IntegerParameter(1)</Value> Minuten)<Else/></If>
+Du kannst dich nicht einloggen, weil für dein momentanes Areal „<Sheet(ExVersion,IntegerParameter(1),0)/>“ erforderlich ist.
+Du kannst Volksstamm, Geschlecht und Aussehen nicht ändern, weil für dein momentanes Areal „<Sheet(ExVersion,IntegerParameter(1),0)/>“ erforderlich ist.
+Um dich mit diesem Charakter aus Version 1.x einzuloggen, musst du zunächst eine Klasse der Krieger oder Magier festlegen, mit der du das Spiel beginnen möchtest.
+Ok
+Abbrechen
+Du hast dich entschieden, FINAL FANTASY XIV als <Sheet(ClassJob,IntegerParameter(1),0)/> zu beginnen. Dein neues Abenteuer startet in <Sheet(Town,IntegerParameter(2),0)/>.
+Ok
+Abbrechen
+Um dich mit diesem Charakter aus Version 1.x einzuloggen, musst du zunächst eine Klasse der Krieger oder Magier festlegen, mit der du das Spiel beginnen möchtest. Du hast zudem einmalig die Gelegenheit, Volk, Volksstamm, Geschlecht, Aussehen und Namen deines Charakters zu ändern.
+Jetzt ändern
+Später ändern
+Charakter umgestalten
+Neuen Charakter mit zuvor erstelltem Aussehen erschaffen.
+Aussehen des Charakters speichern
+Aussehen des Charakters laden
+Um den Login-Prozess so reibungslos wie möglich zu gestalten, werden die Charakterdaten vereinfacht dargestellt.\nMöchtest du das Aussehen deines Charakters oder dessen Namen ändern, benutze im Untermenü den Befehl „Charakterdaten abrufen“.
+Willkommen in Eorzea!\nBeginne dein Abenteuer, indem du einen neuen Charakter erschaffst.
+Fortfahren
+Willkommen in Eorzea!\nBeginne dein Abenteuer, indem du einen vorhandenen Charakter auswählst oder einen neuen erschaffst.\nDu hast derzeit <Value>IntegerParameter(2)</Value> <If(Equal(IntegerParameter(2),1))>Charakter<Else/>Charaktere</If> auf <Highlight>StringParameter(1)</Highlight>. Über die Schaltfläche „Welt auswählen“ oben rechts im Bildschirm kannst du eine andere Welt auswählen.
+Fortfahren
+Wähle eine Welt.
+Du wirst mit <Highlight>StringParameter(1)</Highlight> eingeloggt.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Du befindest dich momentan nicht auf deiner Stammwelt. Von einem Ätherythen in den Städten Limsa Lominsa, Gridania und Ul'dah kannst du über die Option „Weltenreise“ auf deine Stammwelt zurückkehren.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Du wirst mit <Highlight>StringParameter(1)</Highlight> eingeloggt.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Du befindest dich momentan nicht auf dem Datenzentrum deiner Stammwelt. Um dorthin zurückzukehren, wähle vor dem Einloggen im Untermenü des Charakters die Option „Zurückkehren“ aus.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+\n\nAttribute zu Beginn des Spiels: STR <Value>IntegerParameter(1)</Value> / GES <Value>IntegerParameter(3)</Value> / KON <Value>IntegerParameter(2)</Value> / INT <Value>IntegerParameter(4)</Value> / WLK <Value>IntegerParameter(5)</Value>
+? ? ?
+Volk & Geschlecht
+Volksstamm
+Geschlecht
+Aussehen
+Namenstag
+Schutzgottheit
+Klasse
+Stammwelt
+Name
+Hyuran<Switch(IntegerParameter(1))><Case(1)> ©</Case><Case(2)> ®</Case><Case(3)></Case></Switch>
+Die Hyuran sind in der Vergangenheit in drei großen Völkerwanderungen \nvon den umliegenden Kontinenten und Inseln nach Eorzea geströmt \nund bilden nun den größten Teil der Bevölkerung. Sie waren die \ntreibende Kraft hinter der rapiden kulturellen Entfaltung Eorzeas. \nBegründet in der Unterschiedlichkeit ihrer Herkunftsgebiete liegt \nsowohl ihre facettenreiche Persönlichkeit als auch ihr schwach \nausgeprägtes Volksbewusstsein. Ihr freiheitsliebendes Naturell \nist ihnen allen jedoch gemein.
+
+Elezen<Switch(IntegerParameter(1))><Case(1)> ©</Case><Case(2)> ®</Case><Case(3)></Case></Switch>
+Die Elezen sind stolze Nomaden, die sich selbst als Auserkorene \nder Götter betrachten. Mit ihren großen, schlanken Körpern und \nlangen Gliedmaßen hatten sie als ursprüngliche Einwohner Eorzeas \neine Vormachtstellung inne - nebenbei leben sie auch etwas länger \nals beispielsweise die Hyuran. Doch vorbei sind die Zeiten, in denen \nsie verbittert mit den Hyuran kämpften, als diese in ihr Territorium \neindrangen. Heute akzeptiert man sich unter dem Motto \n„Leben und leben lassen“.
+
+Ihr kindliches Aussehen macht es nicht gerade einfach, ihr Alter \nzu schätzen, aber ungeachtet ihrer kleinen Statur sind die Lalafell \nunglaublich flink zu Fuß. Früher lebten sie als Ackerbau betreibende \nStämme auf den südlichen Inseln, doch der Handel ließ sie immer \nweiter ins Innere Eorzeas vorstoßen. Sie sind freundlich und mitteilsam\nund unterhalten zu allen Völkern gute Beziehungen.
+
+Sie sind die Nachfahren eines Volkes von Jägern und Sammlern, \ndie im Zeitalter des langen Eises die zugefrorenen Meere überquerten. \nDank ihres scharfen Geruchssinns und ihrer starken Beine sind sie \nzum Jagen prädestiniert. Sie bilden in Eorzea nicht nur eine Minderheit, \nsondern leben auch häufig als Einzelgänger, da sie wie Raubkatzen \neigene Reviere beanspruchen. Bei männlichen Miqo'te ist dieses \nVerhalten besonders ausgeprägt.
+
+Die Roegadyn sind kaum zu übersehen: Ihre stämmigen Körper \nstrotzen nur so vor Muskeln, und sich gegenseitig in Tollkühnheit zu übertreffen, \ngehört zu ihren Bräuchen. Die Vorfahren der Roegadyn nannten \ndas Nordmeer ihr Zuhause, bis eine große Zahl ihre Schiffe nach \nSüden, nach Eorzea lenkte. Manche sehen sie als barbarisches Volk, \ndoch vielleicht sollte man vielmehr ihre Zuverlässigkeit und \nunerschütterliche Loyalität würdigen - Eigenschaften, dank derer viele \nder größten Krieger der Geschichte aus ihren Reihen hervorgingen.
+
+Wiesländer
+Der Volksstamm der Wiesländer macht die große Mehrheit im \nVolk der Hyuran aus. Man kann sie in ganz Eorzea antreffen, \nbesonders in den großen Städten, wo sie für die \nverschiedensten Gilden aktiv sind.
+
+Hochländer
+Den Namen erhielt der Volksstamm, weil er sich im Hochland \nvon Gyr Abania niederließ und dort in Bergfestungen für \ngeraume Zeit sein Dasein fristete. Im Allgemeinen sind die \nHochländer - gestählt durch das harte Bergleben - größer \nund muskulöser als die ihnen verwandten Wiesländer. \nNach dem Fall Ala Mhigos flohen viele von ihnen ins Exil \nnach Ul'dah, wo sie sich meist als Söldner verdingen.
+
+Erlschatten
+Dieser Volksstamm lebte in alten Zeiten zurückgezogen in \nder Tiefe der Wälder, doch viele von ihnen findet man nun \nin Ishgard und Gridania, in den Städten, an deren Gründung \nsie beteiligt waren. Oftmals können sie etwas arrogant oder \nschulmeisterlich wirken, doch in Wahrheit lieben Erlschatten \neinfach die Ordnung. Sie haben Grundsätze und hohe Ideale, \nund an diesen halten sie fest.
+
+Dunkelalben
+Seit vielen Jahrhunderten führen die Dunkelalben ein \nSchattendasein in den dämmrigen Höhlen der Waldgebiete \nEorzeas. Bei der Gründung Gridanias trennten sich ihre \nWege von denen der Erlschatten - die Dunkelalben folgten \nihnen nicht in die Stadt. Sie verachten das „geschäftige Treiben“ \nsogar des vergleichsweise ruhigen Gridania und es liegt in \nihrer einzelgängerischen Natur, dass ihnen jede Bindung \nund Einschränkung aufs Äußerste widerstrebt.
+
+Halmlinge
+Die Halmlinge haben sich in den weiten Ebenen von La Noscea \nniedergelassen. Viele widmen sich der Landwirtschaft, doch es \nist auch nicht ungewöhnlich, sie in Limsa Lominsa anzutreffen, \nwo sie als Fischer und Matrosen arbeiten. Sie sind unbekümmerte \nGesellen, doch sie haben auch oft ihre eigenen Vorstellungen - \nund die können sie auch durchsetzen, wenn es darauf ankommt.
+
+Sandlinge
+Die Sandlinge kommen aus der flirrenden Hitze der Wüsten \nvon Thanalan. Sie waren es, die Ul'dah mit eigenen Händen \naufgebaut haben, und zu einem guten Teil sind sie auch die \nBegründer des Reichtums der Stadt. Ihre Spontaneität und \nihre praktische Veranlagung ergänzen ihren untrüglichen \nGeschäftssinn hervorragend und lassen sie eine günstige \nGelegenheit sofort beim Schopf packen.
+
+Goldtatzen
+Die Miqo'te dieses Volksstammes haben sich diesen Namen selbst gegeben - \noffenbar deswegen, weil viele von ihnen Anhänger der Sonnengöttin \nAzeyma sind. Am häufigsten trifft man Goldtatzen in Einöden\nwie der Sagolii-Wüste an, aber sie leben auch in den Städten, \nviele von ihnen in Limsa Lominsa.
+
+Mondstreuner
+Wie die ihnen verwandten Goldtatzen haben die Mondstreuner \ndiesen Namen selbst gewählt, weil viele von ihnen Anhänger \nder Mondgöttin Menphina sind. Viele Mondstreuner leben im \nFinsterwald, fernab der Zivilisation, wo sie nachts auf Jagd gehen. \nTrotz ihres schlechten Rufs als Wilderer siedeln in letzter Zeit \nimmer mehr von ihnen nach Gridania um.
+
+Seewölfe
+Die Seewölfe waren einst brutale Piraten von den Inseln \nhoch oben im Nordmeer, die die Küstenbewohner in Angst \nund Schrecken versetzten. Nach ihrer Ankunft in Eorzea aber \nbesannen sie sich auf ihre friedfertigen Wurzeln, sodass \ndie meisten heute als Fischer oder Fährleute ihren Unterhalt \nverdienen. In ihrer Namensgebung bewahren sie aber das \nAndenken an ihre Wurzeln, denn stets wählen sie dafür \nWörter aus der Sprache ihrer Vorfahren.
+
+Lohengarde
+Der kleine Volksstamm der Lohengarde lebt seit Generationen \nin den zerklüfteten Bergen im Norden von Abalathias Rückgrat. \nDer ungewöhnliche Lebensraum und ihre rotbraune Hautfarbe \nbrachten ihnen den Namen Lohengarde ein. Dass sie sich meist \nleicht zu merkende Namen geben, darf man wohl als Zugeständnis \nan ihre Arbeitgeber betrachten, denn traditionell verdingen sich \nsehr viele Angehörige der Lohengarde als Söldner. Sicher ist es \nnicht zuletzt ihr beeindruckender Körperbau, der ihnen für ihre \nDienste als Gardisten und Leibwächter höchste Wertschätzung sichert.
+
+Au Ra<Switch(IntegerParameter(1))><Case(1)> ©</Case><Case(2)> ®</Case><Case(3)></Case></Switch>
+Die Wurzeln der Au Ra liegen auf dem weit im Osten gelegenen \nKontinent Othard. Typisch sind die panzerharten Schuppen im Gesicht, \ndie sich zu vielgestaltigen, ornamentartigen Dornen ausformen. \nKühn geschwungene Hörner gelten nicht nur als Zeichen von Attraktivität, \nsie beherbergen auch den Gehörsinn und die räumliche Wahrnehmung.\nDas ist ein deutlicher Beleg dafür, dass die Au Ra keineswegs mit den\nDrachen verwandt sind, wie oft fälschlich angenommen wurde, denn\nDrachenhörnern fehlt diese Fähigkeit. Außerdem unterscheiden sich die\nMänner mit ihrem kräftigen Körperbau stark von den typischerweise\nzierlichen und flexiblen Frauen - ein Charakteristikum, die bei den\nDrachen nicht zu beobachten ist.
+
+Hell glänzende Schuppen sind das Merkmal dieses Volksstammes\nder Au Ra. Sie tragen die Wesenszüge des „Vaters der Morgendämmerung“\nin sich, des Urvaters des Stammes, wie der Schöpfungsmythos\nihn beschreibt: Ruhig und ausdauernd und selbst größten Strapazen\ngewachsen. Ihre Heimat liegt im zerklüfteten Grenzland des östlichen\nKontinents, und nur selten verlassen die abenteuerlustigeren unter\nihnen ihre Täler, um ferne Länder zu erforschen. 
+
+Dunkel schimmernde Schuppen kennzeichnen diese Au Ra. \nIn ihnen sind die Eigenschaften der „Mutter der Abenddämmerung“ \nverkörpert, die Urmutter des Stammes im Schöpfungsmythos: \nKühn und verwegen und außerordentlich geschickt im Kampf. \nSie leben nomadisch und ziehen seit unzähligen Generationen\nim engen Familienverband von Ort zu Ort. 
+
+Benutzerdefiniert
+
+Die Furie
+Die Liebende
+Der Forscher
+Die Norne
+Die Lotsin
+Der Wanderer
+Der Erbauer
+Der Zerstörer
+Die Aufseherin
+Nald'thal
+Die Kaufleute
+Die Mutter
+Der Hüter
+GLADIATOR
+ 
+Gladiatoren sind Meister der Schwerter - egal, ob es sich dabei um\nein- oder zweischneidige Klingen, Krummsäbel oder Langschwerter\nhandelt. Im Kolosseum lernen Gladiatoren auf schmerzhafte Weise,\nsich unterschiedlichen Situationen anzupassen. Während sie geschickt\nHiebe gegen ihre Gegner führen, schützen sie mit Schilden sich\nselbst und ihre Kameraden. Bei Bedarf verzichten sie auf Schilde und\nkonzentrieren sich ganz auf den Angriff. In jedem Fall kämpfen sie\nimmer an vorderster Front, wo sie die Aufmerksamkeit der Feinde\nauf sich ziehen, um ihre Mitstreiter zu entlasten.\n\nJob, der auf Gladiator folgt: Paladin\nStadtstaat, in dem das Spiel beginnt: Ul'dah
+FAUSTKÄMPFER
+ 
+Faustkämpfer erdulden hartes körperliches Training, um die\ntraditionellen Selbstverteidigungstechniken zu erlernen.\nSie sind Meister des waffenlosen Kampfes und im Umgang\nmit Faustwaffen aus Metall, Leder oder Knochen.\nUm möglichst schnell an ihre Gegner heranzukommen,\nverzichten viele Faustkämpfer auf schwere Rüstungen\nzugunsten der Beweglichkeit.\n\nJob, der auf Faustkämpfer folgt: Mönch\nStadtstaat, in dem das Spiel beginnt: Ul'dah
+MARODEUR
+ 
+Marodeure sind auf den Kampf mit zweihändig geführten Äxten\nspezialisiert. Ihre Strategie ist ebenso einfach wie wirkungsvoll:\nMit brutaler Gewalt und hartem Stahl zerschmettern sie ihre Feinde!\nMarodeure findet man besonders oft unter Piraten, doch auch als\nSöldner und Monsterjäger bringen sie ihre enorme Kampfkraft\nzur Geltung. Geübte Marodeure nehmen es leicht mit Horden von\nGegnern auf und erschlagen selbst die größten Monster.\n\nJob, der auf Marodeur folgt: Krieger\nStadtstaat, in dem das Spiel beginnt: Limsa Lominsa
+PIKENIER
+ 
+Pikeniere nutzen die überlegene Reichweite ihrer langen Stangenwaffen,\nmit denen sie einen Wirbelsturm aus Schlägen und Stößen entfachen.\nDazu gehören Jagdwaffen wie Speere und Harpunen, aber auch speziell\nfür die Schlacht gedachte Waffen wie Hellebarden oder der Langspieß\nder ruhmreichen mhigischen Gardisten.\nIhr breitgefächtertes Waffenarsenal und flexible Kampftechniken\nmachen Pikeniere zu äußerst flexiblen und gefährlichen Kämpfern.\n\nJob, der auf Pikenier folgt: Dragoon\nStadtstaat, in dem das Spiel beginnt: Gridania
+WALDLÄUFER
+ 
+Ob mit dem Langbogen der Elezen oder dem Kurzbogen miqo'tischer Jäger - \ndie Waldläufer sind Meister des Fernangriffs und verstehen sich darauf, \nFeinde aus der Distanz unter Beschuss zu nehmen. Sie kennen die \nSchwächen der Gegner und bereiten sich strategisch auf einen Kampf vor. \nFür jeden Einsatz wählen sie ihre Waffe sorgfältig aus und erkunden die \ngünstigste Position, um einen wahren Pfeilhagel auf ihre Gegner \nniederprasseln zu lassen.\n\nJob, der auf Waldläufer folgt: Barde\nStadtstaat, in dem das Spiel beginnt: Gridania
+DRUIDE
+ 
+Druiden nutzen eine animistische Form der Magie, um die elementaren \nUrkräfte der Natur zu manipulieren und daraus Zauber zu weben. \nSie kommunizieren mit den Geistern und kanalisieren mit ihren Stäben \nden Äther, der alles umgibt, um ihn in die gewünschten Zauber zu \ntransformieren. Druiden verstehen es meisterhaft, ermattete Körper \nzu stärken und die Regeneration zu beschleunigen.\n\nJob, der auf Druide folgt: Weißmagier\nStadtstaat, in dem das Spiel beginnt: Gridania
+THAUMATURG
+ 
+Die arkane Kunst der Thaumaturgie entfaltet eine verheerende Macht\nund bringt Unheil und Verderben über ihre Opfer.\nDie dafür nötige Kraft ziehen Thaumaturgen aus sich selbst, indem sie\nmit Stäben den Äther, der ihre Körper durchströmt, kanalisieren.\nThaumaturgen sind Meister der arkanen Magie, mit der sie\ngrässlichere Wunden schlagen als das schärfste Schwert.\n\nJob, der auf Thaumaturg folgt: Schwarzmagier\nStadtstaat, in dem das Spiel beginnt: Ul'dah
+HERMETIKER
+ 
+Aus den südlichen Gefilden stammt die mathematische Weltanschauung, \nmit der die Hermetiker die Natur beschreiben und die ihr innewohnenden \nmagischen Kräfte manipulieren. Mithilfe rätselhafter Äthergramme, \nkomplexe geometrische Muster, welche Hermetiker in ihren Grimoires \naufzeichnen, können sie mächtige Zaubersprüche sprechen und \nsogenannte Karfunkel herbeirufen. Diese magischen Wesen sind den \nHermetikern treue Gefährten auf ihrem abenteuerlichen Weg \ndurch Eorzea.\n\nJobs, die auf Hermetiker folgen: Beschwörer und Gelehrter\nStadtstaat, in dem das Spiel beginnt: Limsa Lominsa
+Vorkonfiguriert
+Körpergröße
+Hautfarbe
+Stimme
+Körperbau
+Körperbau
+Brustumfang
+Ohrgröße
+Ohrform
+Ohrgröße
+Ohrform
+Brustumfang
+Ohrgröße
+Ohrform
+Ohrgröße
+Ohrform
+Brustumfang
+Schwanzlänge
+Schwanzform
+Schwanzlänge
+Schwanzform
+Brustumfang
+Körperbau
+Körperbau
+Brustumfang
+Frisur
+Haarmerkmale
+Haarfarbe
+Strähnen
+Gesicht
+Gesichtsmerkmale
+Farbe des Merkmals
+Gesichtskontur
+Augenbrauen
+Augen
+Größe der Iris
+Augenfarbe
+Nase
+Mund
+Lippenfarbe
+Merkmale
+Farbe des Merkmals
+Ok
+Gesicht
+Schwanzlänge
+Schwanzform
+Schwanzlänge
+Schwanzform
+Brustumfang
+Sehr klein
+Klein
+Durchschnitt
+Groß
+Sehr groß
+Etwa <Value>IntegerParameter(1)</Value>,<Value>IntegerParameter(2)</Value> cm
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Typ 5
+Typ 6
+Typ 7
+Typ 8
+Typ 9
+Typ 10
+Typ 11
+Typ 12
+Sehr schlank 
+Schlank
+Durchschnitt
+Kräftig
+Sehr kräftig
+Sehr schlank 
+Schlank
+Durchschnitt
+Kräftig
+Sehr kräftig
+Sehr klein
+Klein
+Durchschnitt
+Groß
+Sehr groß
+Sehr kurz
+Kurz
+Durchschnitt
+Lang
+Sehr lang
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Sehr kurz
+Kurz
+Durchschnitt
+Lang
+Sehr lang
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Sehr eng
+Eng
+Durchschnitt
+Weit
+Sehr weit
+Sehr kurz
+Kurz
+Durchschnitt
+Lang
+Sehr lang
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Sehr kurz
+Kurz
+Durchschnitt
+Lang
+Sehr lang
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Sehr eng
+Eng
+Durchschnitt
+Weit
+Sehr weit
+Sehr kurz
+Kurz
+Durchschnitt
+Lang
+Sehr lang
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Sehr kurz
+Kurz
+Durchschnitt
+Lang
+Sehr lang
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Sehr klein
+Klein
+Durchschnitt
+Groß
+Sehr groß
+Sehr schlank 
+Schlank
+Durchschnitt
+Kräftig
+Sehr kräftig
+Sehr schlank 
+Schlank
+Durchschnitt
+Kräftig
+Sehr kräftig
+Sehr klein
+Klein
+Durchschnitt
+Groß
+Sehr groß
+Disziplinen der Krieger
+
+Disziplinen der Magier
+
+Dank charakteristischer Merkmale wie scharfer Klauen\nund prominenter Fangzähne wurden die aus Ilsabard stammenden\nHrothgar seit jeher für ein barbarisches Volk gehalten.\nIhr imposantes, raubkatzenähnliches Äußeres war daher nicht\nselten Triebfeder für konstante Konflikte mit anderen Völkern.\nLetztendlich war es die Entwicklung einer gemeinsamen Sprache,\ndie gegenseitiges Verständnis und Annäherung brachte.\nDie Geburt eines Mädchens ist bei ihnen ein so\naußergewöhnliches Ereignis, dass weibliche Hrothgar kaum\nbis gar nicht anzutreffen sind.
+
+Viera<Switch(IntegerParameter(1))><Case(1)> ©</Case><Case(2)> ®</Case><Case(3)></Case></Switch>
+Die Viera sind ein verhältnismäßig kleines Volk aus Othard,\ndas die grünen Tiefen des Waldes seit Jahrhunderten ihr Zuhause\nnennt. Diese zurückgezogene Lebensweise spiegelt sich bereits\nin ihrem Namen wieder, der so viel wie „Waldbewohner“ bedeutet.\nBis vor kurzem scheuten die Viera jeglichen Kontakt zur\nAußenwelt und auch heute trifft man nur auf sehr wenige\nVertreterinnen dieses stolzen Volkes. Insbesondere männliche\nViera offenbaren sich so gut wie nie, da die Tradition ihnen stete,\neinsame Wanderschaft gebietet. Der Körperbau der Viera sähe \ndem der Hyuran und Elezen zum Verwechseln ähnlich ...\nWären da nicht die langen Löffel auf ihrem Haupt.
+
+Helions
+Helions verweilen für gewöhnlich bei ihren Stämmen im südlichen\nIlsabard und scharen sich als treu ergebene Untertanen um ihre\nKönigin, doch in jüngster Zeit werden sie immer häufiger auf den\ndrei Kontinenten gesichtet. Sie selbst hatten nie einen Namen für\nihren Volksstamm. Erst die Außenwelt taufte sie die „Helions“, \nbenannt nach einem Kometen, der genauso zuverlässig um die\nSonne kreist wie die überwiegend aus Männern bestehende\nGesellschaft um ihr weibliches Oberhaupt.
+
+Die Losgesagten
+Im Gegensatz zu ihren Brüdern, den Helions, fühlen sich diese\nHrothgar nicht länger an ihren Stamm und ihr Oberhaupt gebunden.\nSie bevorzugen ein freies Leben als tatkräftige Saisonarbeiter,\nunerschrockene Söldner oder geschickte Händler. Man nennt sie\n„Die Losgesagten“. Wie ein Komet, der fernab seiner Sonne durch\ndie Finsternis des Firmaments zieht, verharren sie nie sehr lange an\neinem Ort und genießen ein Leben ohne Zwänge.
+
+Die dunkle Haut der Rava lässt sie durch den dichten Wald\ngleiten, als wären sie mit seinen tiefen Schatten verschmolzen.\nSie sind die stolzen Beschützerinnen des heiligen Dschungels\nvon Golmore, die jeden Eindringling mit zielsicheren Pfeilen und\nscharfen Speerspitzen willkommen heißen. Selbst die\ndalmascanische Herrschaft über das Gebiet vermochte es\nnicht, die alten Traditionen der Rava zu brechen und auch\nheute leben sie genauso wie schon vor hunderten von Jahren.\nLediglich einzelne Beschützerinnen kehren ihrem Dschungel\nden Rücken, um die Außenwelt zu erkunden.
+
+Die Veena sind ein Volksstamm der Viera, deren helle Haut\nan die schneebedeckten Gipfel ihrer Heimat erinnert - das\nSkatay-Gebirge. Im Schatten seiner rauen Hänge leben sie seit\nJahrhunderten als Jägerinnen und Sammlerinnen und meiden\njeglichen Kontakt zu Fremden. Einzelne Angehörige der Veena\nkehrten diesen Traditionen den Rücken. Man munkelt, dass einige\nunter ihnen sich nach dem großen Krieg sogar nach Eorzea\ngewagt haben sollen.
+
+Sie ist die Göttin der Gletscher und des Krieges und die Schutzgöttin Ishgards.\nIhr Element ist das Eis und der erste Mond des Jahres steht unter ihrem Stern.\nNach allgemeiner Auffassung ist sie die Tochter Rhalgrs und Nophicas Erzfeindin.\nIn der Kunst wird sie als unbeugsame Kriegerin mit bronzenem Schild dargestellt.\nRüstungen und Waffen sind ihre Symbole.
+Sie ist die Göttin des Mondes und der Liebe. Ihr Element ist das Eis und der\nzweite Mond des Jahres steht unter ihrem Stern. Nach allgemeiner Auffassung\nist sie Azeymas Stiefschwester und Oschons Geliebte. Sie wird in der Kunst oft\nals tüchtiges Hausmädchen mit einer runden Pfanne dargestellt.\nIhr Symbol ist der Vollmond.
+Er ist der Gott der Flüsse und der Weisheit und der Schutzgott Sharlayans.\nSein Element ist das Wasser. Der dritte Mond des Jahres steht unter\nseinem Stern. Nach allgemeiner Auffassung ist er der Vater Llymlaens\nund Byregots Lehrmeister. In der Kunst wird er als schüchterner Gelehrter\nmit Eschenstab dargestellt. Sein Symbol ist die Schriftrolle.
+Sie ist die Göttin der Planeten und des Schicksals. Ihr Element ist das Wasser\nund der vierte Mond des Jahres steht unter ihrem Stern. Nach allgemeiner\nAuffassung ist sie Althyks jüngere Schwester und Rhalgrs Herrin. In der Kunst\nwird sie oft von einem Schleier aus weißer Seide verborgen und mit einem\nSpinnrad dargestellt, welches auch ihr Symbol ist.
+Sie ist die Göttin der Weltmeere und der Seefahrer und die Schutzgöttin\nLimsa Lominsas. Ihr Element ist der Wind und der fünfte Mond des Jahres\nsteht unter ihrem Stern. Nach allgemeiner Auffassung ist sie Thaliaks Tochter\nund Nophicas ältere Schwester. Sie wird von Künstlern als kräftige Fischerin\nmit langer Harpune dargestellt. Ihre Symbole sind Wellen und Schiffe.
+Er ist der Gott der Berge und der Vagabunden. Sein Element ist der Wind\nund der sechste Mond des Jahres steht unter seinem Stern. Nach allgemeiner\nAuffassung ist er Nald'thals Blutsbruder und eng mit Halone befreundet.\nEr wird von Künstlern gerne als sorgloser Jäger mit einem Eichenbogen\ndargestellt. Seine Symbole sind der Wander- und Hirtenstab.
+Er ist der Gott der Bauwerke und der Handwerker. Sein Element ist der Blitz.\nDer siebte Mond des Jahres steht unter seinem Stern. Nach allgemeiner\nAuffassung ist er Thaliaks Schüler und Halones älterer Bruder. Künstler stellen\nihn als aufrichtigen Schmied mit großem, doppelköpfigem Eisenhammer dar.\nSein Symbol ist die Hand.
+Er ist der Gott der Kometen und der Zerstörung und der Schutzgott Ala Mhigos.\nSein Element ist der Blitz. Der achte Mond des Jahres steht unter seinem Stern.\nNach allgemeiner Auffassung ist er Nymeias Diener und gleichzeitig Byregots\nund Halones Vater. Künstler stellen ihn als Magier mit einem Messingstab dar.\nSeine Symbole sind der Blitz und der Komet.
+Sie ist die Göttin der Sonne und des Rechts und ihr Element ist das Feuer.\nDer neunte Mond des Jahres steht unter ihrem Stern. Nach allgemeiner\nAuffassung ist sie die große Schwester Menphinas und ebenfalls eine\nTochter Althyks. Die Künstler Eorzeas zeichnen sie oft als erhabene Dame\nmit einem gelben Fächer. Ihr Symbol ist die Sonne.
+Sie sind der zweigesichtige Gott des Handels und der Unterwelt und der\nSchutzgott Ul'dahs. Ihr Element ist das Feuer und der zehnte Mond im Jahr\nsteht unter ihrem Stern. Nach allgemeiner Auffassung sind Nald und Thal\nZwillinge. Künstler stellen sie oft in Gestalt eines scharfsinnigen Kaufmanns\nmit einer Waage dar. Ihr Symbol ist uraltes Muschelgeld.
+Sie ist die Göttin des Bodens und der Fruchtbarkeit und die Schutzgöttin Gridanias.\nIhr Element ist die Erde. Der elfte Mond des Jahres steht unter ihrem Stern.\nNach allgemeiner Auffassung ist sie die Tochter Azeymas und die jüngere\nSchwester Llymlaens. In der Kunst wird sie oft als muntere Bäuerin mit\nstählerner Sense dargestellt. Ihr Symbol ist der Ährenbund.
+Er ist der Gott der Gravitation und der Zeit. Sein Element ist die Erde\nund der zwölfte Mond des Jahres steht unter seinem Stern. Nach allgemeiner\nAuffassung ist er Nymeias älterer Bruder und der Vater Azeymas und Menphinas.\nKünstler stellen ihn ehrfürchtig als strengen Kaiser mit einer Kriegsaxt aus Mithril dar.\nSeine Symbole sind die Sand- und die Sonnenuhr.
+Charakterauswahl
+
+Viper
+
+Ausrüstung
+Charakter erschaffen
+Bestätigen
+Zurück
+Originalbesetzung (Wiesländer ♂)
+Slot <Value>IntegerParameter(1)</Value>: <Switch(IntegerParameter(3))><Case(1)><Sheet(Tribe,IntegerParameter(2),0)/>♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(2),1)/>♀</Case></Switch>
+Die Ausrüstung kann nicht geändert werden.
+Kein Kommentar beim Speichern.
+Zur Charakteransicht mit der für seine Klasse typischen Ausrüstung wechseln. (Im Benchmark gibt es keine Klassenauswahl.)
+
+Gladiator (Ul'dah)
+Faustkämpfer (Ul'dah)
+Marodeur (Limsa Lominsa)
+Pikenier (Gridania)
+Waldläufer (Gridania)
+Druide (Gridania)
+Thaumaturg (Ul'dah)
+Hermetiker (Limsa Lominsa)
+Sehr kurz
+Kurz
+Durchschnitt
+Lang
+Sehr lang
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Sehr kurz
+Kurz
+Durchschnitt
+Lang
+Sehr lang
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Sehr klein
+Klein
+Durchschnitt
+Groß
+Sehr groß
+<CommandIcon(23)/> Kamera schwenken <CommandIcon(20)/> Hintergrund drehen <CommandIcon(12)/>+<CommandIcon(24)/> Zoom <CommandIcon(19)/> Kamera invertieren
+<CommandIcon(18)/>
+<CommandIcon(23)/> Kamera schwenken <CommandIcon(12)/>+<CommandIcon(24)/> Zoom <CommandIcon(12)/>+<CommandIcon(21)/> oben/unten <CommandIcon(19)/> Kamera invertieren
+<CommandIcon(18)/>
+<CommandIcon(11)/>
+<CommandIcon(10)/>
+<CommandIcon(11)/> Tastatur
+<CommandIcon(10)/> Untermenü
+ Kamera rotieren  Hintergrund rotieren  Zoom
+ Kamera rotieren  Hintergrund rotieren  Zoom  gedrückt halten: Kamera nach oben/unten bewegen
+Verbleibende Spieltage: <Value>IntegerParameter(1)</Value>
+Veteranen-Belohnungsrang: <If(GreaterThan(IntegerParameter(1),0))><Value>IntegerParameter(1)</Value><Else/>keiner</If>
+Bislang abonnierte Spieltage: <Format(IntegerParameter(1),FF022E)/><If(Equal(IntegerParameter(2),0))><Else/>\nBis zum nächsten Rang: <Format(IntegerParameter(2),FF022E)/></If>
+Deine restliche Spielzeit beträgt <Value>IntegerParameter(1)</Value> <If(Equal(IntegerParameter(1),1))>Tag<Else/>Tage</If>. Über die Mogry-Station (https://sqex.to/Msp) kannst du deine Spielzeit verlängern.
+Deine restliche kostenlose Testspielzeit beträgt\n<Value>IntegerParameter(1)</Value> <If(Equal(IntegerParameter(1),1))>Tag<Else/>Tage</If>. Wenn du FINAL FANTASY XIV nach Ablauf der Testspielzeit weiterspielen möchtest, kannst du in der Mogry-Station (https://sqex.to/Msp) oder im <66>F201A5</66> die Vollversion erwerben und alle Funktionen des Spiels freischalten.
+Gefällt dir dein Gehilfe so, wie er ist?
+Die Gestaltung deines Gehilfen wird abgebrochen.
+Wirklich abbrechen?
+Die Gestaltung deines Charakters abbrechen? Alle Änderungen gehen verloren.
+Die Gestaltung deines Charakters abschließen?
+Die Gestaltung deines Charakters abbrechen und das bisherige Aussehen beibehalten?
+Willst du dich mit <Highlight>StringParameter(1)</Highlight> einloggen?\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>※ Ruf das Untermenü auf, um das Aussehen deines Charakters umzugestalten.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Du kannst das Volk, Geschlecht und Aussehen deines Charakters ändern. Wähle im Untermenü „Charakter umgestalten“ aus.
+Wenn du nun mit der Neugestaltung deines Charakters beginnen möchtest, drücke Ok.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>※ Du kannst dich auch einloggen, ohne deinen Charakter zu ändern. Bedenke, dass bei einer Neugestaltung Frisuren und Gesichtsbemalungen, die du durch bestimmte Aufträge oder vom Kosmetiker erhalten hast, nicht verfügbar sind.\n※ Je nach Volk sind auch bestimmte Frisuren nicht verfügbar und einige Kopfbedeckungen können unter Umständen nicht angezeigt werden.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Um das Volk, Geschlecht oder Aussehen neu zu bestimmen, musst du dich zuerst einloggen, alle Ausrüstungsgegenstände sowie Mode- und Gesichtsaccessoires ablegen und dich wieder ausloggen.
+Diese neuen Charakterdaten auf deinen alten Charakter anwenden?\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>※ Je nach Volk sind bestimmte Frisuren nicht verfügbar und einige Kopfbedeckungen können unter Umständen nicht angezeigt werden.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Die Charakter-Neugestaltung abbrechen?
+ Pin setzen
+<CommandIcon(13)/> Pin setzen
+Nur gepinnte Frisuren
+Wird mit <SheetDe(Item,1,IntegerParameter(1),1,3,1)/> freigeschaltet.
+Wird mit <SheetDe(Item,1,IntegerParameter(1),1,3,1)/> oder dem Auftrag „Die rätselhafte Kriegerin“ freigeschaltet.
+Verfügbar im Rahmen der Zeremonie des Ewigen Bundes.
+Wird mit <SheetDe(Item,1,IntegerParameter(1),1,3,1)/> oder dem saisonalen Auftrag „Die Gaukler-Parade“ freigeschaltet.
+Wird mit <SheetDe(Item,1,IntegerParameter(1),1,3,1)/> freigeschaltet.
+Der Charakter kann nicht umgestaltet werden, da er während eines Spielinhalts ausgeloggt wurde oder die Verbindung unterbrochen war.\nBitte logge dich zuerst ein, verlasse den Spielinhalt und versuche es dann erneut.
+Das Geschlecht, Volk und Aussehen des Charakters kann nicht verändert werden, da sich dieser in einem Spielinhalt befindet.
+Charakter kann nicht umgestaltet werden, da er sich zur Zeit im Mordion-Kerker befindet.
+Das Geschlecht, Volk und Aussehen des Charakters kann zur Zeit nicht verändert werden.
+Die Verbindung zum Datenzentrum „<Highlight>StringParameter(1)</Highlight>“ unterbrechen und mit Datenzentrum „<Highlight>StringParameter(2)</Highlight>“ verbinden?
+Speichert Einstellungen für das Layout und die Größe von HUD/Fenstern sowie einige fenster-spezifische Einstellungen.
+HUD-Layout
+Speichert Einstellungen zur Kommandoanordnung der verschiedenen Klassen bzw. Jobs im Kommandomenü bzw. Kreuz-Kommandomenü.
+Kommandomenüs
+Speichert Einstellungen für Ausrüstungssets.
+Ausrüstungssets
+Speichert allgemeine und steuerungsspezifische Charaktereinstellungen sowie Einstellungen zu Tastenbelegungen und Chatfiltern.
+Charakterkonfiguration
+Speichert Makros für den aktuellen Charakter.
+Makros
+Speichert u.a. Einstellungen für das automatische Ändern von Kommandos, als Favoriten gespeicherte Reittiere und erstellte Portraits.
+Anderes
+ Einzeln auswählen  Alle auswählen
+<CommandIcon(8)/> Einzeln auswählen <CommandIcon(10)/> Alle auswählen
+Jobspezifisch (Stufe 100)
+Volkstypisch
+Drachengott
+Garlond
+Alexandrisch
+Drache
+Mahlstromelite
+Bruderschaftselite
+Legionselite
+Genji
+Omega
+Höllenhund
+Zwergische Tracht
+Eden
+Pandæmonium 
+Krieger des Lichts
+Wildrose
+Exodus
+Rüstung des Lichts
+Leonhart
+Tantalus
+Zanarkand Abes/Hohes Medium
+Snow/Lightning
+Sharlayanisches Wunderkind
+Noctis
+Metias Kluft
+Schwein
+
+Japan
+Nordamerika
+Europa
+Ozeanien
+DATENZENTRUM AUSWÄHLEN
+
+Datenzentrum
+Information
+Spieler von FINAL FANTASY XIV wählen sich in eines von mehreren Datenzentren ein. Je näher das Datenzentrum an deinem Standort ist, desto flüssiger ist das Spielerlebnis.<If(GreaterThan(IntegerParameter(1),0))>\nDas gewählte Datenzentrum wird für Spieler in <Switch(IntegerParameter(1))><Case(1)>Japan</Case><Case(2)>Nordamerika</Case><Case(3)>Europa</Case><Case(4)>Ozeanien</Case><Case(5)></Case><Case(6)></Case><Case(7)>Nordamerika</Case></Switch> empfohlen. Wähle es aus, um einen Charakter auf einer der darunter gelisteten Welten zu erschaffen und dort zu spielen.\n<If(Equal(IntegerParameter(1),7))><UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Dieses Datenzentrum dient ausschließlich dem Cloud-Stresstest. Außerhalb der Testphase kann keine Verbindung hergestellt werden.\n<UIGlow>01</UIGlow><UIForeground>01</UIForeground><Else/></If>Jedes Datenzentrum umfasst mehrere Welten (Server). Wenn du dich bereits für eine Welt entschieden hast, musst du das entsprechende Datenzentrum auswählen.<Else/>\nWähle zuerst eine Region und dann ein Datenzentrum. Ist mehr als ein Datenzentrum verfügbar, entscheide ganz nach deiner Präferenz. Sie sind alle gleichwertig.</If>
+Die Verbindung zum Datenzentrum „<Highlight>StringParameter(1)</Highlight>“ wird hergestellt.
+Die Charakterliste wird geladen.
+Ok
+Abbrechen
+Japan
+Nordamerika
+Europa
+Ozeanien
+Nordamerika (Cloud/Beta)
+„Welt“ bezeichnet einen Server für FINAL FANTASY XIV.\nDie Welt kann im Nachhinein nicht ohne besondere Maßnahmen gewechselt\nwerden. Wenn du mit deinen Freunden zusammen spielen möchtest,\nsolltest du die gleiche Welt wählen, auf der auch deine Freunde spielen.\n\nDie Welten sind auf verschiedene Datenzentren verteilt, die bestimmten\nRegionen (Japan, Nordamerika, Europa, Ozeanien) zugeteilt sind.\nEs wird empfohlen, eine Welt zu wählen, die deinem Standort entspricht,\naber grundsätzlich ist jede Welt wählbar.\nSollte deine gewünschte Welt nicht angezeigt werden,\ndann pausiere die Erstellung deines Charakters und überprüfe ein anderes Datenzentrum,\nentweder über die Datenzentrumsauswahl auf dem Titelbildschirm\noder über die Option „Welt auswählen“ in der Charakterauswahl.\n„Legacy“ bedeutet, dass die Welt\nvon Version 1.x weitergeführt wird.\n\n<If(Equal(IntegerParameter(3),7))>\n<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Dieses Datenzentrum dient ausschließlich dem Cloud-Stresstest. Außerhalb der Testphase kann keine Verbindung hergestellt werden.<UIGlow>01</UIGlow><UIForeground>01</UIForeground><Else/></If><If(Equal(IntegerParameter(2),1))>\n\n<Gui(99)/><UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Charaktere, die neu auf dieser Welt erstellt werden, erhalten momentan einen Routine-Bonus.<UIGlow>01</UIGlow><UIForeground>01</UIForeground><Else/></If><If(Equal(IntegerParameter(2),2))>\n\n<UIForeground>F201FE</UIForeground><UIGlow>F201FF</UIGlow>In dieser Welt können momentan keine neuen Charaktere mehr erschaffen werden. Du kannst warten, bis wieder Platz frei wird, oder es in einer anderen Welt versuchen. Es ist auch möglich, mit einem Charakter einer anderen Stammwelt auf dieser Welt zu spielen, wenn du die Weltenreise nutzt.<UIGlow>01</UIGlow><UIForeground>01</UIForeground><Else/></If>
+Die Daten (Aussehen, Name, Klasse etc.) für den Charakter „<Switch(IntegerParameter(4))><Case(1)><Sheet(Tribe,IntegerParameter(3),0)/>♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(3),1)/>♀</Case></Switch>“ aus Speicherplatz <Value>IntegerParameter(2)</Value> (erstellt: <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> um <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> Uhr) werden eingelesen.
+Es wurden Charakterdaten gefunden. Bitte wähle aus, welche du laden möchtest.
+Ein zuvor erstellter Charakter ist vorhanden.\nDie Charakterdaten laden?
+Diese Funktion ist auf der PlayStation®4 noch nicht verfügbar.
+\n(Quelle)
+\n(Ziel)
+<CommandIcon(5)/> Scrollen
+Client-Einstellungen sichern
+Charaktereinstellungen sichern
+Charaktereinstellungen sichern
+SICHERUNG DER CLIENT-EINSTELLUNGEN
+SICHERUNG DER CHARAKTEREINSTELLUNGEN
+SICHERUNGSDATEN DER CLIENT-EINSTELLUNGEN
+SICHERUNGSDATEN DER CHARAKTEREINSTELLUNGEN
+Herunterladen
+Hochladen
+
+
+Speichere ein Backup mit lokalen Systemeinstellungen für UI, Sound, Makros usw. auf dem Server.\n※ Bildschirmauflösung, Grafikqualität, Eingabegerät und andere Einstellungen der derzeitigen Spielumgebung werden nicht gespeichert.
+Speichere ein Backup mit lokalen Charaktereinstellungen, dem HUD-Layout, Kommandomenüs, Ausrüstungssets usw. auf dem Server.\n※ Einstellungen zur Sortierung von Gegenständen und Positionen im Inventar werden nicht gespeichert.<If(Equal(PlayerParameter(78),99))>\n※ Für Remote Play werden nur HUD-Größe und -Layout gespeichert.<Else/></If>
+
+
+Diese Funktion ist in der kostenlosen Testversion nicht verfügbar.
+Der Server ist überlastet. Bitte versuche es später erneut.
+Herunterladen
+Hochladen
+Server-Backup
+Client-Daten
+Speichere <UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Client-Einstellungen<UIGlow>01</UIGlow><UIForeground>01</UIForeground> auf dem Server.\n※ Die letzte Speicherung muss mindestens 23 Stunden zurückliegen.
+Speichere ausgewählte <UIForeground>F20239</UIForeground><UIGlow>F2023A</UIGlow>Charaktereinstellungen<UIGlow>01</UIGlow><UIForeground>01</UIForeground> auf dem Server.\n※ Die letzte Speicherung muss mindestens 23 Stunden zurückliegen.
+Lade zuvor gespeicherte <UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Client-Einstellungen<UIGlow>01</UIGlow><UIForeground>01</UIForeground> vom Server herunter und wende sie an.
+Lade zuvor gespeicherte <UIForeground>F20239</UIForeground><UIGlow>F2023A</UIGlow>Charaktereinstellungen<UIGlow>01</UIGlow><UIForeground>01</UIForeground> vom Server herunter und wende sie an.
+Wähle Daten von einem anderen Charakter.
+Gewählter Charakter
+Kürzlich gesicherte Charaktere (Nur auf dem gleichen Datenzentrum)
+Keine Daten
+Sicherungszeit: <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> Uhr
+Bereit zum Erstellen des Backups.
+Bereit zum Herunterladen.
+<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Charaktereinstellungen<UIGlow>01</UIGlow><UIForeground>01</UIForeground> für einen anderen Charakter anwenden.
+Diese Daten wurden bereits hochgeladen.
+Du hast vor kurzem Sicherungsdaten hochgeladen.\nDu kannst bis zum <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> (<Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> Uhr) keine Daten hochladen.
+Keine Sicherungsdaten der Client-Einstellungen vorhanden.
+Keine Sicherungsdaten für den gewählten Charakter vorhanden.
+Die Daten bestehen nur aus Standardeinstellungen.
+Derzeit können keine Sicherungsdaten hochgeladen werden.
+Die Backup-Funktionen sind derzeit nicht verfügbar.
+Daten bereit
+Datensicherung wird vorbereitet ...
+Lädt Sicherungsdaten herunter ...
+Lädt Sicherungsdaten hoch ...
+Die Client-Einstellungen wurden erfolgreich angewendet.\n※ Gewisse Änderungen treten erst nach einem Neustart in Kraft. 
+Die Client-Einstellungen wurden auf dem Server gespeichert.
+Die Charaktereinstellungen wurden erfolgreich auf <Highlight>StringParameter(1)</Highlight><Gui(88)/><Highlight>StringParameter(2)</Highlight> angewendet.
+Die Charaktereinstellungen für <Highlight>StringParameter(1)</Highlight><Gui(88)/><Highlight>StringParameter(2)</Highlight> wurden erfolgreich auf den Server hochgeladen.
+Unzureichende Einstellungsdaten. Es kann keine Sicherung durchgeführt werden.\nLogge dich mit dem Charakter ein und versuche es erneut.\n(<Value>IntegerParameter(1)</Value>)
+Die Einstellungsdaten sind beschädigt. Es kann keine Sicherung durchgeführt werden.\nLogge dich mit dem Charakter ein und versuche es erneut.\n(<Value>IntegerParameter(1)</Value>)
+Die Sicherungsdaten konnten nicht erstellt werden.\nLogge dich mit dem Charakter ein und versuche es dann erneut.\n(<Value>IntegerParameter(1)</Value>)
+Die Sicherungsdaten konnten nicht hochgeladen werden.\nLogge dich ein, um sicherzustellen, dass deine Charakterdaten nicht beschädigt sind, und versuche es später erneut.\n(<Value>IntegerParameter(1)</Value>)
+Die Sicherungsdaten konnten nicht heruntergeladen werden.\nLogge dich ein, um sicherzustellen, dass deine Charakterdaten nicht beschädigt sind, und versuche es später erneut.\n(<Value>IntegerParameter(1)</Value>)
+Die Sicherungsdaten konnten nicht angewendet werden.\nEs ist nicht genug Speicherplatz verfügbar.\n(<Value>IntegerParameter(1)</Value>)
+Ein Fehler ist aufgetreten.\nBitte versuche es später erneut.\n(<Value>IntegerParameter(1)</Value>)
+Herunterladen wird abgebrochen. Vorhandene Daten und Sicherungsdaten sind identisch.
+Speichert UI-Größe, Bildfrequenz und andere Anzeigeeinstellungen.\n※ Die Auflösung und andere Grafikeinstellungen der Spielumgebung werden nicht gespeichert.
+Anzeige
+Speichert Lautstärke, ausgeschaltete Töne und andere Soundeinstellungen.
+Sound
+Speichert Einstellungen für <66>16</66> und Maus.\n※ Informationen zum Eingabegerät werden nicht gespeichert.
+Eingabegerät
+Speichert das Farbschema für UI-Elemente.
+Farbschema
+Speichert Einstellungen für Sprachausgabe in Videos/Zwischensequenzen.\n※ Einstellungen, die von der derzeitigen Spielumgebung abhängen, werden nicht gespeichert.
+Anderes
+Speichert Einstellungen für visuelle Tondarstellung und Farbkorrekturen.
+Barrierefreiheit
+Speichert Makros, die für alle Charaktere verfügbar sind.\n※ Makros für den aktuellen Charakter werden durch die Sicherung der <UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Charaktereinstellungen<UIGlow>01</UIGlow><UIForeground>01</UIForeground> gespeichert.
+Alle Makros
+Speichert die Einstellungen für <If(GreaterThan(PlayerParameter(75),0))><66>02</66> und Maus<Else/>Maus und <66>02</66></If>.
+Charakterkonfig.
+Speichert Einstellungen für das Layout und die Größe des HUDs.
+HUD-Layout
+Speichert Einstellungen für Kommandomenüs/Kreuz-Kommandomenüs für alle Klassen und Jobs.
+Kommandomenüs
+Speichert Ausrüstungssets.
+Ausrüstungssets
+Speichert Einstellungen für Schnelltasten.
+Tastenbelegung
+Speichert Einstellungen für Chatfilter.
+Chatfilter
+Speichert Makros für den aktuellen Charakter.\n※ Makros für alle Charaktere werden durch die Sicherung der <UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Client-Einstellungen<UIGlow>01</UIGlow><UIForeground>01</UIForeground> gespeichert.
+Makros
+Speichert Einstellungen für Triple Triad und Kampf der Trabanten.
+Anderes
+Speichert Einstellungen für Freundeskreise und Gruppenverlauf.
+Kontakte
+Wiederherstellen
+<If(Equal(PlayerParameter(75),0))>MAKROS<Else/>EINSTELLUNGEN</If>
+EINSTELLUNGEN
+<If(Equal(PlayerParameter(75),0))>MAKROS FÜR ALLE CHARAKTERE<Else/>CLIENT-EINSTELLUNGEN</If> WIEDERHERSTELLEN
+
+<If(Equal(PlayerParameter(75),0))>Es können bis zu 100 Makros für alle Charaktere wiederhergestellt werden.<Else/></If>
+Falls ein Fehler bei der Anwendung der <UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Client-Einstellungen<UIGlow>01</UIGlow><UIForeground>01</UIForeground> auftritt, kannst du diese Funktion nutzen, um deine <If(Equal(PlayerParameter(75),0))>Makro-Einstellungen für alle Charaktere<Else/>Einstellungen</If> aus den zuvor gespeicherten wiederherzustellen.\nWelche Sicherungsdaten möchtest du verwenden?
+Die Einstellungen werden automatisch gespeichert, wenn du neue Daten herunterlädst und anwendest (bis zu 10 Vorgänge).\nDerzeit existieren keine Daten.
+Automatische Datensicherung: <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> Uhr
+CHARAKTEREINSTELLUNGEN WIEDERHERSTELLEN
+
+
+Falls ein Fehler bei der Anwendung der <UIForeground>F20239</UIForeground><UIGlow>F2023A</UIGlow>Charaktereinstellungen<UIGlow>01</UIGlow><UIForeground>01</UIForeground> auftritt, kannst du diese Funktion nutzen, um deine Einstellungen aus den zuvor gespeicherten wiederherzustellen.\nWelche Sicherungsdaten möchtest du verwenden?
+Die Einstellungen werden automatisch gespeichert, wenn du neue Daten herunterlädst und anwendest (bis zu 10 Vorgänge).\nDerzeit existieren keine Daten.
+<If(Equal(PlayerParameter(75),0))>Client-Einstellungen<Else/>Makros für alle Charaktere</If> aus den Daten vom <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> Uhr wiederherstellen?
+ <UIForeground>F20239</UIForeground><UIGlow>F2023A</UIGlow>Charaktereinstellungen<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aus den Daten vom <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> Uhr wiederherstellen?
+<If(Equal(PlayerParameter(75),0))>Client-Einstellungen<Else/>Makros für alle Charaktere</If> wurden erfolgreich wiederhergestellt.
+<If(Equal(PlayerParameter(75),0))>Client-Einstellungen<Else/>Makros für alle Charaktere</If> konnten nicht wiederhergestellt werden.
+<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Charaktereinstellungen<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wurden erfolgreich wiederhergestellt.
+<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Charaktereinstellungen<UIGlow>01</UIGlow><UIForeground>01</UIForeground> konnten nicht wiederhergestellt werden.
+Daten können nicht heruntergeladen werden. Die Sicherungsdatei ist nicht vorhanden oder beschädigt.
+Beschädigte Daten
+Mit dieser Funktion kannst du deine lokalen Konfigurationen (z. B. HUD- und Kommandomenü-Einstellungen) auf den Servern von FINAL FANTASY XIV erstellen und herunterladen. So kannst du schnell und einfach deine Einstellungen übernehmen, wenn du auf anderer Hardware spielst.\nWir empfehlen, zusätzlich eine lokale Sicherheitskopie deiner Einstellungen zu erstellen.<If(Equal(PlayerParameter(75),0))> Dies kann manuell oder im Launcher über „Konfiguration“ → „Backup/Import von Speicherdaten“ vorgenommen werden.<Else/></If>
+Das Herunterladen der Liste der Sicherungsdaten ist fehlgeschlagen.
+Das Herunterladen der Liste der Sicherungsdaten ist fehlgeschlagen.
+Das Herunterladen der Sicherungsdaten ist fehlgeschlagen.
+Die Wiederherstellung der Daten ist fehlgeschlagen.
+Die Vorbereitung zur Wiederherstellung der Sicherungsdaten ist fehlgeschlagen.
+Die Wiederherstellung der Daten ist fehlgeschlagen.
+Sicherungsdaten werden gesucht.
+Herunterladen wird vorbereitet.
+Einstellungen von einem anderen Charakter kopieren
+<Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>/<Value>TopLevelParameter(221)</Value>/<Value>TopLevelParameter(222)</Value> <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue>:<TwoDigitValue>TopLevelParameter(216)</TwoDigitValue>
+Systemkonfigurations-Backup
+BACKUP DER SYSTEMKONFIGURATION EMPFOHLEN
+Verstanden.
+Das letzte Backup <If(Equal(IntegerParameter(2),2))><Else/>für Client-Einstellungen <If(Equal(IntegerParameter(2),1))><Else/>und </If></If><If(Equal(IntegerParameter(2),1))><Else/>für Charaktereinstellungen des zuletzt eingeloggten Charakters </If>wurde vor <Value>IntegerParameter(1)</Value> Tag<If(LessThanOrEqualTo(IntegerParameter(1),1))><Else/>en</If> erstellt.\nEs wird empfohlen, regelmäßig Backups zu erstellen.
+In regelmäßigen Abständen nach dem letzten Backup benachrichtigen
+※ Benachrichtigungseinstellungen können auch in der Systemkonfiguration angepasst werden.
+Bestätigen
+Die Einstellungen des ausgewählten Charakters werden kopiert.\n※ Es wird empfohlen, ein Backup der Charaktereinstellungen zu erstellen.
+Spielanleitung 
+CHARAKTEREINSTELLUNGEN KOPIEREN
+Wähle aus, welche Einstellungen du von dem gewählten Charakter kopieren möchtest.
+Wähle aus, von welchem Charakter du die Einstellungen zu HUD-Layout, Kommandomenüs oder Weiterem kopieren möchtest.\n※ Die zuletzt eingeloggten 8 Charaktere werden angezeigt.
+Suche nach Daten anderer Charaktere ...
+Es konnten keine passenden Daten anderer Charaktere gefunden werden.
+Die Charaktereinstellungen wurden erfolgreich kopiert.\nDie Einstellungen werden angewendet, wenn du dich das nächste Mal mit diesem Charakter einloggst.
+Schwanzlänge
+Schwanzform
+Sehr kurz
+Sehr lang
+Fellzeichnung
+Fellfarbe
+Ohrgröße
+Ohrform
+Brustumfang
+Sehr kurz
+Sehr lang
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Sehr klein
+Sehr groß
+Ohrform
+Ohrgröße
+Sehr kurz
+Sehr lang
+Brustumfang
+Sehr klein
+Sehr groß
+Schwanzform
+Schwanzlänge
+Sehr kurz
+Sehr lang
+Länge der Fangzähne
+Tattoos und Verzierungen
+Tattoofarbe
+Gesichtsmerkmale
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Typ 5
+Typ 6
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Typ 5
+Typ 6
+Groß
+Klein
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Typ 5
+Typ 6
+Typ 1
+Typ 2
+Typ 3
+Typ 4
+Weltentransfer
+Du kannst dich vorübergehend in eine andere Welt begeben, die weniger überfüllt ist.\n<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>• Die Auswahl der Welt erfolgt automatisch.\n• Dein Charakter wird beim Einloggen zu einem Ätheryten im gleichen Stadtstaat wie vor dem Weltentransfer befördert.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSieh dir bitte auch die Hinweise zur Weltenreise an.
+Wichtige Hinweise zur Weltenreise
+Schließen
+Weltentransfer durchführen
+Abbrechen
+Deine Charakterdaten werden gerade auf eine andere Welt transferiert. Der Vorgang kann eine Weile dauern.
+Der Weltentransferdienst ist zur Zeit nicht verfügbar.
+Der Weltentransfer kann nicht durchgeführt werden. Bitte warte einen Moment, bevor du es erneut versuchst.
+Du musst zuerst deinen Charakternamen ändern, um einen Weltentransfer vornehmen zu können.
+Du musst zuerst den Namen deines Gehilfen ändern, um einen Weltentransfer vornehmen zu können.
+<If(GreaterThan(IntegerParameter(1),0))>Die Rückkehr zur Stammwelt<Else/>Der Weltentransfer</If> kann nicht durchgeführt werden, da dein Charakter während eines Spielinhalts ausgeloggt wurde oder die Verbindung unterbrochen war.\nBitte verlasse den Spielinhalt und versuche es dann erneut.
+Der Weltentransfer kann nicht durchgeführt werden, da dein Charakter die Spieleinführung noch nicht beendet hat.
+<If(GreaterThan(IntegerParameter(1),0))>Die Rückkehr zur Stammwelt<Else/>Der Weltentransfer</If> kann nicht durchgeführt werden, da dein Charakter sich zur Zeit im Mordion-Kerker befindet.
+Der Weltentransferdienst ist zur Zeit nicht verfügbar.
+Der Weltentransfer konnte nicht durchgeführt werden. Bitte warte einen Moment und versuche es erneut.
+Der Weltentransfer wurde erfolgreich durchgeführt. Du kannst dich nun auf der neuen Welt <Highlight>StringParameter(1)</Highlight> einloggen.
+Zurückkehren
+<CommandIcon(24)/> Scrollen
+Auf ein anderes Datenzentrum reisen
+Zum ursprünglichen Datenzentrum zurückkehren
+KOMMT VON
+REIST NACH
+<Highlight>StringParameter(1)</Highlight> (<Highlight>StringParameter(2)</Highlight>)
+Besuche die Welten eines anderen Datenzentrums! Finde neue Freunde, spiele Inhalte oder kaufe ein, um dein Reisefieber auszuleben!\n\n※ Auf anderen Datenzentren gelten Einschränkungen, z.<Indent/>B. kann der Chat von Freien Gesellschaften und Kontaktkreisen deines ursprünglichen Datenzentrums nicht genutzt werden.
+Wichtige Hinweise zur Reise zwischen Datenzentren
+Welten überprüfen
+Abbrechen
+Schließen
+Wähle das Datenzentrum und die Welt, auf die du reisen möchtest.\nVoraussichtliche Dauer: <If(LessThan(IntegerParameter(1),60))>etwa 1 Minute<Else/><If(LessThan(IntegerParameter(1),120))>etwa 2 Minuten<Else/><If(LessThan(IntegerParameter(1),180))>etwa 3 Minuten<Else/><If(LessThan(IntegerParameter(1),300))>etwa 5 Minuten<Else/><If(LessThan(IntegerParameter(1),600))>etwa 10 Minuten<Else/><If(LessThan(IntegerParameter(1),1200))>etwa 20 Minuten<Else/>lange Wartezeit durch großen Andrang</If></If></If></If></If></If>
+Kehre auf die Stammwelt zurück.\nVoraussichtliche Dauer: <If(LessThan(IntegerParameter(1),60))>etwa 1 Minute<Else/><If(LessThan(IntegerParameter(1),120))>etwa 2 Minuten<Else/><If(LessThan(IntegerParameter(1),180))>etwa 3 Minuten<Else/><If(LessThan(IntegerParameter(1),300))>etwa 5 Minuten<Else/><If(LessThan(IntegerParameter(1),600))>etwa 10 Minuten<Else/><If(LessThan(IntegerParameter(1),1200))>etwa 20 Minuten<Else/>lange Wartezeit durch großen Andrang</If></If></If></If></If></If>
+DATENZENTRUM
+WELT
+Bestätigen
+Abbrechen
+Welten werden ermittelt ...
+Der Charakter <Highlight>StringParameter(1)</Highlight><Gui(88)/><Highlight>StringParameter(2)</Highlight> beginnt die Reise auf die Welt <Highlight>StringParameter(4)</Highlight> des Datenzentrums <Highlight>StringParameter(3)</Highlight>.\nVoraussichtliche Dauer: <If(LessThan(IntegerParameter(1),60))>etwa 1 Minute<Else/><If(LessThan(IntegerParameter(1),120))>etwa 2 Minuten<Else/><If(LessThan(IntegerParameter(1),180))>etwa 3 Minuten<Else/><If(LessThan(IntegerParameter(1),300))>etwa 5 Minuten<Else/><If(LessThan(IntegerParameter(1),600))>etwa 10 Minuten<Else/><If(LessThan(IntegerParameter(1),1200))>etwa 20 Minuten<Else/>lange Wartezeit durch großen Andrang</If></If></If></If></If></If>\n\n<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Der Reiseprozess kann nicht mehr abgebrochen werden.\nBis die Reise vollzogen ist, ist das Einloggen mit anderen Charakteren nicht möglich.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Ausführen
+Zurück
+Der Charakter befindet sich gerade im Reiseprozess auf ein anderes Datenzentrum. Bitte warte, bis der Prozess abgeschlossen ist.\nVoraussichtliche Dauer: <If(LessThan(IntegerParameter(1),60))>etwa 1 Minute<Else/><If(LessThan(IntegerParameter(1),120))>etwa 2 Minuten<Else/><If(LessThan(IntegerParameter(1),180))>etwa 3 Minuten<Else/><If(LessThan(IntegerParameter(1),300))>etwa 5 Minuten<Else/><If(LessThan(IntegerParameter(1),600))>etwa 10 Minuten<Else/><If(LessThan(IntegerParameter(1),1200))>etwa 20 Minuten<Else/>lange Wartezeit durch großen Andrang</If></If></If></If></If></If>
+Der Charakter <Highlight>StringParameter(1)</Highlight><Gui(88)/><Highlight>StringParameter(2)</Highlight> hat die Reise auf die Welt <Highlight>StringParameter(4)</Highlight> des Datenzentrums <Highlight>StringParameter(3)</Highlight> erfolgreich hinter sich gebracht!
+Dieser Charakter ist gerade auf dem Datenzentrum <Highlight>StringParameter(1)</Highlight> zu Besuch.
+Um dich mit diesem Charakter einloggen zu können, musst du seinen Namen ändern. Kehre dafür zu seiner Stammwelt zurück.
+Um dich mit diesem Charakter einzuloggen, musst du zunächst den Namen deines Gehilfen ändern. Kehre dafür zu seiner Stammwelt zurück.
+Die Rückreise zur Stammwelt wird begonnen, um den Namen des Charakters oder eines Gehilfen zu ändern.\nNach erfolgreicher Namensänderung kann die Reise von einem Ätheryten deiner Stammwelt abermals angetreten werden.
+Deine Charakterdaten werden gerade auf deine Stammwelt transferiert. Der Vorgang kann eine Weile dauern.
+Die Rückkehr zur Stammwelt ist zur Zeit nicht verfügbar.
+Die Rückkehr zur Stammwelt kann nicht durchgeführt werden. Bitte warte einen Moment, bevor du es erneut versuchst.
+Die Rückkehr zur Stammwelt konnte nicht durchgeführt werden. Bitte warte einen Moment und versuche es erneut.
+Die Rückkehr zur Stammwelt ist abgeschlossen.
+Um dich mit diesem Charakter einloggen zu können, musst du seinen Namen ändern. Kehre dafür auf seine Stammwelt zurück.
+Um dich mit diesem Charakter einzuloggen, musst du zunächst den Namen deines Gehilfen ändern. Kehre dafür auf seine Stammwelt zurück.
+Zurückkehren
+ Verstrichene Zeit:
+Datenzentrum wählen
+Welt wählen
+Ausführen
+Der Charakter <Highlight>StringParameter(1)</Highlight><Gui(88)/><Highlight>StringParameter(2)</Highlight> beginnt die Heimreise auf seine Stammwelt <Highlight>StringParameter(4)</Highlight> des Datenzentrums <Highlight>StringParameter(3)</Highlight>.\n\nVoraussichtliche Dauer: <If(LessThan(IntegerParameter(1),60))>etwa 1 Minute<Else/><If(LessThan(IntegerParameter(1),120))>etwa 2 Minuten<Else/><If(LessThan(IntegerParameter(1),180))>etwa 3 Minuten<Else/><If(LessThan(IntegerParameter(1),300))>etwa 5 Minuten<Else/><If(LessThan(IntegerParameter(1),600))>etwa 10 Minuten<Else/><If(LessThan(IntegerParameter(1),1200))>etwa 20 Minuten<Else/>lange Wartezeit durch großen Andrang</If></If></If></If></If></If>\n\n<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Der Reiseprozess kann nicht mehr abgebrochen werden.\nBis die Reise vollzogen ist, ist das Einloggen mit anderen Charakteren nicht möglich.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Während du dich auf einem anderen Datenzentrum befindest, werden die Charakterdaten vereinfacht dargestellt.
+<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>※ Von einem Ätheryten in den Städten Limsa Lominsa, Gridania und Ul'dah kannst du zu Welten auf anderen Datenzentren in der gleichen Region wie deine Stammwelt reisen.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+<If(GreaterThan(IntegerParameter(2),0))>Die Rückkehr zu deiner Stammwelt<Else/>Die Reise auf ein anderes Datenzentrum</If> ist zur Zeit nicht verfügbar. <If(GreaterThan(IntegerParameter(1),0))>\n(<Value>IntegerParameter(1)</Value>)<Else/></If>
+Die Reise auf ein anderes Datenzentrum kann nicht begonnen werden, da das momentan ausgewählte Datenzentrum das einzige seiner Region ist.
+<If(GreaterThan(IntegerParameter(1),0))>Die Rückkehr zu deiner Stammwelt<Else/>Die Reise auf ein anderes Datenzentrum</If> kann nicht durchgeführt werden. Bitte warte einen Moment, bevor du es erneut versuchst.
+Du musst zuerst deinen Charakternamen ändern, um die Reise auf ein anderes Datenzentrum antreten zu können.
+Du musst zuerst den Namen deines Gehilfen ändern, um die Reise auf ein anderes Datenzentrum antreten zu können.
+<If(GreaterThan(IntegerParameter(1),0))>Die Rückkehr zu deiner Stammwelt<Else/>Die Reise auf ein anderes Datenzentrum</If> kann nicht durchgeführt werden, da dein Charakter sich zur Zeit im Mordion-Kerker befindet.
+Die Reise auf ein anderes Datenzentrum kann nicht durchgeführt werden, da dein Charakter die Spieleinführung noch nicht beendet hat.
+Um die Reise auf ein anderes Datenzentrum nutzen zu können, muss sich der Charakter auf seiner Stammwelt befinden.
+<If(GreaterThan(IntegerParameter(2),0))>Die Rückkehr zu deiner Stammwelt<Else/>Die Reise auf ein anderes Datenzentrum</If> konnte nicht durchgeführt werden. Bitte warte einen Moment und versuche es erneut.
+<If(GreaterThan(IntegerParameter(2),0))>Die Rückkehr zu deiner Stammwelt<Else/>Die Reise auf ein anderes Datenzentrum</If> ist zur Zeit nicht verfügbar. <If(GreaterThan(IntegerParameter(1),0))>\n(<Value>IntegerParameter(1)</Value>)<Else/></If>
+<If(GreaterThan(IntegerParameter(2),0))>Die Rückkehr zu deiner Stammwelt<Else/>Die Reise auf ein anderes Datenzentrum</If> konnte nicht durchgeführt werden. <If(GreaterThan(IntegerParameter(1),0))>\n(<Value>IntegerParameter(1)</Value>)<Else/></If>
+<If(GreaterThan(IntegerParameter(1),0))>Die Rückkehr zu deiner Stammwelt<Else/>Die Reise auf ein anderes Datenzentrum</If> kann nicht durchgeführt werden, da dein Charakter während eines Spielinhalts ausgeloggt wurde oder die Verbindung unterbrochen war.\nBitte verlasse den Spielinhalt und logge dich dann erneut ein.
+Die Reise auf ein anderes Datenzentrum kann nicht durchgeführt werden, da du die Obergrenze der Charakteranzahl auf der Welt <Highlight>StringParameter(1)</Highlight> erreicht hast.
+Die Reise auf ein anderes Datenzentrum kann nur von einer Welt ausgeführt werden, die dem ursprünglichen Datenzentrum des Charakters zugeordnet ist.
+Die für die Rückkehr ausgewählte Welt <Highlight>StringParameter(1)</Highlight> ist nicht die Stammwelt dieses Charakters.
+Die für die Reise auf ein anderes Datenzentrum ausgewählte Welt <Highlight>StringParameter(1)</Highlight> ist bereits dem Datenzentrum zugeordnet, auf dem du dich momentan befindest. Bitte nutze stattdessen die Weltenreise.
+Die Reise auf ein anderes Datenzentrum kann nicht durchgeführt werden, da sich die ausgewählte Welt <Highlight>StringParameter(1)</Highlight> auf dem Datenzentrum einer anderen Region befindet.
+Du befindest dich bereits auf der ausgewählten Welt <Highlight>StringParameter(1)</Highlight>. Der Prozess wird abgebrochen.
+Die für die <If(GreaterThan(IntegerParameter(2),0))>Rückkehr zu deiner Stammwelt<Else/>Reise auf ein anderes Datenzentrum</If> ausgewählte Welt <Highlight>StringParameter(1)</Highlight> kann momentan nicht bereist werden.
+Die <If(GreaterThan(IntegerParameter(1),0))>Rückkehr zu deiner Stammwelt<Else/>Reise auf ein anderes Datenzentrum</If> kann nicht durchgeführt werden, da ein Problem mit einem Teil der Spieldaten festgestellt wurde. Bitte wende dich an den Kundendienst. <If(GreaterThan(IntegerParameter(2),0))>\n(<Value>IntegerParameter(2)</Value>)<Else/></If>
+Während der Server-Anfrage ist ein Fehler aufgetreten. <If(GreaterThan(IntegerParameter(1),0))>\n(<Value>IntegerParameter(1)</Value>)<Else/></If>
+<If(GreaterThan(IntegerParameter(1),0))>Keine Rückkehr zu deiner Stammwelt<Else/>Keine Reise auf ein anderes Datenzentrum</If> möglich, solange du einer Gruppe angehörst.
+Weitere Optionen
+Charakterdaten abrufen
+Wenn die Charakterdaten vereinfacht dargestellt werden, um den Login-Prozess so reibungslos wie möglich zu gestalten, kannst du diesen Befehl benutzen, um die vollen Daten dennoch abzurufen, und den Charakter anschließend umbenennen oder ihn mittels Fantasia umgestalten.
+Die Daten des ausgewählten Charakters vom Server abrufen, um sie wie gewohnt darzustellen?
+Die Charakterdaten werden abgerufen.
+Um den Namen des Charakters ändern zu können, müssen erst die Charakterdaten abgerufen werden.
+Um den Namen des Gehilfen ändern zu können, müssen erst die Charakterdaten abgerufen werden.
+Um dich mit diesem Charakter einloggen zu können, musst du seinen Namen ändern. Dazu müssen erst die Charakterdaten abgerufen werden.
+Um dich mit diesem Charakter einloggen zu können, musst du den Namen eines Gehilfen ändern. Dazu müssen erst die Charakterdaten abgerufen werden.
+Rückkehr auf die Stammwelt.\nDein Charakter wird beim Einloggen zum Ätheryten des Stadtstaats befördert, in dem du begonnen hast.
+Um den Weltentransfer zu nutzen, musst du erst zu deiner Stammwelt zurückkehren und den Namen deines Charakters ändern.
+Um den Weltentransfer zu nutzen, musst du erst zu deiner Stammwelt zurückkehren und den Namen deines Gehilfen ändern.
+Die Reise zwischen den Datenzentren konnte nicht ausgeführt werden, weil zu <Highlight>StringParameter(2)</Highlight> noch keine vorherige Verbindung hergestellt wurde.\nSobald du eines der Datenzentren von <Highlight>StringParameter(2)</Highlight> aus der Datenzentren-Auswahl des Titelbildschirms ausgewählt und dich mit dem Charakterbildschirm verbunden hast, kannst du zu Datenzentren dieser Region reisen.
+Auf der Welt <Highlight>StringParameter(1)</Highlight> in <Highlight>StringParameter(2)</Highlight> hast du bereits die maximale Anzahl an dir verfügbaren Charakteren erreicht.\nUm auf die Welt eines Datenzentrums einer anderen Region als deiner eigenen zu reisen, benötigst du Platz für mindestens einen Charakter.
+Dieser Charakter hat den vorhergehenden Logout-Prozess noch nicht abgeschlossen. Bitte warte einen Moment und versuche es dann erneut.
+Der Charakter, mit dem du dich zuletzt auf deiner Spielumgebung ausgeloggt hast, kann von dem Datenzentrum nicht gefunden werden, mit dem du gerade verbunden bist.\nBitte kehre zum Titelbildschirm zurück, wähle ein anderes Datenzentrum und versuche es noch einmal.
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Da diese Welt gerade ausgelastet ist, können sich Charaktere anderer Stammwelten nicht auf ihr einloggen und Spielinhalte können nicht weitergespielt werden.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n Um zu deiner Stammwelt zurückzukehren und dich einzuloggen, verlasse bitte zunächst den Spielinhalt.\n Spielinhalt verlassen? 
+Verlasse Spielinhalt.\n Der Vorgang kann eine Weile dauern.
+Verlassen des Spielinhalts abgeschlossen.Verlasse Spielinhalt.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Dies kann ein paar Sekunden dauern.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSobald das Verlassen des Spielinhaltes abgeschlossen ist, warte bitte etwas, bevor du eine Weltenreise durchführst.
+Der Prozess zum Verlassen des Spielinhalts ist noch nicht abgeschlossen.\nBitte habe noch einen Moment Geduld.
+Verstanden
+Die Reise auf die Welt <Highlight>StringParameter(1)</Highlight> konnte nicht durchgeführt werden, weil die Kontoinformationen aktualisiert werden müssen.\nBitte kehre zum Startbildschirm zurück und wähle bei der Charakterauswahl eines der Datenzentren der Region <Highlight>StringParameter(2)</Highlight>. Danach kannst du die Weltenreise oder die Reise auf ein anderes Datenzentrum nutzen, um nach <Highlight>StringParameter(1)</Highlight> zu reisen.
+Bitte beachte, dass die Welten des Cloud-Datenzentrums zum Ende des öffentlichen Stresstestes vollständig geschlossen und alle auf ihnen gespeicherten Charakter- und Gehilfendaten gelöscht werden.
+Programmversion: <Highlight>StringParameter(1)</Highlight>
+FFXIV: <Highlight>StringParameter(1)</Highlight>
+EX<Value>IntegerParameter(1)</Value>:<Highlight>StringParameter(2)</Highlight>
+Gesichtsmerkmale
+Gesichtsmerkmale
+Tattoos
+Ohrschmuck
+Tattoofarbe
+Ohrschmuckfarbe
+Äußere Iris
+Schuppenmuster
+Farbe der äußeren Iris
+Tattoos und Verzierungen
+Tattoofarbe
+Muttermale und Verzierungen
+Länge der Fangzähne
+Tattoos und Verzierungen
+Tattoo- und Verzierungsfarbe
+Den Login-Prozess abbrechen?
+Du wurdest aufgrund längerer Inaktivität automatisch ausgeloggt.
+<UIForeground>F201FE</UIForeground><UIGlow>F201FF</UIGlow>Für dieses Volk wird eine Lizenz für <Sheet(ExVersion,IntegerParameter(1),0)/> benötigt.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+RGB: <Value>IntegerParameter(1)</Value>, <Value>IntegerParameter(2)</Value>, <Value>IntegerParameter(3)</Value>
+VERTEIDIGER
+ 
+Der Verteidiger ist der schützende Schild, der zwischen\nder Gefahr und seinen Freunden steht. Gekonnt zieht er\ndie Aufmerksamkeit eines jeden Feindes auf sich und steckt\nso gut wie jede Attacke weg.\n\nDie Startklassen des Verteidigers sind Gladiator und Marodeur.\nSpäter schließen sich Jobs wie der Paladin, der Krieger,\nder Dunkelritter und die Revolverklinge an.
+HEILER
+ 
+Der Heiler versteht sich eher darauf, Wunden zu\nschließen als Wunden zu verursachen. Doch mit\nseinen mächtigen Heilzaubern hält er seine Freunde\nam Leben - oder kann sie sogar wiedererwecken.\n\nDie Startklasse des Heilers ist der Druide.\nSpäter schließen sich Jobs wie der Weißmagier,\nder Gelehrte, der Astrologe und der Weise an.\nDer Gelehrte ist ein Folgejob des Hermetikers,\nder als magischer Fernkämpfer beginnt.
+ANGREIFER
+ 
+Es gibt keinen Gegner, den der Angreifer mit seinen\ntödlichen Attacken nicht zu Fall bringen kann. Je\ngeübter er in seiner Kunst wird, desto kreativere\nMittel stehen ihm zur Verfügung.\n\nDie Startklassen des Angreifers sind Faustkämpfer,\nPikenier, Waldläufer, Thaumaturg und Hermetiker.\nSpäter schließen sich Jobs wie Dragoon, Mönch, Ninja,\nSamurai, Schnitter und Viper, sowie Barde, Maschinist,\nTänzer, Schwarzmagier, Beschwörer, Rotmagier,\nPiktomant und Blaumagier an.\n\nGrundsätzlich ist die Angreifer-Rolle in drei Kategorien\naufgeteilt: die Nahkämpfer richten enormen Schaden aus\nnächster Nähe an, die physischen Fernkämpfer sind\nMeister im Umgang mit Bögen, Schuss- und Wurfwaffen,\nund die magischen Fernkämpfer beherrschen verheerende\nZauber.
+Wähle ein Volk und ein Geschlecht aus.
+Wähle einen Volksstamm aus.
+Wähle das Geschlecht deines Charakters.
+Bestimme das Aussehen deines Charakters.
+Bestimme den Namenstag deines Charakters.\n\n<UIForeground>02</UIForeground><UIGlow>25</UIGlow>Dies hat keine Auswirkungen auf das Spielgeschehen. Entscheide ganz nach deinen Wünschen.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Bestimme die Schutzgottheit deines Charakters.\n\n<UIForeground>02</UIForeground><UIGlow>25</UIGlow>Dies hat keine Auswirkungen auf das Spielgeschehen. Entscheide ganz nach deinen Wünschen.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Wähle die Klasse, mit der du das Spiel beginnen willst.
+Bestimme den Weltenserver, auf dem dein Charakter erschaffen werden soll.
+Gib deinem Charakter einen Namen.
+Ändere den Namen deines Charakters.
+Diese Kleidung wird dein Gehilfe später tragen, wenn du ihn einstellst.
+Zur Charakteransicht mit der volksspezifischen Anfangsausrüstung wechseln. Mit dieser Ausrüstung beginnt man das Spiel.
+Zur Charakteransicht mit der für seine Klasse typischen hochstufigen Ausrüstung wechseln. (Ab Klassenwahl)
+Zur Charakteransicht in Unterwäsche wechseln.\nAlle anderen Ausrüstungsgegenstände werden ausgeblendet.
+Den Charakter stehend posieren lassen, um ihn genau in Augenschein nehmen zu können.
+Den Charakter verschiedene Emotes benutzen lassen.
+Hintergrund und Beleuchtung zu „Äther-Sphäre“ ändern.
+Hintergrund und Beleuchtung zu „Waldlichtung“ ändern.
+Hintergrund und Beleuchtung zu „Innenraum“ ändern.
+Die Charaktererschaffung abbrechen. Achtung: Der bisherige Fortschritt geht hierbei verloren.
+Hintergrund und Beleuchtung zu „Küste“ ändern.
+Hintergrund und Beleuchtung zu „Wüste“ ändern.
+Eorzäischer Kalender
+Nach eorzäischer Zeitrechnung steht eine Ära des Lichts immer mit einer Ära des Schattens\nim Wechsel. Jedes Jahr besteht aus 12 Monden -\n6 Lichtmonden und 6 Schattenmonden - die sich jeweils den 6 Elementen zuordnen lassen.\n(Das entsprechende Datum im gregorianischen Kalender wird unten angezeigt.)
+<Sheet(ClassJob,IntegerParameter(1),0)/> St. <Value>IntegerParameter(2)</Value>
+
+Systemeinstellungen ändern.
+Tageszeit und Beleuchtung ändern.
+Wetter ändern.
+Kamera ändern.
+Im Süden der Insel Vylbrand am Golf von Rhotano liegt die\nMeeresmetropole Limsa Lominsa. Zwischen vielen kleinen Inseln\nund Felsen sind große Eisenbrücken gespannt, die zusammen\nmit den kreideweißen Häusern die Silhouette der Stadt zeichnen.\nZu den wichtigsten Gewerben zählen die Fischerei, der Schiffbau,\ndas Schmiedehandwerk sowie der Seetransport. Unter dem\nOberkommando von Admiral Merlwyb verfügt Limsa Lominsa über\neine starke Kriegsflotte, der es jedoch noch nicht gelungen ist,\ndie Raubzüge der Piratenbanden ganz unter Kontrolle zu bringen.
+Im Osten Aldenards, umgeben von dichten Wäldern und wilden Flüssen, liegt der\nStadtstaat Gridania. An den Ufern der Gewässer stehen große, rustikale Holzbauten,\ndie der Stadt ihre einzigartige Atmosphäre verleihen. In Gridania florieren nicht\nnur Forst- und Landwirtschaft, man trifft auch Meister des Schreinerhandwerks \nund der Gerberei. Außerdem hat in der Stadt das Klageregiment seinen Sitz.\nDieses schlagkräftige Einsatzkommando patrouilliert regelmäßig im Wald\nund trägt Sorge für die Sicherheit aller Einwohner.
+Ul'dah
+Im Süden von Aldenard erhebt sich inmitten der trostlosen Wüste\ndie Handelsmetropole Ul'dah, deren Stadtbild von den massiven\nStadtmauern und dem kolossalen Palast im Zentrum geprägt ist.\nOffiziell wird Ul'dah von einer Sultana regiert, doch im Hintergrund\nziehen die sechs Oligarchen des Scorpio-Kreises die Fäden.\nDer enorme Wohlstand der Stadt resultiert aus dem Handel,\ndem Textilgewerbe sowie dem Bergbau.\nBerühmt-berüchtigt ist die Perle der Wüste für die martialischen\nKämpfe im Kolosseum und die einschlägigen Vergnügungstempel.
+Vor- und Nachname können je zwischen 2 und 15 Zeichen, insgesamt aber maximal 20 Zeichen lang sein. Nur Buchstaben, ' und - sind verwendbar, wobei ' und - nicht am Anfang von Vor- oder Nachnamen oder mehrmals hintereinander stehen dürfen.<If(Equal(PlayerParameter(75),7))>\n※Mit ausgewählter Chateingabe: <CommandIcon(11)/> <66>2A</66> aktivieren<Else/></If>
+Der Name kann zwischen 3 und 20 Zeichen lang sein. Nur Buchstaben, ' und - sind verwendbar, wobei ' und - nicht am Anfang oder mehrmals hintereinander stehen dürfen.<If(Equal(PlayerParameter(75),7))>\n※Mit ausgewählter Chateingabe: <CommandIcon(11)/> <66>2A</66> aktivieren<Else/></If>
+Den Charakter in seiner gegenwärtigen Ausrüstung betrachten. Gesicht und Frisur können durch Ausrünstungsgegenstände verdeckt werden.
+Hintergrund und Beleuchtung zu „Äther-Sphäre“ ändern.
+Hintergrund und Beleuchtung zu „Waldlichtung“ ändern.
+Hintergrund und Beleuchtung zu „Innenraum“ ändern.
+Die Umgestaltung deines Charakters abbrechen und Änderungen verwerfen.
+Hintergrund und Beleuchtung zu „Küste“ ändern.
+Hintergrund und Beleuchtung zu „Wüste“ ändern.
+Spiel starten
+Beenden
+Systemkonfiguration
+Eröffnungssequenz
+DATENZENTRUM
+Eröffnungssequenz
+A Realm Reborn: Titel und Intro
+Zurück
+CHARAKTERAUSWAHL
+Titel und Intro-Videos
+Heavensward: Titel und Intro
+Stormblood: Titel und Intro
+Shadowbringers: Titel und Intro
+Volk
+Volksstamm
+Namenstag
+Schutzgottheit
+Charakterklasse
+Region
+Weltenreise
+Endwalker: Titel und Intro
+Dawntrail: Titel und Intro
+Welt auswählen
+Neuer Charakter
+Gespeicherte Charaktere
+Weltenauswahl
+Weltenliste
+Vorname
+Nachname
+Ändern
+Name deines Charakters
+Bitte wähle einen anderen Namen.
+Name deines Gehilfen
+Bitte wähle einen anderen Namen.
+Ein typischer Name für diesen Volksstamm wird zufällig generiert: <Switch(IntegerParameter(2))><Case(1)><Sheet(Tribe,IntegerParameter(1),0)/>♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(1),1)/>♀</Case></Switch>.\nDanach kannst du den Namen selbst weiter bearbeiten.
+Ein gespeichertes Aussehen verwenden?
+Du hast <Highlight>StringParameter(1)</Highlight> als deine Welt ausgewählt. Fortfahren?
+Welt ändern
+Zurück
+Ok
+Zurück
+Beenden
+Update
+CHARAKTERERSCHAFFUNG
+KOSMETIKSALON
+Lizenz
+Einstellungen
+Installationsinformation
+POSE
+Stehend
+Individuell
+Emote
+KLEIDUNG
+Volkstypisch
+Jobtypisch
+Leicht bekleidet
+Gehilfe
+Ausrüstung
+HINTERGRUND
+Früher Morgen
+Mittag
+Abend
+Nacht
+Tag
+Nacht
+Freier Kopf
+Den Charakter ohne jegliche Ausrüstung oder Accessoires am Kopf, Gesicht und Hals betrachten.
+Beleuchtung 1
+Beleuchtung 2
+Name des Charakters
+Vorname
+Nachname
+Bestätigen
+Vor- und Nachname können je zwischen 2 und 15 Zeichen, insgesamt aber maximal 20 Zeichen lang sein. Der Name darf noch von niemandem gewählt worden sein. Nur Buchstaben und ' sind verwendbar.
+Ruft einen zufälligen Namen (<Switch(IntegerParameter(2))><Case(1)><Sheet(Tribe,IntegerParameter(1),0)/>♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(1),1)/>♀</Case></Switch>) auf, den du danach weiter bearbeiten kannst.
+ORIGINAL
+NEU
+Dunkel
+Hell
+Farbe der Augen
+Verschiedene Augenfarben
+Zufälliges Aussehen
+Keine
+Haarfarbe
+Strähnen
+Ping-Status
+Aussehen zurücksetzen
+Fellzeichnung
+Seite wechseln
+CHARAKTERDATEN LADEN
+Es wurden Charakterdaten gefunden. Bitte wähle aus, welche du laden möchtest.
+Datum
+Slot-Nummer
+Volksstamm / Geschlecht
+Es wurden keine gespeicherten Daten für das Aussehen eines Charakters gefunden.
+„<Sheet(ExVersion,IntegerParameter(5),0)/>“ ist erforderlich, um das Aussehen von <Switch(IntegerParameter(4))><Case(1)><Sheet(Tribe,IntegerParameter(3),0)/>♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(3),1)/>♀</Case></Switch> (am <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> um <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> Uhr in Slot <Value>IntegerParameter(2)</Value> gespeichert) zu laden.
+CHARAKTERDATEN SPEICHERN
+Wähle den Slot, in dem die Charakterdaten gespeichert werden sollen.
+Datum
+Slot-Nummer
+Volksstamm / Geschlecht
+Das Aussehen von <Switch(IntegerParameter(2))><Case(1)><Sheet(Tribe,IntegerParameter(1),0)/>♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(1),1)/>♀</Case></Switch> wird in Slot <Value>IntegerParameter(3)</Value> gespeichert.
+Kommentar
+Speichern
+Abbrechen
+Das Aussehen von <Switch(IntegerParameter(4))><Case(1)><Sheet(Tribe,IntegerParameter(3),0)/>♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(3),1)/>♀</Case></Switch> (am <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> um <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> Uhr in Slot <Value>IntegerParameter(2)</Value> gespeichert) wird geladen.
+Ok
+Abbrechen
+Das Aussehen von <Switch(IntegerParameter(4))><Case(1)><Sheet(Tribe,IntegerParameter(3),0)/>♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(3),1)/>♀</Case></Switch>, in Version 1.x auf <Highlight>StringParameter(1)</Highlight>, wird geladen.
+Das Aussehen von <Switch(IntegerParameter(4))><Case(1)><Sheet(Tribe,IntegerParameter(3),0)/>♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(3),1)/>♀</Case></Switch>, gespeichert in Version 1.x in Slot <Value>IntegerParameter(2)</Value>, wird geladen.
+Das Aussehen von <Switch(IntegerParameter(4))><Case(1)><Sheet(Tribe,IntegerParameter(3),0)/>♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(3),1)/>♀</Case></Switch> (am <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> um <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> Uhr in Slot <Value>IntegerParameter(2)</Value> gespeichert) überschreiben?
+(Version 1.x)
+(Betaversion)
+(Benchmark)
+<Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value>
+Speicherslot <Value>IntegerParameter(1)</Value>
+<Switch(IntegerParameter(2))><Case(1)><Sheet(Tribe,IntegerParameter(1),0)/>♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(1),1)/>♀</Case></Switch>
+Die Einstellungen speichern?\n\nBei Erschaffung eines neuen Charakters können sie geladen und bearbeitet werden.
+Ja
+Nein
+Die Datei ist beschädigt oder hat das falsche Format. Daten konnten nicht geladen werden.
+Ok
+Der Charakter, den du gerade erstellst, wird verworfen und früher gespeicherte Daten deiner Wahl werden geladen. Weiter?
+Ja
+Nein
+Die Daten wurden gespeichert.
+Das Speichern ist fehlgeschlagen.
+Ok
+Die Einstellungen speichern? Gespeicherte Charakterdaten können in der Charakterauswahl geladen werden und stehen auch für die Verkaufsversion von FINAL FANTASY XIV zur Verfügung.
+Inkompatible Daten
+Das Aussehen in Slot <Value>IntegerParameter(2)</Value> (am <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> um <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> gespeichert) ist nicht mit der aktuellen Version kompatibel. Soll es überschrieben werden?
+Intro-Videos
+A Realm Reborn
+Heavensward
+Stormblood
+Shadowbringers

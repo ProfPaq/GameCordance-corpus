@@ -1,0 +1,86 @@
+Attaque automatique
+Vous portez des coups à une cible à intervalles réguliers. La rapidité dépend de l'arme.
+Saut
+Vous sautez pour éviter de petits obstacles ou simplement pour le plaisir de vous dépenser.
+Transcendance
+Vous lancez une puissante technique de combat, déterminée par le rôle de l'équipier qui la lance et le degré de remplissage de la jauge de Transcendance.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Tank<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> diminue les dégâts reçus par l'équipe. (Rayon : 50y)\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>DPS de mêlée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> inflige d'importants dégâts à une cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>DPS à distance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> inflige d'importants dégâts aux ennemis en ligne droite devant. (Rayon : 30y)\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Mage<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> inflige d'importants dégâts aux ennemis dans l'aire d'effet. (Rayon : 8y/10y/15y)\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Soigneur<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> soigne les PV des équipiers, et ressuscite au niveau 3. (Rayon : 50y)\nLes personnages inconscients qui ne subissaient pas l'effet Affaiblissement ne le subissent pas non plus après résurrection. En revanche, ceux qui subissaient déjà Affaiblissement ou Mourant en voient la durée d'effet réinitialisée au moment de la résurrection.
+Sprint
+Vous augmentez votre vitesse de déplacement.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée en combat<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 10s\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée hors combat<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 20s\n* Inutilisable en instance JcJ.
+Recyclage
+Vous désintégrez un objet pour récupérer certains de ses matériaux.
+Réparation
+Vous réparez l'équipement usé. L'utilisation de matière sombre de grade adéquat est nécessaire.
+Téléportation
+Vous utilisez des gils pour vous téléporter à une éthérite avec laquelle vous vous êtes harmonisé<If(PlayerParameter(4))>e<Else/></If>.
+Rapatriement
+Vous vous téléportez à votre point de retour.
+Monture aléatoire
+Vous appelez aléatoirement une de vos montures.
+Mascotte aléatoire
+Vous appelez aléatoirement une de vos mascottes.
+Sertissage de matéria
+Vous sertissez une matéria à une pièce d'équipement.
+Sertissage avancé de matéria
+Vous sertissez une matéria à une pièce d'équipement. Vous pouvez sertir des matérias dans un objet qui n'a plus d'emplacements disponibles, mais cette opération est risquée et la réussite n'est pas garantie.
+Matérialisation
+Vous extrayez l'énergie éthérée mémorielle d'un objet en parfaite symbiose avec vous, puis la cristallisez en une matéria.
+Teinture
+Vous utilisez une teinture pour teindre une pièce d'équipement.
+Ciblage
+Vous ciblez les ennemis dans le sens des aiguilles d'une montre en commençant par le plus proche.
+Ciblage contraire
+Vous ciblez les ennemis dans le sens contraire des aiguilles d'une montre en commençant par le plus proche.
+Déposer
+Vous posez par terre l'objet que vous avez entre les mains.
+Déchiffrage
+Vous retirez les vieilles cartes de leur prison de verre et déchiffrez leurs mystérieux symboles.
+Excavation
+Vous sondez les environs et déterrez les coffres indiqués par les cartes au trésor.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Aire d'effet<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 30y
+Éthérolyse
+Vous manipulez l'éther contenu dans un objet collectionnable pour en affiner les qualités et en obtenir les matériaux.
+Mirage
+Vous projetez sur vous l'illusion d'un autre équipement grâce à un prisme magique.
+Descente
+Vous descendez de votre monture et mettez pied à terre.
+Monture volante aléatoire
+Vous appelez aléatoirement une de vos montures volantes.
+Planche mirage
+Vous associez plusieurs pièces d'équipement pour les appliquer comme mirage.
+Action de mission 1
+Vous effectuez une action spécifique dans le cadre d'un donjon ou d'un défi.
+Action de mission 2
+Vous effectuez une action spécifique dans le cadre d'un donjon ou d'un défi.
+Ranger
+Vous rangez votre accessoire de mode.
+Trier les raccourcis spéciaux
+Vous pouvez modifier l'ordre des actions dans la barre de raccourcis spéciale.
+Trier les raccourcis spéciaux
+Vous pouvez modifier l'ordre des actions dans la barre de raccourcis spéciale.
+Action de soutien 1
+Vous utilisez une action de soutien.
+Action de soutien 2
+Vous utilisez une action de soutien.
+Action de soutien 3
+Vous utilisez une action de soutien.
+Action de soutien 4
+Vous utilisez une action de soutien.
+Action de soutien 5
+Vous utilisez une action de soutien.
+Cible : attaquer
+Vous ciblez la cible marquée comme à attaquer.\nS'il y en a plusieurs, vous ciblez celle avec le chiffre le plus faible.
+Cible : entraver
+Vous ciblez la cible marquée comme à entraver.\nS'il y en a plusieurs, vous ciblez celle avec le chiffre le plus faible.
+Cible : ignorer
+Vous ciblez la cible marquée comme à ignorer.\nS'il y en a plusieurs, vous ciblez celle avec le chiffre le plus faible.
+Cible : carré
+Vous ciblez la cible marquée d'un carré.
+Cible : cercle
+Vous ciblez la cible marquée d'un cercle.
+Cible : croix
+Vous ciblez la cible marquée d'une croix.
+Cible : triangle
+Vous ciblez la cible marquée d'un triangle.
+Avance tableau
+Vous passez au tableau stratégique suivant.
+Retour tableau
+Vous retournez au tableau stratégique précédent.

@@ -1,0 +1,9 @@
+Set-Bonus: 
+Ermächtigung: 
+Set-Bonus: 
+Eureka-Effekt
+Bozja-Bonus:
+Kreszentia-Effekt:
+Kreszentia-Set-Bonus:
+Erfordert <Value>IntegerParameter(1)</Value> <If(Equal(IntegerParameter(1),1))>ausgerüstetes Setteil<Else/>ausgerüstete Setteile</If>
+Bestienbrett-Bonus:

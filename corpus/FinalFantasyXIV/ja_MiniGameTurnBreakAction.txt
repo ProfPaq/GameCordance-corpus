@@ -1,0 +1,16 @@
+ポンポンファイア
+モーグリの前方にいる敵1体に<Value>IntegerParameter(1)</Value>ダメージを与える。\n消費MP：<Value>IntegerParameter(3)</Value>　リキャストターン：<Value>IntegerParameter(4)</Value>
+ポンポンプチメテオ
+モーグリから<Value>IntegerParameter(2)</Value>マス前方の1マスとその周囲の敵に<Value>IntegerParameter(1)</Value>ダメージを与える。\n消費MP：<Value>IntegerParameter(3)</Value>　リキャストターン：<Value>IntegerParameter(4)</Value>
+ポンポンメテオ
+すべての敵に<Value>IntegerParameter(1)</Value>ダメージを与える。\n消費MP：<Value>IntegerParameter(3)</Value>　リキャストターン：<Value>IntegerParameter(4)</Value>
+ポンポンケアル
+モーグリのHPを<Value>IntegerParameter(1)</Value>回復する。\n消費MP：<Value>IntegerParameter(3)</Value>　リキャストターン：<Value>IntegerParameter(4)</Value>
+ポンポンエスナ
+モーグリにかかった死の宣告以外の弱体効果をすべて解除する。\n消費MP：<Value>IntegerParameter(3)</Value>　リキャストターン：<Value>IntegerParameter(4)</Value>
+ポンポンバリア
+モーグリを対象として、ダメージを防ぐバリアを張る。\n効果ターン：<Value>IntegerParameter(5)</Value>\n消費MP：<Value>IntegerParameter(3)</Value>　リキャストターン：<Value>IntegerParameter(4)</Value>
+ポンポンレビテト
+モーグリが浮遊し、床の影響を受けなくなる。\n効果ターン：<Value>IntegerParameter(5)</Value>\n消費MP：<Value>IntegerParameter(3)</Value>　リキャストターン：<Value>IntegerParameter(4)</Value>
+ポンポンリレイズ
+効果中に戦闘不能になると自動的に蘇生する。\n効果ターン：永続\n消費MP：<Value>IntegerParameter(3)</Value>　リキャストターン：<Value>IntegerParameter(4)</Value>

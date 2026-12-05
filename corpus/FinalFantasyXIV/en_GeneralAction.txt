@@ -1,0 +1,86 @@
+Auto-attack
+Automatically attack your current target at a set interval determined by your weapon.
+Jump
+Make a spring from the ground or other base by flexion and sudden muscular extension of the legs.
+Limit Break
+Spend energy stored in your party's limit gauge to execute a powerful battle technique. The technique executed is determined by the <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>role<UIGlow>01</UIGlow><UIForeground>01</UIForeground> of the party member who initiates it.\nTank: Increase party defense (area of effect: 50y).\nMelee: Single-target attack.\nRanged: Attack to all targets in a straight line (range: 30y).\nCaster: Area of effect attack (8y/10y/15y).\nHealer: HP restoration. Raise at level 3 (area of effect: 50y).\n※If target is not weakened at the time of Raise, the target will be restored in a non-weakened state. If target is weakened at the time of Raise, the weakness counter will reset.
+Sprint
+Increases movement speed.\n<UIForeground>F201F8</UIForeground><UIGlow>F201F9</UIGlow>Duration: <UIGlow>01</UIGlow><UIForeground>01</UIForeground>10s (20s when not in combat)\n※Unavailable in PvP.
+Desynthesis
+Break down an item into one or more of its original materials.
+Repair
+Use dark matter to mend damaged equipment.
+Teleport
+Reduce your body to aether and instantly teleport to any aetheryte to which you have previously attuned. Requires a gil fee paid upon arrival at your destination.
+Return
+Instantly return to your current home point.
+Mount Roulette
+Summon a mount at random.
+Minion Roulette
+Summon a minion at random.
+Materia Melding
+Affix materia onto weapons and armor.
+Advanced Materia Melding
+Affix materia onto weapons and armor. Can also affix materia to items with no slots remaining, but success is not guaranteed.
+Materia Extraction
+Extract the aether from an item with a complete spiritbond, and then recrystallize the resulting residue into a concentrated substance known as “materia.”
+Dye
+Use dye to color gear.
+Target Forward
+Toggle forward through nearby enemies.
+Target Back
+Toggle back through nearby enemies.
+Set Down
+Put down the object you are carrying.
+Decipher
+Remove a timeworn map from its glass prison and unlock its mysteries.
+Dig
+Locate a buried treasure coffer within a 30-yalm radius and extract it from the ground.
+Aetherial Reduction
+Break down an item to its aetherial components.
+Cast Glamour
+Use a glamour prism to cast an optical illusion upon a piece of equipment, thus altering its appearance.
+Dismount
+Dismount your current mount.
+Flying Mount Roulette
+Summon a random flying mount.
+Glamour Plate
+Create a set of multiple glamours to apply at once.
+Duty Action I
+Execute a duty-specific action.
+Duty Action II
+Execute a duty-specific action.
+Put Away
+Stow personal effects.
+Sort Pet Hotbar
+Change the order of hotbar-assigned actions.
+Sort Pet Hotbar
+Change the order of hotbar-assigned actions.
+Phantom Action I
+Execute a phantom action.
+Phantom Action II
+Execute a phantom action.
+Phantom Action III
+Execute a phantom action.
+Phantom Action IV
+Execute a phantom action.
+Phantom Action V
+Execute a phantom action.
+Attack Target
+Selects target marked as target to attack. Cycles through targets numbered from lowest to highest when multiple targets are marked.
+Bind Target
+Selects target marked as target to bind. Cycles through targets numbered from lowest to highest when multiple targets are marked.
+Ignore Target
+Selects target marked as target to ignore. Cycles through targets numbered from lowest to highest when multiple targets are marked.
+Square Target
+Selects target marked with a square.
+Circle Target
+Selects target marked with a circle.
+Plus Target
+Selects target marked with a plus.
+Triangle Target
+Selects target marked with a triangle.
+Next Board
+View the next Strategy Board.
+Previous Board
+View the previous Strategy Board.

@@ -1,0 +1,252 @@
+<Sheet(PlaceName,IntegerParameter(1),0)/>
+<Gui(69)/> Ätherytennetz
+<Gui(69)/> Wohngebiet
+<Gui(69)/> Weltenreise
+<Gui(68)/> Als Heimatpunkt registriert
+<Gui(69)/> Als Heimatpunkt registrieren
+<Gui(68)/> Als Favorit gespeichert
+<Gui(69)/> Als Favoriten speichern
+<If(PlayerParameter(103))><Gui(67)/><Else/><Gui(120)/></If> Als kostenloser Favorit gespeichert (durch Einmalpasswort)
+<Gui(69)/> Als kostenlosen Favoriten speichern (durch Einmalpasswort)
+<If(PlayerParameter(104))><If(Equal(PlayerParameter(78),99))><Gui(123)/><Else/><Gui(121)/></If><Else/><If(Equal(PlayerParameter(78),99))><Gui(63)/><Else/><Gui(122)/></If></If> Als Favorit gespeichert <If(Equal(PlayerParameter(78),99))>durch PS Plus<Else/>kostenlos</If>
+<If(PlayerParameter(104))><If(Equal(PlayerParameter(78),99))><Gui(123)/><Else/><Gui(121)/></If><Else/><If(Equal(PlayerParameter(78),99))><Gui(63)/><Else/><Gui(122)/></If></If> Als Favoriten speichern <If(Equal(PlayerParameter(78),99))>durch PS Plus<Else/>kostenlos</If>
+<If(PlayerParameter(104))><If(Equal(PlayerParameter(75),7))><Gui(184)/><Else/><Gui(121)/></If><Else/><If(Equal(PlayerParameter(75),7))><Gui(63)/><Else/><Gui(122)/></If></If> Als Favoriten speichern <If(Equal(PlayerParameter(75),7))>durch Nintendo Switch Online<Else/>kostenlos</If>
+<If(Equal(PlayerParameter(75),7))><Gui(184)/><Else/><Gui(121)/></If> Als Favoriten speichern <If(Equal(PlayerParameter(75),7))>durch Nintendo Switch Online<Else/>kostenlos</If>
+Die Registrierung als kostenloser Favorit durch Nintendo Switch Online ist nur mit einem aktiven Abonnement möglich.\n※ Ist das Abonnement bereits aktiv, wird diese Option durch einen Neustart von FINAL FANTASY XIV freigeschaltet.
+Verstanden
+<Gui(69)/> In ein instanziiertes Areal wechseln
+<Gui(69)/> Abbrechen
+Standort: <Highlight>StringParameter(1)</Highlight>\nWähle einen Zielort aus:
+\n\nEs gibt keine Stadt-Ätheryten, zu denen du reisen kannst.\n\n
+<Sheet(PlaceName,IntegerParameter(1),0)/>
+Abbrechen
+<Sheet(Addon,102345,0)/>
+Du hast nun Zugang zum Ätherytennetz!
+Indem du einen Stadt-Ätheryten berührst, kannst du dich frei zu anderen Punkten des Ätherytennetzwerks der Stadt bewegen.
+Du hast dich mit allen Stadt-Ätheryten in Gridania harmonisiert und kannst dich nun über das Ätherytennetzwerk auch zur Blaudachs-Pforte, zur Gelbschlangen-Pforte und zum Luftschiff-Landeplatz teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Gridania harmonisiert und kannst dich nun über das Ätherytennetzwerk auch zur Blaudachs-Pforte, zur Weißwolf-Pforte, zur Gelbschlangen-Pforte und zum Luftschiff-Landeplatz teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Limsa Lominsa harmonisiert und kannst dich nun über das Ätherytennetzwerk auch zum Zephyr-Tor, zum Sturmtor und zum Luftschiff-Landeplatz teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Ul'dah harmonisiert und kannst dich nun über das Ätherytennetzwerk auch zum Tor des Nald, zum Tor des Thal, zum neuen Sultana-Tor und zum Luftschiff-Landeplatz teleportieren.
+Du hast dich mit allen Stadt-Ätheryten im Manderville Gold Saucer harmonisiert.
+Du hast dich mit allen Stadt-Ätheryten in Ishgard harmonisiert und kannst dich nun über das Ätherytennetzwerk auch zum Bogen des Würdigen teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Frohehalde harmonisiert und kannst dich nun über das Ätherytennetzwerk auch zum Nachworttor teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Frohehalde harmonisiert und kannst dich nun über das Ätherytennetzwerk auch zum Nachworttor und zum Vorworttor teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Kugane harmonisiert und kannst dich nun über das Ätherytennetzwerk auch zum Luftschiff-Landeplatz teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Kugane harmonisiert und kannst dich nun über das Ätherytennetzwerk auch zur Rubinsee und zum Luftschiff-Landeplatz teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Rhalgrs Wacht harmonisiert und kannst dich nun über das Ätherytennetzwerk auch ins Abanische Grenzland teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Rhalgrs Wacht harmonisiert und kannst dich nun über das Ätherytennetzwerk auch ins Abanische Grenzland und in die Zinnen teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in der domanischen Enklave harmonisiert und kannst dich nun über das Ätherytennetzwerk auch zum Goldbecken (Yanxia) teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in der domanischen Enklave harmonisiert und kannst dich nun über das Ätherytennetzwerk auch zum Goldbecken (Yanxia) und nach Gangos teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Crystarium harmonisiert und kannst dich nun über das Ätherytennetzwerk auch ins Seenland teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Eulmore harmonisiert und kannst dich nun über das Ätherytennetzwerk auch nach Kholusia teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Alt-Sharlayan harmonisiert.
+Du hast dich mit allen Stadt-Ätheryten in Alt-Sharlayan harmonisiert und kannst dich nun über das Ätherytennetzwerk auch zum Labyrinthos teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Radz-at-Han harmonisiert.
+Du hast dich mit allen Stadt-Ätheryten in Radz-at-Han harmonisiert und kannst dich nun über das Ätherytennetzwerk auch nach Thavnair teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Tuliyollal harmonisiert.
+Du hast dich mit allen Stadt-Ätheryten in Tuliyollal harmonisiert und kannst dich nun über das Ätherytennetzwerk auch nach Urqopacha teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Tuliyollal harmonisiert und kannst dich nun über das Ätherytennetzwerk auch ins untere Kozama'uka teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Tuliyollal harmonisiert und kannst dich nun über das Ätherytennetzwerk auch nach Urqopacha und ins untere Kozama'uka teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Tuliyollal harmonisiert und kannst dich nun über das Ätherytennetzwerk auch nach Urqopacha, ins untere Kozama'uka und ins obere Kozama'uka teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Tuliyollal harmonisiert.
+Zusätzlich kannst du dich nun über das Ätherytennetzwerk auch nach Urqopacha, ins untere Kozama'uka, ins obere Kozama'uka und nach Yak T'el teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Tuliyollal harmonisiert.
+Zusätzlich kannst du dich nun über das Ätherytennetzwerk auch nach Urqopacha, ins untere Kozama'uka, ins obere Kozama'uka, nach Yak T'el und nach Shaaloani teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Lösung Neun harmonisiert.
+Zusätzlich kannst du dich nun über das Ätherytennetzwerk auch ins Ewige Erbe teleportieren.
+Du hast dich mit allen Stadt-Ätheryten in Tuliyollal harmonisiert und kannst dich nun über das Ätherytennetzwerk auch in die folgenden Areale teleportieren:
+Nach Urqopacha, ins untere Kozama'uka, ins obere Kozama'uka, nach Yak T'el, nach Shaaloani und nach Trugstadt.
+Um ein Erkundungsareal der Kosmo-Erkundung zu betreten, musst du auf deine Stammwelt zurückkehren.
+<Gui(69)/> Nach Sinus Ardorum reisen
+<Gui(69)/> Nach Phaenna reisen
+<Gui(69)/> Nach Oizys reisen
+<Gui(69)/> Nach Auxesia reisen
+Dieses Gebilde ist offensichtlich ein Ätheryt<Indent/>...
+Eine Warntafel weist darauf hin, dass der Gebrauch des Ätheryten nur Bürgern von Eulmore gestattet ist, die in Besitz einer Sondergenehmigung der aufsichtsführenden Behörde sind.
+Der Ätheryt reagiert nicht. Das Ätherytennetzwerk der Stadt scheint für dich gesperrt zu sein.
+<Gui(69)/> Himmelsstadt
+Dieses Gebilde ist offensichtlich ein Ätheryt<Indent/>...
+Ein Zettel ist notdürftig am Ätheryten befestigt: Vorübergehend außer Betrieb.
+Du spürst keinen Äther, mit dem du dich harmonisieren könntest. Das Gerät scheint nicht einwandfrei zu funktionieren.
+Es tut mir wirklich außerordentlich leid, aber für Neulinge wie dich ist das nichts. Stell dir vor, der Chocobo scheut und wirft dich ab. Du würdest dir Hals und Bein brechen. Nein, nein, denk gar nicht dran.
+Ich bin untröstlich, aber an unerfahrene <If(PlayerParameter(4))>Abenteurerinnen<Else/>Abenteurer</If> wie dich kann ich keine Falken verleihen. Du könntest aus dem Sattel fallen, und in diesem Fall wäre der Fall vermutlich ein wenig schmerzhafter als bei einem Chocobo.
+Nimm's mir nicht übel, aber für einen Falken bist du noch etwas zu ...... unerfahren. Du könntest dich verletzten oder ...... schlimmer. Und tote Kundschaft ist schlecht fürs ...... Geschäft.
+Linien-Chocobos kannst du erst ab Stufe 10 nutzen.
+Linien-Falken kannst du erst ab Stufe 10 nutzen.
+He, <If(PlayerParameter(4))>fesches Fräulein<Else/>mein Freund</If>. Du siehst ja mächtig müde aus. Wie wär's mit einem kräftigen Reittier?
+Du warst noch nie bei uns, lieg ich richtig? Dann seh ich mal, auf welche Route ich dich rauslassen kann.
+Der Stein hat erstaunliche Ähnlichkeit mit einem Chocobo.
+Als du genauer hinsiehst, bemerkst du Löcher und verschiedene Röhren. Der Stein scheint eine Art Signalhorn zu sein! Vielleicht lässt sich damit ja ein Linien-Chocobo rufen ... 
+Guten <If(LessThan(PlayerParameter(11),12))><If(LessThan(PlayerParameter(11),4))>Abend<Else/>Morgen</If><Else/><If(LessThan(PlayerParameter(11),17))>Tag<Else/>Abend</If></If>, <If(PlayerParameter(4))>die Dame<Else/>der Herr</If>. Darf's ein luftiger Ausritt auf 'nem Linien-Falken sein?
+Du beehrst mich das erste Mal, nicht wahr? Dann lass mich deinen Namen registrieren, damit du mich in Zukunft problemlos ansteuern kannst.
+Herzlich ...... willkommen. Möchtest du einen Linien-Falken ...... benutzen?
+Oh, du bist das erste Mal ...... hier? Dann lass mich dich für zukünftige Flüge ...... registrieren.
+Alles klar? Linien-Chocobo gefällig?
+Der Stein scheint eine Art Signalhorn zu sein. Vielleicht lässt sich damit ja ein Linien-Chocobo rufen ... wenn du das nötige Kleingeld hast.
+Guten <If(LessThan(PlayerParameter(11),12))><If(LessThan(PlayerParameter(11),4))>Abend<Else/>Morgen</If><Else/><If(LessThan(PlayerParameter(11),17))>Tag<Else/>Abend</If></If>, <If(PlayerParameter(4))>die Dame<Else/>der Herr</If>. Darf's ein luftiger Ausritt auf 'nem Linien-Falken sein?
+Herzlich ...... willkommen. Möchtest du einen Linien-Falken ...... benutzen?
+Was möchtest du tun?
+Einen Linien-Chocobo besteigen
+Fragen, wie ich einen Linien-Chocobo benutzen kann
+Nichts
+Was möchtest du tun?
+Einen Linien-Falken besteigen
+Fragen, wie ich einen Linien-Falken benutzen kann
+Nichts
+Mit meinen Linien-Chocobos bist du schneller am Ziel, als du „Linien-Chocobo“ sagen kannst. Sie bringen dich zu einem Chocobo-Stall deiner Wahl.
+Nur ein paar Kleinigkeiten sind zu beachten.
+Erstens: Lass unterwegs die Zügel nicht los. Sobald du absteigst, ist der Ritt zu Ende und dein Reittier über alle Berge.
+Zweitens: Du kannst nicht jeden beliebigen Stall ansteuern.
+Der Zielstall muss auf direkter Linie mit dem Ausgangspunkt verbunden sein, und du musst schon einmal dort gewesen sein.
+Wenn du als Reiter nämlich nicht weißt, wohin du reiten willst, dann kann es der Chocobo auch nicht wissen.
+Was ein Chocobo aber ganz genau weiß, ist, dass er niemals von der Route abweichen darf. Er läuft nur vertraute Strecken, die er genau kennt. Also keine Ausflüge ins Unterholz!
+Und das Beste ist, dass du garantiert nicht angegriffen wirst, solange du auf einem Linien-Chocobo sitzt. Wir hatten noch keinen einzigen Zwischenfall!
+Das war's auch schon. Noch Fragen?
+In den Stein ist eine unerwartet ausführliche Erklärung graviert.
+„Reisender! Mal wieder nicht genug Kleingil für den Ätheryten eingesteckt? Oder willst du dich einfach durch die Landschaft tragen lassen, ohne dich um umständliche Karten und aufdringliches Getier kümmern zu müssen?“
+„Dann sind unsere Linien-Chocobos genau das Richtige für dich! Nur ein paar Kleinigkeiten sind zu beachten.“
+„Erstens: Lass unterwegs die Zügel nicht los. Sobald du absteigst, ist der Ritt zu Ende und dein Reittier über alle Berge.“
+„Zweitens: Du kannst nicht jeden beliebigen Stall ansteuern.“
+„Der Zielstall muss auf direkter Linie mit dem Ausgangspunkt verbunden sein, und du musst schon einmal dort gewesen sein.“
+„Wenn du als Reiter nämlich nicht weißt, wohin du reiten willst, dann kann es der Chocobo auch nicht wissen.“
+„Was ein Chocobo aber ganz genau weiß, ist, dass er niemals von der Route abweichen darf. Er läuft nur vertraute Strecken, die er genau kennt. Also keine Ausflüge ins Unterholz!“
+„Und das Beste ist, dass du garantiert nicht angegriffen wirst, solange du auf einem Linien-Chocobo sitzt. Wir hatten noch keinen einzigen Zwischenfall!“
+<If(PlayerParameter(4))>Reisende<Else/>Reisender</If>! Mal wieder nicht genug Kleingil für den Ätheryten eingesteckt? Oder willst du dich einfach durch die Lüfte tragen lassen, ohne dich um umständliche Karten und aufdringliches Getier kümmern zu müssen?
+Dann sind unsere Linien-Falken genau das Richtige für dich! Nur ein paar Kleinigkeiten sind zu beachten.
+Erstens: Lass unterwegs die Zügel nicht los. Sobald du absteigst, ist der Ritt zu Ende und dein Falke über alle Berge.
+Zweitens: Du kannst nicht jeden beliebigen Falkner ansteuern.
+Das Ziel muss auf direkter Linie mit dem Ausgangspunkt verbunden sein, und du musst schon einmal dort gewesen sein.
+Wenn du als Reiter nämlich nicht weißt, wohin du reiten willst, dann kann es der Falke auch nicht wissen.
+Was ein Falke aber ganz genau weiß, ist, dass er niemals von der Route abweichen darf. Er fliegt nur vertraute Strecken, die er genau kennt. Also keine Ausflüge zum Ende des Horizonts!
+Das Beste ist aber, dass du garantiert nicht angegriffen wirst, solange du auf einem Linien-Falken sitzt. Wir hatten noch keinen einzigen Zwischenfall!
+Das wäre alles. Dann will ich <If(PlayerParameter(4))>der Dame<Else/>dem Herren</If> mal <If(PlayerParameter(4))>ihren<Else/>seinen</If> Vogel zeigen.
+Nicht genug Gil für den Ätheryten ...... dabei? Oder willst du einfach nur gemütlich ...... reisen?
+Dann sind unsere Linien-Falken das Richtige für ...... dich. Nur ein paar Kleinigkeiten sind zu ...... beachten.
+Erstens: Lass unterwegs die Zügel nicht ...... los. Sobald du absteigst, ist der Ritt zu Ende und dein Falke über alle ...... Berge.
+Zweitens: Du kannst nicht jeden beliebigen Falkner ...... ansteuern.
+Das Ziel muss auf direkter Linie mit dem Ausgangspunkt verbunden sein, und du musst schon einmal dort ...... gewesen sein.
+Wenn du als Reiter nämlich nicht weißt, wohin du reiten willst, dann kann es der Falke auch nicht ...... wissen.
+Was ein Falke aber ganz genau weiß, ist, dass er niemals von der Route abweichen ...... darf. Er fliegt nur vertraute Strecken, die er genau ...... kennt. Also keine Ausflüge zum Ende des ...... Horizonts.
+Das Beste ist aber, dass du garantiert nicht angegriffen wirst, solange du auf einem Linien-Falken ...... sitzt. Wir hatten noch keinen einzigen ...... Zwischenfall.
+Also gut, dann lass mich dir deinen Falken ...... zeigen.
+Oh, zu dumm. Du kennst noch keinen Stall, zu dem du von hier aus reiten könntest.
+Leider hast du zu wenig Ortskenntnisse, um ein Reiseziel für den Linien-Chocobo anzugeben.
+Um dich von einem Linien-Chocobo zu einem anderen Stall befördern zu lassen, musst du diesen schon einmal besucht haben, und er muss in direkter Linie von hier aus erreichbar sein.
+Solange du noch keinen der nahegelegenen Chocobo-Ställe besucht hast, kannst du den Linien-Chocobo-Service hier nicht nutzen.
+Oh, wie bedauerlich. Du kennst noch keinen Falkner, zu dem du von hier aus fliegen könntest.
+Oh, ich merke gerade, dass du noch gar keinen Falkner kennst, zu dem du von hier aus fliegen ...... könntest.
+Um dich von einem Linien-Falken zu einem anderen Falkner befördern zu lassen, musst du diesen schon einmal besucht haben, und er muss in direkter Linie von hier aus erreichbar sein.
+Solange du noch keinen der Falkner in der Nähe besucht hast, kannst du den Linien-Falken-Service hier nicht nutzen.
+Zu diesem Stall reiten?\n<Sheet(ChocoboTaxiStand,IntegerParameter(1),8)/>\nMietgebühr: <Value>IntegerParameter(2)</Value> Gil\nReitdauer: <Value>IntegerParameter(3)</Value> <If(Equal(IntegerParameter(3),1))>Minute<Else/>Minuten</If>
+Ja
+Nein
+<Sheet(ChocoboTaxiStand,IntegerParameter(1),8)/>\nMietgebühr: <Value>IntegerParameter(2)</Value> Gil\nReitdauer: <Value>IntegerParameter(3)</Value> <If(Equal(IntegerParameter(3),1))>Minute<Else/>Minuten</If>
+（★未使用／削除予定★）
+（★未使用／削除予定★）
+Zu wenig Gil? Dann verdien erst mal was und komm wieder vorbei, wenn du bezahlen kannst.
+Leider hast du nicht genug Gil, um einen Linien-Chocobo zu rufen.
+Einen schönen guten <If(LessThan(PlayerParameter(11),12))><If(LessThan(PlayerParameter(11),4))>Abend<Else/>Morgen</If><Else/><If(LessThan(PlayerParameter(11),17))>Tag<Else/>Abend</If></If>, <If(PlayerParameter(4))>die Dame<Else/>der Herr</If>! Du möchtest also einen ... Oh, dir fehlt das Geld? Dann freue ich mich auf deinen nächsten Besuch - mit den nötigen Gil in der Tasche.
+Ich fürchte, du hast nicht genug ...... Geld. Ich würde ja gerne eine Ausnahme für dich machen, aber Geschäft ist ...... Geschäft. Ich bitte tausendmal um ...... Entschuldigung.
+Ich bedaure, aber wir händigen keine Amaros an Reitanfänger aus. Die Gefahr eines Sturzes ist einfach zu groß. Diese Verantwortung können wir nicht übernehmen.
+Linien-Amaros kannst du erst ab Stufe 10 nutzen.
+Willkommen, <If(PlayerParameter(4))>Reisende<Else/>Reisender</If>! Wenn du auf die Schnelle einen Amaro suchst, der dich an ferne Orte bringen kann, dann bist du bei mir genau richtig!
+Du warst noch nie hier? Ich registriere nur schnell deinen Namen, dann kannst du mich in Zukunft problemlos ansteuern.
+Willkommen, <If(PlayerParameter(4))>Reisende<Else/>Reisender</If>! Möchtest du einen Linien-Amaro mieten?
+Es tut mir leid, aber es scheint, als ob du keine der Zielstationen registriert hast, die wir mit unseren Linien-Amaros ansteuern.
+Die Abflugorte der Linien-Amaros müssen eine Verbindung mit den Zielstationen aufweisen und der Amaroführer vor Ort muss von dir mindestens einmal besucht worden sein, bevor der Zielort angesteuert werden kann.
+Wenn eine Verbindung zwischen der Abflugstation und der Zielstation besteht, aber die Zielstation noch nicht besucht wurde, können die Dienste des Amaroführers nicht in Anspruch genommen werden.
+Sieht so aus, als ob du nicht genug Gil hast. Ohne Bezahlung kann ich dir leider keinen Amaro vermieten. Komm wieder, wenn du das nötige Kleingeld hast.
+Hier kannst du Linien-Amaros mieten. Die schnellste und sicherste Methode, zu reisen. Jeden Tag lassen sich zahllose Reisende von unseren Amaros bequem in alle Welt tragen.
+Es gibt nur zwei Dinge, die man beachten muss, wenn man einen Linien-Amaro mietet.
+Erstens: Amaros sind darauf abgerichtet, an ihre Abflugstation zurückzukehren, wenn sie reiterlos werden. Wenn du also unterwegs absteigen solltest, ist die Reise dort vorerst beendet.
+Zweitens: Bevor eine Zielstation angesteuert werden kann, müssen gewisse Bedingungen erfüllt sein.
+Zunächst muss eine Verbindung zur gewünschten Zielstation bestehen und du musst sie schon einmal besucht haben.
+Unsere Amaros sind ziemlich schlau, aber ohne die Führung durch den Reiter wird er nicht wissen, zu welcher seiner einstudierten Stationen er fliegen soll.
+Amaros sind außerdem dafür abgerichtet, sich an bestimmte Routen zu halten. Man kann sie nicht dazu bringen, beliebige Umwege zu fliegen.
+Sie fliegen außerdem in großer Höhe, daher besteht keine Gefahr, dass sie unterwegs von Bestien überfallen werden. Es ist mit Abstand die sicherste Art zu reisen.
+Und das wäre auch schon alles. Wir Amaroführer freuen uns immer, allen Reisenden zu Diensten zu sein!
+Was möchtest du tun?
+Einen Linien-Amaro besteigen
+Fragen, wie ich einen Linien-Amaro benutzen kann
+Nichts
+Der Stein hat erstaunliche Ähnlichkeit mit einem Amaro.
+Als du genauer hinsiehst, bemerkst du Löcher und verschiedene Röhren. Der Stein scheint eine Art Signalhorn zu sein! Vielleicht lässt sich damit ja ein Linien-Amaro rufen ... 
+Der Stein scheint eine Art Signalhorn zu sein. Vielleicht lässt sich damit ja ein Linien-Amaro rufen ... wenn du die nötigen Gil hast.
+Leider hast du zu wenig Ortskenntnisse, um ein Reiseziel für den Linien-Amaro anzugeben.
+Leider hast du nicht genug Gil, um einen Linien-Amaro zu rufen.
+In den Stein ist eine unerwartet ausführliche Erklärung graviert.
+„Reisender! Mal wieder nicht genug Kleingil für den Ätheryten eingesteckt? Oder willst du dich einfach durch die Landschaft tragen lassen, ohne dich um umständliche Karten und aufdringliches Getier kümmern zu müssen?“
+1. Amaros sind darauf abgerichtet, an ihrem Abflugstation zurückzukehren, wenn sie reiterlos sind. Wenn man unterwegs absteigt, ist die Reise dort vorerst beendet.
+Zweitens: Bevor eine Zielstation angesteuert werden kann, müssen gewisse Bedingungen erfüllt sein.
+Es muss eine Verbindung zur gewünschten Zielstation bestehen und man muss sie schon einmal besucht haben.
+Amaros sind ziemlich schlau, aber ohne die Führung durch den Reiter wissen sie nicht, zu welchem ihrer einstudierten Stationen sie fliegen sollen.
+Amaros sind außerdem dafür abgerichtet, sich an bestimmte Routen zu halten. Man kann sie nicht dazu bringen, beliebige Umwege zu fliegen.
+Amaros fliegen in großer Höhe, daher besteht keine Gefahr, dass sie unterwegs von Bestien überfallen werden. Es ist mit Abstand die sicherste Art zu reisen.
+Ende der Erklärung. Gute Reise!
+Holladrio, <If(PlayerParameter(4))>Reisende<Else/>Reisender</If>! Ich fürchte, ich kann dir keinen unserer Linien-Amaros überlassen, wenn du nicht weißt, wie man einen reitet. Selbstverschuldete Unfälle werden von der Versicherung bedauerlicherweise nicht abgedeckt.
+Holladrio und willkommen beim besten Stall für Linien-Amaros auf Kholusia!
+Wie kann dir dieser bescheidene Amaroführer zu Diensten sein? Ich verstehe. Du möchtest die Flugrouten nutzen, die mit dieser Station verbunden sind? Kein Problem! Ich kümmere mich umgehend um die Registrierung.
+Holladrio, <If(PlayerParameter(4))>Reisende<Else/>Reisender</If>! Wie kann dir dieser bescheidene Amaroführer zu Diensten sein?
+Ich bedaure. Aber wie es scheint, hast du keine Zielstation registriert, die du ansteuern könntest.
+Mehr Gil kannst du nicht aufbringen? Ich bedaure, aber das reicht nicht, um einen Linien-Amaro zu mieten.
+Ich bin meines Zeichens ein Amaroführer. Mit unseren Linien-Amaros kommst du schnell und sicher zur nächsten Amaro-Station deiner Wahl!
+Dabei musst du nur zwei Dinge beachten.
+Erstens: Nie die Zügel von deinem Amaro loslassen. Wenn du absteigst, musst du den Rest des Weges wohl zu Fuß zurücklegen. Denn unsere Amaros sind darauf abgerichtet, umgehend zur Abflugstation zurückzukehren, wenn ihr Reiter absteigt!
+Zweitens: Welche Zielstationen du mit unseren Linien-Amaros ansteuern kannst, unterliegt gewissen Bedingungen.
+Du musst eine Zielstation registriert haben, die über eine Route zur Abflugstation verfügt. Und du musst die Zielstation mindestens einmal selber besucht haben.
+Unsere Linien-Amaros sind erstaunlich schlaue Tiere. Aber Gedanken lesen können sie nicht. Wenn ihr Reiter nicht weiß, wohin die Reise gehen soll, wissen sie auch nicht, welche Route sie nehmen sollen.
+Außerdem solltest du wissen, dass alle Linien-Amaros bestimmte Reiserouten einstudiert haben. Sie werden sich weigern, einen anderen Weg zu nehmen, als den vorherbestimmten.
+Ansonsten ist die Reise mit einem Linien-Amaro schnell und sicher. Es besteht keine Gefahr, unterwegs von streunendem Getier angegriffen zu werden.
+Und das wäre alles, was man wissen muss! Gute Reise wünsche ich!
+Ich bedaure,<If(PlayerParameter(4))>Kameradin<Else/>Kamerad</If>, aber wir händigen keine Amaros an Reitanfänger aus. Die Gefahr eines Sturzes ist einfach zu groß. Diese Verantwortung können wir nicht übernehmen.
+Willkommen, <If(PlayerParameter(4))>Kameradin<Else/>Kamerad</If>! Wenn du auf die Schnelle einen Amaro suchst, der dich an ferne Orte bringen kann, dann bist du bei mir genau richtig!
+Hm, du verwendest einen Linien-Amaro zum ersten Mal? Dann lass mich mal nachsehen, welche Routen ich dir anbieten kann<Indent/>...
+Willkommen, <If(PlayerParameter(4))>Kameradin<Else/>Kamerad</If>! Möchtest du einen Linien-Amaro mieten?
+Ich bedaure, aber es scheint, als ob du keine der Zielstationen registriert hast, die wir mit unseren Linien-Amaros ansteuern.
+Sieht so aus, als ob deine Gilbörse leer wäre. Ohne Bezahlung kann ich dir leider keinen meiner prächtigen Amaro vermieten. Komm wieder, wenn du es dir leisten kannst, <If(PlayerParameter(4))>Kameradin<Else/>Kamerad</If>.
+Hier kannst du Linien-Amaros mieten. Die schnellste und sicherste Methode, zu reisen. Jeden Tag lassen sich zahllose Reisende von unseren Amaros bequem in alle Welt tragen.
+Es gibt nur zwei Dinge, die du beachten musst, wenn du einen meiner prächtigen Linien-Amaros mietest.
+Erstens: Amaros sind darauf abgerichtet, an ihre Abflugstation zurückzukehren, wenn sie reiterlos werden. Wenn du also unterwegs absteigen solltest, ist die Reise dort vorerst beendet.
+Zweitens: Welche Zielstationen du mit unseren Linien-Amaros ansteuern kannst, unterliegt gewissen Bedingungen.
+Zunächst muss eine Verbindung zur gewünschten Zielstation bestehen und du musst sie schon einmal besucht haben.
+Meine Amaros sind ziemlich schlau, aber ohne die Führung durch den Reiter werden sie nicht wissen, zu welcher ihrer einstudierten Stationen sie fliegen sollen.
+Meine Amaros sind außerdem dafür abgerichtet, sich an bestimmte Routen zu halten. Man kann sie nicht dazu bringen, beliebige Umwege zu fliegen.
+Sie fliegen außerdem in großer Höhe, daher besteht keine Gefahr, dass sie unterwegs von Bestien überfallen werden. Es ist mit Abstand die sicherste Art zu reisen.
+Und das wäre auch schon alles. Wir Amaroführer freuen uns immer, allen Reisenden zu Diensten zu sein!
+Ich bedaure,<If(PlayerParameter(4))>Reisende<Else/>Resiender</If>, aber wir händigen keine Amaros an Reitanfänger aus. Die Gefahr eines Sturzes ist einfach zu groß. Diese Verantwortung können wir nicht übernehmen.
+Willkommen, <If(PlayerParameter(4))>Reisende<Else/>Reisender</If>! Wenn du auf die Schnelle einen Amaro suchst, der dich an ferne Orte bringen kann, dann bist du bei mir genau richtig!
+Du bist zum ersten Mal hier, stimmt's? Dann lass mich deinen Namen registrieren, damit du in Zukunft problemlos herfliegen kannst.
+Willkommen, <If(PlayerParameter(4))>Reisende<Else/>Reisender</If>! Möchtest du einen Linien-Amaro mieten?
+Es tut mir leid, aber es scheint, als ob du keine der Zielstationen registriert hast, die wir mit unseren Linien-Amaros ansteuern.
+Sieht so aus, als ob du nicht genug Gil hast. Ohne Bezahlung kann ich dir leider keinen Amaro vermieten. Komm wieder, wenn du das nötige Kleingeld hast.
+Hier kannst du Linien-Amaros mieten. Die schnellste und sicherste Methode, zu reisen. Jeden Tag lassen sich zahllose Reisende von unseren Amaros bequem in alle Welt tragen.
+Es gibt nur zwei Dinge, die man beachten muss, wenn man einen Linien-Amaro mietet.
+Erstens: Amaros sind darauf abgerichtet, an ihre Abflugstation zurückzukehren, wenn sie reiterlos werden. Wenn du also unterwegs absteigen solltest, ist die Reise dort vorerst beendet.
+Zweitens: Welche Zielstationen du mit unseren Linien-Amaros ansteuern kannst, unterliegt gewissen Bedingungen.
+Zunächst muss eine Verbindung zur gewünschten Zielstation bestehen und du musst sie schon einmal besucht haben.
+Unsere Amaros sind ziemlich schlau, aber ohne die Führung durch den Reiter wird er nicht wissen, zu welcher seiner einstudierten Stationen er fliegen soll.
+Amaros sind außerdem dafür abgerichtet, sich an bestimmte Routen zu halten. Man kann sie nicht dazu bringen, beliebige Umwege zu fliegen.
+Sie fliegen außerdem in großer Höhe, daher besteht keine Gefahr, dass sie unterwegs von Bestien überfallen werden. Es ist mit Abstand die sicherste Art zu reisen.
+Und das wäre auch schon alles. Wir Amaroführer freuen uns immer, allen Reisenden zu Diensten zu sein!
+Es tut mir leid, aber du scheinst mir noch etwas grün zu sein, und zwar hinter den Ohren. Neulinge wie du könnten sich verletzen, ja ja. Obwohl unsere Alpakas ja eigentlich verlässliche Reittiere sind, kann ich das Risiko leider nicht eingehen.
+Linien-Alpakas kannst du erst ab Stufe 10 nutzen.
+Willkommen! Willkommen an meiner Alpakastation.
+Du bist zum ersten Mal hier, richtig? Gut. Jetzt, da ich dich kenne, kannst du jederzeit hierhin reisen.
+Ich grüße dich. Brauchst du ein Linien-Alpaka? Dann kann ich dir vielleicht weiterhelfen, ja ja.
+Oh. Du hast noch keine andere Alpakastation besucht, stimmt's? Wenn du das Ziel nicht kennst, ist sie zu gefährlich, die Reise. Es tut mir leid, aber in dem Fall kann ich dir nicht helfen.
+Um dich von einem Linien-Alpaka zu einer anderen Station befördern zu lassen, musst du diese schon einmal besucht haben, und sie muss in direkter Linie von hier aus erreichbar sein.
+Solange du noch keinen der Alpakaführer in der Nähe besucht hast, kannst du den Linien-Alpaka-Service hier nicht nutzen.
+Hm, es kostet dich etwas, das Alpaka. Und in deinem Geldbeutel herrscht gähnende Leere! Komm wieder, wenn er sich etwas gefüllt hat, ja ja.
+Unsere Alpakas sind sehr verlässliche Reittiere, ja ja. Sie bringen dich schnell und sicher zu einer gewünschten Alpakastation.
+Aber es gibt Dinge, die du bedenken solltest. Und zwar zwei Dinge!
+Erstens: Die Alpakas folgen festen Routen. Du kannst dein Reittier nicht lenken. Und wenn du zwischendurch absteigst, ist deine Reise beendet.
+Zweitens: Du kannst nur zu bestimmten Alpakastationen reisen, ja ja.
+Als Ziel stehen dir nur solche zur Verfügung, die du schon einmal besucht hast, also Stationen. Außerdem müssen sie mit dem Ausgangsort direkt verbunden sein, ja ja.
+Wie du siehst, sind Alpakas zwar verlässliche Reittiere, aber auch ein wenig stur.
+Aber das hat auch seine Vorzüge, ja ja. Sieh es mal so<Indent/>...
+Ein Alpaka lässt sich durch nichts davon abbringen! Also, von seiner Aufgabe, meine ich. Selbst wenn du auf deiner Reise böswilligen Kreaturen begegnest, wird dein Reittier den Kurs halten und dich sicher ans Ziel bringen.
+Das war alles, was du wissen musst. Ich bin mir sicher, dass sie dir gute Dienste leisten werden, meine süßen Alpakas!
+Was möchtest du tun?
+Ein Linien-Alpaka besteigen
+Fragen, wie ich ein Linien-Alpaka benutzen kann
+Nichts

@@ -1,0 +1,34 @@
+CLASS
+JOB
+PET
+COMBO WEAPONSKILL
+COMBO MAGIC
+FORM WEAPONSKILL
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>発動条件、または追加効果の付与に特定の型が必要なアクションです。<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+WEAPONSKILL
+MAGIC
+ABILITY
+GATHERING
+採集に使用するアクションです。
+COLLECTABLE
+収集品採集に使用するアクションです。
+OTHERS
+採集中以外も使用可能なギャザラークラス共通アクションです。
+FISHING - BASIC
+釣りの基本となるアクションです。
+FISHING - SETUP
+キャスティングを行う前に使用する釣り専用アクションです。
+FISHING - LURE & HOOK
+キャスティングを行い、魚を釣り上げるまでに使用する釣り専用アクションです。
+SPEARFISHING
+刺突漁に使用するアクションです。
+OTHERS
+釣り・刺突漁共通アクションです。
+PROGRESS
+作業を進める、または作業効率を高めるアクションです。
+QUALITY
+品質を上げる、または品質の上昇効率を高めるアクションです。
+CRAFT SUPPORT
+製作アイテムの耐久やCPなどに関わる補助系アクションです。
+MEISTER
+「マイスターの証」を装備中に使用できるアクションです。

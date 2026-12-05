@@ -1,0 +1,68 @@
+Patrouille urbaine
+Simple patrouille à l'intérieur <Switch(IntegerParameter(1))><Case(1)>de Limsa Lominsa</Case><Case(2)>de Gridania</Case><Case(3)>d'Ul'dah</Case></Switch> pour assurer la sécurité des citoyens.
+Liaison vers poste avancé
+Ordre de transmettre un message important aux hommes <Switch(IntegerParameter(1))><Case(1)>du poste de Nevelle</Case><Case(2)>du Bannock</Case><Case(3)>de la porte de Sagolii</Case></Switch>.
+Patrouille périphérique
+Ordre de patrouiller sur les routes <Switch(IntegerParameter(1))><Case(1)>de la Noscea centrale</Case><Case(2)>de la Forêt centrale</Case><Case(3)>du Thanalan central</Case></Switch> et d'éliminer les créatures pouvant attaquer les voyageurs et marchands.
+Repérage de positions hommes-bêtes
+Des <Switch(IntegerParameter(1))><Case(1)>Kobolds</Case><Case(2)>Ixali</Case><Case(3)>Amalj'aa</Case></Switch> auraient été aperçus <Switch(IntegerParameter(1))><Case(1)>dans la Basse-Noscea</Case><Case(2)>dans la Forêt du sud</Case><Case(3)>dans le Thanalan central</Case></Switch>. Ordre d'aller sur place et d'observer les mouvements de l'ennemi.
+Escorte d'une unité de ravitaillement
+Ordre d'escorter une unité de ravitaillement jusqu'<Switch(IntegerParameter(1))><Case(1)>au camp de la vallée du Crâne</Case><Case(2)>à la tour d'Amarissaix</Case><Case(3)>au camp des Os desséchés</Case></Switch> et d'en assurer la sécurité à tout prix.
+Extermination de créatures gênantes
+Des habitants <Switch(IntegerParameter(1))><Case(1)>de la Noscea centrale</Case><Case(2)>de la Forêt centrale</Case><Case(3)>du Thanalan central</Case></Switch> ont réclamé l'extermination de <Switch(IntegerParameter(1))><Case(1)>goobbues</Case><Case(2)>tréants</Case><Case(3)>tortues géantes</Case></Switch> qui gênent leurs activités.
+Élimination d'être du néant (important)
+Un démon mineur a été aperçu près <Switch(IntegerParameter(1))><Case(1)>du canyon des Chuchotements</Case><Case(2)>de la Prison des esprits</Case><Case(3)>des sources de Nophica</Case></Switch>. Ordre de l'éliminer avant qu'il n'occasionne des pertes civiles.
+Soutien aux unités avancées
+L'unité en poste <Switch(IntegerParameter(1))><Case(1)>au camp de la vallée du Crâne</Case><Case(2)>à la tour d'Eugenia</Case><Case(3)>à Petite Ala Mhigo</Case></Switch> a demandé du soutien pour faire face à un assaut des <Switch(IntegerParameter(1))><Case(1)>Kobolds</Case><Case(2)>Ixali</Case><Case(3)>Amalj'aa</Case></Switch>.
+Escorte d'officier de l'Alliance
+Ordre d'assurer la sécurité d'un officier <Switch(IntegerParameter(1))><Case(1)>de l'ordre des Deux Vipères</Case><Case(2)>des Immortels</Case><Case(3)>du Maelstrom</Case></Switch> qui doit venir dans notre cité pour une importante réunion d'état-major de l'Alliance éorzéenne.
+Patrouille des routes éloignées
+Ordre de patrouiller sur les routes <Switch(IntegerParameter(1))><Case(1)>de la Noscea orientale</Case><Case(2)>de la Forêt du sud</Case><Case(3)>du Thanalan méridional</Case></Switch> afin d'assurer les principaux axes de circulation et de commerce.
+Espionnage de base homme-bête
+Ordre de pénétrer <Switch(IntegerParameter(1))><Case(1)>dans l'excavation kobolde</Case><Case(2)>sur le site de déboisement ixal</Case><Case(3)>dans le campement amalj'aa</Case></Switch> et d'obtenir des informations sur les activités ennemies. Le recours à la force est autorisé.
+Recherche de portés disparus
+Une unité alliée en poste en terrain ennemi <Switch(IntegerParameter(1))><Case(1)>dans la Noscea extérieure</Case><Case(2)>dans la Forêt du nord</Case><Case(3)>dans le Thanalan septentrional</Case></Switch> ne donne plus de signes de vie. Ordre de retrouver ses hommes et de les évacuer.
+Manœuvre générale de l'Alliance
+Une manœuvre générale doit avoir lieu contre une unité <Switch(IntegerParameter(1))><Case(1)>des Immortels</Case><Case(2)>du Maelstrom</Case><Case(3)>de l'ordre des Deux Vipères</Case></Switch>. Ordre d'y participer en faisant honneur à la réputation <Switch(IntegerParameter(1))><Case(1)>du Maelstrom</Case><Case(2)>de l'ordre des Deux Vipères</Case><Case(3)>des Immortels</Case></Switch>.
+Subtilisation de cristaux (important)
+Une opération visant à subtiliser des cristaux <Switch(IntegerParameter(1))><Case(1)>dans l'excavation kobolde</Case><Case(2)>sur le site de déboisement ixal</Case><Case(3)>dans le campement amalj'aa</Case></Switch> a été décidée afin d'empêcher l'invocation <Switch(IntegerParameter(1))><Case(1)>de Titan</Case><Case(2)>de Garuda</Case><Case(3)>d'Ifrit</Case></Switch>. Ordre de coopérer avec les autres unités pour la faire réussir.
+Subtilisation de cristaux (important)
+Une opération visant à subtiliser des cristaux <Switch(IntegerParameter(1))><Case(1)>dans l'excavation kobolde</Case><Case(2)>sur le site de déboisement ixal</Case><Case(3)>dans le campement amalj'aa</Case></Switch> a été décidée afin d'empêcher l'invocation <Switch(IntegerParameter(1))><Case(1)>de Titan</Case><Case(2)>de Garuda</Case><Case(3)>d'Ifrit</Case></Switch>. Ordre de coopérer avec les autres unités pour la faire réussir.
+Offensive sur base homme-bête
+Ordre de rejoindre des unités alliées en vue d'une offensive qui doit être lancée sur <Switch(IntegerParameter(1))><Case(1)>les mines d'U'Ghamaro</Case><Case(2)>le camp de Natalan</Case><Case(3)>Zahar'ak</Case></Switch>.
+Saisie d'armes illégales
+Nos agents de renseignement nous ont signalé un trafic illégal d'armes. Ordre de localiser les contrebandiers et de confisquer leurs biens afin de démanteler leur réseau.
+Reconnaissance de base impériale
+Ordre d'approcher <Switch(IntegerParameter(1))><Case(1)>Castrum Occidens</Case><Case(2)>Castrum Centri</Case><Case(3)>Castrum Meridianum</Case></Switch> et d'obtenir des informations sur les activités ennemies. Le recours à la force est autorisé.
+Traque de fugitifs impériaux
+Des personnes dont le signalement correspond à celui de fugitifs impériaux ont été aperçues <Switch(IntegerParameter(1))><Case(1)>dans la Noscea orientale</Case><Case(2)>dans la Forêt de l'est</Case><Case(3)>dans le Thanalan septentrional</Case></Switch>. Ordre de les retrouver et de les mettre aux arrêts.
+Attaque de diversion d'unité impériale
+L'Alliance éorzéenne a décidé d'effectuer une attaque de diversion contre une unité garlemaldaise dans le Mor Dhona. Ordre de participer au nom <Switch(IntegerParameter(1))><Case(1)>du Maelstrom</Case><Case(2)>des Deux Vipères</Case><Case(3)>des Immortels</Case></Switch> et d'assurer la réussite de l'opération.
+Blocus de ravitaillement homme-bête
+Ordre de participer à une action de grande envergure afin de bloquer le ravitaillement <Switch(IntegerParameter(1))><Case(1)>des Sahuagins dans la Noscea occidentale</Case><Case(2)>des Ixali dans la Forêt du nord</Case><Case(3)>des Amalj'aa dans le Thanalan méridional</Case></Switch>.
+Traque de criminel recherché
+Un dangereux criminel recherché par <Switch(IntegerParameter(1))><Case(1)>les Immortels</Case><Case(2)>le Maelstrom</Case><Case(3)>l'ordre des Deux Vipères</Case></Switch> a été aperçu <Switch(IntegerParameter(1))><Case(1)>dans la Noscea</Case><Case(2)>dans Sombrelinceul</Case><Case(3)>dans le Thanalan</Case></Switch>. Ordre de coopérer avec un enquêteur <Switch(IntegerParameter(1))><Case(1)>uldien</Case><Case(2)>limséen</Case><Case(3)>gridanien</Case></Switch> afin de le retrouver et de le mettre aux arrêts.
+Destruction de ravitaillement impérial
+Nos agents de renseignement ont repéré une unité de ravitaillement impériale faisant route vers <Switch(IntegerParameter(1))><Case(1)>Castrum Occidens</Case><Case(2)>Castrum Centri</Case><Case(3)>Castrum Meridianum</Case></Switch>. Ordre de l'intercepter avant qu'elle n'atteigne sa destination.
+Élimination de créature chimérique
+<Switch(IntegerParameter(1))><Case(1)>Un imposant minotaure</Case><Case(2)>Une lamia très puissante</Case><Case(3)>Une redoutable chimère</Case></Switch> a été repéré<Switch(IntegerParameter(1))><Case(1)></Case><Case(2)>e</Case><Case(3)>e</Case></Switch> sur notre territoire. Ordre de <Switch(IntegerParameter(1))><Case(1)>le</Case><Case(2)>la</Case><Case(3)>la</Case></Switch> retrouver et de l'abattre immédiatement.
+Reconnaissance avec les Héritiers
+Ordre de coopérer avec <Switch(IntegerParameter(1))><Case(1)>Slafswys</Case><Case(2)>Dariustel</Case><Case(3)>Alianne</Case></Switch> des Héritiers de la Septième Aube pour enquêter sur les signes avant-coureurs d'une probable invocation de Primordial par les <Switch(IntegerParameter(1))><Case(1)>Kobolds</Case><Case(2)>Ixali</Case><Case(3)>Amalj'aa</Case></Switch>.
+Manœuvre anti-arme magitek
+Une manœuvre d'entraînement avec des appareils magitek qui ont été subtilisés aux Impériaux va avoir lieu. Ordre d'y participer pour mettre au point de nouvelles stratégies de combat contre ces machines.
+Opération de libération d'otages civils
+Des civils ont été enlevés par <Switch(IntegerParameter(1))><Case(1)>des pillards du serpent pour le compte des Sahuagins</Case><Case(2)>une unité de ballons renforcés des Ixali</Case><Case(3)>la faction amalj'aa des Crocs de Feu</Case></Switch>. Ordre de pénétrer en territoire ennemi et de libérer ces gens avant qu'ils ne soient offerts en sacrifice à <Switch(IntegerParameter(1))><Case(1)>Léviathan</Case><Case(2)>Garuda</Case><Case(3)>Ifrit</Case></Switch>.
+Neutralisation de faction hors-la-loi
+Une faction liée <Switch(IntegerParameter(1))><Case(1)>aux mercenaires mamool ja</Case><Case(2)>aux Griffecoeurl</Case><Case(3)>à la brigade des Cadavres</Case></Switch> a pénétré sur notre territoire et commet des exactions contre la population. Ordre de les intercepter et de les neutraliser au plus vite.
+Arrestation de Survivalistes
+Des Survivalistes, membres d'une secte apocalyptique qui adore Dalamud, tentent de convertir illégalement la population au sein <Switch(IntegerParameter(1))><Case(1)>de Limsa Lominsa</Case><Case(2)>de Gridania</Case><Case(3)>d'Ul'dah</Case></Switch>. Ordre de les retrouver et de les mettre aux arrêts.
+Annihilation d'être du néant
+Un <Switch(IntegerParameter(1))><Case(1)>succube</Case><Case(2)>troubadour des ténèbres</Case><Case(3)>anchag</Case></Switch> a été invoqué sur notre territoire. Ordre de localiser cet être du néant et de l'annihiler.
+Destruction d'arme magitek
+Une arme magitek abandonnée par les Impériaux après en avoir perdu le contrôle est en train de causer des dégâts sur notre territoire. Ordre de rejoindre notre officier sur place et de détruire l'appareil.
+Interruption de tests gobelins
+Une faction gobeline appartenant à la Main indigo effectue des expériences avec une nouvelle machine de guerre. Ordre d'intervenir et d'interrompre ces activités illégales et dangereuses.
+Interpellation d'imposteur
+Un individu prétendant être sergent au sein de l'ordre des Deux Vipères menace ouvertement d'honnêtes citoyens. Ordre d'interpeller cet homme avant qu'il ne porte atteinte à l'image de l'Alliance éorzéenne.
+Destruction des forces spéciales impériales (important)
+Nos agents de renseignement nous ont signalé la présence de forces spéciales garlemaldaises <Switch(IntegerParameter(1))><Case(1)>dans la Noscea orientale</Case><Case(2)>dans la Forêt de l'est</Case><Case(3)>dans le Thanalan septentrional</Case></Switch>, en route pour mener l'assaut sur la cité. Ordre de les mettre au plus vite hors d'état de nuire<Indent/>!

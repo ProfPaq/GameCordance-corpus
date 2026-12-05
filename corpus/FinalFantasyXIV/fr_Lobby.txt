@@ -1,0 +1,1042 @@
+Jouer
+Configuration
+Film d'introduction
+Générique
+Paramétrer la manette<Indent/>?\n* Ces réglages sont accessibles à tout moment depuis le menu Configuration système.
+Oui
+Non
+Compte de service
+Choisissez le compte de service.
+Version du jeu<Indent/>: <Highlight>StringParameter(1)</Highlight>(<Highlight>StringParameter(2)</Highlight>)<If(GreaterThan(IntegerParameter(3),0))> - ex<Value>IntegerParameter(3)</Value><Indent/>: <Highlight>StringParameter(4)</Highlight><Else/></If>
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Attention<UIGlow>01</UIGlow><UIForeground>01</UIForeground><Indent/>: Vous êtes en mode basse résolution (480p/i ou 576p/i).\nLe mode haute résolution (720p) est recommandé pour un confort de jeu optimal.
+OK
+Annuler
+Choisissez la catégorie que vous voulez modifier dans la liste de droite. Les catégories indiquant “???” n'ont pas encore été définies.
+Choisissez la catégorie que vous voulez modifier dans la liste de droite. Une fois le changement effectué, cliquez sur OK pour valider.
+Choisissez la catégorie que vous voulez modifier dans la liste de droite. Les catégories indiquant “???” n'ont pas encore été définies.
+Supprimer le personnage
+En supprimant votre personnage, vous perdrez aussi son équipement, les objets qu'il portait, ainsi que ses gils et autres devises. Il en va de même pour ce qui concerne ses servants.\nS'il était chef d'une compagnie libre, elle sera dissoute si personne ne remplit les conditions pour hériter de cette fonction. Dans ce cas, la maison et le coffre associés ainsi que leur contenu seront eux aussi perdus.
+Je comprends. Achever la suppression.
+Renommer
+Renommer le servant
+Se connecter avec <Highlight>StringParameter(1)</Highlight><Indent/>?
+Vous devez renommer ce personnage pour vous connecter avec. Veuillez choisir un nouveau nom.
+<If(GreaterThan(IntegerParameter(1),0))>Veuillez obtenir les données du personnage avant de le renommer.<Else/>Vous devez renommer ce personnage pour vous connecter avec.</If>
+Renommer ce personnage <Highlight>StringParameter(1)</Highlight><Indent/>?
+Renommer ce servant <Highlight>StringParameter(1)</Highlight><Indent/>?
+Nouveau personnage
+Quitter la création de personnage<Indent/>?\nTous vos choix seront perdus.
+Commencer le jeu avec ce personnage<Indent/>?
+Créer un nouveau personnage<Indent/>?
+Zone
+<Value>IntegerParameter(2)</Value><If(Equal(IntegerParameter(2),1))>er<Else/>e</If> soleil de la <Switch(IntegerParameter(1))><Case(1)>1re lune astrale</Case><Case(2)>1re lune ombrale</Case><Case(3)>2e lune astrale</Case><Case(4)>2e lune ombrale</Case><Case(5)>3e lune astrale</Case><Case(6)>3e lune ombrale</Case><Case(7)>4e lune astrale</Case><Case(8)>4e lune ombrale</Case><Case(9)>5e lune astrale</Case><Case(10)>5e lune ombrale</Case><Case(11)>6e lune astrale</Case><Case(12)>6e lune ombrale</Case></Switch>
+(<Value>IntegerParameter(2)</Value> <Switch(IntegerParameter(1))><Case(1)>janvier</Case><Case(2)>février</Case><Case(3)>mars</Case><Case(4)>avril</Case><Case(5)>mai</Case><Case(6)>juin</Case><Case(7)>juillet</Case><Case(8)>août</Case><Case(9)>septembre</Case><Case(10)>octobre</Case><Case(11)>novembre</Case><Case(12)>décembre</Case></Switch>)
+Première lune astrale
+Première lune ombrale
+Deuxième lune astrale
+Deuxième lune ombrale
+Troisième lune astrale
+Troisième lune ombrale
+Quatrième lune astrale
+Quatrième lune ombrale
+Cinquième lune astrale
+Cinquième lune ombrale
+Sixième lune astrale
+Sixième lune ombrale
+<Switch(IntegerParameter(3))><Case(1)>1er</Case><Case(2)>2e</Case><Case(3)>3e</Case><Case(4)>4e</Case><Case(5)>5e</Case><Case(6)>6e</Case><Case(7)>7e</Case><Case(8)>8e</Case><Case(9)>9e</Case><Case(10)>10e</Case><Case(11)>11e</Case><Case(12)>12e</Case><Case(13)>13e</Case><Case(14)>14e</Case><Case(15)>15e</Case><Case(16)>16e</Case><Case(17)>17e</Case><Case(18)>18e</Case><Case(19)>19e</Case><Case(20)>20e</Case><Case(21)>21e</Case><Case(22)>22e</Case><Case(23)>23e</Case><Case(24)>24e</Case><Case(25)>25e</Case><Case(26)>26e</Case><Case(27)>27e</Case><Case(28)>28e</Case><Case(29)>29e</Case><Case(30)>30e</Case><Case(31)>31e</Case><Case(32)>32e</Case></Switch> soleil de la <Switch(IntegerParameter(2))><Case(1)>1re lune astrale</Case><Case(2)>1re lune ombrale</Case><Case(3)>2e lune astrale</Case><Case(4)>2e lune ombrale</Case><Case(5)>3e lune astrale</Case><Case(6)>3e lune ombrale</Case><Case(7)>4e lune astrale</Case><Case(8)>4e lune ombrale</Case><Case(9)>5e lune astrale</Case><Case(10)>5e lune ombrale</Case><Case(11)>6e lune astrale</Case><Case(12)>6e lune ombrale</Case></Switch>
+
+<Highlight>StringParameter(1)</Highlight> <If(LessThan(IntegerParameter(2),7))><Switch(IntegerParameter(2))><Case(1)></Case><Case(2)>(Legacy)</Case><Case(3)></Case><Case(4)>(Legacy)</Case><Case(5)></Case><Case(6)>(Legacy)</Case></Switch><Else/></If>
+Chargement de la liste des Mondes...
+Impossible de charger la liste des Mondes.
+Mettre à jour l'état des Mondes. Cette option ne peut être utilisée qu'une fois <If(LessThanOrEqualTo(IntegerParameter(1),1))>par minute<Else/>toutes les <Value>IntegerParameter(1)</Value> minutes</If>.
+Vous avez atteint le nombre maximum de personnages autorisés pour ce compte. Pour en créer un nouveau, vous devez d'abord supprimer un personnage existant en choisissant “Effacer” à partir du sous-menu.
+Vous avez atteint le nombre maximum de personnages autorisés. Pour en créer un nouveau, vous devez d'abord supprimer un personnage existant en choisissant “Effacer” à partir du sous-menu.
+Vous ne pouvez pas créer de personnage supplémentaire sur ce Monde.
+Ce Monde est plein et il n'est plus possible de créer de nouveaux personnages dessus. Vous devez attendre que la restriction soit levée, ou choisir un autre Monde.
+Vous ne pouvez pas utiliser ce personnage avec le type de service actuel de votre abonnement.
+Vous pouvez changer une fois le nom, la race, le sexe et l'apparence de votre personnage.
+<If(GreaterThan(IntegerParameter(1),0))>Veuillez obtenir les données du personnage avant de renommer un servant.<Else/>Vous devez renommer un servant de ce personnage avant de vous connecter.</If>
+La race, le sexe et l'apparence du personnage peuvent être modifiés. <If(GreaterThan(IntegerParameter(1),0))>(<Value>IntegerParameter(1)</Value><If(LessThanOrEqualTo(IntegerParameter(1),1))> minute restante<Else/> minutes restantes</If>)<Else/></If>
+Vous ne pouvez pas vous connecter avec ce personnage, car il est dans une zone nécessitant “<Sheet(ExVersion,IntegerParameter(1),0)/>”.
+Vous ne pouvez pas changer la race, le sexe ou l'apparence de ce personnage, car il est dans une zone nécessitant “<Sheet(ExVersion,IntegerParameter(1),0)/>”.
+Ce personnage hérite de données de la version 1.0. Pour commencer le jeu avec, vous devez choisir sa classe de départ.
+OK
+Annuler
+La classe sera <Sheet(ClassJob,IntegerParameter(1),0)/>. La cité de départ sera par conséquent <Sheet(Town,IntegerParameter(2),0)/>.
+OK
+Annuler
+Ce personnage hérite de données de la version 1.0. Pour commencer le jeu avec, vous devrez choisir sa classe de départ. Il sera alors possible de changer une fois ses race/sexe/apparence ainsi que son nom.
+Modifier maintenant
+Modifier plus tard
+Modifier l'apparence
+Créer à partir des données sauvegardées
+Sauvegarder les données de création
+Charger des données sauvegardées
+Afin de faciliter le processus de connexion, l'affichage des données du personnage a été simplifié.\nPour changer son apparence ou le renommer, veuillez utiliser la sous-commande “Obtention des données d'un personnage”.
+Bienvenue dans l'univers de FINAL FANTASY XIV.\nCréez un personnage pour commencer l'aventure.
+OK
+Bienvenue dans l'univers de FINAL FANTASY XIV.\nCréez un personnage pour commencer l'aventure, ou choisissez un personnage existant.\nVous avez sélectionné le Monde <Highlight>StringParameter(1)</Highlight> sur lequel vous avez <Value>IntegerParameter(2)</Value> <If(LessThanOrEqualTo(IntegerParameter(2),1))>personnage<Else/>personnages</If>. Pour voir un autre Monde, appuyez sur le bouton prévu à cet effet en haut à droite.
+OK
+Choisissez le Monde dont vous voulez voir les personnages.
+Vous allez vous connecter avec <Highlight>StringParameter(1)</Highlight>.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Ce personnage se trouve actuellement hors de son Monde d'origine.\nPour quitter le Monde visité, interagissez avec l'une des grandes éthérites de Limsa Lominsa, Gridania ou Ul'dah et consultez la rubrique Voyager vers un autre Monde.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Vous allez vous connecter avec <Highlight>StringParameter(1)</Highlight>.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Ce personnage se trouve actuellement dans un Monde hors de son centre de traitement de données d'origine.\nPour quitter le Monde visité, sélectionnez “Retourner dans votre Monde d'origine” à l'écran de choix de personnage.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+\n\nAttributs de base<Indent/>:\nForce <Value>IntegerParameter(1)</Value> / Dextérité <Value>IntegerParameter(3)</Value> / Vitalité <Value>IntegerParameter(2)</Value>\nIntelligence <Value>IntegerParameter(4)</Value> / Esprit <Value>IntegerParameter(5)</Value>
+???
+Race / Sexe
+Ethnie
+Sexe
+Apparence
+Naissance
+Divinité
+Classe
+Monde d'origine
+Nom
+Hyur<Switch(IntegerParameter(1))><Case(1)> ©</Case><Case(2)> ®</Case><Case(3)></Case></Switch>
+Mille ans ont passé depuis que les premiers\nHyurs sont arrivés en Éorzéa. Après trois\nimportantes vagues migratoires, ils constituent\naujourd'hui la race la plus importante de la\npéninsule. Une grande diversité de langages\net de cultures les caractérise, au détriment\nd'un sentiment d'unité nationale. La liberté\nest ce qu'il y a de plus cher à leurs yeux.
+
+Élézen<Switch(IntegerParameter(1))><Case(1)> ©</Case><Case(2)> ®</Case><Case(3)></Case></Switch>
+Ces nomades, anciens maîtres des plaines\néorzéennes, ont une silhouette longiligne\nadaptée à la vie dans les étendues sauvages,\net une espérance de vie plus longue que\ncelle des Hyurois. Peuple fier de ses origines,\nles Élézens ont mal accepté l'installation\nde ces derniers sur leurs terres et les ont\nlongtemps combattus. Les deux races ont\ncependant appris à vivre ensemble au fil\ndu temps.
+
+Ce petit peuple d'agriculteurs est originaire des\nîles méridionales. Aux yeux des représentants\ndes autres races, ils ressemblent à des enfants,\nmais cette allure est trompeuse. À mesure que\nles liens commerciaux avec Éorzéa se sont\nrenforcés, les Lalafells s'y sont établis. Bien qu'ils\nvalorisent les liens familiaux, ils ne sont en aucun\ncas communautaristes et entretiennent des\nrapports amicaux avec toutes les ethnies.
+
+Ce peuple de chasseurs a migré vers Éorzéa en\nquête de gibier, traversant les océans gelés lors de\nla grande glaciation qui suivit le cinquième fléau.\nDotés d'un odorat développé, de jambes musclées\net d'une queue qui leur donne un excellent sens\nde l'équilibre, les Miqo'tes ont une morphologie\nadaptée à la chasse. Extrêmement territoriaux,\nnombre d'entre eux préfèrent la vie en solitaire.\nCette tendance est particulièrement forte chez\nles hommes.
+
+Les Roegadyns sont la race la plus grande et la\nplus robuste d'Éorzéa. La majorité des individus\nappartient au Clan de la Mer, un peuple connu\npour son tempérament plutôt excessif, direct,\nsouvent insolent et parfois brutal. À l'opposé,\nles membres du Clan du Feu ont un caractère\ncalme, posé et réfléchi. Bien qu'en minorité,\nil n'est pas rare de les voir travailler dans les\nforges ou comme gardes du corps.
+
+Hyurois
+Majoritaires parmi les Hyurs, les Hyurois vivent sur\nl'ensemble du territoire éorzéen. On les trouve en grand\nnombre dans chaque cité-État. Ils se distinguent par la\nvariété de leurs modes de vie, conséquence directe de\nleur préférence pour la liberté individuelle.
+
+Hyurgoth
+Plus grands et plus musclés que leurs cousins hyurois,\nles Hyurgoths ont longtemps vécu retranchés dans des\nforts montagneux. Ils sont les fondateurs de la cité-État\nd'Ala Mhigo, qui fut pendant des siècles l'une des plus\ngrandes puissances d'Éorzéa. Aujourd'hui aux mains de\nl'empire garlemaldais, les quelques survivants qui ont\npu la fuir sont allés se réfugier dans la cité d'Ul'dah.
+
+Sylvestre
+Les forêts d'Éorzéa, notamment celle de Sombrelinceul,\nont été le refuge de ces Élézens durant des centaines\nd'années. Ils vivent aujourd'hui principalement dans\nles cités-États d'Ishgard et de Gridania. Ce peuple aime\nl'ordre et le respect des règles, et c'est pourquoi les\nautres races ont tendance à considérer les Sylvestres\ncomme des donneurs de leçons prétentieux.
+
+Crépusculaire
+Les sombres grottes calcaires situées au cœur de\nrégions forestières ont été le refuge de ces Élézens\nde l'ombre durant plusieurs siècles. Leurs ancêtres\nont rompu les liens avec les Sylvestres lors de la\nfondation de Gridania pour perpétuer leur mode\nde vie troglodytique. Les Crépusculaires n'aiment\npas les contraintes liées à la vie citadine ; c'est\npourquoi ils sont encore nombreux à éviter les\ngrandes aires urbaines.
+
+Peuple des Plaines
+Ces Lalafells vivent principalement dans les\nplaines arables d'Éorzéa, et se sont installés\nnotamment dans la région de la Noscea. Si\nbeaucoup d'entre eux se sont naturellement\ntournés vers l'agriculture, d'autres ont profité\nde la proximité de Limsa Lominsa pour se lancer\ndans le commerce maritime ou dans l'industrie\nde la pêche. Ils sont souvent considérés comme\ndes optimistes qui vivent à leur propre rythme.
+
+Peuple des Dunes
+Ces Lalafells se sont majoritairement installés\ndans des régions désertiques, particulièrement\ncelle du Thanalan. Ils sont les fondateurs de la\ncité d'Ul'dah, et leur amour du commerce est\ncélèbre dans tout Éorzéa. Leur habitude de\nmettre immédiatement leurs idées en pratique\nleur permet souvent de saisir les meilleures\nopportunités.
+
+Tribu du Soleil
+Le culte de l'astre solaire prévaut dans la société et\nla culture de ces Miqo'tes au mode de vie diurne.\nIl va sans dire que nombre d'entre eux vénèrent\nAzeyma, la Déesse du soleil. Leur population est\nclairsemée en Éorzéa, mais on les trouve en plus\ngrand nombre à Limsa Lominsa, où ils ont appris\nà vivre avec les autres races. Certains clans se\nsont aussi installés dans les terres reculées,\nnotamment le désert de Sagolii.
+
+Tribu de la Lune
+Ces Miqo'tes ont une préférence marquée pour\nla vie nocturne. Beaucoup d'entre eux vénèrent\nMenphina, la Déesse de la lune. Ils ont longtemps\nvécu de la chasse dans la forêt de Sombrelinceul,\nun mode de vie à l'origine de longs conflits avec\nles Gridaniens, qui les considéraient comme des\nbraconniers. Leurs relations se sont améliorées\nces dernières années, et certains d'entre eux se\nsont même installés dans la cité forestière.
+
+Clan de la Mer
+Ces terribles "loups de mer" venus des contrées\nnordiques ont longtemps terrorisé les marins et\nles habitants des côtes éorzéennes. La création\nde l'armada limséenne ayant mis fin à la piraterie\norganisée, les Roegadyns du Clan de la Mer se\nsont avec le temps mêlés aux habitants de Limsa\nLominsa. Beaucoup travaillent désormais comme\nmatelots ou soldats sur les navires que leurs\nancêtres attaquaient autrefois. Ils portent des\nnoms distinctifs issus de l'ancien roegadyn.
+
+Clan du Feu
+Cette minorité de Roegadyns est originaire des\nchaînes montagneuses septentrionales. La\nculture et l'élevage étant difficiles dans leur\npays et ne pouvant les faire tous vivre, ils ont\npris l'habitude de vendre leurs services comme\nmercenaires. C'est la raison pour laquelle ils ont\nchoisi la langue commune pour leurs noms et\nnon pas l'ancien roegadyn, difficile à prononcer\net à se rappeler pour les autres races. On trouve\nbeaucoup d'entre eux à Ul'dah, où ils travaillent\ncomme gladiateurs dans l'arène ou gardes du corps.
+
+Ao Ra<Switch(IntegerParameter(1))><Case(1)> ©</Case><Case(2)> ®</Case><Case(3)></Case></Switch>
+Les cornes arrondies et les écailles aux motifs\ndélicats qui caractérisent les Ao Ra conduisent\nsouvent les gens à croire que ce peuple descendrait\ndes dragons. Ce sujet a longtemps été débattu, et\ndes érudits ont mis en avant certaines différences\nflagrantes pour étayer l'absence de connexion\nentre ces deux races, la plus convaincante étant\nle fait que les excroissances crâniennes des Ao Ra\nleur fournissent une ouïe et une reconnaissance\nspatiale développées. La différence de gabarit\nentre les hommes et les femmes est un autre trait\nde cette espèce que l'on ne retrouve pas chez\nles dragons.
+
+Cette ethnie aoranne se distingue par ses écailles\nblanches aux reflets clairs. Ayant hérité des carac-\ntéristiques d'un ancêtre légendaire commun appelé\nle "Père de l'Aube", les Raen préfèrent vivre dans\nle calme et se montrent très patients. Bien que\nleurs terres se situent originellement dans les\nprofondes vallées de lointaines contrées orientales,\nnombreux sont ceux qui ont récemment choisi de\ntraverser les mers en quête d'aventure en Éorzéa.
+
+Ces Ao Ra ont la particularité d'avoir des écailles\nnoires aux reflets sombres. Ayant hérité du carac-\ntère de l'ancêtre légendaire de leur espèce qu'est\nla "Mère du Crépuscule", les Xaela montrent un\ngrand intérêt pour les faits d'armes et sont de\nnature belliqueuse. Nomades, ils se déplacent\nen petits groupes, généralement centrés sur des\nliens familiaux. Ce mode de vie a conduit certains\nd'entre eux en Éorzéa.
+
+Personnalisée
+
+La Conquérante
+La Bien-aimante
+L'Érudit
+La Fileuse
+La Navigatrice
+Le Vagabond
+L'Artisan
+Le Destructeur
+La Gardienne
+Nald'thal
+Les Marchands
+La Mère
+Le Contemplateur
+Gladiateur
+ 
+De la dague à l'épée en passant par le sabre, les gladiateurs \nmaîtrisent une grande variété d'armes blanches. Leur style,\ndéfensif et principalement inspiré de techniques utilisées\nlors de "combats-spectacles", consiste à dévier habilement\nde leur bouclier les attaques avant de pourfendre leurs\nadversaires d'un coup précis et puissant. Dans les batailles\nen groupe, leur rôle est de créer une brèche dans les lignes\nennemies tout en servant de rempart à leurs alliés.\n\nJob correspondant : paladin\nCité de départ : Ul'dah
+Pugiliste
+ 
+Ces combattants se servent de techniques d'attaque ancestrales. \nDéjà redoutables à mains nues grâce à leur entraînement\nrigoureux, ils voient leur puissance de destruction décuplée\nlorsqu'ils s'équipent d'armes de corps à corps. Leur préférence\npour les armures légères peut laisser à penser qu'ils sont\nsans défense, mais ils profitent de cette aisance de\nmouvement et de leur vitesse pour surprendre leurs\nadversaires et placer des contres assassins.\n\nJob correspondant : moine\nCité de départ : Ul'dah
+Maraudeur
+ 
+Les maraudeurs sont souvent assimilés à des brigands, car\nleur arme de prédilection, la grande hache, est aussi celle\ndes pirates. Il est vrai que leur façon d'assener furieusement\nles coups ne fait que renforcer cette image, mais leur\nprincipale force est certainement leur faculté à garder leur\nsang-froid même au cœur de la mêlée. Nombre d'entre eux se\nsont distingués au cours de l'Histoire, que ce soit lors de guerres \nentre cités ou pour avoir vaincu des créatures redoutables.\n\nJob correspondant : guerrier\nCité de départ : Limsa Lominsa
+Maître d'hast
+ 
+La lance est restée l'arme de prédilection des soldats de\nlongues années durant, notamment sous l'influence des\nredoutables troupes de piquiers d'Ala Mhigo. Depuis, les\nmaîtres d'hast ont etoffé leur arsenal et leurs techniques.\nSi le maniement de ces armes demande une habileté que\nconfère seul un long entraînement, les combattants\nles plus expérimentés sont capables d'asséner des\ncoups dévastateurs à une vitesse prodigieuse.\n\nJob correspondant : chevalier dragon\nCité de départ : Gridania
+Archer
+ 
+Ces spécialistes du combat à distance sont capables d'adapter\nleurs techniques de tir en fonction des arcs qu'ils utilisent.\nLes plus communs en Éorzéa sont l'arc long des soldats élézens\net l'arc court des chasseurs miqo'tes. La compréhension\ndes spécificités des armes et la faculté de se positionner\ncorrectement sont deux qualités primordiales pour devenir\nun bon archer. Les pratiquants les plus expérimentés peuvent\nfaire pleuvoir des salves de flèches sur leurs ennemis.\n\nJob correspondant : barde\nCité de départ : Gridania
+Élémentaliste
+ 
+Grâce à leur parfaite connaissance de la nature, les\nélémentalistes sont capables de tirer l'éther présent\ndans leur environnement et de le convertir en une\npuissante énergie qu'ils utilisent pour alimenter\nleur magie. Les pratiquants de cette discipline étant\nparticulièrement versés dans les sorts de guérison\net de renfort, ils sont généralement très sollicités\npar les groupes d'aventuriers qui partent en mission.\n\nJob correspondant : mage blanc\nCité de départ : Gridania
+Occultiste
+ 
+Par une étude poussée de leur moi profond, les occultistes\ndeviennent capables de ressentir l'éther présent dans leur\ncorps et de le contrôler à leur guise. Afin d'extraire et\nconvertir cette énergie, ils utilisent des armes spécialement\nconçues dans ce but. Il s'agit généralement de sceptres et\nde bâtons sertis d'une pierre naturelle imprégnée de\npouvoirs magiques. Les sorts qu'ils lancent sont si puissants\nqu'ils peuvent facilement renverser l'issue d'un combat.\n\nJob correspondant : mage noir\nCité de départ : Ul'dah
+Arcaniste
+ 
+Les adeptes de cette discipline utilisent une forme de magie\ndérivée de l'arithmétique, une science qui est apparue et\ns'est développée dans les îles méridionales. Ils tirent leur\npouvoir de pentacles qu'ils consignent consciencieusement\ndans leurs grimoires. Ces diagrammes mystiques canalisent\nl'éther de leurs corps, leur permettant ainsi de lancer une\nmultitude de sorts. Ils sont également capables d'invoquer\npour les servir un familier appelé Carbuncle.\n\nJobs correspondants : invocateur, érudit (soigneur)\nCité de départ : Limsa Lominsa
+Préréglés
+Taille
+Couleur de peau
+Voix
+Musculature
+Musculature
+Tour de poitrine
+Taille des oreilles
+Forme des oreilles
+Taille des oreilles
+Forme des oreilles
+Tour de poitrine
+Taille des oreilles
+Forme des oreilles
+Taille des oreilles
+Forme des oreilles
+Tour de poitrine
+Taille de la queue
+Forme de la queue
+Taille de la queue
+Forme de la queue
+Tour de poitrine
+Musculature
+Musculature
+Tour de poitrine
+Coupe de cheveux
+Caractéristiques des cheveux
+Couleur des cheveux
+Reflets
+Visage
+Caractéristiques du visage
+Couleur des caractéristiques du visage
+Mâchoire
+Sourcils
+Forme des yeux
+Iris
+Couleur des yeux
+Nez
+Bouche
+Couleur des lèvres
+Maquillage
+Couleur du maquillage
+Confirmer
+Visage
+Taille de la queue
+Forme de la queue
+Taille de la queue
+Forme de la queue
+Tour de poitrine
+Petite
+Petite
+Moyenne
+Grande
+Grande
+Environ <Value>IntegerParameter(1)</Value>,<Value>IntegerParameter(2)</Value> cm
+Type 1
+Type 2
+Type 3
+Type 4
+Type 5
+Type 6
+Type 7
+Type 8
+Type 9
+Type 10
+Type 11
+Type 12
+Peu marquée
+Assez peu marquée
+Moyenne
+Marquée
+Très marquée
+Peu marquée
+Assez peu marquée
+Moyenne
+Marquée
+Très marquée
+Petit
+Assez petit
+Moyen
+Assez large
+Large
+Court
+Assez court
+Moyen
+Assez long
+Long
+Type 1
+Type 2
+Type 3
+Type 4
+Court
+Assez court
+Moyen
+Assez long
+Long
+Type 1
+Type 2
+Type 3
+Type 4
+Petit
+Assez petit
+Moyen
+Assez large
+Large
+Court
+Assez court
+Moyen
+Assez long
+Long
+Type 1
+Type 2
+Type 3
+Type 4
+Court
+Assez court
+Moyen
+Assez long
+Long
+Type 1
+Type 2
+Type 3
+Type 4
+Petit
+Assez petit
+Moyen
+Assez large
+Large
+Courte
+Assez court
+Moyen
+Assez long
+Longue
+Type 1
+Type 2
+Type 3
+Type 4
+Courte
+Assez court
+Moyen
+Assez long
+Longue
+Type 1
+Type 2
+Type 3
+Type 4
+Petit
+Assez petit
+Moyen
+Assez large
+Large
+Peu marquée
+Assez peu marquée
+Moyenne
+Marquée
+Très marquée
+Peu marquée
+Assez peu marquée
+Moyenne
+Marquée
+Très marquée
+Petit
+Assez petit
+Moyen
+Assez large
+Large
+Disciples de la guerre
+
+Disciples de la magie
+
+Originaires du continent d'Ilsabard, les Hrothgars ont une carrure\nrobuste et ressemblent à des lions, du moins les hommes ;\nles femmes sont si peu nombreuses qu'elles ne sont que rarement\naperçues par les étrangers. L'apparence intimidante des Hrothgars,\nnon atténuée par leurs griffes tranchantes et leurs crocs acérés, a\nprovoqué la panique lors de leur arrivée en Éorzéa. En raison de leur\nincapacité à communiquer, leurs premiers échanges avec les locaux\nont souvent été conflictuels, mais leur apprentissage de la langue\ncommune a progressivement permis de dissiper les mésententes.\nLes relations désormais apaisées, les Hrothgars sont aujourd'hui\nles bienvenus aux quatre coins du continent.
+
+Viéra<Switch(IntegerParameter(1))><Case(1)> ©</Case><Case(2)> ®</Case><Case(3)></Case></Switch>
+Avec leur grande taille et leur silhouette affinée, les Viéras\nressembleraient presque aux Hyurs et aux Élézens s'ils n'étaient pas\ndotés de longues oreilles saillantes. Comme le veut le "Vert Mot",\nle strict code régissant leur communauté, il est interdit aux Viéras\nd'entrer en contact avec le monde extérieur sous peine d'être exilés.\nLeur société est matriarcale et les individus mâles ne sont que\nrarement aperçus dans l'enceinte des villages. Tapis dans l'ombre,\nils protègent la forêt et empêchent les intrus de pénétrer sur les\nterres sacrées de leur peuple.
+
+Hélion
+Les Hélions ont traditionnellement habité les régions méridionales\nd'Ilsabard, divisés en petites tribus chacune dévouée à une reine,\nmais leur présence a récemment commencé à se faire sentir\nà travers les trois continents. Comme ces Hrothgars n'avaient pas\neux-mêmes de nom pour se décrire, les érudits les ont appelés\n"Hélions" après avoir observé que leur existence dépendait\nentièrement des besoins de leurs souveraines, de la même façon\nque les planètes gravitent autour du soleil.
+
+Éloigné
+À la différence de leurs frères hélions, les Éloignés ont été privés\nde l'étreinte chaleureuse de leur reine. C'est ce qui leur a valu leur\nnom, décrivant bien leur style de vie nomade et leur affranchissement\nde tout monarque. Ils sont connus pour exercer tous types de\nmétiers, de marchand à mercenaire en passant par divers travaux\nsaisonniers, à condition que cela n'entrave pas leur tendance à\nvoyager.
+
+Les Viéras du clan Rava vivent en majorité dans la jungle de\nGolmore, leur peau cuivrée leur permettant facilement de se fondre\ndans leur environnement. Bien que les hommes fassent office de\ngardiens de la forêt, les femmes sont elles-mêmes d'adroites\nchasseuses, parfaitement capables de défendre leur foyer.\nLes Rava Viéras ont toujours su conserver leur souveraineté,\ny compris sous la domination du royaume de Dalmasca. Même si\nla plupart des membres du clan vouent leur existence à leur forêt\nsacrée, quelques individus choisissent parfois de partir à la\ndécouverte du monde extérieur.
+
+D'une peau aussi claire que les sommets enneigés dominant la\nrégion, les Veena Viéras ont élu domicile dans les forêts bordant\nles versants méridionaux des montagnes de Skatay. Comme leurs\nhomologues du clan Rava, ils vivent de chasse et de cueillette,\nœuvrant non seulement à la protection des bois, mais aussi en\nfaveur de leur prospérité. Les quelques femmes veena ayant choisi\nde quitter leurs montagnes natales ont presque toutes échoué en\nÉorzéa, autant ballottées qu'endurcies par les vents de la guerre.
+
+Déesse de la guerre et maîtresse des glaciers, elle est la\nprotectrice de la cité d'Ishgard. Elle commande l'élément\nglace et est associée à la première lune astrale.\nHalone est la fille de Rhalgr et la rivale de Nophica.\nElle est généralement représentée comme une\nguerrière implacable portant un bouclier de bronze\nSon symbole est la lance.
+Déesse de l'amour et gardienne des lunes jumelles.\nElle commande l'élément glace et est associée à la\npremière lune ombrale. Menphina est la demi-sœur\nd'Azeyma et la bien-aimée d'Oschon.\nElle est communément représentée sous la forme\nd'une servante tenant une poêle à la main.\nSon symbole est la pleine lune.
+Dieu du savoir et seigneur des rivières, il est le\nprotecteur de la cité de Sharlayan. Il commande\nl'élément eau et est associé à la deuxième lune astrale.\nThaliak est le père de Llymlaen et le maître de Byregot.\nIl est généralement représenté sous la forme d'un\nérudit s'appuyant sur un bâton de frêne.\nSon symbole est le rouleau de parchemin.
+Déesse du destin et gardienne des planètes.\nElle commande l'élément eau et est associée à la\ndeuxième lune ombrale. Nymeia est la sœur cadette\nd'Althyk et la préceptrice de Rhalgr.\nElle est communément représentée sous la forme\nd'une fileuse coiffée d'un voile de soie blanche.\nSon symbole est le rouet.
+Déesse de la navigation et gardienne des océans, elle est la\nprotectrice de la cité de Limsa Lominsa. Elle commande\nl'élément vent et est associée au troisième mois astral.\nLlymlaen est la fille de Thaliak et la sœur aînée de Nophica.\nElle est généralement représentée sous la forme d'une\npêcheuse robuste tenant à la main un imposant harpon.\nSon symbole est la vague.
+Dieu des vagabonds et seigneur des montagnes.\nIl commande l'élément vent et est associé à la\ntroisième lune ombrale. Oschon est le beau-frère\nde Nald'thal et l'ami intime de Halone. Il est\ncommunément représenté sous la forme\nd'un chasseur armé d'un arc d'if.\nSon symbole est le bâton de marche.
+Dieu de l'artisanat, il est considéré comme le père de\nl'architecture et de l'industrie. Il commande l'élément\nfoudre et est associé à la quatrième lune astrale.\nByregot est le disciple de Thaliak et le frère aîné de Halone.\nIl est généralément représenté sous la forme d'un forgeron\npassionné brandissant un marteau à deux têtes.\nSon symbole est la main.
+Dieu de la destruction et seigneur des corps célestes, il est\nle protecteur de la cité d'Ala Mhigo. Il commande l'élément\nfoudre et est associé à la quatrième lune ombrale. Rhalgr\nest le père de Byregot et Halone, ainsi que le serviteur\nde Nymeia. Il est communément représenté sous la forme\nd'un sorcier portant un bâton de cuivre à la main.\nSon symbole est la comète.
+Déesse de la justice et gardienne du soleil.\nElle commande l'élément feu et est associée\nà la cinquième lune astrale. Azeyma est la fille\nd'Althyk et la sœur aînée de Menphina. Elle est\ngénéralement représentée sous la forme d'une\nfemme noble tenant à la main un éventail en or.\nSon symbole est le soleil.
+Dieu du commerce et gardien des enfers, il est le protecteur de\nla cité d'Ul'dah. Il commande l'élément feu et est associé à la\ncinquième lune ombrale. Nald'thal est la manifestation des\njumeaux Nald et Thal, possédant deux visages qui contemplent\nchacun l'un des deux aspects de l'existence. Il est communément\nreprésenté comme un marchand tenant à la main une balance.\nSon symbole est le coquillage, une ancienne monnaie d'échange.
+Déesse de la fertilité et gardienne des sols et des cultures,\nelle est la protectrice de la cité de Gridania. Elle commande\nl'élément terre et est associée à la sixième lune astrale.\nNophica est la fille d'Azeyma et la sœur cadette de\nLlymlaen. Elle est généralement représentée sous la\nforme d'une paysanne joyeuse portant une faux d'acier.\nSon symbole est la feuille verdissante.
+Dieu du temps et régisseur de la gravitation.\nIl commande l'élément terre et est associé à la\nsixième lune ombrale. Althyk est le père d'Azeyma\net de Menphina, ainsi que le frère aîné de Nymeia.\nIl est communément représenté sous la forme d'un\nmonarque austère portant une imposante hache de\nmithril. Son symbole est le sablier.
+Création de personnage
+
+Rôdeur vipère
+
+Équipement
+Créer perso.
+Confirmer
+Revenir
+Personnage pré-paramétré (Hyurois ♂)
+Sauvegarde n°<Value>IntegerParameter(1)</Value><Indent/>: <Switch(IntegerParameter(3))><Case(1)><Sheet(Tribe,IntegerParameter(2),0)/> ♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(2),1)/> ♀</Case></Switch>
+Ce personnage a été précréé pour le Benchmark. Son équipement ne peut pas être changé.
+Aucun commentaire
+Voir votre personnage dans l'équipement du job associé à sa classe de départ. (Le choix de la classe n'est pas disponible dans le benchmark)
+Cité de départ<Indent/>: <Sheet(Town,IntegerParameter(2),0)/>
+Gladiateur
+Pugiliste
+Maraudeur
+Maître d'hast
+Archer
+Élémentaliste
+Occultiste
+Arcaniste
+Courte
+Assez court
+Moyen
+Assez long
+Longue
+Type 1
+Type 2
+Type 3
+Type 4
+Courte
+Assez court
+Moyen
+Assez long
+Longue
+Type 1
+Type 2
+Type 3
+Type 4
+Petit
+Assez petit
+Moyen
+Assez large
+Large
+<CommandIcon(23)/> Pivoter caméra <CommandIcon(20)/> Pivoter décor <CommandIcon(12)/>+<CommandIcon(24)/> Zoom <CommandIcon(19)/> Inverser sens de rotation
+<CommandIcon(18)/>
+<CommandIcon(23)/> Pivoter caméra <CommandIcon(20)/> Pivoter décor <CommandIcon(12)/>+<CommandIcon(24)/> Zoom <CommandIcon(12)/>+<CommandIcon(21)/> Orienter haut/bas <CommandIcon(19)/> Inverser sens de rotation
+<CommandIcon(18)/>
+<CommandIcon(11)/>
+<CommandIcon(10)/>
+<CommandIcon(11)/> Clavier virtuel
+<CommandIcon(10)/> Sous-menu
+ Faire tourner la caméra   Faire tourner l'arrière-plan   Zoom
+ Faire tourner la caméra   Faire tourner l'arrière-plan   Zoom   (maintenir) Incliner la caméra
+Temps de jeu restant<Indent/>: <Value>IntegerParameter(1)</Value> jour<If(Equal(IntegerParameter(1),1))><Else/>s</If>
+Récompense d'ancienneté<Indent/>: <If(GreaterThan(IntegerParameter(1),0))>rang <Value>IntegerParameter(1)</Value><Else/>aucune</If>
+Temps de jeu total<Indent/>: <Format(IntegerParameter(1),FF05021D0103)/> jour<If(Equal(IntegerParameter(1),1))><Else/>s</If><If(Equal(IntegerParameter(2),0))><Else/>\nJours requis pour le prochain rang<Indent/>: <Format(IntegerParameter(2),FF05021D0103)/></If>
+Il ne vous reste plus que <Value>IntegerParameter(1)</Value> jour<If(Equal(IntegerParameter(1),1))><Else/>s</If> de temps de jeu.\nVisitez la Station Mog pour souscrire ou renouveler un abonnement.\nhttps://sqex.to/Msp
+Il ne vous reste plus que <Value>IntegerParameter(1)</Value> jour<If(Equal(IntegerParameter(1),1))><Else/>s</If> avant la fin de l'essai gratuit.\nPour continuer à jouer et bénéficier de toutes les fonctions de FINAL FANTASY XIV, procurez-vous la version complète du jeu sur la Boutique Square Enix (France) ou le <66>F201A5</66>)>.
+Valider l'apparence du servant<Indent/>?
+Interrompre la personnalisation du servant.
+Voulez-vous interrompre la personnalisation du servant<Indent/>?
+Tous les changements seront perdus.\nVoulez-vous vraiment abandonner la modification du personnage<Indent/>?
+Souhaitez-vous garder vos changements<Indent/>?
+Tous les changements seront perdus.\nVoulez-vous vraiment réinitialiser l'apparence de votre personnage<Indent/>?
+Souhaitez-vous vous connecter avec <Highlight>StringParameter(1)</Highlight><Indent/>?\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Annulez et accédez au sous-menu pour modifier votre personnage.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Vous avez la possibilité de modifier la race, l'ethnie, le sexe et l'apparence de votre personnage.
+Souhaitez-vous vraiment modifier l'apparence de votre personnage<Indent/>?\nVous pouvez aussi vous connecter sans rien modifier.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>* Les coupes de cheveux et maquillages obtenus lors de contenus spécifiques seront perdus.\n* Selon la race du personnage, des coiffures ou équipements pour la tête peuvent ne pas être disponibles.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Pour modifier l'apparence de votre personnage, vous devez d'abord vous connecter et enlever toutes les pièces d'armure et tous les accessoires qu'il porte. Revenez ensuite à l'écran titre.
+Souhaitez-vous conserver vos changements<Indent/>?\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>* Selon la race du personnage, certaines coiffures ne seront pas disponibles chez l'esthéticien.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Souhaitez-vous annuler la modification de l'apparence<Indent/>?
+ Épingler/Désépingler
+<CommandIcon(13)/> Épingler/Désépingler
+Coiffures épinglées
+Requiert <SheetFr(Item,1,IntegerParameter(1),1,1)/> pour être choisie chez l'esthéticien.
+Requiert de terminer la quête “Une fracassante guerrière” ou <SheetFr(Item,1,IntegerParameter(1),1,1)/> pour être choisie chez l'esthéticien.
+Peut être choisie chez l'esthéticien en préparation de la cérémonie du lien éternel.
+Requiert de terminer les quêtes “La frousse aux trousses”, “Les citrouilles de la trouille” et “La parade en débandade” ou d'utiliser <SheetFr(Item,1,IntegerParameter(1),1,1)/> pour être choisi chez l'esthéticien.
+Requiert <SheetFr(Item,1,IntegerParameter(1),1,1)/> pour être choisie chez l'esthéticien.
+Votre personnage ayant quitté le jeu ou ayant été déconnecté alors qu'il se trouvait dans une instance, il n'est pas possible d'en modifier l'apparence. Veuillez vous connecter à nouveau et quitter l'instance si nécessaire avant de réessayer.
+Votre personnage se trouvant dans une instance, il n'est pas possible d'en modifier la race, le sexe ou l'apparence.
+Votre personnage étant détenu dans la geôle de Mordion, les commandes de modification d'apparence sont limitées.
+Les modifications de race, de sexe ou d'apparence de votre personnage sont actuellement limitées.
+Quitter <Highlight>StringParameter(1)</Highlight> et se reconnecter via <Highlight>StringParameter(2)</Highlight><Indent/>?
+Données sauvegardées de l'ATH, la position et la taille des fenêtres ainsi qu'une partie de leurs paramètres.
+Config. ATH
+Données sauvegardées des actions attribuées aux barres et croix de raccourcis associées à chaque job.
+Raccourcis
+Données sauvegardées des tenues.
+Tenues
+Données sauvegardées des paramètres communs des modes de contrôle, attributions des touches, filtres du log et autres réglages.
+Config. personnage
+Données sauvegardées des macros associées au personnage.
+Macros
+Données sauvegardées des paramètres de substitution, favoris incluant la liste des montures et autres réglages tels que ceux des portraits.
+Autres données
+ Sélection individuelle   Tout sélectionner
+<CommandIcon(8)/> Sélection individuelle  <CommandIcon(10)/> Tout sélectionner
+Équipement de job nv 100
+Tenue ethnique
+Équipement du Dragon-dieu
+Équipement des Forges
+Équipement alexandrin
+Équipement du dragon des abysses
+Équipement d'élite du Maelstrom
+Équipement d'élite des Deux Vipères
+Équipement d'élite des Immortels
+Équipement Genji
+Équipement d'Oméga
+Équipement de limier des enfers
+Équipement de Nain
+Équipement des lendemains édéniques
+Équipement Anabaseios
+Équipement de guerrier glorifié
+Tenue de Firion
+Équipement des lunautes
+Tenue de Strife
+Tenue de Leonhart
+Tenue des Tantalas
+Tenue de Tidus/Yuna
+Tenue de Snow/Lightning
+Costume de prodige sharlayanais
+Tenue de Noctis
+Équipement garance
+Costume de porcelet
+Tenue de porcelet
+Japon
+Amérique du nord
+Europe
+Océanie
+Choix du centre de traitement de données
+
+Centres
+Détails
+FINAL FANTASY XIV requiert une connexion constante avec les serveurs appelés “Mondes” et installés dans nos centres de traitement de données.\nNous vous conseillons de choisir un centre de traitement de données proche de votre domicile. <If(GreaterThan(IntegerParameter(1),0))>Celui actuellement sélectionné est recommandé aux joueurs résidant <Switch(IntegerParameter(1))><Case(1)>au Japon</Case><Case(2)>en Amérique du Nord</Case><Case(3)>en Europe</Case><Case(4)>en Océanie</Case><Case(5)></Case><Case(6)></Case><Case(7)>en Amérique du Nord</Case></Switch>.<Else/></If>\n<If(Equal(IntegerParameter(1),7))><UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Ce centre de traitement de données est uniquement utilisé pour tester la charge du serveur via le cloud.\nIl est impossible de s'y connecter en dehors de la phase de test.\n<UIGlow>01</UIGlow><UIForeground>01</UIForeground><Else/></If>\nLes Mondes sont groupés selon les centres de traitement de données auxquels ils appartiennent. Choisissez donc ce dernier en fonction du Monde où vous désirez jouer.
+Connexion à <Highlight>StringParameter(1)</Highlight>...
+Chargement de la liste des personnages...
+OK
+Annuler
+Japon
+Amérique du nord
+Europe
+Océanie
+Amérique du nord (cloud/beta)
+Le terme utilisé pour désigner un serveur de jeu dans FFXIV est “Monde”.\nUne fois un Monde choisi, il devient votre “Monde d'origine”. Sauf exception,\nles possibilités d'en changer sont assez restreintes. Si vous désirez jouer\navec des amis, vérifiez bien que vous choisissez tous le même.\n\nLes Mondes sont répartis sur plusieurs centres de traitement de données,\nqui sont eux-mêmes divisés en quatre grandes zones géographiques.\nAfin d'éviter les problèmes de latence, il est conseillé (mais pas obligatoire)\nde sélectionner le centre le plus proche de son lieu de résidence.\nSi le Monde recherché est introuvable, il est necessaire de suspendre la\ncréation de personnage et de retourner au menu de sélection du Monde ou\nde choisir un autre centre de traitement de données à l'écran-titre.\n* Les Mondes portant la mention “Legacy” existent depuis la version 1.0.\n\n<If(Equal(IntegerParameter(3),7))><UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Ce centre de traitement de données est uniquement utilisé pour tester la charge du serveur via le cloud.\nIl est impossible de s'y connecter en dehors de la phase de test.\n<UIGlow>01</UIGlow><UIForeground>01</UIForeground><Else/></If><If(Equal(IntegerParameter(2),1))>\n\n<Gui(99)/><UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Ce monde fait actuellement l'objet d'une campagne offrant divers avantages pour les personnages nouvellement créés, comme par exemple, un bonus de gain d'expérience<Indent/>!<UIGlow>01</UIGlow><UIForeground>01</UIForeground><Else/></If><If(Equal(IntegerParameter(2),2))>\n\n<UIForeground>F201FE</UIForeground><UIGlow>F201FF</UIGlow>Ce Monde est plein et il n'est plus possible de créer de nouveaux personnages dessus. Vous devez attendre que la restriction soit levée, ou choisir un autre Monde. Vous pouvez également créer un personnage dans un Monde sans restriction, puis vous rendre dans celui-ci en utilisant le voyage inter-Monde.<UIGlow>01</UIGlow><UIForeground>01</UIForeground><Else/></If>
+Les données de création du personnage <Switch(IntegerParameter(4))><Case(1)><Sheet(Tribe,IntegerParameter(3),0)/> ♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(3),1)/> ♀</Case></Switch> de l'emplacement n°<Value>IntegerParameter(2)</Value> créées le <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> à <Value>TopLevelParameter(218)</Value>h<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> vont être chargées.
+Des données de création de personnage ont été trouvées.\nChoisissez les données que vous souhaitez importer et continuez jusqu'à la dernière étape.
+Charger des données de création de personnage existantes<Indent/>?
+Cette fonction n'est pas encore disponible dans la version PlayStation®4.
+\n(source)
+\n(cible)
+<CommandIcon(5)/>Parcourir les données
+Sauvegarder les données du client
+Sauvegarder les données du personnage
+Sauvegarder les données du personnage
+SAUVEGARDE DES DONNÉES DU CLIENT
+SAUVEGARDE DES DONNÉES DU PERSONNAGE
+SAUVEGARDE DES DONNÉES DU CLIENT
+SAUVEGARDE DES DONNÉES DU PERSONNAGE
+Télécharger
+Transférer
+Cible<Indent/>: <UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>données du client<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Cible<Indent/>: <UIForeground>F20239</UIForeground><UIGlow>F2023A</UIGlow>données du personnage<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Sauvegardez sur le serveur les <UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>données du client<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, qui incluent entre autres la configuration système (taille de l'interface, paramètres de son, etc.) et les macros communes.\n* La résolution, les paramètres graphiques et les périphériques de jeu ne seront pas sauvegardés.
+Sauvegardez sur le serveur les <UIForeground>F20239</UIForeground><UIGlow>F2023A</UIGlow>données du personnage<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, qui incluent entre autres la configuration du personnage, la configuration ATH, les barres et croix de raccourcis ainsi que les tenues.\n* Les réglages du tri d'objets et les données d'inventaire ne seront pas sauvegardés.<If(Equal(PlayerParameter(78),99))>\n* Pour la lecture à distance, seules la disposition et la taille des éléments de l'ATH seront sauvegardées.<Else/></If>
+
+Personnage<Indent/>: <Highlight>StringParameter(1)</Highlight><Gui(88)/><Highlight>StringParameter(2)</Highlight>
+Cette fonction n'est pas disponible dans la version d'essai.
+Impossible d'utiliser cette fonction actuellement. Le serveur est congestionné.
+TÉLÉCHARGER
+TRANSFÉRER
+Serveur
+Client
+Les <UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>données du client<UIGlow>01</UIGlow><UIForeground>01</UIForeground> seront sauvegardées sur le serveur.\nLes données du serveur ne seront pas mises à jour si moins de 23 heures se sont écoulées depuis le dernier transfert.
+Les <UIForeground>F20239</UIForeground><UIGlow>F2023A</UIGlow>données du personnage<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sélectionné seront sauvegardées sur le serveur.\nLes données du serveur ne seront pas mises à jour si moins de 23 heures se sont écoulées depuis le dernier transfert.
+Les <UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>données du client<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sauvegardées sur le serveur seront récupérées.
+Les <UIForeground>F20239</UIForeground><UIGlow>F2023A</UIGlow>données du personnage<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sauvegardées sur le serveur seront copiées vers le personnage sélectionné.
+Choisir une autre sauvegarde
+Personnage actuel
+Autres données de personnage récemment sauvegardées (même centre de données uniquement)
+PAS DE DONNÉES
+Date de sauvegarde<Indent/>: <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>/<Value>TopLevelParameter(221)</Value>/<Value>TopLevelParameter(222)</Value> <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue>
+La sauvegarde est prête à être réalisée.
+La sauvegarde est prête à être téléchargée.
+Les <UIForeground>F20239</UIForeground><UIGlow>F2023A</UIGlow>données d'un autre personnage<UIGlow>01</UIGlow><UIForeground>01</UIForeground> seront copiées.
+Transfert impossible.\nLes données du serveur et celles du client sont identiques.
+Un temps d'attente est nécessaire entre chaque transfert.\nVeuillez réessayer à partir du <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>/<Value>TopLevelParameter(221)</Value>/<Value>TopLevelParameter(222)</Value> à <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue>.
+Aucune sauvegarde des données du client trouvée.
+Aucune sauvegarde trouvée pour ce personnage.
+Les données sont celles par défaut.
+Le transfert de données est actuellement indisponible.
+La fonction de sauvegarde est actuellement indisponible.
+Données prêtes
+Préparation de la sauvegarde.
+Téléchargement des données en cours.
+Transfert des données en cours.
+Les données du client ont été récupérées.\n<UIForeground>F201FC</UIForeground><UIGlow>F201FD</UIGlow>Certains réglages ne seront mis à jour qu'au prochain démarrage du jeu.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Les données du client ont été sauvegardées sur le serveur.
+Les données sauvegardées ont été copiées vers <Highlight>StringParameter(1)</Highlight><Gui(88)/><Highlight>StringParameter(2)</Highlight>.
+Les données de <Highlight>StringParameter(1)</Highlight><Gui(88)/><Highlight>StringParameter(2)</Highlight> ont été sauvegardées sur le serveur.
+Les données sont incomplètes et ne peuvent être sauvegardées.\nVérifiez que vous pouvez vous connecter avec ce personnage, puis réessayez.\n(<Value>IntegerParameter(1)</Value>)
+Les données sont corrompues et ne peuvent être sauvegardées.\nVérifiez que vous pouvez vous connecter avec ce personnage, puis réessayez.\n(<Value>IntegerParameter(1)</Value>)
+La sauvegarde a échoué.\nVérifiez que vous pouvez vous connecter avec ce personnage, puis réessayez.\n(<Value>IntegerParameter(1)</Value>)
+Le transfert des données a échoué.\nVérifiez que vous pouvez vous connecter avec ce personnage, puis réessayez ultérieurement.\n(<Value>IntegerParameter(1)</Value>)
+Le téléchargement des données a échoué.\nVérifiez que vous pouvez vous connecter avec ce personnage, puis réessayez ultérieurement.\n(<Value>IntegerParameter(1)</Value>)
+Espace disque insuffisant. La copie des données a échoué.\n(<Value>IntegerParameter(1)</Value>)
+Une erreur s'est produite.\nVeuillez réessayer ultérieurement.\n(<Value>IntegerParameter(1)</Value>)
+Téléchargement impossible.\nLes données du serveur et celles du client sont identiques.
+La taille de l'interface, le nombre maximum d'images par seconde, etc., seront sauvegardés.\n* Certains paramètres comme la résolution seront exclus.
+Affichage
+Les réglages de volume, les sons rendus muets, etc., seront sauvegardés.
+Son
+Les paramètres <66>16</66> et souris seront sauvegardés.\n* Les informations sur les périphériques utilisés seront exclues.
+Souris/manette
+L'apparence générale de l'interface du jeu sera sauvegardée.
+Thème visuel
+Divers paramètres tels que la langue des voix seront sauvegardés.\n* Les paramètres liés à la plateforme de jeu seront exclus.
+Autres
+Les réglages de représentation visuelle des sons, de perception des couleurs, etc., seront sauvegardés.
+Accessibilité
+Les macros communes seront sauvegardées.\n* Pour sauvegarder les macros d'un personnage, veuillez utiliser la sauvegarde des données du personnage.
+Macros communes
+Les réglages des modes <If(GreaterThan(PlayerParameter(75),0))><66>02</66> et souris/clavier<Else/>souris/clavier et <66>02</66></If> seront sauvegardés.
+Config. personnage
+La disposition et la taille des éléments de l'ATH seront sauvegardées.
+Config. ATH
+Les barres et croix de raccourcis associées à chaque job seront sauvegardées.
+Croix de raccourcis
+Les tenues seront sauvegardées.
+Tenues
+Les paramètres d'attribution des touches seront sauvegardés.
+Attributions
+Les paramètres des filtres du log seront sauvegardés.
+Filtres du log
+Les macros associées au personnage seront sauvegardées.\n* Pour sauvegarder les macros communes, veuillez utiliser la sauvegarde des données du client.
+Macros
+Les données de Triple Triade et de Choc des mascottes seront sauvegardées.
+Autres
+Les données de la liste de contacts et les intitulés des groupes de la liste d'amis seront sauvegardés.
+Réseau social
+Restaurer
+<If(Equal(PlayerParameter(75),0))>Macros communes<Else/>Données du client</If>
+Anciennes données
+RESTAURATION DES <If(Equal(PlayerParameter(75),0))>MACROS COMMUNES<Else/>DONNÉES DU CLIENT</If>
+
+Cible<Indent/>: <If(Equal(PlayerParameter(75),0))>100 macros communes issues des <Else/></If><UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>données du client<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+En cas de problème lors du téléchargement des données du client, vous pouvez restaurer <If(Equal(PlayerParameter(75),0))>les macros communes<Else/>ces dernières</If> à un état antérieur à cette opération. Choisissez une sauvegarde à restaurer.
+Une sauvegarde des données existantes est automatiquement effectuée chaque fois que des données sont téléchargées depuis le serveur.\nVous pouvez conserver jusqu'à dix sauvegardes de secours (vous n'en avez aucune actuellement).
+Date de sauvegarde<Indent/>: <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>/<Value>TopLevelParameter(221)</Value>/<Value>TopLevelParameter(222)</Value> <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue>
+RESTAURATION DES DONNÉES DU PERSONNAGE
+
+Cible<Indent/>: <UIForeground>F20239</UIForeground><UIGlow>F2023A</UIGlow>données du personnage<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+En cas de problème lors du téléchargement des données du personnage, vous pouvez restaurer ces dernières à un état antérieur à cette opération. Choisissez une sauvegarde à restaurer.
+Une sauvegarde des données existantes est automatiquement effectuée chaque fois que des données sont téléchargées depuis le serveur.\nVous pouvez conserver jusqu'à dix sauvegardes de secours (vous n'en avez aucune actuellement).
+Les <If(Equal(PlayerParameter(75),0))>macros communes<Else/>données du client</If> seront restaurées à partir de la sauvegarde du <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>/<Value>TopLevelParameter(221)</Value>/<Value>TopLevelParameter(222)</Value> à <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue>. Continuer<Indent/>?
+Les données du personnage seront restaurées à partir de la sauvegarde du <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>/<Value>TopLevelParameter(221)</Value>/<Value>TopLevelParameter(222)</Value> à <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue>. Continuer<Indent/>?
+Les <If(Equal(PlayerParameter(75),0))>macros communes<Else/>données du client</If> ont été restaurées.
+La restauration des <If(Equal(PlayerParameter(75),0))>macros communes<Else/>données du client</If> a échoué.
+Les données du personnage ont été restaurées.
+La restauration des données du personnage a échoué.
+Les données sauvegardées sont corrompues et ne peuvent être téléchargées.
+DONNÉES CORROMPUES
+Cette fonction permet de sauvegarder sur le serveur les données de configuration actuellement stockées sur votre <If(Equal(PlayerParameter(75),0))>plateforme de jeu<Else/><66>F201E1</66></If> (incluant ATH, barres de raccourcis, etc.).\n\nAvant toute utilisation, nous vous recommandons fortement d'effectuer une sauvegarde locale de vos données.<If(Equal(PlayerParameter(75),0))> Pour ce faire, retournez au programme de connexion, puis sélectionnez “Configuration” puis “Sauvegarde/Import des données personnelles”.<Else/></If>
+Le téléchargement de la liste des fichiers de restauration a échoué.
+Le téléchargement de la liste des fichiers de restauration a échoué.
+Le téléchargement du fichier de restauration spécifié a échoué.
+La restauration à partir du fichier spécifié a échoué.
+La préparation de la restauration du fichier spécifié a échoué.
+La restauration du fichier spécifié a échoué.
+Recherche des fichiers de restauration
+Préparation du téléchargement
+Copier les paramètres d'un autre personnage
+<Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> <Value>TopLevelParameter(218)</Value>:<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue>:<TwoDigitValue>TopLevelParameter(216)</TwoDigitValue>
+Données du client
+SAUVEGARDE DES DONNÉES DE LA CONFIGURATION SYSTÈME
+J'ai compris.
+Plus de <Value>IntegerParameter(1)</Value> jour<If(LessThanOrEqualTo(IntegerParameter(1),1))><Else/>s</If> <If(LessThanOrEqualTo(IntegerParameter(1),1))>s'est écoulé<Else/>se sont écoulés</If> depuis la dernière sauvegarde sur le serveur\n<If(Equal(IntegerParameter(2),2))><Else/>des données du client<If(Equal(IntegerParameter(2),1))><Else/> et </If></If><If(Equal(IntegerParameter(2),1))><Else/>du dernier personnage à s'être connecté</If>.\nIl est recommandé de les mettre à jour régulièrement.
+Notifier régulièrement après un certain délai
+* Les paramètres de notification peuvent être modifiés dans la configuration système.
+Accepter
+Les données du personnage sélectionné vont être copiées.\n* Il est recommandé d'utiliser la fonctionnalité de sauvegarde des données.
+Manuel du jeu
+COPIE DES DONNÉES DU PERSONNAGE
+Choisissez les données à copier du personnage sélectionné.
+Choisissez le personnage dont vous souhaitez copier les données\nde configuration de l'ATH ainsi que des barres et croix de raccourcis.\n* Parmi les 8 personnages les plus récemment connectés.
+Recherche de données d'autres personnages
+Impossible de trouver les données d'autres personnages
+Les données du personnage ont été copiées.\nElles seront appliquées à la prochaine connexion.
+Longueur de la queue
+Forme de la queue
+Courte
+Longue
+Motif du pelage
+Couleur du pelage
+Longueur des oreilles
+Forme des oreilles
+Tour de poitrine
+Courtes
+Longues
+Type 1
+Type 2
+Type 3
+Type 4
+Petit
+Large
+Forme des oreilles
+Longueur des oreilles
+Courtes
+Longues
+Tour de poitrine
+Petit
+Large
+Forme de la queue
+Longueur de la queue
+Courte
+Longue
+Longueur des crocs
+Tatouages
+Couleur des tatouages
+Signes distinctifs
+Type 1
+Type 2
+Type 3
+Type 4
+Type 1
+Type 2
+Type 3
+Type 4
+Type 5
+Type 6
+Type 1
+Type 2
+Type 3
+Type 4
+Type 5
+Type 6
+Grands
+Petits
+Type 1
+Type 2
+Type 3
+Type 4
+Type 5
+Type 6
+Type 1
+Type 2
+Type 3
+Type 4
+Voyager vers un autre Monde
+Vous pouvez choisir de voyager temporairement vers un autre Monde moins encombré.\n\n<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>• La destination sera automatiquement sélectionnée.\n• Votre personnage apparaîtra près de l'éthérite de sa ville de départ.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+En savoir plus sur le voyage inter-Monde et ses restrictions
+Fermer
+Voyager vers un autre Monde
+Annuler
+Transfert de votre personnage vers un autre Monde en cours.\nVeuillez patienter.
+Impossible de voyager vers un autre Monde actuellement.
+Impossible de voyager vers un autre Monde actuellement. Veuillez patienter un moment, puis réessayer.
+Vous devez d'abord renommer votre personnage avant de pouvoir voyager vers un autre Monde.
+Vous devez d'abord renommer votre servant avant de pouvoir voyager vers un autre Monde.
+Impossible de <If(GreaterThan(IntegerParameter(1),0))>retourner dans votre Monde d'origine<Else/>voyager vers un autre Monde</If> actuellement. Votre personnage a quitté le jeu ou a été déconnecté alors qu'il se trouvait dans une instance.\nVeuillez vous connecter à nouveau avant de réessayer.
+Impossible de voyager vers un autre Monde actuellement. Votre personnage n'a pas complété l'introduction du jeu.
+Impossible de <If(GreaterThan(IntegerParameter(1),0))>retourner dans votre Monde d'origine<Else/>voyager vers un autre Monde</If> actuellement. Votre personnage se trouve dans la geôle de Mordion.
+Impossible de voyager vers un autre Monde actuellement. Le service est temporairement inaccessible.
+Le transfert de votre personnage vers un autre Monde a échoué. Veuillez patienter un moment, puis réessayer.
+Le transfert de votre personnage vers un autre Monde a réussi. Vous pouvez maintenant vous connecter sur <Highlight>StringParameter(1)</Highlight>.
+Retourner dans votre Monde d'origine
+<CommandIcon(24)/> Défiler
+Voyager vers un autre centre de traitement de données
+Retourner dans votre centre de traitement de données d'origine
+ORIGINAIRE DE
+EN VOYAGE DANS
+<Highlight>StringParameter(1)</Highlight> (<Highlight>StringParameter(2)</Highlight>)
+Voyagez vers un Monde appartenant à un centre de traitement de données différent de votre Monde d'origine<Indent/>!\nFormez une équipe prête pour l'aventure, partez à l'assaut de donjons ou faites des emplettes sur ces marchés exotiques<Indent/>; le choix est vôtre<Indent/>!\n\n<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>* La majorité des fonctionnalités du jeu restent accessibles, mais certaines, comme les linkshells ou les compagnies libres, seront temporairement désactivées.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Avertissements concernant le voyage entre centre de traitement de données
+Voyager
+Annuler
+Fermer
+Choisissez le centre de traitement de données et le Monde vers lesquels vous désirez voyager.\nTemps d'attente escompté<Indent/>: <If(LessThan(IntegerParameter(1),60))>moins d'une minute<Else/><If(LessThan(IntegerParameter(1),120))>moins de deux minutes<Else/><If(LessThan(IntegerParameter(1),180))>moins de trois minutes<Else/><If(LessThan(IntegerParameter(1),300))>moins de 5 minutes<Else/><If(LessThan(IntegerParameter(1),600))>moins de 10 minutes<Else/><If(LessThan(IntegerParameter(1),1200))>moins de 20 minutes<Else/>indéterminé (Monde encombré)</If></If></If></If></If></If>
+Retourner dans son centre de traitement de données et son Monde d'origine\nTemps d'attente escompté<Indent/>: <If(LessThan(IntegerParameter(1),60))>moins d'une minute<Else/><If(LessThan(IntegerParameter(1),120))>moins de deux minutes<Else/><If(LessThan(IntegerParameter(1),180))>moins de trois minutes<Else/><If(LessThan(IntegerParameter(1),300))>moins de 5 minutes<Else/><If(LessThan(IntegerParameter(1),600))>moins de 10 minutes<Else/><If(LessThan(IntegerParameter(1),1200))>moins de 20 minutes<Else/>indéterminé (Monde encombré)</If></If></If></If></If></If>
+Centre de données
+Monde
+Confirmer
+Annuler
+Acquisition des données du Monde...
+Le voyage de <Highlight>StringParameter(1)</Highlight><Gui(88)/><Highlight>StringParameter(2)</Highlight> vers le Monde <Highlight>StringParameter(4)</Highlight> dans le centre de traitement de données <Highlight>StringParameter(3)</Highlight> va commencer.\nTemps d'attente escompté<Indent/>: <If(LessThan(IntegerParameter(1),60))>moins d'une minute<Else/><If(LessThan(IntegerParameter(1),120))>moins de deux minutes<Else/><If(LessThan(IntegerParameter(1),180))>moins de trois minutes<Else/><If(LessThan(IntegerParameter(1),300))>moins de 5 minutes<Else/><If(LessThan(IntegerParameter(1),600))>moins de 10 minutes<Else/><If(LessThan(IntegerParameter(1),1200))>moins de 20 minutes<Else/>indéterminé (Monde encombré)</If></If></If></If></If></If>\n\n<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Pour assurer la sécurité de votre personnage pendant son transfert<Indent/>:\n・cette procédure ne peut en aucun cas être annulée\n・il est impossible de se connecter avec un autre personnage\nNous vous remercions de votre compréhension.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Voyager
+Retour
+Veuillez patienter. Votre personnage est en route vers un autre centre de traitement de données.\n* La procédure peut prendre plus de temps suivant l'affluence.\nTemps d'attente escompté<Indent/>: <If(LessThan(IntegerParameter(1),60))>moins d'une minute<Else/><If(LessThan(IntegerParameter(1),120))>moins de deux minutes<Else/><If(LessThan(IntegerParameter(1),180))>moins de trois minutes<Else/><If(LessThan(IntegerParameter(1),300))>moins de 5 minutes<Else/><If(LessThan(IntegerParameter(1),600))>moins de 10 minutes<Else/><If(LessThan(IntegerParameter(1),1200))>moins de 20 minutes<Else/>indéterminé (Monde encombré)</If></If></If></If></If></If>
+<Highlight>StringParameter(1)</Highlight><Gui(88)/><Highlight>StringParameter(2)</Highlight> vient d'arriver sur <Highlight>StringParameter(4)</Highlight> dans le centre de traitement de données <Highlight>StringParameter(3)</Highlight><Indent/>!
+Ce personnage est actuellement en voyage dans le centre de traitement de données <Highlight>StringParameter(1)</Highlight>.
+Vous devez changer le nom de votre personnage pour pouvoir vous connecter dans ce Monde. Veuillez retourner dans votre Monde d'origine pour effectuer ce changement.
+Vous devez changer le nom de votre servant pour pouvoir vous connecter dans ce Monde. Veuillez retourner dans votre Monde d'origine pour effectuer ce changement.
+Vous devez retourner dans votre Monde d'origine pour modifier votre nom ou celui de votre servant.\nAprès avoir changé de nom, votre personnage apparaîtra près de l'éthérite de sa ville de départ.
+Demande de retour dans votre Monde d'origine acceptée.\nMerci de patienter.
+Impossible de retourner dans votre Monde d'origine pour l'instant.
+Impossible de retourner dans votre Monde d'origine pour l'instant. Veuillez patienter avant de réessayer.
+Le transfert de votre personnage vers votre Monde d'origine a échoué. Veuillez patienter un moment avant de réessayer grâce au sous-menu.
+Vous êtes de retour dans votre Monde d'origine.
+Vous devez renommer ce personnage pour pouvoir vous connecter dans ce Monde. Veuillez retourner dans votre Monde d'origine pour effectuer ce changement.
+Vous devez renommer un des servants de ce personnage pour pouvoir vous connecter dans ce Monde. Veuillez retourner dans votre Monde d'origine pour effectuer ce changement.
+Rentrer
+Temps écoulé<Indent/>: 
+Choix du centre de traitement de données
+Choix du Monde
+Confirmer
+Le retour de <Highlight>StringParameter(1)</Highlight><Gui(88)/><Highlight>StringParameter(2)</Highlight> dans son centre de traitement de données (<Highlight>StringParameter(3)</Highlight>) et son Monde d'origine (<Highlight>StringParameter(4)</Highlight>) va commencer.\nTemps d'attente escompté<Indent/>: <If(LessThan(IntegerParameter(1),60))>moins d'une minute<Else/><If(LessThan(IntegerParameter(1),120))>moins de deux minutes<Else/><If(LessThan(IntegerParameter(1),180))>moins de trois minutes<Else/><If(LessThan(IntegerParameter(1),300))>moins de 5 minutes<Else/><If(LessThan(IntegerParameter(1),600))>moins de 10 minutes<Else/><If(LessThan(IntegerParameter(1),1200))>moins de 20 minutes<Else/>indéterminé (Monde encombré)</If></If></If></If></If></If>\n\n<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>Pour assurer la sécurité de votre personnage pendant son transfert<Indent/>:\n・cette procédure ne peut en aucun cas être annulée\n・il est impossible de se connecter avec un autre personnage\nNous vous remercions de votre compréhension.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Lors de votre visite d'autres centres de traitement de données, l'affichage des données du personnage sera simplifié.
+<UIForeground>F20237</UIForeground><UIGlow>F20238</UIGlow>* Pour visiter d'autres Mondes appartenant à la même région que votre Monde d'origine, interagissez avec la grande éthérite de l'une des trois cités-États principales (Limsa Lominsa, Gridania ou Ul'dah) et sélectionnez “Voyager vers un autre Monde”.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Impossible de <If(GreaterThan(IntegerParameter(2),0))>retourner dans votre Monde d'origine<Else/>voyager vers un autre centre de traitement de données</If> pour le moment.<If(GreaterThan(IntegerParameter(1),0))>\n(<Value>IntegerParameter(1)</Value>)<Else/></If>
+Voyage entre centres de traitement de données impossible. Aucun autre centre de traitement de données n'est disponible dans cette région.
+Impossible de <If(GreaterThan(IntegerParameter(1),0))>retourner dans votre Monde d'origine<Else/>voyager vers un autre centre de traitement de données</If> actuellement. Veuillez patienter un moment, puis réessayer.
+Vous devez d'abord renommer votre personnage avant de pouvoir voyager vers un autre centre de traitement de données.
+Vous devez d'abord renommer votre servant avant de pouvoir voyager vers un autre centre de traitement de données.
+Impossible de <If(GreaterThan(IntegerParameter(1),0))>retourner dans votre Monde d'origine<Else/>voyager vers un autre centre de traitement de données</If> actuellement. Votre personnage se trouve dans la geôle de Mordion.
+Impossible de voyager vers un autre centre de traitement de données actuellement. Votre personnage n'a pas complété l'introduction du jeu.
+Votre personnage doit se trouver dans son Monde d'origine pour pouvoir voyager vers un autre centre de traitement de données.
+Le transfert de votre personnage vers <If(GreaterThan(IntegerParameter(2),0))>son Monde d'origine<Else/>un autre centre de traitement de données</If> a échoué. Veuillez patienter un moment avant de réessayer.<If(GreaterThan(IntegerParameter(1),0))>\n[<Value>IntegerParameter(1)</Value>]<Else/></If>
+Impossible de <If(GreaterThan(IntegerParameter(1),0))>retourner dans votre Monde d'origine<Else/>voyager vers un autre centre de traitement de données</If> actuellement. Le service est temporairement inaccessible.<If(GreaterThan(IntegerParameter(1),0))>\n(<Value>IntegerParameter(1)</Value>)<Else/></If>
+Le transfert de votre personnage vers <If(GreaterThan(IntegerParameter(2),0))>son Monde d'origine<Else/>un autre centre de traitement de données</If> a échoué. Veuillez patienter un moment, puis réessayer.
+Impossible de voyager vers <If(GreaterThan(IntegerParameter(1),0))>votre Monde d'origine<Else/>un autre centre de traitement de données</If>. Votre personnage a quitté le jeu ou a été déconnecté alors qu'il se trouvait dans une instance.\nVeuillez vous connecter à nouveau avant de réessayer.
+Impossible de se rendre dans le centre de traitement de données <Highlight>StringParameter(1)</Highlight>. Vous y avez déjà atteint la limite de personnages.
+Impossible de voyager vers un autre centre de traitement de données. Le personnage n'est pas dans le centre de traitement de données de son Monde d'origine.
+<Highlight>StringParameter(1)</Highlight> n'est pas le Monde d'origine de ce personnage.
+Le Monde choisi appartient au même centre de traitement de données que votre Monde d'origine. Veuillez utiliser le voyage inter-Monde.
+Impossible de voyager vers le Monde <Highlight>StringParameter(1)</Highlight>. Son centre de traitement de données n'est pas dans la même région que le vôtre.
+Vous êtes déjà dans le Monde <Highlight>StringParameter(1)</Highlight>. Annulation de la demande.
+Le Monde <Highlight>StringParameter(1)</Highlight> ne peut actuellement pas être choisi comme destination pour <If(GreaterThan(IntegerParameter(2),0))>retourner dans votre Monde d'origine<Else/>voyager vers un autre centre de traitement de données</If>.
+Impossible de <If(GreaterThan(IntegerParameter(1),0))>retourner dans votre Monde d'origine<Else/>voyager vers un autre centre de traitement de données</If> en raison d'un problème avec les données du jeu. Veuillez contacter le service client si le problème persiste.<If(GreaterThan(IntegerParameter(2),0))>\n(<Value>IntegerParameter(2)</Value>)<Else/></If>
+Erreur. Le serveur n'a pas pu traiter la demande.<If(GreaterThan(IntegerParameter(1),0))>\n(<Value>IntegerParameter(1)</Value>)<Else/></If>
+Impossible de <If(GreaterThan(IntegerParameter(1),0))>retourner dans votre Monde d'origine<Else/>voyager vers un autre centre de traitement de données</If>. Ce personnage fait actuellement partie d'une équipe.
+Autres options
+Obtention des données d'un personnage
+Si l'affichage des données du personnage a été simplifié pour faciliter le processus de connexion, cette commande vous permet d'obtenir les données nécessaires pour un changement de nom ou la modification d'un personnage après utilisation d'un philtre d'illusion.
+Les données nécessaires à l'affichage de ce personnage vont être téléchargées depuis le serveur. Continuer<Indent/>?
+Obtention des données du personnage...
+Veuillez obtenir les données de ce personnage avant de le renommer.
+Veuillez obtenir les données de ce personnage avant de renommer un servant.
+Vous devez renommer ce personnage pour vous connecter avec. Veuillez d'abord obtenir ses données.
+Pour vous connecter avec ce personnage, vous devez renommer un ou plusieurs servants. Veuillez d'abord obtenir les données du personnage.
+Vous allez désormais retourner dans votre Monde d'origine.\nVotre personnage apparaîtra près de l'éthérite de sa ville de départ.
+Pour voyager vers un autre Monde avec ce personnage, vous devez d'abord retourner dans votre Monde d'origine et le renommer.
+Pour voyager vers un autre Monde avec ce personnage, vous devez d'abord retourner dans votre Monde d'origine et renommer un ou plusieurs servants.
+Le voyage vers le Monde <Highlight>StringParameter(1)</Highlight> n'a pas pu être effectué, faute d'une connexion préalable à un centre de traitement de données de la même région.\nVeuillez retourner à l'écran titre et sélectionner un des centres de traitement de données de la région <Highlight>StringParameter(2)</Highlight> lors du choix de personnage. Vous pourrez ensuite utiliser le voyage inter-Monde ou entre centres de traitement de données pour vous rendre dans le Monde <Highlight>StringParameter(1)</Highlight>.
+Le nombre maximum de personnages à votre disposition a été atteint pour les centres de traitement de données de la région <Highlight>StringParameter(2)</Highlight>.\nPour vous rendre dans un Monde dans un centre de traitement de données d'une région autre que celle de votre Monde d'origine, vous devez avoir la possibilité d'y créer au moins un personnage. Veuillez ajuster le nombre de personnages que vous possédez dans la région <Highlight>StringParameter(2)</Highlight> au préalable.
+La précédente déconnexion de ce personnage ne s'était pas faite correctement. Veuillez patienter un instant avant de pouvoir utiliser le sous-menu à nouveau.
+Le personnage joué au moment de votre dernière déconnexion n'a pas pu être trouvé sur ce centre de traitement de données.\nVeuillez vous connecter à un autre centre de traitement de données.
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Ce Monde est actuellement encombré. Il est donc impossible de s'y connecter avec un personnage dont ce n'est pas le Monde d'origine et de poursuivre les missions entamées.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSi vous abandonnez la mission en cours, vous pourrez à nouveau vous connecter à votre Monde d'origine.\nVoulez-vous quitter la mission en cours<Indent/>?
+Le processus d'abandon de la mission en cours va être entamé.\nVeuillez patienter.
+Abandon de la mission en cours.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Ce processus prend environ 5 minutes.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nVeuillez patienter suffisamment longtemps avant de vous connecter à un autre Monde.
+Le processus d'abandon de la mission n'est pas encore terminé.\nMerci de bien vouloir patienter.
+J'ai compris.
+Le voyage vers le Monde <Highlight>StringParameter(1)</Highlight> n'a pas pu être effectué car une mise à jour des données du compte de service est nécessaire.\nVeuillez retourner à l'écran titre et sélectionner un des centres de traitement de données de la région <Highlight>StringParameter(2)</Highlight> lors du choix de personnage. Vous pourrez ensuite utiliser le voyage inter-Monde ou entre centres de traitement de données pour vous rendre dans le Monde <Highlight>StringParameter(1)</Highlight>.
+Il ne sera plus possible de se connecter aux Mondes du centre de traitement de données en cloud après la fin du test de charge du serveur, et tous les personnages et servants qui y ont été créés seront supprimés. Nous vous remercions de votre compréhension.
+Version du programme<Indent/>: <Highlight>StringParameter(1)</Highlight>
+FFXIV<Indent/>: <Highlight>StringParameter(1)</Highlight>
+EX<Value>IntegerParameter(1)</Value><Indent/>: <Highlight>StringParameter(2)</Highlight>
+Signes distinctifs
+Signes distinctifs
+Tatouages
+Boucles d'oreilles
+Couleur des tatouages
+Couleur des boucles d'oreilles
+Contour de l'iris
+Écailles et autres
+Couleur du contour de l'iris
+Tatouages
+Couleur des tatouages
+Signes distinctifs
+Longueur des crocs
+Tatouages
+Couleur des tatouages
+Voulez-vous quitter la queue<Indent/>?
+Votre personnage a été déconnecté après une période d'inactivité prolongée.
+<UIForeground>F201FE</UIForeground><UIGlow>F201FF</UIGlow>Pour sélectionner cette race, l'enregistrement de l'extension “<Sheet(ExVersion,IntegerParameter(1),0)/>” est nécessaire.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+RGB<Indent/>: <Value>IntegerParameter(1)</Value>,<Value>IntegerParameter(2)</Value>,<Value>IntegerParameter(3)</Value>
+Tank
+ 
+Le tank défend les autres membres d'équipe en mettant à profit\nsa défense de fer pour encaisser les attaques ennemies.\nAu cours de son évolution, il obtient des actions lui permettant\nd'attirer toujours plus efficacement l'attention des ennemis sur\nlui tout en augmentant sa défense.\n\nLes classes de départ de ce rôle sont celles de gladiateur et\nde maraudeur. Elles peuvent ensuite évoluer en jobs tels que\npaladin, guerrier, chevalier noir ou pistosabreur.
+Soigneur
+ 
+Le soigneur guérit et ressuscite les autres membres d'équipe.\nAu cours de son évolution, il demeure limité dans ses\npossibilités d'attaque, mais il obtient des actions lui permettant\nd'apporter également son soutien grâce à des altérations\nd'état bénéfiques.\n\nLa classe de départ de ce rôle est celle d'élémentaliste. Elle peut\nensuite évoluer en jobs tels que mage blanc, érudit, astromancien\nou sage. En outre, le job d'érudit requiert d'avoir pratiqué la \nclasse de DPS d'arcaniste.
+DPS
+ 
+Le DPS est préposé à infliger un maximum de dégâts aux ennemis.\nDes trois rôles, c'est celui qui dispose de la force de frappe la plus\nélevée. Au cours de son évolution, il obtient des actions lui permettant\nde varier ses attaques et d'augmenter encore davantage leur puissance.\n\nLes classes de départ de ce rôle sont celles de pugiliste, de maître d'hast,\nd'archer, d'occultiste et d'arcaniste. Elles peuvent ensuite évoluer en jobs\ntels que moine, chevalier dragon, ninja, samouraï, faucheur, rôdeur vipère,\nbarde, machiniste, danseur, mage noir, invocateur, mage rouge, pictomancien\nou mage bleu.\n\nCe rôle est divisé en trois catégories principales : les DPS de mêlée,\nles DPS physiques à distance qui combattent avec un arc ou une arme à feu,\net les DPS magiques qui lancent des sorts à distance.
+Choisissez la race et le sexe de votre personnage.
+Choisissez l'ethnie de votre personnage.
+Choisissez le sexe de votre personnage.
+Choisissez l'apparence de votre personnage.
+Choisissez la date de naissance de votre personnage.\n\n<UIForeground>02</UIForeground><UIGlow>25</UIGlow>Cette date n'aura aucune influence sur le déroulement de l'aventure.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Choisissez la divinité de votre personnage.\n\n<UIForeground>02</UIForeground><UIGlow>25</UIGlow>Ce choix n'aura aucune influence sur le déroulement de l'aventure.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Choisissez votre classe.
+Choisissez votre Monde de jeu parmi la liste\ndes groupements de chaque région.
+Nommez votre personnage.
+Renommez votre personnage.
+Voir votre personnage dans la tenue des servants. Les servants que vous engagerez au cours du jeu seront habillés ainsi.
+Voir votre personnage dans l'équipement spécifique de sa race, qu'il portera au début du jeu.
+Voir votre personnage dans l'équipement du job associé à sa classe de départ (à partir de l'écran du choix de classe).
+Voir votre personnage dans les sous-vêtements qu'il porte sous son équipement au début du jeu.
+Voir votre personnage en position debout et immobile.
+Voir votre personnage prendre des poses diverses.
+Voir votre personnage sur un fond éthéré.
+Voir votre personnage dans un décor forestier.
+Voir votre personnage dans une maison.
+Quitter la création de personnage et retourner à l'écran de sélection des personnages.\nTous les choix seront perdus.
+Voir votre personnage dans un décor méridional.
+Voir votre personnage dans un décor désertique.
+Calendrier éorzéen
+Une année éorzéenne suit la révolution de la lune, Menphina,\nautour des deux pôles astral et ombral d'Hydaelyn, chacun sous\nl'influence à tour de rôle d'un des six éléments.\nLes Éorzéens décomposent donc une année en douze lunes.\n\nLa date réelle est indiquée en bas.
+<Clickable(<Sheet(ClassJob,IntegerParameter(1),0)/>)/> nv <Value>IntegerParameter(2)</Value>
+
+Ouvrir la configuration système.
+Changer l'éclairage et la tranche horaire du décor.
+Changer la météo du décor.
+Ajuster les options caméra.
+La cité de Limsa Lominsa se trouve sur les côtes méridionales de l'île de\nVylbrand, dans la mer de Rhotano. La ville s'étale également sur plusieurs \npetites îles alentour, reliées entre elles par des ponts d'un blanc éblouissant. \nVue de la mer, l'architecture limséenne est d'une beauté et d'une élégance à \ncouper le souffle, et les bardes y ayant voyagé la surnommèrent "le Voile de \nLlymlaen", en référence à la Déesse de la navigation, vénérée dans la région. \nSes industries les plus florissantes sont la pêche, la construction navale, la \nmétallurgie et le trafic maritime. L'Amiral, meneur choisi parmi les citoyens, \ndirige une formidable armada. Bien que la ville maîtrise la quasi-totalité des \nmers éorzéennes, les continuelles exactions des pirates sont une injure à la \npuissance limséenne.
+À l'est du continent d'Aldenard s'étend une immense forêt ombreuse aux arbres\ncentenaires et parcourue d'innombrables cours d'eau. C'est en son sein que se\ncache la cité de Gridania. Les bâtiments construits en bois sont en parfaite\nharmonie avec l'environnement sylvestre et de nombreux moulins à eau\nfournissent l'énergie nécessaire aux habitants. Ces derniers protègent la forêt\net plusieurs unités de gardes, comme les célèbres vigiles sombres, patrouillent\njour et nuit pour assurer sa sécurité.
+Ul'dah
+La région méridionale du continent d'Aldenard est un désert rocheux au milieu\nduquel trône la cité d'Ul'dah. Des combats de gladiateurs aux jeux du casino,\nles distractions ne font jamais défaut dans cette ville. Elle prospère également\ngrâce au commerce, à l'exploitation des mines de la région et à l'industrie\ntextile. Officiellement, c'est une dynastie royale qui est à la tête de la cité,\nmais le pouvoir réel est détenu par une oligarchie composée des six\npersonnages les plus riches et les plus puissants de la ville, surnommés le\nCartel des Scorpions. Nald'thal est le dieu protecteur d'Ul'dah. Deux temples\nlui sont consacrés, respectivement à l'est et à l'ouest de la ville, à l'image de\nses deux visages qui contemplent chacun l'un des aspects de l'existence.
+Les lettres de l'alphabet latin standard peuvent être utilisées, ainsi que l'apostrophe et le tiret. Le prénom et le nom doivent comporter entre 2 et 15 caractères chacun, mais le total ne doit pas dépasser 20 caractères. L'apostrophe et le tiret ne peuvent pas être utilisés en initiale ou à la suite.<If(Equal(PlayerParameter(75),7))>\n* Champ de saisie sélectionné<Indent/>: <CommandIcon(11)/> Activer le <66>2A</66><Else/></If>
+Les lettres de l'alphabet latin standard peuvent être utilisées, ainsi que l'apostrophe et le tiret. Le surnom doit comporter entre 3 et 20 caractères. L'apostrophe et le tiret ne peuvent pas être utilisés en initiale ou à la suite.<If(Equal(PlayerParameter(75),7))>\n* Champ de saisie sélectionné<Indent/>: <CommandIcon(11)/> Activer le <66>2A</66><Else/></If>
+Voir votre personnage dans son équipement actuel. Le visage et les cheveux peuvent être masqués en fonction du couvre-chef arboré.
+Voir votre personnage sur un fond éthéré noir et bleu.
+Voir votre personnage dans un décor forestier.
+Voir votre personnage dans une maison.
+Abandonner la modification du personnage et annuler tous les changements.
+Voir votre personnage dans un décor méridional.
+Voir votre personnage dans un décor désertique.
+Jouer
+Quitter
+Configuration système
+Film d'introduction
+Mondes
+Film d'introduction
+A Realm Reborn
+Retour
+Choix du personnage
+Vidéos et écrans-titres
+Heavensward
+Stormblood
+Shadowbringers
+Race
+Ethnie
+Date de naissance
+Divinité
+Classe
+Lieu
+Monde visité
+Endwalker
+Dawntrail
+Liste des Mondes
+Nouveau personnage
+Personnages sauvegardés
+Liste des Mondes par groupement
+Liste des Mondes
+Prénom
+Nom
+Modifier
+Nom du personnage
+Renommez votre personnage.
+Nom du servant
+Renommez votre servant.
+Utiliser le générateur pour créer automatiquement un nom <Switch(IntegerParameter(2))><Case(1)>masculin</Case><Case(2)>féminin</Case></Switch> dans la tradition de l'ethnie choisie (<Switch(IntegerParameter(2))><Case(1)><Sheet(Tribe,IntegerParameter(1),0)/></Case><Case(2)><Sheet(Tribe,IntegerParameter(1),1)/></Case></Switch>).\nLe nom créé sera bien sûr modifiable.
+Utiliser des données de création sauvegardées<Indent/>?
+Vous avez choisi de jouer sur le Monde “<Highlight>StringParameter(1)</Highlight>”. Confirmer<Indent/>?
+Changer
+Revenir
+Accepter
+Annuler
+Quitter
+Rafraîchir
+Création de personnage
+Modification du personnage
+Licence
+Paramètres
+Informations d'installation
+Pose
+Statique
+Dynamique
+Émotions
+Tenue
+Ethnique
+Job
+Sous-vêtements
+Habits de servant
+Équipement
+Décor
+Aube
+Journée
+Soir
+Nuit
+Journée
+Nuit
+Sans couvre-chef
+Voir votre personnage sans couvre-chef, boucles d'oreilles, collier, lunettes ou autres accessoires de visage afin que les yeux et les cheveux soient visibles.
+Éclairage 1
+Éclairage 2
+Nom du personnage
+Prénom
+Nom de famille
+Valider
+Le prénom et le nom peuvent comporter jusqu'à 15 caractères chacun, mais le total ne doit pas dépasser 20 caractères.\n\nUn nom entièrement identique à celui d'un personnage existant ne peut être utilisé\n\nLes lettres de l'alphabet latin standard peuvent être utilisées, ainsi que l'apostrophe.
+Utiliser le générateur pour créer automatiquement un nom <Switch(IntegerParameter(2))><Case(1)>masculin</Case><Case(2)>féminin</Case></Switch> dans la tradition de l'ethnie choisie (<Switch(IntegerParameter(2))><Case(1)><Sheet(Tribe,IntegerParameter(1),0)/></Case><Case(2)><Sheet(Tribe,IntegerParameter(1),1)/></Case></Switch>).\nLe nom créé sera bien sûr modifiable.
+Actuel
+Nouveau
+Opaque
+Translucide
+Couleur des yeux
+Yeux vairons
+Apparence aléatoire
+Incolore
+Couleur des cheveux
+Mèches colorées
+Temps de réponse
+Réinitialiser l'apparence
+Motif
+Inverser
+Chargement de données de création
+Des données de création de personnage ont été détectées.\nChoisissez les données que vous souhaitez importer.
+Création
+Contenu
+Ethnie/sexe
+Aucune donnée sauvegardée n'a été détectée.
+“<Sheet(ExVersion,IntegerParameter(5),0)/>” est nécessaire à la lecture des données d'apparence du personnage <Switch(IntegerParameter(4))><Case(1)><Sheet(Tribe,IntegerParameter(3),0)/> ♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(3),1)/> ♀</Case></Switch> de l'emplacement n°<Value>IntegerParameter(2)</Value> créées le <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> à <Value>TopLevelParameter(218)</Value>h<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue>.
+Sauvegarde de données de création
+Choisissez l'emplacement de la sauvegarde.
+Création
+Contenu
+Ethnie/sexe
+Les données de création de personnage “<Switch(IntegerParameter(2))><Case(1)><Sheet(Tribe,IntegerParameter(1),0)/> ♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(1),1)/> ♀</Case></Switch>” seront temporairement sauvegardées dans l'emplacement n°<Value>IntegerParameter(3)</Value>.
+Commentaire personnel
+Enregistrer
+Annuler
+Les données du personnage <Switch(IntegerParameter(4))><Case(1)><Sheet(Tribe,IntegerParameter(3),0)/> ♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(3),1)/> ♀</Case></Switch> de l'emplacement n°<Value>IntegerParameter(2)</Value> créées le <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> à <Value>TopLevelParameter(218)</Value>h<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> vont être chargées.
+OK
+Annuler
+Les données du personnage <Highlight>StringParameter(2)</Highlight> (<Switch(IntegerParameter(4))><Case(1)><Sheet(Tribe,IntegerParameter(3),0)/> ♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(3),1)/> ♀</Case></Switch>) qui se trouvait sur le Monde <Highlight>StringParameter(1)</Highlight> de la version 1.0 vont être chargées.
+Les données de personnage <Switch(IntegerParameter(4))><Case(1)><Sheet(Tribe,IntegerParameter(3),0)/> ♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(3),1)/> ♀</Case></Switch> de l'emplacement temporaire n°<Value>IntegerParameter(2)</Value> de la version 1.0 vont être chargées.
+Les données du personnage <Switch(IntegerParameter(4))><Case(1)><Sheet(Tribe,IntegerParameter(3),0)/> ♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(3),1)/> ♀</Case></Switch> de l'emplacement n°<Value>IntegerParameter(2)</Value> créées le <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> à <Value>TopLevelParameter(218)</Value>h<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> vont être écrasées. Confirmer<Indent/>?
+(Version 1.0)
+(Version β)
+(Benchmark)
+Date<Indent/>: <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value>
+Sauvegarde n°<Value>IntegerParameter(1)</Value>
+<Switch(IntegerParameter(2))><Case(1)><Sheet(Tribe,IntegerParameter(1),0)/> ♂</Case><Case(2)><Sheet(Tribe,IntegerParameter(1),1)/> ♀</Case></Switch>
+Sauvegarder les données de création de personnage avant de continuer<Indent/>?\nVous pourrez ainsi entamer la création d'un autre personnage en utilisant les mêmes paramètres.
+Oui
+Non
+Format de fichier incorrect ou données corrompues.\nImpossible de charger les données de personnage.
+OK
+Les données de l'emplacement choisi vont être chargées.\nLes données de la création en cours seront alors perdues. Continuer<Indent/>?
+Oui
+Non
+Données sauvegardées.
+La sauvegarde a échoué.
+OK
+Voulez-vous sauvegarder les données actuelles<Indent/>? Les données pourront être chargées ultérieurement depuis le menu Création de personnage. Il sera également possible de les charger dans la version commerciale de FINAL FANTASY XIV.
+Données non prises en charge
+Les données de création de l'emplacement n°<Value>IntegerParameter(2)</Value> créées le <Time(IntegerParameter(1))/><Value>TopLevelParameter(219)</Value>.<Value>TopLevelParameter(221)</Value>.<Value>TopLevelParameter(222)</Value> à <Value>TopLevelParameter(218)</Value>h<TwoDigitValue>TopLevelParameter(217)</TwoDigitValue> ne sont pas prises en charge par cette version du programme et vont être écrasées. Confirmer<Indent/>?
+Vidéos
+A Realm Reborn
+Heavensward
+Stormblood
+Shadowbringers

@@ -1,0 +1,484 @@
+Die Technik und Systeme können schon bald wiederhergestellt werden.\nBringt eure jeweiligen Missionen gewissenhaft zu Ende!
+Die Wiederherstellung war erfolgreich<Indent/>- gute Arbeit!\nHiermit ist der Alarm beendet.
+Wiederherstellung in Sicht. Der Alarm wurde herabgestuft.\nAlle zurück auf ihre Posten, um den Rest kümmert sich das Projektkomitee.
+Anzahl gefischter Beute
+Arten gefischter Beute
+Aktuelle Punktzahl
+<Clickable(<SheetDe(Item,5,IntegerParameter(1),2,4,1)/>)/> synthetisiert
+<Clickable(<SheetDe(Item,5,IntegerParameter(1),2,4,1)/>)/> gesammelt
+<Clickable(<SheetDe(Item,5,IntegerParameter(1),2,4,1)/>)/> gefischt (<If(Equal(IntegerParameter(2),1))>groß<Else/>klein</If>)
+Bei <SheetDe(EObj,2,IntegerParameter(1),1,3,1)/> abliefern
+TEILNEHMEN
+Einsatzbeitrag
+Anzahl <SheetDe(Item,5,IntegerParameter(1),2,2,1)/> in Besitz
+Anzahl der Sammelstellen
+Stellarmissionen abschließen
+<Clickable(<SheetDe(Item,5,IntegerParameter(1),2,4,1)/>)/> raffiniert
+<Clickable(<SheetDe(Item,5,IntegerParameter(1),2,4,1)/>)/> gesammelt
+<Sheet(Status,IntegerParameter(1),0)/> Stapel
+Erfolgssträhne
+Wertungs-Multiplikator: <Value>IntegerParameter(1)</Value> %
+[Missionsboni]
+Zeitlimit: + <Value>IntegerParameter(1)</Value>:<TwoDigitValue>IntegerParameter(2)</TwoDigitValue>
+SP: + <Value>IntegerParameter(1)</Value>
+<Sheet(Action,IntegerParameter(1),0)/>: + <Value>IntegerParameter(2)</Value>
+Wertungs-Multiplikator: + <Value>IntegerParameter(1)</Value> %
+Wachstumsmittel übrig
+Höchstwertung: <Format(IntegerParameter(1),FF022C)/>
+Mecha-Einsatz eingeleitet!\nZersplittere mit deinem Sternenläufer die korrumpierten Riesenkristalle!
+Bei diesem Einsatz geht es darum, die korrumpierten Riesenkristalle zu zersplittern und das dabei anfallende Abfallmaterial zur Wiederverwertung aufzusammeln.
+Die Riesenkristalle sind zwar äußerst hart und widerstandsfähig, mit der Ausstattung deines Mechas sollte das aber keinerlei Probleme darstellen!
+Sobald du den Einsatzort erreichst und alle Vorbereitungen abgeschlossen sind, geht es los. Und pass bloß auf, dass du dich nicht zu weit entfernst, verstanden?\nSonst nehme ich dir deine Einsteigebestätigung gleich wieder ab!
+Vielen Dank für deine selbstlose Teilnahme am Mecha-Einsatz.\nEs gilt, mithilfe des Kosmobohrers korrumpierte Kristalle zu zersplittern!
+Ein verstecktes Ziel wurde offengelegt!\nAn alle Sternenläufer: Uneingeschränkte Eliminierung einleiten!
+Wir stehen bei 50 % der erstrebten Menge.\nMacht nur so weiter, dann gelangen wir an mehr als genügend Materialien!
+90 % der erstrebten Menge konnte schon zersplittert werden!\nNicht mehr lang und dann können wir Feierabend machen!
+Einsatz erfolgreich! Saubere Arbeit, allesamt!\nEin gewaltiger Beitrag zum Projekt, der nur dank der Tapferkeit und der Mühen von jedem von euch möglich gemacht wurde!
+Das kann doch nicht ...!? Fehlschlag ...\nAlle bitte wieder zurück auf ihre gewohnten Posten ...
+Ein Magnetsturm steht kurz bevor ...\nDer könnte unsere ganze Technik durcheinanderbringen. Macht euch gefasst!
+Ein Magnetsturm beeinträchtigt unsere Gerätschaften. Alarmstufe Rot!\nAlle Projektteilnehmer sind aufgerufen, Notfallgüter und Materialien zur Wiederherstellung aufzutreiben!
+Die Beleuchtung in Piercingways Tunnel ist teilweise wiederhergestellt.\nWeiter so und schon bald sind wir der Situation Herr!
+Die Beleuchtung in Piercingways Tunnel ist größtenteils wiederhergestellt.\nNur noch ein bisschen mehr und dann sind wir wieder im Spiel!
+Bei diesem Einsatz geht es um die Terminierung von Chlorophos-Fungi.\nWenn nicht schnellstmöglich etwas unternommen wird, bringen die mit ihrem Gift noch das ganze Projekt ins Straucheln.
+Mit dem Klingenlauf deines Sternenebners sollten sich die Fungi pulverisieren lassen.\nJe nachdem kannst du es auch mit dem Aero-Schnetzler des Mechas versuchen.
+Sobald du den Einsatzort erreichst und alle Vorbereitungen abgeschlossen sind, geht es los. Und pass bloß auf, dass du dich nicht zu weit entfernst, verstanden?\nSonst nehme ich dir deine Einsteigebestätigung gleich wieder ab! 
+Einsatzbeginn!\nVernichtet mit den Sternenebnern die verdammten Riesenfungi!
+Vielen Dank für deine selbstlose Teilnahme am Mecha-Einsatz.\nVersuche mit dem Kosmobrenner so viele Fungi wie möglich zu erwischen! 
+Ein verstecktes Ziel wurde offengelegt!\nAn alle Sternenebner: Uneingeschränkte Eliminierung einleiten!
+50 % sind geschafft!\nMit genau dieser Zerstörungswut halten wir die Pilzseuche schon bald ganz sicher auf!
+90 %!\nNicht mehr lang und dann war's das für die Dinger und ihre Giftsporen!
+Einsatz erfolgreich! Saubere Arbeit, allesamt!\nEin gewaltiger Beitrag zum Projekt, der nur dank der Tapferkeit und Mühen von jedem von euch möglich gemacht wurde!
+Das kann doch nicht ...!? Fehlschlag ...\nAlle bitte wieder zurück auf ihre gewohnten Posten ...
+Die Erweiterung der Mondtor-Station ist fertig!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Der Kosmozapper ist fertig!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Die Habitationsmodule sind fertig!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Als Nächstes steht der Kosmoport auf dem Plan!\nIm Infrastruktur-Index gibt es alle Einzelheiten. Ein Blick lohnt sich!
+Sowohl die Habitationsmodule als auch der Kosmoport sind fertig!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Der Sternenhangar ist fertig überarbeitet!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Der nordwestliche Radius des Kosmozappers ist fertig!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Der südöstliche Radius des Kosmozappers ist fertig!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Die Aushubarbeiten des Tunnels sind zur Hälfte abgeschlossen!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und ein zweites Gemeinschaftsprojekt für die nächste Etappe steht auch schon bald an.\nIm Infrastruktur-Index gibt es alle Einzelheiten. Ein Blick lohnt sich!
+Piercingways Tunnel ist fertig!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt
+Der südwestliche Radius des Kosmozappers ist fertig!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Die Erweiterung der Mondtor-Station ist fertig und grandios!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Die Energisierungswerke sind fertig!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Als Nächstes stehen die Hydrofizierungswerke auf dem Plan!\nIm Infrastruktur-Index gibt es alle Einzelheiten. Ein Blick lohnt sich!
+Sowohl die Energisierungswerke als auch die Hydrofizierungswerke sind fertig!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Der Sternenhangar ist fertig überarbeitet!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Als Nächstes steht der Kosmoport auf dem Plan!\nIm Infrastruktur-Index gibt es alle Einzelheiten. Ein Blick lohnt sich!
+Sowohl Sternenhangar als auch Kosmoport sind fertig überarbeitet!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Die Aushubarbeiten des Lifts sind zur Hälfte abgeschlossen!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und ein zweites Gemeinschaftsprojekt für die nächste Etappe steht auch schon bald an.\nIm Infrastruktur-Index gibt es alle Einzelheiten. Ein Blick lohnt sich!
+Der Nadir-Lift ist fertig!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Der unterirdische Radius des Kosmozappers im Lunaren Nadir ist fertig!\nDanke für die hoppeltastische Hilfe!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Die Erweiterung der Mondtor-Station ist fertig und unvorstellbar toll!\nDanke für all die hoppeltastische Hilfe bisher!<Unknown17/>Und dem Infrastruktur-Index wurde übrigens auch ein neuer Index-Artikel von Reportingway hinzugefügt!
+Meteorschauer!\nAbstürze in und um Sinus Ardorum sind nicht auszuschließen. Bleibt wachsam!
+Anzeichen von Sporenaufkommen wurden aufgezeichnet.\nEs wird empfohlen, wenn möglich, die Arbeit fürs Erste zu unterbrechen.
+Magnetsturm beeinträchtigt Sinus Ardorum - Alarmstufe Rot!\nUmgehende Wiederherstellung hat oberste Priorität!
+Ein Meteorschauer hat die Kosmopforte getroffen - Alarmstufe Rot!\nInspektion des Schadens sowie umgehende Wiederherstellung haben Vorrang!
+Gasaustritt aufgrund von abgestürztem Meteor festgestellt - Alarmstufe Rot!\nSchadensinspektion notwendig. Wiederhole: Schadensinspektion notwendig!
+An der Kosmopforte tritt Sporennebel auf - Alarmstufe Rot!\nInspektion auf mögliche Ausbreitung von Seuchenpilz angefordert!
+Die Kosmopforte ist in Sporennebel gehüllt - Alarmstufe Rot!\nRestlose Vernichtung der Fungi ist imperativ!
+Packt die Kristallsplitter in einen der Feldsucher!\nBessere Unterstützung können wir den Sternenläufern nicht bieten!
+Packt die Fungus-Asche in einen der Feldsucher!\nBessere Unterstützung können wir den Sternenläufern nicht bieten!
+Genug Materialien für Wiederherstellung zusammen!\nWer kann, hilft zur Aufstockung der Vorräte bitte noch weiter!
+Genug Materialien für die Reparatur der Tunnelbeleuchtung zusammen!\nJetzt geht es ans Aufstocken der Vorräte in der westlichen Mondtor-Station.
+Die verlorenen Vorräte sind genügend aufgestockt.\nWer kann, kümmert sich bitte um die nötigen Materialien für die Reparatur der Tunnelbeleuchtung!
+Benötigte Materialienmenge konnte beschafft werden.\nWer kann, hilft bitte bei der Suche nach den Drohnen im Norden.
+Die Drohnensuche war erfolgreich!\nJetzt geht es an die Materialbeschaffung im Süden der Station.
+Die Meteoritenbeseitigung war erfolgreich!\nWer kann, hilft bitte bei der Materialbeschaffung im Norden.
+Genügend Materialien für die Sternenmobil-Situation zusammen!\nAls Nächstes bitte bei der Meteoritenbeseitigung im Südwesten der Station anpacken!
+Genügend Materialien für den Gasaustritt zusammen!\nAls Nächstes benötigen wir schnell Hilfsgüter für die Betroffenen.
+Genügend Hilfsgüter für Betroffene zusammen!\nEs fehlt aber noch an Materialien für den Gasaustritt!
+Genügend Materialien zur Seuchenpilzvernichtung zusammen!\nAls Nächstes muss sich um die Ursache des Sporennebels gekümmert werden!
+Genügend Proben zur Erforschung des Sporennebels zusammen!\nWeiter geht es mit der Seuchenpilzvernichtung im Süden von Weddingways Traugarten.
+Materialien für die Kakteenbeseitigung zusammen!\nWer kann, hilft bitte bei den Nutzpilzen im Osten mit!
+Es konnten genügend Nutzpilze gesammelt werden.\nAls Nächstes geht es ab zur Kakteenbeseitigung!
+Notfälle im Süden von Sinus Ardorum und Westen der Mondtor-Station!\nAlarmstufe Rot<Indent/>- Notfalllieferungen angefordert!
+Notfälle im Norden der Mondtor-Station und dem Erdrutschloch!\nAlarmstufe Rot<Indent/>- Notfalllieferungen angefordert!
+Notfälle im Südwesten und Norden der Mondtor-Station!\nAlarmstufe Rot<Indent/>- Notfalllieferungen angefordert!
+Notfall in den Tiefen des Lunaren Nadirs!\nAlarmstufe Rot<Indent/>- Notfalllieferungen angefordert!
+Notfälle im Norden der Mondtor-Station und Südosten von Sinus Ardorum!\nAlarmstufe Rot<Indent/>- Notfalllieferungen angefordert!
+Notfall im Osten von Sinus Ardorum!\nAlarmstufe Rot<Indent/>- Notfalllieferungen angefordert!
+Die Reparaturen an den Tunnelanlagen und unseren Maschinen kommen gut voran.\nWir brauchen jetzt noch mehr Material, um Lagerengpässen vorzubeugen.
+Die Bergung des Äthers und der Drohnen verläuft reibungslos.\nWir benötigen jetzt neue Materialvorräte, um unser Lager aufzufüllen!
+Die Zertrümmerung der Meteoriten und die Reparatur des Sternenmobils kommen gut voran.\nJetzt bitten wir um Materialnachschub, um unser Lager aufzufüllen!
+Wir haben die Schäden, die durch das Austreten von unterirdischen Gasen verursacht wurden, begrenzt.\nJetzt benötigen wir neue Materialien, um unser Lager aufzufüllen!
+Die Ausrottung der Giftpilze sowie die Bewältigung der durch die Sporenwolke verursachten Schäden machen gute Fortschritte.\nWir benötigen jetzt Materialien und Proben, um unser Lager aufzufüllen!
+Die Ausrottung mutierter Arten und das Sammeln von essbaren Pilzen kommen gut voran.\nWir bitten nun um Materialvorräte, um unser Lager wieder aufzufüllen!
+Wir haben in der Nähe der Schreienden Krümel eine große Anzahl korrupter Kristalle gesichtet!
+Die Kristalle müssen zerstört und alle Splitter eingesammelt werden.\nSie sind eine wertvolle Ressource für die Basis.
+Schickt die Sternenläufer aus, um die Zertrümmerungs- und Sammelarbeiten auszuführen!\nInhaber eines Antragstickets werden aufgefordert, sich als Pilot zu bewerben.
+Chlorophos-Fungus, dessen Sporen hochgiftig sind, verbreitet sich in bedrohlichem Ausmaß bei der Pilzstube!
+Wenn wir nichts unternehmen, setzen sich die Sporen an den für die interstellare Erkundung vorgesehenen Geräten fest.\nDies wäre eine Gefahr für unser gesamtes Projekt!
+Schickt die Sternenebner aus, um die Zerstörung auszuführen!\nInhaber eines Antragstickets werden aufgefordert, sich als Pilot zu bewerben.
+Bei diesem Einsatz geht es um die Förderung von Phaennit.\nUnter den Stränden der Glassteinküste wurden reiche Vorkommen entdeckt.
+Die Förderung des Minerals erfordert enorme Energiemengen. \nAls Erstes wollen wir, dass du den Sternensauger benutzt, um Elektroionen aus der Umgebung zu absorbieren und so für eine geeignete Spannung zu sorgen.
+Sobald genügend Ionenenergie gespeichert wurde, kannst du den Schleppstrahl nutzen, um das Phaennit abzubauen!
+Mecha-Einsatz eingeleitet!\nFördere mit deinem Sternenläufer die Mineralvorkommen!
+Vielen Dank für deine selbstlose Teilnahme am Mecha-Einsatz.\nEs gilt, mithilfe des Kosmobohrers die Mineralvorkommen zu fördern!
+Pack das geförderte Phaennit in einen der Feldsucher!\nBessere Unterstützung können wir den Sternenläufern kaum bieten.
+Ein verstecktes Ziel wurde offengelegt!\nIonenenergie mit dem Sternensauger einsammeln!
+50 % des Förderziels erreicht!\nWeiter so, dann haben wir bald genug Phaennit.
+90 % des Förderziels erreicht!\nBald haben wir die gewünschte Menge an Phaennit.
+Einsatz erfolgreich! Saubere Arbeit, allesamt!\nBesonderer Dank geht raus an alle Piloten und fleißigen Helfer.
+Der Einsatz ist leider fehlgeschlagen ...\nAber ich danke allen Beteiligten für ihre Bemühungen!
+Ein neuer Einsatz: Sammelt verfestigtes Glas in der Kühlnarbe!\nGlas ist eine wertvolle Ressource mit großem Nutzen für unser Projekt.
+Dieses Gerät wurde so modifiziert, dass es Elemente aller Art effizient zerkleinern kann. \nSetzt es ein, um große Glasbrocken zu zerkleinern und zu bergen.
+Der Einsatz beginnt, sobald der Zielort erreicht ist.\nAchtung: Während des Einsatzes darf das Gelände nicht verlassen werden!
+Mecha-Einsatz eingeleitet!\nZersplittere mit deinem Sternenebner das verfestigte Glas!
+Wir bitten die Helfer, das zerkleinerte Glas mit dem Kosmosauger einzusammeln.
+Packt das gesammelte Glas in einen der Feldsucher!\nBessere Unterstützung können wir den Sternenebnern nicht bieten!
+Ein verstecktes Ziel wurde offengelegt!\nAn alle Sternenebner: Sofortige Zerkleinerung einleiten!
+50 % des Förderziels erreicht!\nWeiter so, dann haben wir bald genug.
+90 % des Förderziels erreicht!\nBald haben wir die gewünschte Menge an Material.
+Einsatz erfolgreich! Damit ist die Entwicklung von Phaenna einen bedeutenden Schritt vorangekommen.\nBesonderer Dank geht raus an alle Piloten und fleißigen Helfer.
+Der Einsatz ist leider fehlgeschlagen ...\nAber ich danke allen Beteiligten für ihre Bemühungen!
+Die Situation bleibt angespannt, aber eine Lösung ist in Sicht.\nIch bitte alle Helfer, ihre Arbeiten gewissenhaft zu Ende zu bringen!
+Die Probleme wurden gelöst<Indent/>- gute Arbeit!\nHiermit ist der Alarm beendet.
+Das Problem ist gelöst. Der Alarm wurde herabgestuft.\nAlle zurück auf ihre Posten, um den Rest kümmert sich das Projektkomitee.
+Es wurde ausreichend Material gesammelt!\nWer kann, hilft bei der Aufstockung der Vorräte bitte noch weiter!
+Wir rechnen mit heftigen Gewittern in den Einsatzgebieten.\nEs wird empfohlen, alle Aktivitäten einzustellen, um Maschinen und Werkzeuge zu schützen.
+Eine gewaltige Kältewelle rollt heran!\nZurzeit ist unklar, welche Anomalien dabei auftreten, daher wird zu erhöhter Wachsamkeit aufgerufen!
+Aufgrund dichter Ätherwolken wird Glasregen vorhergesagt.\nWir bitten darum, die Windrichtung im Auge zu behalten.
+Ein heftiges Gewitter wird in Kürze über die Basis hinwegziehen!\nWir benötigen sicher Hilfe, um durch Blitzschlag verursachte Schäden zu beheben.
+Vom Millefiori-Hügel bis in die nordwestliche Region wurden gewaltige Blitze gesichtet!\nWir rufen hiermit den Alarmzustand aus!
+Notfall in der nördlichen Region unseres Erkundungsgebiets!\nWir bitten alle verfügbaren Hilfskräfte, sich schnellstmöglich dorthin zu begeben!
+Notfall in allen Gebieten! Eine starke Kältefront rollt heran!\nWir haben den Alarmzustand ausgerufen und bitten um Unterstützung!
+Der Glasregen hat für Probleme im Kapselgrund gesorgt.\nAlle verfügbaren Hilfskräfte werden gebeten, dort für Materialnachschub zu sorgen.
+Heftiger Glasregen hat in allen Bereichen zu Schäden geführt!\nAlle verfügbaren Hilfskräfte werden gebeten, Hilfsgüter zu besorgen.
+Notfall in der nordöstlichen Region des Erkundungsgebiets!\nEs werden dringend Materiallieferungen benötigt!
+Alarmzustand vom Millefiori-Hügel bis in die nordwestliche Region!\nVor Ort werden dringend Hilfsgüter benötigt!
+Alarmzustand am Kühltunnel und den Slumpingway-Fällen!\nAlle verfügbaren Kräfte werden gebeten, bei der Beschaffung von Hilfsgütern zu helfen.
+Notfall an den Schillerstufen!\nDie Wege in den Kapselgrund sind ebenfalls betroffen<Indent/>...! Fordere dringend Hilfe an!
+Notfall am Kapselgrund!\nEs werden dringend Hilfsgüter erbeten!
+Glasregen hat im Westen und Süden des Erkundungsareals Schäden verursacht!\nWir brauchen Unterstützung an beiden Einsatzorten, und zwar sofort!
+Dank des Beitrags jedes einzelnen Helfers kann der Alarmzustand bald aufgehoben werden.\nWir nehmen weitere Materiallieferungen zur Aufstockung der Vorräte in der Nähe der Glasbläser-Basis entgegen.
+Dank des Beitrags jedes einzelnen Helfers ist bald wieder Normalbetrieb vorgesehen.\nWir nehmen weitere Materiallieferungen zur Aufstockung der Vorräte am Millefiori-Hügel und der Glassteinküste entgegen.
+Dank des Beitrags jedes einzelnen Helfers ist bald wieder Normalbetrieb vorgesehen.\nWir nehmen weitere Materiallieferungen zur Aufstockung der Vorräte im nördlichen Teil des Erkundungsgebiets entgegen.
+Wir nehmen weitere Materiallieferungen zur Aufstockung der Vorräte an den Schillerstufen und im östlichen Teil des Millefiori-Hügels entgegen.
+Der Alarm am Kapselgrund kann in Bälde aufgehoben werden.\nWir nehmen weitere Materiallieferungen zur Aufstockung der Vorräte entgegen.
+Die Schwierigkeiten in den westlichen und südlichen Erkundungsgebieten sind beinahe behoben.\nWir nehmen weiterhin Materiallieferungen zur Aufstockung der Vorräte entgegen.
+Wir haben genügend Materialien für die Reparaturen zusammen.\nWir bitten alle verfügbaren Kräfte, bei der Instandsetzung der Gerätschaften zu helfen.
+Die Instandsetzung der Gerätschaften läuft gut.\nWir bitten darum, bei der Besorgung von Material für die Reparaturarbeiten zu helfen.
+Die Installation der Blitzableiter macht gute Fortschritte.\nWir bitten alle, die es sich leisten können, bei der Inspektion der elektrischen Akkumulatoren der Glassteinküste zu helfen.
+Die Inspektion der Blitz-Akkumulatoren hat wertvolle Daten ergeben.\nJetzt benötigen wir Hilfe bei der Installation von Blitzableitern auf den Anhöhen.
+Wir haben genügend Glas eingesammelt.\nJetzt brauchen wir Hilfe bei den Aufträgen an den Slumpingway-Fällen.
+Die meisten der verhärteten Pflanzen sind abgeholzt.\nWer kann, soll sich zum Kühltunnel begeben und beim Sammeln von Glas helfen.
+Das Sammeln von seltenen Pflanzen und Proben läuft gut.\nJetzt benötigen wir Hilfe beim Austausch der Blitzleiter im Kapselgrund.
+Die Blitzleiter sind fast alle ausgetauscht.\nAls Nächstes brauchen wir Hilfe bei der Besorgung von seltenen Pflanzen und Proben für die Forschung.
+Das zersplitterte Glas stellt keine Bedrohung mehr dar.\nNun suchen wir Experten, die die Wasserqualität begutachten können.
+Wir haben ausreichend Daten über die Qualität des Wassers erhalten.\nWir benötigen aber noch Hilfe bei der Beseitigung des zersplitterten Glases.
+Die durch den Unfall verursachten Schäden sind beinahe alle repariert.\nWer jetzt noch helfen kann, wird gebeten, sich zur Kühldrohnenstation zu begeben.
+Die Schäden durch den Glasregen sind größtenteils behoben.\nWir können aber noch Hilfe bei den Arbeitsmaschinen gebrauchen!
+Wir haben eine ausreichende Menge an Ionenenergie eingesaugt.\nJetzt muss der Schleppstrahl bedient werden!
+Begib dich zum Treibsand-Loch und richte den Schleppstrahl aus, um das Phaennit an die Oberfläche zu befördern!
+Heilige Möhre, das ist aber ein riesiger Brocken Phaennit!\nDie Arbeit hat sich doppelt und dreifach gelohnt!
+Die Verbesserungen an der Glasbläser-Basis sind endlich fertig!\nDa wird einem erst bewusst, dass die Erkundung jetzt richtig angefangen hat!<Unknown17/>Dieser Malmenstein wäre ohne die tatkräftige Unterstützung von außerhalb nie erreicht worden.\nIm Infrastruktur-Index findet sich ein aufschlussreicher Bericht von Kollege Reportingway über das Projekt.
+Mit Freude teilen wir mit, dass der Kosmozapper in der Nähe der Glasbläser-Basis fertig ist!\nVor allem unsere Forscher sind überglücklich, jetzt schneller von A nach B zu kommen!<Unknown17/>Reportingway hat seine Eindrücke bei dieser aufregenden Entwicklung im Infrastruktur-Index zusammengefasst.
+Unsere Wohnmodule sind jetzt bewohnbar!\nGerade auf so einem unwirtlichen Planeten geht nichts über ein weiches Bett!<Unknown17/>Alle Einzelheiten über den Bau hat Reportingway im Infrastruktur-Index vermerkt!
+Unsere Energisierungswerke sind in Betrieb!\nMit ihnen können wir Umgebungsäther in Energie umwandeln und für die Erkundung nutzbar machen!<Unknown17/>Im Infrastruktur-Index finden sich Informationen über künftige Projekte, vor allem über die neuen Hydrofizierungswerke!
+Ich freue mich mitteilen zu können, dass die Hydrofizierungswerke fertiggestellt wurden!\nMit diesen können wir nun unterirdisches Wasser an die Oberfläche befördern und es säubern.<Unknown17/>Kaum ein Projekt war wohl von größerer Bedeutung als die Sicherstellung unseres Trinkwasservorrats.\nWie immer hat Reportingway einen ausführlichen Bericht im Infrastruktur-Index hinterlassen.
+Ausgezeichnete Arbeit bei der Verbesserung des Sternenhangars!\nJetzt können unsere Mecha mit noch größerem Feuereifer ihre Arbeiten verrichten!<Unknown17/>Im Infrastruktur-Index gibt es einen ausführlichen Bericht von Reportingway.
+Der ebene Radius des Kosmozappers ist fertig!\nDie nordwestlichen und südlichen Bereiche sollten sich jetzt deutlich angenehmer erkunden lassen!<Unknown17/>Danke für die hoppeltastische Hilfe!\nDem Infrastruktur-Index wurde übrigens auch ein neuer Artikel von Reportingway hinzugefügt!
+Die Arbeiten an den Kränen in den Kapselgrund sind zur Hälfte erledigt, gute Arbeit bisher!\nDer Weg ist nicht mehr weit bis ganz nach unten, nehmt also noch mal alle Kräfte zusammen!<Unknown17/>Wir bereiten uns jetzt auf die zweite Phase des Projekts vor.\nIm Infrastruktur-Index hat es Infos zu den anstehenden Plänen!
+Die Applike-Kräne sind fertiggestellt! Vielen Dank für die stellare Hilfe!\nEndlich können wir den Kapselgrund betreten und all seine Geheimnisse ergründen!<Unknown17/>Einen Bericht über die hervorragenden Leistungen hat Kollege Reportingway im Infrastruktur-Index veröffentlicht.
+Der tiefe Radius des Kosmozappers ist fertig!\nDamit kann die Erkundung des Kapselgrundes richtig durchstarten! Einige Forscher sind schon auf dem Weg.<Unknown17/>Danke für die hoppeltastische Hilfe!\nDem Infrastruktur-Index wurde übrigens auch ein neuer Artikel von Reportingway hinzugefügt!
+Die Erweiterung der Glasbläser-Basis ist fertig und grandios!\nNicht nur wird unsere Erkundung so leichter, auch optisch macht die Basis so langsam ganz schön was her!<Unknown17/>Danke für die hoppeltastische Hilfe!\nDem Infrastruktur-Index wurde übrigens auch ein neuer Artikel von Reportingway hinzugefügt!
+Die Renovierung des Sternenhangars ist fertiggestellt!\nDie neuen Glaselemente bilden die ultimative Kombination aus Form und Funktion!<Unknown17/>Danke für die hoppeltastische Hilfe!\nDem Infrastruktur-Index wurde übrigens auch ein neuer Artikel von Reportingway hinzugefügt!
+Unser erweiterter Kosmoport ist jetzt voll funktionsfähig! Vielen Dank für die Hilfe.\nDamit lässt sich unser Raumschiff ruckzuck laden, und auch weiter entfernte Ziele sind kein Traum mehr!<Unknown17/>Reportingway hat wie immer alle Einzelheiten im Infrastruktur-Index verzeichnet.
+Dank eurer harten Arbeit steht jetzt im Süden eine große Energieplatte!\nMit dieser können wir über das Sonnenlicht Energie erzeugen!<Unknown17/>Aber warum nur eine, wenn wir noch mehr haben können?\nDie Bauarbeiten werden in Kürze im Westen fortgesetzt. Mehr Einzelheiten dazu im Infrastruktur-Index!
+Wir haben jetzt zwei Energieplatten, die ausreichen, um all unsere Träume für Phaenna zu verwirklichen!<Unknown17/>Danke für die hoppeltastische Hilfe!\nReportingway hat einen Bericht darüber verfasst, was eure Bemühungen bewirkt haben. Lest ihn euch unbedingt durch!
+Unser nagelneues Mobilisierungswerk ist einsatzbereit und wir sind es auch!\nDie Drohnen werden sofort mit Tanks voller Kühlmittel losgeschickt!<Unknown17/>Als Nächstes folgt eine Operation der besonderen Art vor: Wir kühlen einen Krater voll geschmolzenem Glas.\nMehr Einzelheiten dazu im Infrastruktur-Index.
+Die Gefahr durch das geschmolzene Glas ist gebannt! Na ja, so halb, um genau zu sein.\nDie Drohnen haben schon mal ganze Arbeit geleistet und den Boden etwas verhärten lassen.<Unknown17/>Da der Krater leicht abgekühlt ist, können wir mit der zweiten Phase der Operation beginnen. Mehr Einzelheiten dazu im Infrastruktur-Index.
+Wir haben es geschafft! Der Krater ist vollständig abgekühlt! Das war hervorragende Arbeit.\nUnd es ist wirklich ein schöner Anblick, das verhärtete Glas, nicht wahr?<Unknown17/>Selbstverständlich hat Kollege Reportingway diese Leistung gewissenhaft im Infrastruktur-Index aufgezeichnet.
+Also das nenne ich einen Kosmozapper! Ich wünschte, ich hätte ein paar Glückwunschmöhrchen zu verteilen<Indent/>...\nDer Fusingway-Schlund ist damit nicht nur einfacher, sondern auch sicherer zu erkunden.<Unknown17/>Wir haben zwar keine Möhren, aber einen neuen Bericht von Reportingway. Seht doch mal rein!
+Hurra! Das Phaenna-Stellaskop ist fertig! Und damit auch unsere Arbeit auf Phaenna.\nIch möchte dir meinen aufrichtigen Dank aussprechen, denn ohne dich hätten wir das alles nicht geschafft!<Unknown17/>Jetzt können wir nach Herzenslust die Himmel nach zukünftigen Erkundungszielen absuchen!\nReportingway hat diesen monumentalen Malmenstein im Infrastruktur-Index aufgezeichnet. Also warum nicht etwas in Erinnerungen schwelgen?
+An der Glassteinküste wurde eine große Menge an Ionenenergie festgestellt!
+Mit dieser Ionenenergie lässt sich das unterirdisch vorhandene Vulkanglas Phaennit im Handumdrehen fördern.
+Wir werden das Phaennit mit Sternenläufern ausgraben.\nInhaber eines Antragstickets werden aufgefordert, sich als Pilot zu bewerben.
+Wir haben Temperaturschwankungen in der Kühlnarbe festgestellt.\nEs steht ein gewaltiger Ausbruch an Glaskristallen bevor!
+Die ausgeworfenen Glaskristalle sind von hoher Qualität.\nWir werden sie in Präzisionsgeräten verbauen, die uns bei der Erkundung gute Dienste leisten werden.
+Wir senden Sternenebner aus, um die Glaskristalle zu zerkleinern und einzusammeln!\nInhaber eines Antragstickets werden aufgefordert, sich als Pilot zu bewerben.
+Diesmal haben wir eine ehemalige Kampfmaschine aus Garlemald umfunktioniert. Damit sollte sich die Schwerkraft wieder normalisieren lassen.
+Der weite Radius des Plasmaschenkers trifft viele Gravikugeln auf einmal. Gleichzeitig macht ihn das schwach und ineffektiv gegen große Exemplare.
+Gegen große Gravikugeln hilft nur eine Kosmogranate. Die brauchen zwar etwas, um einsatzfähig zu sein, haben dafür aber umso mehr Wumms!
+Mecha-Einsatz eingeleitet!\nVernichte mit deiner Kosmo-Panzerwaffe die Gravikugeln!
+Vielen Dank für deine selbstlose Teilnahme am Mecha-Einsatz.\nEs gilt, mithilfe des Kosmostampfers die innerirdischen Gravikugeln zu vernichten!
+Für diesen Einsatz wurden keine Feldsucher vor Ort errichtet. Es geht allein um das Vernichten der Kugeln!
+Verzerrungswert des Gravitationsfeldes<Indent/>... im grünen Bereich! Einsatz erfolgreich! Ein gewaltiger Beitrag zum Projekt, der nur dank der Tapferkeit und Mühen von jedem von euch möglich gemacht wurde!
+Das kann doch nicht ...!? Fehlschlag ...\nAlle bitte wieder zurück auf ihre gewohnten Posten ...
+An der Längstverlorenen Karotte wurde eine Verzerrung des Gravitationsfelds gemessen. Ein sofortiges Ausrücken der Mechas ist imperativ, um die Sicherheit des Projekts zu gewährleisten!
+In Vorbereitung auf dieses Szenario haben wir alte garleische Kampfmaschinen umfunktioniert. Sie sind auf die Umstände einer Gravitationsverzerrung spezialisiert und einsatzbereit.
+Ich wiederhole: Mecha-Einsatz ausgerufen!\nInhaber eines Antragstickets werden aufgefordert, sich als Pilot zu bewerben.
+In diesem Mecha-Einsatz geht es um das Einsammeln von Schwebesteinen, die infolge einer Gravitationsanomalie zu Tage getreten sind.
+Dein neuer, alter Mecha diesmal ist ein Sternenläufer, der auf Oizys schwerkräftige Umwelt konfiguriert und spezialisiert wurde. Sein Sternensauger Mk-II sollte mit den Schwebesteinen fertig werden.
+Und falls sich die Gelegenheit bieten sollte, kümmere dich bitte auch um die Riesen-Schwebesteine am Himmel. Die Einzelheiten dazu erkläre ich, wenn es so weit ist!
+Mecha-Einsatz eingeleitet!\nSammel die Schwebesteine ein!
+Vielen Dank für deine selbstlose Teilnahme am Mecha-Einsatz.\nEs gilt, Schwebesteine einzusammeln!
+Packt die Steine in einen der Feldsucher!\nBessere Unterstützung können wir den Sternenläufern kaum bieten.
+Die Feldsucher haben die Schwingungen eines Riesen-Schwebesteins am Himmel verzeichnet!
+50 % des Förderziels erreicht!\nWeiter so, dann haben wir bald genug.
+90 % des Förderziels erreicht!\nBald haben wir die gewünschte Menge an Schwebesteinen.
+Einsatz erfolgreich! Saubere Arbeit, allesamt!\nEin gewaltiger Beitrag zum Projekt, der nur dank der Tapferkeit und der Mühen von jedem von euch möglich gemacht wurde!
+Das kann doch nicht ...!? Fehlschlag ...\nAlle bitte wieder zurück auf ihre gewohnten Posten ...
+Lokale Gravitationsanomalie am Kap Geras!
+Infolgedessen sind innerirdische Schwebesteine an die Oberfläche getreten!
+Einsammeln der Steine hat höchste Priorität<Indent/>- Mecha-Einsatz ausgerufen!\nInhaber eines Antragstickets werden aufgefordert, sich als Pilot zu bewerben.
+Das Ende ist in Sicht!\nAn alle Helfer: Gebt noch ein letztes Mal alles!
+Danke für eure tapfere Hilfe<Indent/>- es ist alles wieder intakt!\nAlarmstufe Rot<Indent/>- beendet.
+Unser Lösungsansatz zeigt Wirkung. Der Alarm wurde herabgestuft.\nAlle zurück auf ihre Posten, um den Rest kümmert sich das Projektkomitee.
+Benötigte Materialmenge erreicht!\nWer kann, hilft bei der Aufstockung der Vorräte bitte noch weiter!
+Anzeichen auf bevorstehende Gravitationsanomalie gemessen!\nAn alle Einheiten: Bitte in Bereitschaft bleiben!
+Eine Gravitationsanomalie sorgt im südlichen Ozean für schwebende Gewässer!\nAuswirkungen auf Erkundungsareal erwartet. Bitte bereithalten!
+Ein Progenitrix-Zyklon steuert auf uns zu!\nWindböen der Stärke 18 und höher erwartet. Macht euch darauf gefasst!
+Gewaltige Gravitationsanomalie am Schildwall!\nAlarmstufe Rot<Indent/>- Unterstützung erforderlich!
+Schaumsturm am Kap Geras<Indent/>- Alarmstufe Rot!\nNotfallmissionen zur Bergung von Sonderrohstoffen angesetzt.
+Extreme Windböen haben im Gebiet um den Regolift einen Unfall verursacht!\nAlarmstufe Rot<Indent/>- großflächige Unterstützung ist imperativ!
+Extreme Windböen sorgen nördlich der Basis für Chaos!\nAlarmstufe Rot<Indent/>- Unterstützung vor Ort erforderlich!
+Gewaltige Gravitationsanomalie am Schildwall!\nAlarmstufe Rot<Indent/>- Notfalllieferungen angefordert!
+Schaumsturm an den Magnetsanden und der Oase der Gegangenen<Indent/>- Alarmstufe Rot!\nNotfallmissionen zur Bergung von Sonderrohstoffen angesetzt.
+Extreme Windböen haben im Gebiet um den Regolift einen Unfall verursacht!\nAlarmstufe Rot<Indent/>- bewältigen wir die Situation gemeinsam!
+Notfälle im Süden der Längstverlorenen Karotte und im Regolift!\nAlarmstufe Rot<Indent/>- Erste Hilfe der Verletzten ist imperativ!
+Dank eures selbstlosen Einsatzes kann die Alarmstufe bald heruntergestuft werden!\nWer kann, hilft bei der Aufstockung der Vorräte an der Schildwand bitte noch weiter!
+Benötigte Sonderrohstoffmenge erreicht!\nWer kann, hilft bei der Aufstockung der Vorräte am Kap Geras bitte noch weiter!
+Dank eures selbstlosen Einsatzes kann die Alarmstufe bald heruntergestuft werden!\nWer kann, hilft bei der Aufstockung der Vorräte am Regolift bitte noch weiter!
+Wir nehmen weitere Materiallieferungen zur Aufstockung der Vorräte an der Längstverlorenen Karotte und dem Regolift entgegen.
+Die Arbeiten an der Schildwand kommen gut voran.\nWir bitten nun um Materiallieferungen im Norden Terra Firmas.
+Wir verfügen nun über genügend Materialien im Norden Terra Firmas.\nWir bitten alle verfügbaren Kräfte, bei den Arbeiten an der Schildwand zu helfen.
+Die erforderliche Sammelmenge an der Oase der Gegangenen wurde erreicht.\nWer kann, hilft bei den Materiallieferungen an den Magnetsanden bitte noch weiter!
+Die gewünschte Menge an Sonderrohstoffen an den Magnetsanden wurde erreicht.\nWer kann, hilft bei den Arbeiten an der Oase der Gegangenen bitte noch weiter!
+Die Unfallräumung am Falschen Wall kommt gut voran.\nWir bitten nun um Materiallieferungen im Osten der Megalithopolis.
+Die Unfallräumung im Osten der Megalithopolis ist fast erledigt.\nWir bitten alle verfügbaren Kräfte, sich um den anderen Unfall am Falschen Wall zu kümmern.
+Die Auswirkungen des Steinschlags sind so gut wie bewältigt.\nWer kann, hilft bei den Materiallieferungen am Regolift bitte noch weiter!
+Die erforderlichen Erste-Hilfe-Utensilien konnten beschafft werden.\nWer kann, hilft bei den Arbeiten an der Längstverlorenen Karrotte bitte noch weiter!
+Wir wollen mit der Grundversorgung beginnen und Habitationsmodule errichten.\nBitte alle versammeln, sobald es so weit ist!
+Die Habitationsmodule sind fertig!\nUnd jetzt einmal alle duschen, bitte!<Unknown17/>Aber ich muss schon sagen<Indent/>... Die Station mit den Überbleibseln unserer Vorgänger auf Oizys zu verschmelzen,\nsorgt für eine ganz besondere Atmosphäre.<Unknown17/>Übrigens: Für die ganz hellen Rüben gibt es auch einen neuen Bericht von Reportingway im Infrastruktur-Index!
+Wir errichten einen Kosmozapper um die Station!\nMit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Der Zeitpunkt der Fertigstellung für den Bodenradius steht nun so fest wie der Loporrit in der Schlange für Möhrchensuppe!<Unknown17/>Den Kosmozapper zu haben, wird einiges vereinfachen. Noch etwas Geduld!
+Der Bodenradius des Kosmozappers ist fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Mir ist zu Löffeln gekommen, dass die Fleißigen unter euch sich bereits auf die Bretter geschwungen haben.\nSo lob ich mir das. Unermüdlich und stets in Bewegung!<Unknown17/>Reportingway war auch nicht untätig.\nTut ihm doch bitte den Gefallen und lest seinen neuesten Bericht.
+Unserer Infrastruktur fehlt es noch an Strom- und Wasserversorgung. Das Bauen geht weiter!\nMit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit dem Bau der Energisierungswerke.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Die Energisierungswerke sind fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Jetzt können wir blitzeln und funzeln, wie es uns beliebt.\nUmwandlung des Umgebungsäthers macht's möglich!<Unknown17/>Als Nächstes kümmern wir uns um die Wasserversorgung.\nEin neues Gemeinschaftsprojekt wird gleich hiernach bereit sein!
+Die Hydrofizierungswerke sind fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Überflüssige Materialien haben wir in den Bau eines Labors für die gute Dylise gesteckt.\nDa wird jetzt hoppeltastisch geforscht. Schaut doch mal vorbei!<Unknown17/>Reportingway hat auch bereits einen neuen Bericht verfasst, den man am besten bei einem belegten Exegetenbrot liest.
+Wenn wir es schaffen, die Gravitation der schwebenden Felsen im Südosten irgendwie unter Kontrolle zu bringen,\nkönnte uns das Zugang zu ungeahnten Mineralien- und Wissensschätzen gewähren.<Unknown17/>Also bauen wir am Losen Anker eine Einrichtung, um genau das zu tun:\nWir verbinden die Schwebefelsen zu einer Brücke, die uns auf die Schattenflotte bringt!<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit dem Bau der Gravitisierungskontrolle.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Der Gravikreator ist fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Jetzt können wir unsere Forschung auf die Schattenflotte ausweiten, was uns völlig neue Erkenntnisse zu Oizys' Gravitationsanomalien liefern sollte!<Unknown17/>In Reportingways Bericht im Infrastruktur-Index kann Genaueres zu der Bedeutsamkeit dieses Malmensteins nachgelesen werden.
+Wir schließen die Schattenflotte an das Kosmozappernetz an!\nMit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Der Zeitpunkt der Fertigstellung für den Schweberadius steht nun so fest wie eine Jungkarotte frisch nach der Ernte!<Unknown17/>Den Kosmozapper zu haben, wird einiges vereinfachen.\nNoch etwas Geduld!
+Der Schweberadius des Kosmozappers ist fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Mir ist zu Löffeln gekommen, dass die Fleißigen unter euch sich bereits auf die Bretter geschwungen haben.\nSo lob ich mir das. Unermüdlich und stets in Bewegung!<Unknown17/>Reportingway war auch nicht untätig.\nTut ihm doch bitte den Gefallen und lest seinen neuesten Bericht.
+Unser Forschungsteam hat entdeckt, dass es sich bei dem großen Kristall in unserer Station um eine Art Zentralcomputer des Volkes handeln muss, das vor uns auf Oizys gewesen ist.<Unknown17/>Stellt euch vor, wir kriegen den wieder zum Laufen gebracht!\nDas wäre ein galaktastischer Hops auf unserer Suche nach der Wahrheit.<Unknown17/>Bevor wir uns dem sogenannten Euhedron aber zuwenden können, müssen wir erst Terra Firma fit machen.\nMit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit der Renovierung von Terra Firma, um mehr Energie umleiten zu können.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Die Renovierung von Terra Firma ist abgeschlossen!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Als Nächstes restaurieren wir den Euhedron und bringen ihn wieder zum Leuchten.\nGelingt uns das erst, sind wir den Gegangenen einen großen Hopser näher!<Unknown17/>An der Berichtsfront ist Reportingway natürlich ebenfalls äußerst fleißig gewesen.\nEinzelheiten zu diesem Malmenstein können jetzt im Infrastruktur-Index gefunden werden.
+Der Euhedron ist ein Kristall, der scheinbar aus einem superseltenen Mineral besteht, das es so nur auf Oizys gibt!<Unknown17/>Doch leider ist er gerade ganz schön geschwächt ...\nDa hilft nur ordentlich viel Aktivatormittel, um die Ätherleitbarkeit wieder auf Vordermann zu bringen!<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit der Restaurierung des Euhedron.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Die Restaurierung des Euhedron ist abgeschlossen!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Unsere superschlauen Forscher haben sich schon in ihre Analysemäntel geschmissen und beginnen gleich mit der Arbeit.<Unknown17/>Bis das gute Stück wieder einsatzbereit ist, wird es wohl noch etwas dauern, aber der erste Schritt ist getan!<Unknown17/>Reportingway hat sich übrigens über die geringe Leserschaft seiner Berichte beschwert.\nIhr wisst also, was zu tun ist: Ab zum Infrastruktur-Index!
+Wir wollen den Kosmoport renovieren, um mit der erhöhten Frachtenlast fertig zu werden, die in Form von Artefakten unsere Logistik zwischen Ætheris und Oizys beeinträchtigt.<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit der Renovierung des Kosmoports.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Die Renovierung des Kosmoports ist abgeschlossen!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Unsere Kollegen auf Ætheris wird es sicher freuen, so viele tolle Artefakte von uns geschickt zu bekommen.<Unknown17/>Im Gegenzug kriegen wir von ihnen bestimmt auch ganz viele tolle Analysen zu Oizys zurück.<Unknown17/>Ach ja! Reportingway lässt grüßen. Der Anstieg der Leserschaft seit meinem Aufruf hat ihn gefreut. Vergesst also nicht, auch seinen neuesten Bericht zu lesen, in Ordnung?
+Im Tiefgrünen Echo wurde der Eingang zu einer alten Ruine entdeckt!\nSchaffen wir es, ihn auszugraben, dürfte uns ein gut erhaltenes Ruineninneres erwarten.<Unknown17/>Die Arbeiten werden unter der Führung des Forschungsteams durchgeführt werden.\nMit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit den Ausgrabungen im Tiefgrünen Echo.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Wir haben es geschafft, bis zum Ruineneingang vorzudringen!\nSetzen wir alles darauf, dass die gute Dylise schon bald eine Möglichkeit findet, ihn zu öffnen.<Unknown17/>Aber Moment<Indent/>... Vergesse ich nicht irgendetwas ...?<Unknown17/>Ach ja<Indent/>- Reportingway! Es gibt mal wieder einen tollen neuen Bericht von ihm zu lesen!
+Dylises Genie sei Dank! Wir wissen nun, wie man ins Innere der Ruinen gelangt!\nDie Steine am Eingang sind des Rätsels Lösung!<Unknown17/>Unsere Tests haben ergeben, dass man sie mithilfe von besonderem Jaspis als Katalysator reaktivieren kann.\nGerade hecken wir noch einen Plan aus, um die Pforten ins Unbekannte aufzustoßen!<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit der Entriegelung der Ruine im Tiefgrünen Echo.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Es ist vollbracht! Der Eingang ist entriegelt und das Ruineninnere erstreckt sich vor uns!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Als Nächstes gilt es, weiter vorzudringen. Die Aktivierung der grün schimmernden Steine am Eingang hat unser Forschungsteam dazu gebracht, in einen angeregten Meinungsaustausch zu verfallen.<Unknown17/>Alle Einzelheiten können wie immer Reportingways Bericht entnommen werden.
+Im Ruineninneren wurde eine weitere Steinapparatur wie die am Eingang gefunden!<Unknown17/>Machen wir die mobil, könnte uns das etwas darüber verraten, wofür die Ruine ursprünglich einmal verwendet worden ist.<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit unserem ersten und letzten Vorstoß in das Ruineninnere im Tiefgrünen Echo.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Der Weisungsstein ist reaktiviert und das Ruineninnere wieder intakt!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Jetzt können wir in die tiefsten Tiefen der Ruine vordringen und sie nach Herzenslust erforschen.\nAngeblich soll sie auf irgendeine Art und Weise mit Punkten auf der Planetenoberfläche verbunden sein<Indent/>...<Unknown17/>Mehr dazu gibt es in Reportingways Bericht im Infrastruktur-Index zu lesen!
+Im tiefsten Inneren der Ruine konnte eine Kristallvorrichtung entdeckt werden, die dem Euhedron verdächtig ähnlich sieht.\nLeider ist auch sie verblasst<Indent/>...<Unknown17/>Also: Schnappen wir uns Aktivatormittel und bringen wir sie wieder zum Strahlen!\nWenn wir uns mächtig reinhängen, sollten wir die Vorrichtung im Nu wieder einsatzbereit haben!<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit der Restaurierung des Kristalls im Ruineninneren.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Der Kristall „Metahedron“ ist restauriert!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Dylise und ihren Forscherkollegen zufolge beinhaltet das gute Stück jede Menge intakter Datensätze.<Unknown17/>Bestimmt findet sich darin auch ein Hinweis zur vollständigen Reaktivierung des Euhedron.<Unknown17/>Der Infrastruktur-Index wurde selbstverständlich um einen weiteren supertollen Reportingway-Bericht ergänzt!
+Wir schließen die Ruine im Tiefgrünen Echo an das Kosmozappernetz an!\nMit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Der Zeitpunkt der Fertigstellung für den Stättenradius steht nun so fest wie die Schwebeinseln unter Einfluss des Gravikreators!<Unknown17/>Den Kosmozapper zu haben, wird einiges vereinfachen. Noch etwas Geduld!
+Der Stättenradius des Kosmozappers ist fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Mir ist zu Löffeln gekommen, dass die Fleißigen unter euch sich bereits auf die Bretter geschwungen haben.\nSo lob ich mir das. Unermüdlich und stets in Bewegung!<Unknown17/>Reportingway war auch nicht untätig.\nTut ihm doch bitte den Gefallen und lest seinen neuesten Bericht.
+Unsere Forscher haben entdeckt, dass die Datensätze im Metahedron für die Reaktivierung des Euhedron von Nutzen sind!<Unknown17/>Allerdings mangelt es uns momentan an Mitteln, solche Informationsmengen zu synchronisieren.<Unknown17/>Darum wollen wir auf Terra Firma eine Datenempfangsapparatur errichten, nur<Indent/>... dafür ist die Station gerade nicht stabil genug. Wir müssen sie verstärken!<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit der Kernstabilisierung von Terra Firma.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Die Kernstabilisierung von Terra Firma ist abgeschlossen!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Aber hier wird nicht gerastet! Wir haben eine Datenempfangsapparatur zu errichten!<Unknown17/>Mit der wird es möglich sein, die gewaltigen Datensätze aus dem Wüstenbau zu empfangen und den Euhedron zu reaktivieren!<Unknown17/>Reportingway war so nett, alles Interessante in seinem Bericht zusammenzufassen.
+Endlich ist es soweit! Wir wollen eine Datenempfangsapparatur auf das Dach von Terra Firma setzen, um die gewaltige Datenmenge aus dem Metahedron im Wüstenbau zu empfangen.<Unknown17/>Mit den Sätzen sollte sich der Euhedron vollständig reaktivieren lassen.\nStellt euch vor, was für Geheimnisse die Gegangenen wohl in ihm für uns hinterlassen haben könnten!<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit der Errichtung der Datenempfangsapparatur auf dem Dach Terra Firmas.\nNehmt den Aufzug und macht euch bereit für ein neues Gemeinschaftsprojekt!
+Die „Orthostat-Türme“, unsere heiß ersehnte Datenempfangsapparatur, sind fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Jetzt steht dem Empfang der Datensätze aus dem Metahedron im Wüstenbau und der Reaktivierung des Euhedron nichts mehr im Weg!<Unknown17/>Ohne den selbstlosen Einsatz jedes einzelnen Projektteilnehmers wäre uns das niemals gelungen! Vielen Dank!<Unknown17/>Und ach ja<Indent/>... Reportingway meinte zu mir, sein neuester Bericht sei sein bisher bester.
+Hoppeldihopp, das war es leider schon wieder<Indent/>...\nBei Gelegenheit will ich euch allen eine Möhre fürs Exegetenbrot spendieren, als Dank für eure Leistungen!<Unknown17/>Oder ist ein Süppchen besser? Curry, vielleicht? Naja, wie auch immer, jedenfalls sind wir den Gegangenen dicht auf den Hinterläufen!<Unknown17/>Und sobald wir wissen, wo sie hin sind, geht es auch für uns weiter. Haltet bis dahin die Löffel steif, meine Lieben!
+Die Gravitationsverzerrung hat sich bereits deutlich verbessert. Sehr gut!
+Was zum<Indent/>...!? An alle Einsatzteilnehmer: Riesen-Gravikugel am Einsatzort!\nIch wiederhole: Riesen-Gravikugel am Einsatzort!
+Das Ding wird schwächer! Die Normalisierung der Schwerkraft schreitet weiter voran!
+Nicht mehr lang! Bald ist die Kugel Geschichte!
+Saubere Arbeit, Kadetten! Die Riesen-Gravikugel wurde vernichtet!
+Alle einmal bitte in die Hände spucken<Indent/>- wir haben Schwebesteine einzusammeln!
+Die Verzerrung, ähm ... entzerrt sich! Weiter so!
+W-Was ist das<Indent/>...?! Die Messapparate spielen plötzlich völlig verrückt!\nIrgendetwas kommt da. Passt auf!
+Der Schaumsturm verzieht sich.\nAn alle Helfer: Gebt noch ein letztes Mal alles!
+Danke für eure tapfere Hilfe<Indent/>- die Sonderrohstoffe gehören nun der Erkundung!\nHiermit ist der Alarm beendet.
+Der Schaumsturm verzieht sich.\nDie erwünschte Menge konnten wir leider nicht erreichen. Alarm beendet<Indent/>...
+Diese Mutter aller Gravikugeln ist für die Verzerrung verantwortlich!\nVernichtet sie!
+Dank all eurer Mühen haben die Feldsucher einen Riesen-Schwebestein am Himmel ausmachen können!
+W-Was ist das?! Da schwebt ja noch einer über unseren Köpfen!
+Alle Sternenläufer begeben sich bitte umgehend zur markierten Stelle und feuern ihren Schleppus Radius ab!
+Plötzliche Gravitationsanomalie am Schildwall!\nErkundungsapparaturen sind bereits in der Schwebe<Indent/>...
+Einsatz von mobilem Gravikreator wird eingeleitet.\nAllerdings fehlt es an nötigen Utensilien. Bitte um schnelle Lieferung!
+Alle hergehört!\nEs folgt eine weitere Durchsage zur Gravitationsanomalie.
+Der Wirkungsbereich der Anomalie hat sich auf die Station ausgeweitet.\nContainer wurden in die Atmosphäre geschleudert und kommen nicht zurück.
+Materialien für die Wartung der Sternenmobile sind somit verloren.\nSofortige Lieferung von Ersatzmaterialien ist nötig, um die Logistik aufrechtzuerhalten!
+Es konnte genügend Wartungsmaterial gesammelt werden.\nWer kann, hilft bei der Aufstockung der Vorräte bitte noch weiter!
+Es konnten genügend Materialien für den Gravikreator gesammelt werden.\nDanke für euren Einsatz!
+Schaumsturm am Kap Geras<Indent/>- Alarmstufe Rot!\nDie Luftfeuchtigkeit vor Ort ist im Anstieg.
+Wucherpflanzen in der Oase der Gegangenen<Indent/>- Alarmstufe Rot!\nPflückt die Pflanzen, um sie für die Erkundung weiterzuverarbeiten!
+Alle hergehört!\nEs folgt eine weitere Durchsage zum Schaumsturm.
+Metallkorallen an den Magnetsanden<Indent/>- Alarmstufe Rot!\nDie Korallen kamen wohl zusammen mit dem Meereswasser angeflogen.
+Nutzen wir die Gelegenheit, um die Artenvielfalt des Kaps weiter zu erforschen.\nSammelt bitte möglichst viele Korallen für die Erkundung ein!
+Wir haben genügend Korallenproben zur weiteren Erforschung zusammen.\nWer kann, hilft bei der Aufstockung der Vorräte bitte noch weiter!
+Wir haben genügend Wucherpflanzen pflücken können.\nDamit ist dem Projekt sehr geholfen. Vielen Dank für eure Mühen!
+Eine Gravitationsanomalie bringt den Luftdruck durcheinander!\nDie dadurch entstandenen Böen haben ein Sternenmobil umgeworfen<Indent/>- Alarmstufe Rot!
+Die Böen haben sich gelegt. Weitere Unfälle sind unwahrscheinlich.\nAn alle Einheiten: Aufstockung unseres Kosmonudelvorrats hat oberste Priorität! 
+Alle hergehört!\nEs folgt eine weitere Durchsage zu den Windböen
+Transportdrohnen wurden mitsamt ihrer Ladung Artefakte von einer Windböe erfasst.\nAbsturz in Gewässer östlich der Megalithopolis<Indent/>- Alarmstufe Rot!
+Vor Ort fehlt es an Bergungspersonal und Reinigungsutensilien.\nHelft bei der Bergung und liefert die benötigten Utensilien!
+Die Bergung der Relikte macht gute Fortschritte.\nNicht mehr lange und dann kann der Alarm herabgestuft werden.
+Wir haben genug Vehikelteile und Kosmonudeln zusammen. Danke!\nWer kann, hilft bei der Aufstockung der Vorräte bitte noch weiter.
+Windböen sorgen weiterhin für Chaos.\nAlarmstufe Rot<Indent/>- Steinschlag im Süden der Längstverlorenen Karotte!
+Die Böen haben sich gelegt. Beginnen wir mit den Räumungsarbeiten!\nEs wurden auch einige seltene Erze entdeckt, die wir einsammeln wollen!
+Alle hergehört!\nEs folgt eine weitere Durchsage zu den Windböen.
+Infolge der Windböen kam es zu einer Vielzahl an Verletzten.\nSie benötigen dringend Erste Hilfe. Liefert die dazu benötigten Utensilien!
+Uns erreichen weiterhin Verletztenmeldungen.\nBitte unterstützt die Einsatzkräfte vor Ort mit Erste-Hilfe-Utensilien!
+Es sind genug Utensilien zur Verarztung der Verletzten zusammengekommen!\nVielen Dank für eure tatkräftige Unterstützung!
+Wir haben jetzt genügend Utensilien für die Räumungsarbeiten des Steinschlags.\nEs konnten auch jede Menge seltene Erze geborgen werden. Vielen Dank!
+Ende der Durchsage.\nQualifizierte Kräfte begeben sich bitte umgehend zu den Einsatzorten!
+Qualifizierte Kräfte begeben sich bitte umgehend zum Einsatzort!
+Fangen wir mit den Grundlagen an: den Habitationsmodulen.\nBitte alle versammeln, sobald es so weit ist!
+Die Habitationsmodule sind fertig!\nIhr kennt den Drill: Einmal duschen bitte!<Unknown17/>So zwischen Stadtruinen und Grün könnte man fast meinen, die Module seien die verlassenen Heime der Gegangenen!\nOder wir seien Teil ihrer Zivilisation, hehe<Indent/>...<Unknown17/>Reportingway begleitet die Kosmo-Erkundung übrigens auch diesmal wieder mit seinen galaktastischen Artikeln.\nLest doch mal rein!
+Wir errichten einen Kosmozapper um die Station im Stadtkern! Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Der Zeitpunkt der Fertigstellung für den Kernholzradius steht nun so fest, wie die Bäume hier verwurzelt sind!<Unknown17/>Den Kosmozapper zu haben, wird einiges vereinfachen. Noch etwas Geduld!
+Der Kernholzradius des Kosmozappers ist fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Mir ist zu Löffeln gekommen, dass die Fleißigen unter euch sich bereits auf die Bretter geschwungen haben.\nSo lob ich mir das. Unermüdlich und stets in Bewegung!<Unknown17/>Reportingway war auch nicht untätig.\nTut ihm doch bitte den Gefallen und lest seinen neuesten Bericht.
+Wir brauchen Strom und wir brauchen Wasser. Unsere Infrastruktur will also ausgebaut werden!\nMit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit dem Bau der Energisierungswerke.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Die Energisierungswerke sind fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Jetzt können wir blitzeln und funzeln, wie es uns beliebt.\nUmwandlung des Umgebungsäthers macht's möglich!<Unknown17/>Als Nächstes kümmern wir uns um die Wasserversorgung.\nEin neues Gemeinschaftsprojekt wird gleich hiernach bereit sein!
+Die Hydrofizierungswerke sind fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Überflüssige Materialien haben wir auch diesmal wieder in den Bau eines Labors für die gute Dylise gesteckt.\nDa wird jetzt hoppeltastisch geforscht. Schaut doch mal vorbei!<Unknown17/>Reportingway hat ebenfalls einen neuen Bericht verfasst, den man am besten bei einem belegten Exegetenbrot liest.
+Dem Turmling im Netzwurzel-Perimeter sollen wichtige Systemfunktionen innewohnen.\nUnd die ganze Stadt ist mit ihm verbunden, darum wollen wir ihn irgendwie wieder zum Laufen bekommen.<Unknown17/>Die außer Kontrolle geratene Flora sorgt zudem dafür, dass der Energiefluss in der Stadt stark gestört ist.\nRevitalisieren wir also den Turmling, ernten wir zwei Karotten mit einem Rupfer!<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Für die Revitalisierung des Keimturmlings ist gerade ein Gemeinschaftsprojekt in Vorbereitung. Wir hoffen, dass sich so viele Unterstützer wie möglich daran beteiligen werden!
+Die Revitalisierung des Keimturmlings ist abgeschlossen!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Unsere superschlauen Forscher haben sich schon in ihre Analysemäntel geschmissen und beginnen gleich mit der Arbeit.<Unknown17/>Bis wir hinter seine genaue Funktionsweise kommen, wird es wohl noch etwas dauern, aber der erste Schritt ist getan!<Unknown17/>Ihr wisst, wie es läuft: Reportingway hat die Einzelheiten in seinem Bericht zusammengefasst!
+Das Projektkomitee entwirft gerade ein Gemeinschaftsprojekt, um den Keimturmling an die Baumesruh anzuschließen.\nEine solche Renovierung würde uns deutlich gründlichere Analysen ermöglichen!<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit der Renovierung der Baumesruh.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Die Renovierung der Baumesruh ist abgeschlossen!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Jetzt verfügen wir über eine möhrenstarke Verbindung zum Keimturmling. Bestimmt dauert es nicht mehr lange, bis wir ihn entschlüsseln und endlich mehr über die Gegangenen erfahren werden.<Unknown17/>Unser belesener Reportingway hat die Pfötchen mal wieder ordentlich in die Tasten gehauen und einen neuen Bericht geschrieben. Viel Spaß damit!
+Die Analyse des Keimturmlings hat ergeben, dass sich nordwestlich der Stadtruinen ein ganz ähnliches Gebilde befindet.<Unknown17/>Allerdings versperrt die lokale Flora den Weg dorthin, sodass wir uns einen eigenen schaffen müssen<Indent/>- mit Sägen und Greifarmen und jeder Menge Wumms!<Unknown17/>Ich sag nur „schweres Gerät“, hehe!\nMit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Für die Freilegung des Blütenturmlings ist gerade ein Gemeinschaftsprojekt in Vorbereitung. Wir hoffen, dass sich so viele Unterstützer wie möglich daran beteiligen werden!
+Die Freilegung des Blütenturmlings ist abgeschlossen!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Die gute Dylise hatte bereits ein paar Einsichten zu dem Turmling für das Komitee:\nLaut ihr soll er eine völlig andere Funktion für die Stadt haben als der Keimturmling. Da kommt man ins Grübeln<Indent/>...<Unknown17/>Reportingway hält weitere Ausführungen für euch in seinem Bericht bereit!
+Unser Forschungsteam hat Neuigkeiten zur Revitalisierung des Blütenturmlings!<Unknown17/>Wie es scheint, wird eine andere Herangehensweise als zuvor beim Keimturmling erfordert.\nInteressanterweise, stammen die Mineralien rund um den Turm von Oizys<Indent/>... Die haben bestimmt etwas damit zu tun!<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die benötigten Materialien für weitere Nachforschungen!
+Für die Revitalisierung des Blütenturmlings ist gerade ein Gemeinschaftsprojekt in Vorbereitung. Wir hoffen, dass sich so viele Unterstützer wie möglich daran beteiligen werden!
+Die Revitalisierung des Blütenturmlings ist abgeschlossen!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Ich bin schon ganz hoppelig, welche Zusammenhänge unser Forschungsteam zwischen den bisher gefundenen Turmlingen findet! Die Flora, die alles überwuchert hatte, scheint sich mit der Revitalisierung jedenfalls beruhigt zu haben.<Unknown17/>Könnte es sein, dass sie die Flora des Planeten irgendwie beeinflussen oder so<Indent/>...?\nVielleicht steht in Reportingways Bericht ja mehr dazu. Ich sollte die wirklich öfter lesen<Indent/>...
+Wir weiten das Kosmozappernetz auf die Sylvan-Archive aus!\nMit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Der Zeitpunkt der Fertigstellung für den Sylvanradius des Kosmozappers steht nun so fest wie gestapeltes Exegetenbrot!<Unknown17/>Den Kosmozapper zu haben, wird einiges vereinfachen. Noch etwas Geduld!
+Der Sylvanradius des Kosmozappers ist fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Mir ist zu Löffeln gekommen, dass die Fleißigen unter euch sich bereits auf die Bretter geschwungen haben.\nSo lob ich mir das. Unermüdlich und stets in Bewegung!<Unknown17/>Reportingway war auch nicht untätig.\nTut ihm doch bitte den Gefallen und lest seinen neuesten Bericht.
+Wir wollen den Kosmoport renovieren, um mit der erhöhten Frachtenlast fertig zu werden, die in Form von Pflanzen- und Baumproben unsere Logistik zwischen Ætheris und Auxesia beeinträchtigt.<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit der Renovierung des Kosmoports.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Die Renovierung des Kosmoports ist abgeschlossen!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Unsere Kollegen auf Ætheris wird es sicher freuen, so viele tolle Pflanzen von uns geschickt zu bekommen.<Unknown17/>Unserer Station wurde nebenbei auch noch eine Kuppel verpasst<Indent/>- so wie in Sinus Ardorum.\nSo sind wir vor ungewollten Abstürzen gesichert und unsere interplanetaren Kommunikationswege verbessert!<Unknown17/>Ach ja! Reportingway lässt grüßen. Bitte tut dem Guten einen Gefallen und lest seinen neuesten Bericht, klaro?
+Unser Forschungsteam hat fleißig analysiert und herausgefunden, dass im Südwesten ein dritter Turmling existiert!<Unknown17/>Darum wird selbstverständlich gerade fleißig herumgeplant und -strategiert, wie wir da hinkommen könnten.\nMit dem Erledigen von Stellarmissionen gelangen wir an schwer benötigte Materialien! 
+Für die Freilegung des Wurzelturmlings ist gerade ein Gemeinschaftsprojekt in Vorbereitung. Wir hoffen, dass sich so viele Unterstützer wie möglich daran beteiligen werden!
+Die Freilegung des Wurzelturmlings ist abgeschlossen!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Die vielen Oizys-Minerale, die um den Turmling verstreut sind, lassen auf erhöhten Energieverbrauch in dem Areal schließen. Unser Forschungsteam ist dran!<Unknown17/>Eure Hausaufgabe für die Zwischenzeit ist das Durchlesen von Reportingways Bericht!
+Unsere Schlaurüben vom Forschungsteam haben die Hypothese aufgestellt, dass sich der Wurzelturmling auf die gleiche Weise wie der Blütenturmling revitalisieren lassen sollte.<Unknown17/>Ihr habt es erfasst: Die Indigoriten des Gebiets fungieren als Energieträger, deren Äther essentiell für die Revitalisierung des Turms ist.<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die benötigten Materialien zum Start des Projekts!
+Für die Revitalisierung des Wurzelturmlings ist gerade ein Gemeinschaftsprojekt in Vorbereitung. Wir hoffen, dass sich so viele Unterstützer wie möglich daran beteiligen werden!
+Die Revitalisierung des Wurzelturmlings ist abgeschlossen!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Damit sind alle drei Turmlinge nun wieder am Laufen! Und<Indent/>...\nWas haben diese Lichtstrahlen, die sie da abgeben, zu bedeuten? Sie scheinen uns zu dem großen Gebilde im Nordwesten führen zu wollen<Indent/>...<Unknown17/>Vielleicht hat Reportingway in seinem Bericht ja mehr Einblicke dazu!
+Wir weiten das Kosmozappernetz auf die Stratofels-Stellung aus!\nMit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Der Zeitpunkt der Fertigstellung für den Stratofelsradius steht nun so fest wie Projektbeste auf ihrem Zapperbrett!<Unknown17/>Den Kosmozapper zu haben, wird einiges vereinfachen. Noch etwas Geduld!
+Der Stratofelsradius des Kosmozappers ist fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Mir ist zu Löffeln gekommen, dass die Fleißigen unter euch sich bereits auf die Bretter geschwungen haben.\nSo lob ich mir das. Unermüdlich und stets in Bewegung!<Unknown17/>Reportingway war auch nicht untätig.\nTut ihm doch bitte den Gefallen und lest seinen neuesten Bericht.
+Es bleibt nur noch der riesige Turm im Kernmantelwald! Allem Anschein nach, handelt es sich bei ihm um das Kernelement des Planetennetzwerks.<Unknown17/>Aber um das genauer unter die Lupe zu nehmen, müssen wir ihn erstmal hochkraxeln. Wenn wir doch ein Gerät hätten, um das zu bewerkstelligen<Indent/>... Einen Mecha zum Beispiel!<Unknown17/>Bauen wir also den Sternenhangar aus! Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Wir beginnen schon bald mit der Renovierung des Sternenhangars.\nMacht euch bereit für ein neues Gemeinschaftsprojekt!
+Die Renovierung des Sternenhangars ist fertig!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Ich glaube, ich habe vorhin einen der Mechas vor Freude tanzen sehen. Ganz bestimmt!\nDie Baumesruh haben wir übrigens gleich mit aufgewertet. Das freut doch sicher alle, oder?<Unknown17/>Ach, und Reportingways Bericht findet ihr nach wie vor im Infrastruktur-Index. Aber wem erzähle ich das, hm?
+Unsere bisherigen Analysen führen alle zu dem gleichen Ergebnis: „Großmütterchen Lorbeer“, der Systemkern, der mit allem verbunden zu sein scheint, beinhaltet die Antworten auf all unsere Fragen!<Unknown17/>Sie wartet in den oberen Ebenen des Kernmantelwalds darauf, von uns reaktiviert zu werden. Mit Hinblick auf die Arbeit,\ndie dies erfordert, wollen wir das Kosmozappernetz dorthin ausweiten und uns gleichzeitig einen Weg nach oben bahnen.<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Für die Freilegung Großmütterchen Lorbeers ist gerade ein Gemeinschaftsprojekt in Vorbereitung. Wir hoffen, dass sich so viele Unterstützer wie möglich daran beteiligen werden!
+Wir haben es bis nach oben geschafft! Und der Kosmozapper zappt nun auch noch weiter!\nHoppeltastische Arbeit, alle zusammen!<Unknown17/>Jetzt haben wir hier endlich auch eine ordentliche Ätherleitung, deren Energiezufuhr uns Zutritt zum Inneren des Großmütterchens verschafft.<Unknown17/>Für eure möhrenstarke Unterstützung gebe ich euch beide Daumen hoch!\nUnd vergesst bitte nicht, Reportingways Bericht durchzulesen. Das mag der Gute nämlich gar nicht!
+Endlich ist es soweit: Die Familien-Netzwurzel, die den ganzen Planeten durchläuft, wird schon bald wieder einsatzfähig sein. Zumindest, wenn wir das System der Großmütterchen reaktiviert bekommen.<Unknown17/>Die Kombination aus schädlichem Unkraut sowie Wuchergewächs und das Verdorren essentieller Vitalträger hat dem Ätherfluss gut zugesetzt. Gelingt es uns, dieses Problem zu lösen, ist das bestimmt hoppeltastisch für den Planeten!<Unknown17/>Mit dem Erledigen von Stellarmissionen gelangen wir an die dafür benötigten Materialien!
+Für die Reaktivierung von Großmütterchen Lorbeer ist gerade ein Gemeinschaftsprojekt in Vorbereitung. Wir hoffen, dass sich so viele Unterstützer wie möglich daran beteiligen werden!
+Die Reaktivierung von Großmütterchen Lorbeer war erfolgreich! Endlich haben wir erreicht, wovon wir seit unseren ersten Hüpfversuchen auf Oizys geträumt haben!<Unknown17/>Noch ein wenig Äthermanipulation hier und da, und die Funktionen des Systems sollten wieder vollständig, äh<Indent/>... funktionieren!\nDylise hält mich stündlich auf dem Laufenden. Freut euch also auf baldige Neuigkeiten!<Unknown17/>Ach, und vergesst bitte Reportingways letzten Bericht nicht!
+Meine allseits hoppelnden Projektteilnehmer!\nIhr kennt mich ja: Am liebsten würde ich jeden von euch mit einem Lebensvorrat Karottensuppe beglücken.<Unknown17/>Aber ich will mir nicht ausmalen, was die gute Mumukko dazu sagen würde<Indent/>... Zukünftige Reisen durch den Kosmos könnte ich mir wohl abschminken.<Unknown17/>Das wär wirklich möhrenschade<Indent/>... Und der Kosmos hat noch sooo viel zu bieten! Hoffentlich geht unser Abenteuer also eines Tages weiter. Bis dann!
+Bei diesem Einsatz geht es um die Bekämpfung einer schädlichen Pflanzenart. Ihre Pollen sind außerordentlich giftig und stellen eine akute Gefahr für die Planetenflora dar.
+Unseren fleißigen Forschern zufolge hat dieser Schädling vor etwa fünfhundert Jahren das erste Mal seine Wurzeln auf Auxesia geschlagen<Indent/>- lange nachdem die Gegangenen verschwunden sind. Ihre Schutzmechanismen zeigen somit keine Wirkung.
+Doch hier kommt unser neuester Mecha ins Spiel. Krall dir mit seiner Magitek-Klaue all das Unkraut und zeig den Schädlingen, wer die Gartenzwergs-Mütze aufhat!
+Ich erwarte Höchstleistungen da draußen!\nUnd jetzt ab mit dir!
+Vielen Dank für deine selbstlose Teilnahme am Mecha-Einsatz.\nEs gilt, schädliche Pflanzen wegzubrutzeln!
+Packt die Schädlings-Asche in einen der Feldsucher!\nBessere Unterstützung können wir den Mechas nicht bieten!
+Ein verstecktes Ziel wurde offengelegt!\nAn alle Piloten: Uneingeschränkte Eliminierung einleiten!
+Die Schädlinge schaden schon gar nicht mehr so schlimm. Weiter so!
+Hm<Indent/>...?! Was ist mit den Pollenwerten? Sie steigen rapide an!
+90 % sind beseitigt!\nNicht mehr lang und dann können die Allergiker unter uns wieder aufatmen!
+Einsatz erfolgreich! Saubere Arbeit, allesamt!\nEin gewaltiger Beitrag zum Projekt, der nur dank der Tapferkeit und der Mühen von jedem von euch möglich gemacht wurde!
+Das kann doch nicht ...!? Fehlschlag ...\nAlle bitte wieder zurück auf ihre gewohnten Posten ...
+Schädlingspflanzen bei den Wohnwipfeln!\nIhre Pollen schaden sowohl Flora wie auch Fauna<Indent/>- Projektmitglieder eingeschlossen!
+Eine gute Ingenieursfreundin aus Garlemald hat uns eine alte Magitek-Waffe zum Mecha umfunktioniert. Wollen wir doch mal sehen, was das gute Stück so unter der Haube hat.
+Ich wiederhole: Mecha-Einsatz ausgerufen!\nInhaber eines Antragstickets werden aufgefordert, sich als Pilot zu bewerben.
+Äußerst aggressive Schädlingspflanzen am Einsatzort gesichtet. Passt auf euch auf!
+Da kommen noch mehr von den Dingern! Ob die Teil eines Selbstschutzmechanismus sind<Indent/>...? Egal<Indent/>- lasst nicht locker!
+Ha-haaa!\nDank der Feldsucher können sie keinen Schaden mehr anrichten! An alle Mecha-Piloten: Zum Angriff übergehen!
+Bei diesem Einsatz geht es darum, einer Pflanzenart, welche die Gegangenen dem Planeten überlassen haben, bei ihrem natürlichen Wachstum zu helfen. Sie ist für das ökologische Gleichgewicht Auxesias unabdingbar.
+Doch seit dem Verschwinden der Gegangenen sind bereits Myriaden vergangen und ihrer Stadt fehlt es an Energie<Indent/>... Darum wachsen die Pflanzenfreunde nicht mehr so, wie sie es eigentlich sollten.
+Aber jetzt sind die Mechas da<Indent/>- und wir haben sie mit jeder Menge Wachstumsmittel vollgestopft! Hilf den Pflanzen beim Sublimieren und stell so das Gleichgewicht wieder her!
+Ich erwarte Höchstleistungen da draußen!\nUnd jetzt ab mit dir!
+Vielen Dank für deine selbstlose Teilnahme am Mecha-Einsatz.\nEs gilt, kleinen Melusinenkörnern bei ihrem Wachstum zu helfen!
+Am Einsatzort sind Nachfüllstationen voller Wachstumsmittel aufgestellt, an denen sich bedient werden kann, falls Nachschub nötig ist.
+Einsatz erfolgreich! Saubere Arbeit, allesamt!\nEin gewaltiger Beitrag zum Projekt, der nur dank der Tapferkeit und der Mühen von jedem von euch möglich gemacht wurde!
+Das kann doch nicht ...!? Fehlschlag ...\nAlle bitte wieder zurück auf ihre gewohnten Posten ...
+Die urzeitlichen Pflanzen der Gegangenen in Blossomingways Beeten sublimieren am Ende ihres Wachstums und verschenken so ihre Lebenskraft in Form von Äther an die Umwelt.
+Doch seit dem Verschwinden ihrer Meister fehlt es der Stadt immer mehr an der nötigen Energie, um das Wachstum der Pflanzen zu gewährleisten.
+Ich wiederhole: Mecha-Einsatz ausgerufen!\nInhaber eines Antragstickets werden aufgefordert, sich als Pilot zu bewerben.
+Die Sublimation schreitet wunderbar voran<Indent/>- weiter so!
+Gut<Indent/>... Versuchen wir, die Abwurfrate etwas anzuheben. Alle Piloten füllen bitte proaktiv Wachstumsmittel auf!
+Wir sind bei neunzig Prozent! Endspurt!
+Die nächste Ladung ist bereit. An alle Piloten: Bitte um schnelles Aufsammeln! 
+Superb! Wir haben die volle Sublimationsrate erreicht!
+An alle Piloten:\nLandung von Vitalauffüllern per Drohnenkommando am Einsatzort!
+Das Wachstumsmittel in diesen besonderen Nachfüllstationen ermöglicht eine deutlich erhöhte Wachstumsrate bei den Pflanzen. Schnappt es euch!
+Das Wachstumsmittel aus den Nachfüllstationen ermöglicht eine deutlich erhöhte Wachstumsrate bei den Pflanzen. Ihr wisst, was zu tun ist!
+Anzeichen auf bevorstehenden Chlorophyllschein gemessen!\nAn alle Einheiten: Bitte in Bereitschaft bleiben!
+Blütengestöber bevorstehend<Indent/>- Technikausfälle zu erwarten!\nProjektteilnehmern in weiter Entfernung zum Zentralkristall wird zur Vorsicht geraten!
+Oizys-Flora im Erkundungsgebiet<Indent/>- Alarmstufe Rot!\nDer Chlorophyllschein lässt sie rapide wachsen!
+Heimische Arten müssen bewahrt und die Eindringlinge beseitigt werden! Erbitten sofortigen Aufbruch zum Wipfler im Westen der Baumesruh!
+Alle hergehört!\nEs folgt eine weitere Durchsage zum Chlorophyllschein.
+Westlich der Smaragdnervatur wurden abnormale Ätherstrahlen gesichtet, die den Gewässern dort zu entspringen scheinen<Indent/>- Alarmstufe Rot!
+Genauere Untersuchungen könnten unsere Forschung voranbringen.\nUnterstützt die Bemühungen vor Ort!
+Wir haben genügend Wasserproben zusammen.\nDamit ist dem Projekt sehr geholfen. Vielen Dank für eure Mühen!
+Die Oizys-Flora konnte erfolgreich beseitigt werden.\nDie heimischen Pflanzen sind euch sicher genauso dankbar wie ich!
+Mond-Fungi im Erkundungsgebiet<Indent/>- Alarmstufe Rot!\nDer Chlorophyllschein lässt sie rapide wachsen!
+Wer sich an Sinus Ardorum erinnert, weiß: Da hilft nur Feuer!\nErbitte sofortigen Aufbruch zum südöstlichen Weggewirr!
+Alle hergehört!\nEs folgt eine weitere Durchsage zum Chlorophyllschein.
+Vermehrtes Aufkommen von sonderbarer Pflanzenart.\nDie Frucht dieser Pflanze beinhaltet äußerst wertvolle Metalle.
+Nutzen wir den Schein zu unserem Vorteil und lesen die Früchte auf.\nEntfernt geeignete Exemplare mithilfe eines Bohrers!
+Danke für eure tapfere Hilfe<Indent/>- es konnten genügend Früchte gesammelt werden!\nAlle übrigen Reste bitte vor Ort abgeben.
+Die Mond-Fungi konnten erfolgreich beseitigt werden.\nVielen Dank für eure tatkräftige Unterstützung!
+Alarmstufe Rot<Indent/>- Mecha-Abstürze aufgrund von Blütengestöber! Die Sternenläufer hat es über einem Wipfler aus der Luft gehauen!
+An der Absturzstelle sind bereits Reparaturen eingeleitet worden. Alle verfügbaren Hilfskräfte sind dazu aufgefordert, dort für Materialnachschub zu sorgen.
+Alle hergehört!\nEs folgt eine weitere Durchsage zum Blütengestöber.
+Einige mutige Erkunder-Loporrit da draußen wurden schwer getroffen. Das Gestöber hat sie völlig ihrer Sinne beraubt<Indent/>- Alarmstufe Rot!
+Sie tanzen, singen und erfreuen sich ihres Lebens<Indent/>- wie abnormal! Das Gestöber muss ihren Ätherfluss ruiniert haben. Erbitte sofortige Unterstützung!
+Die abnormal fröhlichen Loporrit sind wieder auf dem Weg der Besserung.\nNicht mehr lange und dann kann der Alarm herabgestuft werden.
+Wir haben genug Reparaturmaterialien zusammen. Danke!\nWer kann, hilft bei der Aufstockung der Vorräte bitte noch weiter.
+Das Blütengestöber hat Drohnen bei der Arbeit verrückt spielen lassen<Indent/>- Alarmstufe Rot!
+Experten der Flugsicherheit haben einen kontrollierten Absturz erzwungen. Erbitten Lieferung von Reparaturutensilien zum Netzwurzel-Perimeter!
+Alle hergehört!\nEs folgt eine weitere Durchsage zum Blütengestöber.
+Sporennebel an der Pileus-Pergola<Indent/>- Alarmstufe Rot!\nDas sind vielleicht Mengen, liebe Kollegen!
+Das Gestöber scheint Äther in Blütenblätterform zu verstreuen. Sammelt vor Ort Sporenproben zur weiteren Untersuchung des Phänomens!
+Scheint, als hätten wir genügend Sporenproben zusammen!\nVielen Dank für die hoppeltastische Hilfe!
+Die Reparatur der Drohnen verläuft reibungslos.\nNicht mehr lange und dann kann der Alarm herabgestuft werden.
+Ende der Durchsage.\nQualifizierte Kräfte begeben sich bitte umgehend zu den Einsatzorten!
+Qualifizierte Kräfte begeben sich bitte umgehend zum Einsatzort!
+Die invasive Oizys-Flora konnte erfolgreich beseitigt werden.\nWer kann, hilft bei den Wasserproben an der Smaragdnervatur bitte noch weiter!
+Es konnten genügend Wasserproben gesammelt werden.\nWir benötigen aber noch Hilfe bei der Florabeseitigung!
+Die invasiven Mond-Fungi konnten erfolgreich beseitigt werden.\nWer kann, hilft beim Auflesen der Metallfrucht bei der Baumesruh bitte noch weiter!
+Es konnten genügend Früchte aufgelesen werden.\nWer kann, hilft beim Vernichten der Mond-Fungi bitte noch weiter!
+Das reicht an Reparaturmaterialien für die Mechas.\nAber bitte vergesst nicht die armen Loporrit, die sich ihres Lebens erfreuen!
+Unsere überschwänglichen Loporrit-Kollegen sind wieder bei Sinnen.\nWer kann, hilft bei der Mecha-Reparatur bitte noch weiter!
+Die Drohnen-Reparatur läuft hervorragend. Ab hier übernimmt das Komitee!\nWer kann, hilft bei der Pileus-Pergola beim Probensammeln bitte noch weiter!
+Es konnten genügend Sporenproben gesammelt werden.\nWir benötigen aber noch Hilfe bei der Drohnen-Reparatur im Netzwurzel-Perimeter!
+Das Ende ist in Sicht!\nAn alle Helfer: Gebt noch mal Vollgas!
+Danke für eure tapfere Hilfe<Indent/>- alle Notfälle wurden bewältigt!\nAlarmstufe Rot<Indent/>- beendet.
+Das Problem ist gelöst. Der Alarm wurde herabgestuft.\nAlle zurück auf ihre Posten, um den Rest kümmert sich das Projektkomitee.
+Benötigte Materialmenge erreicht!\nWer kann, hilft bei der Aufstockung der Vorräte bitte noch weiter!
+Hm, die Ätherstrahlung der Aufdeckungsfunktion des Feldsuchers<Indent/>... Vielleicht könnte die mit etwas mehr Saft unsere kleinen Schädlingsfreunde hier stoppen<Indent/>...
+An die gesamte Bodenunterstützung: Versucht mithilfe des Feldsuchers, die Aggressorschädlinge zu paralysieren! Aber vergesst nicht, weiter Asche einzusammeln!
+Das große Jäten
+Punkte: <Value>IntegerParameter(1)</Value> / Höchstpunktzahl: <Value>IntegerParameter(2)</Value> 
+Goldene Saliah-Eier (<Value>IntegerParameter(1)</Value> Pkt.)
+Silberne Saliah-Eier (<Value>IntegerParameter(1)</Value> Pkt.)
+Bronzene Saliah-Eier (<Value>IntegerParameter(1)</Value> Pkt.)
+Pflanzenwesen-Zweige (<Value>IntegerParameter(1)</Value> Pkt.)
+Merze die mysteriösen Pflanzenwesen aus und sichere dir Belohnungen!
+Da sind sie! Diese lästigen Fallen breiten sich in unserem Areal aus<Indent/>...
+Du hast unsere Gegner bezwungen! Weiter so!
+Oho? Welch strahlende Schönheit erspähe ich da im Unkraut? Bring mir ein Stück davon!
+Welch ein Einsatz! Das Erlegen dieser wundervollen Kreaturen beflügelt ganz offensichtlich deine größten Talente. Vergiss das nicht<Indent/>...
+Benutze die Gartensense von Herberin und mähe drauflos!
+Jäten abgeschlossen
+Dies ist der letzte Bereich, den wir noch stutzen müssen! I-Ich weiß, es ist viel verlangt, aber<Indent/>... ich habe vollstes Vertrauen in dich!

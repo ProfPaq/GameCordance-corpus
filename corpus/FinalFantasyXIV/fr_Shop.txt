@@ -1,0 +1,32 @@
+Fragmentation de cristaux
+
+Vous ne possédez pas de cristaux pouvant être fragmentés.
+Résultat de la fragmentation
+
+Continuer
+Faire fractionner <SheetFr(Item,1,IntegerParameter(1),1,1)/> pour obtenir des <SheetFr(Item,12,21801,2,1)/><Indent/>?\n\nPossédés<Indent/>: <Value>IntegerParameter(3)</Value>\nFragmentations possibles<Indent/>: <Value>IntegerParameter(2)</Value>
+Faire fractionner <If(Equal(IntegerParameter(4),1))><SheetFr(Item,1,IntegerParameter(1),1,1)/><Else/><Value>IntegerParameter(4)</Value> <SheetFr(Item,12,IntegerParameter(1),2,1)/></If> pour obtenir des <SheetFr(Item,12,21801,2,1)/><Indent/>?\n\nPossédés<Indent/>: <Value>IntegerParameter(3)</Value>\nFragmentations possibles<Indent/>: <Value>IntegerParameter(2)</Value>
+Identification
+
+Vous n'avez aucun objet à identifier.
+Résultat de l'identification
+
+Continuer
+Faire identifier cet objet<Indent/>?\n\nPossédés<Indent/>: <Value>IntegerParameter(3)</Value>\nIdentifications possibles<Indent/>: <Value>IntegerParameter(2)</Value>
+Faire identifier <If(Equal(IntegerParameter(4),1))>cet objet<Else/>ces objets</If><Indent/>?\n\nPossédés<Indent/>: <Value>IntegerParameter(3)</Value>\nIdentifications possibles<Indent/>: <Value>IntegerParameter(2)</Value>
+Identification
+
+Vous n'avez aucun objet à identifier.
+Résultat de l'identification
+
+Continuer
+Faire identifier cet objet<Indent/>?\n\nPossédés<Indent/>: <Value>IntegerParameter(3)</Value>\nIdentifications possibles<Indent/>: <Value>IntegerParameter(2)</Value>
+Faire identifier <If(Equal(IntegerParameter(4),1))>cet objet<Else/>ces objets</If><Indent/>?\n\nPossédés<Indent/>: <Value>IntegerParameter(3)</Value>\nIdentifications possibles<Indent/>: <Value>IntegerParameter(2)</Value>
+Appréciation
+
+Vous n'avez aucun objet à faire apprécier.
+Résultat de l'appréciation
+
+Continuer
+Faire apprécier cet objet<Indent/>?\n\nPossédés<Indent/>: <Value>IntegerParameter(3)</Value>\nAppréciations possibles<Indent/>: <Value>IntegerParameter(2)</Value>
+Faire apprécier <If(Equal(IntegerParameter(4),1))>cet objet<Else/>ces objets</If><Indent/>?\n\nPossédés<Indent/>: <Value>IntegerParameter(3)</Value>\nAppréciations possibles<Indent/>: <Value>IntegerParameter(2)</Value>

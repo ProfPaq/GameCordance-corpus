@@ -1,0 +1,529 @@
+What's the matter, <If(PlayerParameter(4))>lass<Else/>lad</If>? Are you lost?
+Helping Rasho and that Kyusei fellow, are you? Once you've finished running their errands─and by that I mean conquered the thirtieth floor─you come and see me. Oh? I suppose you're wondering how I'd know a thing like that. Heh! Your little secret isn't as secret as you thought.
+So you've met Hiruko and lived to tell the tale? And you're hungry for more adventures in the tower? In that case, I've a favor to ask.
+I'll bet that Rasho and Kyusei never told you, but there are four treasures that only those who have reached the highest level of Heaven–on–High are fit to own. If I could see them all together, it'd mean the world to me.
+'Course, I wouldn't ask you to bring them to me out of the goodness of your heart, although you seem like the sort that might. I've got a treasure of my own, see, and it's yours if you show me those baubles. I'll be waiting here. Just don't get yourself killed!
+So you climbed all the way to the top? I guess that makes you more of a warrior than I ever was. Yes, I once tried to scale the tower, but I didn't get as far as you.
+Since you managed to reach the pinnacle, you should be able to lay your hands on the four treasures I mentioned. Once you've got them all, come and see me!
+You can exchange empyrean reliquaries for four types of accessories by speaking to the Confederate custodian.
+If you speak to the cast-off Confederate with all four of these accessories equipped or in your inventory, you will earn an achievement and a rare item.
+What's that you have there? One, two, three, four! All those pretty treasures, but what will you do with this lovely reward I have for you? Unless you plan to jam it where the sun doesn't shine, I suggest you make a bit of space!
+Considering that you climbed to the top of Heaven–on–High, I'd say making room between all those knickknacks of yours shouldn't be too taxing.
+To collect your reward, ensure you have sufficient inventory space and speak with the cast-off Confederate once more.
+Ah, the treasures, the treasures! I never thought I'd live to see them all together like this. If you keep up these heroic exploits of yours, you might end up surpassing Tenzen himself!
+It seems only fitting that I give you one of these. There are but a few in existence and have been passed down from the time of the first Confederate leader. Think of them as marks of honor.
+You see, when the head of the Confederacy relinquishes his seat, he looks after these horns and awaits warriors truly deserving of them.
+I hope you don't mind if I tell your tale to any who'll listen. And here's payment for a fine story. You've earned it.
+But wait just a moment, <If(PlayerParameter(4))>lass<Else/>lad</If>. How can you expect to carry it if you're weighed down like a pack horsebird? Come back when you've lightened your burden!
+Not many people know this, but the great Tenzen is said to have climbed Heaven–on–High.
+The strange thing is, even though he reached the very highest level, he never actually brought all four of the treasures together.
+Whether he had to go and slay some foul beasts elsewhere, nobody knows. One thing's for certain, you managed a feat that not even the legendary Tenzen accomplished! You should be proud.
+
+I do not mean to be rude, but I prefer to be left undisturbed while on guard duty. Move along, please.
+Enter Heaven–on–High
+Reset your progress
+Disband your fixed party
+View your scores
+Learn about Heaven–on–High
+What will you do?
+Enter with a fixed party.
+Enter with a matched party.
+Return.
+Are you sure you wish to enter with a fixed party?
+Are you sure you wish to enter with a matched party?
+You intend to enter Heaven–on–High alone? While I have heard tales of your strength from Rasho, I fear that even a warrior of your caliber may be hard-pressed. Will you not reconsider?
+Are you sure you wish to enter alone?
+From which floor will you enter?
+Floor one.
+Floor twenty-one.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Proceed to the next floor
+Review rules for Heaven–on–High
+Proceed to the next floor with your current party?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+What are you sniffing around here for? There's nothing that concerns you, so sling your hook!
+Brought me a sack or two of trinkets to inspect, have you?
+Ah, the hero returns! And what treasures do you have to show me <If(LessThan(PlayerParameter(11),12))><If(LessThan(PlayerParameter(11),4))>tonight<Else/>this morning</If><Else/><If(LessThan(PlayerParameter(11),17))>today<Else/>tonight</If></If>?
+What will you do?
+Appraise a piece of the Accursed Hoard.
+Ask about the Accursed Hoard.
+Nothing.
+According to Kyusei, Heaven–on–High holds a host of magically bound treasures.
+The thing is, you can't even tell what's inside until you open the sack, and to do that, you have to dispel the magicks that bind it. Lucky for you, I'm a dab hand when it comes to breaking enchantments!
+The “Accursed Hoard” is the term Kyusei uses for the treasure within these sacks. I'm not sure where he heard such a name, but he's shown more of an interest in Western history recently. Perhaps that's where it comes from?
+In any case, I still need to dispel the magicks protecting the sacks before I can appraise the contents. The seals are actually strengthened somehow by the magical field inside the tower, which is why they're a lot easier to remove once we get the sacks outside.
+When exploring the deep dungeon, players will, on occasion, find pieces of the Accursed Hoard─treasure sealed by powerful magicks.
+You can ascertain the value of pieces found in Heaven–on–High by presenting them to the Confederate appraiser.
+
+
+
+
+
+
+
+
+
+
+Staring out at the Ruby Sea is all well and good, but being forced to stand here on guard duty is a whole different kettle of fish.
+Bring something back from the tower, did you?
+So, have you got anything we might be interested in?
+What will you do?
+Exchange artifacts.
+Request to keep your aetherpool gear.
+Forge an empyrean aetherpool grip.
+Learn more.
+Nothing.
+Why don't you come back once you've finished exploring floor thirty? Hopefully I'll be in more of a position to help you by then.
+You must first clear floor 30 and complete the subsequent quest in order to use aetherpool gear outside of Heaven–on–High.
+The weapon you've been wielding in the tower has grown to be rather powerful. I can siphon off some of that aether and make an empyrean aetherpool grip if you like.
+Forge an empyrean aetherpool grip?\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>※The strength of your empyrean aetherpool arm and armor will be reduced by 10.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+You want to forge grips so you can take your empyrean aetherpool gear out of Heaven–on–High? Not to piss on your bonfire, but it sounds like you've still got some unfinished business in there. You'd better concentrate on that before we start drawing the aether out of your equipment.
+You must first clear floor 30 and complete the subsequent quest in order to forge empyrean aetherpool grips.
+I'm afraid you haven't accumulated enough aether for that. You'll need to get back into the tower and let it build up a bit more. Mind you, standing around twiddling your thumbs won't do much! Open as many coffers as you can, especially the silver ones.
+In order to forge an empyrean aetherpool grip, both your empyrean aetherpool weapon and armor must have attained a minimum strength of +10.
+What will you ask?
+What is there to be found in the tower?
+Can aetherpool arms be used outside of the tower?
+Nothing.
+If you find any empyrean potsherds, bring them to me. They might not look like much, but I'd be willing to trade for them.
+I've got quite a fine selection of wares to choose from, materia mostly, so take your pick. And let me tell you─I'm the only one around who understands the true value of those magick-imbued shards. You'll struggle to even give them away elsewhere!
+While Heaven–on–High might be crawling with fiends, it's not all bad news. You know about the empyrean aetherpool gear, and I expect you've seen pomanders and magicite. Well, it's not actually magicite as such, but some dunderhead decided to call it that and the name stuck.
+Anyway, where was I? Ah, empyrean potsherds! Although they won't help you while you're in the tower, I'll take them off of your hands in exchange for some of my wares. How does that sound?
+Taking your empyrean aetherpool weapon outside the tower? Hmmm... I'll need more time to perfect the process, I'm afraid.
+Why don't you come back once you've finished exploring floor thirty? Hopefully I'll be in more of a position to help you by then.
+Now that you know our true identities, I can show you the secret techniques of the Onishishu. First, I'll need to extract some of the aether from your empyrean aetherpool gear to make the necessary grips.
+When you have enough grips, give them to me and I'll work my magicks, so to speak, to allow you to use the weapon outside of the tower.
+To use your empyrean aetherpool weapon outside of Heaven–on–High, you must first forge empyrean aetherpool grips.
+Forging one grip will reduce the strength of your empyrean aetherpool arm and armor by 10.
+You must first clear floor 30 of Heaven–on–High and complete the subsequent quest in order to forge an empyrean aetherpool grip.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+A great threat to the peace here in the Shroud has made itself known, and I have been sent to help drive it out. Adventurer or no, I will not suffer anyone interfering with my work. Now please, move along.
+We were fortunate the curator of that damnable place was careless enough to leave his notes where we might find them. Perhaps now we can discover his true motives.
+Enter the Palace of the Dead
+Reset your progress
+Disband your fixed party
+View your scores
+Learn about the Palace of the Dead
+What will you do?
+Enter with a fixed party.
+Enter with a matched party.
+Return.
+Are you sure you wish to enter with a fixed party?
+Are you sure you wish to enter with a matched party?
+You would enter the ruins alone!? Weakened by the ruin's magicks, you will have naught but the aetherpool arms of the Padjal to aid you. Even they may not prove enough without enhancement.
+Are you sure you wish to enter alone?
+From which floor will you enter?
+Floor one.
+Floor fifty-one.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+What is the Accursed Hoard?
+
+
+
+
+
+
+
+
+
+
+
+
+
+Proceed to the next floor
+Review rules for the Palace of the Dead
+Proceed to the next floor with your current party?
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+If you would retrace your steps back to the labyrinth entrance you are more than welcome to do so. At the very least, the earlier floors should prove an opportune time to fortify your aetherpool arms.
+Understood. When next you descend into the ruin, pray keep your wits about you. There's no telling what new perils await you down there.
+So you would stay your course, then. Very well. I look forward to hearing of your progress.
+You wish to form a new group to explore Gelmorra? Curious that you would do so having come thus far, but it is not my place to judge. You are free to seek new allies as you see fit.
+I see... Well, come speak with me when you have found comrades with whom you would return to the ruins.
+I see... Well, one should never make such decisions lightly. I pray you safe passage when you return to the ruins.
+As I mentioned to you before, we received reports of a magical gateway appearing in the ruins of Issom–Har. It leads into a labyrinth warded with powerful magicks that make exploration nigh impossible through ordinary means.
+The place feasts upon the aether of all who enter, making them easy prey for the creatures within. What's more, the path changed each time we dared venture inside.
+Not to mention the traps and the Twelve know what else was waiting down there. It is plain to see why townsfolk have come to call it the Palace of the Dead. Still, if you would brave its depths to discover what horrors lie there in the dark, we would gladly accept your aid.
+The garish armor and arms you're accustomed to will mean nothing once you step foot into those ruins. You must judge the strength of your enemies carefully if you mean to survive.
+It was E–Una–Kotor who deduced the reason for our sudden lack of spirit when first entering the ruins.
+As he tells it, the labyrinth is warded with powerful magicks that drain the aether from all those who enter. Thankfully, he also provided us with a solution.
+For those who would venture into the ruins, he has prepared aetherpool arms and armor, which safeguard and channel the wielder's energies to better withstand the powerful magicks protecting the ruins.
+We recently discovered a small cache containing pottery with peculiar engravings. Upon closer inspection, E–Una–Kotor determined them to be magicked urns of Gelmorran design.
+If you should happen upon any of these urns─or pomanders as we call them─I urge you to take them with you. The effects of their magic are quite varied, and may prove useful against whatever ghastly creatures you encounter down there.
+Although floor progression and character level will be reset, aetherpool arm and gear strength will remain unchanged.
+Please note, however, that data cannot be restored once deleted.
+Players who have not progressed to the same floor cannot enter the Palace of the Dead together as a party. Those on earlier floors must instead use the matching system on their own.
+Once all players have reached the same floor, they can proceed together by forming a party and choosing to enter as a matched party.
+Please note that all special items (pomanders) will be lost upon converting your data.
+Especially powerful enemies can be found on certain floors. Players can save their progress in the Palace of the Dead upon defeating these enemies.
+After saving one's progress, players can resume their foray into the Palace of the Dead immediately or return at a later time.
+Players who choose to leave and return later will start on the floor following their last save point.
+In the event all party members are incapacitated, you will be removed from the Palace of the Dead and must resume from your last save point.
+Players who have registered a product key for FINAL FANTASY XIV: Heavensward to their service account may play up to floor 50 in the Palace of the Dead. Those who have yet to do so may only play up to floor 40.
+Furthermore, players currently on the free trial may only play up to floor 10.
+You will continue to acquire these actions and traits as you normally would even should your level in the Palace of the Dead exceed that of your actual class or job level.
+When resuming forays into the deep dungeon, players will start at the level attained at the time of their last saving.
+In the event the strength of your aetherpool gear exceeds the maximum allowed by your current level, its attributes will be synced. This can be confirmed when viewing your items and gear in the Character Info window.
+In such cases, it may be necessary to resume your exploration of the Palace of the Dead from floor 1 to ensure your aetherpool gear is of sufficient strength.
+They have various effects such as revealing the entirety of a map or increasing the number of treasure coffers on a given floor. Effective use of these items will help ensure the situation is always to your advantage.
+How do I grow stronger in the Palace of the Dead?
+What will you do?
+Nothing.
+
+Floor restrictions.
+
+Though the matter of monsters in the ruins is of grave import, I shall leave such matters to you adventurers. I am more concerned with the yet-discovered artifacts buried within.
+You have ventured into the ruins, yes? Have you happened upon any peculiar bags, shut tight by the magicks of the palace? If you would know the value of these treasures, bring them to me, and I shall break the seal that binds them closed.
+Have you heard? The Wood Wailers have discovered documents written by the palace's architect! Oh, what I would not give to read them.
+What will you do?
+Appraise a piece of the Accursed Hoard.
+Ask about the Accursed Hoard.
+Nothing.
+The Wood Wailers have been returning with peculiar artifacts as of late. Wrapped in strange bags, buried in even stranger places. They are sealed by magicks not unlike those which ward the Palace of the Dead, which makes even opening them quite dangerous.
+My duty is to dispel the warding spells on any such peculiar containers brought from the ruins. If you should find one, pray bring it to me, and I shall see it safely opened for you. 
+When exploring the deep dungeon, players will find pieces of the Accursed Hoard─treasure hidden and buried by the undead.
+You can ascertain the value of pieces found in the Palace of the Dead by presenting them to the expedition bishop for appraisal.
+The Wood Wailer expeditionary captain can offer detailed information on how to find these hidden treasures.
+
+
+
+
+
+
+
+
+
+Proceed to the next floor with your current party?
+Yes
+No
+Deleted
+Deleted
+Greetings, friend. I am E–Una–Kotor. A Padjal of Gridania, as you might have discerned from the horns on my head. An unnatural presence has made itself known here in the Twelveswood, and I have been summoned to investigate. Tread carefully, and may the elementals watch over you.
+Greetings, friend. I am E–Una–Kotor, a Padjal of Gridania. As you may have noticed, the Wood Wailers have begun an exploratory survey of the strange labyrinth recently discovered in the ruins of Gelmorra. Strange forces are at work here, and I have come to see the Wood Wailers are safe from harm.
+Pray go on ahead to Issom-Har. I would first see what insight the elementals might grant me now that the architect of the palace is no more.
+Though the sorcerer is vanquished, there is still much of the Palace of the Dead we have yet to uncover. I should hope you will continue your exploration of its depths.
+What will you do?
+Exchange artifacts.
+Request to keep your aetherpool gear.
+Forge an aetherpool grip.
+Learn more.
+Nothing.
+You wish to use your aetherpool arm <Emphasis>outside</Emphasis> the Palace of the Dead? I apologize, but I cannot in good conscience deprive you of the means to defend yourself in the ruins. I sense there is yet much to be discovered.
+You must first clear floor 50 in order to use aetherpool gear outside the Palace of the Dead.
+You wish to use your aetherpool weapon <Emphasis>outside</Emphasis> the Palace of the Dead? Hmmm... It is clear you have channeled a considerable amount of aether into it after so many expeditions into the ruins. Perhaps a portion of its energies can be siphoned off and stabilized to be used outside of the ruins. 
+Forge an aetherpool grip?\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>※The strength of your aetherpool arm and armor will be reduced by 10.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+You wish to siphon strength from your aetherpool arm for use <Emphasis>outside</Emphasis> the Palace of the Dead? I apologize, but I cannot in good conscience allow you to leave yourself vulnerable in the ruins. I sense there is yet much to be discovered.
+You must first clear floor 50 in order to forge an aetherpool grip.
+You wish to siphon strength from your aetherpool arm for use <Emphasis>outside</Emphasis> the Palace of the Dead? I am afraid such an endeavor would prove folly. Anything drawn from your arm now would lack the strength to maintain a physical form outside of the ruins.
+In order to forge an aetherpool grip, both your aetherpool weapon and armor must have attained a minimum strength of +10.
+What will you ask?
+What is there to be found in the ruins?
+Can aetherpool arms be used outside of the ruins?
+What do you do here?
+Nothing.
+Though they are but fragments, many of the artifacts discovered in the Palace of the Dead appear to have absorbed traces of dark and ancient magicks. I daresay they may be key in discerning the true nature of the labyrinth.
+If you should happen upon anything when you are down there, pray bring it to me. I will see you duly compensated for your efforts.
+Aetherpool arms were crafted specifically to function within the labyrinth, and they only retain their form due to incantations I must apply daily. Without them, they will inevitably dissipate.
+Hmmm... If I were to siphon a sufficient quantity of aether from one, perhaps it could be stabilized and fashioned into a weapon for use outside of the ruins.
+Upon clearing floor 50 of the Palace of the Dead, you will be allowed to forge an aetherpool grip, which can be used to exchange for aetherpool weapons to be used outside of the ruins.
+Upon clearing floor 100, aetherpool grips can be exchanged for more powerful weapons.
+Please note that creating an aetherpool grip will reduce the strength of your aetherpool arm and armor used inside the ruins by 10.
+Furthermore, this process can only be used to acquire weapons and shields. Aetherpool armor cannot be used outside the Palace of the Dead.
+As a Padjal of Gridania it is my duty to commune with the elementals, and so I have chosen to live here in the Shroud, that I might better interpret their will. In recent days, however, the winds whisper of an unnatural presence stirring here in the South Shroud.
+The source being a strange labyrinth recently discovered in the ruins. Townsfolk have taken to calling it the Palace of the Dead. The Wood Wailers mean to explore its depths, and I would offer them what aid I can.
+When first surveying the labyrinth, I found it was protected by powerful magicks that would sap one's life energies the moment they step inside. Indeed, the mage who could erect such a warding spell unnoticed by the elementals must be possessed of terrible power.
+Thankfully, I was able to devise a means to protect against the foul power of that place─aetherpool arms and armor.
+By channeling the wielder's energies into the weapon, rather than allowing them to be drained, one can brave those tenebrous halls and dispatch the fiends within. Should you wish to do so, I will gladly furnish you with these arms, for we would welcome any assistance you can offer.
+As you are well aware, the Wood Wailers have been tasked with investigating the unnatural presence that has taken to Issom–Har. I was summoned that we might better understand the magicks now permeating the ruins, and how to ward against them.
+Though the sorcerer behind the foul magicks of the labyrinth is vanquished, there is much to be done so long as the labyrinth remains. Nevertheless, we take solace in the knowledge that the greatest hindrance to our work is no more.
+Even the elementals grow quiet in the wake of his passing. Indeed, I imagine it will not be long before I can at last return home. 
+All this is possible thanks to your selfless actions. We should be glad of your continued assistance, and I, for my part, shall offer what aid I can through my aetherial armaments.
+Deleted
+Deleted
+Deleted
+Deleted
+Deleted
+Deleted
+Deleted
+Deleted
+Deleted
+You seem to be carrying rather a lot as it is. Might I suggest you see to your belongings first?
+Have you not already acquired an arm suitable for <If(Equal(PlayerParameter(68),10))>an <Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),14))>an <Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),5))>an <Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),26))>an <Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),33))>an <Sheet(ClassJob,PlayerParameter(68),0)/><Else/>a <Sheet(ClassJob,PlayerParameter(68),0)/></If></If></If></If></If>? I fail to see the value in seeking another.
+
+
+
+
+
+
+
+
+
+
+
+
+
+Request to enhance your Padjali weapon.
+You wish to use your aetherpool weapon <Emphasis>outside</Emphasis> the Palace of the Dead? Hmmm... It is clear you have channeled a considerable amount of aether into it after so many expeditions into the ruins. Perhaps its energies can be stabilized, thus no longer needing the aid of my magicks. 
+Only aetherpool weapons and shields can be converted for use outside of the Palace of the Dead. First select your desired class or job, then speak with E–Una–Kotor to receive a level 60 aetherpool weapon. Please note that paladins and gladiators will receive both a sword and shield.  
+'Tis done! The aether has settled quite nicely. I pray it will serve you well in your travels.
+You wish to use your aetherpool arm <Emphasis>outside</Emphasis> the Palace of the Dead? I'm afraid that is not possible. It was crafted specifically for combat within the ruins. Should you try to take it with you, it would likely dissipate.
+If you were to strengthen it further, perhaps in time it may be possible to stabilize the aetherial energies within it.
+In order to use an aetherpool weapon outside the Palace of the Dead, both the aetherpool weapon and armor must have attained a strength of +30. However, please note that aetherpool armor cannot be used in this fashion.
+Having explored the darkest depths of the Palace of the Dead, no doubt your aetherpool arms are now brimming with aetherial energy. It should be possible to harness that power to strengthen the arms we stabilized once before.
+Utilizing the strength of your aetherpool gear, you can exchange Padjali weapons for an enhanced version known as <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>kinna weapons<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.
+Please note that you must possess a Padjali weapon for your current class or job in order to complete the exchange. Moreover, the Padjali weapon must be in your armoury chest.
+Enhance your Padjali weapon for <If(Equal(PlayerParameter(68),10))>an <Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),14))>an <Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),5))>an <Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),26))>an <Sheet(ClassJob,PlayerParameter(68),0)/><Else/><If(Equal(PlayerParameter(68),33))>an <Sheet(ClassJob,PlayerParameter(68),0)/><Else/>a <Sheet(ClassJob,PlayerParameter(68),0)/></If></If></If></If></If>?\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>※The strength of your aetherpool arm and armor will be reduced by 60.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+When you are ready, bring me your weapon and I shall bolster its strength.
+'Tis finished. The aether is stable, yet it burns more brightly than before. I pray it serves you well in your future endeavors.
+It gladdens my heart to know my weapons serve you well, even beyond the accursed halls of the ruins. With that said, I cannot grant your request.
+To do so would deprive your aetherpool arms of strength, and you can ill afford to lose what little protection they offer. I sense a great many dangers yet await you, my friend. You must be prepared to face them.
+You must first clear floor 100 before you can enhance a Padjali weapon.
+You wish to enhance the aetherpool weapon I stabilized once before? Hmmm... By siphoning sufficient energy from another aetherpool weapon, it should be possible. However, I fear the arms you presently use in the labyrinth would not supply the power I require.
+Pray continue your surveys of the Palace of the Dead and strengthen your aetherpool arms. Given time, they should take on energy suitable to our needs.
+In order to enhance a Padjali weapon, both your aetherpool weapon and armor must have attained a strength of +60.
+Are you enjoying All Saints' Wake? We're still preparing our main attraction, but all should be in readiness very soon!
+Greetings! Our haunted manor is now ready for visitors! Shall I tell you more about what waits within, or show you directly to the front door?
+What will you do?
+Visit the Haunted Manor.
+Ask about the Haunted Manor.
+Nothing.
+Enter the Haunted Manor?
+Yes
+No
+What will you ask?
+How scary is it?
+Are there ghosts and ghouls?
+What is there to do inside?
+Will I be fighting?
+Can I go alone?
+Do you have cookies?
+What is the Haunted Manor?
+Back.
+Well, it <Emphasis>is</Emphasis> a haunted house! The amusements we have planned will leave you white-knuckled and trembling!
+From the moment you enter the manor, you will have thirty minutes to complete three games chosen at random. Should you prove successful, you will earn yourself a special treat!
+Oh, did I mention that the rooms and hallways are wandered by blood-curdling apparitions?
+Should these ghastly residents discover your presence, they will transform you into a pumpkin! Not permanently, of course. How else would they enjoy hunting you down over and over again!?
+Repeated transformations will take their toll on your sanity, reducing you to a gibbering mess. Once this happens, I'm afraid we'll be forced to evict you in favor of fresh vict─ Er, visitors!
+Haunted Manor participants will be given a sanity meter. Once this value reaches zero, you will be ejected from the instance.
+Why, of course! We have an entire troupe of circus members, er, “disguised” as horrifying ahriman and ephemeral wisps. They will be roaming the halls, and casting enchantments on clumsy intruders!
+Unless you wish to spend much of your visit as a pumpkin, you would do well to avoid the ahriman's one-eyed gaze.
+As for the wisps, they see little but hear all! Creep slowly and quietly lest your footfalls betray your presence!
+Which game will you ask about?
+Pumpkin Hunt.
+Coffercracker.
+Arcane Circles.
+Light the Lanterns.
+Cookie Hunt.
+Jack-in-the-Box.
+Skinchanger.
+Back.
+Pumpkin Hunt will have you searching for pumpkin-shaped treasure chests inside the manor.
+Will you be able to find all six chests before time runs out!?
+Coffercracker is an amusement in which you must locate the titular coffer and crack open its lid!
+Sound simple? And so it would be were it not for the locking enchantment! To dispel this arcane safeguard, one must stand before the coffer and intone the correct combination of five numbers.
+But do not despair! There are hints conveniently penned on pieces of parchment...which are scattered inconveniently around the manor.
+If you have not the stomach for searching, you might simply guess the numbers. But be prepared for a shock should you utter the wrong combination!
+With the chat mode in <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Say<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, use your keyboard or the software keyboard to enter a five-digit number while targeting the coffer.
+Entering the correct combination will open the coffer. Entering the wrong sequence, however, will reduce your reserve of sanity points.
+Please be aware that the contents of a note will only be seen by the player who reads it, so be sure to share any hints you find with the rest of the party.
+Arcane Circles will have you and your companions scouring the manor for four mysterious patterns laid out on its floors.
+Once they are found, each of you must choose a circle to stand in to complete the task.
+You need not step inside the patterns at the exact same moment, but as long as one of the circles is left unoccupied the game will not end!
+In this game, you must use smoldering coals to light the jack-o'-lanterns scattered around the manor.
+But be swift! Find and ignite all four lanterns before time runs out!
+Cookie Hunt will have you creeping about the manor in search of treat-filled baskets.
+The color of the basket determines the number of cookies it holds, so spend your time wisely! You will need to collect fifteen cookies in total to win the game!
+Jack-in-the-Box is not for the faint of heart! You'll encounter a multitude of chests during this game, but only two of them should be opened.
+Should you choose to flip the lids at random, you might be in for a fright!
+Your sanity would be better served by seeking out the hints hidden throughout the manor─they'll point you towards the right floor and the right room!
+Opening the wrong chest during the Jack-in-the-Box game will cause a loss of sanity points. Find the hints to piece together the locations of the untrapped containers.
+Please be aware that the contents of a note will only be seen by the player who reads it, so be sure to share any hints you find with the rest of the party.
+In the game of Skinchanger, a mischievous imp has transformed itself into a pumpkin-shaped treasure chest which exactly resembles the others hidden around the manor.
+The only way to find the imp is by collecting and using the truesight smoke bombs! A normal pumpkin will emit red smoke...but the voidsent trickster will be betrayed with blue!
+When you discover the right pumpkin, investigate the chest to force the impostor to reveal itself. Make sure to use the smoke bomb first, or the creature will continue to ignore you!
+A truesight smoke bomb must be used on the pumpkin impostor before it can be revealed.
+Oh, no! No fighting! But there will be plenty of sneaking and hiding! In fact, you might even find a magical charm or two to help you avoid detection by the manor's relentless denizens!
+Such charms are fleeting, however, so be sure to make the most of their brief effects!
+Alone? Oh, dear me, no! We <Emphasis>insist</Emphasis> that you bring friends to share the experience. Our activities have been designed to set a quartet of companions to quivering, you see!
+The Haunted Manor is a light party instance (four players). There are no class, job, or level requirements for participation.
+Parties that register for the instance with less than four members will be filled out automatically via the matching system.
+To register as a party, all party members must be within the same area.
+Yes, actually, we do! We reward everyone who visits our Haunted Manor with creepy treats!
+Even better, these cookies serve as currency at our seasonal vendors. If there's some festival finery you can't yet afford, you can always return to the manor to add to your batch!
+Ah, 'tis a grand old house we borrowed from a grand old family to help celebrate the season of All Saints' Wake.
+We've added some suitably eerie decorations, and organized a number of...“games,” shall we say? I would be happy to explain the rules to you, of course!

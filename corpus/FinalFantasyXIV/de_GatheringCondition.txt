@@ -1,0 +1,20 @@
+Min. <Value>IntegerParameter(1)</Value>er-Strähne
+STR min. <Value>IntegerParameter(1)</Value>
+GESK min. <Value>IntegerParameter(1)</Value>
+KONS min. <Value>IntegerParameter(1)</Value>
+INT min. <Value>IntegerParameter(1)</Value>
+WLK min. <Value>IntegerParameter(1)</Value>
+FRM min. <Value>IntegerParameter(1)</Value>
+Feuer min <Value>IntegerParameter(1)</Value>
+Eis min. <Value>IntegerParameter(1)</Value>
+Wind min. <Value>IntegerParameter(1)</Value>
+Erde min. <Value>IntegerParameter(1)</Value>
+Blitz min. <Value>IntegerParameter(1)</Value>
+Wasser min. <Value>IntegerParameter(1)</Value>
+Sammeln min. <Value>IntegerParameter(1)</Value>
+Expertise min. <Value>IntegerParameter(1)</Value>
+Sammeln max. <Value>IntegerParameter(1)</Value>
+Expertise <If(IntegerParameter(2))>≥<Else/><</If> <Value>IntegerParameter(1)</Value>
+Status „<Sheet(Status,IntegerParameter(1),0)/>“
+Max. SP ≥ <Value>IntegerParameter(1)</Value>
+<Clickable(<Sheet(Item,IntegerParameter(1),9)/>)/> <If(IntegerParameter(2))>ausgerüstet<Else/>nicht ausgerüstet</If>

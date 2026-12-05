@@ -1,0 +1,16 @@
+Bommel-Feuer
+Richtet <Value>IntegerParameter(1)</Value> Schaden auf ein Ziel vor dir an.\nMP-Kosten: <Value>IntegerParameter(3)</Value>\nRunden bis Reaktivierung: <Value>IntegerParameter(4)</Value>
+Bommel-Sternensturm
+Richtet <Value>IntegerParameter(1)</Value> Schaden auf das Ziel und Gegner in der Nähe <Value>IntegerParameter(2)</Value> Felder vor dir an.\nMP-Kosten: <Value>IntegerParameter(3)</Value>\nRunden bis Reaktivierung: <Value>IntegerParameter(4)</Value>
+Bommel-Meteor
+Richtet <Value>IntegerParameter(1)</Value> Schaden auf alle Gegner an.\nMP-Kosten: <Value>IntegerParameter(3)</Value>\nRunden bis Reaktivierung: <Value>IntegerParameter(4)</Value>
+Bommel-Vita
+Heilt <Value>IntegerParameter(1)</Value> LP.\nMP-Kosten: <Value>IntegerParameter(3)</Value>\nRunden bis Reaktivierung: <Value>IntegerParameter(4)</Value>
+Bommel-Medica
+Entfernt alle negativen Effekte außer Verhängnis.\nMP-Kosten: <Value>IntegerParameter(3)</Value>　\nRunden bis Reaktivierung: <Value>IntegerParameter(4)</Value>
+Bommel-Barriere
+Errichtet eine Barriere, die Schaden abhält.\nDauer: <Value>IntegerParameter(5)</Value> Runde<If(Equal(IntegerParameter(5),1))><Else/>n</If>\nMP-Kosten: <Value>IntegerParameter(3)</Value>\nRunden bis Reaktivierung: <Value>IntegerParameter(4)</Value>
+Bommel-Levitas
+Macht dich immun gegen Boden-Effekte.\nDauer: <Value>IntegerParameter(5)</Value> Runden\nMP-Kosten: <Value>IntegerParameter(3)</Value>　\nRunden bis Reaktivierung: <Value>IntegerParameter(4)</Value>
+Bommel-Schutzengel
+Wiederbelebung bei Kampfunfähigkeit.\nDauer: Unbegrenzt\nMP-Kosten: <Value>IntegerParameter(3)</Value>\nRunden bis Reaktivierung: <Value>IntegerParameter(4)</Value>

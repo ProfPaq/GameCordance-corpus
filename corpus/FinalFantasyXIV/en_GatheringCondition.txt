@@ -1,0 +1,20 @@
+Chain ≥ #<Value>IntegerParameter(1)</Value>
+STR ≥ <Value>IntegerParameter(1)</Value>
+DEX ≥ <Value>IntegerParameter(1)</Value>
+VIT ≥ <Value>IntegerParameter(1)</Value>
+INT ≥ <Value>IntegerParameter(1)</Value>
+MND ≥ <Value>IntegerParameter(1)</Value>
+PIE ≥ <Value>IntegerParameter(1)</Value>
+<Gui(56)/> ≥ <Value>IntegerParameter(1)</Value>
+<Gui(57)/> ≥ <Value>IntegerParameter(1)</Value>
+<Gui(58)/> ≥ <Value>IntegerParameter(1)</Value>
+<Gui(59)/> ≥ <Value>IntegerParameter(1)</Value>
+<Gui(60)/> ≥ <Value>IntegerParameter(1)</Value>
+<Gui(61)/> ≥ <Value>IntegerParameter(1)</Value>
+Gathering ≥ <Value>IntegerParameter(1)</Value>
+Perception ≥ <Value>IntegerParameter(1)</Value>
+Gathering < <Value>IntegerParameter(1)</Value>
+Perception <If(IntegerParameter(2))>≥<Else/><</If> <Value>IntegerParameter(1)</Value>
+<Sheet(Status,IntegerParameter(1),0)/> Required
+Max GP ≥ <Value>IntegerParameter(1)</Value>
+<Sheet(Item,IntegerParameter(1),9)/> <If(IntegerParameter(2))>Equipped<Else/>Unequipped</If>

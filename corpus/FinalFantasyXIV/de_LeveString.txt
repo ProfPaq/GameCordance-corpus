@@ -1,0 +1,34 @@
+Besiege die Gegner
+Besorge die Gegenstände
+Vernichte alle Gegner
+Verfolge und vernichte alle Gegner
+Schwäche den Gegner und besänftige ihn <If(Equal(IntegerParameter(1),0))>mit dem Emote „Beruhigen“<Else/>mit <SheetDe(EventItem,5,IntegerParameter(1),2,3,1)/></If>
+<If(Equal(IntegerParameter(1),0))>Greif an<Else/>Benutze <SheetDe(EventItem,5,IntegerParameter(1),2,4,1)/></If>, um die Gegner zu enttarnen, und besiege sie
+Beseitige die Gegner im Zielgebiet
+Sammle die Seiten des „Nekrologs“ und besiege das daraus erscheinende Monster
+Geleite <SheetDe(BNpcName,2,IntegerParameter(1),1,4,1)/> zum Ziel
+Sammle die Gegenstände in allen Zielgebieten\nBonus für Bewertung von\nmin. 320: +25 %\nmin. 303: +10 %\nmin. 286: +5 %
+Besorge die Gegenstände
+Gehe in alle Zielgebiete und besorge die Gegenstände
+Vermerke die Sammelarbeiten\nBonus für Bewertung von\nmin. 160: +25 %\nmin. 152: +10 %\nmin. 143: +5 %
+Bring das Geforderte am Zielobjekt an
+Bei zu wenigen Gegenständen scheitert die Mission
+Such am Zielort
+Lock das Ziel hervor und vernichte es.
+Sammle die Gegenstände in allen Zielgebieten\nBonus für Bewertung von\nmin. 479: +25 %\nmin. 454: +10 %\nmin. 429: +5 %
+Untersuche alle Zielgebiete\nBonus für Bewertung von\nmin. 240: +25 %\nmin. 227: +10 %\nmin. 215: +5 %
+Sammle die Seiten des „Nekrologs“ und besiege das daraus erscheinende Monster
+Fortschritt
+Abgesuchte Gebiete
+Schwäche das Ziel vorm Besänftigen, aber schlag es nicht k. o. 
+Ringe <SheetDe(BNpcName,2,IntegerParameter(1),2,3,1)/> <SheetDe(EventItem,5,IntegerParameter(2),2,4,1)/> ab, um Monster zu enttarnen
+Wenn <SheetDe(BNpcName,2,IntegerParameter(1),1,1,1)/> k. o. geht, scheitert die Mission
+Beschütze das Missionsobjekt und besiege die Gegner
+Besiege so viele Gegner wie möglich
+Finde den Gegner mit <SheetDe(EventItem,5,IntegerParameter(1),2,3,1)/> und besiege ihn
+Besiege die Gegner, die Verstärkung rufen
+Bei zu wenig besiegten Gegnern scheitert die Mission
+Besiege Gegner, die auf das <If(Equal(IntegerParameter(1),1))>/stups<Else/>/schuld</If> Emote reagieren und sammle <SheetDe(EventItem,2,IntegerParameter(2),2,4,1)/> auf.
+Mission misslingt, wenn alle <SheetDe(BNpcName,5,IntegerParameter(1),2,1,1)/> verloren gehen
+Benutze <SheetDe(EventItem,2,IntegerParameter(2),2,4,1)/> von <SheetDe(BNpcName,2,IntegerParameter(1),2,3,1)/> an <SheetDe(EObj,2,IntegerParameter(3),2,3,1)/>, um <SheetDe(BNpcName,5,IntegerParameter(4),2,4,1)/> anzulocken
+Schwäche das Ziel vor dem Besänftigen, sonst rastet es aus

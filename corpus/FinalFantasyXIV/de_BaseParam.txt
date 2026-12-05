@@ -1,0 +1,114 @@
+Stärke
+Stärke: Beeinflusst die Höhe des physischen Schadens, den die Waffen der Gladiatoren, Marodeure, Dunkelritter, Revolverklingen, Faustkämpfer, Pikeniere, Samurai, Schnitter, Bestienbändiger, Thaumaturgen, Hermetiker, Rotmagier, Piktomaten, Blaumagier, Druiden, Astrologen und Weisen austeilen.
+Geschick
+Geschick: Beeinflusst die Höhe des physischen Schadens, den die Waffen von Waldläufern, Vipern, Schurken, Maschinisten und Tänzern austeilen.
+Konstitution
+Konstitution: Beeinflusst die Höhe der maximalen Lebenspunkte (LP).
+Intelligenz
+Intelligenz: Beeinflusst die Stärke der Offensivmagie von Angreifern.
+Willenskraft
+Willenskraft: Beeinflusst die Stärke der Heilmagie und die Stärke der Offensivmagie von Heilern.
+Frömmigkeit
+Frömmigkeit: Beeinflusst die Geschwindigkeit, mit der Magiepunkte (MP) automatisch wiederhergestellt werden. Nur anwendbar auf Heiler in Kampfsituationen.
+LP
+MP
+TP
+SP
+HP
+Phys. Basiswert
+Mag. Basiswert
+Verzögerung
+Zusatzeffekt: 
+Anzahl der Attacken: 
+Blockrate
+Blockeffekt
+Unbeugsamkeit
+Unbeugsamkeit: Je höher dieser Wert, desto höher der ausgeteilte Schaden durch physische und magische Attacken und regenerierte LP, und desto niedriger der erlittene Schaden. Nur bei Verteidigern wirksam.
+Attacke
+Attacke: Je höher dieser Wert, desto mehr Schaden verursachen deine physischen Attacken.
+Verteidigung
+Verteidigung: Je höher dieser Wert, desto weniger physischen Schaden erleidest du.
+Direkter Treffer
+Direkter Treffer: Je höher dieser Wert, desto wahrscheinlicher ist es, dass deine physischen oder magischen Attacken einen direkten Treffer landen und mehr Schaden anrichten. Bei Kommandos mit automatischen direkten Treffern wird der Schaden erhöht.
+Ausweichen
+Magieabwehr
+Magieabwehr: Je höher dieser Wert, desto weniger Magieschaden erleidest du.
+Kritischer Attackewert
+not in use
+Abwehr kritischer Treffer
+Kritischer Treffer
+Kritischer Treffer: Je höher dieser Wert, desto wahrscheinlicher ist es, dass du einen kritischen Treffer landest, und desto höher ist der damit erzielte Schaden bzw. Heileffekt.
+Kritisches Ausweichen
+Hiebresistenz
+Hiebresistenz: Vermindert den erlittenen Schaden durch Waffen mit dem Attribut „Hieb“.
+Stichresistenz
+Stichresistenz: Vermindert den erlittenen Schaden durch Waffen mit dem Attribut „Stich“.
+Schlagresistenz
+Schlagresistenz: Vermindert den erlittenen Schaden durch Waffen mit dem Attribut „Schlag“.
+Projektilresistenz
+Offensivmagie
+Offensivmagie: Je höher dieser Wert, desto mehr Schaden verursachen deine magischen Attacken.
+Heilmagie
+Heilmagie: Je höher dieser Wert, desto höher die Menge der durch Heilmagie regenerierten LP.
+Stärkungsmagie
+Elementarbonus
+Feuerresistenz
+Feuerresistenz: Vermindert durch Feuer erlittenen Schaden.
+Eisresistenz
+Eisresistenz: Vermindert durch Eis erlittenen Schaden.
+Windresistenz
+Windresistenz: Vermindert durch Wind erlittenen Schaden.
+Erdresistenz
+Erdresistenz: Vermindert durch Erde erlittenen Schaden.
+Blitzresistenz
+Blitzresistenz: Vermindert durch Blitz erlittenen Schaden.
+Wasserresistenz
+Wasserresistenz: Vermindert durch Wasser erlittenen Schaden.
+Magieresistenz
+Magieresistenz: Vermindert durch Magie erlittenen Schaden.
+Entschlossenheit
+Entschlossenheit: Je höher dieser Wert, desto höher der ausgeteilte physische und magische Schaden und die Höhe der durch Magie geheilten LP.
+Schnelligkeit
+Schnelligkeit: Je höher dieser Wert, desto kürzer die (Re-)aktivierungszeit von Waffenfertigkeiten und desto höher der ausgeteilte physische Schaden über Zeit und physische Schaden durch Auto-Attacken.
+Zaubertempo
+Zaubertempo: Je höher dieser Wert, desto kürzer ist die Aktivierungs- und Reaktivierungszeit von Magie, desto schneller ist also ein Zauber (wieder) einsatzbereit. Erhöht auch die Wirkung von Zaubern mit Schaden über Zeit und Heilung über Zeit.
+Hast
+Moral
+Moral: Ersetzt bei PvP-Kämpfen die physische und magische Verteidigung zur Berechnung des erlittenen Schadens und beeinflusst den ausgeteilten Schaden.
+Feindseligkeit
+Feindseligkeitsreduktion
+Verbessertes Verwertungsgeschick
+Routinebonus
+Regena
+Spezialattribut
+Hauptattribut
+Zweitattribut
+Gemach-Resistenz
+Resistenz gegen Gemach: Beschleunigt die Erholung vom Status Gemach.
+Stein-Resistenz
+Paralyse-Resistenz
+Schweigen-Resistenz
+Resistenz gegen Schweigen: Beschleunigt die Erholung vom Status Schweigen.
+Blind-Resistenz
+Resistenz gegen Blind: Beschleunigt die Erholung vom Status Blind.
+Gift-Resistenz
+Resistenz gegen Gift: Beschleunigt die Erholung vom Status Gift.
+Betäubungs-Resistenz
+Resistenz gegen Betäubung: Beschleunigt die Erholung vom Status Betäubung.
+Schlaf-Resistenz
+Resistenz gegen Schlaf: Beschleunigt die Erholung vom Status Schlaf.
+Fessel-Resistenz
+Resistenz gegen Fessel: Beschleunigt die Erholung vom Status Fessel.
+Gewicht-Resistenz
+Resistenz gegen Gewicht: Beschleunigt die Erholung vom Status Gewicht.
+Verhängnis-Resistenz
+Verschleißminderung
+Erhöhte Bindung
+Kunstfertigkeit
+Kunstfertigkeit: Beeinflusst den Fortschritt der Synthese. Je höher dieser Wert, desto schneller geht die Synthese voran.
+Kontrolle
+Kontrolle: Beeinflusst die Qualität bei der Synthese. Je höher dieser Wert, desto schneller steigt die Qualität an.
+Sammelgeschick
+Sammelgeschick: Beeinflusst die Sammelrate beim Sammeln. Je höher dieser Wert, desto wahrscheinlicher ist es, dass du einen Gegenstand erhältst.
+Expertise
+Wahrnehmung: Beeinflusst das Sammeln. Je höher dieser Wert, desto mehr Gegenstände findest du. Bei Fischern erhöht sich stattdessen die Wahrscheinlichkeit, einen großen Fisch zu fangen.

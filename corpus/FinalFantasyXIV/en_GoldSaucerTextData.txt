@@ -1,0 +1,88 @@
+Training Course
+Sagolii Road
+Costa del Sol
+Tranquil Paths
+Training Course
+Maiden
+R-40
+R-60
+R-80
+R-100
+R-120
+R-140
+R-160
+R-180
+R-200
+R-220
+R-240
+R-300
+Open
+1st
+2nd
+3rd
+4th
+5th
+6th
+7th
+8th
+<Sheet(GoldSaucerTextData,IntegerParameter(2),0)/>: <Sheet(GoldSaucerTextData,IntegerParameter(1),0)/>
+Progress: <Value>IntegerParameter(1)</Value>%
+Place: <Highlight>StringParameter(1)</Highlight>
+Vase Off
+Vases Delivered
+The Time of My Life
+Step upon the main stage and memorize the routine for the big dance number.
+Memorize the routine of the Lords and Ladies of the Dance and flawlessly perform on cue ten moves or more.
+First Verse
+Second Verse
+Third Verse
+Fourth Verse
+Flawless Moves
+Any Way the Wind Blows
+Step upon the main stage and test your wits against Typhon─snorter extraordinaire. Can you remain on the dais until time expires, or will you find yourself gone with the wind?
+Anticipate where Typhon's next nasal eruption will occur and maneuver to a location where you think you will be safe.
+Snorts Avoided
+Skinchange We Can Believe In
+A wicked imp has taken on the form of an upstanding Gold Saucer patron and is hiding somewhere on the premises. Locate the GATE client's exact double and deliver it a healthy dose of brightash.
+Cliffhanger
+Purchase a Mini Cactpot ticket
+<Sheet(GoldSaucerTextData,IntegerParameter(1),0)/><If(GreaterThan(IntegerParameter(2),0))> [Rating: <Value>IntegerParameter(2)</Value>～<Value>IntegerParameter(3)</Value>]<Else/></If>.
+<Sheet(GoldSaucerTextData,IntegerParameter(1),0)/>.
+<Sheet(ChocoboRaceChallenge,IntegerParameter(1),0)/><If(GreaterThan(IntegerParameter(2),0))> [Rating: <Value>IntegerParameter(2)</Value>]<Else/></If>.
+Welcome to the training course!
+Follow all the race trainer's instructions.
+Training course complete!
+Accelerate.
+Accelerate until stamina is spent.
+Accelerate to full speed, then decelerate.
+Steer.
+Trigger a magicked panel.
+Jump.
+Open a treasure coffer.
+Use a race item.
+Mini Cactpot rules are simple. First, you select three numbers from the eight hidden on your ticket. Next, you select one of eight lines─vertical, horizontal, or diagonal.
+Once you've selected a line, all the numbers are uncovered with the sum of the three in the line you chose determining your MGP payout. It's that easy!
+Now all that's left is to select a four-digit number. The winning number will be selected at a later date. If the last digit of your number matches the winning number, you win 4th prize. If the last two match, you win 3rd prize. If the last three match, you win 2nd, and if all your numbers match, you take home the grand prize.
+Chocobo Challenge
+チャレンジ1
+チャレンジ2
+チャレンジ3
+チャレンジ4
+チャレンジ5
+チャレンジ6
+チャレンジ7
+チャレンジ8
+チャレンジ9
+チャレンジ10
+チャレンジ11
+チャレンジ12
+チャレンジ13
+チャレンジ14
+チャレンジ15
+Leap of Faith
+Air Force One
+The Slice Is Right
+Attacks Evaded
+Current MGP
+Avoid Yojimbo's attacks, collect MGP, and most importantly, don't fall off!
+Stay on the stage at all costs and grab what prizes you can.

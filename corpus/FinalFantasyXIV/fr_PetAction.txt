@@ -1,0 +1,82 @@
+Renvoyer
+Renvoie le familier.
+Suivre
+Ordonne au familier de vous suivre.
+Se placer
+Ordonne au familier de se placer à l'endroit désigné.
+Attendre
+Ordonne au familier de rester où il est.
+Défendre
+Ordonne au familier de n'attaquer que lorsque vous attaquez ou lorsque vous êtes attaqué<If(PlayerParameter(4))>e<Else/></If>.
+Passif
+Ordonne au familier de n'attaquer que lorsque vous en donnez l'ordre.
+Libre arbitre
+Ordonne au familier d'attaquer librement.
+Obéir
+Ordonne au familier d'attaquer, mais il n'accomplit pas certaines actions sans votre ordre.
+Coup de vent
+Effectue une attaque magique de vent sur la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 90
+Éjection
+Effectue une attaque magique de vent sur la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 80\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Effet additionnel<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> projette la cible 15 yalms en arrière\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Rafale descendante
+Effectue une attaque magique de vent sur la cible et les ennemis autour.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 80\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Émeraude scintillante
+Augmente de 10% les dégâts magiques subis par la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 15s\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Griffes
+Effectue une attaque magique de terre sur la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 70\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Effet additionnel<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> augmente l'inimitié envers le familier.
+Topaze scintillante
+Effectue une attaque magique de terre sur les ennemis alentour.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 60\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Effet additionnel<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> augmente l'inimitié envers le familier.\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Pelotonnement
+Réduit de 20% les dégâts subis par le familier.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 20s\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Charge
+Effectue une attaque magique de terre sur la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 60\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Effet additionnel<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> inflige Étourdissement.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 2s\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Lame de vent
+Effectue une attaque magique de vent sur la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 100
+Onde de choc
+Effectue une attaque magique de vent sur la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 90\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Effet additionnel<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> projette la cible 15 yalms en arrière.\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Taillade aérienne
+Effectue une attaque magique de vent sur la cible et les ennemis autour.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 90\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Contagion
+Augmente de 10% les dégâts magiques subis par la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 15s\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Rafale aérienne
+Effectue une attaque magique de vent sur la cible et les ennemis autour.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 250\nRequiert l'utilisation de <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Galvanisation<UIGlow>01</UIGlow><UIForeground>01</UIForeground> par le maître.
+Casse-roc
+Effectue une attaque magique de terre sur la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 85\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Effet additionnel<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> augmente l'inimitié envers le familier.
+Casse-montagnes
+Effectue une attaque magique de terre sur les ennemis alentour.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 70\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Effet additionnel<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> augmente l'inimitié envers le familier\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Barrière terrestre
+Réduit de 20% les dégâts subis par le familier.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 20s\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Glissement de terrain
+Effectue une attaque magique de terre sur la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 70\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Effet additionnel<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> inflige Étourdissement.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 2s\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Fureur tellurique
+Effectue une attaque magique de terre sur les ennemis alentour.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 200\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Effet additionnel<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> crée une zone de dégâts.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 20 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 15s\nRequiert l'utilisation de <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Galvanisation<UIGlow>01</UIGlow><UIForeground>01</UIForeground> par le maître.
+Cyclone écarlate
+Effectue une attaque magique de feu sur la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 110\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Effet additionnel<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> inflige Étourdissement.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 2s\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Frappe ardente
+Effectue une attaque magique de feu sur la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 135
+Bouclier radiant
+Crée une barrière sur vous et les équipiers alentour.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 20s\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Effet de la barrière<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 100% de chances que les dégâts physiques subis par l'assaillant soient augmentés de 2% pendant 4 secondes.\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Fracassement flamboyant
+Effectue une attaque magique de feu sur les ennemis alentour.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 110\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Flammes de l'enfer
+Effectue une attaque magique de feu dans une zone en éventail vers la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 200\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Effet additionnel<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> inflige des dégâts périodiques de feu.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 20 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 15s\nRequiert l'utilisation de <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Galvanisation<UIGlow>01</UIGlow><UIForeground>01</UIForeground> par le maître.
+Embrassement
+Restaure les PV de la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 250
+Murmure de l'aurore
+Restaure périodiquement les PV du familier et des équipiers alentour.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 120 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 21s\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Alliance féerique
+Augmente de 20% la défense magique du familier et des équipiers alentour.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 20s\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Illumination féerique
+Augmente de 10% les PV restaurés par les sorts curatifs du familier et des équipiers alentour.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 20s\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Embrassement
+Restaure les PV de la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Puissance<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 250
+Silence de l'aurore
+Inflige Silence à la cible.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 1s\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Caresse féerique
+Soigne une altération d'état des équipiers alentour.\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Vent féerique
+Réduit de 3% le délai des attaques automatiques et les temps de lancement et de recharge des techniques d'arme et des sorts de magie du familier et des équipiers alentour.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Durée<Indent/>:<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 30s\nEn mode <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Obéir<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, requiert l'ordre du maître.
+Mode attaque
+Ordonne à l'auto-tourelle de se concentrer sur l'attaque.
+Mode soutien
+Ordonne à l'auto-tourelle de se concentrer sur le soutien.

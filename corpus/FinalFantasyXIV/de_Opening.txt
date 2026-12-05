@@ -1,0 +1,39 @@
+He! Du da!
+Hast du nicht gehört? Hierher sollst du kommen!
+Wohin läufst du denn? Die Abenteurergilde liegt in der anderen Richtung! Da hinten, wo du gerade herkommst!
+He, du! Ich hab dich doch gerade ankommen sehen. Warst du schon bei Miounne? Ich glaube nicht, dass du schon alles Nötige von ihr erfahren hast.
+Du bist wohl nicht von hier, was? Sprich erst mal mit Miounne. Sie ist da drüben hinter der Theke der Abenteurergilde. 
+Sobald du diese Tore durchschritten hast, bist du an die Regeln unserer Stadt gebunden - Regeln, die dir vielleicht befremdlich scheinen.
+Aber hör mir gut zu, und du wirst dich schnell zurechtfinden.
+Willkommen in Gridania. Du erhältst nun eine kleine Einführung in die Grundlagen des Spiels.
+Versuch als Erstes, deinen Charakter und die Kamera zu steuern.
+Wenn du damit zurechtkommst, geh zu Bertennant und sprich mit ihm. 
+Bitte wähl aus, womit du das Spiel steuern möchtest.
+Wähl aus, welche Steuerung du benutzt.
+Maus/Tastatur
+Controller
+He, wo willst du denn hin?! Ich hab doch gesagt, du sollst hier rüberkommen!
+Einen Moment, Abenteurer<If(PlayerParameter(4))>in<Else/></If>. Wenn du auf der Suche nach Baderon und der Schenke „Zur Ertränkten Sorge“ bist, solltest du am besten mal mit Grehfarr sprechen.
+Das ist weit genug, <If(PlayerParameter(4))>Mädel<Else/>Junge</If>. Wenn du dich in Limsa Lominsa umsehen - und den ersten Tag überleben - möchtest, dann solltest du zunächst einmal die Ertränkte Sorge aufsuchen und mit Baderon sprechen.
+Du hast dich noch nicht bei der Abenteurergilde eingeschrieben, oder? Dachte ich mir. Kehr um und begib dich zum Krähenlift. Baderon möchte dich sprechen.
+Ich möchte ja nicht unhöflich sein, <If(PlayerParameter(4))>junge Frau<Else/>junger Mann</If>, aber ich erkenne einen Grünschnabel, wenn ich ihn sehe. Du tätest gut daran, erst mal mit Baderon zu sprechen, bevor du hier in der Stadt herumirrst.
+Halt, <If(PlayerParameter(4))>Mädel<Else/>Junge</If>. Bevor du dich hier verirrst und in Schwierigkeiten gerätst, solltest du bei Baderon vorstellig werden.
+Du suchst nach dem Besitzer der Ertränkten Sorge? Hier entlang wirst du ihn nicht finden. Siehst du den zwielichtigen Typen, der hinter dem großen Tisch da drüben steht? Das ist dein Mann.
+Willkommen in Limsa Lominsa, einem lebhaften Stadtstaat voller Halunken und Banditen.
+Versuch als Erstes, deinen Charakter und die Kamera zu steuern.
+Wenn du damit zurechtkommst, geh zu Ryssfloh und sprich mit ihm. 
+Bitte wähl aus, womit du das Spiel steuern möchtest.
+Wähl aus, welche Steuerung du benutzt.
+Maus/Tastatur
+Controller
+Nun zier dich doch nicht so! Ich verspreche dir, es wird sich lohnen!
+Du hast schon genug von Ul'dah? Warum machst du dich nicht erst mal mit der Gastfreundschaft im Treibsand vertraut, bevor du dich entschließt, uns zu verlassen?
+Halt! Hast du in der Abenteurergilde schon alles erledigt? Nicht? Dachte ich mir. Geh rüber zum Treibsand, Abenteurer<If(PlayerParameter(4))>in<Else/></If>. Momodis Ratschläge werden dir sicher nützlich sein.
+He, warst du nicht in der Kutsche, die gerade angekommen ist? Alle neuen Abenteurer müssen sich erst mal mit Momodi im Treibsand unterhalten, bevor sie die Stadt betreten.
+Willkommen in Ul'dah, der Oase des Wohlstands, die sich aus den Wüsten Thanalans erhebt.
+Versuch als Erstes, deinen Charakter und die Kamera zu steuern.
+Wenn du damit zurechtkommst, geh zu Wymond und sprich mit ihm. 
+Bitte wähl aus, womit du das Spiel steuern möchtest.
+Wähl aus, welche Steuerung du benutzt.
+Maus/Tastatur
+Controller

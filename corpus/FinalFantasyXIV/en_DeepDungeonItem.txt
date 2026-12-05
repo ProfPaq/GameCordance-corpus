@@ -1,0 +1,152 @@
+pomander of safety
+pomanders of safety
+Pomander of Safety
+Removes all traps from the current <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>.
+pomander of sight
+pomanders of sight
+Pomander of Sight
+Reveals the current <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>'s map and the location of all hidden traps.
+pomander of strength
+pomanders of strength
+Pomander of Strength
+Increases damage dealt and HP recovered via healing magic by 30%.
+pomander of steel
+pomanders of steel
+Pomander of Steel
+Decreases damage received by 40%.
+pomander of affluence
+pomanders of affluence
+Pomander of Affluence
+Increases the number of treasure coffers <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> the next <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>.
+pomander of flight
+pomanders of flight
+Pomander of Flight
+Decreases the number of enemies <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> the next <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>.
+pomander of alteration
+pomanders of alteration
+Pomander of Alteration
+Changes the enemy occupying a random room <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> the next <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch> into a mimic or a mandragora.
+pomander of purity
+pomanders of purity
+Pomander of Purity
+Removes the Pox status.
+pomander of fortune
+pomanders of fortune
+Pomander of Fortune
+Increases the chance enemies <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> the current <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch> will drop treasure coffers.
+pomander of witching
+pomanders of witching
+Pomander of Witching
+Transforms all targets within range into a frog, imp, or chicken.
+pomander of serenity
+pomanders of serenity
+Pomander of Serenity
+Removes all enchantments from the current <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>.
+pomander of rage
+pomanders of rage
+Pomander of Rage
+Transforms user into a manticore.
+pomander of lust
+pomanders of lust
+Pomander of Lust
+Transforms user into a succubus.
+pomander of intuition
+pomanders of intuition
+Pomander of Intuition
+Reveals the current floor's hidden treasure.
+pomander of raising
+pomanders of raising
+Pomander of Raising
+Instantly raises the first party member to be KO'd.
+pomander of resolution
+pomanders of resolution
+Pomander of Resolution
+Transforms user into Kuribu.
+pomander of frailty
+pomanders of frailty
+Pomander of Frailty
+Weakens all enemies <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> current <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>.
+pomander of concealment
+pomanders of concealment
+Pomander of Concealment
+Renders party invisible to enemies and traps.
+pomander of petrification
+pomanders of petrification
+Pomander of Petrification
+Turns all enemies <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> current <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch> to stone.
+protomander of lethargy
+protomanders of lethargy
+Protomander of Lethargy
+Slows all enemies <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> the current <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>.
+protomander of storms
+protomanders of storms
+Protomander of Storms
+Reduces the HP of all enemies <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> the current <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch> to a single digit.
+protomander of dread
+protomanders of dread
+Protomander of Dread
+Transforms user into a dreadnaught.
+protomander of safety
+protomanders of safety
+Protomander of Safety
+Removes all traps from the current <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>.
+protomander of sight
+protomanders of sight
+Protomander of Sight
+Reveals the current <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>'s map and the location of all hidden traps.
+protomander of strength
+protomanders of strength
+Protomander of Strength
+Increases damage dealt and HP recovered via healing magic by 30%.
+protomander of steel
+protomanders of steel
+Protomander of Steel
+Decreases damage received by 40%.
+protomander of affluence
+protomanders of affluence
+Protomander of Affluence
+Increases the number of treasure coffers <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> the next <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>.
+protomander of flight
+protomanders of flight
+Protomander of Flight
+Decreases the number of enemies <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> the next <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>.
+protomander of alteration
+protomanders of alteration
+Protomander of Alteration
+Changes the enemy occupying a random room <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> the next <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch> into a mimic or a mandragora.
+protomander of purity
+protomanders of purity
+Protomander of Purity
+Removes the Pox status.
+protomander of fortune
+protomanders of fortune
+Protomander of Fortune
+Increases the chance enemies <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> the current <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch> will drop treasure coffers.
+protomander of witching
+protomanders of witching
+Protomander of Witching
+Transforms all targets within range into a frog, imp, or chicken.
+protomander of serenity
+protomanders of serenity
+Protomander of Serenity
+Removes all enchantments from the current <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>.
+protomander of intuition
+protomanders of intuition
+Protomander of Intuition
+Reveals the current floor's hidden treasure.
+protomander of raising
+protomanders of raising
+Protomander of Raising
+Instantly raises the first party member to be KO'd.
+pomander of haste
+pomanders of haste
+Pomander of Haste
+Renders party able to swiftly execute weaponskills, spells, and auto-attacks.
+pomander of purification
+pomanders of purification
+Pomander of Purification
+Removes all curable status ailments from the party, and erects a barrier against the next status ailment suffered.
+pomander of devotion
+pomanders of devotion
+Pomander of Devotion
+Guarantees a votive candelabra <If(Equal(PlayerParameter(109),4))>in<Else/>on</If> the next <Switch(PlayerParameter(109))><Case(1)>floor</Case><Case(2)>floor</Case><Case(3)>floor</Case><Case(4)>area</Case></Switch>.

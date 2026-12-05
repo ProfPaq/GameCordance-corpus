@@ -1,0 +1,29 @@
+ Taux de récolte +<Value>IntegerParameter(1)</Value>%
+ Taux de récolte x <Value>IntegerParameter(1)</Value>
+ <If(IntegerParameter(2))>récoltable<Else/>Taux de récolte <Value>IntegerParameter(1)</Value>%</If>
+ Objets de haut niveau +<Value>IntegerParameter(1)</Value>%
+ Objets de haut niveau x <Value>IntegerParameter(1)</Value>
+ Objets de haut niveau <Value>IntegerParameter(1)</Value>%
+ Objets de niveau égal ou inférieur +<Value>IntegerParameter(1)</Value>%
+ Objets de niveau égal ou inférieur x <Value>IntegerParameter(1)</Value>
+ Objets de niveau égal ou inférieur <Value>IntegerParameter(1)</Value>%
+ Quantité + <Value>IntegerParameter(1)</Value>
+ Quantité x <Value>IntegerParameter(1)</Value>
+ Quantité <Value>IntegerParameter(1)</Value>
+ Quantité + <Value>IntegerParameter(1)</Value> (↑)
+ Nombre de tentatives + <Value>IntegerParameter(1)</Value>
+ Nombre de tentatives + <Value>IntegerParameter(1)</Value> (↑)
+ Découverte d'objets cachés x <Value>IntegerParameter(1)</Value>%
+ <If(IntegerParameter(2))> Collectionnable<Else/> Non collectionnable</If>
+ Chances de récolte supp. +<Value>IntegerParameter(1)</Value>%
+ Chances de récolte supp. +<Value>IntegerParameter(1)</Value>% (↑)
+ Sublimation +<Value>IntegerParameter(1)</Value>% quand val. collection max.
+ Sublimation +<Value>IntegerParameter(2)</Value>% quand val. collection max. (↑)
+ Valeur de collection + <Value>IntegerParameter(1)</Value> (↑)
+ Chances de Sélection méthodique +<Value>IntegerParameter(1)</Value>% (↑)
+ Bonus d'Inspection rigoureuse +<Value>IntegerParameter(1)</Value>% (↑)
+ Bonus d'Intuition +<Value>IntegerParameter(1)</Value>% (↑)
+ Valeur de collection + <Value>IntegerParameter(1)</Value>
+ Chances de Sélection méthodique +<Value>IntegerParameter(1)</Value>%
+ Bonus d'Inspection rigoureuse +<Value>IntegerParameter(1)</Value>% (↑)
+ Bonus d'Intuition +<Value>IntegerParameter(1)</Value>%

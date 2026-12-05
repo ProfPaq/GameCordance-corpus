@@ -1,0 +1,16 @@
+Pom Fire
+Deals <Value>IntegerParameter(1)</Value> damage to a target in front of you.\nMP Cost: <Value>IntegerParameter(3)</Value>   <If(GreaterThan(IntegerParameter(4),1))>Recast Turns<Else/>Recast Turn</If>: <Value>IntegerParameter(4)</Value>
+Pom Starstorm
+Deals <Value>IntegerParameter(1)</Value> damage to all enemies in an area centered <Value>IntegerParameter(2)</Value> squares in front of you.\nMP Cost: <Value>IntegerParameter(3)</Value>   <If(GreaterThan(IntegerParameter(4),1))>Recast Turns<Else/>Recast Turn</If>: <Value>IntegerParameter(4)</Value>
+Pom Meteor
+Deals <Value>IntegerParameter(1)</Value> damage to all enemies.\nMP Cost: <Value>IntegerParameter(3)</Value>   <If(GreaterThan(IntegerParameter(4),1))>Recast Turns<Else/>Recast Turn</If>: <Value>IntegerParameter(4)</Value>
+Pom Cure
+Restores <Value>IntegerParameter(1)</Value> HP.\nMP Cost: <Value>IntegerParameter(3)</Value>   <If(GreaterThan(IntegerParameter(4),1))>Recast Turns<Else/>Recast Turn</If>: <Value>IntegerParameter(4)</Value>
+Pom Esuna
+Removes all detrimental effects except for Doom.\nMP Cost: <Value>IntegerParameter(3)</Value>   <If(GreaterThan(IntegerParameter(4),1))>Recast Turns<Else/>Recast Turn</If>: <Value>IntegerParameter(4)</Value>
+Pom Ward
+Erects a protective barrier around you.\n<If(GreaterThan(IntegerParameter(5),1))>Effect Turns<Else/>Effect Turn</If>: <Value>IntegerParameter(5)</Value>\nMP Cost: <Value>IntegerParameter(3)</Value>   <If(GreaterThan(IntegerParameter(4),1))>Recast Turns<Else/>Recast Turn</If>: <Value>IntegerParameter(4)</Value>
+Pom Levitation
+Grants invulnerability to floor effects.\n<If(GreaterThan(IntegerParameter(5),1))>Effect Turns<Else/>Effect Turn</If>: <Value>IntegerParameter(5)</Value>\nMP Cost: <Value>IntegerParameter(3)</Value>   <If(GreaterThan(IntegerParameter(4),1))>Recast Turns<Else/>Recast Turn</If>: <Value>IntegerParameter(4)</Value>
+Pom Reraise
+Grants automatic revival upon KO for the duration of the effect.\nMP Cost: <Value>IntegerParameter(3)</Value>   <If(GreaterThan(IntegerParameter(4),1))>Recast Turns<Else/>Recast Turn</If>: <Value>IntegerParameter(4)</Value>

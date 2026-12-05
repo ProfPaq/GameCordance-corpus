@@ -1,0 +1,34 @@
+Vaincre les cibles
+Récupérer les objets désignés
+Éliminer les cibles
+Traquer et éliminer les cibles
+Affaiblir la cible puis la calmer avec <If(Equal(IntegerParameter(1),0))>l'emote /apaiser<Else/><SheetFr(EventItem,2,IntegerParameter(1),1,1)/></If>
+<If(Equal(IntegerParameter(1),0))>Attaquer la cible<Else/>Utiliser <SheetFr(EventItem,1,IntegerParameter(1),1,1)/></If> pour révéler la véritable forme de la cible, puis la vaincre
+Vaincre toutes les cibles dans les zones désignées
+Réunir les pages du Nécrologos et vaincre la créature invoquée
+Utiliser l'emote <Emphasis>/viens</Emphasis> (Inviter) pour mener <SheetFr(BNpcName,2,IntegerParameter(1),1,1)/> en lieu sûr
+Récolter aux endroits désignés\nBonus de récompense selon l'évaluation<Indent/>:\n286 ou plus<Indent/>: +   5%\n303 ou plus<Indent/>: + 10%\n320 ou plus<Indent/>: + 25%
+Obtenir tous les objets désignés
+Aller dans tous les lieux spécifiés pour récupérer les objets désignés
+Inspecter les lieux désignés\nBonus de récompense selon l'évaluation<Indent/>:\n143 ou plus<Indent/>: +   5%\n152 ou plus<Indent/>: + 10%\n160 ou plus<Indent/>: + 25%
+Apporter les objets aux lieux désignés
+Le mandat échoue si trop peu d'objets sont obtenus
+Inspecter le lieu désigné
+Attirer puis éliminer les cibles
+Récolter aux endroits désignés\nBonus de récompense selon l'évaluation<Indent/>:\n429 ou plus<Indent/>: +   5%\n454 ou plus<Indent/>: + 10%\n479 ou plus<Indent/>: + 25%
+Inspecter les lieux désignés\nBonus de récompense selon l'évaluation<Indent/>:\n215 ou plus<Indent/>: +   5%\n227 ou plus<Indent/>: + 10%\n240 ou plus<Indent/>: + 25%
+Réunir les pages du Nécrologos en terrassant les ennemis et vaincre la créature invoquée
+Progression 
+Zones sécurisées 
+Les cibles se mettront en colère si vous tentez de les apaiser trop tôt\n(Le mandat échoue si les cibles sont tuées)
+Vaincre des <SheetFr(BNpcName,12,IntegerParameter(1),2,1)/> pour obtenir des <SheetFr(EventItem,12,IntegerParameter(2),2,1)/>
+Le mandat échoue à la mort <SheetFr(BNpcName,9,IntegerParameter(1),1,1)/>
+Protéger l'objet de la mission et vaincre les ennemis
+Vaincre autant d'ennemis que possible dans le temps imparti
+Découvrir l'ennemi qui possède <SheetFr(EventItem,2,IntegerParameter(1),2,1)/> et le vaincre
+Abattre l'ennemi qui appelle des renforts
+Le mandat échoue si trop peu d'ennemis sont éliminés
+Éliminer les ennemis qui répondent à l'emote <If(Equal(IntegerParameter(1),1))>/toucher<Else/>/questionner</If> et récupérer <SheetFr(EventItem,1,IntegerParameter(2),2,1)/>
+Le mandat échoue si <If(<Sheet(BNpcName,IntegerParameter(1),6)/>)>toutes<Else/>tous</If> <SheetFr(BNpcName,2,IntegerParameter(1),2,1)/> sont <If(<Sheet(BNpcName,IntegerParameter(1),6)/>)>perdues<Else/>perdus</If>
+Obtenir <SheetFr(EventItem,1,IntegerParameter(2),1,1)/> sur <SheetFr(BNpcName,1,IntegerParameter(1),1,1)/> et l'utiliser sur <SheetFr(EObj,1,IntegerParameter(3),1,1)/> pour attirer <SheetFr(BNpcName,1,IntegerParameter(4),1,1)/>
+Les cibles se mettront en colère si vous tentez de les apaiser trop tôt

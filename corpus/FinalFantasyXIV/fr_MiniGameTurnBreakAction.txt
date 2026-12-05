@@ -1,0 +1,16 @@
+Flamme pompon
+Inflige <Value>IntegerParameter(1)</Value> point<If(LessThanOrEqualTo(IntegerParameter(1),1))><Else/>s</If> de dégâts à un ennemi en face de vous.\nCoût en PM<Indent/>: <Value>IntegerParameter(3)</Value>    Recharge<Indent/>: <Value>IntegerParameter(4)</Value> tour<If(LessThanOrEqualTo(IntegerParameter(4),1))><Else/>s</If>
+Mini-météore pompon
+Inflige <Value>IntegerParameter(1)</Value> point<If(LessThanOrEqualTo(IntegerParameter(1),1))><Else/>s</If> de dégâts aux ennemis dans l'aire d'effet située <Value>IntegerParameter(2)</Value> cases en face de vous.\nCoût en PM<Indent/>: <Value>IntegerParameter(3)</Value>    Recharge<Indent/>: <Value>IntegerParameter(4)</Value> tour<If(LessThanOrEqualTo(IntegerParameter(4),1))><Else/>s</If>
+Météore pompon
+Inflige <Value>IntegerParameter(1)</Value> point<If(LessThanOrEqualTo(IntegerParameter(1),1))><Else/>s</If> de dégâts à tous les ennemis.\nCoût en PM<Indent/>: <Value>IntegerParameter(3)</Value>    Recharge<Indent/>: <Value>IntegerParameter(4)</Value> tour<If(LessThanOrEqualTo(IntegerParameter(4),1))><Else/>s</If>
+Soin pompon
+Restaure <Value>IntegerParameter(1)</Value> PV.\nCoût en PM<Indent/>: <Value>IntegerParameter(3)</Value>    Recharge<Indent/>: <Value>IntegerParameter(4)</Value> tour<If(LessThanOrEqualTo(IntegerParameter(4),1))><Else/>s</If>
+Guérison pompon
+Dissipe toutes les altérations d'état hormis Glas.\nCoût en PM<Indent/>: <Value>IntegerParameter(3)</Value>    Recharge<Indent/>: <Value>IntegerParameter(4)</Value> tour<If(LessThanOrEqualTo(IntegerParameter(4),1))><Else/>s</If>
+Barrière pompon
+Crée sur vous une barrière absorbant les dégâts.\nDurée de l'effet<Indent/>: <Value>IntegerParameter(5)</Value> tour<If(LessThanOrEqualTo(IntegerParameter(5),1))><Else/>s</If>\nCoût en PM<Indent/>: <Value>IntegerParameter(3)</Value>    Recharge<Indent/>: <Value>IntegerParameter(4)</Value> tour<If(LessThanOrEqualTo(IntegerParameter(4),1))><Else/>s</If>
+Lévitation pompon
+Permet d'éviter les attaques au sol.\nDurée de l'effet<Indent/>: <Value>IntegerParameter(5)</Value> tour<If(LessThanOrEqualTo(IntegerParameter(5),1))><Else/>s</If>\nCoût en PM<Indent/>: <Value>IntegerParameter(3)</Value>    Recharge<Indent/>: <Value>IntegerParameter(4)</Value> tour<If(LessThanOrEqualTo(IntegerParameter(4),1))><Else/>s</If>
+Résurrection pompon
+Permet de ressusciter automatiquement en cas de K.O. pendant la durée de l'effet.\nDurée de l'effet<Indent/>: permanent\nCoût en PM<Indent/>: <Value>IntegerParameter(3)</Value>    Recharge<Indent/>: <Value>IntegerParameter(4)</Value> tour<If(LessThanOrEqualTo(IntegerParameter(4),1))><Else/>s</If>

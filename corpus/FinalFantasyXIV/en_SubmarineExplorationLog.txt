@@ -1,0 +1,31 @@
+Uncharted depths reached. Plotting course to <Sheet(SubmarineExploration,IntegerParameter(1),0)/>.
+<Clickable(<Sheet(SubmarineExploration,IntegerParameter(1),0)/>)/> reached. Commencing initial survey.
+<Clickable(<Sheet(SubmarineExploration,IntegerParameter(1),0)/>)/> reached. Commencing survey.
+Seas clear and calm. <Emphasis><Highlight>StringParameter(1)</Highlight></Emphasis> <Sheet(SubmarineSpecCategory,IntegerParameter(2),0)/> sufficient for exploration.
+Experiencing strong currents. Submersible <Sheet(SubmarineSpecCategory,IntegerParameter(2),0)/> unaffected, but exploratory capability may be slightly hindered.
+Nearby volcanic activity detected. Submersible <Sheet(SubmarineSpecCategory,IntegerParameter(2),0)/> unaffected, but exploratory capability may be significantly hindered.
+No prevailing currents detected. Submersible <Sheet(SubmarineSpecCategory,IntegerParameter(2),0)/> normal.
+Experiencing strong currents. Submersible <Sheet(SubmarineSpecCategory,IntegerParameter(2),0)/> normal, but exploratory capability may be significantly hindered.
+Submersible <Sheet(SubmarineSpecCategory,IntegerParameter(2),0)/> dropping. Continuing exploration until rendered unable.
+Several high-quality <SheetEn(Item,3,IntegerParameter(1),2,1)/> discovered. Commencing retrieval upon determining ideal sample.
+High-quality <SheetEn(Item,3,IntegerParameter(1),1,1)/> discovered. Commencing retrieval.
+<Clickable(<SheetEn(Item,3,IntegerParameter(1),1,1)/>)/> discovered. Commencing retrieval.
+<Clickable(<SheetEn(Item,3,IntegerParameter(1),1,1)/>)/> discovered. Commencing retrieval.
+Optimal <Sheet(SubmarineSpecCategory,IntegerParameter(2),0)/> result in excellent retrieval yield.
+Normal <Sheet(SubmarineSpecCategory,IntegerParameter(2),0)/> result in average retrieval yield.
+Poor <Sheet(SubmarineSpecCategory,IntegerParameter(2),0)/> result in disappointing retrieval yield.
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow><If(Equal(IntegerParameter(2),1))><Clickable(<SheetEn(Item,3,IntegerParameter(1),1,1)/>)/><Else/><Value>IntegerParameter(2)</Value> <SheetEn(Item,3,IntegerParameter(1),3,1)/></If> retrieved!<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Additional anomalies detected. Continuing exploration.
+Additional anomalies detected. However, current submersible condition found insufficient for further exploration. Setting course to next destination.
+No additional anomalies detected in the sector.
+Survey of <Sheet(SubmarineExploration,IntegerParameter(1),0)/> complete. <Emphasis><Clickable(<Highlight>StringParameter(2)</Highlight>)/></Emphasis> performance rated as outstanding.
+Survey of <Sheet(SubmarineExploration,IntegerParameter(1),0)/> complete. <Emphasis><Clickable(<Highlight>StringParameter(2)</Highlight>)/></Emphasis> performance rated as decent.
+Survey of <Sheet(SubmarineExploration,IntegerParameter(1),0)/> complete. <Emphasis><Clickable(<Highlight>StringParameter(2)</Highlight>)/></Emphasis> performance rated as satisfactory.
+Survey of <Sheet(SubmarineExploration,IntegerParameter(1),0)/> complete. <Emphasis><Clickable(<Highlight>StringParameter(2)</Highlight>)/></Emphasis> performance rated as substandard.
+Survey of <Sheet(SubmarineExploration,IntegerParameter(1),0)/> complete. <Emphasis><Clickable(<Highlight>StringParameter(2)</Highlight>)/></Emphasis> performance rated as abysmal.
+<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow><Emphasis><Clickable(<Highlight>StringParameter(1)</Highlight>)/></Emphasis> gains <Value>IntegerParameter(2)</Value><If(Equal(IntegerParameter(3),0))><Else/>(+<Value>IntegerParameter(3)</Value>%)</If> experience points.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Changing course to <Sheet(SubmarineExploration,IntegerParameter(1),0)/>.
+All locations surveyed. Returning to workshop.
+<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow><Clickable(<Sheet(SubmarineExploration,IntegerParameter(1),0)/>)/> discovered!<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Permission granted to register an additional submersible!<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow><Sheet(SubmarineMap,IntegerParameter(1),0)/> discovered!<UIGlow>01</UIGlow><UIForeground>01</UIForeground>

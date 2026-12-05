@@ -1,0 +1,9 @@
+Bonus de tenue<Indent/>: 
+Sanction<Indent/>: 
+Bonus de tenue<Indent/>: 
+Bonus dans Eurêka<Indent/>:
+Bonus en Bozja<Indent/>:
+Bonus sur l'île de Lunule<Indent/>: 
+Bonus de tenue sur l'île de Lunule<Indent/>: 
+<Value>IntegerParameter(1)</Value> <If(Equal(IntegerParameter(1),1))>pièce<Else/>pièces</If> de l'ensemble <If(Equal(IntegerParameter(1),1))>doit être équipée<Else/>doivent être équipées</If>.
+Bonus du Dédale bestial<Indent/>:

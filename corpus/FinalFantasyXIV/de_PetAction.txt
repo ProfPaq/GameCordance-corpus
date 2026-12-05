@@ -1,0 +1,82 @@
+Lauf
+Du schickst dein Familiar weg.
+Bei Fuß
+Du befiehlst deinem Familiar, dir zu folgen.
+Dorthin
+Du befiehlst deinem Familiar, an einen bestimmten Ort zu gehen.
+Bleib
+Du befiehlst deinem Familiar, hier zu warten.
+Schütz
+Du lässt dein Familiar angreifen, sobald du selbst einen Angriff startest oder angegriffen wirst.
+Aus
+Du befiehlst deinem Familiar, nicht anzugreifen, bis du das Zeichen dazu gibst.
+Fass
+Du lässt dein Familiar angreifen.
+Gib Acht
+Du lässt dein Familiar angreifen, aber bei einigen Kommandos wartet es noch auf dein Zeichen.
+Böe
+Führt eine windbasierte magische Attacke aus.\nAttacke-Wert: 90
+Rückstoß
+Schleudert den Gegner mit einer windbasierten magischen Attacke um 15y zurück.\nAttacke-Wert: 80\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Fallböe
+Führt eine windbasierte magische Attacke auf das Ziel und die Gegner in seiner Nähe aus.\nAttacke-Wert: 80\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Glanzsmaragd
+Erhöht den erlittenen Magieschaden des Ziels um 10<Indent/>%.\nDauer: 15 Sekunden\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Ausstemmen
+Führt eine erdbasierte magische Attacke auf das Ziel aus.\nAttacke-Wert: 70\nZusatzeffekt: Erhöhte Feindseligkeit
+Glanztopas
+Führt eine erdbasierte magische Attacke auf alle umstehenden Gegner aus.\nAttacke-Wert: 60\nZusatzeffekt: Erhöhte Feindseligkeit\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Einrollen
+Vermindert den Schaden, den das Familiar erleidet, um 20 %.\nWirkungsdauer: 20 Sekunden\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Ansturm
+Führt eine erdbasierte magische Attacke aus.\nAttacke-Wert: 60\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Betäubung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nWirkungsdauer: 2 Sekunden\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Windklinge
+Führt eine windbasierte magische Attacke aus.\nAttacke-Wert: 110
+Schockwelle
+Schleudert das Ziel mit einer windbasierten magischen Attacke um 15y zurück.\nAttacke-Wert: 90\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Lufthieb
+Führt eine windbasierte magische Attacke auf das Ziel und die Gegner in seiner Nähe aus.\nAttacke-Wert: 90\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Infektion
+Erhöht den vom Ziel erlittenen Magieschaden um 10<Indent/>%.\nDauer: 15 Sekunden\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Windschlag
+Führt eine windbasierte magische Attacke auf das Ziel und die Gegner in seiner Nähe aus.\nAttacke-Wert: 250\nWird ausgeführt, wenn du <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Entflammung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzt.
+Steinsprenger
+Führt eine erdbasierte magische Attacke aus.\nAttacke-Wert: 85\nZusatzeffekt: Erhöhte Feindseligkeit
+Bergsprenger
+Führt eine erdbasierte magische Attacke auf alle umstehenden Gegner aus.\nAttacke-Wert: 70\nZusatzeffekt: Erhöhte Feindseligkeit\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Erdengewahrsam
+Verringert den Schaden, den das Familiar selbst erleidet, um 20 %.\nDauer: 20 Sekunden\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Bergsturz
+Führt eine erdbasierte magische Attacke aus.\nAttacke-Wert: 70\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Betäubung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDauer: 2 Sekunden\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Gaias Zorn
+Führt eine erdbasierte magische Attacke auf die Gegner in der Nähe aus.\nAttacke-Wert: 200\nZusatzeffekt: Schafft ein Gebiet, in dem Gegner Schaden nehmen.\nSchadens-Wert: 20\nDauer: 15 Sekunden\nWird ausgeführt, wenn du <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Entflammung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzt.
+Zinnober-Zyklon
+Führt eine feuerbasierte magische Attacke aus.\nAttacke-Wert: 110\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Betäubung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDauer: 2 Sekunden\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Brennender Schlag
+Führt eine feuerbasierte magische Attacke aus.\nAttacke-Wert: 135
+Glühender Schild
+Errichtet eine Barriere um sich selbst und Gruppenmitglieder in der Nähe.\nDauer: 20 Sekunden\nEffekt der Barriere: Mit 100<Indent/>% Wahrscheinlichkeit wird die physische Verwundbarkeit des Angreifers um 2<Indent/>% erhöht.\nDauer: 4 Sekunden\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Flammenstoß
+Führt eine feuerbasierte magische Attacke auf die Gegner in der Nähe aus.\nAttacke-Wert: 110\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Inferno
+Führt eine fächerförmige feuerbasierte magische Attacke auf alle Gegner vor sich aus.\nAttacke-Wert: 200\nZusatzeffekt: Feuerschaden über Zeit\nSchadenswert: 20\nDauer: 15 Sekunden\nWird ausgeführt, wenn du <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Entflammung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzt.
+Sanfte Umarmung
+Regeneriert LP des Ziels.\nHeilpotenzial: 250
+Erhebendes Flüstern
+Regeneriert schrittweise eigene LP und LP von umstehenden Gruppenmitgliedern.\nHeilpotenzial: 120\nDauer: 21 Sekunden\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Feenverheißung
+Erhöht die Magieabwehr von sich selbst und umstehenden Gruppenmitgliedern um 20 %.\nDauer: 20 Sekunden\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Illumination
+Erhöht das eigene Potenzial von Heilmagie und das von umstehenden Gruppenmitgliedern um 10 %.\nDauer: 20 Sekunden\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Sanfte Umarmung
+Regeneriert LP des Ziels.\nHeilpotenzial: 250
+Abendstille
+Fügt dem Ziel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Stumm<UIGlow>01</UIGlow><UIForeground>01</UIForeground> zu.\nDauer: 1 Sekunde\nAktivierungszeit: sofort\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Feenhauch
+Entfernt einen negativen Status von den umstehenden Gruppenmitgliedern.\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Feenwind
+Verkürzt die Intervalle zwischen Auto-Attacken und die (Re-)Aktivierungszeiten von Waffenfertigkeiten und Magie von sich selbst und den umstehenden Gruppenmitgliedern um 3 %.\nDauer: 30 Sekunden\nBei der Haltung <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gib Acht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dieses Kommando nur auf ausdrücklichen Befehl ausgeführt.
+Offensivmodus
+Du befiehlst deinem Gyrocopter, Gegner anzugreifen.
+Regeneriermodus
+Du befiehlst deinem Gyrocopter, Verbündete zu regenerieren.

@@ -1,0 +1,564 @@
+<CommandIcon(10)/> Retirer l'objet
+<CommandIcon(12)/>+<CommandIcon(13)/> Coller  <CommandIcon(10)/> Effacer<If(PlayerParameter(94))>  <CommandIcon(11)/> <Clickable(<66>2A</66>)/><Else/><Indent/></If>
+<CommandIcon(8)/> Changer l'ordre  <CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Rechercher
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Acheter  <CommandIcon(11)/> Vendre un objet
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Liste des commandes texte
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Nouvelle lettre
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Retour
+<CommandIcon(8)/> Choix des objets joints
+<CommandIcon(10)/> Affichage prioritaire dans la liste des objectifs/cacher  <CommandIcon(24)/> Défiler
+<CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Revenir
+<CommandIcon(10)/> Placer dans les raccourcis  <CommandIcon(8)/> Exécuter
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(23)/> Défiler  <CommandIcon(11)/> Type de carte  <CommandIcon(12)/>+<CommandIcon(23)/> Zoomer  <CommandIcon(8)/> Changer de carte
+<CommandIcon(23)/> Défiler  <CommandIcon(11)/> Type de carte <CommandIcon(12)/>＋<CommandIcon(10)/> Changer de section  <CommandIcon(12)/>+<CommandIcon(23)/> Zoomer  <CommandIcon(8)/> Changer de carte
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Sélection d'objet
+<CommandIcon(8)/> Mettre en vente  <CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Sélection d'objet
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Retour
+<CommandIcon(8)/> Accepter  <CommandIcon(11)/> Ouvrir le journal  <CommandIcon(24)/> Défiler
+<CommandIcon(11)/> Rechercher
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Voir les résultats  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Voir les résultats  <CommandIcon(9)/> Retour  <CommandIcon(12)/><CommandIcon(13)/> Changer de page
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Mettre à jour la liste  <CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Voir les détails
+<CommandIcon(11)/> Rechercher
+<CommandIcon(10)/><CommandIcon(11)/>Alterner entre les différents rôles  <CommandIcon(8)/> Modifier les classes/jobs recherchés
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Échanger
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Confirmer  <CommandIcon(9)/> Fermer
+<CommandIcon(23)/> Défiler  <CommandIcon(11)/> Type de carte  <CommandIcon(12)/>+<CommandIcon(23)/> Zoomer  <CommandIcon(8)/> Se téléporter
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Macros  <CommandIcon(24)/> Défilement
+<CommandIcon(8)/> Choisir  <CommandIcon(11)/> Retour à la liste
+<CommandIcon(8)/> Annuler le choix  <CommandIcon(11)/> Choisir dans l'inventaire
+<CommandIcon(11)/> Choisir dans l'inventaire
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Chercher cet objet
+<CommandIcon(20)/> Déplacer  <CommandIcon(25)/> Rotation  <CommandIcon(12)/>+<CommandIcon(24)/> Zoom avant/arrière
+<CommandIcon(12)/><CommandIcon(13)/> Changer de liste
+<CommandIcon(23)/> Défiler
+<CommandIcon(10)/> Annuler
+<CommandIcon(8)/> Aller dans la chambre  <CommandIcon(10)/> Profil de la chambre
+<CommandIcon(8)/> Entraîner  <CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Entraîner  <CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Voir le rapport d'exploration  <CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Voir l'indice  <CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Placer dans les raccourcis  <CommandIcon(8)/> Exécuter
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Changer l'affichage des cartes <CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Confirmer
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Sélectionner
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(1)/> Sélection du log  <CommandIcon(11)/> Agrandissement du log
+<CommandIcon(1)/> Sélection du log  <CommandIcon(11)/>  Agrandissement du log
+<CommandIcon(8)/> Sélectionner une action
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Sélectionner
+<CommandIcon(8)/> Changer d'équipement  <CommandIcon(10)/> Sous-menu  <CommandIcon(12)/><CommandIcon(13)/> Changer de catégorie
+<CommandIcon(10)/> Sous-menu  <CommandIcon(1)/> Sélection du log   <CommandIcon(2)/> Sélection de l'onglet <CommandIcon(11)/> Agrandissement du log
+<CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Discussion  <CommandIcon(11)/> Agrandissement du log
+<CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Discussion  <CommandIcon(11)/> Réinitialise la taille du log
+<CommandIcon(5)/> Historique  <CommandIcon(12)/>+<CommandIcon(13)/> Coller  <CommandIcon(10)/> Effacer  <CommandIcon(13)/> Traduction automatique<If(PlayerParameter(94))>  <CommandIcon(11)/> <Clickable(<66>2A</66>)/><Else/><Indent/></If>
+<CommandIcon(3)/> Précédent  <CommandIcon(4)/> Suivant  <CommandIcon(13)/> Traduction automatique
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Appliquer
+<CommandIcon(11)/> Appliquer  <CommandIcon(10)/> Supprimer les paramètres
+<CommandIcon(8)/> Passer  <CommandIcon(9)/> Annuler
+<CommandIcon(12)/><CommandIcon(13)/> Choisir la classe
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Conditions de recherche
+<CommandIcon(5)/> Trier  <CommandIcon(8)/> Confirmer  <CommandIcon(9)/> Annuler
+<CommandIcon(7)/> Déplacer  <CommandIcon(8)/> Confirmer  <CommandIcon(9)/> Annuler
+<CommandIcon(11)/> Modifier l'annonce de la compagnie
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Vérifier l'état en ligne  <CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Appliquer
+<CommandIcon(11)/> Appliquer
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Appliquer
+<CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Retour
+<CommandIcon(8)/> Placer dans l'arsenal  <CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(12)/><CommandIcon(13)/> Changer de catégorie
+<CommandIcon(8)/> Placer dans l'inventaire  <CommandIcon(12)/><CommandIcon(13)/> Changer de catégorie
+<CommandIcon(10)/> Sous-menu  <CommandIcon(12)/><CommandIcon(13)/> Changer de catégorie  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu  <CommandIcon(12)/><CommandIcon(13)/> Changer de catégorie  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu  <CommandIcon(12)/><CommandIcon(13)/> Changer de catégorie  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu  <CommandIcon(12)/><CommandIcon(13)/> Changer de catégorie  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu  <CommandIcon(12)/><CommandIcon(13)/> Changer de catégorie  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu  <CommandIcon(12)/><CommandIcon(13)/> Changer de catégorie  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(12)/><CommandIcon(13)/> Choisir la catégorie
+<CommandIcon(10)/> Sous-menu  <CommandIcon(3)/><CommandIcon(4)/> Changer de page
+<CommandIcon(8)/> Vérifier l'état en ligne  <CommandIcon(10)/> Sous-menu  <CommandIcon(3)/><CommandIcon(4)/> Changer de page
+<CommandIcon(23)/> Défiler
+<CommandIcon(8)/> Utiliser  <CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Placer dans les raccourcis
+<CommandIcon(10)/> Sélectionner  <CommandIcon(11)/> Confirmer la participation  <CommandIcon(24)/> Défiler
+<CommandIcon(10)/> Reprendre l'objet
+<CommandIcon(8)/> Choisir un objet
+<CommandIcon(5)/> Défiler
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Choisir un objet
+<CommandIcon(7)/> Déplacer  <CommandIcon(8)/> Confirmer  <CommandIcon(9)/> Annuler
+<CommandIcon(8)/> Sortir un objet <CommandIcon(11)/> Choisir un objet
+<CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu  <CommandIcon(12)/><CommandIcon(13)/> Changer de catégorie  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Placer dans les raccourcis
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Mettre/retirer
+<CommandIcon(11)/> Choix aléatoire
+<CommandIcon(8)/> Choisir la couleur  <CommandIcon(11)/> Choix aléatoire
+<CommandIcon(8)/> Sélectionner  <CommandIcon(11)/> Choix aléatoire
+<CommandIcon(24)/> Défilement des informations
+<CommandIcon(3)/><CommandIcon(4)/> Déplacer <CommandIcon(8)/> Confirmer
+<CommandIcon(11)/> Appliquer
+<CommandIcon(11)/> Choisir un objet
+<CommandIcon(10)/> Sous-menu  <CommandIcon(1)/> Sélection du log  <CommandIcon(11)/> Taille normale du log
+<Gui(17)/> Réduction de la fenêtre  <CommandIcon(11)/> Cacher/Afficher
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Vérifier la tenue
+<CommandIcon(8)/> Bons coins
+<CommandIcon(23)/> Défilement de la carte
+<CommandIcon(23)/> Défilement de la carte <CommandIcon(8)/> Nomenclature
+<CommandIcon(1)/> Sélection du log  <CommandIcon(2)/> Sélection de l'onglet <CommandIcon(11)/> Agrandissement du log
+<CommandIcon(1)/> Sélection du log  <CommandIcon(11)/> Taille normale du log
+<CommandIcon(11)/> Choisir un objet
+<CommandIcon(10)/> Annuler les changements
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Liste du mobilier
+<CommandIcon(10)/> Sous-menu <CommandIcon(11)/> Inventaire <If(Equal(PlayerParameter(105),0))><CommandIcon(14)/><CommandIcon(15)/> Basculer entre rangés/entrepôt<Else/></If>
+<CommandIcon(11)/> Se déplacer
+<CommandIcon(20)/> Déplacer  <CommandIcon(25)/> Tourner  <CommandIcon(12)/>+<CommandIcon(24)/> Zoomer
+<CommandIcon(10)/> Sous-menu  <CommandIcon(20)/> Déplacer  <CommandIcon(25)/> Tourner  <CommandIcon(12)/>+<CommandIcon(24)/> Zoomer
+<CommandIcon(10)/> Placer dans les raccourcis
+<CommandIcon(10)/> Sous-menu  <CommandIcon(1)/> Sélection du log  <CommandIcon(2)/> Sélection de l'onglet
+<CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Retour
+<CommandIcon(1)/> Sélection du log  <CommandIcon(2)/> Sélection de l'onglet
+<CommandIcon(12)/><CommandIcon(13)/> Naviguer entre les onglets
+<CommandIcon(9)/> Discussion  <CommandIcon(11)/> Agrandissement du log
+<CommandIcon(9)/> Discussion  <CommandIcon(11)/> Réinitialise la taille du log
+<CommandIcon(23)/> Défiler  <CommandIcon(11)/> Type de carte  <CommandIcon(12)/>+<CommandIcon(23)/> Zoom avant/arrière
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(9)/> Retour
+<CommandIcon(1)/> Sélection du log  <CommandIcon(2)/> Sélection de l'onglet
+<CommandIcon(12)/><CommandIcon(13)/> Choisir la classe
+<CommandIcon(12)/><CommandIcon(13)/> Choix de la catégorie  <CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Synthétiser
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Synthétiser
+<CommandIcon(9)/> Bouton “Fermer”
+<CommandIcon(9)/> Bouton “Fermer”
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(20)/> Déplacer  <CommandIcon(25)/> Tourner  <CommandIcon(12)/>+<CommandIcon(24)/> Zoomer
+<CommandIcon(23)/> Défiler  <CommandIcon(11)/> Type de carte  <CommandIcon(12)/>+<CommandIcon(23)/> Zoom avant/arrière  <CommandIcon(12)/>+<CommandIcon(13)/> Lien de carte
+<CommandIcon(23)/> Défiler  <CommandIcon(11)/> Type de carte  <CommandIcon(12)/>＋<CommandIcon(10)/> Changer de section  <CommandIcon(12)/>+<CommandIcon(23)/> Zoom avant/arrière  <CommandIcon(12)/>+<CommandIcon(13)/> Lien de carte
+<CommandIcon(11)/> Choix aléatoire
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Choix aléatoire
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Règles
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Choisir un objet
+<CommandIcon(9)/> Bouton “Fermer”
+------------------------\nlua 5.1.4 / MIT License\n------------------------\nCopyright (C) 1994-2008 Lua.org, PUC-Rio.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: \n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n\n\n------------------------\nrsa-md5 / RSA Data Security License\n------------------------\nCopyright (C) 1991-2, RSA Data Security, Inc. Created 1991. All rights reserved.\n\nLicense to copy and use this software is granted provided that it is identified as the “RSA Data Security, Inc. MD5 Message-Digest Algorithm” in all material mentioning or referencing this software or this function.\n\nLicense is also granted to make and use derivative works provided that such works are identified as “derived from the RSA Data Security, Inc. MD5 Message-Digest Algorithm” in all material mentioning or referencing the derived work.\n\nRSA Data Security, Inc. makes no representations concerning either the merchantability of this software or the suitability of this software for any particular purpose. It is provided “as is” without express or implied warranty of any kind.\n\nThese notices must be retained in any copies of any part of this documentation and/or software. \n\n\n------------------------\nSHA-1 (Internet Society)\n------------------------\nCopyright (C) The Internet Society (2001). All Rights Reserved.\n\nThis document and translations of it may be copied and furnished to others, and derivative works that comment on or otherwise explain it or assist in its implementation may be prepared, copied, published and distributed, in whole or in part, without restriction of any kind, provided that the above copyright notice and this paragraph are included on all such copies and derivative works. However, this document itself may not be modified in any way, such as by removing the copyright notice or references to the Internet Society or other Internet organizations, except as needed for the purpose of developing Internet standards in which case the procedures for copyrights defined in the Internet Standards process must be followed, or as required to translate it into languages other than English.\n\nThe limited permissions granted above are perpetual and will not be revoked by the Internet Society or its successors or assigns.\n\nThis document and the information contained herein is provided on an “AS IS” basis and THE INTERNET SOCIETY AND THE INTERNET ENGINEERING TASK FORCE DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTY THAT THE USE OF THE INFORMATION HEREIN WILL NOT INFRINGE ANY RIGHTS OR ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.\n\nAcknowledgement\n\nFunding for the RFC Editor function is currently provided by the Internet Society.\n\n\n----------------\nzstream.h (zlib)\n----------------\nCopyright (c) 1997\nChristian Michelsen Research AS\nAdvanced Computing\nFantoftvegen 38, 5036 BERGEN, Norway\nhttp://www.cmr.no\n\nPermission to use, copy, modify, distribute and sell this software and its documentation for any purpose is hereby granted without fee, provided that the above copyright notice appear in all copies and that both that copyright notice and this permission notice appear in supporting documentation. Christian Michelsen Research AS makes no representations about the suitability of this software for any purpose. It is provided “as is” without express or implied warranty.\n\n\n------\nLIBRARY FOR DUALSHOCK®4 & DualSense™ WIRELESS CONTROLLER\n------\n“DUALSHOCK” and “DualSense” are registered trademarks or trademarks of Sony Interactive Entertainment Inc.\nLibrary programs for DUALSHOCK®4 and DualSense™ wireless controllers © 2021 Sony Interactive Entertainment Inc.\n------\n\n\n------------------------\nQR Code is a registered trademark of DENSO WAVE INCORPORATED in Japan and in other countries.\n------------------------
+<CommandIcon(12)/><CommandIcon(13)/> Choisir la catégorie
+<CommandIcon(12)/><CommandIcon(13)/> Changer de phase de construction  <CommandIcon(10)/> Sous-menu
+<CommandIcon(12)/><CommandIcon(13)/> Changer de phase de construction  <CommandIcon(10)/> Sous-menu
+<CommandIcon(9)/> Retour  <CommandIcon(11)/> Expédier
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Sélectionner  <CommandIcon(9)/> Fermer  <CommandIcon(11)/> Confirmer la participation
+<CommandIcon(5)/> Historique  <CommandIcon(12)/>+<CommandIcon(13)/> Coller  <CommandIcon(10)/> Effacer<If(PlayerParameter(94))>  <CommandIcon(11)/> <Clickable(<66>2A</66>)/><Else/><Indent/></If>
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Valider et fermer
+<CommandIcon(9)/> Valider et fermer
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Encyclopédie des mascottes
+<CommandIcon(8)/> Invoquer
+<CommandIcon(24)/> Défiler
+<CommandIcon(10)/> Placer dans les barres CdM  <CommandIcon(11)/> Éditer les barres CdM  <CommandIcon(8)/> Exécuter
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Fonctions des installations<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>　Pierre arcanique<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n    Votre ennemi et vous en disposez chacun de trois.\n    Le premier qui détruit les pierres arcaniques de l'autre\n    remporte la victoire.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>　Portail<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n    Ils servent de point d'accès aux mascottes, et ces\n    dernières récupèrent des PV en s'y tenant.\n    Les portails peuvent toutefois être détruits, auquel\n    cas, les mascottes ne peuvent plus y entrer, si elles\n    sont à l'extérieur, ou en sortir, si elles sont dedans.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>　Œil scrutateur<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n    Il permet de rendre visibles les mascottes ennemies.\n    Si un œil scrutateur est détruit, les troupes adverses\n    qui sont éloignées ne sont plus détectables.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>　Bouclier<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n    Cette installation protège les pierres arcaniques.\n    Ces dernières prendront donc plus de dégâts si jamais\n    le bouclier est détruit.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Destruction et rétablissement<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  Mis à part les pierres arcaniques, les installations\n  deviennent momentanément inopérantes lorsque détruites.\n  Passé un certain délai, elles se rétabliront.\n  * Il est possible de raccourcir ce délai en disposant une\n  ou plusieurs de ses mascottes près de l'installation.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Effets destructeurs des mascottes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  Les mascottes peuvent se montrer plus efficaces contre\n  certains types d'installations lorsqu'il s'agit de les\n  détruire. Ces effets sont indiqués dans leur description.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Techniques des mascottes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  Pour déclencher une technique, il est nécessaire de\n  remplir les conditions suivantes<Indent/>:\n    - Avoir au moins 4 mascottes identiques groupées\n    - Avoir leur barre de PdT pleine\n    (La barre de points de technique (PdT) se remplit\n    automatiquement avec le temps.)\n  Il suffit ensuite de choisir une des mascottes et de\n  sélectionner “Utiliser la technique” dans le menu.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Pièges<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  Grâce à leur technique, certaines mascottes placent\n  des pièges, qui peuvent être déclenchés 10 secondes\n  plus tard en choisissant l'option correspondante\n  dans le menu.\n  * Un seul piège peut être placé à la fois.\n\n<If(GreaterThan(PlayerParameter(80),0))><UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Jeu à la <66>02</66><UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>　Sélection des mascottes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n    - Sélection individuelle\n　　　<CommandIcon(12)/>+<CommandIcon(7)/><Indent/>: Sélectionne une mascotte dans la liste d'équipe\n    - Sélection groupée\n　　　<CommandIcon(11)/><Indent/>: Crée un cadre et sélectionne les mascottes dedans\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>　Fonctions spéciales<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n    - Commandes générales\n　　　<Gui(17)/><Indent/>: Alterne entre les portails\n　　　<CommandIcon(15)/><Indent/>: Affiche/cache la liste d'équipe\n　　　<Gui(16)/><Indent/>: Sélectionne la liste d'attente d'invocation\n　　　<CommandIcon(12)/>+<Gui(10)/><Indent/>: Utilise la technique de la mascotte\n　　　<CommandIcon(13)/>+<CommandIcon(20)/><Indent/>: Déplace le point de ciblage au sol\n　　　<CommandIcon(13)/>＋<Gui(16)/><Indent/>: Réinitialise la position du point de ciblage au sol\n　　　<CommandIcon(18)/><Indent/>: Ouvre l'aide de jeu\n    - Sélection des mascottes\n　　　<CommandIcon(12)/>+<Gui(11)/><Indent/>: Sélectionne les mascottes identiques à la cible près d'elle\n　　　<CommandIcon(12)/>+<Gui(8)/><Indent/>: Sélectionne les mascottes alliées près de la cible\n　　　<CommandIcon(12)/>+<Gui(9)/><Indent/>: Sélectionne les mascottes alliées identiques à la cible\n    - Commandes de la carte\n　　　<CommandIcon(14)/> enfoncé<If(GreaterThan(PlayerParameter(75),0))>e<Else/></If><Indent/>: Mémorise le point de saut de carte\n                          (relâcher pour déplacer)\n　　　<CommandIcon(14)/>+<CommandIcon(23)/><Indent/>: Déplace le point de saut de carte\n　　　<CommandIcon(14)/>+<Gui(17)/><Indent/>: Réinitialise le point de saut de carte\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Jeu à la souris<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>　Sélection des mascottes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n　　 Clic gauche<Indent/>: Sélectionne une mascotte\n      * Faire un clic gauche sur une mascotte déjà ciblée\n      permet de sélectionner celles identiques autour.\n　　 Glisser gauche<Indent/>: Sélectionne les mascottes dans le cadre\n<Else/><UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Jeu à la souris<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>　Sélection des mascottes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n　　 Clic gauche<Indent/>: Sélectionne une mascotte\n      * Faire un clic gauche sur une mascotte déjà ciblée\n      permet de sélectionner celles identiques autour.\n　　 Glisser gauche<Indent/>: Sélectionne les mascottes dans le cadre\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Jeu à la <66>02</66><UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>　Sélection des mascottes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n    - Sélection individuelle\n　　　<CommandIcon(12)/>+<CommandIcon(7)/><Indent/>: Sélectionne une mascotte dans la liste d'équipe\n    - Sélection groupée\n　　　<CommandIcon(11)/><Indent/>: Crée un cadre et sélectionne les mascottes dedans\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>　Fonctions spéciales<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n    - Commandes générales\n　　　<Gui(17)/><Indent/>: Alterne entre les portails\n　　　<CommandIcon(15)/><Indent/>: Affiche/cache la liste d'équipe\n　　　<Gui(16)/><Indent/>: Sélectionne la liste d'attente d'invocation\n　　　<CommandIcon(12)/>+<Gui(10)/><Indent/>: Utilise la technique de la mascotte\n　　　<CommandIcon(13)/>+<CommandIcon(20)/><Indent/>: Déplace le point de ciblage au sol\n　　　<CommandIcon(18)/><Indent/>: Ouvre l'aide de jeu\n    - Sélection des mascottes\n　　　<CommandIcon(12)/>+<Gui(11)/><Indent/>: Sélectionne les mascottes identiques à la cible près d'elle\n　　　<CommandIcon(12)/>+<Gui(8)/><Indent/>: Sélectionne les mascottes alliées près de la cible\n　　　<CommandIcon(12)/>+<Gui(9)/><Indent/>: Sélectionne les mascottes alliées identiques à la cible\n    - Commandes de la carte\n　　　<CommandIcon(14)/> enfoncé<If(GreaterThan(PlayerParameter(75),0))>e<Else/></If><Indent/>: Mémorise le point de saut de carte\n                          (relâcher pour déplacer)\n　　　<CommandIcon(14)/>+<CommandIcon(23)/><Indent/>: Déplace le point de saut de carte\n　　　<CommandIcon(14)/>+<Gui(17)/><Indent/>: Réinitialise le point de saut de carte\n</If>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Raccourcis clavier<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  Les raccourcis clavier suivants sont automatiquement\n  attribués à des fonctions de Choc des mascottes lors\n  des batailles.\n<If(Equal(PlayerParameter(75),1))><Else/>    Barre CdM supérieure<Indent/>: cases 1 à 12 de la barre n°2\n    Barre CdM inférieure<Indent/>: cases 1 à 12 de la barre n°1\n    Utiliser la technique<Indent/>: case 1 de la barre n°3\n    Déclencher le piège<Indent/>: case 2 de la barre n°3\n    Renvoyer<Indent/>: case 3 de la barre n°3\n</If>    Activer le cadre de sélection<Indent/>: Sauter\n    Alterner entre les portails<Indent/>: Dégainer / rengainer\n    Liste CdM<Indent/>: Encyclopédie des mascottes
+<CommandIcon(8)/> Sélectionner  <CommandIcon(11)/> Participer  <CommandIcon(24)/> Défiler
+<CommandIcon(8)/> Changer l'ordre/changer de niveau  <CommandIcon(10)/> Affichage  <CommandIcon(11)/> Appliquer
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(5)/> Déplacer  <CommandIcon(6)/> Changer de niveau  <CommandIcon(8)/><CommandIcon(9)/> Confirmer  <CommandIcon(10)/> Affichage  <CommandIcon(11)/> Appliquer
+<CommandIcon(12)/><CommandIcon(13)/> Choisir la catégorie  <CommandIcon(8)/> Écouter  <CommandIcon(11)/> Sélectionner  <CommandIcon(10)/> Sous-menu
+<CommandIcon(12)/><CommandIcon(13)/> Choisir la catégorie  <CommandIcon(8)/> Sélectionner  <CommandIcon(11)/> Ne plus écouter  <CommandIcon(10)/> Sous-menu
+<CommandIcon(12)/><CommandIcon(13)/> Choisir la catégorie  <CommandIcon(8)/> Arrêter  <CommandIcon(10)/> Sous-menu
+<CommandIcon(12)/><CommandIcon(13)/> Choisir la catégorie  <CommandIcon(8)/> Jouer  <CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Racheter
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(20)/> Déplacer  <CommandIcon(25)/> Tourner  <CommandIcon(12)/>+<CommandIcon(24)/> Zoom avant/arrière
+<CommandIcon(10)/> Sous-menu  <CommandIcon(20)/> Déplacer  <CommandIcon(25)/> Tourner  <CommandIcon(12)/>+<CommandIcon(24)/> Zoomer
+<CommandIcon(8)/> Sélectionner  <CommandIcon(11)/> Commencer  <CommandIcon(24)/> Défiler
+<CommandIcon(12)/><CommandIcon(13)/> Choisir la catégorie
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu  <CommandIcon(12)/><CommandIcon(13)/> Sélection de la liste
+<CommandIcon(8)/> Changer l'ordre  <CommandIcon(11)/> Appliquer
+<CommandIcon(5)/> Déplacer  <CommandIcon(8)/><CommandIcon(9)/> Confirmer  <CommandIcon(11)/> Appliquer
+<CommandIcon(10)/> Sélectionner  <CommandIcon(11)/> Confirmer la participation  <CommandIcon(24)/> Défiler
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Vérifier le set d'actions
+<CommandIcon(9)/> Fermer  <CommandIcon(24)/> Défiler
+<CommandIcon(9)/> Fermer  <CommandIcon(24)/> Défiler
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Confirmer  <CommandIcon(9)/> Annuler
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Confirmer  <CommandIcon(9)/> Annuler
+<CommandIcon(8)/> Écouter  <CommandIcon(11)/> Jouer  <CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Jouer  <CommandIcon(11)/> Ne plus écouter  <CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Arrêter  <CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Composition de l'escouade
+<CommandIcon(10)/> Confirmer  <CommandIcon(9)/> Fermer
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(14)/><CommandIcon(15)/> Changer de caméra <CommandIcon(18)/> Ouvrir le menu
+<CommandIcon(8)/> Accéder à votre appartement  <CommandIcon(10)/> Profil de l'appartement
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(23)/> Défiler  <CommandIcon(12)/>+<CommandIcon(23)/> Zoomer  <CommandIcon(13)/> Changer de caméra
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Changer le milieu
+<CommandIcon(9)/> Fermer  <CommandIcon(24)/>  Défiler
+<CommandIcon(12)/><CommandIcon(13)/> Choisir la catégorie  <CommandIcon(8)/> Ajouter  <CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(20)/> Déplacer  <CommandIcon(25)/> Tourner  <CommandIcon(12)/>+<CommandIcon(24)/> Zoomer
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Placer dans les raccourcis  <CommandIcon(8)/> Exécuter
+<CommandIcon(8)/> Enregistrer dans les talents JcJ
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Sélectionner
+<CommandIcon(3)/><CommandIcon(4)/> Déplacer  <CommandIcon(8)/> Confirmer
+<CommandIcon(23)/> Défiler <CommandIcon(11)/> Type de carte  <CommandIcon(12)/>＋<CommandIcon(10)/> Changer de section  <CommandIcon(12)/>+<CommandIcon(23)/> Zoom avant/arrière
+<CommandIcon(8)/> Enregistrer le trait JcJ
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu
+<CommandIcon(9)/> Sélectionner “Abandonner”
+<CommandIcon(9)/> Sélectionner “Fermer”
+<CommandIcon(5)/> Défiler <CommandIcon(9)/> Fermer
+<CommandIcon(11)/> Composition de l'escouade
+<CommandIcon(8)/> Vérifier l'état en ligne  <CommandIcon(10)/> Sous-menu
+Il est strictement interdit de jouer de la musique provenant de tiers avec les Actions d'interprétation. Vous pouvez enregistrer et télécharger votre performance et par là même accorder à Square Enix et d'autres la licence d'utiliser lesdits enregistrements, en accord avec les termes de la Politique d'utilisation des Matériels de FINAL FANTASY XIV.
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Commencer/Abandonner
+<CommandIcon(11)/> Commencer/Réessayer <CommandIcon(10)/> Fermer
+<CommandIcon(10)/> Sous-menu <CommandIcon(11)/> Choisir un objet
+<CommandIcon(7)/> Déplacer  <CommandIcon(8)/> Confirmer <CommandIcon(9)/> Annuler
+<CommandIcon(10)/> Sous-menu <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu <CommandIcon(12)/><CommandIcon(13)/> Changer de catégorie <CommandIcon(9)/> Retour
+<CommandIcon(11)/> Appliquer
+<CommandIcon(8)/> Apposer une magicite <CommandIcon(10)/> Retirer une magicite
+<CommandIcon(11)/> Changer de fenêtre <CommandIcon(10)/> Sous-menu
+<CommandIcon(9)/><CommandIcon(11)/> Changer de fenêtre <CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(9)/> Revenir à la planche mirage
+<CommandIcon(10)/> Sous-menu <CommandIcon(9)/> Revenir à la planche mirage
+<CommandIcon(10)/> Sous-menu <CommandIcon(20)/> Déplacer <CommandIcon(25)/> Tourner <CommandIcon(12)/>+<CommandIcon(24)/> Zoomer
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu
+<CommandIcon(9)/> Fermer
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Tout sélectionner/Annuler
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Annuler <CommandIcon(11)/> Donner
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Retour
+<CommandIcon(24)/> Défiler
+<CommandIcon(10)/><CommandIcon(8)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Modifier l'emplacement des favoris
+<CommandIcon(11)/> Choisir un objet
+<CommandIcon(8)/> Appeler/Renvoyer <CommandIcon(10)/>Sous-menu <CommandIcon(11)/> Éditer les barres CdM
+<CommandIcon(8)/> Appeler/Renvoyer <CommandIcon(10)/>Sous-menu <CommandIcon(11)/> Déplacer une mascotte
+<CommandIcon(7)/> Déplacer <CommandIcon(11)/><CommandIcon(8)/> Confirmer <CommandIcon(9)/> Annuler
+<CommandIcon(5)/> Historique  <CommandIcon(12)/>+<CommandIcon(13)/> Coller<If(PlayerParameter(94))>  <CommandIcon(11)/> <Clickable(<66>2A</66>)/><Else/><Indent/></If>
+<CommandIcon(5)/> Déplacer <CommandIcon(8)/> Appeler/Renvoyer <CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Appeler/Renvoyer <CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Appeler/Renvoyer <CommandIcon(10)/> Sous-menu <CommandIcon(11)/> Déplacer une monture
+<CommandIcon(7)/> Déplacer <CommandIcon(11)/><CommandIcon(8)/> Confirmer <CommandIcon(9)/> Annuler
+<CommandIcon(5)/> Historique  <CommandIcon(12)/>+<CommandIcon(13)/> Coller<If(PlayerParameter(94))>  <CommandIcon(11)/> <Clickable(<66>2A</66>)/><Else/><Indent/></If>
+<CommandIcon(5)/> Déplacer <CommandIcon(8)/> Utiliser <CommandIcon(10)/> Sous-menu
+<CommandIcon(7)/> Déplacer <CommandIcon(11)/><CommandIcon(8)/><CommandIcon(10)/> Confirmer <CommandIcon(9)/> Annuler
+<CommandIcon(8)/> Appeler/Renvoyer <CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Nouvelle lettre
+<CommandIcon(10)/> Sous-menu <CommandIcon(8)/> Récupérer
+<CommandIcon(8)/> Activer/Désactiver cette action
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Modifier la position
+<CommandIcon(7)/> Déplacer  <CommandIcon(8)/> Confirmer  <CommandIcon(9)/> Annuler
+<CommandIcon(9)/> Fermer
+<CommandIcon(10)/> Sous-menu <CommandIcon(8)/> Ajouter <CommandIcon(9)/> Mélangeur <CommandIcon(11)/> Actions Logos
+<CommandIcon(8)/> Activer <CommandIcon(11)/> Fermer
+<CommandIcon(11)/> Sélectionner l'éclat Logos <CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/><CommandIcon(8)/> Sous-menu
+<CommandIcon(10)/> Sous-menu <CommandIcon(9)/><CommandIcon(11)/> Mélangeur
+<CommandIcon(11)/>Sélectionner l'éclat Logos <CommandIcon(9)/> Fermer
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/><CommandIcon(10)/> Profil de la chambre
+<CommandIcon(8)/><CommandIcon(10)/> Profil de l'appartement
+<CommandIcon(10)/> Effacer<If(PlayerParameter(94))>  <CommandIcon(11)/> <Clickable(<66>2A</66>)/><Else/><Indent/></If>
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Exécuter  <CommandIcon(10)/> Placer dans les barres d'action <CommandIcon(11)/> Éditer les barres CdM
+<CommandIcon(8)/> Exécuter  <CommandIcon(10)/> Placer dans les barres d'action
+<CommandIcon(8)/> Exécuter  <CommandIcon(10)/> Placer dans les barres d'action
+<CommandIcon(12)/><CommandIcon(13)/> Informations sur la phase
+<CommandIcon(8)/> Confirmer  <CommandIcon(11)/> Retourner au Monde d'origine  <CommandIcon(24)/> Défiler
+<CommandIcon(8)/> Confirmer  <CommandIcon(11)/> Retourner au Monde d'origine
+<CommandIcon(10)/> Annonces <CommandIcon(11)/> Aide
+<CommandIcon(8)/> Vérifier l'état en ligne  <CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Retour
+<CommandIcon(12)/><CommandIcon(13)/> Informations sur la phase  <CommandIcon(8)/> Vérifier les vulnérabilités
+<CommandIcon(8)/> Sélectionner  <CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Sélectionner  <CommandIcon(10)/> Sous-menu
+<CommandIcon(5)/> Défiler
+<CommandIcon(8)/> Choisir un objet
+<CommandIcon(8)/> Ajouter/Retirer un équipier
+<CommandIcon(10)/>Sous-menu <CommandIcon(8)/> Ajouter/Retirer un équipier
+<CommandIcon(8)/> Cocher/Décocher  <CommandIcon(10)/> Cocher/Décocher reste de la catégorie  <CommandIcon(11)/> Confirmer
+<CommandIcon(9)/> Fermer  <CommandIcon(24)/> Défiler
+<CommandIcon(8)/> Sélectionner  <CommandIcon(9)/> Fermer  <CommandIcon(11)/> Confirmer  <CommandIcon(24)/> Défiler
+<CommandIcon(8)/> Afficher les détails  <CommandIcon(24)/> Défiler  <CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/>Activer/Désactiver la récolte auto
+<CommandIcon(8)/> Afficher les détails  <CommandIcon(24)/> Défiler  <CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(12)/><CommandIcon(13)/> Changer de page
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Placer dans les raccourcis  <CommandIcon(8)/> Exécuter
+<CommandIcon(24)/> Défiler
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu   <CommandIcon(11)/> Retour   <CommandIcon(9)/> Fermer
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Sélectionner
+<CommandIcon(11)/> Appliquer
+<CommandIcon(10)/> Sous-menu <CommandIcon(12)/><CommandIcon(13)/> Changer de page
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(9)/> Retour à la boîte à mini-jeux
+<CommandIcon(9)/> Bouton “Fermer”
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu  <CommandIcon(9)/> Retour
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Exécuter
+<CommandIcon(8)/> Utiliser  <CommandIcon(11)/> Fermer
+<CommandIcon(7)/> Déplacer  <CommandIcon(8)/> Tourner une tuile
+<CommandIcon(8)/> Ajouter au mémento  <CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Manipuler le mémento
+<CommandIcon(8)/> Utiliser  <CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Fermer
+<CommandIcon(8)/> Revenir à la malle du rappel  <CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Manipuler la malle du rappel
+<CommandIcon(11)/> Fermer
+<CommandIcon(11)/> Manipuler la malle du rappel
+<CommandIcon(11)/> Aide
+<CommandIcon(11)/> Fermer
+<CommandIcon(24)/> Défiler
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(8)/> Échanger
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Afficher sur la carte
+<CommandIcon(11)/> Défilement rapide <CommandIcon(10)/> Sous-menu
+<CommandIcon(5)/> Historique <CommandIcon(12)/>+ <CommandIcon(13)/> Coller  <CommandIcon(10)/> Effacer<If(PlayerParameter(94))>  <CommandIcon(11)/> <Clickable(<66>2A</66>)/><Else/><Indent/></If>
+<CommandIcon(8)/> Obtenir une récompense <CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(12)/><CommandIcon(13)/> Choisir la classe  <CommandIcon(10)/> Sous-menu
+<CommandIcon(12)/><CommandIcon(13)/> Choisir la classe  <CommandIcon(8)/> Afficher la carte
+<CommandIcon(5)/>Sélectionner une destination  <CommandIcon(8)/> Se téléporter  <CommandIcon(11)/> Dernier lieu <CommandIcon(23)/> Basculer sur la carte
+<CommandIcon(23)/> Défiler  <CommandIcon(7)/> Basculer sur la liste  <CommandIcon(11)/> Dernier lieu
+<CommandIcon(23)/> Défiler  <CommandIcon(8)/> Se téléporter  <CommandIcon(11)/> Dernier lieu <CommandIcon(7)/>Basculer sur la liste
+<CommandIcon(10)/> Alterner entre les différents rôles  <CommandIcon(8)/> Modifier les classes/jobs recherchés  <CommandIcon(11)/> Rechercher
+<CommandIcon(10)/> Tout cocher/décocher  <CommandIcon(11)/> Rechercher
+<CommandIcon(10)/> Basculer entre sélection unique et multiple
+<CommandIcon(10)/> Basculer entre sélection unique et multiple
+<CommandIcon(11)/> Valider et fermer
+<CommandIcon(23)/> Défiler  <CommandIcon(11)/> Type de carte  <CommandIcon(12)/>＋<CommandIcon(10)/> Changer de section  <CommandIcon(12)/>＋<CommandIcon(23)/> Zoomer  <CommandIcon(8)/> Se téléporter
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Confirmer la participation  <CommandIcon(24)/> Défiler
+<CommandIcon(9)/> Revenir à la liste <CommandIcon(24)/> Défiler
+<CommandIcon(10)/> Sous-menu  <CommandIcon(24)/> Défiler
+<CommandIcon(24)/> Défiler
+<CommandIcon(8)/><CommandIcon(11)/> Aperçu  <CommandIcon(10)/> Sous-menu  <CommandIcon(20)/> Déplacer  <CommandIcon(25)/> Tourner  <CommandIcon(12)/>+<CommandIcon(24)/> Zoomer
+<CommandIcon(11)/>Confirmer la participation  <CommandIcon(10)/>Modifier l'équipe
+<CommandIcon(8)/>Ajouter/Retirer un équipier  <CommandIcon(9)/>Fermer
+L'adjuration
+Les donjons instanciés de <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>niveau 71 et plus<UIGlow>01</UIGlow><UIForeground>01</UIForeground> déjà traversés au cours de l'épopée peuvent être accomplis avec l'aide d'une équipe d'<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>alter ego<UIGlow>01</UIGlow><UIForeground>01</UIForeground> des personnages de l'histoire.\nCes alter ego gagnent de l'expérience et des niveaux en participant à ces donjons.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>* En utilisant le système d'adjuration, les coffres offrent moins de récompenses, et certains ennemis ne lâchent pas d'objets lorsqu'ils sont terrassés.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Les mirages
+Les PNJ ayant atteint le niveau 80 auront accès aux <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>mirages<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Leur apparence pourra être modifiée à l'écran de sélection des équipiers, via l'option Mirages du sous-menu ou en cliquant sur l'icone dédié.
+Limitations
+Certains alter ego ne peuvent pas participer à toutes les missions.
+Les modalités de participation
+Il est possible d'explorer un donjon selon deux modalités différentes<Indent/>: en <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>solo<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, avec l'aide de <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>PNJ alliés<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, ou avec <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>d'autres joueurs<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, trouvés à l'aide de la fonction de <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>groupement<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Bien sûr, il est également possible de s'enregistrer avec son équipe préalablement formée.\nLes donjons peuvent être accomplis de la même façon, quelle que soit la modalité de participation.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>* En utilisant le système de renforts, les coffres offrent moins de récompenses, et certains ennemis ne lâchent pas d'objets lorsqu'ils sont terrassés.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Le système de renforts
+Vous pouvez faire appel à des <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>PNJ alliés<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pour explorer un donjon en <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>solo<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, une fonctionnalité désignée sous le nom de “<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Renforts<UIGlow>01</UIGlow><UIForeground>01</UIForeground>”.\n\nLes donjons compatibles avec le système de renforts sont indiqués par un <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>icone<UIGlow>01</UIGlow><UIForeground>01</UIForeground> au niveau de leur entrée.\nCliquez sur l'entrée du donjon, puis choisissez l'<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>option<UIGlow>01</UIGlow><UIForeground>01</UIForeground> correspondante pour ouvrir la <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>fenêtre<UIGlow>01</UIGlow><UIForeground>01</UIForeground> des renforts.\n\nLes <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>classes/jobs<UIGlow>01</UIGlow><UIForeground>01</UIForeground> des PNJ seront fixés en fonction de votre propre classe/job, de façon à former <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>automatiquement<UIGlow>01</UIGlow><UIForeground>01</UIForeground> l'équipe la mieux équilibrée possible.\nPassez en revue les informations fournies, puis pressez le bouton “<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Participer<UIGlow>01</UIGlow><UIForeground>01</UIForeground>” pour lancer la mission<Indent/>!
+La fenêtre de confirmation
+Un <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>signal sonore<UIGlow>01</UIGlow><UIForeground>01</UIForeground> retentira une fois tous les préparatifs terminés.\nPressez le bouton <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Commencer<UIGlow>01</UIGlow><UIForeground>01</UIForeground> et lancez-vous corps et âme dans la bataille<Indent/>!\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>En cas d'absence de confirmation de votre part, votre participation sera automatiquement annulée à l'issue du temps imparti, et vous devrez alors réitérer la procédure d'enregistrement.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Les missions disponibles
+À mesure que vous progresserez dans le jeu, vous aurez accès à de plus en plus de donjons et défis.\nIl se peut que certaines missions soient <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>incompatibles<UIGlow>01</UIGlow><UIForeground>01</UIForeground> avec le système de renforts, auquel cas vous pourrez toujours les jouer en vous enregistrant via l'<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>outil de mission<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n\nVous pourrez également rejouer les missions déjà accomplies, aussi bien avec l'<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>outil de mission<UIGlow>01</UIGlow><UIForeground>01</UIForeground> que le système de <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>renforts<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (tous deux accessibles à partir de la rubrique <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Missions<UIGlow>01</UIGlow><UIForeground>01</UIForeground> du <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>menu principal<UIGlow>01</UIGlow><UIForeground>01</UIForeground>).
+Modifier l'équipe
+Les donjons et défis de <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>niveau 71 et plus<UIGlow>01</UIGlow><UIForeground>01</UIForeground> rencontrés au cours de l'épopée peuvent être accomplis avec l'aide d'une équipe de PNJ alliés <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>personnalisable<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nPour modifier l'équipe, cliquez sur les portraits des PNJ. Une fenêtre s'ouvrira alors, vous montrant les PNJ que vous pouvez sélectionner.
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu
+L'outil de mission
+Vous cherchez des <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>coéquipiers<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pour explorer un donjon<Indent/>? Dans ce cas, facilitez-vous la tâche avec l'<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>outil de mission<UIGlow>01</UIGlow><UIForeground>01</UIForeground><Indent/>!\n\nCliquez sur l'entrée du donjon, puis choisissez l'<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>option<UIGlow>01</UIGlow><UIForeground>01</UIForeground> correspondante pour ouvrir la <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>fenêtre<UIGlow>01</UIGlow><UIForeground>01</UIForeground> de l'outil de mission.
+S'enregistrer pour des missions
+Pour procéder à l'enregistrement dans l'outil de mission, sélectionnez les <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>destinations<UIGlow>01</UIGlow><UIForeground>01</UIForeground> de votre choix et pressez le bouton <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Participer<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Vous serez alors automatiquement <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>groupé(e)<UIGlow>01</UIGlow><UIForeground>01</UIForeground> avec d'autres joueurs désirant explorer les mêmes lieux.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>* Vous pouvez sélectionner jusqu'à cinq missions différentes simultanément.\n* Les missions pour lesquelles vous ne remplissez pas les conditions de participation sont indiquées par un icone en forme de cadenas.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Les informations d'enregistrement
+Une fois l'enregistrement effectué, l'icone de l'outil de mission apparaît dans la liste des objectifs. Celui-ci vous permet de vérifier diverses informations, telles que la formation de l'équipe, l'état des réservations, etc.
+La fenêtre de confirmation
+Un <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>signal sonore<UIGlow>01</UIGlow><UIForeground>01</UIForeground> retentira une fois le groupement accompli.\nPressez alors le bouton <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Commencer<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pour lancer la mission<Indent/>!\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>En cas d'absence de confirmation de votre part, votre participation sera automatiquement annulée à l'issue du temps imparti, et vous devrez alors réitérer la procédure d'enregistrement.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Les donjons disponibles
+À mesure que vous progresserez dans le jeu, vous aurez accès à de plus en plus de donjons.\nIl se peut que certains soient <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>incompatibles<UIGlow>01</UIGlow><UIForeground>01</UIForeground> avec le système de renforts, auquel cas vous pourrez toujours les explorer en vous enregistrant via l'<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>outil de mission<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n\nVous pourrez également revisiter les donjons déjà accomplis, aussi bien avec l'<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>outil de mission<UIGlow>01</UIGlow><UIForeground>01</UIForeground> que le système de <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>renforts<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (tous deux accessibles à partir de la rubrique <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Missions<UIGlow>01</UIGlow><UIForeground>01</UIForeground> du <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>menu principal<UIGlow>01</UIGlow><UIForeground>01</UIForeground>).
+<CommandIcon(20)/> Déplacer  <CommandIcon(25)/> Rotation  <CommandIcon(12)/>+<CommandIcon(24)/> Zoom avant/arrière
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+Commandes de visionnage
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>* Les touches du mode clavier/souris mentionnées ci-dessous sont celles de la configuration par défaut.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<If(Equal(PlayerParameter(75),0))>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Déplacement de la caméra<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nTouches Z, Q, S, D (déplacement)/<CommandIcon(20)/>\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Réinitialisation de la caméra<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nTouche W (dégainer/rengainer)/<Gui(16)/>\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Changement de cible<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<If(Equal(PlayerParameter(78),3))>tab, maj+tab<Else/>Tab, Maj+Tab</If>/<CommandIcon(7)/>\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Pause/Lecture<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<If(Equal(PlayerParameter(78),3))>espace<Else/>Espace</If> (saut)/<CommandIcon(11)/>\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Affichage des commandes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nTouche R, bouton  (course automatique)/<CommandIcon(10)/><Else/>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Déplacement de la caméra<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(20)/>/Touches Z, Q, S, D (déplacement)\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Réinitialisation de la caméra<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<Gui(16)/>/Touche W (dégainer/rengainer)\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Changement de cible<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(7)/>/<If(Equal(PlayerParameter(78),3))>tab, maj+tab<Else/>Tab, Maj+Tab</If>\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Pause/Lecture<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(11)/>/<If(Equal(PlayerParameter(78),3))>espace<Else/>Espace</If> (saut)\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Affichage des commandes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(10)/>/Touche R, bouton  (course automatique)</If>
+Enregistrement des missions
+Les conditions ci-dessous sont requises<Indent/>:\n1. Activer l'enregistrement des missions\n2. Commencer une mission enregistrable\n3. Avoir le nombre de participants requis\n4. Effectuer un appel d'enregistrement et obtenir l'accord de tous les équipiers\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>* L'enregistrement des missions n'est pas disponible avec l'option “Sans restriction”.\n* Un appel d'enregistrement ne peut être lancé que pendant les 5 premières minutes d'une mission.\n* Un maximum de trois enregistrements peuvent être sauvegardés. Ils sont ensuite écrasés par ordre d'ancienneté.\n* Jusqu'à deux enregistrements peuvent être protégés contre les écrasements.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Visionnage des enregistrements
+Le visionnage des missions enregistrées ne peut se faire que dans les conditions suivantes<Indent/>:\n1. Être dans une chambre d'auberge\n2. Avoir une version récente des données d'enregistrement\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>* Les données d'enregistrement peuvent devenir inutilisables en cas de mise à jour ou de correctif d'urgence du jeu.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Commandes de visionnage
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>* Les touches du mode clavier/souris mentionnées ci-dessous sont celles de la configuration par défaut.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<If(Equal(PlayerParameter(75),0))>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Déplacement de la caméra<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nTouches Z, Q, S, D (déplacement)/<CommandIcon(20)/>\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Réinitialisation de la caméra<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nTouche W (dégainer/rengainer)/<Gui(16)/>\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Changement de cible<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<If(Equal(PlayerParameter(78),3))>tab, maj+tab<Else/>Tab, Maj+Tab</If>/<CommandIcon(7)/>\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Pause/Lecture<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<If(Equal(PlayerParameter(78),3))>espace<Else/>Espace</If> (saut)/<CommandIcon(11)/>\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Affichage des commandes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nTouche R, bouton  (course automatique)/<CommandIcon(10)/><Else/>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Déplacement de la caméra<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(20)/>/Touches Z, Q, S, D (déplacement)\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Réinitialisation de la caméra<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<Gui(16)/>/Touche W (dégainer/rengainer)\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Changement de cible<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(7)/>/<If(Equal(PlayerParameter(78),3))>tab, maj+tab<Else/>Tab, Maj+Tab</If>\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Pause/Lecture<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(11)/>/<If(Equal(PlayerParameter(78),3))>espace<Else/>Espace</If> (saut)\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Affichage des commandes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(10)/>/Touche R, bouton  (course automatique)</If>
+Fonctions de visionnage
+- Pause\n- Sélection de chapitre\n- Chapitre précédent\n- Chapitre suivant\n- Afficher/Cacher l'ATH\n- Activer/Désactiver la cible focalisée\n- Fin du visionnage
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(24)/> Défiler
+<CommandIcon(8)/> Ouvrir  <CommandIcon(24)/> Défiler
+<CommandIcon(24)/> Défiler
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Choisir<CommandIcon(10)/> Sous-menu<CommandIcon(11)/> Déplacer une mascotte
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu  <CommandIcon(24)/> Défiler
+<CommandIcon(5)/> Déplacer<CommandIcon(8)/> Choisir<CommandIcon(10)/>Sous-menu
+<CommandIcon(8)/> Choisir<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu <CommandIcon(11)/> Sélection multiple
+<CommandIcon(8)/> Honorer l'équipier
+<CommandIcon(24)/> Défiler
+<CommandIcon(11)/> Obtention de récompense<CommandIcon(24)/> Défiler
+<CommandIcon(10)/> Sous-menu<CommandIcon(24)/> Défiler
+<CommandIcon(11)/> Obtention de récompense<CommandIcon(10)/> Sous-menu<CommandIcon(24)/> Défiler
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Envoyer
+<CommandIcon(10)/> Placer dans les raccourcis <CommandIcon(12)/><CommandIcon(13)/> Changer de page
+<CommandIcon(12)/><CommandIcon(13)/> Changer de page
+<CommandIcon(8)/> Afficher les points de harponnage
+ <CommandIcon(10)/> Sous-menu
+ <CommandIcon(10)/> Sous-menu
+ <CommandIcon(10)/> Sous-menu
+<CommandIcon(18)/> Terminer l'arrangement du mobilier
+<Gui(13)/>+<Gui(20)/> Déplacer <CommandIcon(14)/><CommandIcon(15)/> Tourner <CommandIcon(10)/> Sous-menu <CommandIcon(11)/> Activer/Désactiver la fonction d'ancrage
+<CommandIcon(10)/> Sous-menu <CommandIcon(11)/> Liste du mobilier
+<CommandIcon(10)/> Sous-menu <CommandIcon(11)/> Inventaire <If(Equal(PlayerParameter(105),0))><CommandIcon(14)/><CommandIcon(15)/> Basculer entre enregistrés/placés<Else/></If>
+<CommandIcon(11)/> Appliquer
+<CommandIcon(10)/> Sous-menu  <CommandIcon(11)/> Activer/Désactiver la fonction d'ancrage
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(18)/> Terminer la teinture du mobilier
+<CommandIcon(18)/> Terminer l'arrangement du mobilier
+<Gui(13)/>+<Gui(20)/> Déplacer <CommandIcon(14)/><CommandIcon(15)/> Tourner <CommandIcon(11)/> Activer/Désactiver la fonction d'ancrage
+<CommandIcon(11)/> Activer/Désactiver la fonction d'ancrage
+<CommandIcon(8)/> Sélectionner
+<CommandIcon(10)/> Sous-menu <CommandIcon(8)/> Équiper
+<CommandIcon(11)/> Activer/Désactiver la récolte auto
+<CommandIcon(11)/> Synthétiser
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Appliquer
+<CommandIcon(24)/> Défiler
+<CommandIcon(24)/> Défiler
+<CommandIcon(24)/> Défiler
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(10)/> Afficher sur la carte
+<CommandIcon(8)/> Ouvrir/Fermer l'aperçu  <CommandIcon(11)/> Aperçu  <CommandIcon(20)/> Déplacer  <CommandIcon(25)/> Rotation  <CommandIcon(12)/>+<CommandIcon(24)/> Zoom avant/arrière
+<CommandIcon(11)/> Appliquer
+<CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Confirmer  <CommandIcon(12)/><CommandIcon(13)/> Choisir un centre de données  <CommandIcon(11)/> Retourner au Monde d'origine  <CommandIcon(24)/> Défiler
+<CommandIcon(8)/> Confirmer  <CommandIcon(12)/><CommandIcon(13)/> Choisir un centre de données  <CommandIcon(11)/> Retourner au Monde d'origine
+<CommandIcon(8)/><CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Détails <CommandIcon(10)/> Sous-menu
+<CommandIcon(11)/> Composition de l'équipe
+<CommandIcon(11)/><CommandIcon(9)/> Disposition du plateau <CommandIcon(10)/> Sous-menu
+<CommandIcon(8)/> Vendre <CommandIcon(10)/> Sous-menu <CommandIcon(11)/> Inventaire
+<CommandIcon(10)/> Sous-menu <CommandIcon(11)/> Inventaire
+<CommandIcon(11)/><CommandIcon(9)/> Retour
+<CommandIcon(11)/> Inventaire
+<CommandIcon(11)/> Détails
+<CommandIcon(11)/><CommandIcon(9)/> Disposition du plateau
+<CommandIcon(8)/> Cocher/Décocher  <CommandIcon(10)/> Cocher/Décocher reste de la catégorie  <CommandIcon(11)/> Confirmer
+L'envoi du message a échoué. Veuillez réessayer.
+Les communautés
+Les communautés sont des groupes de joueurs partageant les mêmes intérêts. Elles sont inter-Monde et peuvent accueillir jusqu'à 1 000 personnes.\nVous pouvez rejoindre jusqu'à 10 communautés en vous faisant inviter ou en sélectionnant Recherche de communautés dans la rubrique Communication du menu principal pour voir lesquelles recrutent actuellement.\nIl est aussi possible de créer la vôtre<Indent/>! Une fois fondée, il vous suffit d'inviter de nouveaux membres vous-même ou de lancer une campagne de recrutement lors de laquelle chacun sera libre de vous rejoindre.\nLa hiérarchie d'une communauté se compose d'un président (fondateur ou non, si cette personne a été nommée par un prédécesseur), de représentants disposants de certains pouvoirs et de membres.\nDès que vous rejoignez ou fondez une communauté, celle-ci est ajoutée à votre liste et vous pouvez consulter les détails la concernant.
+“Général”
+■Annonce de la communauté\nLe président et les représentants peuvent utiliser cet espace pour y écrire un message d'accueil ou toutes sortes d'annonces.\n\n■Sondage\nLe président et les représentants peuvent créer des sondages auxquels les membres de la communauté peuvent ensuite répondre (la réponse ne peut pas être modifiée une fois soumise).\n\n■Bloc-notes\nLe président et les représentants peuvent laisser jusqu'à 5 courtes notes dans cet espace visible par tous les membres.
+“Panneau d'affichage”
+Tous les membres de la communauté peuvent laisser des messages sur ce panneau. Ils s'affichent en partant du plus récent, et les plus anciens sont effacés au-delà de 100.\nLe président et les représentants ont le droit exclusif de les supprimer.\n\n* Les personnages de la version d'essai gratuit doivent faire partie de la communauté depuis au moins 14 jours avant de pouvoir laisser un message sur le panneau d'affichage.
+“Membres”
+Cet onglet affiche la liste des membres de la communauté.\nAfficher le sous-menu en sélectionnant un membre particulier donne accès à différentes options.\nPar exemple, le président peut nommer des représentants au sein des membres de la communauté ou nommer un nouveau président pour lui succéder.\nIl peut aussi ajouter un membre à la liste noire de la communauté, auquel cas ce dernier s'en retrouve exclu et ne peut plus la rejoindre même lors d'une période de recrutement. Cette fonctionnalité peut se révéler utile notamment en cas d'abus de la part de certains membres.
+Autres fonctionnalités
+■Modification du profil de la communauté\nSeul le président a accès à cette fonctionnalité.\nIl peut modifier le nom de la communauté, ses activités, gérer sa liste noire ou la dissoudre.\n\n■Recruter des membres\nCette fonctionnalité permet de recruter automatiquement des membres jusqu'au seuil fixé.\nLe recrutement s'étale sur une semaine, mais peut prendre fin plus tôt si le seuil de membres fixé est atteint avant.\n\n■Remarques\nLe président nomme lui-même les représentants en les choisissant parmi les membres de sa communauté.\nDe plus, il ne peut léguer son titre de président qu'à un représentant, et ne peut donc quitter la communauté dont il a la charge avant d'avoir nommé son successeur.
+Trouver une communauté
+Cet outil permet de voir quelles sont les communautés qui recrutent actuellement des membres.\nVous pouvez affiner votre recherche en choisissant l'activité qui vous plaît et les langues acceptées par les communautés.
+Avertissement
+<UIForeground>F20202</UIForeground>■Concernant les actions d'interprétation<UIForeground>01</UIForeground>\nIl est strictement interdit de jouer de la musique provenant de tiers avec les Actions d'interprétation. Vous pouvez enregistrer et télécharger votre performance et par là même accorder à Square Enix et d'autres la licence d'utiliser lesdits enregistrements, en accord avec les termes de la Politique d'utilisation des Matériels de FINAL FANTASY XIV.
+Le mode orchestral
+<UIForeground>F20202</UIForeground>■Le mode orchestral<UIForeground>01</UIForeground>\nLe mode orchestral synchronise vos actions d'interprétation et celles des membres de votre équipe avant de les jouer ensemble, offrant ainsi un meilleur rendu à votre auditoire.\n\n<UIForeground>F20202</UIForeground>■Différence avec le mode normal<UIForeground>01</UIForeground>\nLe mode orchestral introduit un délai entre le moment où les notes sont jouées et le moment où les joueurs les entendent, ce qui peut être gênant pour les musiciens. Afin de ne pas vous déconcentrer, vous avez accès à deux types d'écoute<Indent/>:\n - Moi seul<If(PlayerParameter(4))>e<Else/></If><Indent/>: vous n'entendrez que vos propres notes, mais instantanément.\n - Tout l'orchestre<Indent/>: vous entendrez la même chose que votre auditoire. Vos notes et celles de toute votre équipe vous parviendront cependant avec un délai sonore.\n* Votre auditoire, lui, entendra l'orchestre au complet, quel que soit le type d'écoute choisi.\n\n<UIForeground>F20202</UIForeground>■Activer le mode orchestral<UIForeground>01</UIForeground>\n1. Lancer un appel de préparation par l'intermédiaire du métronome.\n2. Cocher “Activer le mode orchestral”.\n3. Lancer l'appel.\nLe mode orchestral se lance automatiquement une fois que tout l'orchestre a répondu présent.\n\n<UIForeground>F20202</UIForeground>■Restrictions<UIForeground>01</UIForeground>\nLes restrictions suivantes s'appliquent au mode orchestral<Indent/>:\n1. Le chef du groupe doit être en train d'utiliser l'interprétation musicale.\n2. Se trouver dans une zone appropriée (chambres d'auberges et caserne exclues).\n3. Le nombre d'équipe à utiliser le mode orchestral dans la zone ne doit pas avoir dépassé la limite admise.
+Les partitions
+<UIForeground>F20202</UIForeground>■Utilité<UIForeground>01</UIForeground>\nUne partition indique en temps réel quelle note jouer sur le clavier musical et facilite ainsi votre interprétation.\n\n<UIForeground>F20202</UIForeground>■Utiliser une partition<UIForeground>01</UIForeground>\n1. Sélectionner “Partitions” sur le clavier musical.\n2. Choisir la partition à jouer.\n3. Effectuer les derniers réglages, comme la vitesse de défilement ou l'activation du métronome, puis commencer.\n\n<UIForeground>F20202</UIForeground>■Avertissement<UIForeground>01</UIForeground>\nLorsque vous jouez une partition, vous déclinez automatiquement tout appel de préparation à jouer en orchestre.
+<UIForeground>08</UIForeground><UIGlow>04</UIGlow>Le Front sud de Bozja est une mission spéciale durant laquelle les joueurs doivent coopérer en grand nombre afin de soutenir les résistants dans leur lutte contre la 4e légion impériale.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n\n<UIForeground>0F</UIForeground>* Les pages suivantes expliquent les règles propres à cette mission.\nLes lire vous permettront de profiter pleinement de cette mission de grande envergure.<UIForeground>01</UIForeground>
+<UIForeground>08</UIForeground><UIGlow>04</UIGlow>■ Synchronisation spéciale des jobs au niveau 80<Indent/>!<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n\nLe Front sud de Bozja est ouvert à tous les jobs de niveau 71 ou plus.\nUne fois dans l'instance, les personnages sont tous synchronisés au niveau 80.\nEn outre, leur niveau d'objet est lui aussi synchronisé. Il n'est donc pas nécessaire de revêtir un équipement spécial pour profiter de cette mission.\n\n<UIForeground>0F</UIForeground>* Une fois sur le Front sud de Bozja, toutes les actions de jobs jusqu'au niveau 80 deviennent disponibles.<UIForeground>01</UIForeground>
+<UIForeground>08</UIForeground><UIGlow>04</UIGlow>■ Faites grimper votre rang de résistant<If(PlayerParameter(4))>e<Else/></If> en accumulant des points de faits d'armes<Indent/>!<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n\nParticiper à des combats spéciaux, comme les escarmouches ou les affrontements cruciaux, permet d'obtenir des points de faits d'armes. Vous en recevez d'autant plus que l'évaluation de votre participation à ces combats est élevée.\n\n<UIForeground>0F</UIForeground>* Vaincre des bêtes sauvages ou des troupes impériales n'octroie à eux seuls aucun point de faits d'armes.<UIForeground>01</UIForeground>
+Une fois que vous avez accumulé assez de points de faits d'armes, il suffit de parler à l'officier d'état-major du front sud pour qu'il vous octroie le rang de résistant<If(PlayerParameter(4))>e<Else/></If> suivant. Un rang plus élevé permet d'étendre la zone de combat en repoussant les lignes ennemies, mais aussi de progresser dans la quête principale de Garde-la-Reine.\n\n<UIForeground>0F</UIForeground>* Votre rang de résistant<If(PlayerParameter(4))>e<Else/></If> n'augmentera pas sans points de faits d'armes. Brillez sur le champ de bataille et rapportez vos exploits à l'état-major pour gagner du galon<Indent/>!<UIForeground>01</UIForeground>
+<UIForeground>08</UIForeground><UIGlow>04</UIGlow>■ L'occasion parfaite de monter vos autres jobs<Indent/>!<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n\nRemporter des escarmouches ou des affrontements cruciaux permet aussi de gagner des points d'expérience et de passer des niveaux pour le job utilisé. Contrairement aux rangs de résistant, ces gains sont automatiques, et il n'est pas nécessaire de s'adresser à l'officier d'état-major pour les obtenir.\n\nProfitez-en donc pour monter vos jobs qui ne sont pas encore au niveau 80<Indent/>!
+<UIForeground>08</UIForeground><UIGlow>04</UIGlow>■ Des interrogations<Indent/>?<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n\nSi vous pensez ne pas avoir bien compris le fonctionnement du Front sud de Bozja, Sjeros à Gangos et le guide de la résistance sur le front pourront vous renseigner. N'hésitez pas à leur demander des précisions, ils sont là pour ça<Indent/>!
+Les objets collectionnables
+Les objets collectionnables, même ceux de nom identique, ont un attribut spécial qui leur est propre<Indent/>: leur <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>valeur de collection<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n\nLes PNJ demandent parfois qu'on leur livre des objets collectionnables, et ils précisent dans ce cas la valeur de collection minimum qu'ils attendent.\n\nPrenez donc soin de satisfaire ce prérequis lorsque vous récoltez ces objets.
+Manière de récolter
+La technique de récolte diffère de celle des objets standards pour les botanistes et les mineurs.\n\nUne fois l'objet sélectionné dans le point de récolte, une fenêtre spéciale apparaît permettant d'augmenter la valeur de collection de l'objet et de le récolter une fois que celle-ci a atteint un niveau satisfaisant.
+La valeur de collection
+L'augmentation de la valeur de collection se fait par le biais des actions de <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n\nLeur utilisation permet de se débarrasser des parties indésirables afin d'améliorer la valeur générale de l'objet qui sera récolté.\n\nBien sûr, ce procédé peut amoindrir la quantité qu'il sera possible de récolter ensuite et doit donc être utilisé avec parcimonie.
+Les actions de Sélection
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection instinctive<UIGlow>01</UIGlow><UIForeground>01</UIForeground> et <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection méthodique<UIGlow>01</UIGlow><UIForeground>01</UIForeground> consomment chacune une tentative de récolte.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection<UIGlow>01</UIGlow><UIForeground>01</UIForeground> augmente la valeur de collection d'un montant faible, mais fixe.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection instinctive<UIGlow>01</UIGlow><UIForeground>01</UIForeground> peut faire gagner plus, mais peut aussi faire gagner moins avec son montant variable.\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection méthodique<UIGlow>01</UIGlow><UIForeground>01</UIForeground> augmente plus faiblement la valeur de collection que <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, mais a une chance de ne coûter aucune tentative de récolte.\n\n* La puissance des actions de <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection<UIGlow>01</UIGlow><UIForeground>01</UIForeground> peut être augmentée en améliorant sa <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Collecte<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Essayez donc de rassembler un équipement en conséquence afin de viser une plus haute valeur de collection. 
+Récolter l'objet
+Une fois que l'objet a atteint la valeur de collection souhaitée, vous pouvez l'obtenir en utilisant l'action <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Récolte<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n\nN'oubliez pas que vos tentatives de récolte s'amenuisent aussi au fur et à mesure que vous utilisez les actions de <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. À vous de trouver un bon équilibre entre quantité et valeur de collection, et quoi que vous décidiez, pensez toujours à conserver au moins une tentative de récolte pour obtenir le fruit de votre dur labeur.\n\n* Prenez aussi en compte vos chances de récolte. Si elles sont inférieures à 100%, vous n'obtiendrez peut-être pas l'objet en question du premier coup.
+Effets bonus
+En plus des actions de <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, il existe une autre action et deux effets bonus qui permettent d'obtenir une meilleure valeur de collection.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Inspection rigoureuse<UIGlow>01</UIGlow><UIForeground>01</UIForeground> augmente la puissance de la prochaine action de <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection<UIGlow>01</UIGlow><UIForeground>01</UIForeground> et ne coûte aucune tentative de récolte. Elle consomme en revanche des <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>points de récolte<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Assurez-vous donc d'en avoir assez pour l'utiliser, et si vous pensez en manquer, essayez d'augmenter votre <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Savoir-faire<UIGlow>01</UIGlow><UIForeground>01</UIForeground> en améliorant votre équipement.
+L'Intuition
+Lorsque vous utilisez une action de <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, vous avez une chance d'obtenir l'effet <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Intuition<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, qui augmente grandement le prochain gain de valeur de collection.\n\n* Les chances d'obtenir ce bonus augmentent avec votre <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Savoir-faire<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, accumulez-en donc un maximum en améliorant votre équipement. De plus, l'action <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Œil du collectionneur<UIGlow>01</UIGlow><UIForeground>01</UIForeground> augmente les chances d'obtenir ce bonus.
+Œil vif
+Lorsque vous utilisez une action de <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, vous avez une chance d'obtenir l'effet <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Œil vif<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n\nCe bonus augmente grandement la puissance de votre prochaine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection instinctive<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ou de votre prochaine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sélection méthodique<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, utilisez donc une de ces deux actions lorsque cette occasion se présente.
+Les autres actions
+En plus des actions déjà citées, vous pouvez utiliser les actions suivantes<Indent/>:\n\n- Les actions qui augmentent les chances de récolte, comme <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Vue perçante<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pour les mineurs et <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Maîtrise du terrain<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pour les botanistes.\n- Les actions qui influent sur le nombre de tentatives de récolte, <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Raison solide<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pour les mineurs et <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Sagesse du fermier<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pour les botanistes.\n\nAssurez-vous donc de les ajouter à votre barre de raccourcis afin que votre récolte soit abondante<Indent/>!
+Objets volatils et sublimation
+Les objets volatils sont des objets collectionnables qui, une fois qu'ils ont atteint leur valeur de collection maximale, peuvent produire des objets rares une fois éthérolysés.\n\nPar ailleurs, lorsque ces objets sont récoltés à leur valeur de collection maximale, il se peut qu'ils deviennent sublimés, produisant à coup sûr des objets rares une fois éthérolysés.\n\nPlus la caractéristique de “Collecte” est élevée, plus les chances de sublimation des objets volatils sont grandes.
+Valeur de collection
+La valeur de collection est un attribut propre aux objets collectionnables<Indent/>: une valeur minimale est requise lors de la livraison d'objets de ce type.\n\n* Lorsqu'un objet est détruit par éthérolyse, la valeur de collection minimale désigne la valeur minimale pour obtenir des matériaux autres que des cristaux.
+La fenêtre des donjons spéciaux
+Pour explorer un donjon spécial, enregistrez-vous via la fenêtre dédiée. Ouvrez-la en parlant au PNJ correspondant, ou en choisissant <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Donjons spéciaux<UIGlow>01</UIGlow><UIForeground>01</UIForeground> dans la rubrique Missions du menu principal.\n\nLes informations et paramètres de participation sont contenus dans cette même fenêtre.
+Les donjons à embranchements
+Les <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>donjons à embranchements<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sont des donjons spéciaux jouables de un à quatre joueurs dont la difficulté <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>s'adapte automatiquement<UIGlow>01</UIGlow><UIForeground>01</UIForeground> au nombre de participants. Il est possible, mais difficile, de les explorer en solo.\n\nPour participer seul(e) ou uniquement avec vos équipiers actuels, décochez l'option <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Grouper si l'équipe compte moins de 4 joueurs<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (désactivée par défaut).\n\nCochez-la si vous voulez compléter votre équipe.
+Les actions embranchées
+Utilisables au sein des donjons à embranchements, les <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>actions embranchées<UIGlow>01</UIGlow><UIForeground>01</UIForeground> permettent de pallier les faiblesses d'une équipe, aucune structure n'étant imposée pour ce type de missions.\n\nPar exemple, un tank ou un DPS pourra jouer le rôle de soigneur à l'aide d'actions comme <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Soin embranché<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ou <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Vie embranchée<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n\nVous pouvez choisir jusqu'à deux actions embranchées, et en changer à tout moment durant la mission en appuyant sur le bouton <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Modifier<UIGlow>01</UIGlow><UIForeground>01</UIForeground> de la fenêtre des donjons spéciaux.
+Les fragments d'histoire
+Les donjons à embranchements offrent de <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>multiples chemins<UIGlow>01</UIGlow><UIForeground>01</UIForeground> à parcourir en compagnie d'un personnage clef. En les explorant, vous découvrirez des <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>fragments d'histoire<UIGlow>01</UIGlow><UIForeground>01</UIForeground> à collectionner.\n\nVos découvertes seront consignées dans un journal d'exploration.\n\nPour l'ouvrir, sélectionnez le portrait du personnage dans la fenêtre des donjons spéciaux. Choisissez ensuite l'entrée que vous souhaitez consulter.
+Les donjons alternatifs
+Les <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>donjons alternatifs<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sont des donjons spéciaux à la difficulté particulièrement élevée.\n\nPour vous enregistrer, rendez-vous dans l'onglet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Donjons alternatifs<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, en haut de la fenêtre des donjons spéciaux.\n\nIl n'y a pas de PNJ accompagnateur, d'embranchements ou de fragments d'histoire à collectionner dans les donjons alternatifs. L'onglet affiche d'autres informations comme la <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>liste des donjons<UIGlow>01</UIGlow><UIForeground>01</UIForeground> disponibles ou les <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>devises<UIGlow>01</UIGlow><UIForeground>01</UIForeground> qu'il est possible d'obtenir en récompense.
+Les donjons alternatifs - restrictions
+Contrairement aux donjons à embranchements, les donjons alternatifs <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>n'autorisent pas le changement de job<UIGlow>01</UIGlow><UIForeground>01</UIForeground> en cours de mission.\nPar ailleurs, les actions de résurrection classiques comme Vie y sont interdites, vous obligeant à user d'actions embranchées équivalentes.\n\nLes actions embranchées <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>ne sont pas disponibles<UIGlow>01</UIGlow><UIForeground>01</UIForeground> dans les versions <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>sadiques<UIGlow>01</UIGlow><UIForeground>01</UIForeground> de ces donjons.\n\nEnfin, les versions sadiques sont uniquement accessibles en équipe préformée de 4 joueurs remplissant les conditions requises.
+Expulsion d'un logement
+Les joueurs possédant une autorité d'expulsion peuvent interdire de séjour d'autres joueurs spécifiques, pendant une durée donnée. Depuis le menu principal, rendez-vous dans Communication > Logement > Réglages pour accéder aux Paramètres de l'autorité d'expulsion dans une nouvelle fenêtre.
+Autorité d'expulsion
+Seuls les personnages disposant de l'autorité nécessaire peuvent en expulser d'autres. L'autorité principale est attribuée automatiquement en fonction du type de logement, et des autorités secondaires peuvent être assignées.\nPour les logements de compagnie libre, le maître dispose de l'autorité principale et peut désigner jusqu'à 4 membres comme autorités secondaires.\nDans le cas des maisons individuelles, le propriétaire est désigné comme autorité principale et peut choisir des cohabitants comme autorités secondaires.\nPour les appartements et chambres individuelles, seul le propriétaire peut disposer d'une autorité d'expulsion.
+Personnages expulsés
+Vous pouvez consulter le répertoire des personnages interdits de séjour dans la liste des expulsés. Celle-ci est consultable dans le menu “Paramètres de l'autorité d'expulsion” par tout personnage possédant une autorité d'expulsion.\nInscrire un personnage dans cette liste l'expulse de force en dehors du logement et lui interdit l'accès pendant une durée de 10 jours.\nPour expulser un personnage, vous devez être présent dans le logement, et posséder une autorité suffisante. Ciblez le personnage à expulser puis sélectionnez “Gestion des invités indésirables” dans le sous-menu, puis “Ajouter à la liste des expulsés”.\n\nÀ noter que l'autorité principale du logement peut choisir de révoquer les expulsions.
+Application de la liste noire
+La fonction d'application de la liste noire permet d'interdire automatiquement l'accès au logement aux personnages figurant sur la liste noire d'un personnage détenant une autorité.\nCette fonction est automatiquement appliquée lorsqu'une autorité l'ayant activée se trouve dans le logement. Les personnages inscrits dans sa liste noire sont alors immédiatement renvoyés, interdits d'accès et ajoutés dans la liste des expulsés.\nL'autorité principale peut activer ou désactiver cette fonction en cochant les cases situées à gauche du nom de chaque autorité secondaire.
+Exceptions
+Selon le type de logement, certains personnages ne peuvent être ajoutés dans la liste des expulsés, ou ne peuvent être expulsés, même s'ils ont été ajoutés dans la liste.\n\nPersonnages exemptés<Indent/>:\n- Autorité principale du logement\n- Membres de la maison de compagnie libre\n- Cohabitants du logement
+Rénovation d'intérieur
+La rénovation d'intérieur est une fonctionnalité qui vous permet de modifier intégralement l'apparence d'une pièce de votre maison.\n\nPour effectuer une rénovation d'intérieur, sélectionnez “Logement” depuis “Communication” dans le menu principal, et enfin “Rénovation d'intérieur” pour ouvrir la fenêtre dédiée. Il vous suffit ensuite de sélectionner le style souhaité.\n\nÀ partir de cette fenêtre, vous pouvez modifier intégralement l'aménagement d'une pièce à l'exception des revêtements muraux, du plancher et des éclairages. La modification inclut parfois la position des marches ou la forme du plancher.
+Conditions à la rénovation d'intérieur
+La rénovation d'intérieur peut être utilisée sur les maisons de toutes tailles. Elle n'est pas disponible pour les appartements et les chambres individuelles.\n\nLa rénovation implique un changement intégral de l'apparence, le mobilier déjà posé sera donc retiré et stocké dans l'entrepôt. Par conséquent, il n'est pas possible d'effectuer une rénovation d'intérieur si vous n'avez pas suffisamment d'espace libre dans votre entrepôt.\n\nDe plus, la rénovation d'intérieur devient indisponible s'il reste moins de quinze jours avant la cession automatique de votre terrain.
+Rénovation d'intérieur et autorités
+Seuls les personnages disposant d'une autorité sur le logement peuvent effectuer une rénovation d'intérieur.\n\nDans le cas d'une maison de compagnie libre, les membres disposant des droits “Extérieur et intérieur” et “Ajout/Retrait/Déplacement du mobilier” peuvent effectuer une rénovation.\n\nDans le cas d'une maison individuelle, les personnages pouvant effectuer une rénovation sont le propriétaire du logement et les cohabitants disposant du droit “Ajout/Retrait/Déplacement/Teinture”.
+<CommandIcon(10)/> Sous-menu　<CommandIcon(11)/> Accélération de curseur
+<CommandIcon(10)/> Sous-menu

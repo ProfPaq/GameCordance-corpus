@@ -1,0 +1,39 @@
+Hey, you there!
+Didn't you hear me? Come here and I shall guide you.
+Where do you think you're going? The Adventurers' Guild is the <Emphasis>other</Emphasis> way!
+Halt! Unregistered outsiders are not permitted beyond this point. If you wish to remain in our city, you must obey our rules and proceed to the Carline Canopy at once.
+You're not from around here, are you? You should probably speak with Mother Miounne first. She's over at the Adventurers' Guild counter.
+Within these gates, you are bound by our laws─laws with which you are no doubt unfamiliar.
+Listen well, and I shall guide you.
+Welcome to Gridania, a vibrant forest nation cradled in the bosom of nature.
+Follow the instructions to move your character and adjust the position of the camera.
+When you are ready to proceed, speak to Bertennant.
+Please select the control scheme you wish to use.
+Select a control scheme.
+Mouse/Keyboard.
+<If(GreaterThan(PlayerParameter(75),1))>Controller<Else/>Gamepad</If>.
+Hey, where in the bleedin' hells do you think you're goin'!? I told you to get over here!
+Halt right there, adventurer. If it is Baderon and the Drowning Wench you seek, then you'd best speak with Grehfarr.
+That's far enough, <If(PlayerParameter(4))>lass<Else/>lad</If>. You want to adventure in Limsa Lominsa─and survive your first day─then I strongly suggest you visit the Wench and speak with Baderon first.
+Signed yourself up at the Adventurers' Guild, have you? I didn't think so. Turn around and march yourself over to the Crow's Lift. Baderon'll want a word with you.
+I don't mean to be rude, <If(PlayerParameter(4))>miss<Else/>mister</If>, but I know a green adventurer when I see one. Trust me when I say you'd be better off having a chat with all the folk here before you start wandering the city like some wide-eyed farmer's get.
+'Old up there, <If(PlayerParameter(4))>lass<Else/>lad</If>. Afore ye trot out the door an' straight into some scrag's ambush, ye might want to partake of the Wench's wisdom─proprietor and patrons both.
+Bit premature for you to leave, don't you think? Or have you already heard everything that shady bloke behind the big desk had to say? If so, then you should know it's only polite to spare a moment for those in need─like the Lalafellin lass at the table who's staring at you right now.
+Welcome to Limsa Lominsa, a bustling city–state filled with scoundrels and brigands, the rough-cut diamond of the Rhotano Sea.
+Follow the instructions to move your character and adjust the position of the camera.
+When you are ready to proceed, speak to Ryssfloh.
+Please select the control scheme you wish to use.
+Select a control scheme.
+Mouse/Keyboard.
+<If(GreaterThan(PlayerParameter(75),1))>Controller<Else/>Gamepad</If>.
+Don't be like that, friend! I promise I'll make it worth your while!
+Ul'dah not to your liking, newcomer? Why not partake of the Quicksand's hospitality before you decide to leave us?
+Halt! You've not joined the guild yet, have you? I thought not. Head to the Quicksand, adventurer─registration is mandatory.
+Hey, weren't you on the carriage that just arrived? All new adventurers are required to register at the guild before wandering off into the city.
+Welcome to Ul'dah, the shining beacon of prosperity rising from the deserts of Thanalan.
+Follow the instructions to move your character and adjust the position of the camera.
+When you are ready to proceed, speak to Wymond.
+Please select the control scheme you wish to use.
+Select a control scheme.
+Mouse/Keyboard.
+<If(GreaterThan(PlayerParameter(75),1))>Controller<Else/>Gamepad</If>.

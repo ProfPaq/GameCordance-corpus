@@ -1,0 +1,865 @@
+Bearbeiten
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),8))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nErfolgswahrscheinlichkeit: 100 %
+Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Wiederherstellung
+30 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Solide Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 125\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Wiederherstellung II
+60 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Zeichen des Winds
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100 (bei windbasiertem Rezept 200)\nErfolgswahrscheinlichkeit: 90 %
+Solide Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Byregots Benediktion
+Die Qualität wird erhöht.\nEffizienz: 100 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nweitere 20, wobei Innere Ruhe durch dieses Kommando beendet wird)\nErfolgswahrscheinlichkeit: 90 %
+Beobachten
+Wartet für einen Arbeitsschritt ab.
+Bearbeiten
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),9))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nErfolgswahrscheinlichkeit: 100 %
+Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Wiederherstellung
+30 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Solide Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 125\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Wiederherstellung II
+60 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Zeichen des Feuers
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100 (bei feuerbasiertem Rezept 200)\nErfolgswahrscheinlichkeit: 90 %
+Solide Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Beobachten
+Wartet für einen Arbeitsschritt ab.
+Bearbeiten
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),10))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nErfolgswahrscheinlichkeit: 100 %
+Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Wiederherstellung
+30 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Schnelle Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 250\nErfolgswahrscheinlichkeit: 50 %
+Solide Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 125\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Wiederherstellung II
+60 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Zeichen des Eises
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100 (bei eisbasiertem Rezept 200)\nErfolgswahrscheinlichkeit: 90 %
+Solide Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Stück für Stück
+Die Arbeit schreitet um etwa ein Drittel des verbliebenen Fortschritts fort, dafür sinkt die Belastbarkeit. (Maximum: 1000)\nErfolgswahrscheinlichkeit: 90 %
+Beobachten
+Wartet für einen Arbeitsschritt ab.
+Bearbeiten
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),12))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nErfolgswahrscheinlichkeit: 100 %
+Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Wiederherstellung
+30 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Solide Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 125\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Wiederherstellung II
+60 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Zeichen der Erde
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100 (bei erdbasiertem Rezept 200)\nErfolgswahrscheinlichkeit: 90 %
+Solide Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Beobachten
+Wartet für einen Arbeitsschritt ab.
+Bearbeiten
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),13))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nErfolgswahrscheinlichkeit: 100 %
+Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Wiederherstellung
+30 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Sorgfältige Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 90\nErfolgswahrscheinlichkeit: 100 %
+Solide Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 125\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Wiederherstellung II
+60 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Zeichen des Blitzes
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100 (bei blitzbasiertem Rezept 200)\nErfolgswahrscheinlichkeit: 90 %
+Solide Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Sorgfältige Bearbeitung II
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 120\nErfolgswahrscheinlichkeit: 100 %
+Beobachten
+Wartet für einen Arbeitsschritt ab.
+Bearbeiten
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),11))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nErfolgswahrscheinlichkeit: 100 %
+Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Wiederherstellung
+30 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Solide Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 125\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Wiederherstellung II
+60 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Solide Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Beobachten
+Wartet für einen Arbeitsschritt ab.
+Makellose Bearbeitung
+Die Arbeit schreitet um 40 Einheiten fort, dafür sinkt die Belastbarkeit.\nErfolgswahrscheinlichkeit: 90 %
+Bearbeiten
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),14))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nErfolgswahrscheinlichkeit: 100 %
+Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Wiederherstellung
+30 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Solide Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 125\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Wiederherstellung II
+60 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Zeichen des Wassers
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100 (bei wasserbasiertem Rezept 200)\nErfolgswahrscheinlichkeit: 90 %
+Solide Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Kunstgriff
+Stellt 20 HP wieder her. Kann nur eingesetzt werden, wenn der Zustand des Materials mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Beobachten
+Wartet für einen Arbeitsschritt ab.
+Bearbeiten
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),15))><If(GreaterThanOrEqualTo(PlayerParameter(69),31))>120<Else/>100</If><Else/>100</If>\nErfolgswahrscheinlichkeit: 100 %
+Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Wiederherstellung
+30 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Hastige Veredelung
+Die Qualität wird erhöht, aber keine HP verbraucht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 50 %
+Solide Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 125\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Wiederherstellung II
+60 Punkte der Belastbarkeit des Materials werden wiederhergestellt.
+Solide Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 90 %
+Beobachten
+Wartet für einen Arbeitsschritt ab.
+Byregots Schwung
+Die Qualität wird erhöht.\nEffizienz: 150 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n10, wobei Innere Ruhe durch dieses Kommando beendet wird)\nErfolgswahrscheinlichkeit: 70 %\nWenn Spezialist: 100 %
+Byregots Schwung
+Die Qualität wird erhöht.\nEffizienz: 150 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n10, wobei Innere Ruhe durch dieses Kommando beendet wird)\nErfolgswahrscheinlichkeit: 70 %\nWenn Spezialist: 100 %
+Byregots Schwung
+Die Qualität wird erhöht.\nEffizienz: 150 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n10, wobei Innere Ruhe durch dieses Kommando beendet wird)\nErfolgswahrscheinlichkeit: 70 %\nWenn Spezialist: 100 %
+Byregots Schwung
+Die Qualität wird erhöht.\nEffizienz: 150 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n10, wobei Innere Ruhe durch dieses Kommando beendet wird)\nErfolgswahrscheinlichkeit: 70 %\nWenn Spezialist: 100 %
+Byregots Schwung
+Die Qualität wird erhöht.\nEffizienz: 150 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n10, wobei Innere Ruhe durch dieses Kommando beendet wird)\nErfolgswahrscheinlichkeit: 70 %\nWenn Spezialist: 100 %
+Byregots Schwung
+Die Qualität wird erhöht.\nEffizienz: 150 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n10, wobei Innere Ruhe durch dieses Kommando beendet wird)\nErfolgswahrscheinlichkeit: 70 %\nWenn Spezialist: 100 %
+Byregots Schwung
+Die Qualität wird erhöht.\nEffizienz: 150 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n10, wobei Innere Ruhe durch dieses Kommando beendet wird)\nErfolgswahrscheinlichkeit: 70 %\nWenn Spezialist: 100 %
+Byregots Schwung
+Die Qualität wird erhöht.\nEffizienz: 150 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n10, wobei Innere Ruhe durch dieses Kommando beendet wird)\nErfolgswahrscheinlichkeit: 70 %\nWenn Spezialist: 100 %
+Präzise Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Präzise Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Präzise Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Präzise Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Präzise Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Präzise Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Präzise Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Präzise Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Motorisches Gedächtnis
+Die Arbeit schreitet um etwa ein Drittel des Gesamt-Fortschritts fort, dafür sinkt die Belastbarkeit (Maximum: 1000).\nErfolgswahrscheinlichkeit: 100 %\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Innovative Veredelung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 40 %\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovative Veredelung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 40 %\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovative Veredelung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 40 %\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovative Veredelung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 40 %\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovative Veredelung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 40 %\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovative Veredelung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 40 %\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovative Veredelung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 40 %\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Innovative Veredelung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 40 %\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Byregots Wunder
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht.\nEffizienz: 100 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n15). Danach wird der Stapel der Status Innere Ruhe halbiert.\nErfolgswahrscheinlichkeit: 70<Indent/>%
+Byregots Wunder
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht.\nEffizienz: 100 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n15). Danach wird der Stapel der Status Innere Ruhe halbiert.\nErfolgswahrscheinlichkeit: 70<Indent/>%
+Byregots Wunder
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht.\nEffizienz: 100 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n15). Danach wird der Stapel der Status Innere Ruhe halbiert.\nErfolgswahrscheinlichkeit: 70<Indent/>%
+Byregots Wunder
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht.\nEffizienz: 100 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n15). Danach wird der Stapel der Status Innere Ruhe halbiert.\nErfolgswahrscheinlichkeit: 70<Indent/>%
+Byregots Wunder
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht.\nEffizienz: 100 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n15). Danach wird der Stapel der Status Innere Ruhe halbiert.\nErfolgswahrscheinlichkeit: 70<Indent/>%
+Byregots Wunder
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht.\nEffizienz: 100 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n15). Danach wird der Stapel der Status Innere Ruhe halbiert.\nErfolgswahrscheinlichkeit: 70<Indent/>%
+Byregots Wunder
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht.\nEffizienz: 100 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n15). Danach wird der Stapel der Status Innere Ruhe halbiert.\nErfolgswahrscheinlichkeit: 70<Indent/>%
+Byregots Wunder
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDie Qualität wird erhöht.\nEffizienz: 100 (+ pro Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> weitere\n15). Danach wird der Stapel der Status Innere Ruhe halbiert.\nErfolgswahrscheinlichkeit: 70<Indent/>%
+Nymeias Rad
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nEntsprechend der Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird ein Teil der Belastbarkeit des Materials wiederhergestellt und Trällern beendet.\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Nymeias Rad
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nEntsprechend der Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird ein Teil der Belastbarkeit des Materials wiederhergestellt und Trällern beendet.\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Nymeias Rad
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nEntsprechend der Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird ein Teil der Belastbarkeit des Materials wiederhergestellt und Trällern beendet.\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Nymeias Rad
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nEntsprechend der Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird ein Teil der Belastbarkeit des Materials wiederhergestellt und Trällern beendet.\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Nymeias Rad
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nEntsprechend der Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird ein Teil der Belastbarkeit des Materials wiederhergestellt und Trällern beendet.\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Nymeias Rad
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nEntsprechend der Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird ein Teil der Belastbarkeit des Materials wiederhergestellt und Trällern beendet.\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Nymeias Rad
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nEntsprechend der Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird ein Teil der Belastbarkeit des Materials wiederhergestellt und Trällern beendet.\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Nymeias Rad
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nEntsprechend der Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird ein Teil der Belastbarkeit des Materials wiederhergestellt und Trällern beendet.\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Geübte Hand
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSowohl Fortschritt als auch Qualität werden beträchtlich erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahlen von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>und<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>gleich<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sind.
+Geübte Hand
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSowohl Fortschritt als auch Qualität werden beträchtlich erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahlen von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>und<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>gleich<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sind.
+Geübte Hand
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSowohl Fortschritt als auch Qualität werden beträchtlich erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahlen von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>und<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>gleich<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sind.
+Geübte Hand
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSowohl Fortschritt als auch Qualität werden beträchtlich erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahlen von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>und<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>gleich<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sind.
+Geübte Hand
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSowohl Fortschritt als auch Qualität werden beträchtlich erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahlen von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>und<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>gleich<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sind.
+Geübte Hand
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSowohl Fortschritt als auch Qualität werden beträchtlich erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahlen von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>und<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>gleich<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sind.
+Geübte Hand
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSowohl Fortschritt als auch Qualität werden beträchtlich erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahlen von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>und<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>gleich<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sind.
+Geübte Hand
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSowohl Fortschritt als auch Qualität werden beträchtlich erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahlen von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>und<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>gleich<UIGlow>01</UIGlow><UIForeground>01</UIForeground> sind.
+Zufriedenheit
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nVerbraucht einen Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, um 15 HP wiederherzustellen.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ein <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Vielfaches von 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Zufriedenheit
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nVerbraucht einen Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, um 15 HP wiederherzustellen.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ein <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Vielfaches von 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Zufriedenheit
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nVerbraucht einen Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, um 15 HP wiederherzustellen.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ein <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Vielfaches von 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Zufriedenheit
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nVerbraucht einen Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, um 15 HP wiederherzustellen.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ein <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Vielfaches von 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Zufriedenheit
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nVerbraucht einen Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, um 15 HP wiederherzustellen.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ein <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Vielfaches von 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Zufriedenheit
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nVerbraucht einen Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, um 15 HP wiederherzustellen.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ein <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Vielfaches von 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Zufriedenheit
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nVerbraucht einen Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, um 15 HP wiederherzustellen.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ein <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Vielfaches von 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Zufriedenheit
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nVerbraucht einen Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, um 15 HP wiederherzustellen.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur einsetzbar, wenn die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ein <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Vielfaches von 3<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Letzter Schliff
+Kunst des Kundigen
+<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Makellose Bearbeitung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> verbraucht keine HP und die Belastbarkeit sinkt nicht. Dauer des Effekts abhängig vom Schwierigkeitsgrad des Rezepts (Maximum: 25 Arbeitsschritte).\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Seele des Zimmerers
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nFür 7 Arbeitsschritte erhöhte Chance auf Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Zimmerer-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>5 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese ausgeführt werden.
+Seele des Grobschmieds
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nFür 7 Arbeitsschritte erhöhte Chance auf Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Grobschmied-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>5 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese ausgeführt werden.
+Seele des Plattners
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nFür 7 Arbeitsschritte erhöhte Chance auf Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Plattner-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>5 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese ausgeführt werden.
+Seele des Goldschmieds
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nFür 7 Arbeitsschritte erhöhte Chance auf Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Goldschmied-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>5 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese ausgeführt werden.
+Seele des Gerbers
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nFür 7 Arbeitsschritte erhöhte Chance auf Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gerber-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>5 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese ausgeführt werden.
+Seele des Webers
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nFür 7 Arbeitsschritte erhöhte Chance auf Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Weber-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>5 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese ausgeführt werden.
+Seele des Alchemisten
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nFür 7 Arbeitsschritte erhöhte Chance auf Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Alchemisten-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>5 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese ausgeführt werden.
+Seele des Gourmets
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nFür 7 Arbeitsschritte erhöhte Chance auf Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gourmet-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>5 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese ausgeführt werden.
+Trällern
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt einen Stapel von 11 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Für jeden Arbeitsschritt bei Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder höher wird je ein „Trällern“ verbraucht. Ist die Stapelzahl ein Vielfaches von 3, sind einige <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Bearbeitungs<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos effektiver, bei Verbrauch des letzten Status wird <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Letzter Schliff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ausgeführt, wodurch die Belastbarkeit sinkt und die Arbeit beträchtlich voranschreitet.\nEffizienz von Letzter Schliff: 200\nErfolgswahrscheinlichkeit: 50 %
+Trällern
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt einen Stapel von 11 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Für jeden Arbeitsschritt bei Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder höher wird je ein „Trällern“ verbraucht. Ist die Stapelzahl ein Vielfaches von 3, sind einige <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Bearbeitungs<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos effektiver, bei Verbrauch des letzten Status wird <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Letzter Schliff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ausgeführt, wodurch die Belastbarkeit sinkt und die Arbeit beträchtlich voranschreitet.\nEffizienz von Letzter Schliff: 200\nErfolgswahrscheinlichkeit: 50 %
+Trällern
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt einen Stapel von 11 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Für jeden Arbeitsschritt bei Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder höher wird je ein „Trällern“ verbraucht. Ist die Stapelzahl ein Vielfaches von 3, sind einige <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Bearbeitungs<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos effektiver, bei Verbrauch des letzten Status wird <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Letzter Schliff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ausgeführt, wodurch die Belastbarkeit sinkt und die Arbeit beträchtlich voranschreitet.\nEffizienz von Letzter Schliff: 200\nErfolgswahrscheinlichkeit: 50 %
+Trällern
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt einen Stapel von 11 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Für jeden Arbeitsschritt bei Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder höher wird je ein „Trällern“ verbraucht. Ist die Stapelzahl ein Vielfaches von 3, sind einige <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Bearbeitungs<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos effektiver, bei Verbrauch des letzten Status wird <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Letzter Schliff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ausgeführt, wodurch die Belastbarkeit sinkt und die Arbeit beträchtlich voranschreitet.\nEffizienz von Letzter Schliff: 200\nErfolgswahrscheinlichkeit: 50 %
+Trällern
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt einen Stapel von 11 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Für jeden Arbeitsschritt bei Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder höher wird je ein „Trällern“ verbraucht. Ist die Stapelzahl ein Vielfaches von 3, sind einige <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Bearbeitungs<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos effektiver, bei Verbrauch des letzten Status wird <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Letzter Schliff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ausgeführt, wodurch die Belastbarkeit sinkt und die Arbeit beträchtlich voranschreitet.\nEffizienz von Letzter Schliff: 200\nErfolgswahrscheinlichkeit: 50 %
+Trällern
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt einen Stapel von 11 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Für jeden Arbeitsschritt bei Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder höher wird je ein „Trällern“ verbraucht. Ist die Stapelzahl ein Vielfaches von 3, sind einige <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Bearbeitungs<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos effektiver, bei Verbrauch des letzten Status wird <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Letzter Schliff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ausgeführt, wodurch die Belastbarkeit sinkt und die Arbeit beträchtlich voranschreitet.\nEffizienz von Letzter Schliff: 200\nErfolgswahrscheinlichkeit: 50 %
+Trällern
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt einen Stapel von 11 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Für jeden Arbeitsschritt bei Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder höher wird je ein „Trällern“ verbraucht. Ist die Stapelzahl ein Vielfaches von 3, sind einige <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Bearbeitungs<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos effektiver, bei Verbrauch des letzten Status wird <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Letzter Schliff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ausgeführt, wodurch die Belastbarkeit sinkt und die Arbeit beträchtlich voranschreitet.\nEffizienz von Letzter Schliff: 200\nErfolgswahrscheinlichkeit: 50 %
+Trällern
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt einen Stapel von 11 <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trällern<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Für jeden Arbeitsschritt bei Materialzustand <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder höher wird je ein „Trällern“ verbraucht. Ist die Stapelzahl ein Vielfaches von 3, sind einige <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Bearbeitungs<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos effektiver, bei Verbrauch des letzten Status wird <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Letzter Schliff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ausgeführt, wodurch die Belastbarkeit sinkt und die Arbeit beträchtlich voranschreitet.\nEffizienz von Letzter Schliff: 200\nErfolgswahrscheinlichkeit: 50 %
+Hastige Veredelung II
+Die Qualität wird erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %
+Hastige Veredelung II
+Die Qualität wird erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %
+Hastige Veredelung II
+Die Qualität wird erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %
+Hastige Veredelung II
+Die Qualität wird erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %
+Hastige Veredelung II
+Die Qualität wird erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %
+Hastige Veredelung II
+Die Qualität wird erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %
+Hastige Veredelung II
+Die Qualität wird erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %
+Hastige Veredelung II
+Die Qualität wird erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %
+Sorgfältige Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),8))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nErfolgswahrscheinlichkeit: 100 %
+Sorgfältige Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),9))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nErfolgswahrscheinlichkeit: 100 %
+Sorgfältige Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),10))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nErfolgswahrscheinlichkeit: 100 %
+Sorgfältige Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),11))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nErfolgswahrscheinlichkeit: 100 %
+Sorgfältige Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),12))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nErfolgswahrscheinlichkeit: 100 %
+Sorgfältige Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),13))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nErfolgswahrscheinlichkeit: 100 %
+Sorgfältige Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),14))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nErfolgswahrscheinlichkeit: 100 %
+Sorgfältige Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),15))><If(GreaterThanOrEqualTo(PlayerParameter(69),82))>180<Else/>150</If><Else/>150</If>\nErfolgswahrscheinlichkeit: 100 %
+Schnelle Bearbeitung II
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 60 %
+Schnelle Bearbeitung II
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 60 %
+Schnelle Bearbeitung II
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 60 %
+Schnelle Bearbeitung II
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 60 %
+Schnelle Bearbeitung II
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 60 %
+Schnelle Bearbeitung II
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 60 %
+Schnelle Bearbeitung II
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 60 %
+Schnelle Bearbeitung II
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 60 %
+Hingebungsvolle Veredelung
+Die Qualität wird erhöht.\nZusatzeffekt bei Erfolg: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> verdoppelt (max. 11)\nBei Fehlschlag: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> halbiert\nEffizienz: 100\nErfolgswahrscheinlichkeit: 50 %
+Hingebungsvolle Veredelung
+Die Qualität wird erhöht.\nZusatzeffekt bei Erfolg: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> verdoppelt (max. 11)\nBei Fehlschlag: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> halbiert\nEffizienz: 100\nErfolgswahrscheinlichkeit: 50 %
+Hingebungsvolle Veredelung
+Die Qualität wird erhöht.\nZusatzeffekt bei Erfolg: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> verdoppelt (max. 11)\nBei Fehlschlag: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> halbiert\nEffizienz: 100\nErfolgswahrscheinlichkeit: 50 %
+Hingebungsvolle Veredelung
+Die Qualität wird erhöht.\nZusatzeffekt bei Erfolg: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> verdoppelt (max. 11)\nBei Fehlschlag: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> halbiert\nEffizienz: 100\nErfolgswahrscheinlichkeit: 50 %
+Hingebungsvolle Veredelung
+Die Qualität wird erhöht.\nZusatzeffekt bei Erfolg: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> verdoppelt (max. 11)\nBei Fehlschlag: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> halbiert\nEffizienz: 100\nErfolgswahrscheinlichkeit: 50 %
+Hingebungsvolle Veredelung
+Die Qualität wird erhöht.\nZusatzeffekt bei Erfolg: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> verdoppelt (max. 11)\nBei Fehlschlag: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> halbiert\nEffizienz: 100\nErfolgswahrscheinlichkeit: 50 %
+Hingebungsvolle Veredelung
+Die Qualität wird erhöht.\nZusatzeffekt bei Erfolg: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> verdoppelt (max. 11)\nBei Fehlschlag: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> halbiert\nEffizienz: 100\nErfolgswahrscheinlichkeit: 50 %
+Hingebungsvolle Veredelung
+Die Qualität wird erhöht.\nZusatzeffekt bei Erfolg: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> verdoppelt (max. 11)\nBei Fehlschlag: Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> halbiert\nEffizienz: 100\nErfolgswahrscheinlichkeit: 50 %
+Nachhaltige Veredelung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Qualität erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Nachhaltige Veredelung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Qualität erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Nachhaltige Veredelung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Qualität erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Nachhaltige Veredelung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Qualität erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Nachhaltige Veredelung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Qualität erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Nachhaltige Veredelung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Qualität erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Nachhaltige Veredelung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Qualität erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Nachhaltige Veredelung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Qualität erhöht.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Aufmerksame Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 200\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 200\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 200\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 200\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 200\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 200\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 200\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 200\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Veredelung
+Die Qualität wird erhöht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Veredelung
+Die Qualität wird erhöht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Veredelung
+Die Qualität wird erhöht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Veredelung
+Die Qualität wird erhöht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Veredelung
+Die Qualität wird erhöht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Veredelung
+Die Qualität wird erhöht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Veredelung
+Die Qualität wird erhöht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Aufmerksame Veredelung
+Die Qualität wird erhöht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 50 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nErfolgswahrscheinlichkeit: 100<Indent/>%
+Fulminanter Start
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nur beim ersten Arbeitsschritt einsetzbar.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt mit einer bestimmten Wahrscheinlichkeit den Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, der den HP-Verbrauch verringert.\nWenn Spezialist: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ermöglicht den einmaligen Einsatz eines <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ass des Spezialisten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos, wodurch der Status entfernt wird.
+Fulminanter Start
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nur beim ersten Arbeitsschritt einsetzbar.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt mit einer bestimmten Wahrscheinlichkeit den Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, der den HP-Verbrauch verringert.\nWenn Spezialist: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ermöglicht den einmaligen Einsatz eines <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ass des Spezialisten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos, wodurch der Status entfernt wird.
+Fulminanter Start
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nur beim ersten Arbeitsschritt einsetzbar.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt mit einer bestimmten Wahrscheinlichkeit den Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, der den HP-Verbrauch verringert.\nWenn Spezialist: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ermöglicht den einmaligen Einsatz eines <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ass des Spezialisten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos, wodurch der Status entfernt wird.
+Fulminanter Start
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nur beim ersten Arbeitsschritt einsetzbar.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt mit einer bestimmten Wahrscheinlichkeit den Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, der den HP-Verbrauch verringert.\nWenn Spezialist: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ermöglicht den einmaligen Einsatz eines <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ass des Spezialisten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos, wodurch der Status entfernt wird.
+Fulminanter Start
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nur beim ersten Arbeitsschritt einsetzbar.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt mit einer bestimmten Wahrscheinlichkeit den Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, der den HP-Verbrauch verringert.\nWenn Spezialist: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ermöglicht den einmaligen Einsatz eines <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ass des Spezialisten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos, wodurch der Status entfernt wird.
+Fulminanter Start
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nur beim ersten Arbeitsschritt einsetzbar.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt mit einer bestimmten Wahrscheinlichkeit den Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, der den HP-Verbrauch verringert.\nWenn Spezialist: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ermöglicht den einmaligen Einsatz eines <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ass des Spezialisten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos, wodurch der Status entfernt wird.
+Fulminanter Start
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nur beim ersten Arbeitsschritt einsetzbar.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt mit einer bestimmten Wahrscheinlichkeit den Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, der den HP-Verbrauch verringert.\nWenn Spezialist: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ermöglicht den einmaligen Einsatz eines <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ass des Spezialisten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos, wodurch der Status entfernt wird.
+Fulminanter Start
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nur beim ersten Arbeitsschritt einsetzbar.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nGewährt mit einer bestimmten Wahrscheinlichkeit den Status <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, der den HP-Verbrauch verringert.\nWenn Spezialist: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ermöglicht den einmaligen Einsatz eines <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ass des Spezialisten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos, wodurch der Status entfernt wird.
+Ass des Spezialisten: Regeneration
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 25 Punkte der Belastbarkeit des Materials wieder her.
+Ass des Spezialisten: Regeneration
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 25 Punkte der Belastbarkeit des Materials wieder her.
+Ass des Spezialisten: Regeneration
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 25 Punkte der Belastbarkeit des Materials wieder her.
+Ass des Spezialisten: Regeneration
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 25 Punkte der Belastbarkeit des Materials wieder her.
+Ass des Spezialisten: Regeneration
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 25 Punkte der Belastbarkeit des Materials wieder her.
+Ass des Spezialisten: Regeneration
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 25 Punkte der Belastbarkeit des Materials wieder her.
+Ass des Spezialisten: Regeneration
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 25 Punkte der Belastbarkeit des Materials wieder her.
+Ass des Spezialisten: Regeneration
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 25 Punkte der Belastbarkeit des Materials wieder her.
+Ass des Spezialisten: Souveränität
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 65 HP wieder her.
+Ass des Spezialisten: Souveränität
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 65 HP wieder her.
+Ass des Spezialisten: Souveränität
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 65 HP wieder her.
+Ass des Spezialisten: Souveränität
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 65 HP wieder her.
+Ass des Spezialisten: Souveränität
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 65 HP wieder her.
+Ass des Spezialisten: Souveränität
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 65 HP wieder her.
+Ass des Spezialisten: Souveränität
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 65 HP wieder her.
+Ass des Spezialisten: Souveränität
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und stellt dafür 65 HP wieder her.
+Ass des Spezialisten: Einkehr
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und erhöht dafür die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 3 (max. 11).
+Ass des Spezialisten: Einkehr
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und erhöht dafür die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 3 (max. 11).
+Ass des Spezialisten: Einkehr
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und erhöht dafür die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 3 (max. 11).
+Ass des Spezialisten: Einkehr
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und erhöht dafür die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 3 (max. 11).
+Ass des Spezialisten: Einkehr
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und erhöht dafür die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 3 (max. 11).
+Ass des Spezialisten: Einkehr
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und erhöht dafür die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 3 (max. 11).
+Ass des Spezialisten: Einkehr
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und erhöht dafür die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 3 (max. 11).
+Ass des Spezialisten: Einkehr
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBeendet <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fulminanter Start<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und erhöht dafür die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 3 (max. 11).
+Flinke Hand
+Die Qualität steigt auf 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.\nKann nicht für Expertenrezepte angewendet werden.
+Flinke Hand
+Die Qualität steigt auf 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.\nKann nicht für Expertenrezepte angewendet werden.
+Flinke Hand
+Die Qualität steigt auf 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.\nKann nicht für Expertenrezepte angewendet werden.
+Flinke Hand
+Die Qualität steigt auf 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.\nKann nicht für Expertenrezepte angewendet werden.
+Flinke Hand
+Die Qualität steigt auf 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.\nKann nicht für Expertenrezepte angewendet werden.
+Flinke Hand
+Die Qualität steigt auf 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.\nKann nicht für Expertenrezepte angewendet werden.
+Flinke Hand
+Die Qualität steigt auf 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.\nKann nicht für Expertenrezepte angewendet werden.
+Flinke Hand
+Die Qualität steigt auf 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.\nKann nicht für Expertenrezepte angewendet werden.
+Kräftige Hand
+Die Qualität steigt zufällig um 30<Indent/>% bis 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.
+Kräftige Hand
+Die Qualität steigt zufällig um 30<Indent/>% bis 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.
+Kräftige Hand
+Die Qualität steigt zufällig um 30<Indent/>% bis 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.
+Kräftige Hand
+Die Qualität steigt zufällig um 30<Indent/>% bis 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.
+Kräftige Hand
+Die Qualität steigt zufällig um 30<Indent/>% bis 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.
+Kräftige Hand
+Die Qualität steigt zufällig um 30<Indent/>% bis 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.
+Kräftige Hand
+Die Qualität steigt zufällig um 30<Indent/>% bis 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.
+Kräftige Hand
+Die Qualität steigt zufällig um 30<Indent/>% bis 100<Indent/>% des Maximums.\nErfolgswahrscheinlichkeit: 100<Indent/>%\nNur beim ersten Arbeitsschritt einsetzbar und wenn das Rezept mindestens 10 Stufen unter der eigenen ist.
+Basisveredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit stark. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 200\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Basisveredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit stark. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 200\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Basisveredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit stark. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 200\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Basisveredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit stark. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 200\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Basisveredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit stark. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 200\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Basisveredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit stark. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 200\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Basisveredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit stark. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 200\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Basisveredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit stark. Erhöht die Stapelzahl von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> um 1 (max. 10).\nEffizienz: 200\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Schnelle Bearbeitung III
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando bei einer Belastbarkeit von 20 oder weniger benutzt, fällt die Effizienz ebenfalls stark.\nEffizienz: 600\nErfolgswahrscheinlichkeit: 60 %\nBelastbarkeitskosten: 20
+Schnelle Bearbeitung III
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando bei einer Belastbarkeit von 20 oder weniger benutzt, fällt die Effizienz ebenfalls stark.\nEffizienz: 600\nErfolgswahrscheinlichkeit: 60 %\nBelastbarkeitskosten: 20
+Schnelle Bearbeitung III
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando bei einer Belastbarkeit von 20 oder weniger benutzt, fällt die Effizienz ebenfalls stark.\nEffizienz: 600\nErfolgswahrscheinlichkeit: 60 %\nBelastbarkeitskosten: 20
+Schnelle Bearbeitung III
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando bei einer Belastbarkeit von 20 oder weniger benutzt, fällt die Effizienz ebenfalls stark.\nEffizienz: 600\nErfolgswahrscheinlichkeit: 60 %\nBelastbarkeitskosten: 20
+Schnelle Bearbeitung III
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando bei einer Belastbarkeit von 20 oder weniger benutzt, fällt die Effizienz ebenfalls stark.\nEffizienz: 600\nErfolgswahrscheinlichkeit: 60 %\nBelastbarkeitskosten: 20
+Schnelle Bearbeitung III
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando bei einer Belastbarkeit von 20 oder weniger benutzt, fällt die Effizienz ebenfalls stark.\nEffizienz: 600\nErfolgswahrscheinlichkeit: 60 %\nBelastbarkeitskosten: 20
+Schnelle Bearbeitung III
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando bei einer Belastbarkeit von 20 oder weniger benutzt, fällt die Effizienz ebenfalls stark.\nEffizienz: 600\nErfolgswahrscheinlichkeit: 60 %\nBelastbarkeitskosten: 20
+Schnelle Bearbeitung III
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando bei einer Belastbarkeit von 20 oder weniger benutzt, fällt die Effizienz ebenfalls stark.\nEffizienz: 600\nErfolgswahrscheinlichkeit: 60 %\nBelastbarkeitskosten: 20
+Fokussierte Bearbeitung
+Die Arbeit schreitet beträchtlich fort, dafür sinkt die Belastbarkeit.\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.\nEffizienz: 400\nErfolgswahrscheinlichkeit: 100 %
+Fokussierte Bearbeitung
+Die Arbeit schreitet beträchtlich fort, dafür sinkt die Belastbarkeit.\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.\nEffizienz: 400\nErfolgswahrscheinlichkeit: 100 %
+Fokussierte Bearbeitung
+Die Arbeit schreitet beträchtlich fort, dafür sinkt die Belastbarkeit.\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.\nEffizienz: 400\nErfolgswahrscheinlichkeit: 100 %
+Fokussierte Bearbeitung
+Die Arbeit schreitet beträchtlich fort, dafür sinkt die Belastbarkeit.\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.\nEffizienz: 400\nErfolgswahrscheinlichkeit: 100 %
+Fokussierte Bearbeitung
+Die Arbeit schreitet beträchtlich fort, dafür sinkt die Belastbarkeit.\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.\nEffizienz: 400\nErfolgswahrscheinlichkeit: 100 %
+Fokussierte Bearbeitung
+Die Arbeit schreitet beträchtlich fort, dafür sinkt die Belastbarkeit.\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.\nEffizienz: 400\nErfolgswahrscheinlichkeit: 100 %
+Fokussierte Bearbeitung
+Die Arbeit schreitet beträchtlich fort, dafür sinkt die Belastbarkeit.\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.\nEffizienz: 400\nErfolgswahrscheinlichkeit: 100 %
+Fokussierte Bearbeitung
+Die Arbeit schreitet beträchtlich fort, dafür sinkt die Belastbarkeit.\nNur einsetzbar, wenn der Materialzustand mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.\nEffizienz: 400\nErfolgswahrscheinlichkeit: 100 %
+Akribische Bearbeitung
+Die Arbeit schreitet fort und die Qualität wird gleichzeitig erhöht, dafür sinkt die Belastbarkeit.\n<If(Equal(PlayerParameter(68),8))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Synthese-Effizienz: 150\nVeredelungs-Effizienz: 100<Else/>Effizienz: 100</If><Else/>Effizienz: 100</If>\nErfolgswahrscheinlichkeit: 100 %
+Akribische Bearbeitung
+Die Arbeit schreitet fort und die Qualität wird gleichzeitig erhöht, dafür sinkt die Belastbarkeit.\n<If(Equal(PlayerParameter(68),9))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Synthese-Effizienz: 150\nVeredelungs-Effizienz: 100<Else/>Effizienz: 100</If><Else/>Effizienz: 100</If>\nErfolgswahrscheinlichkeit: 100 %
+Akribische Bearbeitung
+Die Arbeit schreitet fort und die Qualität wird gleichzeitig erhöht, dafür sinkt die Belastbarkeit.\n<If(Equal(PlayerParameter(68),10))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Synthese-Effizienz: 150\nVeredelungs-Effizienz: 100<Else/>Effizienz: 100</If><Else/>Effizienz: 100</If>\nErfolgswahrscheinlichkeit: 100 %
+Akribische Bearbeitung
+Die Arbeit schreitet fort und die Qualität wird gleichzeitig erhöht, dafür sinkt die Belastbarkeit.\n<If(Equal(PlayerParameter(68),11))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Synthese-Effizienz: 150\nVeredelungs-Effizienz: 100<Else/>Effizienz: 100</If><Else/>Effizienz: 100</If>\nErfolgswahrscheinlichkeit: 100 %
+Akribische Bearbeitung
+Die Arbeit schreitet fort und die Qualität wird gleichzeitig erhöht, dafür sinkt die Belastbarkeit.\n<If(Equal(PlayerParameter(68),12))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Synthese-Effizienz: 150\nVeredelungs-Effizienz: 100<Else/>Effizienz: 100</If><Else/>Effizienz: 100</If>\nErfolgswahrscheinlichkeit: 100 %
+Akribische Bearbeitung
+Die Arbeit schreitet fort und die Qualität wird gleichzeitig erhöht, dafür sinkt die Belastbarkeit.\n<If(Equal(PlayerParameter(68),13))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Synthese-Effizienz: 150\nVeredelungs-Effizienz: 100<Else/>Effizienz: 100</If><Else/>Effizienz: 100</If>\nErfolgswahrscheinlichkeit: 100 %
+Akribische Bearbeitung
+Die Arbeit schreitet fort und die Qualität wird gleichzeitig erhöht, dafür sinkt die Belastbarkeit.\n<If(Equal(PlayerParameter(68),14))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Synthese-Effizienz: 150\nVeredelungs-Effizienz: 100<Else/>Effizienz: 100</If><Else/>Effizienz: 100</If>\nErfolgswahrscheinlichkeit: 100 %
+Akribische Bearbeitung
+Die Arbeit schreitet fort und die Qualität wird gleichzeitig erhöht, dafür sinkt die Belastbarkeit.\n<If(Equal(PlayerParameter(68),15))><If(GreaterThanOrEqualTo(PlayerParameter(69),94))>Synthese-Effizienz: 150\nVeredelungs-Effizienz: 100<Else/>Effizienz: 100</If><Else/>Effizienz: 100</If>\nErfolgswahrscheinlichkeit: 100 %
+Zeichen der Elemente
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Zeichen der Elemente
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Zeichen der Elemente
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Zeichen der Elemente
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Zeichen der Elemente
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Zeichen der Elemente
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Zeichen der Elemente
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Zeichen der Elemente
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %
+Byregots Benediktion
+Die Qualität wird erhöht.\nEffizienz: 100 + 20 pro Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 300)\nErfolgswahrscheinlichkeit: 100 %\nBedingung: mind. 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dadurch beendet.
+Byregots Benediktion
+Die Qualität wird erhöht.\nEffizienz: 100 + 20 pro Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 300)\nErfolgswahrscheinlichkeit: 100 %\nBedingung: mind. 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dadurch beendet.
+Byregots Benediktion
+Die Qualität wird erhöht.\nEffizienz: 100 + 20 pro Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 300)\nErfolgswahrscheinlichkeit: 100 %\nBedingung: mind. 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dadurch beendet.
+Byregots Benediktion
+Die Qualität wird erhöht.\nEffizienz: 100 + 20 pro Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 300)\nErfolgswahrscheinlichkeit: 100 %\nBedingung: mind. 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dadurch beendet.
+Byregots Benediktion
+Die Qualität wird erhöht.\nEffizienz: 100 + 20 pro Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 300)\nErfolgswahrscheinlichkeit: 100 %\nBedingung: mind. 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dadurch beendet.
+Byregots Benediktion
+Die Qualität wird erhöht.\nEffizienz: 100 + 20 pro Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 300)\nErfolgswahrscheinlichkeit: 100 %\nBedingung: mind. 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dadurch beendet.
+Byregots Benediktion
+Die Qualität wird erhöht.\nEffizienz: 100 + 20 pro Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 300)\nErfolgswahrscheinlichkeit: 100 %\nBedingung: mind. 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dadurch beendet.
+Byregots Benediktion
+Die Qualität wird erhöht.\nEffizienz: 100 + 20 pro Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 300)\nErfolgswahrscheinlichkeit: 100 %\nBedingung: mind. 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> wird dadurch beendet.
+Hastige Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %<If(Equal(PlayerParameter(68),8))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDauer: 1 Arbeitsschritt<Else/></If><Else/></If>
+Hastige Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %<If(Equal(PlayerParameter(68),9))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDauer: 1 Arbeitsschritt<Else/></If><Else/></If>
+Hastige Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %<If(Equal(PlayerParameter(68),10))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDauer: 1 Arbeitsschritt<Else/></If><Else/></If>
+Hastige Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %<If(Equal(PlayerParameter(68),11))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDauer: 1 Arbeitsschritt<Else/></If><Else/></If>
+Hastige Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %<If(Equal(PlayerParameter(68),12))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDauer: 1 Arbeitsschritt<Else/></If><Else/></If>
+Hastige Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %<If(Equal(PlayerParameter(68),13))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDauer: 1 Arbeitsschritt<Else/></If><Else/></If>
+Hastige Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %<If(Equal(PlayerParameter(68),14))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDauer: 1 Arbeitsschritt<Else/></If><Else/></If>
+Hastige Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 60 %<If(Equal(PlayerParameter(68),15))><If(GreaterThanOrEqualTo(PlayerParameter(69),96))>\nZusatzeffekt: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDauer: 1 Arbeitsschritt<Else/></If><Else/></If>
+Schnelle Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),8))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nErfolgswahrscheinlichkeit: 50 %
+Schnelle Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),9))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nErfolgswahrscheinlichkeit: 50 %
+Schnelle Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),10))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nErfolgswahrscheinlichkeit: 50 %
+Schnelle Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),11))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nErfolgswahrscheinlichkeit: 50 %
+Schnelle Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),12))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nErfolgswahrscheinlichkeit: 50 %
+Schnelle Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),13))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nErfolgswahrscheinlichkeit: 50 %
+Schnelle Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),14))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nErfolgswahrscheinlichkeit: 50 %
+Schnelle Bearbeitung
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: <If(Equal(PlayerParameter(68),15))><If(GreaterThanOrEqualTo(PlayerParameter(69),63))>500<Else/>250</If><Else/>250</If>\nErfolgswahrscheinlichkeit: 50 %
+Kunstgriff
+Stellt 20 HP wieder her. Kann nur eingesetzt werden, wenn der Zustand des Materials mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Kunstgriff
+Stellt 20 HP wieder her. Kann nur eingesetzt werden, wenn der Zustand des Materials mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Kunstgriff
+Stellt 20 HP wieder her. Kann nur eingesetzt werden, wenn der Zustand des Materials mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Kunstgriff
+Stellt 20 HP wieder her. Kann nur eingesetzt werden, wenn der Zustand des Materials mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Kunstgriff
+Stellt 20 HP wieder her. Kann nur eingesetzt werden, wenn der Zustand des Materials mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Kunstgriff
+Stellt 20 HP wieder her. Kann nur eingesetzt werden, wenn der Zustand des Materials mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Kunstgriff
+Stellt 20 HP wieder her. Kann nur eingesetzt werden, wenn der Zustand des Materials mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Kunstgriff
+Stellt 20 HP wieder her. Kann nur eingesetzt werden, wenn der Zustand des Materials mindestens <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> ist.
+Motorisches Gedächtnis
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: Während der nächsten 5 Arbeitsschritte wird die Effizienz des nächsten <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Synthese<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos auf das Doppelte gesteigert.\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Motorisches Gedächtnis
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: Während der nächsten 5 Arbeitsschritte wird die Effizienz des nächsten <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Synthese<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos auf das Doppelte gesteigert.\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Motorisches Gedächtnis
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: Während der nächsten 5 Arbeitsschritte wird die Effizienz des nächsten <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Synthese<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos auf das Doppelte gesteigert.\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Motorisches Gedächtnis
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: Während der nächsten 5 Arbeitsschritte wird die Effizienz des nächsten <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Synthese<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos auf das Doppelte gesteigert.\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Motorisches Gedächtnis
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: Während der nächsten 5 Arbeitsschritte wird die Effizienz des nächsten <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Synthese<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos auf das Doppelte gesteigert.\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Motorisches Gedächtnis
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: Während der nächsten 5 Arbeitsschritte wird die Effizienz des nächsten <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Synthese<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos auf das Doppelte gesteigert.\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Motorisches Gedächtnis
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: Während der nächsten 5 Arbeitsschritte wird die Effizienz des nächsten <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Synthese<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos auf das Doppelte gesteigert.\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Motorisches Gedächtnis
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: Während der nächsten 5 Arbeitsschritte wird die Effizienz des nächsten <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Synthese<UIGlow>01</UIGlow><UIForeground>01</UIForeground>-Kommandos auf das Doppelte gesteigert.\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Einkehr
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Einkehr
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Einkehr
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Einkehr
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Einkehr
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Einkehr
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Einkehr
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Einkehr
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 300\nErfolgswahrscheinlichkeit: 100 %\nZusatzeffekt: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)\nNur beim <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>ersten Arbeitsschritt<UIGlow>01</UIGlow><UIForeground>01</UIForeground> einsetzbar.
+Planänderung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nZustand wird um einen Arbeitsschritt verbessert. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>3 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Planänderung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nZustand wird um einen Arbeitsschritt verbessert. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>3 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Planänderung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nZustand wird um einen Arbeitsschritt verbessert. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>3 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Planänderung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nZustand wird um einen Arbeitsschritt verbessert. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>3 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Planänderung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nZustand wird um einen Arbeitsschritt verbessert. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>3 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Planänderung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nZustand wird um einen Arbeitsschritt verbessert. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>3 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Planänderung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nZustand wird um einen Arbeitsschritt verbessert. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>3 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Planänderung
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nZustand wird um einen Arbeitsschritt verbessert. Verbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>3 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Vorarbeit
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando benutzt, wenn die Belastbarkeit weniger als die Belastbarkeitskosten beträgt, halbiert sich die Effizienz.\nEffizienz: <If(Equal(PlayerParameter(68),8))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Vorarbeit
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando benutzt, wenn die Belastbarkeit weniger als die Belastbarkeitskosten beträgt, halbiert sich die Effizienz.\nEffizienz: <If(Equal(PlayerParameter(68),9))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Vorarbeit
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando benutzt, wenn die Belastbarkeit weniger als die Belastbarkeitskosten beträgt, halbiert sich die Effizienz.\nEffizienz: <If(Equal(PlayerParameter(68),10))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Vorarbeit
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando benutzt, wenn die Belastbarkeit weniger als die Belastbarkeitskosten beträgt, halbiert sich die Effizienz.\nEffizienz: <If(Equal(PlayerParameter(68),11))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Vorarbeit
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando benutzt, wenn die Belastbarkeit weniger als die Belastbarkeitskosten beträgt, halbiert sich die Effizienz.\nEffizienz: <If(Equal(PlayerParameter(68),12))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Vorarbeit
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando benutzt, wenn die Belastbarkeit weniger als die Belastbarkeitskosten beträgt, halbiert sich die Effizienz.\nEffizienz: <If(Equal(PlayerParameter(68),13))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Vorarbeit
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando benutzt, wenn die Belastbarkeit weniger als die Belastbarkeitskosten beträgt, halbiert sich die Effizienz.\nEffizienz: <If(Equal(PlayerParameter(68),14))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Vorarbeit
+Die Arbeit schreitet fort, dafür sinkt die Belastbarkeit stark. Wird das Kommando benutzt, wenn die Belastbarkeit weniger als die Belastbarkeitskosten beträgt, halbiert sich die Effizienz.\nEffizienz: <If(Equal(PlayerParameter(68),15))><If(GreaterThanOrEqualTo(PlayerParameter(69),86))>360<Else/>300</If><Else/>300</If>\nErfolgswahrscheinlichkeit: 100 %\nBelastbarkeitskosten: 20
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Solide Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Solide Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Solide Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Solide Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Solide Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Solide Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Solide Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Höhere Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Solide Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Beobachten<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: Die HP-Kosten sind auf 18 verringert.
+Mit Leib und Seele
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Präzise Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Fokussierte Bearbeitung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Kunstgriff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> können unabhängig vom Materialzustand eingesetzt werden.\nWird eines dieser Kommandos ohne <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Exzellent<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt, endet der Effekt.\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nDas Kommando zählt nicht als Arbeitsschritt.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Mit Leib und Seele
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Präzise Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Fokussierte Bearbeitung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Kunstgriff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> können unabhängig vom Materialzustand eingesetzt werden.\nWird eines dieser Kommandos ohne <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Exzellent<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt, endet der Effekt.\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nDas Kommando zählt nicht als Arbeitsschritt.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Mit Leib und Seele
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Präzise Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Fokussierte Bearbeitung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Kunstgriff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> können unabhängig vom Materialzustand eingesetzt werden.\nWird eines dieser Kommandos ohne <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Exzellent<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt, endet der Effekt.\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nDas Kommando zählt nicht als Arbeitsschritt.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Mit Leib und Seele
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Präzise Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Fokussierte Bearbeitung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Kunstgriff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> können unabhängig vom Materialzustand eingesetzt werden.\nWird eines dieser Kommandos ohne <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Exzellent<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt, endet der Effekt.\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nDas Kommando zählt nicht als Arbeitsschritt.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Mit Leib und Seele
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Präzise Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Fokussierte Bearbeitung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Kunstgriff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> können unabhängig vom Materialzustand eingesetzt werden.\nWird eines dieser Kommandos ohne <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Exzellent<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt, endet der Effekt.\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nDas Kommando zählt nicht als Arbeitsschritt.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Mit Leib und Seele
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Präzise Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Fokussierte Bearbeitung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Kunstgriff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> können unabhängig vom Materialzustand eingesetzt werden.\nWird eines dieser Kommandos ohne <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Exzellent<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt, endet der Effekt.\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nDas Kommando zählt nicht als Arbeitsschritt.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Mit Leib und Seele
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Präzise Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Fokussierte Bearbeitung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Kunstgriff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> können unabhängig vom Materialzustand eingesetzt werden.\nWird eines dieser Kommandos ohne <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Exzellent<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt, endet der Effekt.\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nDas Kommando zählt nicht als Arbeitsschritt.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Mit Leib und Seele
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Präzise Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Fokussierte Bearbeitung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Kunstgriff<UIGlow>01</UIGlow><UIForeground>01</UIForeground> können unabhängig vom Materialzustand eingesetzt werden.\nWird eines dieser Kommandos ohne <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Gut<UIGlow>01</UIGlow><UIForeground>01</UIForeground> oder <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Exzellent<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt, endet der Effekt.\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nDas Kommando zählt nicht als Arbeitsschritt.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Rationelle Bearbeitung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Arbeit schreitet fort.\nEffizienz: 180\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Rationelle Bearbeitung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Arbeit schreitet fort.\nEffizienz: 180\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Rationelle Bearbeitung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Arbeit schreitet fort.\nEffizienz: 180\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Rationelle Bearbeitung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Arbeit schreitet fort.\nEffizienz: 180\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Rationelle Bearbeitung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Arbeit schreitet fort.\nEffizienz: 180\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Rationelle Bearbeitung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Arbeit schreitet fort.\nEffizienz: 180\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Rationelle Bearbeitung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Arbeit schreitet fort.\nEffizienz: 180\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Rationelle Bearbeitung
+Das Sinken der Belastbarkeit wird um die Hälfte reduziert und die Arbeit schreitet fort.\nEffizienz: 180\nErfolgswahrscheinlichkeit: 100<Indent/>%\nKann nicht während <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Nachhaltigkeit<Indent/>II<UIGlow>01</UIGlow><UIForeground>01</UIForeground> eingesetzt werden.
+Götter Werk
+Die Qualität wird erhöht, ohne dass die Belastbarkeit sinkt.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nBedingung: 10 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 
+Götter Werk
+Die Qualität wird erhöht, ohne dass die Belastbarkeit sinkt.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nBedingung: 10 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 
+Götter Werk
+Die Qualität wird erhöht, ohne dass die Belastbarkeit sinkt.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nBedingung: 10 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 
+Götter Werk
+Die Qualität wird erhöht, ohne dass die Belastbarkeit sinkt.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nBedingung: 10 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 
+Götter Werk
+Die Qualität wird erhöht, ohne dass die Belastbarkeit sinkt.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nBedingung: 10 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 
+Götter Werk
+Die Qualität wird erhöht, ohne dass die Belastbarkeit sinkt.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nBedingung: 10 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 
+Götter Werk
+Die Qualität wird erhöht, ohne dass die Belastbarkeit sinkt.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nBedingung: 10 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 
+Götter Werk
+Die Qualität wird erhöht, ohne dass die Belastbarkeit sinkt.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nBedingung: 10 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> 
+Raffinierte Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)
+Raffinierte Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)
+Raffinierte Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)
+Raffinierte Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)
+Raffinierte Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)
+Raffinierte Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)
+Raffinierte Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)
+Raffinierte Veredelung
+Die Qualität wird erhöht, dafür sinkt die Belastbarkeit.\nEffizienz: 100\nErfolgswahrscheinlichkeit: 100 %\nKombo-Bedingung: <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Veredelung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nBonus: + 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innere Ruhe<UIGlow>01</UIGlow><UIForeground>01</UIForeground> (max. 10)
+Kühne Veredelung
+Die Qualität wird erhöht, aber keine HP verbraucht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 60 %\nBedingung: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\nKann nicht im Kommandomenü angelegt werden.
+Kühne Veredelung
+Die Qualität wird erhöht, aber keine HP verbraucht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 60 %\nBedingung: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\nKann nicht im Kommandomenü angelegt werden.
+Kühne Veredelung
+Die Qualität wird erhöht, aber keine HP verbraucht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 60 %\nBedingung: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\nKann nicht im Kommandomenü angelegt werden.
+Kühne Veredelung
+Die Qualität wird erhöht, aber keine HP verbraucht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 60 %\nBedingung: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\nKann nicht im Kommandomenü angelegt werden.
+Kühne Veredelung
+Die Qualität wird erhöht, aber keine HP verbraucht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 60 %\nBedingung: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\nKann nicht im Kommandomenü angelegt werden.
+Kühne Veredelung
+Die Qualität wird erhöht, aber keine HP verbraucht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 60 %\nBedingung: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\nKann nicht im Kommandomenü angelegt werden.
+Kühne Veredelung
+Die Qualität wird erhöht, aber keine HP verbraucht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 60 %\nBedingung: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\nKann nicht im Kommandomenü angelegt werden.
+Kühne Veredelung
+Die Qualität wird erhöht, aber keine HP verbraucht.\nEffizienz: 150\nErfolgswahrscheinlichkeit: 60 %\nBedingung: <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kühne Hand<UIGlow>01</UIGlow><UIForeground>01</UIForeground> aktiv\nKann nicht im Kommandomenü angelegt werden.
+Spontane Innovation
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDu gewährst dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann nicht ausgeführt werden, wenn <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground> bereits aktiv ist.\nDauer: 1 Arbeitsschritt\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Spontane Innovation
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDu gewährst dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann nicht ausgeführt werden, wenn <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground> bereits aktiv ist.\nDauer: 1 Arbeitsschritt\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Spontane Innovation
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDu gewährst dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann nicht ausgeführt werden, wenn <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground> bereits aktiv ist.\nDauer: 1 Arbeitsschritt\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Spontane Innovation
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDu gewährst dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann nicht ausgeführt werden, wenn <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground> bereits aktiv ist.\nDauer: 1 Arbeitsschritt\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Spontane Innovation
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDu gewährst dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann nicht ausgeführt werden, wenn <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground> bereits aktiv ist.\nDauer: 1 Arbeitsschritt\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Spontane Innovation
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDu gewährst dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann nicht ausgeführt werden, wenn <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground> bereits aktiv ist.\nDauer: 1 Arbeitsschritt\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Spontane Innovation
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDu gewährst dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann nicht ausgeführt werden, wenn <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground> bereits aktiv ist.\nDauer: 1 Arbeitsschritt\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Spontane Innovation
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Spezialistenkommando<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDu gewährst dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nKann nicht ausgeführt werden, wenn <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Innovation<UIGlow>01</UIGlow><UIForeground>01</UIForeground> bereits aktiv ist.\nDauer: 1 Arbeitsschritt\nVerbraucht eine <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Handwerker-Abhandlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Das Kommando zählt nicht als Arbeitsschritt.\nKann bis zu <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Winkelzug
+Du stellst die gesamte Belastbarkeit wieder her.
+Winkelzug
+Du stellst die gesamte Belastbarkeit wieder her.
+Winkelzug
+Du stellst die gesamte Belastbarkeit wieder her.
+Winkelzug
+Du stellst die gesamte Belastbarkeit wieder her.
+Winkelzug
+Du stellst die gesamte Belastbarkeit wieder her.
+Winkelzug
+Du stellst die gesamte Belastbarkeit wieder her.
+Winkelzug
+Du stellst die gesamte Belastbarkeit wieder her.
+Winkelzug
+Du stellst die gesamte Belastbarkeit wieder her.
+Meisters Beitrag
+Die Belastbarkeitskosten des nächsten Kommandos, das die Belastbarkeit beeinträchtigen würde, sinken auf 0.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Meisters Beitrag
+Die Belastbarkeitskosten des nächsten Kommandos, das die Belastbarkeit beeinträchtigen würde, sinken auf 0.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Meisters Beitrag
+Die Belastbarkeitskosten des nächsten Kommandos, das die Belastbarkeit beeinträchtigen würde, sinken auf 0.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Meisters Beitrag
+Die Belastbarkeitskosten des nächsten Kommandos, das die Belastbarkeit beeinträchtigen würde, sinken auf 0.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Meisters Beitrag
+Die Belastbarkeitskosten des nächsten Kommandos, das die Belastbarkeit beeinträchtigen würde, sinken auf 0.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Meisters Beitrag
+Die Belastbarkeitskosten des nächsten Kommandos, das die Belastbarkeit beeinträchtigen würde, sinken auf 0.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Meisters Beitrag
+Die Belastbarkeitskosten des nächsten Kommandos, das die Belastbarkeit beeinträchtigen würde, sinken auf 0.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.
+Meisters Beitrag
+Die Belastbarkeitskosten des nächsten Kommandos, das die Belastbarkeit beeinträchtigen würde, sinken auf 0.\nKann <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>1 Mal<UIGlow>01</UIGlow><UIForeground>01</UIForeground> pro Synthese bzw. Testsynthese ausgeführt werden.

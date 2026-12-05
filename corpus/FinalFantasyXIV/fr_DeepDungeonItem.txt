@@ -1,0 +1,152 @@
+poterie magique de désamorçage
+poteries magiques de désamorçage
+Poterie magique de désamorçage
+Désamorce tous les pièges <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> actuel<If(Equal(PlayerParameter(109),4))>le<Else/></If>.
+poterie magique de localisation
+poteries magiques de localisation
+Poterie magique de localisation
+Révèle la carte <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> actuel<If(Equal(PlayerParameter(109),4))>le<Else/></If> et rend visibles les pièges qui s'y trouvent.
+poterie magique de puissance
+poteries magiques de puissance
+Poterie magique de puissance
+Augmente de 30% les dégâts que vous infligez et l'effet de vos sorts curatifs.
+poterie magique de protection
+poteries magiques de protection
+Poterie magique de protection
+Réduit de 40% les dégâts que vous subissez.
+poterie magique de décèlement
+poteries magiques de décèlement
+Poterie magique de décèlement
+Augmente le nombre de coffres au trésor <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> suivant<If(Equal(PlayerParameter(109),4))>e<Else/></If>.
+poterie magique de sécurisation
+poteries magiques de sécurisation
+Poterie magique de sécurisation
+Réduit le nombre d'ennemis <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> suivant<If(Equal(PlayerParameter(109),4))>e<Else/></If>.
+poterie magique d'affaiblissement
+poteries magiques d'affaiblissement
+Poterie magique d'affaiblissement
+Transforme en mimic ou en mandragore les ennemis d'une des salles <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> suivant<If(Equal(PlayerParameter(109),4))>e<Else/></If>.
+poterie magique d'anti-maléfice
+poteries magiques d'anti-maléfice
+Poterie magique d'anti-maléfice
+Dissipe l'altération d'état Maléfice.
+poterie magique de chance
+poteries magiques de chance
+Poterie magique de chance
+Augmente les chances qu'un coffre au trésor apparaisse lorsqu'un ennemi <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> actuel<If(Equal(PlayerParameter(109),4))>le<Else/></If> est vaincu.
+poterie magique de mutation
+poteries magiques de mutation
+Poterie magique de mutation
+Transforme en crapaud, kappa ou poulet les ennemis qui s'approchent de vous.
+poterie magique de dissipation
+poteries magiques de dissipation
+Poterie magique de dissipation
+Dissipe tous les effets magiques <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> actuel<If(Equal(PlayerParameter(109),4))>le<Else/></If>.
+poterie magique de manticore
+poteries magiques de manticore
+Poterie magique de manticore
+Vous transforme en manticore.
+poterie magique de succube
+poteries magiques de succube
+Poterie magique de succube
+Vous transforme en succube.
+poterie magique d'intuition
+poteries magiques d'intuition
+Poterie magique d'intuition
+Indique l'emplacement des trésors cachés. L'effet dure jusqu'à la découverte d'un de ces trésors.
+poterie magique de résurrection
+poteries magiques de résurrection
+Poterie magique de résurrection
+Ranime le premier équipier qui a été rendu inconscient.
+poterie magique de Kuribu
+poteries magiques de Kuribu
+Poterie magique de Kuribu
+Vous transforme en Kuribu.
+poterie magique d'incapacité
+poteries magiques d'incapacité
+Poterie magique d'incapacité
+Inflige Capacité de combat réduite aux ennemis <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> actuel<If(Equal(PlayerParameter(109),4))>le<Else/></If>.
+poterie magique d'invisibilité
+poteries magiques d'invisibilité
+Poterie magique d'invisibilité
+Rend tous les membres de l'équipe invisibles.
+poterie magique de pétrification
+poteries magiques de pétrification
+Poterie magique de pétrification
+Inflige Pétrification aux ennemis <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> actuel<If(Equal(PlayerParameter(109),4))>le<Else/></If>.
+magismobjet de ralentissement
+magismobjets de ralentissement
+Magismobjet de ralentissement
+Inflige Méga Lenteur aux ennemis <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> actuel<If(Equal(PlayerParameter(109),4))>le<Else/></If>.
+magismobjet de Charybde
+magismobjets de Charybde
+Magismobjet de Charybde
+Réduit à un seul chiffre les PV des ennemis <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> actuel<If(Equal(PlayerParameter(109),4))>le<Else/></If>.
+magismobjet de cuirassé Dreadnaught
+magismobjets de cuirassé Dreadnaught
+Magismobjet de cuirassé Dreadnaught
+Vous transforme en cuirassé Dreadnaught.
+magismobjet de désamorçage
+magismobjets de désamorçage
+Magismobjet de désamorçage
+Désamorce tous les pièges <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> actuel<If(Equal(PlayerParameter(109),4))>le<Else/></If>.
+magismobjet de localisation
+magismobjets de localisation
+Magismobjet de localisation
+Révèle la carte <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> actuel<If(Equal(PlayerParameter(109),4))>le<Else/></If> et rend visibles les pièges qui s'y trouvent.
+magismobjet de puissance
+magismobjets de puissance
+Magismobjet de puissance
+Augmente de 30% les dégâts que vous infligez et l'effet de vos sorts curatifs.
+magismobjet de protection
+magismobjets de protection
+Magismobjet de protection
+Réduit de 40% les dégâts que vous subissez.
+magismobjet de décèlement
+magismobjets de décèlement
+Magismobjet de décèlement
+Augmente le nombre de coffres au trésor <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> suivant<If(Equal(PlayerParameter(109),4))>e<Else/></If>.
+magismobjet de sécurisation
+magismobjets de sécurisation
+Magismobjet de sécurisation
+Réduit le nombre d'ennemis <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> suivant<If(Equal(PlayerParameter(109),4))>e<Else/></If>.
+magismobjet d'affaiblissement
+magismobjets d'affaiblissement
+Magismobjet d'affaiblissement
+Transforme en mimic ou en mandragore les ennemis d'une des salles <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> suivant<If(Equal(PlayerParameter(109),4))>e<Else/></If>.
+magismobjet d'anti-maléfice
+magismobjets d'anti-maléfice
+Magismobjet d'anti-maléfice
+Dissipe l'altération d'état Maléfice.
+magismobjet de chance
+magismobjets de chance
+Magismobjet de chance
+Augmente les chances qu'un coffre au trésor apparaisse lorsqu'un ennemi <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> actuel<If(Equal(PlayerParameter(109),4))>le<Else/></If> est vaincu.
+magismobjet de mutation
+magismobjets de mutation
+Magismobjet de mutation
+Transforme en crapaud, kappa ou poulet les ennemis qui s'approchent de vous.
+magismobjet de dissipation
+magismobjets de dissipation
+Magismobjet de dissipation
+Dissipe tous les effets magiques <Switch(PlayerParameter(109))><Case(1)>du sous-sol</Case><Case(2)>de l'étage</Case><Case(3)>du sous-sol</Case><Case(4)>de la zone</Case></Switch> actuel<If(Equal(PlayerParameter(109),4))>le<Else/></If>.
+magismobjet d'intuition
+magismobjets d'intuition
+Magismobjet d'intuition
+Indique l'emplacement des trésors cachés. L'effet dure jusqu'à la découverte d'un de ces trésors.
+magismobjet de résurrection
+magismobjets de résurrection
+Magismobjet de résurrection
+Ranime le premier équipier qui a été rendu inconscient.
+poterie magique de hâte
+poteries magiques de hâte
+Poterie magique de hâte
+Octroie Hâte à tous les membres de l'équipe.
+poterie magique de purification
+poteries magiques de purification
+Poterie magique de purification
+Dissipe toutes les altérations d'état soignables de tous les membres de l'équipe, et protège contre l'altération d'état suivante à l'aide d'une barrière.
+poterie magique de dévotion
+poteries magiques de dévotion
+Poterie magique de dévotion
+Garantit la présence d'un candélabre de l'Aurore dans <Switch(PlayerParameter(109))><Case(1)>le sous-sol</Case><Case(2)>l'étage</Case><Case(3)>le sous-sol</Case><Case(4)>la zone</Case></Switch> suivant<If(Equal(PlayerParameter(109),4))>e<Else/></If>.

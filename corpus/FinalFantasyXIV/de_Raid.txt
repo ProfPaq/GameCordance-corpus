@@ -1,0 +1,391 @@
+Die unterirdische Höhle, die sich seit der Siebten Katastrophe unter der Einschlagstelle erstreckt, ist so gut wie unerforscht. Niemand weiß, was sich unter Castrum Occidens befindet. Nur voll ausgerüstete Trupps erhalten Zugang.
+Was möchtest du tun?
+Die Voraussetzungen für den Zugang erfahren
+„<Clickable(<Sheet(InstanceContent,IntegerParameter(1),3)/>)/>“ beginnen
+Abbrechen
+Was möchtest du wissen?
+Die Voraussetzungen für den Zugang erfahren
+Nichts
+Wir vermuten - oder eigentlich ist es Alisaie, die Indizien dafür hat - dass sich unter Dalamuds Einsturzstelle ein malmenlanges Labyrinth aus Gängen und Windungen erstreckt. In Dalamud soll ja Bahamut gesteckt haben, wenn die Geschichten von der Siebten Katastrophe stimmen, deswegen dachten wir, wir nennen die Höhle mal die „Verschlungenen Schatten von Bahamut“. Gut, oder?
+„Die Verschlungenen Schatten von Bahamut“ bestehen aus mehreren Dungeons. In manchen dieser Dungeons kann keine Rückführung benutzt werden.
+Der erreichte Spielfortschritt wird in bestimmten Abständen für jeden Spieler einzeln gespeichert, so dass nach einem erneuten Betreten das Spiel an dieser Stelle fortgesetzt werden kann.
+Der Spielfortschritt wird wöchentlich zu diesem Zeitpunkt (Erdenzeit) wieder zurückgesetzt:\n<ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit)
+Für diese Instanz ist eine Gruppe von 8 Abenteurern erforderlich, die mindestens Stufe 50 als Krieger oder Magier erreicht haben.
+Außerdem müssen alle Spieler den Auftrag „Ein neuer Primae“ abgeschlossen haben.
+Der Startpunkt bestimmt sich nach dem Spielfortschritt des Gruppenanführers.
+Wenn die Zugangsvoraussetzungen erfüllt sind, kann ein Gruppenmitglied, das noch nicht den Spielfortschritt des Gruppenanführers erreicht hat, zum Spielabschnitt des Gruppenanführers befördert werden.
+Dieses Gruppenmitglied kann also die Mission vom selben Dungeon wie der Gruppenanführer aus fortsetzen.
+Allerdings werden weiter fortgeschrittene Gruppenmitglieder nicht zurück zum Gruppenanführer versetzt, um sich mit ihm gemeinsam weiter vorzuarbeiten.
+Die Spielzeit für „Die Verschlungenen Schatten von Bahamut - Begegnung“ ist auf 90 Minuten begrenzt. Wenn die Zeit verstrichen ist, endet die Instanz und alle Gruppenmitglieder werden aus dem Dungeon entfernt.
+Zu diesem Zeitpunkt noch nicht eingesammeltes Beutegut wechselt automatisch in den Besitz der Spieler.
+Vorsicht: Wenn das Inventar voll ist, geht der Beutegegenstand verloren.
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen?
+Ja
+Nein
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(2),3)/>“ konnte nicht betreten werden, da die Voraussetzungen nicht erfüllt sind.
+Ich bin gerade erst hierher versetzt worden. Es herrscht eine gewaltige Spannung, mit dem Stützpunkt des Kaiserreichs direkt vor unserer Nase.
+Du hast die Instanz „Die Verschlungenen Schatten von Bahamut - Begegnung“ bereits absolviert. Du kannst sie erst wieder betreten, wenn dein Spielfortschritt zurückgesetzt wurde.
+Der Spielfortschritt wird wöchentlich zu diesem Zeitpunkt (Erdenzeit) wieder zurückgesetzt:\n<ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit)
+Nun beginnt deine Mission. Ich wünsche dir und deinen Kameraden alles Glück der Welt. Ihr werdet es brauchen.
+Was willst du tun?
+Die Bedingungen für den Zutritt zu den „Verschlungenen Schatten - Vorstoß“ erfahren
+Die Bedingungen für den Zutritt zu den „Verschlungenen Schatten - Epischer Vorstoß“ erfahren
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(2),3)/>“ beginnen
+Abbrechen
+Hast du noch Fragen?
+Was sind die Bedingungen für „Verschlungene Schatten - Vorstoß“?
+Was sind die Bedingungen für „Verschlungene Schatten - Epischer Vorstoß“?
+Nein.
+Das Ziel eurer Mission ist es, bis ganz ins Innere der Höhle vorzudringen, wo Bahamut von allagischen Apparaturen am Leben erhalten wird. Dort müsst ihr deren Kontrollsystem zerstören und die Maschinen damit außer Betrieb setzen. Doch dazwischen liegt ein langer, gefahrenvoller Weg.
+„Die Verschlungenen Schatten von Bahamut - Vorstoß“ besteht aus mehreren Dungeons. In manchen dieser Dungeons kann keine Rückführung benutzt werden.
+Der Spielfortschritt wird in bestimmten Abständen für jeden Spieler einzeln gespeichert, sodass nach einem erneuten Betreten das Spiel an dieser Stelle fortgesetzt werden kann.
+Der Fortschritt wird wöchentlich zu diesem Zeitpunkt wieder zurückgesetzt:\n<ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Für diese Instanz ist eine Gruppe von 8 Abenteurern erforderlich, die mindestens Stufe 50 als Krieger oder Magier erreicht haben.
+Außerdem müssen alle Spieler den Auftrag „Der zweite Abstieg“ abgeschlossen haben.
+Der Startpunkt wird nach dem Spielfortschritt des Gruppenanführers bestimmt.
+Wenn die Zugangsvoraussetzungen erfüllt sind, kann ein Gruppenmitglied, das noch nicht den Spielfortschritt des Gruppenanführers erreicht hat, zum Spielabschnitt des Gruppenanführers befördert werden.
+Dieses Gruppenmitglied kann also die Mission vom selben Dungeon wie der Gruppenanführer aus fortsetzen.
+Allerdings werden weiter fortgeschrittene Gruppenmitglieder nicht zurück zum Gruppenanführer versetzt, um sich gemeinsam weiter vorzuarbeiten.
+Die Spielzeit für „Die Verschlungenen Schatten von Bahamut - Vorstoß“ ist auf 90 Minuten begrenzt. Wenn die Zeit verstrichen ist, endet die Instanz und alle Gruppenmitglieder werden aus dem Dungeon entfernt.
+Wenn beim Verlassen der Instanz noch Beutegut übrig ist, wird dir alles auf der Beutegutliste automatisch ins Inventar gestellt. 
+Gegenstände, die nicht aufgenommen werden können, gehen verloren.
+Die „epische“ Version der „Verschlungenen Schatten von Bahamut - Vorstoß“ ist eine zusätzliche Herausforderung für sehr erfahrene Spieler.
+Alle Teilnehmer müssen den Auftrag „Spiel mir das Lied von Bahamut“ abgeschlossen haben.
+Der Fortschritt in „Epischer Vorstoß“ ist mit dem von „Vorstoß“ gekoppelt. Welchen der beiden Inhalte du also auch betrittst, der Spielfortschritt ist derselbe.
+Die Vergütung für den „Epischen Vorstoß“ ist dieselbe wie für „Vorstoß“, man kann jedoch eine neue Errungenschaft freispielen.
+Die Bedingungen für das Betreten sind dieselben wie für „Vorstoß“.
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ betreten?
+Ja
+Nein
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(2),3)/>“ konnte nicht betreten werden, da ihr die Voraussetzungen nicht erfüllt.
+Südlich von Erlenbrunnen treiben sich einige Golems herum. Es scheint, als wären sie aus dem Dalamudfragment gestiegen, das dort aus dem Boden ragt. Pass auf, wenn du dich dort umsiehst.
+Du hast die Instanz „Die Verschlungenen Schatten von Bahamut - Vorstoß“ bereits absolviert. Du kannst sie erst wieder betreten, wenn dein Spielfortschritt zurückgesetzt wurde.
+Der Fortschritt wird jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit) wieder zurückgesetzt. Bitte warte bis zu diesem Zeitpunkt.
+Es wird geprüft, ob alle Gruppenmitglieder bereit sind. Wenn du den Inhalt doch nicht betreten willst, wähle „Abbrechen“.
+Abbrechen
+Alles ist bereit, ich kann dich und deine Kameraden jetzt runterschicken. 
+Was willst du tun?
+Die Bedingungen für den Zutritt zu den „Verschlungenen Schatten - Finale“ erfahren
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen
+Abbrechen
+Hast du noch Fragen?
+Was sind die Bedingungen für „Verschlungene Schatten - Finale“?
+Nein.
+Du hast eine schwere Aufgabe vor dir. Eorzea liegt in deinen Händen.
+„Die Verschlungenen Schatten von Bahamut - Finale“ besteht aus mehreren Dungeons. In manchen dieser Dungeons kann keine Rückführung benutzt werden.
+Der Spielfortschritt wird in bestimmten Abständen für jeden Spieler einzeln gespeichert, sodass nach einem erneuten Betreten das Spiel an dieser Stelle fortgesetzt werden kann.
+Der Fortschritt wird wöchentlich zu diesem Zeitpunkt wieder zurückgesetzt:\n<ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Für diese Instanz ist eine Gruppe von 8 Abenteurern erforderlich, die mindestens Stufe 50 als Krieger oder Magier erreicht haben.
+Außerdem müssen alle Spieler den Auftrag „Antworten“ abgeschlossen haben.
+Der Startpunkt wird nach dem Spielfortschritt des Gruppenanführers bestimmt.
+Wenn die Zugangsvoraussetzungen erfüllt sind, kann ein Gruppenmitglied, das noch nicht den Spielfortschritt des Gruppenanführers erreicht hat, zum Spielabschnitt des Gruppenanführers befördert werden.
+Dieses Gruppenmitglied kann also die Mission vom selben Dungeon wie der Gruppenanführer aus fortsetzen.
+Allerdings werden weiter fortgeschrittene Gruppenmitglieder nicht zurück zum Gruppenanführer versetzt, um sich gemeinsam weiter vorzuarbeiten.
+Die Spielzeit für „Die Verschlungenen Schatten von Bahamut - Finale“ ist auf 90 Minuten begrenzt. Wenn die Zeit verstrichen ist, endet die Instanz und alle Gruppenmitglieder werden aus dem Dungeon entfernt.
+Wenn beim Verlassen der Instanz noch Beutegut übrig ist, wird dir alles auf der Beutegutliste automatisch ins Inventar gestellt.
+Gegenstände, die nicht aufgenommen werden können, gehen verloren.
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ betreten?
+Ja
+Nein
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(2),3)/>“ konnte nicht betreten werden, da ihr die Voraussetzungen nicht erfüllt.
+Bei Dalamuds Klauen stürzten bei der Katastrophe Bruchstücke des unseligen Mondes herab und entstellten die Landschaft. Dabei waren es noch nicht einmal die größten Trümmerteile, die hier herunterkamen.
+Du hast die Instanz „Die Verschlungenen Schatten von Bahamut - Finale“ bereits absolviert. Du kannst sie erst wieder betreten, wenn dein Spielfortschritt zurückgesetzt wurde.
+Der Fortschritt wird jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit) wieder zurückgesetzt. Bitte warte bis zu diesem Zeitpunkt.
+Es wird geprüft, ob alle Gruppenmitglieder bereit sind. Wenn du den Inhalt doch nicht betreten willst, wähle „Abbrechen“.
+Abbrechen
+Alles ist bereit, ich kann dich und deine Kameraden jetzt runterschicken. 
+Was willst du tun?
+Die Bedingungen für den Zutritt zu den „Verschlungenen Schatten - Finale“ erfahren
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit Beuteregel „Nur Gier“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit Beuteregel „Anführer“ beginnen
+Abbrechen
+Hast du noch Fragen?
+Was sind die Bedingungen für „Verschlungene Schatten - Finale“?
+Nein.
+Du hast eine schwere Aufgabe vor dir. Eorzea liegt in deinen Händen.
+„Die Verschlungenen Schatten von Bahamut - Finale“ besteht aus mehreren Dungeons. In manchen dieser Dungeons kann keine Rückführung benutzt werden.
+Der Spielfortschritt wird in bestimmten Abständen für jeden Spieler einzeln gespeichert, sodass nach einem erneuten Betreten das Spiel an dieser Stelle fortgesetzt werden kann.
+Der Fortschritt wird wöchentlich zu diesem Zeitpunkt wieder zurückgesetzt:\n<ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Für diese Instanz ist eine Gruppe von 8 Abenteurern erforderlich, die mindestens Stufe 50 als Krieger oder Magier erreicht haben.
+Außerdem müssen alle Spieler den Auftrag „Antworten“ abgeschlossen haben.
+Der Startpunkt wird nach dem Spielfortschritt des Gruppenanführers bestimmt.
+Wenn die Zugangsvoraussetzungen erfüllt sind, kann ein Gruppenmitglied, das noch nicht den Spielfortschritt des Gruppenanführers erreicht hat, zum Spielabschnitt des Gruppenanführers befördert werden.
+Dieses Gruppenmitglied kann also die Mission vom selben Dungeon wie der Gruppenanführer aus fortsetzen.
+Weiter als der Gruppenanführer fortgeschrittene Gruppenmitglieder müssen allerdings warten, bis der Gruppenanführer zu ihnen aufschließt. Erst dann wird ihr Fortschritt aktualisiert.
+Wenn man dem Gruppenanführer voraus ist, erhält man für die Abschnitte, die man schon abgeschlossen hat, keine Vergütung. Die Zahl der Schatztruhen ändert sich entsprechend.
+Die Spielzeit für „Die Verschlungenen Schatten von Bahamut - Finale“ ist auf 90 Minuten begrenzt. Wenn die Zeit verstrichen ist, endet die Instanz und alle Gruppenmitglieder werden aus dem Dungeon entfernt.
+Wenn beim Verlassen der Instanz noch Beutegut übrig ist, wird dir alles auf der Beutegutliste automatisch ins Inventar gestellt.
+Gegenstände, die nicht aufgenommen werden können, gehen verloren.
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ betreten?
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ betreten?
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ betreten?
+Ja
+Nein
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(2),3)/>“ konnte nicht betreten werden, da ihr die Voraussetzungen nicht erfüllt.
+Bei Dalamuds Klauen stürzten bei der Katastrophe Bruchstücke des unseligen Mondes herab und entstellten die Landschaft. Dabei waren es noch nicht einmal die größten Trümmerteile, die hier herunterkamen.
+Du hast die Instanz „Die Verschlungenen Schatten von Bahamut - Finale“ bereits absolviert. Du kannst sie erst wieder betreten, wenn dein Spielfortschritt zurückgesetzt wurde.
+Der Fortschritt wird jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit) wieder zurückgesetzt. Bitte warte bis zu diesem Zeitpunkt.
+Es wird geprüft, ob alle Gruppenmitglieder bereit sind. Wenn du den Inhalt doch nicht betreten willst, wähle „Abbrechen“.
+Abbrechen
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen?
+Was möchtest du tun?
+Die Voraussetzungen für den Zugang erfahren
+„<Clickable(<Sheet(InstanceContent,IntegerParameter(1),3)/>)/>“ beginnen
+Abbrechen
+Die „Verschlungenen Schatten von Bahamut - Begegnung“ bestehen aus mehreren Dungeons. In manchen dieser Dungeons kann keine Rückführung benutzt werden.
+Der Spielfortschritt wird in bestimmten Abständen für jeden Spieler einzeln gespeichert, so dass nach einem erneuten Betreten das Spiel an dieser Stelle fortgesetzt werden kann.
+Der Spielfortschritt wird wöchentlich zu diesem Zeitpunkt (Erdenzeit) wieder zurückgesetzt:\n<ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit)
+Für diese Instanz ist eine Gruppe von 8 Abenteurern erforderlich, die mindestens Stufe 50 als Krieger oder Magier erreicht haben.
+Außerdem müssen alle Spieler den Auftrag „Ein neuer Primae“ beendet haben.
+Der Startpunkt bestimmt sich nach dem Spielfortschritt des Gruppenanführers.
+Wenn die Zugangsvoraussetzungen erfüllt sind, kann ein Gruppenmitglied, das noch nicht den Spielfortschritt des Gruppenanführers erreicht hat, zum Spielabschnitt des Gruppenanführers befördert werden.
+Dieses Gruppenmitglied kann also die Mission vom selben Dungeon wie der Gruppenanführer aus fortsetzen.
+Allerdings werden weiter fortgeschrittene Gruppenmitglieder nicht zurück zum Gruppenanführer versetzt, um sich mit ihm gemeinsam weiter vorzuarbeiten.
+Die Spielzeit für „Die Verschlungenen Schatten von Bahamut - Begegnung“ ist auf 90 Minuten begrenzt. Wenn die Zeit verstrichen ist, endet die Instanz und alle Gruppenmitglieder werden aus dem Dungeon entfernt.
+Zu diesem Zeitpunkt noch nicht eingesammeltes Beutegut wechselt automatisch in den Besitz der Spieler.
+Vorsicht: Wenn das Inventar voll ist, geht der Beutegegenstand verloren.
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen?
+Ja
+Nein
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(2),3)/>“ konnte nicht betreten werden, da die Voraussetzungen nicht erfüllt sind.
+Du hast die Instanz „Die Verschlungenen Schatten von Bahamut - Begegnung“ bereits absolviert. Du kannst sie erst wieder betreten, wenn dein Spielfortschritt zurückgesetzt wurde.
+Der Fortschritt wird jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit) wieder zurückgesetzt. Bitte warte bis zu diesem Zeitpunkt.
+Was möchtest du tun?
+Die Bedingungen für „Verschlungene Schatten - Vorstoß“ erfahren
+Die Bedingungen für „Verschlungene Schatten - Epischer Vorstoß“ erfahren
+„<Clickable(<Sheet(InstanceContent,IntegerParameter(1),3)/>)/>“ beginnen
+„<Clickable(<Sheet(InstanceContent,IntegerParameter(2),3)/>)/>“ beginnen
+Abbrechen
+„Die Verschlungenen Schatten von Bahamut“ besteht aus mehreren Dungeons. In manchen dieser Dungeons kann keine Rückführung benutzt werden.
+Der Spielfortschritt wird in bestimmten Abständen für jeden Spieler einzeln gespeichert, so dass nach einem erneuten Betreten das Spiel an dieser Stelle fortgesetzt werden kann.
+Der Spielfortschritt wird wöchentlich zu diesem Zeitpunkt (Erdenzeit) wieder zurückgesetzt:\n<ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit)
+Für diese Instanz ist eine Gruppe von 8 Abenteurern erforderlich, die mindestens Stufe 50 als Krieger oder Magier erreicht haben.
+Außerdem müssen alle Spieler den Auftrag „Der zweite Abstieg“ beendet haben.
+Der Startpunkt wird nach dem Spielfortschritt des Gruppenanführers bestimmt.
+Wenn die Zugangsvoraussetzungen erfüllt sind, kann ein Gruppenmitglied, das noch nicht den Spielfortschritt des Gruppenanführers erreicht hat, zum Spielabschnitt des Gruppenanführers befördert werden.
+Dieses Gruppenmitglied kann also die Mission vom selben Dungeon wie der Gruppenanführer aus fortsetzen.
+Allerdings werden weiter fortgeschrittene Gruppenmitglieder nicht zurück zum Gruppenanführer versetzt, um sich mit ihm gemeinsam weiter vorzuarbeiten.
+Die Spielzeit für „Die Verschlungenen Schatten von Bahamut“ ist auf 90 Minuten begrenzt. Wenn die Zeit verstrichen ist, endet die Instanz und alle Gruppenmitglieder werden aus dem Dungeon entfernt.
+Zu diesem Zeitpunkt noch nicht eingesammeltes Beutegut wechselt automatisch in den Besitz der Spieler.
+Vorsicht: Wenn das Inventar voll ist, geht der Beutegegenstand verloren.
+Dieser Inhalt ist als besonders schwierige Herausforderung für fortgeschrittene Spieler gedacht.
+Alle Teilnehmer müssen den Auftrag „Spiel mir das Lied von Bahamut“ abgeschlossen haben.
+Der Fortschritt in „Epischer Vorstoß“ ist mit dem in „Vorstoß“ gekoppelt. Welchen der beiden Inhalte du also auch betrittst, der Spielfortschritt ist derselbe.
+Die Vergütung für „Epischer Vorstoß“ ist dieselbe wie für „Vorstoß“, man kann jedoch eine neue Errungenschaft freispielen.
+Die Bedingungen für das Betreten sind dieselben wie für „Vorstoß“.
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen?
+Ja
+Nein
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(2),3)/>“ konnte nicht betreten werden, da die Voraussetzungen nicht erfüllt sind.
+Du hast die „Verschlungenen Schatten von Bahamut - Vorstoß“ schon abgeschlossen und kannst diesen Inhalt erst wieder in Angriff nehmen, wenn der Fortschritt zurückgesetzt wurde.
+Das geschieht jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Es wird geprüft, ob alle Gruppenmitglieder bereit sind. Wenn du den Inhalt doch nicht betreten willst, wähle „Abbrechen“.
+Abbrechen
+Was möchtest du tun?
+Die Bedingungen für „Verschlungene Schatten - Finale“ erfahren
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen
+Abbrechen
+„Die Verschlungenen Schatten von Bahamut“ besteht aus mehreren Dungeons. In manchen dieser Dungeons kann keine Rückführung benutzt werden.
+Der Spielfortschritt wird in bestimmten Abständen für jeden Spieler einzeln gespeichert, so dass nach einem erneuten Betreten das Spiel an dieser Stelle fortgesetzt werden kann.
+Der Spielfortschritt wird wöchentlich zu diesem Zeitpunkt (Erdenzeit) wieder zurückgesetzt:\n<ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit)
+Für diese Instanz ist eine Gruppe von 8 Abenteurern erforderlich, die mindestens Stufe 50 als Krieger oder Magier erreicht haben.
+Außerdem müssen alle Spieler den Auftrag „Antworten“ beendet haben.
+Der Startpunkt wird nach dem Spielfortschritt des Gruppenanführers bestimmt.
+Wenn die Zugangsvoraussetzungen erfüllt sind, kann ein Gruppenmitglied, das noch nicht den Spielfortschritt des Gruppenanführers erreicht hat, zum Spielabschnitt des Gruppenanführers befördert werden.
+Dieses Gruppenmitglied kann also die Mission vom selben Dungeon wie der Gruppenanführer aus fortsetzen.
+Allerdings werden weiter fortgeschrittene Gruppenmitglieder nicht zurück zum Gruppenanführer versetzt, um sich mit ihm gemeinsam weiter vorzuarbeiten.
+Die Spielzeit für „Die Verschlungenen Schatten von Bahamut“ ist auf 90 Minuten begrenzt. Wenn die Zeit verstrichen ist, endet die Instanz und alle Gruppenmitglieder werden aus dem Dungeon entfernt.
+Zu diesem Zeitpunkt noch nicht eingesammeltes Beutegut wechselt automatisch in den Besitz der Spieler.
+Vorsicht: Wenn das Inventar voll ist, geht der Beutegegenstand verloren.
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen?
+Ja
+Nein
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(2),3)/>“ konnte nicht betreten werden, da die Voraussetzungen nicht erfüllt sind.
+Du hast die „Verschlungenen Schatten von Bahamut - Finale“ schon abgeschlossen und kannst diesen Inhalt erst wieder in Angriff nehmen, wenn der Fortschritt zurückgesetzt wurde.
+Das geschieht jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Es wird geprüft, ob alle Gruppenmitglieder bereit sind. Wenn du den Inhalt doch nicht betreten willst, wähle „Abbrechen“.
+Abbrechen
+Was möchtest du tun?
+Die Bedingungen für „Verschlungene Schatten - Finale“ erfahren
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen
+Abbrechen
+„Die Verschlungenen Schatten von Bahamut“ besteht aus mehreren Dungeons. In manchen dieser Dungeons kann keine Rückführung benutzt werden.
+Der Spielfortschritt wird in bestimmten Abständen für jeden Spieler einzeln gespeichert, so dass nach einem erneuten Betreten das Spiel an dieser Stelle fortgesetzt werden kann.
+Der Spielfortschritt wird wöchentlich zu diesem Zeitpunkt (Erdenzeit) wieder zurückgesetzt:\n<ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit)
+Für diese Instanz ist eine Gruppe von 8 Abenteurern erforderlich, die mindestens Stufe 50 als Krieger oder Magier erreicht haben.
+Außerdem müssen alle Spieler den Auftrag „Antworten“ beendet haben.
+Der Startpunkt wird nach dem Spielfortschritt des Gruppenanführers bestimmt.
+Wenn die Zugangsvoraussetzungen erfüllt sind, kann ein Gruppenmitglied, das noch nicht den Spielfortschritt des Gruppenanführers erreicht hat, zum Spielabschnitt des Gruppenanführers befördert werden.
+Dieses Gruppenmitglied kann also die Mission vom selben Dungeon wie der Gruppenanführer aus fortsetzen.
+Weiter als der Gruppenanführer fortgeschrittene Gruppenmitglieder müssen allerdings warten, bis der Gruppenanführer zu ihnen aufschließt. Erst dann wird ihr Fortschritt aktualisiert.
+Wenn man dem Gruppenanführer voraus ist, erhält man für die Abschnitte, die man schon abgeschlossen hat, keine Vergütung. Die Zahl der Schatztruhen ändert sich entsprechend.
+Die Spielzeit für „Die Verschlungenen Schatten von Bahamut“ ist auf 90 Minuten begrenzt. Wenn die Zeit verstrichen ist, endet die Instanz und alle Gruppenmitglieder werden aus dem Dungeon entfernt.
+Zu diesem Zeitpunkt noch nicht eingesammeltes Beutegut wechselt automatisch in den Besitz der Spieler.
+Vorsicht: Wenn das Inventar voll ist, geht der Beutegegenstand verloren.
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen?
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen?
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen?
+Ja
+Nein
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(2),3)/>“ konnte nicht betreten werden, da die Voraussetzungen nicht erfüllt sind.
+Du hast die „Verschlungenen Schatten von Bahamut - Finale“ schon abgeschlossen und kannst diesen Inhalt erst wieder in Angriff nehmen, wenn der Fortschritt zurückgesetzt wurde.
+Das geschieht jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Es wird geprüft, ob alle Gruppenmitglieder bereit sind. Wenn du den Inhalt doch nicht betreten willst, wähle „Abbrechen“.
+Abbrechen
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen?
+Willzu wirklich nochmal da rein? Psh, dann wird Rotflox reinführen ... 
+Was möchtest du tun?
+Die Bedingungen für den Zutritt zu „Alexander - Gordios (episch)“ erfahren
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen
+Nichts
+Was möchtest du fragen?
+Was sind die Bedingungen für „Alexander - Gordios (episch)“?
+Nichts.
+Psh ... Warzzu nicht schon oft genug in Koloss? Aber Rotflox wird nicht bohren mit Frage. Wennzzu willst, kannzu schon reingehen!
+„Alexander - Gordios“ besteht aus mehreren Dungeons. In manchen dieser Dungeons kann keine Rückführung benutzt werden.
+Der Spielfortschritt wird in bestimmten Abständen für jeden Spieler einzeln gespeichert, so dass nach einem erneuten Betreten das Spiel an dieser Stelle fortgesetzt werden kann.
+Der Spielfortschritt wird wöchentlich zu diesem Zeitpunkt wieder zurückgesetzt:\n<ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit)
+Für diese Instanz ist eine Gruppe von 8 Abenteurern erforderlich, die mindestens Stufe 60 als Krieger oder Magier erreicht haben.
+Außerdem müssen alle Spieler den Auftrag „Ein Lied vom Eisenungeheuer“ abgeschlossen haben.
+Der Startpunkt wird nach dem Spielfortschritt des Gruppenanführers bestimmt.
+Wenn die Zugangsvoraussetzungen erfüllt sind, kann ein Gruppenmitglied, das noch nicht den Spielfortschritt des Gruppenanführers erreicht hat, zum Spielabschnitt des Gruppenanführers befördert werden.
+Dieses Gruppenmitglied kann also die Mission vom selben Dungeon wie der Gruppenanführer aus fortsetzen.
+Weiter als der Gruppenanführer fortgeschrittene Gruppenmitglieder müssen allerdings warten, bis der Gruppenanführer zu ihnen aufschließt. Erst dann wird ihr Fortschritt aktualisiert.
+Wenn man dem Gruppenanführer voraus ist, erhält man für die Abschnitte, die man schon abgeschlossen hat, keine Vergütung. Die Zahl der Schatztruhen ändert sich entsprechend.
+Die Spielzeit für „Alexander - Gordios“ ist auf 90 Minuten (Erdenzeit) begrenzt. Wenn die Zeit verstrichen ist, endet die Instanz und alle Gruppenmitglieder werden aus dem Dungeon entfernt.
+Zu diesem Zeitpunkt noch nicht eingesammeltes Beutegut wechselt automatisch in den Besitz der Spieler.
+Gegenstände, die nicht aufgenommen werden können, gehen verloren.
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen?
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen?
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen?
+Ja
+Nein
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(2),3)/>“ konnte nicht betreten werden, da die Voraussetzungen nicht erfüllt sind.
+Psh, siehzzu Großekoloss? Muzzu immer bewachen mit Scharfeblick, sonst kann schon fährlich werden! Schlafix hat befehlgeben.
+Du hast die Instanz „Alexander - Gordios (episch)“ bereits absolviert. Du kannst sie erst wieder betreten, wenn dein Spielfortschritt zurückgesetzt wurde.
+Das geschieht jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Es wird geprüft, ob alle Gruppenmitglieder bereit sind. Wenn du den Inhalt doch nicht betreten willst, wähle „Abbrechen“.
+Abbrechen
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen?
+（★未使用／削除予定★）
+Lichtblix wird hier freie Rücken halten, kho? Dann muzzu nur nach vorn blickheften.
+Was möchtest du machen?
+Die Bedingungen für den Zutritt zu den „Alexander - Faust des Sohnes (episch)“ erfahren
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit Beuteregel „Nur Gier“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit Beuteregel „Anführer“ beginnen
+Nichts
+Was möchtest du wissen?
+Die Voraussetzungen für den Zugang erfahren
+Nichts
+Psh ... Warzzu nicht schon Vielemal da drin? Kannzu natürlich gern nochmal rein. Tuzzu kein Zwang an.
+„Alexander - Midas“ besteht aus mehreren Dungeons. In manchen dieser Dungeons kann keine Rückführung benutzt werden.
+Der Spielfortschritt wird in bestimmten Abständen für jeden Spieler einzeln gespeichert, so dass nach einem erneuten Betreten das Spiel an dieser Stelle fortgesetzt werden kann.
+Der Fortschritt wird wöchentlich zu diesem Zeitpunkt wieder zurückgesetzt:\n<ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Für diese Instanz ist eine Gruppe von 8 Abenteurern erforderlich, die mindestens Stufe 60 als Krieger oder Magier erreicht haben.
+Außerdem müssen alle Spieler den Auftrag „Gesang der Gigantomanie“ abgeschlossen haben.
+Der Startpunkt bestimmt sich nach dem Spielfortschritt des Gruppenanführers.
+Wenn die Zugangsvoraussetzungen erfüllt sind, kann ein Gruppenmitglied, das noch nicht den Spielfortschritt des Gruppenanführers erreicht hat, zum Spielabschnitt des Gruppenanführers befördert werden.
+Dieses Gruppenmitglied kann also die Mission vom selben Dungeon wie der Gruppenanführer aus fortsetzen.
+Weiter als der Gruppenanführer fortgeschrittene Gruppenmitglieder müssen allerdings warten, bis der Gruppenanführer zu ihnen aufschließt. Erst dann wird ihr Fortschritt aktualisiert.
+Wenn man dem Gruppenanführer voraus ist, erhält man für die Abschnitte, die man schon abgeschlossen hat, keine Vergütung. Die Zahl der Schatztruhen ändert sich entsprechend.
+Die Spielzeit für „Alexander - Midas“ ist auf 90 Minuten (Erdenzeit) begrenzt. Wenn die Zeit verstrichen ist, endet die Instanz und alle Gruppenmitglieder werden aus dem Dungeon entfernt.
+Zu diesem Zeitpunkt noch nicht eingesammeltes Beutegut wechselt automatisch in den Besitz der Spieler.
+Gegenstände, die nicht aufgenommen werden können, gehen verloren.
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen?
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen?
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen?
+Ja
+Nein
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(2),3)/>“ konnte nicht betreten werden, da die Voraussetzungen nicht erfüllt sind.
+Lichtblix sagt sofort Scheid, wenn brenzlig wird. Gehzzu ruhig rein.
+Du hast die Instanz „Alexander - Midas (episch)“ bereits absolviert. Du kannst sie erst wieder betreten, wenn dein Spielfortschritt zurückgesetzt wurde.
+Das geschieht jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Es wird geprüft, ob alle Gruppenmitglieder bereit sind. Wenn du den Inhalt doch nicht betreten willst, wähle „Abbrechen“.
+Abbrechen
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen?
+Was möchtest du tun?
+Die Bedingungen für den Zutritt zu „Alexander - Gordios (episch)“ erfahren
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen
+Nichts
+„Alexander - Gordios“ besteht aus mehreren Dungeons. In manchen dieser Dungeons kann keine Rückführung benutzt werden.
+Der Spielfortschritt wird in bestimmten Abständen für jeden Spieler einzeln gespeichert, so dass nach einem erneuten Betreten das Spiel an dieser Stelle fortgesetzt werden kann.
+Das geschieht jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Für diese Instanz ist eine Gruppe von 8 Abenteurern erforderlich, die mindestens Stufe 60 als Krieger oder Magier erreicht haben.
+Außerdem müssen alle Spieler den Auftrag „Ein Lied vom Eisenungeheuer“ abgeschlossen haben.
+Der Startpunkt wird nach dem Spielfortschritt des Gruppenanführers bestimmt.
+Wenn die Zugangsvoraussetzungen erfüllt sind, kann ein Gruppenmitglied, das noch nicht den Spielfortschritt des Gruppenanführers erreicht hat, zum Spielabschnitt des Gruppenanführers befördert werden.
+Dieses Gruppenmitglied kann also die Mission vom selben Dungeon wie der Gruppenanführer aus fortsetzen.
+Weiter als der Gruppenanführer fortgeschrittene Gruppenmitglieder müssen allerdings warten, bis der Gruppenanführer zu ihnen aufschließt. Erst dann wird ihr Fortschritt aktualisiert.
+Wenn man dem Gruppenanführer voraus ist, erhält man für die Abschnitte, die man schon abgeschlossen hat, keine Vergütung. Die Zahl der Schatztruhen ändert sich entsprechend.
+Die Spielzeit für „Alexander - Gordios“ ist auf 90 Minuten (Erdenzeit) begrenzt. Wenn die Zeit verstrichen ist, endet die Instanz und alle Gruppenmitglieder werden aus dem Dungeon entfernt.
+Zu diesem Zeitpunkt noch nicht eingesammeltes Beutegut wechselt automatisch in den Besitz der Spieler.
+Gegenstände, die nicht aufgenommen werden können, gehen verloren.
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen?
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen?
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen?
+Ja
+Nein
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(2),3)/>“ konnte nicht betreten werden, da die Voraussetzungen nicht erfüllt sind.
+Du hast die Instanz „Alexander - Gordios (episch)“ bereits absolviert. Du kannst sie erst wieder betreten, wenn dein Spielfortschritt zurückgesetzt wurde.
+Das geschieht jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Es wird geprüft, ob alle Gruppenmitglieder bereit sind. Wenn du den Inhalt doch nicht betreten willst, wähle „Abbrechen“.
+Abbrechen
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen?
+（★未使用／削除予定★）
+Was möchtest du tun?
+Die Bedingungen für den Zutritt zu „Alexander - Midas (episch)“ erfahren
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen
+Nichts
+„Alexander - Midas“ besteht aus mehreren Dungeons. In manchen dieser Dungeons kann keine Rückführung benutzt werden.
+Der Spielfortschritt wird in bestimmten Abständen für jeden Spieler einzeln gespeichert, so dass nach einem erneuten Betreten das Spiel an dieser Stelle fortgesetzt werden kann.
+Das geschieht jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Für diese Instanz ist eine Gruppe von 8 Abenteurern erforderlich, die mindestens Stufe 60 als Krieger oder Magier erreicht haben.
+Außerdem müssen alle Spieler den Auftrag „Gesang der Gigantomanie“ abgeschlossen haben.
+Der Startpunkt wird nach dem Spielfortschritt des Gruppenanführers bestimmt.
+Wenn die Zugangsvoraussetzungen erfüllt sind, kann ein Gruppenmitglied, das noch nicht den Spielfortschritt des Gruppenanführers erreicht hat, zum Spielabschnitt des Gruppenanführers befördert werden.
+Dieses Gruppenmitglied kann also die Mission vom selben Dungeon wie der Gruppenanführer aus fortsetzen.
+Weiter als der Gruppenanführer fortgeschrittene Gruppenmitglieder müssen allerdings warten, bis der Gruppenanführer zu ihnen aufschließt. Erst dann wird ihr Fortschritt aktualisiert.
+Wenn man dem Gruppenanführer voraus ist, erhält man für die Abschnitte, die man schon abgeschlossen hat, keine Vergütung. Die Zahl der Schatztruhen ändert sich entsprechend.
+Die Spielzeit für „Alexander - Midas“ ist auf 90 Minuten (Erdenzeit) begrenzt. Wenn die Zeit verstrichen ist, endet die Instanz und alle Gruppenmitglieder werden aus dem Dungeon entfernt.
+Zu diesem Zeitpunkt noch nicht eingesammeltes Beutegut wechselt automatisch in den Besitz der Spieler.
+Gegenstände, die nicht aufgenommen werden können, gehen verloren.
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen?
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen?
+„<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen?
+Ja
+Nein
+Die Instanz „<Sheet(InstanceContent,IntegerParameter(2),3)/>“ konnte nicht betreten werden, da die Voraussetzungen nicht erfüllt sind.
+Du hast die Instanz „Alexander - Midas (episch)“ bereits absolviert. Du kannst sie erst wieder betreten, wenn dein Spielfortschritt zurückgesetzt wurde.
+Das geschieht jede Woche am <ResetTime>1203</ResetTime><Switch(TopLevelParameter(220))><Case(1)>Sonntag</Case><Case(2)>Montag</Case><Case(3)>Dienstag</Case><Case(4)>Mittwoch</Case><Case(5)>Donnerstag</Case><Case(6)>Freitag</Case><Case(7)>Samstag</Case></Switch> um <If(TopLevelParameter(218))><Switch(TopLevelParameter(218))><Case(1)>1</Case><Case(2)>2</Case><Case(3)>3</Case><Case(4)>4</Case><Case(5)>5</Case><Case(6)>6</Case><Case(7)>7</Case><Case(8)>8</Case><Case(9)>9</Case><Case(10)>10</Case><Case(11)>11</Case><Case(12)>12</Case><Case(13)>13</Case><Case(14)>14</Case><Case(15)>15</Case><Case(16)>16</Case><Case(17)>17</Case><Case(18)>18</Case><Case(19)>19</Case><Case(20)>20</Case><Case(21)>21</Case><Case(22)>22</Case><Case(23)>23</Case></Switch><Else/>0</If>:00 Uhr (Erdenzeit).
+Es wird geprüft, ob alle Gruppenmitglieder bereit sind. Wenn du den Inhalt doch nicht betreten willst, wähle „Abbrechen“.
+Abbrechen
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Standard“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Nur Gier“ beginnen?
+<Value>IntegerParameter(2)</Value> Gruppenmitglied<If(Equal(IntegerParameter(2),1))> hat<Else/>er haben</If> diesen Inhalt bereits abgeschlossen, daher wurde die Zahl der Schatztruhen auf <Value>IntegerParameter(3)</Value> festgelegt. „<Sheet(InstanceContent,IntegerParameter(1),3)/>“ mit der Beuteregel „Anführer“ beginnen?

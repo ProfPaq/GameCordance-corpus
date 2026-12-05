@@ -1,0 +1,34 @@
+対象を討伐
+目標物を入手
+対象をせん滅
+対象を追撃して倒せ
+対象を弱らせて\n<If(Equal(IntegerParameter(1),0))>エモート「なだめる」<Else/><Sheet(EventItem,IntegerParameter(1),0)/></If>を使って手懐けろ
+<If(Equal(IntegerParameter(1),0))>対象を攻撃し<Else/><Sheet(EventItem,IntegerParameter(1),0)/>を使用し</If>\n正体を見破って討伐せよ
+所定の地点を巡り、敵を撃退せよ
+「妖異全集」の紙片を回収し\n封じられた魔物を召喚して倒せ
+エモート「手まねきする」を使って\n<Sheet(BNpcName,IntegerParameter(1),0)/>を目的地まで導け
+すべての目標地点を採集しつくせ\n評価値により報酬ボーナス：\n320以上　+25%\n303以上　+10%\n286以上　+05%
+目標物を入手せよ
+すべての目標地点を採集しつくし、目標物を入手せよ
+すべての目標地点で、採集結果を記録せよ\n評価値により報酬ボーナス：\n160以上　+25%\n152以上　+10%\n143以上　+05%
+依頼品を対象に設置せよ
+目標物が足りない場合は任務失敗
+目標地点を捜索
+対象を誘い出して倒せ
+すべての目標地点を採集しつくせ\n評価値により報酬ボーナス：\n479以上　+25%\n454以上　+10%\n429以上　+05%
+すべての目標地点で、採集結果を記録せよ\n評価値により報酬ボーナス：\n240以上　+25%\n227以上　+10%\n215以上　+05%
+出現する魔物を倒して\n「妖異全集」の紙片を回収し\n封じられた魔物を召喚して倒せ
+進捗率
+巡回した目的地
+弱らせずに懐柔を試みると\n対象が興奮状態に陥るため注意せよ\n懐柔対象を倒すと任務失敗
+<Sheet(BNpcName,IntegerParameter(1),0)/>を倒すと手に入る\n<Sheet(EventItem,IntegerParameter(2),0)/>を使用し\n魔物の正体を見破れ
+<Sheet(BNpcName,IntegerParameter(1),0)/>が倒されると任務失敗
+対象を守りつつ敵を撃退せよ
+制限時間内に、より多くの敵を倒せ
+<Sheet(EventItem,IntegerParameter(1),0)/>の保有者を発見し\n正体を見破って倒せ
+増援を呼び出す敵を倒せ
+失敗条件：目標討伐数に達しない
+エモート「<If(Equal(IntegerParameter(1),1))>つつく<Else/>問い詰める</If>」に反応した敵を倒し\n<Sheet(EventItem,IntegerParameter(2),0)/>を入手せよ
+失敗条件：<Sheet(BNpcName,IntegerParameter(1),0)/>が全て失われる
+<Sheet(BNpcName,IntegerParameter(1),0)/>から手に入る\n<Sheet(EventItem,IntegerParameter(2),0)/>を<Sheet(EObj,IntegerParameter(3),0)/>に使用し\n<Sheet(BNpcName,IntegerParameter(4),0)/>を誘い出せ
+弱らせずに懐柔を試みると\n対象が興奮状態に陥るため注意せよ

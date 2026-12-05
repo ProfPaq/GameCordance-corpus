@@ -1,0 +1,20 @@
+Chaîne ≧ <Value>IntegerParameter(1)</Value>
+Force ≧ <Value>IntegerParameter(1)</Value>
+Dextérité ≧ <Value>IntegerParameter(1)</Value>
+Vitalité ≧ <Value>IntegerParameter(1)</Value>
+Intelligence ≧ <Value>IntegerParameter(1)</Value>
+Esprit ≧ <Value>IntegerParameter(1)</Value>
+Piété ≧ <Value>IntegerParameter(1)</Value>
+<Gui(56)/> ≧ <Value>IntegerParameter(1)</Value>
+<Gui(57)/> ≧ <Value>IntegerParameter(1)</Value>
+<Gui(58)/> ≧ <Value>IntegerParameter(1)</Value>
+<Gui(59)/> ≧ <Value>IntegerParameter(1)</Value>
+<Gui(60)/> ≧ <Value>IntegerParameter(1)</Value>
+<Gui(61)/> ≧ <Value>IntegerParameter(1)</Value>
+Collecte ≧ <Value>IntegerParameter(1)</Value>
+Savoir-faire ≧ <Value>IntegerParameter(1)</Value>
+Collecte < <Value>IntegerParameter(1)</Value>
+Savoir-faire <If(IntegerParameter(2))>≧<Else/><</If> <Value>IntegerParameter(1)</Value>
+Requiert <Sheet(Status,IntegerParameter(1),0)/>
+PR ≧ <Value>IntegerParameter(1)</Value>
+<Sheet(Item,IntegerParameter(1),9)/> <If(IntegerParameter(2))><If(<Sheet(Item,IntegerParameter(1),6)/>)>équipée<Else/>équipé</If><Else/><If(<Sheet(Item,IntegerParameter(1),6)/>)>non équipée<Else/>non équipé</If></If>

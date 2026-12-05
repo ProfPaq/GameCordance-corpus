@@ -1,0 +1,29 @@
+ Gathering Rate +<Value>IntegerParameter(1)</Value>%
+ Gathering Rate x <Value>IntegerParameter(1)</Value>
+<If(IntegerParameter(2))> Available<Else/>Gathering Rate <Value>IntegerParameter(1)</Value>%</If>
+ High-level Item Gathering Rate +<Value>IntegerParameter(1)</Value>%
+ High-level Item Gathering Rate x <Value>IntegerParameter(1)</Value>
+ High-level Item Gathering Rate <Value>IntegerParameter(1)</Value>%
+ Low-level Item Gathering Rate +<Value>IntegerParameter(1)</Value>%
+ Low-level Item Gathering Rate x <Value>IntegerParameter(1)</Value>
+ Low-level Item Gathering Rate <Value>IntegerParameter(1)</Value>%
+ Gathering Yield +<Value>IntegerParameter(1)</Value>
+ Gathering Yield x <Value>IntegerParameter(1)</Value>
+ Gathering Yield = <Value>IntegerParameter(1)</Value>
+ Gathering Yield +<Value>IntegerParameter(1)</Value>～
+ Gathering Attempts/Integrity +<Value>IntegerParameter(1)</Value>
+ Gathering Attempts/Integrity +<Value>IntegerParameter(1)</Value>～
+ Hidden Item Discovery x<Value>IntegerParameter(1)</Value>%
+<If(IntegerParameter(2))> Collectable Available<Else/> Collectable Unavailable</If>
+ Gatherer's Boon Chance +<Value>IntegerParameter(1)</Value>%
+ Gatherer's Boon Chance +<Value>IntegerParameter(1)</Value>%～
+Sublime Rate +<Value>IntegerParameter(1)</Value>% (Requires Maximum Collectability)
+Sublime Rate +<Value>IntegerParameter(1)</Value>%～ (Requires Maximum Collectability)
+ Collectability +<Value>IntegerParameter(1)</Value>～
+ Meticulous Action Effect Chance +<Value>IntegerParameter(1)</Value>%～
+ Scrutiny Effectiveness +<Value>IntegerParameter(1)</Value>%～
+ Collector's Intuition Effectiveness +<Value>IntegerParameter(1)</Value>%～
+ Collectability +<Value>IntegerParameter(1)</Value>
+ Meticulous Action Effect Chance +<Value>IntegerParameter(1)</Value>%
+ Scrutiny Effectiveness +<Value>IntegerParameter(1)</Value>%
+ Collector's Intuition Effectiveness +<Value>IntegerParameter(1)</Value>%

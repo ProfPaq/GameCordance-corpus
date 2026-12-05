@@ -1,0 +1,88 @@
+Course d'apprentissage
+Route de Sagolii
+Costa del Sol
+Sentes tranquilles
+Tutoriel
+Catégorie débutants
+Catégorie 40
+Catégorie 60
+Catégorie 80
+Catégorie 100
+Catégorie 120
+Catégorie 140
+Catégorie 160
+Catégorie 180
+Catégorie 200
+Catégorie 220
+Catégorie 240
+Catégorie 300
+Catégorie libre
+1er
+2e
+3e
+4e
+5e
+6e
+7e
+8e
+<Sheet(GoldSaucerTextData,IntegerParameter(2),0)/>　<Sheet(GoldSaucerTextData,IntegerParameter(1),0)/>
+Progression<Indent/>: <Value>IntegerParameter(1)</Value>%
+Position<Indent/>: <Highlight>StringParameter(1)</Highlight>
+Attention, fragile
+Vases livrés
+Voulez-vous danser<Indent/>?
+Montez sur scène et exécutez les pas de danse adéquats pour briller lors de la représentation<Indent/>!
+Mémorisez plus de dix emotes et effectuez-les dans le bon ordre pour devenir la nouvelle étoile<Indent/>!
+Série d'emotes n°1
+Série d'emotes n°2
+Série d'emotes n°3
+Série d'emotes n°4
+Nombre d'emotes réussies
+Un sacré courant d'air
+Le souffle de maître Typhon balaye tout sur son passage<Indent/>! Parviendrez-vous à éviter les rafales et à vous maintenir sur la scène<Indent/>?
+Anticipez les endroits où maître Typhon va souffler et restez sur scène jusqu'à la fin de la tempête<Indent/>!
+Rafales évitées
+Sus à l'imp-osteur
+Un imp malicieux s'est transformé en client du Gold Saucer<Indent/>! Trouvez son sosie parfait au sein de la foule et démasquez l'imp à l'aide d'une boule puante<Indent/>!
+Mascotte en détresse
+Jouer au Mini Cactpot
+<Sheet(GoldSaucerTextData,IntegerParameter(1),0)/> <If(GreaterThan(IntegerParameter(2),0))>[Cote <Value>IntegerParameter(2)</Value> à <Value>IntegerParameter(3)</Value>]<Else/></If>
+<Sheet(GoldSaucerTextData,IntegerParameter(1),0)/>
+<Sheet(ChocoboRaceChallenge,IntegerParameter(1),0)/> <If(GreaterThan(IntegerParameter(2),0))>[Cote <Value>IntegerParameter(2)</Value> ou plus]<Else/></If>
+Bienvenue dans le tutoriel<Indent/>!♪
+Accomplissez les objectifs<Indent/>!
+Félicitations<Indent/>!
+Accélérer
+Accélérer jusqu'à épuisement
+Accélérer jusqu'à emballement puis ralentir
+Se déplacer de gauche à droite
+Fouler une case magique
+Sauter
+Toucher un coffre au trésor
+Utiliser un objet de course
+Laissez-moi vous rappeler rapidement les règles. Vous devez d'abord gratter trois cases, ce qui vous permettra de connaître l'emplacement de quatre chiffres sur la grille.
+Parfait. Maintenant, vous devez choisir une ligne en fonction de la somme des chiffres estimée sur cette dernière. Vous remporterez le nombre de points du Gold Saucer indiqué à droite de la grille et correspondant au score obtenu.
+Je vous rappelle brièvement les règles<Indent/>: tout ce que vous avez à faire, c'est choisir quatre chiffres et patienter jusqu'au tirage au sort. Plus vous aurez de chiffres en commun avec notre numéro, des unités vers les milliers, plus la récompense sera conséquente. C'est aussi simple que ça<Indent/>!
+Challenge de performance
+Challenge 1
+Challenge 2
+Challenge 3
+Challenge 4
+Challenge 5
+Challenge 6
+Challenge 7
+Challenge 8
+Challenge 9
+Challenge 10
+Challenge 11
+Challenge 12
+Challenge 13
+Challenge 14
+Challenge 15
+Haute voltige
+As de l'air
+La coupe est pleine
+Attaques évitées
+PGS obtenus
+Évitez les attaques de Yojimbo pour rester sur la scène et gagner des PGS<Indent/>!
+Préparez-vous à être aveuglé<If(PlayerParameter(4))>e<Else/></If> par les attaques éclair de Yojimbo<Indent/>!

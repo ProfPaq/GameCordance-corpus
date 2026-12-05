@@ -1,0 +1,564 @@
+<CommandIcon(10)/> Withdraw Item
+<CommandIcon(12)/> + <CommandIcon(13)/> Paste  <CommandIcon(10)/> Delete<If(PlayerParameter(94))>  <CommandIcon(11)/> <66>2A</66><Else/><Indent/></If>
+<CommandIcon(8)/> Change Order  <CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Execute Search
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Purchase　<CommandIcon(11)/> Select Item to Sell
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Text Commands
+<CommandIcon(10)/> Subcommand  <CommandIcon(11)/> New Letter
+<CommandIcon(10)/> Subcommands
+<CommandIcon(8)/><CommandIcon(10)/>Subcommands  <CommandIcon(9)/>Back
+<CommandIcon(8)/> Target Attachment
+<CommandIcon(10)/> Prioritize/Hide in Duty List <CommandIcon(24)/> Scroll
+<CommandIcon(10)/> Subcommands  <CommandIcon(9)/> Return
+<CommandIcon(10)/> Set to Hotbar  <CommandIcon(8)/> Execute Action
+<CommandIcon(10)/> Subcommands
+<CommandIcon(23)/> Scroll  <CommandIcon(11)/> Switch Type  <CommandIcon(12)/>+<CommandIcon(23)/> Zoom  <CommandIcon(8)/> Toggle Map
+<CommandIcon(23)/> Scroll  <CommandIcon(11)/> Switch Type  <CommandIcon(12)/>＋<CommandIcon(10)/> Toggle Floor  <CommandIcon(12)/>+<CommandIcon(23)/> Zoom  <CommandIcon(8)/> Toggle Map
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/>Subcommands  <CommandIcon(11)/>Select Item
+<CommandIcon(8)/> Put up for Sale  <CommandIcon(10)/> Subcommands
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Select Item
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands　<CommandIcon(9)/> Return
+<CommandIcon(10)/> Subcommands　<CommandIcon(9)/> Return
+<CommandIcon(8)/>Accept　<CommandIcon(11)/>Open Journal  <CommandIcon(24)/> Scroll
+<CommandIcon(11)/> Execute Search
+<CommandIcon(10)/> Subcommands <CommandIcon(8)/> View Search Results <CommandIcon(9)/> Back
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> View Search Results  <CommandIcon(9)/> Back  <CommandIcon(12)/><CommandIcon(13)/> Turn Pages
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Reload List  <CommandIcon(10)/> Subcommands  <CommandIcon(8)/> View Details
+<CommandIcon(11)/> Search
+<CommandIcon(10)/><CommandIcon(11)/> Cycle Between Roles  <CommandIcon(8)/> Specify Class/Job
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Exchange
+<CommandIcon(10)/> Subcommand
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Confirm  <CommandIcon(9)/> Close
+<CommandIcon(23)/> Scroll  <CommandIcon(11)/> Switch Type  <CommandIcon(12)/>+<CommandIcon(23)/> Zoom  <CommandIcon(8)/> Teleport
+<CommandIcon(10)/> Subcommands
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Macro Editor  <CommandIcon(24)/> Scroll
+<CommandIcon(8)/> Select Materia  <CommandIcon(11)/> Move to Materia Transmutation
+<CommandIcon(8)/> Deselect Materia  <CommandIcon(11)/> Move to Inventory
+<CommandIcon(11)/> Move to Inventory
+<CommandIcon(10)/> Subcommands <CommandIcon(11)/> Search for Matching Items
+<CommandIcon(20)/> Move <CommandIcon(25)/> Rotate <CommandIcon(12)/>＋<CommandIcon(24)/> Zoom In/Out
+<CommandIcon(12)/><CommandIcon(13)/> Toggle Lists
+<CommandIcon(23)/> Scroll
+<CommandIcon(10)/> Cancel
+<CommandIcon(8)/> Enter Room  <CommandIcon(10)/> View Room Details
+<CommandIcon(8)/> Train  <CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Train  <CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Display Vista Record  <CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Display Impressions  <CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Set to Hotbar  <CommandIcon(8)/> Summon
+<CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Change Display  <CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Confirm
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Select
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands  <CommandIcon(1)/>Select Log  <CommandIcon(11)/> Expand Log
+<CommandIcon(1)/>Select Log  <CommandIcon(11)/> Expand Log
+<CommandIcon(8)/> Register in Additional Actions
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Select
+<CommandIcon(8)/> Change Gear  <CommandIcon(10)/> Subcommands  <CommandIcon(12)/><CommandIcon(13)/> Change Category
+<CommandIcon(10)/> Subcommands  <CommandIcon(1)/> Select Log  <CommandIcon(2)/> Toggle Tabs  <CommandIcon(11)/> Expand Log
+<CommandIcon(10)/> Subcommands  <CommandIcon(9)/> Chat Input  <CommandIcon(11)/> Expand Log
+<CommandIcon(10)/> Subcommands  <CommandIcon(9)/> Chat Input  <CommandIcon(11)/> Restore Log Size
+<CommandIcon(5)/> History  <CommandIcon(12)/> + <CommandIcon(13)/> Paste  <CommandIcon(10)/> Delete  <CommandIcon(13)/> Auto-translate<If(PlayerParameter(94))> <CommandIcon(11)/> <66>2A</66><Else/><Indent/></If>
+<CommandIcon(3)/> Previous  <CommandIcon(4)/> Next  <CommandIcon(13)/> Auto-translate
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Apply
+<CommandIcon(11)/> Apply  <CommandIcon(10)/> Delete Settings　
+<CommandIcon(8)/> Skip  <CommandIcon(9)/> Cancel
+<CommandIcon(12)/><CommandIcon(13)/> Select Class
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Search Parameters
+<CommandIcon(5)/> Order  <CommandIcon(8)/> Confirm  <CommandIcon(9)/> Cancel
+<CommandIcon(7)/> Move  <CommandIcon(8)/> Confirm  <CommandIcon(9)/> Cancel
+<CommandIcon(11)/> Edit Company Board
+<CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Retrieve Online Status  <CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Apply
+<CommandIcon(11)/> Apply
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Apply
+<CommandIcon(10)/> Subcommands  <CommandIcon(9)/> Return
+<CommandIcon(10)/> Subcommands  <CommandIcon(9)/> Return
+<CommandIcon(10)/> Subcommands  <CommandIcon(9)/> Return
+<CommandIcon(8)/> Move to Armoury Chest  <CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands  <CommandIcon(12)/><CommandIcon(13)/> Change Category
+<CommandIcon(8)/> Open Inventory  <CommandIcon(12)/><CommandIcon(13)/> Change Category
+<CommandIcon(10)/> Subcommands  <CommandIcon(12)/><CommandIcon(13)/> Change Category  <CommandIcon(9)/> Return
+<CommandIcon(10)/> Subcommands  <CommandIcon(12)/><CommandIcon(13)/> Change Category  <CommandIcon(9)/> Return
+<CommandIcon(10)/> Subcommands  <CommandIcon(12)/><CommandIcon(13)/> Change Category  <CommandIcon(9)/> Return
+<CommandIcon(10)/> Subcommands  <CommandIcon(12)/><CommandIcon(13)/> Change Category  <CommandIcon(9)/> Return
+<CommandIcon(10)/> Subcommands  <CommandIcon(12)/><CommandIcon(13)/> Change Category  <CommandIcon(9)/> Return
+<CommandIcon(10)/> Subcommands  <CommandIcon(12)/><CommandIcon(13)/> Change Category  <CommandIcon(9)/> Return
+<CommandIcon(10)/> Gear Subcommands
+<CommandIcon(12)/><CommandIcon(13)/> Select Category
+<CommandIcon(10)/> Subcommands  <CommandIcon(3)/><CommandIcon(4)/> Change Page
+<CommandIcon(8)/> Retrieve Online Status  <CommandIcon(10)/> Subcommands  <CommandIcon(3)/><CommandIcon(4)/> Change Page
+<CommandIcon(23)/> Scroll
+<CommandIcon(8)/> Use  <CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Set to Hotbar
+<CommandIcon(10)/> Select  <CommandIcon(11)/> Register  <CommandIcon(24)/> Scroll
+<CommandIcon(10)/> Return Item
+<CommandIcon(8)/> Select Item
+<CommandIcon(5)/> Scroll
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Select Item
+<CommandIcon(7)/> Move  <CommandIcon(8)/> Select  <CommandIcon(9)/> Cancel
+<CommandIcon(8)/> Remove Item <CommandIcon(11)/> Select Item
+<CommandIcon(10)/> Subcommands  <CommandIcon(9)/> Return
+<CommandIcon(10)/> Subcommands  <CommandIcon(12)/><CommandIcon(13)/> Change Category  <CommandIcon(9)/> Return
+<CommandIcon(10)/> Set to Hotbar
+<CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Equip/Remove Gear
+<CommandIcon(11)/> Randomize
+<CommandIcon(8)/> Select Tincture  <CommandIcon(11)/> Randomize
+<CommandIcon(8)/> Select  <CommandIcon(11)/> Randomize
+<CommandIcon(24)/> Scroll
+<CommandIcon(3)/><CommandIcon(4)/> Move <CommandIcon(8)/> Confirm
+<CommandIcon(11)/> Apply
+<CommandIcon(11)/> Select Item to Deposit
+<CommandIcon(10)/> Subcommands  <CommandIcon(1)/> Select Log  <CommandIcon(11)/> Restore Log Size
+<Gui(17)/> Change Element Size  <CommandIcon(11)/> Hide/Display
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> View Set
+<CommandIcon(8)/> Display Locations
+<CommandIcon(23)/> Scroll Map
+<CommandIcon(23)/> Scroll Map  <CommandIcon(8)/> Fish Guide
+<CommandIcon(1)/> Select Log  <CommandIcon(2)/> Toggle Tabs  <CommandIcon(11)/> Expand Log
+<CommandIcon(1)/> Select Log  <CommandIcon(11)/> Restore Log Size
+<CommandIcon(11)/> Select Item to Deposit
+<CommandIcon(10)/> Undo Changes
+<CommandIcon(10)/> Subcommands <CommandIcon(11)/> View Furnishings
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Inventory<If(Equal(PlayerParameter(105),0))>  <CommandIcon(14)/><CommandIcon(15)/> Toggle Storeroom<Else/></If>
+<CommandIcon(11)/> Move
+<CommandIcon(20)/> Move <CommandIcon(25)/> Rotate <CommandIcon(12)/>＋<CommandIcon(24)/> Zoom In/Out
+<CommandIcon(10)/> Gear Subcommands  <CommandIcon(20)/> Move <CommandIcon(25)/> Rotate  <CommandIcon(12)/>＋<CommandIcon(24)/> Zoom In/Out
+<CommandIcon(10)/> Set to Hotbar
+<CommandIcon(10)/> Subcommands  <CommandIcon(1)/> Select Log  <CommandIcon(2)/> Toggle Tabs
+<CommandIcon(10)/> Subcommands  <CommandIcon(9)/> Back
+<CommandIcon(1)/> Select Log  <CommandIcon(2)/> Toggle Tabs
+<CommandIcon(12)/><CommandIcon(13)/> Cycle Tab
+<CommandIcon(9)/> Chat Input  <CommandIcon(11)/> Expand Log
+<CommandIcon(9)/> Chat Input  <CommandIcon(11)/> Restore Log Size
+<CommandIcon(23)/> Scroll   <CommandIcon(11)/> Switch Type  <CommandIcon(12)/>+<CommandIcon(23)/> Zoom In/Out
+<CommandIcon(10)/> Subcommands
+<CommandIcon(9)/> Back
+<CommandIcon(1)/> Select Log  <CommandIcon(2)/> Toggle Tabs
+<CommandIcon(12)/><CommandIcon(13)/> Select Class
+<CommandIcon(12)/><CommandIcon(13)/> Select Category  <CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Synthesize
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Synthesize
+<CommandIcon(9)/> Target Close Button
+<CommandIcon(9)/> Target Close Button
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Gear Subcommands  <CommandIcon(20)/> Move  <CommandIcon(25)/> Rotate  <CommandIcon(12)/>+<CommandIcon(24)/> Zoom In/Out
+<CommandIcon(23)/> Scroll  <CommandIcon(11)/> Switch Type  <CommandIcon(12)/>+<CommandIcon(23)/> Zoom In/Out <CommandIcon(12)/>+<CommandIcon(13)/> Map Link
+<CommandIcon(23)/> Scroll  <CommandIcon(11)/> Switch Type  <CommandIcon(12)/>＋<CommandIcon(10)/> Toggle Floor  <CommandIcon(12)/>+<CommandIcon(23)/> Zoom In/Out <CommandIcon(12)/>+<CommandIcon(13)/> Map Link
+<CommandIcon(11)/> Select Random Number
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Select Random Word
+<CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Display Rules
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Select Item
+<CommandIcon(9)/> Target Close Button
+––––––––––––\nlua 5.1.4 / MIT License\n––––––––––––\nCopyright (C) 1994-2008 Lua.org, PUC-Rio.\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions: \n\nThe above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n\n\n––––––––––––\nrsa-md5 / RSA Data Security License\n––––––––––––\nCopyright (C) 1991-2, RSA Data Security, Inc. Created 1991. All rights reserved.\n\nLicense to copy and use this software is granted provided that it is identified as the “RSA Data Security, Inc. MD5 Message-Digest Algorithm” in all material mentioning or referencing this software or this function.\n\nLicense is also granted to make and use derivative works provided that such works are identified as “derived from the RSA Data Security, Inc. MD5 Message-Digest Algorithm” in all material mentioning or referencing the derived work.\n\nRSA Data Security, Inc. makes no representations concerning either the merchantability of this software or the suitability of this software for any particular purpose. It is provided “as is” without express or implied warranty of any kind.\n\nThese notices must be retained in any copies of any part of this documentation and/or software. \n\n\n––––––––––––\nSHA-1 (Internet Society)\n––––––––––––\nCopyright (C) The Internet Society (2001). All Rights Reserved.\n\nThis document and translations of it may be copied and furnished to others, and derivative works that comment on or otherwise explain it or assist in its implementation may be prepared, copied, published and distributed, in whole or in part, without restriction of any kind, provided that the above copyright notice and this paragraph are included on all such copies and derivative works. However, this document itself may not be modified in any way, such as by removing the copyright notice or references to the Internet Society or other Internet organizations, except as needed for the purpose of developing Internet standards in which case the procedures for copyrights defined in the Internet Standards process must be followed, or as required to translate it into languages other than English.\n\nThe limited permissions granted above are perpetual and will not be revoked by the Internet Society or its successors or assigns.\n\nThis document and the information contained herein is provided on an “AS IS” basis and THE INTERNET SOCIETY AND THE INTERNET ENGINEERING TASK FORCE DISCLAIMS ALL WARRANTIES, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO ANY WARRANTY THAT THE USE OF THE INFORMATION HEREIN WILL NOT INFRINGE ANY RIGHTS OR ANY IMPLIED WARRANTIES OF MERCHANTABILITY OR FITNESS FOR A PARTICULAR PURPOSE.\n\nAcknowledgement\n\nFunding for the RFC Editor function is currently provided by the Internet Society.\n\n\n––––––––\nzstream.h (zlib)\n––––––––\nCopyright (c) 1997\nChristian Michelsen Research AS\nAdvanced Computing\nFantoftvegen 38, 5036 BERGEN, Norway\nhttp://www.cmr.no\n\nPermission to use, copy, modify, distribute and sell this software and its documentation for any purpose is hereby granted without fee, provided that the above copyright notice appear in all copies and that both that copyright notice and this permission notice appear in supporting documentation. Christian Michelsen Research AS makes no representations about the suitability of this software for any purpose. It is provided “as is” without express or implied warranty.\n\n\n–––\nLIBRARY FOR DUALSHOCK®4 & DualSense™ WIRELESS CONTROLLER\n–––\n“DUALSHOCK” and “DualSense” are registered trademarks or trademarks of Sony Interactive Entertainment Inc.\nLibrary programs for DUALSHOCK®4 and DualSense™ wireless controllers © 2021 Sony Interactive Entertainment Inc.\n–––\n\n\n––––––––––––\nQR Code is a registered trademark of DENSO WAVE INCORPORATED in Japan and in other countries.\n––––––––––––
+<CommandIcon(12)/><CommandIcon(13)/> Select Category
+<CommandIcon(12)/><CommandIcon(13)/> Toggle Phase  <CommandIcon(10)/> Subcommands
+<CommandIcon(12)/><CommandIcon(13)/> Toggle Phase  <CommandIcon(10)/> Subcommands
+<CommandIcon(9)/> Return  <CommandIcon(11)/> Commence Voyage
+<CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Select <CommandIcon(9)/> Close <CommandIcon(11)/> Register
+<CommandIcon(5)/> History  <CommandIcon(12)/> + <CommandIcon(13)/> Paste  <CommandIcon(10)/> Delete<If(PlayerParameter(94))>  <CommandIcon(11)/> <66>2A</66><Else/><Indent/></If>
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Apply Changes and Close
+<CommandIcon(9)/> Apply Changes and Close
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Display Minion List
+<CommandIcon(8)/> Summon
+<CommandIcon(24)/> Scroll
+<CommandIcon(10)/> Set to Hotbar  <CommandIcon(11)/> Edit Minion Hotbar  <CommandIcon(8)/> Summon
+<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Learn Your Structures<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Arcana Stones<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  You and your opponent each have three of these immobile crystals on\n  the playing field. Shatter all of your enemy's Arcana Stones to claim\n  victory.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gates<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  Minions will appear in front of your currently selected gate.\n  Returning minions to a gate area will restore their HP.\n  Minions can still be summoned from a destroyed gate, but they will be\n  unable to exit the gate area. Conversely, minions outside a destroyed\n  gate will be unable to enter.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Search Eye<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  This structure reveals your opponent's minions. If the Search Eye is\n  destroyed, you will only be able to see enemy units that are near\n  your own minions.\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Shield<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  This structure adds defensive strength to Arcana Stones. Destroy the\n  enemy Shield and your opponent's Arcana Stones will be more easily\n  shattered.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Structural Regeneration<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  All structures except for Arcana Stones can only be temporarily\n  destroyed. Their various functions will reactivate at full strength\n  after a certain amount of time has passed.\n  ※Positioning your minions near a destroyed structure will hasten\n  　the reactivation process.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Play to Your Minions' Strengths<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  Each variety of minion is capable of inflicting greater damage against\n  certain structures. Learn each unit's strengths, and pick the right\n  minion for the job!\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Turn the Tide with Special Actions<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  These conditions must be met before a special action can be used:\n  ・Four minions of the same variety are gathered in an action party\n  ・Each minion in the action party has full action points\n   (Action points accumulate over time)\n  To perform a special action, select an individual minion from the\n  action party, and press the Execute Action button on the minion\n  hotbar.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Mastering Traps<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  Some minions will place traps with their special actions. A trap will\n  become armed ten seconds after it has been placed, and it can then\n  be triggered by pressing the Trigger Trap button on the minion\n  hotbar.\n  ※Only one trap can be placed at a time.\n\n<If(GreaterThan(PlayerParameter(80),0))><UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Playing with a <66>02</66><UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Selecting Minions<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  ・Selecting an individual minion\n     <CommandIcon(12)/>＋<CommandIcon(7)/>  : Select minion from party list\n  ・Selecting multiple minions\n     <CommandIcon(11)/>　　　: Activate selection circle and select targeted minions\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Useful Commands<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  ・General\n     <Gui(17)/>　　　: Switch summoning gate\n     <CommandIcon(15)/>　　　: Toggle minion party list display\n     <Gui(16)/>　　　: Select summoning queue\n     <CommandIcon(12)/>＋<Gui(10)/>  : Execute special action\n     <CommandIcon(13)/>＋<CommandIcon(20)/>  : Move ground target pointer\n     <CommandIcon(13)/>＋<Gui(16)/>  : Reset ground target pointer\n     <CommandIcon(18)/>  : Display help\n  ・Minion Selection\n     <CommandIcon(12)/>＋<Gui(8)/>  : Select all minions near currently selected minion\n     <CommandIcon(12)/>＋<Gui(11)/>  : Select all nearby minions of same variety as currently\n　　　　　      selected minion\n     <CommandIcon(12)/>＋<Gui(9)/>  : Select all minions of same variety as currently selected\n　　　　　      minion\n  ・Minimap Controls\n     <CommandIcon(14)/> while pressed : Record map jump point (release button to jump)\n     <CommandIcon(14)/>＋<CommandIcon(23)/>  : Map jump point selection\n     <CommandIcon(14)/>＋<Gui(17)/>  : Restore map jump point defaults\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Mouse Controls<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Selecting Minions<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n   Left-Click : Select individual minion\n   　※Left-clicking on your currently selected minion will select all\n   　nearby minions of the same variety.\n   Left-Click + Drag : Select all minions in the selection square\n<Else/><UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Mouse Controls<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Selecting Minions<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n   Left-Click : Select individual minion\n   　※Left-clicking on your currently selected minion will select all\n   　nearby minions of the same variety.\n   Left-Click + Drag : Select all minions in the selection square\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Playing with a <66>02</66><UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Selecting Minions<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  ・Selecting an individual minion\n     <CommandIcon(12)/>＋<CommandIcon(7)/>  : Select minion from party list\n  ・Selecting multiple minions\n     <CommandIcon(11)/>　　　: Activate selection circle and select targeted minions\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Useful Commands<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  ・General\n     <Gui(17)/>　　　: Switch summoning gate\n     <CommandIcon(15)/>　　　: Toggle minion party list display\n     <Gui(16)/>　　　: Select summoning queue\n     <CommandIcon(12)/>＋<Gui(10)/>  : Execute special action\n     <CommandIcon(13)/>＋<CommandIcon(20)/>  : Move ground target pointer\n     <CommandIcon(13)/>＋<Gui(16)/>  : Reset ground target pointer\n     <CommandIcon(18)/>  : Display help\n  ・Minion Selection\n     <CommandIcon(12)/>＋<Gui(8)/>  : Select all minions near currently selected minion\n     <CommandIcon(12)/>＋<Gui(11)/>  : Select all nearby minions of same variety as currently\n　　　　　      selected minion\n     <CommandIcon(12)/>＋<Gui(9)/>  : Select all minions of same variety as currently selected\n　　　　　      minion\n  ・Minimap Controls\n     <CommandIcon(14)/> while pressed : Record map jump point (release button to jump)\n     <CommandIcon(14)/>＋<CommandIcon(23)/>  : Map jump point selection\n     <CommandIcon(14)/>＋<Gui(17)/>  : Restore map jump point defaults\n</If>\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Keyboard Shortcuts<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n  The following keybinds will be assigned different functions while\n  playing Lord of Verminion.\n<If(Equal(PlayerParameter(75),1))><Else/>  Hotbar 1 - Slots 1 to 12 : Minion hotbar bottom row\n  Hotbar 2 - Slots 1 to 12 : Minion hotbar top row\n  Hotbar 3 - Slot 1 : Execute Action\n  Hotbar 3 - Slot 2 : Trigger Trap\n  Hotbar 3 - Slot 3 : Withdraw Minion\n</If>  Draw/Sheathe Weapon : Switch summoning gate\n  Minion Guide : Battle List
+'<CommandIcon(8)/> Select  <CommandIcon(11)/> Embark  <CommandIcon(24)/> Scroll
+<CommandIcon(8)/>Change Order/Tier  <CommandIcon(10)/> Turn On/Off  <CommandIcon(11)/> Apply
+<CommandIcon(10)/> Subcommands
+<CommandIcon(5)/> Change Order  <CommandIcon(6)/> Change Tier  <CommandIcon(8)/> Confirm  <CommandIcon(9)/> Cancel  <CommandIcon(10)/> Hide  <CommandIcon(11)/> Apply
+<CommandIcon(12)/><CommandIcon(13)/> Select Category  <CommandIcon(8)/> Listen  <CommandIcon(11)/> Set Roll  <CommandIcon(10)/> Subcommands
+<CommandIcon(12)/><CommandIcon(13)/> Select Category  <CommandIcon(8)/> Set Roll  <CommandIcon(11)/> Stop  <CommandIcon(10)/> Subcommands
+<CommandIcon(12)/><CommandIcon(13)/> Select Category  <CommandIcon(8)/> Stop  <CommandIcon(10)/> Subcommands
+<CommandIcon(12)/><CommandIcon(13)/> Select Category  <CommandIcon(8)/> Play  <CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Buyback
+<CommandIcon(10)/> Gear Subcommands
+<CommandIcon(20)/> Move  <CommandIcon(25)/> Rotate  <CommandIcon(12)/>＋<CommandIcon(24)/> Zoom In/Out
+<CommandIcon(10)/> Gear Subcommands  <CommandIcon(20)/> Move  <CommandIcon(25)/> Rotate  <CommandIcon(12)/>＋<CommandIcon(24)/> Zoom In/Out
+<CommandIcon(8)/> Select  <CommandIcon(11)/> Begin  <CommandIcon(24)/> Scroll
+<CommandIcon(12)/><CommandIcon(13)/> Select Category
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands  <CommandIcon(12)/><CommandIcon(13)/> Toggle Lists
+<CommandIcon(8)/> Change Role Order  <CommandIcon(11)/> Apply
+<CommandIcon(5)/> Move  <CommandIcon(8)/> Confirm  <CommandIcon(9)/> Cancel  <CommandIcon(11)/> Apply
+<CommandIcon(10)/> Select  <CommandIcon(11)/> Close Confirmation  <CommandIcon(24)/> Scroll
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Examine
+<CommandIcon(9)/> Close  <CommandIcon(24)/> Scroll
+<CommandIcon(9)/> Close  <CommandIcon(24)/> Scroll
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Confirm  <CommandIcon(9)/> Cancel
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Confirm  <CommandIcon(9)/> Cancel
+<CommandIcon(8)/> Listen  <CommandIcon(11)/> Play  <CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Play  <CommandIcon(11)/> Stop  <CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Stop  <CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Edit Squadron
+<CommandIcon(10)/> Subcommands  <CommandIcon(9)/> Close
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(14)/><CommandIcon(15)/> Toggle Camera  <CommandIcon(18)/> View Menu
+<CommandIcon(8)/> Move to Room  <CommandIcon(10)/> View Apartment Details
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(23)/> Scroll  <CommandIcon(12)/>＋<CommandIcon(23)/> Zoom  <CommandIcon(13)/> Toggle Camera
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Toggle Environment
+<CommandIcon(9)/> Close  <CommandIcon(24)/> Scroll
+<CommandIcon(12)/><CommandIcon(13)/> Select Category  <CommandIcon(8)/> Add  <CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Equipment Subcommands
+<CommandIcon(10)/> Equipment Subcommands  <CommandIcon(20)/> Move  <CommandIcon(25)/> Rotate  <CommandIcon(12)/>＋<CommandIcon(24)/> Zoom
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Set to Hotbar  <CommandIcon(8)/> Execute Action
+<CommandIcon(8)/> Register in Additional PvP Actions
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/>Select
+<CommandIcon(3)/><CommandIcon(4)/> Move <CommandIcon(8)/> Confirm
+<CommandIcon(23)/> Scroll  <CommandIcon(11)/> Switch Type  <CommandIcon(12)/>＋<CommandIcon(10)/> Toggle Floor  <CommandIcon(12)/>+<CommandIcon(23)/> Zoom
+<CommandIcon(8)/> Add PvP Trait
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands
+<CommandIcon(9)/> Give Up
+<CommandIcon(9)/> Target Close Button
+<CommandIcon(5)/> Scroll  <CommandIcon(9)/> Close
+<CommandIcon(11)/> Edit Squadron
+<CommandIcon(8)/> Retrieve Online Status  <CommandIcon(10)/> Subcommands
+When using the performance actions, you are strictly prohibited from performing the music of any third parties. You may record and upload your performance and hereby agree to license such recordings to us for use by Square Enix or others in accordance with the terms of the “FINAL FANTASY XIV Material Usage License”.
+<CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Start/Abandon
+<CommandIcon(11)/> Start/Retry  <CommandIcon(10)/> Close
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Select Item
+<CommandIcon(7)/> Move  <CommandIcon(8)/> Confirm  <CommandIcon(9)/> Cancel
+<CommandIcon(10)/>Subcommands  <CommandIcon(9)/> Return
+<CommandIcon(10)/>Subcommands  <CommandIcon(9)/> Return
+<CommandIcon(10)/>Subcommands  <CommandIcon(12)/><CommandIcon(13)/>Change Category  <CommandIcon(9)/> Return
+<CommandIcon(11)/> Apply
+<CommandIcon(8)/> Affix Magicite　<CommandIcon(10)/> Remove Magicite
+<CommandIcon(11)/> Change Target   <CommandIcon(10)/> Subcommands
+<CommandIcon(9)/><CommandIcon(11)/> Change Target   <CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(9)/> Return to Plate
+<CommandIcon(10)/> Subcommands　<CommandIcon(9)/> Return to Plate
+<CommandIcon(10)/> Subcommands  <CommandIcon(20)/> Move  <CommandIcon(25)/> Rotate  <CommandIcon(12)/>＋<CommandIcon(24)/> Zoom
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands
+<CommandIcon(9)/> Close
+<CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Check All On/Off
+<CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Remove Item  <CommandIcon(11)/> Select Item to Donate
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands  <CommandIcon(9)/> Return
+<CommandIcon(24)/> Scroll
+<CommandIcon(10)/><CommandIcon(8)/> Subcommands
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Move Favorite
+<CommandIcon(11)/> Select Item to Donate
+<CommandIcon(8)/> Summon/Dismiss  <CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Edit Minion Hotbar
+<CommandIcon(8)/> Summon/Dismiss  <CommandIcon(10)/> Subcommands <CommandIcon(11)/> Move
+<CommandIcon(7)/> Move  <CommandIcon(11)/><CommandIcon(8)/> Confirm  <CommandIcon(9)/> Cancel
+<CommandIcon(5)/> History  <CommandIcon(12)/> + <CommandIcon(13)/> Paste<If(PlayerParameter(94))>  <CommandIcon(11)/> <66>2A</66><Else/><Indent/></If>
+<CommandIcon(5)/> Move  <CommandIcon(8)/> Summon/Dismiss  <CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Execute  <CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Execute  <CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Move
+<CommandIcon(7)/> Move  <CommandIcon(11)/><CommandIcon(8)/> Confirm  <CommandIcon(9)/> Cancel
+<CommandIcon(5)/> History  <CommandIcon(12)/> + <CommandIcon(13)/> Paste<If(PlayerParameter(94))>  <CommandIcon(11)/> <66>2A</66><Else/><Indent/></If>
+<CommandIcon(5)/> Move  <CommandIcon(8)/> Execute  <CommandIcon(10)/> Subcommands
+<CommandIcon(7)/> Move  <CommandIcon(11)/><CommandIcon(8)/><CommandIcon(10)/> Confirm  <CommandIcon(9)/> Cancel
+<CommandIcon(8)/> Summon/Dismiss  <CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> New Letter
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Accept
+<CommandIcon(8)/> Add to Active Actions
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Assign New Slot
+<CommandIcon(7)/> Move  <CommandIcon(8)/> Confirm  <CommandIcon(9)/> Cancel
+<CommandIcon(9)/> Close
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Set  <CommandIcon(9)/> Manipulate  <CommandIcon(11)/> Logos Actions
+<CommandIcon(8)/> Enable  <CommandIcon(11)/> Close
+<CommandIcon(11)/> Select Logogram  <CommandIcon(10)/> Subcommands
+<CommandIcon(10)/><CommandIcon(8)/> Subcommands
+<CommandIcon(10)/> Subcommands  <CommandIcon(9)/><CommandIcon(11)/> Manipulate
+<CommandIcon(11)/> Select Logogram  <CommandIcon(9)/> Close
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(8)/><CommandIcon(10)/> View Tag
+<CommandIcon(8)/><CommandIcon(10)/> View Tag
+<CommandIcon(10)/> Delete<If(PlayerParameter(94))>  <CommandIcon(11)/> <66>2A</66><Else/><Indent/></If>
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands
+<CommandIcon(8)/>Execute Action  <CommandIcon(10)/>Set to Hotbar  <CommandIcon(11)/> Edit Hotbar
+<CommandIcon(8)/>Execute Action  <CommandIcon(10)/>Set to Hotbar
+<CommandIcon(8)/>Execute Action  <CommandIcon(10)/>Set to Hotbar
+<CommandIcon(12)/><CommandIcon(13)/> Toggle Stage Info
+<CommandIcon(8)/> Confirm  <CommandIcon(11)/> Return to Home World  <CommandIcon(24)/> Scroll
+<CommandIcon(8)/> Confirm  <CommandIcon(11)/> Return to Home World
+<CommandIcon(10)/> Change Calls  <CommandIcon(11)/> Toggle Support Features
+<CommandIcon(8)/> Retrieve Online Status  <CommandIcon(10)/> Subcommands  <CommandIcon(9)/> Return
+<CommandIcon(12)/><CommandIcon(13)/> Toggle Act Info  <CommandIcon(8)/> Confirm Enemy's Vulnerabilities
+<CommandIcon(8)/> Confirm  <CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Select  <CommandIcon(10)/> Subcommands
+<CommandIcon(5)/> Scroll
+<CommandIcon(8)/> Select Item
+<CommandIcon(8)/> Add/Remove Party Member
+<CommandIcon(10)/>Subcommands  <CommandIcon(8)/> Add/Remove Party Member
+<CommandIcon(8)/> Toggle On/Off  <CommandIcon(10)/> Toggle Others On/Off  <CommandIcon(11)/> Filter
+<CommandIcon(9)/> Close <CommandIcon(24)/> Scroll
+<CommandIcon(8)/> Select <CommandIcon(9)/> Close <CommandIcon(11)/> Register <CommandIcon(24)/> Scroll
+<CommandIcon(8)/> To Details  <CommandIcon(24)/> Scroll  <CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/>Subcommands  <CommandIcon(11)/>Enable/Disable Quick Gathering
+<CommandIcon(8)/> View Details  <CommandIcon(24)/> Scroll <CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands  <CommandIcon(12)/><CommandIcon(13)/> Change Page
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Set to Hotbar  <CommandIcon(8)/> Execute Action
+<CommandIcon(24)/> Scroll
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Return  <CommandIcon(9)/> Close
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Select
+<CommandIcon(11)/> Apply
+<CommandIcon(10)/> Subcommands <CommandIcon(12)/><CommandIcon(13)/> Change Page
+<CommandIcon(10)/> Subcommands
+<CommandIcon(9)/> Return to Toy Chest
+<CommandIcon(9)/> Target Close Button
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands  <CommandIcon(9)/> Back
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Execute
+<CommandIcon(8)/> Use  <CommandIcon(11)/> Return
+<CommandIcon(7)/> Move  <CommandIcon(8)/> Turn Panel
+<CommandIcon(8)/> Move to Lost Finds Holster  <CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Manage Lost Finds Holster
+<CommandIcon(8)/> Use  <CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Return
+<CommandIcon(8)/> Move to Lost Finds Cache  <CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Manage Lost Finds Cache
+<CommandIcon(11)/> Return
+<CommandIcon(11)/> Manage Lost Finds Cache
+<CommandIcon(11)/> Recommended
+<CommandIcon(9)/> Close
+<CommandIcon(24)/> Scroll
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands  <CommandIcon(8)/> Exchange
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Display Map
+<CommandIcon(11)/> Quick Scroll <CommandIcon(10)/> Subcommands
+<CommandIcon(5)/> History <CommandIcon(12)/> + <CommandIcon(13)/> Paste <CommandIcon(10)/> Delete<If(PlayerParameter(94))>  <CommandIcon(11)/> <66>2A</66><Else/><Indent/></If>
+<CommandIcon(8)/> Claim Rewards <CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(12)/><CommandIcon(13)/> Select Class <CommandIcon(10)/> Subcommands
+<CommandIcon(12)/><CommandIcon(13)/> Select Class  <CommandIcon(8)/> Open Map
+<CommandIcon(5)/> Select Destination <CommandIcon(8)/> Teleport <CommandIcon(11)/> Previous Location <CommandIcon(23)/> Navigate Map
+<CommandIcon(23)/> Scroll <CommandIcon(7)/> Return to List <CommandIcon(11)/> Previous Location
+<CommandIcon(23)/> Scroll <CommandIcon(8)/> Teleport <CommandIcon(11)/> Previous Location <CommandIcon(7)/> Return to List
+<CommandIcon(10)/> Cycle Between Roles <CommandIcon(8)/> Specify Class/Job  <CommandIcon(11)/> Execute Search
+<CommandIcon(10)/> Select/Deselect All  <CommandIcon(11)/> Execute Search
+<CommandIcon(10)/> Toggle Role or Single Class/Job
+<CommandIcon(10)/> Toggle Area or Region
+<CommandIcon(11)/> Select and Close
+<CommandIcon(23)/> Scroll <CommandIcon(11)/> Switch Type <CommandIcon(12)/>＋<CommandIcon(10)/> Toggle Floor <CommandIcon(12)/>＋<CommandIcon(23)/> Zoom <CommandIcon(8)/> Teleport
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Register  <CommandIcon(24)/> Scroll
+<CommandIcon(9)/> Return to List  <CommandIcon(24)/> Scroll
+<CommandIcon(10)/> Subcommands  <CommandIcon(24)/> Scroll
+<CommandIcon(24)/> Scroll
+<CommandIcon(8)/><CommandIcon(11)/> Preview  <CommandIcon(10)/> Subcommands  <CommandIcon(20)/> Move  <CommandIcon(25)/> Rotate  <CommandIcon(12)/>＋<CommandIcon(24)/> Zoom
+<CommandIcon(11)/> Confirm and Register  <CommandIcon(10)/> Party Selection
+<CommandIcon(8)/> Change/Remove Members  <CommandIcon(9)/> End Selection
+Trust
+You may challenge previously completed main scenario dungeons of level 71 and above with a party of <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>NPC avatars<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Avatars will gain EXP and level up in accordance with their duty participation.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>※When using Trust, coffers found in the duty will contain fewer items. In addition, some enemies will no longer drop rewards.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Glamours
+The glamour system will be unlocked for NPC avatars who have attained level 80. Use the <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Glamour<UIGlow>01</UIGlow><UIForeground>01</UIForeground> icons or subcommand from the party selection window to adjust character appearances.
+Avatar Restrictions
+It should be noted that certain avatars may not be permitted to accompany you into some instanced dungeons.
+Entering Dungeons
+You may challenge a dungeon via two different methods: by calling upon the <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>support of trusty NPCs<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, or by forming a party <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>with other players<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Player parties may be preformed or assigned via the Duty Finder. No matter what method you choose, the duty that awaits will offer comparable difficulty and experience.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>※When challenging a duty with NPCs, coffers will contain fewer items. In addition, some enemies will no longer drop rewards.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Duty Support
+By choosing <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty Support<UIGlow>01</UIGlow><UIForeground>01</UIForeground> under <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty<UIGlow>01</UIGlow><UIForeground>01</UIForeground> in the main menu, or by accessing the entrance of any applicable duty, you can summon a <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>team of NPC allies<UIGlow>01</UIGlow><UIForeground>01</UIForeground> to assist you. NPC parties will be <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>automatically balanced<UIGlow>01</UIGlow><UIForeground>01</UIForeground> to suit your current class or job. Once you have made your preparations, select <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Register for Duty<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, and ready yourself for battle!
+Commencing Duty
+Once you have registered and your duty is available, a prompt window indicated by a <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>notification sound<UIGlow>01</UIGlow><UIForeground>01</UIForeground> will appear. Begin duty by selecting <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Commence<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>※Please note that if you do not commence duty within the time limit, your registration will be automatically withdrawn, and you must start the process over.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+What Next?
+Over the course of your adventures, the number of duties available to you will gradually increase. Should you encounter a duty for which NPC support is not available, access the <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty Finder<UIGlow>01</UIGlow><UIForeground>01</UIForeground> to team up with other players instead. You may also rechallenge previously cleared duties by using either the <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty Finder<UIGlow>01</UIGlow><UIForeground>01</UIForeground> or <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty Support<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, both accessible via <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty<UIGlow>01</UIGlow><UIForeground>01</UIForeground> in the main menu.
+Party Selection
+When challenging main scenario duties of level 71 and above, you may choose your favorite <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>support NPCs<UIGlow>01</UIGlow><UIForeground>01</UIForeground> with which to form a party. Click on a member of your current party to see all <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>members available for selection<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands
+Duty Finder
+The <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty Finder<UIGlow>01</UIGlow><UIForeground>01</UIForeground> allows you to challenge dungeons and other duties with a <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>party of other players<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. You may access it via <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty<UIGlow>01</UIGlow><UIForeground>01</UIForeground> in the main menu, or by choosing the appropriate option at the entrance of any duty.
+Duty Registration
+Enter dungeons and other duties via the <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty Finder<UIGlow>01</UIGlow><UIForeground>01</UIForeground> by choosing your desired duty, then selecting <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Join<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. You will then be automatically matched with compatible players destined for the same duty.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>※You may register for up to five duties at one time.\n※Duties marked by a lock symbol require certain conditions to be met before becoming accessible.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Duty Status
+When you register for a duty, it will appear along with an icon in your duty list. You may check <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>duty status<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, including matching progress and approximate waiting times, by selecting this entry.
+Commencing Duty
+Once you have been successfully matched with other players, a prompt window indicated by a <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>notification sound<UIGlow>01</UIGlow><UIForeground>01</UIForeground> will appear. Begin duty by selecting <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Commence<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>※Please note that if you do not commence duty within the time limit, your registration will be automatically withdrawn, and you must start the process over.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+What Next?
+Over the course of your adventures, the number of duties available to you will gradually increase. Many duties can be cleared via both the <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty Finder<UIGlow>01</UIGlow><UIForeground>01</UIForeground> and <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty Support<UIGlow>01</UIGlow><UIForeground>01</UIForeground> systems, so it's worth familiarizing yourself with both. You may also rechallenge previously cleared dungeons by accessing <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty Finder<UIGlow>01</UIGlow><UIForeground>01</UIForeground> or <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty Support<UIGlow>01</UIGlow><UIForeground>01</UIForeground> via <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty<UIGlow>01</UIGlow><UIForeground>01</UIForeground> in the main menu.
+<CommandIcon(20)/> Move <CommandIcon(25)/> Rotate <CommandIcon(12)/>＋<CommandIcon(24)/> Zoom In/Out
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+Playback Controls
+※Keyboard/Mouse settings listed are default.\n<If(Equal(PlayerParameter(75),0))>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Move Camera<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(20)/> Stick/[W, A, S, D] Keys (Movement)\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Reset Camera<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<Gui(16)/> Button/[Z] Key (Draw/Sheathe Weapon)\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Change Target Character<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(7)/> Buttons/[<If(Equal(PlayerParameter(78),3))>tab, shift+tab<Else/>Tab, Shift+Tab</If>] Keys\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Pause/Play<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(11)/> Button/[<If(Equal(PlayerParameter(78),3))>space bar<Else/>Space Bar</If>] (Jump)\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Open/Close Controls<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(10)/> Button/[R] Key or  Button (Auto Run)<Else/>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Move Camera<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n[W, A, S, D] Keys (Movement)/<CommandIcon(20)/> Stick\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Reset Camera<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n[Z] Key (Draw/Sheathe Weapon)/<Gui(16)/> Button\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Change Target Character<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n[<If(Equal(PlayerParameter(78),3))>tab, shift+tab<Else/>Tab, Shift+Tab</If>] Keys/<CommandIcon(7)/> <If(Equal(PlayerParameter(106),99))>D-pad<Else/>Directional Buttons</If>\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Pause/Play<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n[<If(Equal(PlayerParameter(78),3))>space bar<Else/>Space Bar</If>] (Jump)/<CommandIcon(11)/> Button\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Open/Close Controls<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n[R] Key or  Button (Auto Run)/<CommandIcon(10)/> Button</If>
+Recording Duties
+The following conditions must be met to use the Duty Recorder:\n　1. Recorder is enabled.\n　2. Current duty is available for recording.\n　3. Parties meet minimum size requirements.\n　4. Record ready check has been executed.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>1. Recorder settings are enabled<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nRecorder settings can be adjusted under <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Duty Recorder<UIGlow>01</UIGlow><UIForeground>01</UIForeground> in the main menu.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>2. Current duty is available for recording<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nNot all duties are available for recording.\nRecordable duties are marked with a special icon.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>3. Parties meet minimum size requirements<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDuties undertaken by undersized parties cannot be recorded.\n※This includes parties formed via the Duty Finder.\n※Duties with the unrestricted party setting enabled cannot be recorded, even if minimum party size requirements are met.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>4. Record ready check has been executed<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nApproval from all party members is required before recording can begin.\n※Record ready checks must be performed within 5 minutes of commencing a duty.\n\nOnly 3 records may be saved at once. Oldest records will be overwritten.\n※Up to 2 records can be protected at once.
+Viewing Recorded Duties
+The following conditions must be met to view duty records:\n　1. You are in an inn room.\n　2. Recorded duty is from the most recent game version.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>1. You are in an inn room<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDuty playback is only available in inn rooms.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>2. Recorded duty is from the most recent game version<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nThis includes both major updates and minor hotfixes.\nRecordings will become inaccessible after applying the newest data patch.
+Playback Controls
+※Keyboard/Mouse settings listed are default.\n<If(Equal(PlayerParameter(75),0))>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Move Camera<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(20)/> Stick/[W, A, S, D] Keys (Movement)\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Reset Camera<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<Gui(16)/> Button/[Z] Key (Draw/Sheathe Weapon)\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Change Target Character<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(7)/> Buttons/[<If(Equal(PlayerParameter(78),3))>tab, shift+tab<Else/>Tab, Shift+Tab</If>] Keys\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Pause/Play<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(11)/> Button/[<If(Equal(PlayerParameter(78),3))>space bar<Else/>Space Bar</If>] (Jump)\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Open/Close Controls<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n<CommandIcon(10)/> Button/[R] Key or  Button (Auto Run)<Else/>\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Move Camera<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n[W, A, S, D] Keys (Movement)/<CommandIcon(20)/> Stick\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Reset Camera<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n[Z] Key (Draw/Sheathe Weapon)/<Gui(16)/> Button\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Change Target Character<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n[<If(Equal(PlayerParameter(78),3))>tab, shift+tab<Else/>Tab, Shift+Tab</If>] Keys/<CommandIcon(7)/> <If(Equal(PlayerParameter(106),99))>D-pad<Else/>Directional Buttons</If>\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Pause/Play<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n[<If(Equal(PlayerParameter(78),3))>space bar<Else/>Space Bar</If>] (Jump)/<CommandIcon(11)/> Button\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Open/Close Controls<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n[R] Key or  Button (Auto Run)/<CommandIcon(10)/> Button</If>
+Functions
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Pause<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nTemporarily stop playback.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Chapter Selection<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nStart playback at the position selected.\n※Depending on chapter position, playback may not be instantaneous.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Next Chapter<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSkip to the next available chapter.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Previous Chapter<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nSkip to the previous chapter.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>HUD Display<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nToggle on/off on-screen UI elements.\n※Settings are saved for next playback.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Focus Target<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nDisplays focus target information for the selected target.\n\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Exit<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nExit playback.
+<CommandIcon(10)/> Subcommands
+<CommandIcon(24)/> Scroll
+<CommandIcon(8)/> Open  <CommandIcon(24)/> Scroll
+<CommandIcon(24)/> Scroll
+<CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Release Minion  <CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Move
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands  <CommandIcon(24)/> Scroll
+<CommandIcon(5)/> Move  <CommandIcon(8)/> Release Minion  <CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Release Minion  <CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommand <CommandIcon(11)/> Multiple Select
+<CommandIcon(8)/> Commend Player
+<CommandIcon(24)/> Scroll
+<CommandIcon(11)/> Claim Reward <CommandIcon(24)/> Scroll
+<CommandIcon(10)/> Subcommands <CommandIcon(24)/> Scroll
+<CommandIcon(11)/> Claim Reward <CommandIcon(10)/> Subcommands <CommandIcon(24)/> Scroll
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Confirm
+<CommandIcon(10)/> Set to Hotbar  <CommandIcon(12)/><CommandIcon(13)/> Change Page
+<CommandIcon(12)/><CommandIcon(13)/> Change Page
+<CommandIcon(8)/> Display Locations
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(18)/> Finish Placing Furnishing Glamours
+<Gui(13)/>+<Gui(20)/> Move <CommandIcon(14)/><CommandIcon(15)/> Rotate <CommandIcon(10)/> Subcommands <CommandIcon(11)/> <If(IntegerParameter(1))>Enable Grid Snap<Else/>Disable Grid Snap</If>
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Registered Glamours List
+<CommandIcon(10)/> Subcommands  <CommandIcon(11)/> Inventory<If(Equal(PlayerParameter(105),0))>  <CommandIcon(14)/><CommandIcon(15)/> Toggle Registered/Placed Glamours<Else/></If>
+<CommandIcon(11)/> Apply
+<CommandIcon(10)/> Subcommands <CommandIcon(11)/> <If(IntegerParameter(1))>Enable Grid Snap<Else/>Disable Grid Snap</If>
+<CommandIcon(10)/> Subcommands
+<CommandIcon(18)/> Quit Coloring
+<CommandIcon(18)/> Finish Placing Furnishings
+<Gui(13)/>+<Gui(20)/> Move <CommandIcon(14)/><CommandIcon(15)/> Rotate <CommandIcon(11)/><If(IntegerParameter(1))>Enable Grid Snap<Else/>Disable Grid Snap</If>
+<CommandIcon(11)/><If(IntegerParameter(1))>Enable Grid Snap<Else/>Disable Grid Snap</If>
+<CommandIcon(8)/> Select
+<CommandIcon(10)/> Subcommands <CommandIcon(8)/> Equip
+<CommandIcon(11)/> Enable/Disable Quick Gathering
+<CommandIcon(11)/> Synthesize
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Apply
+<CommandIcon(24)/> Scroll
+<CommandIcon(24)/> Scroll
+<CommandIcon(24)/> Scroll
+<CommandIcon(10)/> Subcommands
+<CommandIcon(10)/> Display Map
+<CommandIcon(8)/> Open/Close Preview  <CommandIcon(11)/> Preview  <CommandIcon(20)/> Move  <CommandIcon(25)/> Rotate  <CommandIcon(12)/>＋<CommandIcon(24)/> Zoom In/Out
+<CommandIcon(11)/> Apply
+<CommandIcon(10)/> Subcommand
+<CommandIcon(8)/> Confirm <CommandIcon(12)/><CommandIcon(13)/> Select Data Center <CommandIcon(11)/> Return to Home World <CommandIcon(24)/> Scroll
+<CommandIcon(8)/> Confirm <CommandIcon(12)/><CommandIcon(13)/> Select Data Center <CommandIcon(11)/> Return to Home World
+<CommandIcon(8)/><CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Details <CommandIcon(10)/> Subcommands
+<CommandIcon(11)/> Team Composition
+<CommandIcon(11)/><CommandIcon(9)/> Board Layout <CommandIcon(10)/> Subcommands
+<CommandIcon(8)/> Sell <CommandIcon(10)/> Subcommands <CommandIcon(11)/> Inventory
+<CommandIcon(10)/> Subcommands <CommandIcon(11)/> Inventory
+<CommandIcon(11)/><CommandIcon(9)/> Return
+<CommandIcon(11)/> Inventory
+<CommandIcon(11)/> Details
+<CommandIcon(11)/><CommandIcon(9)/> Board Layout
+<CommandIcon(8)/> Toggle On/Off  <CommandIcon(10)/> Toggle Others On/Off  <CommandIcon(11)/> Filter
+Report could not be sent.\nPlease try again.
+Fellowships
+Fellowships are gatherings of players who share common interests. With up to 1,000 members permitted in each fellowship, they provide an excellent way to connect and socialize with like-minded adventurers.\n\nAnyone can create their own fellowship or become a member of another. Fellowships are cross-world, and you can belong to a maximum of ten at any given time.\n\nTo search for fellowships that are currently recruiting, select <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Social<UIGlow>01</UIGlow><UIForeground>01</UIForeground> from the <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>main menu<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, and then <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Fellowship Finder<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n\nEach fellowship is led by a master, who can grant administrative rights to other members to assist them. The master role automatically falls to the fellowship's founder, but it can also be transferred to another.\n\nJoin a fellowship or create your own, and gain access to its myriad benefits!
+General Tab
+■Message of the Day\nLeave a message for fellowship members to see, be it a motto, an announcement, or something random. Messages can be posted by the master and admin members.\n\n■Poll\nPolls can be created by the fellowship master and admin members. All members are eligible to cast one vote per poll.\n\n■Notices\nPost up to five notices at a time. This feature is available only to the fellowship master and admin members.
+Message Board Tab
+All fellowship members can post comments to the message board.\n\nUp to 100 comments are displayed, with the oldest being deleted first. The fellowship master and admin members can delete comments at any time.\n\n* Characters on the free trial cannot post to the message board during their first 14 days as a fellowship member.
+Members Tab
+Displays the list of fellowship members. Here you can carry out various administrative tasks such as appointing admin members and transferring master privileges.\n\nIt is also possible to blacklist players. Doing so removes them from the fellowship and prevents them from rejoining in the future.
+Other Functions
+■Settings\nThis menu is accessible only to the master. Here you can rename the fellowship, set the fellowship's activities, manage the blacklist, and disband the fellowship. \n\n■Recruitment\nUnder this menu, you can recruit new members to the fellowship. Recruitment ends either when the target is reached, one week has elapsed, or the recruiter chooses to cancel the process. \n\n■Admin\nThe master can appoint admin members to assist in the management of the fellowship. Master privileges can only be transferred to an admin member. Furthermore, in order for the master to leave their fellowship, they must transfer their privileges first.
+Fellowship Finder
+This menu displays the fellowships that are currently recruiting members, with the option to filter by activities and language.
+Important Information
+<UIForeground>F20202</UIForeground>■Performance Actions: Important Information<UIForeground>01</UIForeground>\nWhen using the performance actions, you are strictly prohibited from performing the music of any third parties. You may record and upload your performance and hereby agree to license such recordings to us for use by Square Enix or others in accordance with the terms of the “FINAL FANTASY XIV Material Usage License”.
+Ensemble Mode
+<UIForeground>F20202</UIForeground>■Overview<UIForeground>01</UIForeground>\nEnsemble mode makes it easier for you and your party members to play in sync for the benefit of your audience.\n\n<UIForeground>F20202</UIForeground>■Playback Differences between Performance and Ensemble Mode<UIForeground>01</UIForeground>\nWhen ensemble mode is enabled, all party members will be heard in sync by players in the vicinity, but there will be a delay between the inputs and the sounds being heard by those performing, according to the playback type.\nThose who select “Self Only” will only hear their own instrument, while “All Members” plays the instruments of all members with an increased delay.\n※“Playback Type” can be found in ensemble mode's settings menu.\n\n<UIForeground>F20202</UIForeground>■Entering Ensemble Mode<UIForeground>01</UIForeground>\nFollow the steps below to enter ensemble mode.\n 1. Select “Ensemble Ready Check” from the metronome menu.\n 2. With “Enter Ensemble Mode” enabled, select Begin.\n 3. Once all party members have responded to the ready check, you will enter ensemble mode.\n\n<UIForeground>F20202</UIForeground>■Ensemble Mode Requirements<UIForeground>01</UIForeground>\nEnsemble mode can only be used if the following conditions have been met:\n 1. The party leader is using Performance mode.\n 2. All party members are in an area where Performance actions can be used. Ensemble mode cannot be used in inn rooms or Grand Company barracks.\n 3. Each area has a limit on the number of ensembles that can be present at any given time. If this limit has been reached, you will not be able to use ensemble mode in that area.\n
+Performance Assistance
+<UIForeground>F20202</UIForeground>■Performance Assistance<UIForeground>01</UIForeground>\nThis feature helps you to play along with a number of songs, with the timings and key presses displayed as you perform.\n\n<UIForeground>F20202</UIForeground>■Using Performance Assistance<UIForeground>01</UIForeground>\nFollow the steps below to use Performance Assistance.\n 1. Select Performance Assistance from the Performance menu.\n 2. Select a song.\n 3. You may select the playback speed and whether or not to use a metronome.\n\n<UIForeground>F20202</UIForeground>■Important<UIForeground>01</UIForeground>\nIf a party member initiates an ensemble mode ready check while you are using Performance Assistance, a “No” response will be sent automatically. For this reason, it is not advisable to use Performance Assistance while in a party.\n
+<UIForeground>08</UIForeground><UIGlow>04</UIGlow>The rules of engagement on the Bozjan southern front are different than what you will have encountered before. The following pages contain a detailed explanation of what you may expect on the battlefield.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n\n<UIForeground>0F</UIForeground>Read and understand them well if you would gain the upper hand over the Empire's IVth Legion.<UIForeground>01</UIForeground>
+<UIForeground>08</UIForeground><UIGlow>04</UIGlow>■Level Sync<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n\nThough it is possible to join the Bozjan southern front beginning at level 71, all players will be synced to level 80 while in duty. Item level will also be synced accordingly.\n\n<UIForeground>0F</UIForeground>* All job actions unlocked through level 80 will also be available while in duty.<UIForeground>01</UIForeground>
+<UIForeground>08</UIForeground><UIGlow>04</UIGlow>■Resistance Rank<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n\nAll players are subject to a separate leveling system while at the front, indicated by their “Resistance rank.” Performing admirably in large-scale battles such as skirmishes and critical engagements will increase your “mettle”─akin to experience points.\n\n<UIForeground>0F</UIForeground>* Simply defeating imperial troops and beasts is not enough to prove your mettle─you must participate in successful military operations.<UIForeground>01</UIForeground>
+If you demonstrate sufficient mettle upon reporting to the Resistance commander, your Resistance rank will climb. Those of higher rank will gain access to more areas of the front, as well as additional quests.\n\n<UIForeground>0F</UIForeground>* Your Resistance rank will not increase unless authorized by the commander, so don't forget to report for inspection!<UIForeground>01</UIForeground>
+<UIForeground>08</UIForeground><UIGlow>04</UIGlow>■Job Leveling<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n\nUpon successful completion of a military operation, you will gain regular experience points in addition to mettle. This experience will be applied to your job level as normal, so it is recommended that you consider using a job that has not yet reached level 80 to take advantage of experience point gains.
+<UIForeground>08</UIForeground><UIGlow>04</UIGlow>■But Wait...<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\n\nMore information is available from Sjeros in Gangos and your Resistance comrades at the southern front, so don't hesitate to converse with them!
+Collectables
+The higher an item's collectability, the more attractive it is to certain NPCs who are seeking to purchase or trade for them. It should be noted, however, these items must meet a certain collectability threshold before they will be accepted by NPCs.
+The Collectables Interface
+Selecting a collectable item in the gathering window will open the collectables interface. Here you can try to improve the item's collectability rating before adding it to your inventory.
+Increasing Collectability
+Techniques such as <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Scour<UIGlow>01</UIGlow><UIForeground>01</UIForeground> can be employed to increase the collectability of an item. It should be noted, however, the gathering point's <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>integrity<UIGlow>01</UIGlow><UIForeground>01</UIForeground> is diminished by the use of such actions. Integrity is also reduced when gathering items. One must be mindful of their actions to ensure integrity still remains after reaching a suitable collectability rating.
+Collectable Actions
+There are three key actions used to raise collectability, each of which reduces the gathering point's integrity by one.\n\nScour\nIncreases collectability by a fixed amount determined by your gathering rating.\n\nBrazen Prospector / Brazen Woodsman\nIncreases collectability by a random amount that may be lower or significantly higher than Scour. A potentially efficient option when gathering in a location where your desired item can be found in abundance.\n\nMeticulous Prospector / Meticulous Woodsman\nIncreases collectability by a fixed amount lower than Scour. However, there is chance integrity is unaffected. A good option when you're certain your next action will reach the desired collectability rating.
+Gathering Collectables
+When the item reaches a sufficient collectability rating, use the <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Collect<UIGlow>01</UIGlow><UIForeground>01</UIForeground> action to gather the item and add it to your inventory. Be mindful, however, that the integrity of the gathering spot is reduced by one for every item gathered. When its integrity reaches zero, no more items can be gathered.\n\n※You may fail to gather an item if its gathering rate is not 100%.
+Improving Collectability
+The effectiveness of collectable actions such as Scour can be enhanced further by first using <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Scrutiny<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. While this action does not affect the gathering point's integrity, it does cost GP. A higher perception rating will increase the potency of this action.
+Collector's Intuition
+When using collectable actions, there is a chance to trigger <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Collector's Intuition<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, granting a bonus to collectability. The chance of triggering this bonus increases with a higher perception rating.\n\n※You may also increase the chance of triggering this bonus by using Collector's Focus.
+Collector's Standard
+When using collectable actions, there is a chance you will be granted the effect of <UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>Collector's Standard<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. While under this effect, the potency of brazen and meticulous actions is increased significantly.
+Other Actions
+Raising collectability should not be your only focus when gathering collectables. Actions that increase gathering rate, as well as those that grant additional gathering attempts or restore integrity, are also essential to procure as many collectables as possible. Careful planning and effective use of all actions is the key to success for accomplished Disciples of the Land.
+Prime and Sublime Collectables
+Prime collectable items that have reached maximum collectability will, on occasion, yield exceedingly rare items from aetherial reduction.\n\nMoreover, these prime collectables may also become sublime when they are gathered with maximum collectability, which guarantees a yield of rare items from aetherial reduction.\n\nA higher gathering rate increases your chances of a prime collectable becoming sublime.
+Collectability
+The collectability of an item is another means of measuring its intrinsic quality.\n\nCollectability required to deliver an item can be confirmed at the top right of the interface.\n\nWhen breaking down items via aetherial reduction, this rating indicates the collectability required to obtain items other than crystals.
+Entering V&C Dungeons
+You can enter a variant or criterion dungeon via the V&C Dungeon Finder window, which is accessed by speaking with the NPC at the dungeon entrance, or by selecting the option from <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Duty<UIGlow>01</UIGlow><UIForeground>01</UIForeground> in the main menu.\n\nThis window features all the necessary information regarding dungeon entry, as well as the dungeon-specific settings.
+Variant Dungeons
+The difficulty of a <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>variant dungeon<UIGlow>01</UIGlow><UIForeground>01</UIForeground> is automatically adjusted to provide a challenge for parties of between one to four players. Victory will require effort and attention, but it is entirely possible to complete these dungeons alone. \n\nIf you wish to enter as a solo player or with your current party members, be sure to uncheck the <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Enable party matching<UIGlow>01</UIGlow><UIForeground>01</UIForeground> option (disabled by default). Conversely, enabling this option will match you with other adventurers to tackle the dungeon in a four-player party.
+Variant Actions
+To allow for greater freedom in role choices, variant dungeons grant players the use of special <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>variant actions<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n\nThese actions mimic existing abilities such as <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Cure<UIGlow>01</UIGlow><UIForeground>01</UIForeground> or <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Rampart<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, alleviating the need for dedicated tanks, DPS, or healers. Each player has two actions available for use during the dungeon, and these can be changed <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>at any time<UIGlow>01</UIGlow><UIForeground>01</UIForeground> via the <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Set Actions<UIGlow>01</UIGlow><UIForeground>01</UIForeground> button in the V&C Dungeon Finder window.
+Unraveling the Story
+Variant dungeons feature <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>branching paths<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, and by exploring these choices alongside the quest character will you reveal new elements of the overarching story.\n\nUpon completing each path, a new entry will be added to the journal or expedition log associated with the dungeon. Simply open the V&C Dungeon Finder window and select the character portrait to browse the completed entries.
+Criterion Dungeons
+You have unlocked <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>criterion dungeons<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, a tier of higher difficulties which can be accessed by switching the tab at the top of the V&C Dungeon Finder window. \n\nCriterion dungeons have no accompanying NPC or branching paths to explore. In place of newly discovered story elements, the tab will instead display a list of available dungeons, as well as the amount of <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>special currency<UIGlow>01</UIGlow><UIForeground>01</UIForeground> earned from completing these more punishing challenges.
+Criterion Dungeon Restrictions
+Unlike variant dungeons, criterion dungeons <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>do not allow job changes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>. Resurrection via Raise or other abilities is also restricted, being permitted only through use of the special action Variant Raise II.\n\nCriterion dungeons of <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Savage<UIGlow>01</UIGlow><UIForeground>01</UIForeground> difficulty disable the use of variant actions completely, and must be attempted by preformed four-player parties meeting the entry requirements.
+Estate Holder Rights
+Rightsholders can eject specific players from their estate hall or garden and bar them from entering their property for a set period of time.\n\nFrom the Social menu, select “Housing,” followed by “Estate Settings” and lastly “Estate Holder Rights” to adjust the relevant settings.
+Rightsholders
+Only characters designated as Rightsholders can utilize the relevant features. The Main Rightsholder is determined automatically based on the type of estate. In some cases, Secondary Rightsholders can also be appointed.\n\nIn the case of free company estates, the company master is designated as the Main Rightsholder, and can appoint shared estate members as Secondary Rightsholders.\n\nApartments and private chambers can only have a Main Rightsholder.
+Barred Characters
+Characters who have been barred from entering your property are shown on the Barred Characters list. Both Main and Secondary Rightsholders can access the list by selecting “Barred Characters” from the Estate Holder Rights window.\n\nTo bar a character from your property, you must first be present on your estate and have the requisite authority. Target the character you wish to bar and select “Bar from Property” from the subcommands, then choose “Register as Barred Character.”\n\nBarred characters will remain on the Barred Characters list for 10 days. During this time they are prevented from entering your estate hall or garden.\n\nMain Rightsholders can remove characters from the list as they see fit.
+Blacklist Referencing
+Blacklist referencing is a feature that automatically bars characters on a rightsholder's blacklist from entering a property. When a Main Rightsholder or Secondary Rightsholder with the setting enabled is present on an estate, characters on their blacklist will be denied access to the property, and will be automatically registered to the Barred Characters list should they attempt to enter.\n\nThis setting can be toggled on or off using the checkbox displayed to the left of a character's name under “Rightsholder Settings.”
+Exceptions
+Depending on the type of estate, you may be unable to bar certain characters from entering your property. Even when registered to your Barred Characters list, exempt characters will not be ejected from your property, nor denied access.\n\nThe following characters cannot be barred:\n・The Main Rightsholder\n・Free company estate members\n・Tenants in shared personal housing\n
+Interior Design
+Renovate an estate's interior with the interior design feature.\n\nFrom the Social menu, select “Housing,” followed by “Interior Design” to open the relevant window, from which you may select the desired interior style.\n\nOnce applied, everything inside of the estate aside from the wallpaper, flooring, and ceiling lights will be changed. Please note that the floor layout, including the position of the stairs, may also be altered.
+Requirements
+The interior design of cottages, houses, and mansions can be changed.\n\nTo accommodate a newly applied interior style, all placed furnishings will be moved to the storeroom. The interior design process cannot be completed should the storeroom possess insufficient space.\n\nAdditionally, interior design adjustments cannot be made within fifteen days of estate auto-demolition.\n\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>※The interior design of apartments and private chambers cannot be changed.<UIGlow>01</UIGlow><UIForeground>01</UIForeground>
+Authorization
+Adjustment of an estate's interior design can only be performed by those granted the necessary authorization.\n\nFree Company estates: Members who have been granted both hall remodeling and furnishing placement authorization may change the estate's interior design.\n\nPrivate estates: In addition to the owners, tenants with authorization to add, remove, or change the position/color of estate furnishings or walls may change the estate's interior design.
+<CommandIcon(10)/>Subcommands　<CommandIcon(11)/>Increase Cursor Speed
+<CommandIcon(10)/> Subcommands

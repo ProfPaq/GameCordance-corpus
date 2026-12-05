@@ -1,0 +1,887 @@
+Gürtel[p] der Vitalität
+Gürtel[p] der Vitalität
+Gürtel der Vitalität
+Maximal-LP + 20 %
+Erhöht die Maximal-LP.
+Opferring
+Opferringe
+Opferring
+Belebt dich bei Kampfunfähigkeit wieder und opfert dafür die gerufene Bestie. Wirkt nur, wenn eine Bestie gerufen ist.
+Opfert die Bestie, um den Bestienbändiger wiederzubeleben.
+Ring[p] der Heilung
+Ringe[p] der Heilung
+Ring der Heilung
+Regeneriert nach Kämpfen 25<Indent/>% der Maximal-LP.
+Regeneriert nach Kämpfen LP.
+Arzneibeutel
+Arzneibeutel
+Arzneibeutel
+Gewährt beim Rasten im Zelt einen zufälligen Bestien-Heiltrank.
+Gewährt beim Rasten einen Bestien-Heiltrank.
+verhext[a] Hut
+verhext[a] Hüte
+Verhexter Hut
+Magische Verwundbarkeit - 10<Indent/>%
+Verringert erlittenen magischen Schaden.
+Stahlrüstung
+Stahlrüstungen
+Stahlrüstung
+Physische Verwundbarkeit - 15<Indent/>%
+Verringert erlittenen physischen Schaden.
+Krone[p] der Wildheit
+Krone[p] der Wildheit
+Krone der Wildheit
+Ausgeteilter physischer Schaden + 10<Indent/>%\nKritische Trefferrate + 3<Indent/>%\n※ Effekt wirkt auch auf die gerufene Bestie.
+Erhöht den ausgeteilten physischen Schaden und die kritische Trefferrate (auch bei der Bestie).
+Stab[p] der Weisheit
+Stäbe[p] der Weisheit
+Stab der Weisheit
+Ausgeteilter magischer Schaden + 20<Indent/>%\n※ Effekt wirkt auch auf die gerufene Bestie.
+Erhöht den ausgeteilten magischen Schaden (auch bei der Bestie).
+Kraftreif
+Kraftreife
+Kraftreif
+Ausgeteilter physischer Schaden + 12<Indent/>%\nAusweichrate + 3<Indent/>%
+Erhöht den ausgeteilten physischen Schaden und die Ausweichrate.
+verdreht[a] Stirnband
+verdreht[a] Stirnbänder
+Verdrehtes Stirnband
+Ausgeteilter physischer Schaden + 5<Indent/>%\nPhysische Verwundbarkeit - 5<Indent/>%
+Erhöht den ausgeteilten physischen Schaden und verringert den ausgeteilten magischen Schaden.
+grün[a] Barett
+grün[a] Barette
+Grünes Barett
+Kritischer Attacke-Wert + 35\nAusgeteilter Schaden + 3<Indent/>%\nMaximal-LP + 7<Indent/>%
+Erhöht den kritischen Attacke-Wert, den ausgeteilten Schaden und die Maximal-LP.
+Paar[p] mystische Schuhe
+Paar[p] mystische Schuhe
+Mystische Schuhe
+Ausweichrate + 8<Indent/>%\nBewegungsgeschwindigkeit + 50<Indent/>%\nErhöht die Heilwirkung eigener Kommandos und Bändigerutensilien um 15<Indent/>%.
+Erhöhen die Ausweichrate, Bewegungsgeschwindigkeit und LP-Heilung.
+Schutzring
+Schutzringe
+Schutzring
+Erlittener Schaden - 10<Indent/>%\nMaximal-LP + 7<Indent/>%
+Verringert erlittenen Schaden und erhöht die Maximal-LP.
+Eisschild
+Eisschilde
+Eisschild
+Erlittener Schaden - 30<Indent/>%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gemach<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 10<Indent/>%\nAbsorbiert mit einer Wahrscheinlichkeit von 30<Indent/>% Wasserschaden als LP.
+Verringert erlittenen Schaden. Verursacht Gemach bei dir. Kann Eisschaden absorbieren.
+Erdschild
+Erdschilde
+Erdschild
+Absorbiert mit einer Wahrscheinlichkeit von 30<Indent/>% Erdschaden als LP.\nGewährt beim Blocken mit dem Schild mit einer Wahrscheinlichkeit von 10<Indent/>% <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Steinhaut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Verringert erlittenen Schaden in Höhe von 15<Indent/>% der eigenen Maximal-LP.\nDauer: 60 Sekunden
+Kann Erdschaden absorbieren und bei Blocken mit dem Schild Steinhaut gewähren.
+Wasserschild
+Wasserschilde
+Wasserschild
+Blockeffekt + 50<Indent/>%\nAbsorbiert mit einer Wahrscheinlichkeit von 30<Indent/>% Wasserschaden als LP.\nGewährt beim Blocken mit dem Schild mit einer Wahrscheinlichkeit von 10<Indent/>% <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Reflexion<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Reflektiert die meisten magischen Attacken.\nDauer: 60 Sekunden
+Stärkt das Blocken. Kann Wasserschaden absorbieren und beim Blocken mit dem Schild Reflexion gewähren.
+Kraftschild
+Kraftschilde
+Kraftschild
+Blockeffekt + 75<Indent/>%\nMagische Verwundbarkeit - 10<Indent/>%
+Stärkt das Blocken. Verringert erlittenen magischen Schaden.
+rot[a] Schleife
+rot[a] Schleifen
+Rote Schleife
+Steinresistenz + 100<Indent/>%\nBlindresistenz + 100<Indent/>%\nParalyseresistenz + 100<Indent/>%\n
+Erhöht die Resistenzen gegen Stein, Blind und Paralyse.
+Paar[p] Genji-Handschuhe
+Paar[p] Genji-Handschuhe
+Genji-Handschuhe
+Ausgeteilter Schaden + 12<Indent/>%\nParalyseresistenz + 100<Indent/>%\nErstatten beim Abschluss einer Kombo mit einer instinktiven Bändigerfertigkeit mit einer Wahrscheinlichkeit von 10<Indent/>% einen Teil der TP zurück.
+Erhöhen den ausgeteilten Schaden und die Paralyseresistenz. Können bei Kombos mit Bestien TP gewähren.
+Genji-Schild
+Genji-Schilde
+Genji-Schild
+Blockeffekt + 30<Indent/>%\nAusweichrate + 10<Indent/>%
+Stärkt das Blocken und erhöht die Ausweichrate.
+Genji-Rüstung
+Genji-Rüstungen
+Genji-Rüstung
+Bewegungsgeschwindigkeit - 20<Indent/>%\nErlittener Schaden - 20<Indent/>%\nMaximal-LP + 30<Indent/>%
+Verringert die Bewegungsgeschwindigkeit. Erhöht die Maximal-LP.
+Silberrandbinokel
+Silberrandbinokel
+Silberrandbinokel
+Kritische Trefferrate + 15 %\nBlindresistenz + 100 %
+Erhöht die kritische Trefferrate und die Blindresistenz.
+Engelsrobe
+Engelsroben
+Engelsrobe
+Erlittener Schaden - 7<Indent/>%\nGiftresistenz + 100<Indent/>%\nGewährt beim Erleiden von Schaden mit einer Wahrscheinlichkeit von 5<Indent/>% 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Rehabilitation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Regeneriert in bestimmten Intervallen LP in Höhe von 3<Indent/>% der Maximal-LP.\nDauer: 12 Sekunden\nMaximal-Stapelzahl: 8
+Verringert erlittenen Schaden. Erhöht die Giftresistenz. Kann beim Erleiden von Schaden LP regenerieren.
+Meisterschild
+Meisterschilde
+Meisterschild
+Blockeffekt + 125<Indent/>%\nErlittener Schaden - 25<Indent/>%\nMaximal-LP + 35<Indent/>%
+Erhöht den Blockeffekt. Reduziert erlittenen Schaden.
+Änigmaschleier
+Änigmaschleier
+Änigmaschleier
+Ausgeteilter magischer Schaden + 18<Indent/>%\nMagische Verwundbarkeit - 15<Indent/>%\nErhöht die Heilwirkung eigener Kommandos und Bändigerutensilien um 15<Indent/>%.
+Erhöht den ausgeteilten magischen Schaden und die LP-Heilung. Verringert den erlittenen magischen Schaden.
+Dunkelkapuze
+Dunkelkapuzen
+Dunkelkapuze
+Maximal-LP + 6<Indent/>%\nAusweichrate + 8<Indent/>%\nSchlafresistenz + 100<Indent/>%
+Erhöht die Maximal-LP, Ausweichrate und Schlafresistenz.
+Heldenkrone
+Heldenkronen
+Heldenkrone
+Maximal-LP + 30<Indent/>%\nAusgeteilter Schaden + 18<Indent/>%\nGewährt dir beim Abschluss einer Kombo mit einer instinktiven Bändigerfertigkeit <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Exzellenz<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Macht unverwundbar gegen die meisten Attacken und erhöht den ausgeteilten Schaden um 10<Indent/>%\nDauer: 9 Sekunden
+Erhöht die Maximal-LP und den ausgeteilten Schaden. Gewährt bei Kombos mit Bestien Exzellenz.
+Trugweste
+Trugwesten
+Trugweste
+Gewährt dir beim Erleiden von Schaden mit einer Wahrscheinlichkeit von 20<Indent/>% 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Blinzeln<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Macht unverwundbar gegen die meisten physischen Attacken. Jede neutralisierte Attacke verbraucht 1 Stapel.\nDauer: 120 Sekunden
+Kann beim Erleiden von Schaden Blinzeln gewähren.
+Todesrüstung
+Todesrüstungen
+Todesrüstung
+Maximal-LP + 10<Indent/>%\nErlittener Schaden - 5<Indent/>%\nTodesurteilresistenz + 100<Indent/>%
+Erhöht die Maximal-LP und Todesurteilresistenz. Verringert erlittenen Schaden.
+Rosenrüstung
+Rosenrüstungen
+Rosenrüstung
+Führt bei physischen Attacken des Gegners eine elementneutrale Konterattacke aus. Der Schaden der Konterattacke unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\nAttacke-Wert: 360
+Kontert physische Attacken.
+Feiglingsmesser
+Feiglingsmesser
+Feiglingsmesser
+Ausgeteilter Schaden + 1<Indent/>%\nErlaubt mit einer Wahrscheinlichkeit von 35<Indent/>% die Flucht von einem Gegnerfeld. Da der Kampf vermieden wird, fällt keine Beute ab.\nNicht wirksam bei Elite- und Endgegnern.\nZusatzeffekt: Gewährt dir beim Fliehen 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Nadelstichtaktik<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Ausgeteilter Schaden + 18<Indent/>%,\nAusweichrate + 4<Indent/>%
+Erhöht ausgeteilten Schaden. Kann Flucht von Kampffeldern ermöglichen.
+Schattenmantel
+Schattenmäntel
+Schattenmantel
+Maximal-LP + 12<Indent/>%\nErstattet beim Abschluss einer Kombo mit einer instinktiven Bändigerfertigkeit mit einer Wahrscheinlichkeit von 25<Indent/>% einen Teil der TP zurück.
+Erhöht die Maximal-LP. Kann bei Kombos mit Bestien TP zurückerstatten.
+Schattenring
+Schattenringe
+Schattenring
+Physische Verwundbarkeit - 9<Indent/>%\nErstattet beim Abschluss einer Kombo mit einer instinktiven Bändigerfertigkeit mit einer Wahrscheinlichkeit von 10<Indent/>% einen Teil der TP zurück.
+Verringert erlittenen physischen Schaden. Kann bei Kombos mit Bestien TP zurückerstatten.
+Schattenarmreif
+Schattenarmreife
+Schattenarmreif
+Magische Verwundbarkeit - 15<Indent/>%\nMaximal-LP + 5<Indent/>%\nBetäubungsresistenz + 100<Indent/>%
+Verringert erlittenen magischen Schaden. Erhöht die Maximal-LP und Betäubungsresistenz.
+Lichtmantel
+Lichtmäntel
+Lichtmantel
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Velocitas<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 25<Indent/>%\nErlittener Schaden - 7<Indent/>%\nMaximal-LP + 15<Indent/>%
+Gewährt Velocitas. Verringert erlittenen Schaden. Erhöht die Maximal-LP.
+Lichtring
+Lichtringe
+Lichtring
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Velocitas<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 15<Indent/>%\nPhysische Verwundbarkeit - 8<Indent/>%
+Gewährt Velocitas. Verringert erlittenen physischen Schaden.
+Lichtarmreif
+Lichtarmreife
+Lichtarmreif
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Velocitas<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 15<Indent/>%\nMagische Verwundbarkeit - 8<Indent/>%
+Gewährt Velocitas. Verringert erlittenen magischen Schaden.
+flammend[a] Axt
+flammend[a] Äxte
+Flammende Axt
+Versieht die Auto-Attacke mit zusätzlichem Feuerschaden.\nDer Zusatzschaden unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\nAttacke-Wert des Zusatzschadens: 240\nBei mehrfachem Tragen von Bestienausrüstung, die die Auto-Attacke beeinflusst, wirkt nur einer der Effekte.
+Versieht die Auto-Attacke mit Feuerschaden.
+frostig[a] Axt
+frostig[a] Äxte
+Frostige Axt
+Versieht die Auto-Attacke mit zusätzlichem Eisschaden.\nDer Zusatzschaden unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\nAttacke-Wert des Zusatzschadens: 240\nBei mehrfachem Tragen von Bestienausrüstung, die die Auto-Attacke beeinflusst, wirkt nur einer der Effekte.
+Versieht die Auto-Attacke mit Eisschaden.
+funkelnd[a] Axt
+funkelnd[a] Äxte
+Funkelnde Axt
+Versieht die Auto-Attacke mit zusätzlichem Blitzschaden.\nDer Zusatzschaden unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\nAttacke-Wert des Zusatzschadens: 240\nBei mehrfachem Tragen von Bestienausrüstung, die die Auto-Attacke beeinflusst, wirkt nur einer der Effekte.
+Versieht die Auto-Attacke mit Blitzschaden.
+bebend[a] Axt
+bebend[a] Äxte
+Bebende Axt
+Versieht die Auto-Attacke mit zusätzlichem Erdschaden.\nDer Zusatzschaden unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\nAttacke-Wert des Zusatzschadens: 240\nBei mehrfachem Tragen von Bestienausrüstung, die die Auto-Attacke beeinflusst, wirkt nur einer der Effekte.
+Versieht die Auto-Attacke mit Erdschaden.
+fließend[a] Axt
+fließend[a] Äxte
+Fließende Axt
+Versieht die Auto-Attacke mit zusätzlichem Wasserschaden.\nDer Zusatzschaden unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\nAttacke-Wert des Zusatzschadens: 240\nBei mehrfachem Tragen von Bestienausrüstung, die die Auto-Attacke beeinflusst, wirkt nur einer der Effekte.
+Versieht die Auto-Attacke mit Wasserschaden.
+stürmisch[a] Axt
+stürmisch[a] Äxte
+Stürmische Axt
+Versieht die Auto-Attacke mit zusätzlichem Windschaden.\nDer Zusatzschaden unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\nAttacke-Wert des Zusatzschadens: 240\nBei mehrfachem Tragen von Bestienausrüstung, die die Auto-Attacke beeinflusst, wirkt nur einer der Effekte.
+Versieht die Auto-Attacke mit Windschaden.
+Ninja-Gewand
+Ninja-Gewänder
+Ninja-Gewand
+Maximal-LP + 17<Indent/>%\nAusweichrate + 8<Indent/>%\nGewährt bei erfolgreichem Ausweichen 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nWirkung: Die Intervalle zwischen Auto-Attacken und die (Re-)Aktivierungszeiten von Waffenfertigkeiten und Zaubern sind um 2<Indent/>% verkürzt.\nDauer: 60 Sekunden\nMaximal-Stapelzahl: 5
+Erhöht die Maximal-LP und Ausweichrate. Gewährt beim Ausweichen Hast.
+Paar[p] Ninja-Handschuhe
+Paar[p] Ninja-Handschuhe
+Ninja-Handschuhe
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 2<Indent/>%\nAusgeteilter physischer Schaden + 3<Indent/>%
+Gewährt Hast. Erhöht den ausgeteilten physischen Schaden.
+Ninja-Augenklappe
+Ninja-Augenklappen
+Ninja-Augenklappe
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 5<Indent/>%\nKritische Trefferrate + 5<Indent/>%
+Gewährt Hast. Erhöht die kritische Trefferrate.
+Windschild
+Windschilde
+Windschild
+Absorbiert mit einer Wahrscheinlichkeit von 30<Indent/>% Windschaden als LP.\nGewährt beim Blocken mit dem Schild mit einer Wahrscheinlichkeit von 50<Indent/>% 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Blinzeln<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Macht unverwundbar gegen die meisten physischen Attacken. Jede neutralisierte Attacke verbraucht 1 Stapel.\nDauer: 120 Sekunden
+Kann Windschaden absorbieren und beim Blocken mit dem Schild Blinzeln gewähren.
+Windmaske
+Windmasken
+Windmaske
+Magische Verwundbarkeit - 10<Indent/>%\nErhöht die Heilwirkung eigener Kommandos und Bändigerutensilien um 15<Indent/>%.\nGewährt dir beim Ausweichen von Attacken <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Zweischneidig<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Verursacht Schaden über Zeit, aber erhöht im Gegenzug den ausgeteilten Schaden um 30<Indent/>%.\nDauer: 21 Sekunden
+Verringert erlittenen magischen Schaden. Gewährt beim Ausweichen Zweischneidig.
+Windrüstung
+Windrüstungen
+Windrüstung
+Erlittener Schaden - 15<Indent/>%\nAusgeteilter magischer Schaden + 20<Indent/>%\nErhöht die Heilwirkung eigener Kommandos und Bändigerutensilien um 30<Indent/>%.
+Verringert erlittenen Schaden. Erhöht ausgeteilten magischen Schaden und die LP-Heilung.
+Streitaxt
+Streitäxte
+Streitaxt
+Ausgeteilter Schaden + 25<Indent/>%\nBewegungsgeschwindigkeit - 20<Indent/>%
+Erhöht ausgeteilten Schaden. Verringert die Bewegungsgeschwindigkeit.
+Mithril-Rüstung
+Mithril-Rüstungen
+Mithril-Rüstung
+Erlittener Schaden - 15<Indent/>%\nMaximal-LP + 15<Indent/>%
+Verringert erlittenen Schaden. Erhöht die Maximal-LP.
+Paar[p] Mithril-Handschuhe
+Paar[p] Mithril-Handschuhe
+Mithril-Handschuhe
+Erlittener Schaden - 5<Indent/>%\nAusgeteilter physischer Schaden + 5<Indent/>%\nMaximal-LP + 5<Indent/>%
+Verringern erlittenen Schaden. Erhöhen ausgeteilten physischen Schaden und die Maximal-LP.
+Paar[p] Mithril-Sollerets
+Paar[p] Mithril-Sollerets
+Mithril-Sollerets
+Erlittener Schaden - 10<Indent/>%\nMaximal-LP + 5<Indent/>%
+Verringern erlittenen Schaden. Erhöhen das Maximal-LP.
+Bestienmaske
+Bestienmasken
+Bestienmaske
+Physische Verwundbarkeit - 10<Indent/>%\nKritische Trefferrate + 15<Indent/>%
+Verringert erlittenen physischen Schaden. Erhöht die kritische Trefferrate.
+Bestienmesser
+Bestienmesser
+Bestienmesser
+Kritische Trefferrate + 8<Indent/>%\nGewährt dir beim Landen eines kritischen Treffers mit einer Wahrscheinlichkeit von 25<Indent/>% 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Schaden +<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht den ausgeteilten Schaden um 3<Indent/>%.\nDauer: 30 Sekunden\nMaximal-Stapelzahl: 8
+Erhöht die kritische Trefferrate. Kann bei kritischen Treffern den ausgeteilten Schaden erhöhen.
+Bestienohrring
+Bestienohrringe
+Bestienohrring
+Kritische Trefferrate + 15<Indent/>%\nMaximal-LP + 100<Indent/>%
+Erhöht die kritische Trefferrate und Maximal-LP.
+Diebesmesser
+Diebesmesser
+Diebesmesser
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 1<Indent/>%\nErmöglicht auf einem Schatzfeld die Wahl von zwei Gegenständen.
+Gewährt Hast und zwei Schätze auf Schatzfeldern.
+Diebesgewand
+Diebesgewänder
+Diebesgewand
+Beuterate + 80<Indent/>%\nErlittener Schaden - 8<Indent/>%\nMaximal-LP + 18<Indent/>%
+Erhöht die Beuterate und Maximal-LP. Verringert erlittenen Schaden.
+Paar[p] Diebeshandschuhe
+Paar[p] Diebeshandschuhe
+Diebeshandschuhe
+Beuterate + 70<Indent/>%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 2<Indent/>%
+Erhöht die Beuterate. Gewährt Hast.
+Paar[p] Diebesstiefel
+Paar[p] Diebesstiefel
+Diebesstiefel
+Beuterate + 40<Indent/>%\nAusweichrate + 2<Indent/>%
+Erhöht die Beute- und Ausweichrate.
+Donneraxt
+Donneräxte
+Donneraxt
+Ausgeteilter Schaden + 30<Indent/>%\nVerursacht beim Erleiden von Schaden mit einer Wahrscheinlichkeit von 5<Indent/>% <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Betäubung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> bei dir.\nDauer: 3 Sekunden
+Erhöht den ausgeteilten Schaden. Kann beim Erleiden von Schaden Betäubung verursachen.
+Donnerrüstung
+Donnerrüstungen
+Donnerrüstung
+Absorbiert mit einer Wahrscheinlichkeit von 30<Indent/>% Blitzschaden als LP.\nGewährt dir beim Landen eines kritischen Treffers mit einer Wahrscheinlichkeit von 25<Indent/>% 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hochstimmung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Ausgeteilter Schaden + 10<Indent/>%, erlittener Schaden - 5<Indent/>% \nDauer: 120 Sekunden\nMaximal-Stapelzahl: 4
+Kann Blitzschaden absorbieren und beim Landen von kritischen Treffern Hochstimmung gewähren.
+schützend[a] Schild
+schützend[a] Schilde
+Schützender Schild
+Gewährt dir beim Blocken mit dem Schild 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Magische Verwundbarkeit -<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Verringert erlittenen magischen Schaden um 5<Indent/>%.\nDauer: 60 Sekunden\nMaximal-Stapelzahl: 8
+Verringert beim Blocken mit dem Schild erlittenen magischen Schaden.
+Goldspange
+Goldspangen
+Goldspange
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Velocitas<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 10<Indent/>%\nErstattet beim Abschluss einer Kombo mit einer instinktiven Bändigerfertigkeit mit einer Wahrscheinlichkeit von 25<Indent/>% einen Teil der TP zurück.
+Gewährt Velocitas. Kann bei Kombos mit Bestien TP zurückerstatten.
+Flammendolch
+Flammendolche
+Flammendolch
+Ausgeteilter Schaden + 25<Indent/>%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 5<Indent/>%\nGewährt dir beim Landen eines kritischen Treffers mit einer Wahrscheinlichkeit von 10<Indent/>% <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Joch der Flammen<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erteilt bei Bewegung Feuerschaden.\nDauer: 9 Sekunden
+Erhöht den ausgeteilten Schaden. Gewährt Hast. Kann beim Erleiden von Schaden Joch der Flammen verursachen.
+Flammenschild
+Flammenschilde
+Flammenschild
+Blockeffekt + 50<Indent/>%\nAusgeteilter Schaden + 3<Indent/>%\nAbsorbiert mit einer Wahrscheinlichkeit von 30<Indent/>% Feuerschaden als LP.
+Erhöht den Blockeffekt. Kann Feuerschaden absorbieren.
+Händlerkappe
+Händlerkappen
+Händlerkappe
+Erhaltene Bestientaler + 25<Indent/>%\nKritische Trefferrate - 10<Indent/>%\nAusgeteilter Schaden + 5<Indent/>%
+Gewährt mehr Bestientaler und erhöht den ausgeteilten Schaden. Verringert die kritische Trefferrate.
+Händlergewand
+Händlergewänder
+Händlergewand
+Erhaltene Bestientaler + 25<Indent/>%\nPhysische Verwundbarkeit - 10<Indent/>%
+Gewährt mehr Bestientaler. Verringert erlittenen physischen Schaden.
+Paar[p] Händlerschuhe
+Paar[p] Händlerschuhe
+Händlerschuhe
+Erhaltene Bestientaler + 25<Indent/>%\nAusweichrate + 4<Indent/>%\nMaximal-LP + 12<Indent/>%
+Gewähren mehr Bestientaler. Erhöhen die Ausweichrate und Maximal-LP.
+Ring[p] der Euphorie
+Ringe[p] der Euphorie
+Ring der Euphorie
+Maximal-LP + 3<Indent/>%\nErhöht die TP-Aufladung um 25<Indent/>%.
+Erhöht die TP-Aufladung und Maximal-LP.
+dämonisch[a] Helm
+dämonisch[a] Helme
+Dämonischer Helm
+Ausgeteilter Schaden + 20<Indent/>%\nVerursacht beim Erleiden von Schaden mit einer Wahrscheinlichkeit von 1<Indent/>% <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Verhängnis<UIGlow>01</UIGlow><UIForeground>01</UIForeground> bei dir.\nDauer: 2 Sekunden\nErhöht die TP-Aufladung um 20<Indent/>%.
+Erhöht den ausgeteilten Schaden und die TP-Aufladung. Kann beim Erleiden von Schaden Verhängnis verursachen.
+dämonisch[a] Rüstung
+dämonisch[a] Rüstungen
+Dämonische Rüstung
+Maximal-LP + 5<Indent/>%\nErhöht die TP-Aufladung um 5<Indent/>%.\nGewährt dir beim Niederstrecken eines Gegners 1<Indent/>Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hochstimmung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Ausgeteilter Schaden + 10<Indent/>%, Erlittener Schaden - 5<Indent/>% \nDauer: 180 Sekunden\nMaximal-Stapelzahl: 4
+Erhöht die Maximal-LP und TP-Aufladung. Gewährt beim Niederstrecken von Gegnern Hochstimmung.
+Kaiserinnenspange
+Kaiserinnenspangen
+Kaiserinnenspange
+Ausweichrate + 10<Indent/>%\nMaximal-LP 8<Indent/>%\nGewährt dir beim Landen eines kritischen Treffers mit einer Wahrscheinlichkeit von 2<Indent/>% 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Rehabilitation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Regeneriert in bestimmten Intervallen LP in Höhe von 3<Indent/>% der Maximal-LP.\nDauer: 12 Sekunden\nMaximal-Stapelzahl: 8
+Erhöht die Ausweichrate. Verringert die Maximal-LP. Kann bei kritischen Treffern LP regenerieren.
+Hastgürtel
+Hastgürtel
+Hastgürtel
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 6<Indent/>%
+Gewährt Hast.
+Rundschild
+Rundschilde
+Rundschild
+Blockeffekt + 100<Indent/>%\nPhysische Verwundbarkeit - 5<Indent/>%\nMaximal-LP + 2<Indent/>%
+Erhöht den Blockeffekt und die Maximal-LP. Verringert erlittenen physischen Schaden.
+Bestien-Heiltrank[p] I
+Bestien-Heiltränke[p] I
+Bestien-Heiltrank I
+Regeneriert 10<Indent/>% LP bei dir oder deiner Bestie.
+Bestien-Heiltrank[p] II
+Bestien-Heiltränke[p] II
+Bestien-Heiltrank II
+Regeneriert 23<Indent/>% LP bei dir oder deiner Bestie.
+Bestien-Heiltrank[p] III
+Bestien-Heiltränke[p] III
+Bestien-Heiltrank III
+Regeneriert 36<Indent/>% LP bei dir oder deiner Bestie.
+Bestien-Heiltrank[p] IV
+Bestien-Heiltränke[p] IV
+Bestien-Heiltrank IV
+Regeneriert 50<Indent/>% LP bei dir oder deiner Bestie.
+Handvoll[p] Bestien-Pulver I
+Handvoll[p] Bestien-Pulver I
+Bestien-Pulver I
+Regeneriert 10<Indent/>% der LP bei allen Verbündeten in deiner Nähe.
+Handvoll[p] Bestien-Pulver II
+Handvoll[p] Bestien-Pulver II
+Bestien-Pulver II
+Regeneriert 25<Indent/>% der LP bei allen Verbündeten in deiner Nähe.
+Handvoll[p] Bestien-Pulver III
+Handvoll[p] Bestien-Pulver III
+Bestien-Pulver III
+Regeneriert 40<Indent/>% der LP bei allen Verbündeten in deiner Nähe.
+Bestien-Gegengift
+Bestien-Gegengifte
+Bestien-Gegengift
+Heilt die meisten Vergiftungen bei dir oder deiner Bestie und regeneriert bei Erfolg 25<Indent/>% der Maximal-LP des Ziels.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Goldnadel
+Bestien-Goldnadeln
+Bestien-Goldnadel
+Heilt die meisten Versteinerungen deiner Bestie und regeneriert bei Erfolg 50<Indent/>% ihrer Maximal-LP. Gewährt außerdem <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Steinhaut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nEffekt: Absorbiert Schaden in Höhe von 50<Indent/>% der Maximal-LP.\nDauer: 60 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Phiole[p] Bestien-Augentropfen
+Phiole[p] Bestien-Augentropfen
+Bestien-Augentropfen
+Heilt die meisten Erblindungen bei dir oder deiner Bestie und regeneriert bei Erfolg 25<Indent/>% der Maximal-LP des Ziels.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Antigift-Serum[p] I
+Bestien-Antigift-Seren[p] I
+Bestien-Antigift-Serum I
+Erhöht die Giftresistenz bei dir oder deiner Bestie um 100<Indent/>%.\nDauer: 180 Sekunden\nZusatzeffekt: Regeneriert bei Besitz der roten Schleife beim Ziel LP in Höhe von 50<Indent/>% der Maximal-LP.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Antigift-Serum[p] II
+Bestien-Antigift-Seren[p] II
+Bestien-Antigift-Serum II
+Erhöht die Giftresistenz bei dir oder deiner Bestie um 100<Indent/>%.\nDauer: 300 Sekunden\nZusatzeffekt: Regeneriert bei Besitz der roten Schleife beim Ziel LP in Höhe von 50<Indent/>% der Maximal-LP.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Antiparalyse-Serum[p] I
+Bestien-Antiparalyse-Seren[p] I
+Bestien-Antiparalyse-Serum I
+Erhöht die Paralyseresistenz bei dir oder deiner Bestie um 100<Indent/>%.\nDauer: 180 Sekunden\nZusatzeffekt: Regeneriert bei Besitz der roten Schleife beim Ziel LP in Höhe von 50<Indent/>% der Maximal-LP.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Antiparalyse-Serum[p] II
+Bestien-Antiparalyse-Seren[p] II
+Bestien-Antiparalyse-Serum II
+Erhöht die Paralyseresistenz bei dir oder deiner Bestie um 100<Indent/>%.\nDauer: 300 Sekunden\nZusatzeffekt: Regeneriert bei Besitz der roten Schleife beim Ziel LP in Höhe von 50<Indent/>% der Maximal-LP.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Antiblind-Serum[p] I
+Bestien-Antiblind-Seren[p] I
+Bestien-Antiblind-Serum I
+Erhöht die Blindresistenz bei dir oder deiner Bestie um 100<Indent/>%.\nDauer: 180 Sekunden\nZusatzeffekt: Regeneriert bei Besitz der roten Schleife beim Ziel LP in Höhe von 50<Indent/>% der Maximal-LP.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Antiblind-Serum[p] II
+Bestien-Antiblind-Seren[p] II
+Bestien-Antiblind-Serum II
+Erhöht die Blindresistenz bei dir oder deiner Bestie um 100<Indent/>%.\nDauer: 300 Sekunden\nZusatzeffekt: Regeneriert bei Besitz der roten Schleife beim Ziel LP in Höhe von 50<Indent/>% der Maximal-LP.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Antiversteinerung-Serum[p] I
+Bestien-Antiversteinerung-Seren[p] I
+Bestien-Antiversteinerung-Serum I
+Erhöht die Steinresistenz bei dir oder deiner Bestie um 100<Indent/>%.\nDauer: 180 Sekunden\nZusatzeffekt: Regeneriert bei Besitz der roten Schleife beim Ziel LP in Höhe von 50<Indent/>% der Maximal-LP.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Antiversteinerung-Serum[p] II
+Bestien-Antiversteinerung-Seren[p] II
+Bestien-Antiversteinerung-Serum II
+Erhöht die Steinresistenz bei dir oder deiner Bestie um 100<Indent/>%.\nDauer: 300 Sekunden\nZusatzeffekt: Regeneriert bei Besitz der roten Schleife beim Ziel LP in Höhe von 50<Indent/>% der Maximal-LP.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Antischlaf-Serum[p] I
+Bestien-Antischlaf-Seren[p] I
+Bestien-Antischlaf-Serum I
+Erhöht die Schlafresistenz bei dir oder deiner Bestie um 100<Indent/>%.\nDauer: 180 Sekunden\nZusatzeffekt: Regeneriert bei Besitz der roten Schleife beim Ziel LP in Höhe von 50<Indent/>% der Maximal-LP.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Antischlaf-Serum[p] II
+Bestien-Antischlaf-Seren[p] II
+Bestien-Antischlaf-Serum II
+Erhöht die Schlafresistenz bei dir oder deiner Bestie um 100<Indent/>%.\nDauer: 300 Sekunden\nZusatzeffekt: Regeneriert bei Besitz der roten Schleife beim Ziel LP in Höhe von 50<Indent/>% der Maximal-LP.\n※ Nur in Kämpfen einsetzbar.
+Horn[p] der Rückkehr
+Hörner[p] der Rückkehr
+Horn der Rückkehr
+Belebt eine kampfunfähige Bestie wieder.\n※ Nur außerhalb von Kämpfen auf dem Brett der Bestie einsetzbar.
+Bestien-Rauchbombe
+Bestien-Rauchbomben
+Bestien-Rauchbombe
+Erlaubt das Umgehen eines Kampfes.\nFunktioniert nicht bei Elite- und Endgegnern.\nWird durch Auswahl von „Fliehen“ vor Kampfbeginn eingesetzt.
+Bestien-Lebensfeder[p] I
+Bestien-Lebensfedern[p] I
+Bestien-Lebensfeder I
+Gewährt dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Schutzengel<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Belebt bei Kampfunfähigkeit mit einer Wahrscheinlichkeit von 70<Indent/>% wieder.
+Bestien-Lebensfeder[p] II
+Bestien-Lebensfedern[p] II
+Bestien-Lebensfeder II
+Gewährt dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Schutzengel<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Belebt bei Kampfunfähigkeit mit einer Wahrscheinlichkeit von 95<Indent/>% wieder.
+Auge[p] des Diebs
+Augen[p] des Diebs
+Auge des Diebs
+Gewährt dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Fette Beute<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Verdreifacht die Beuterate nach dem nächsten Kampf.\nDauer: 30 Minuten.\n※ Nur in Kämpfen einsetzbar.
+Auge[p] des Händlers
+Augen[p] des Händlers
+Auge des Händlers
+Gewährt dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Talerregen<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Verdoppelt die erhaltenen Bestientaler nach dem nächsten Kampf.\nDauer: 30 Minuten.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Verhärtungsmittel
+Bestien-Verhärtungsmittel
+Bestien-Verhärtungsmittel
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Dicke Haut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Verringert erlittenen Schaden um 20<Indent/>%.\nDauer: 60 Sekunden\nZusatzeffekt: Verlängert bei Besitz des Eisschilds die Dauer auf 90 Sekunden.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Verkürzungsmittel
+Bestien-Verkürzungsmittel
+Bestien-Verkürzungsmittel
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Keile mit Eile<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Verkürzt die Intervalle zwischen Auto-Attacken und die (Re-)Aktivierungszeiten von Waffenfertigkeiten und Zaubern um 15<Indent/>%.\nDauer: 60 Sekunden\nZusatzeffekt: Verlängert bei Besitz der Diebeshandschuhe die Dauer auf 90 Sekunden.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Stärkungsmittel
+Bestien-Stärkungsmittel
+Bestien-Stärkungsmittel
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kraftstärkung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht den ausgeteilten physischen Schaden um 30<Indent/>%.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+ungezähmte Bestien-Stärkungsmittel[p]
+ungezähmte Bestien-Stärkungsmittel[p]
+Ungezähmte Bestien-Stärkungsmittel
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kraftstärkung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, verursacht im Gegenzug aber <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Betäubung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht den ausgeteilten physischen Schaden um 45<Indent/>%.\nDauer von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Betäubung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>: 15 Sekunden\nDauer von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Kraftstärkung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>: 30 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Zaubermittel
+Bestien-Zaubermittel
+Bestien-Zaubermittel
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Magiestärkung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht den ausgeteilten magischen Schaden um 30<Indent/>%.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+ungezähmte Bestien-Zaubermittel[p]
+ungezähmte Bestien-Zaubermittel[p]
+Ungezähmte Bestien-Zaubermittel
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Magiestärkung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, verursacht im Gegenzug aber <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Albtraum<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht den ausgeteilten magischen Schaden um 50<Indent/>%.\nDauer von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Albtraum<UIGlow>01</UIGlow><UIForeground>01</UIForeground>: 30 Sekunden\nDauer von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Magiestärkung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>: 30 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Aufbrausmittel
+Bestien-Aufbrausmittel
+Bestien-Aufbrausmittel
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Aufbrausen<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht die kritische Trefferrate um 30<Indent/>%.\nDauer: 30 Sekunden\nZusatzeffekt: Verlängert bei Besitz des Silberrandbinokels die Dauer auf 60 Sekunden.\n※ Nur in Kämpfen einsetzbar.
+ungezähmte Bestien-Aufbrausmittel[p]
+ungezähmte Bestien-Aufbrausmittel[p]
+Ungezähmte Bestien-Aufbrausmittel
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Aufbrausen<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, verursacht im Gegenzug aber <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Stein<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht die kritische Trefferrate um 50<Indent/>%.\nDauer von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Stein<UIGlow>01</UIGlow><UIForeground>01</UIForeground>: 15 Sekunden\nDauer von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Aufbrausen<UIGlow>01</UIGlow><UIForeground>01</UIForeground>: 30 Sekunden\nZusatzeffekt: Verlängert bei Besitz der Silberbrille die Dauer von Aufbrausen auf 60 Sekunden.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Wendigkeitsmittel
+Bestien-Wendigkeitsmittel
+Bestien-Wendigkeitsmittel
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Wendigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht die Ausweichrate um 25<Indent/>%.\nDauer: 30 Sekunden\n※ Nur in Kämpfen einsetzbar.
+ungezähmte Bestien-Wendigkeitsmittel[p]
+ungezähmte Bestien-Wendigkeitsmittel[p]
+Ungezähmte Bestien-Wendigkeitsmittel
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Wendigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, verursacht im Gegenzug aber <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Blind<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht die Ausweichrate um 25<Indent/>%.\nDauer von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Blind<UIGlow>01</UIGlow><UIForeground>01</UIForeground>: 30 Sekunden\nDauer von <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Wendigkeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground>: 60 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Ausdauermittel
+Bestien-Ausdauermittel
+Bestien-Ausdauermittel
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Ausdauer<UIGlow>01</UIGlow><UIForeground>01</UIForeground> und regeneriert 10<Indent/>% LP.\nWirkung: Erhöht die Maximal-LP um 20<Indent/>%.\nDauer: Bis Kampfende\n※ Nur in Kämpfen einsetzbar.
+ungezähmte Bestien-Ausdauermittel[p]
+ungezähmte Bestien-Ausdauermittel[p]
+Ungezähmte Bestien-Ausdauermittel
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Ausdauer<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, verursacht im Gegenzug aber <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Giftpollen<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht die Maximal-LP um 30<Indent/>%.\nDauer von Giftpollen: 180 Sekunden\nDauer von Ausdauer: Bis Kampfende\n※ Nur in Kämpfen einsetzbar.
+Bestien-Flinkheitsmittel
+Bestien-Flinkheitsmittel
+Bestien-Flinkheitsmittel
+Gewährt <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trank des Diebes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht die Bewegungsgeschwindigkeit um\n20<Indent/>%, die Ausweichrate um 5<Indent/>% und die Giftresistenz um 100<Indent/>%.\nDauer: Bis Kampfende\n※ Nur in Kämpfen einsetzbar.
+Bestien-Feder
+Bestien-Feder
+Bestien-Feder
+Erhöht die TP bei dir oder deiner Bestie um 100.\nZusatzeffekt: Erhöht die TP bei Besitz des Rings der Euphorie um 250.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Feuerresistenzmittel[p] I
+Bestien-Feuerresistenzmittel[p] I
+Bestien-Feuerresistenzmittel I
+Gewährt Verbündeten in deiner Nähe <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Feueraffinität<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Absorbiert mit einer Wahrscheinlichkeit von 50<Indent/>% Feuerschaden als LP.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Feuerresistenzmittel[p] II
+Bestien-Feuerresistenzmittel[p] II
+Bestien-Feuerresistenzmittel II
+Gewährt Verbündeten in deiner Nähe <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Feueraffinität<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Absorbiert mit einer Wahrscheinlichkeit von 70<Indent/>% Feuerschaden als LP.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Wasserresistenzmittel[p] I
+Bestien-Wasserresistenzmittel[p] I
+Bestien-Wasserresistenzmittel I
+Gewährt Verbündeten in deiner Nähe <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Wasseraffinität<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Absorbiert mit einer Wahrscheinlichkeit von 50<Indent/>% Wasserschaden als LP.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Wasserresistenzmittel[p] II
+Bestien-Wasserresistenzmittel[p] II
+Bestien-Wasserresistenzmittel II
+Gewährt Verbündeten in deiner Nähe <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Wasseraffinität<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Absorbiert mit einer Wahrscheinlichkeit von 70<Indent/>% Wasserschaden als LP.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Erdresistenzmittel[p] I
+Bestien-Erdresistenzmittel[p] I
+Bestien-Erdresistenzmittel I
+Gewährt Verbündeten in deiner Nähe <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Erdaffinität<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Absorbiert mit einer Wahrscheinlichkeit von 50<Indent/>% Erdschaden als LP.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Erdresistenzmittel[p] II
+Bestien-Erdresistenzmittel[p] II
+Bestien-Erdresistenzmittel II
+Gewährt Verbündeten in deiner Nähe <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Erdaffinität<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Absorbiert mit einer Wahrscheinlichkeit von 70<Indent/>% Erdschaden als LP.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Blitzresistenzmittel[p] I
+Bestien-Blitzresistenzmittel[p] I
+Bestien-Blitzresistenzmittel I
+Gewährt Verbündeten in deiner Nähe <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Blitzaffinität<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Absorbiert mit einer Wahrscheinlichkeit von 50<Indent/>% Blitzschaden als LP.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Blitzresistenzmittel[p] II
+Bestien-Blitzresistenzmittel[p] II
+Bestien-Blitzresistenzmittel II
+Gewährt Verbündeten in deiner Nähe <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Blitzaffinität<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Absorbiert mit einer Wahrscheinlichkeit von 70<Indent/>% Blitzschaden als LP.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Windresistenzmittel[p] I
+Bestien-Windresistenzmittel[p] I
+Bestien-Windresistenzmittel I
+Gewährt Verbündeten in deiner Nähe <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Windaffinität<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Absorbiert mit einer Wahrscheinlichkeit von 50<Indent/>% Windschaden als LP.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Windresistenzmittel[p] II
+Bestien-Windresistenzmittel[p] II
+Bestien-Windresistenzmittel II
+Gewährt Verbündeten in deiner Nähe <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Windaffinität<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Absorbiert mit einer Wahrscheinlichkeit von 70<Indent/>% Windschaden als LP.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Eisresistenzmittel[p] I
+Bestien-Eisresistenzmittel[p] I
+Bestien-Eisresistenzmittel I
+Gewährt Verbündeten in deiner Nähe <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Eisaffinität<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Absorbiert mit einer Wahrscheinlichkeit von 50<Indent/>% Eisschaden als LP.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Bestien-Eisresistenzmittel[p] II
+Bestien-Eisresistenzmittel[p] II
+Bestien-Eisresistenzmittel II
+Gewährt Verbündeten in deiner Nähe <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Eisaffinität<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Absorbiert mit einer Wahrscheinlichkeit von 70<Indent/>% Eisschaden als LP.\nDauer: 15 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Reißzahn[p] des Feuers
+Reißzähne[p] des Feuers
+Reißzahn des Feuers
+Führt eine feuerbasierte magische Fern-Flächenattacke auf das Ziel und alle Gegner im Umkreis von 12y aus.\nAttacke-Wert: 2.500\nZusatzeffekt: Verursacht Zusatzschaden bei Zielen mit <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Tiefkühlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nAttacke-Wert: 1.000\nDer ausgeteilte Schaden unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\n※ Nur in Kämpfen einsetzbar.
+Reißzahn[p] des Eises
+Reißzähne[p] des Eises
+Reißzahn des Eises
+Führt eine eisbasierte magische Fern-Flächenattacke auf das Ziel und alle Gegner im Umkreis von 12y aus.\nAttacke-Wert: 2.000\nZusatzeffekt: Verursacht <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Tiefkühlung<UIGlow>01</UIGlow><UIForeground>01</UIForeground> beim Ziel.\nDauer: 20 Sekunden\nDer ausgeteilte Schaden unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\n※ Nur in Kämpfen einsetzbar.
+Reißzahn[p] des Wassers
+Reißzähne[p] des Wassers
+Reißzahn des Wassers
+Führt eine wasserbasierte magische Fern-Flächenattacke auf das Ziel und alle Gegner im Umkreis von 12y aus.\nAttacke-Wert: 2.000\nZusatzeffekt: Entfernt einen positiven Status vom Ziel.\nGewährt bei Entfernung eines Status 100 TP.\nDer ausgeteilte Schaden unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\n※ Nur in Kämpfen einsetzbar.
+Reißzahn[p] des Blitzes
+Reißzähne[p] des Blitzes
+Reißzahn des Blitzes
+Führt eine blitzbasierte magische Fern-Flächenattacke auf das Ziel und alle Gegner im Umkreis von 12y aus.\nAttacke-Wert: 2.000\nZusatzeffekt: Verursacht <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Paralyse<UIGlow>01</UIGlow><UIForeground>01</UIForeground> beim Ziel.\nDauer: 30 Sekunden\nDer ausgeteilte Schaden unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\n※ Nur in Kämpfen einsetzbar.
+Reißzahn[p] der Erde
+Reißzähne[p] der Erde
+Reißzahn der Erde
+Führt eine erdbasierte magische Fern-Flächenattacke auf das Ziel und alle Gegner im Umkreis von 12y aus.\nAttacke-Wert: 2.000\nZusatzeffekt: Verursacht <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gewicht<UIGlow>01</UIGlow><UIForeground>01</UIForeground> beim Ziel.\nDauer: 60 Sekunden\nDer ausgeteilte Schaden unterliegt dem Einfluss magieverstärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\n※ Nur in Kämpfen einsetzbar.
+Reißzahn[p] des Windes
+Reißzähne[p] des Windes
+Reißzahn des Windes
+Führt eine windbasierte magische Fern-Flächenattacke auf das Ziel und alle Gegner im Umkreis von 12y aus.\nAttacke-Wert: 2.000\nZusatzeffekt: Stößt das Ziel 15y zurück.\nDer ausgeteilte Schaden unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\n※ Nur in Kämpfen einsetzbar.
+Blutsauger-Reißzahn
+Blutsauger-Reißzähne
+Blutsauger-Reißzahn
+Führt eine Fern-Flächenattacke mit physischem Stichschaden auf das Ziel und alle Gegner im Umkreis von 12y aus, deren Schaden teilweise als LP absorbiert wird.\nAttacke-Wert: 1.500 bis 3.300\nDer Attacke-Wert nimmt mit steigenden Maximal-LP zu.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Blutsaugeserum
+Bestien-Blutsaugerseren
+Bestien-Blutsaugerserum
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Lebenskraft<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Regeneriert 10<Indent/>% des ausgeteilten Schadens als LP.\nDauer: 60 Sekunden\nVerlängert die Dauer bei Besitz der Dämonenrüstung auf 90 Sekunden.\n※ Nur in Kämpfen einsetzbar.
+Grimoire[p] der Reflexion
+Grimoires[p] der Reflexion
+Grimoire der Reflexion
+Gewährt dir oder deiner Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Reflexion<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Reflektiert die meisten magischen Attacken.\nDauer: 30 Sekunden\nVerlängert die Dauer bei Besitz des verhexten Huts auf 60 Sekunden.\n※ Nur in Kämpfen einsetzbar.
+Grimoire[p] der Unantastbarkeit
+Grimoires[p] der Unantastbarkeit
+Grimoire der Unantastbarkeit
+Gewährt dir oder deiner Bestie 5<Indent/>Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Blinzeln<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Macht unverwundbar gegen die meisten physischen Attacken. Jede neutralisierte Attacke verbraucht 1 Stapel.\nDauer: 120 Sekunden\nZusatzeffekt bei <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Trank des Diebes<UIGlow>01</UIGlow><UIForeground>01</UIForeground>: Gewährt 3 zusätzliche Stapel.\n※ Nur in Kämpfen einsetzbar.
+Handvoll[p] Sand der Zeit
+Handvoll[p] Sand der Zeit
+Sand der Zeit
+Gewährt dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Sand der Zeit<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Dreht bei einer Niederlage die Zeit bis zum Kampfbeginn zurück.\n※ Nicht in Kämpfen einsetzbar.
+Handvoll[p] Sternensturm
+Handvoll[p] Sternensturm
+Sternensturm
+Lässt einen <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Sternensturm<UIGlow>01</UIGlow><UIForeground>01</UIForeground> niederregnen, der dem Ziel und allen Gegnern im Umkreis von 18y magischen Feuerschaden erteilt.\nAttacke-Wert: 3.000\nZusatzeffekt: Gewährt dir pro getroffenem Gegner 50 TP und verringert die Feuerresistenz des Ziels um 20<Indent/>%.\nDauer: 60 Sekunden\nDer ausgeteilte Schaden unterliegt dem Einfluss magiestärkender Effekte von Bestienausrüstung, Utensilien und Fertigkeiten.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Heiltranksammlung
+Bestien-Heiltranksammlung
+Bestien-Heiltranksammlung
+Gewährt dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Auto-Heiltrank<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Regeneriert automatisch deine LP, sobald sie unter 50<Indent/>% sinken. Beim Auslösen des Effekts endet der Status mit einer Wahrscheinlichkeit von 50<Indent/>%.\nDauer: 150 Sekunden\nZusatzeffekt: Verlängert bei Besitz der Diebesgewandung die Dauer auf 240 Sekunden.\n※ Nur in Kämpfen einsetzbar.
+Bestien-Heilmittelsammlung
+Bestien-Heilmittelsammlung
+Bestien-Heilmittelsammlung
+Gewährt dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Auto-Remedium<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Bewahrt ein Mal vor dem Erleiden der meisten negativen Status.\nDauer: 240 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Grimoire[p] der Zauberschmiede
+Grimoires[p] der Zauberschmiede
+Grimoire der Zauberschmiede
+Gewährt dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Verschollene Zauberschmiede<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Lässt alle Attacken als magisch gelten.\nWirkt auch auf die Bestie.\nDauer: 180 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Grimoire[p] des Stahlstachels
+Grimoires[p] des Stahlstachels
+Grimoire des Stahlstachels
+Gewährt dir <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Verschollener Stahlstachel<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nWirkung: Lässt alle Attacken als physisch gelten.\nWirkt auch auf die Bestie.\nDauer: 180 Sekunden\n※ Nur in Kämpfen einsetzbar.
+Portion[p] Prädikatsfutter I
+Portionen[p] Prädikatsfutter I
+Prädikatsfutter I
+Maximal-LP + 15<Indent/>%\nAusgeteilter Schaden + 5<Indent/>%\nErhöht die Routine für die Bestie um 25<Indent/>%.\nRegeneriert beim Verfüttern 10<Indent/>% LP bei der Bestie.\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Prädikatsfutter II
+Portionen[p] Prädikatsfutter II
+Prädikatsfutter II
+Maximal-LP + 30<Indent/>%\nAusgeteilter Schaden + 10<Indent/>%\nErhöht die Routine für die Bestie um 50<Indent/>%.\nRegeneriert beim Verfüttern 18<Indent/>% LP bei der Bestie.\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Fleisch-Simulakrum
+Portionen[p] Fleisch-Simulakrum
+Fleisch-Simulakrum
+Ausgeteilter physischer Schaden + 20<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Todlinge]
+Portion[p] Wasser-Simulakrum
+Portionen[p] Wasser-Simulakrum
+Wasser-Simulakrum
+Attacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 35<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Honig-Simulakrum
+Portionen[p] Honig-Simulakrum
+Honig-Simulakrum
+Physische Verwundbarkeit - 25<Indent/>%\nAttacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 10<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Fischkuchen-Simulakrum
+Portionen[p] Fischkuchen-Simulakrum
+Fischkuchen-Simulakrum
+Kritische Trefferrate + 35<Indent/>%\nMagische Verwundbarkeit - 30<Indent/>%\nMaximal-LP + 10<Indent/>%\nRegeneriert beim Verfüttern 7<Indent/>% LP bei der Bestie.\n[Geeignet für: Ätherlinge] 
+Portion[p] Bananen-Simulakrum
+Portionen[p] Bananen-Simulakrum
+Bananen-Simulakrum
+Attacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 10<Indent/>%\nGewährt beim Landen eines kritischen Treffers 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Schadenswert +<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht den ausgeteilten physischen Schaden um 10<Indent/>%.\nDauer: 30 Sekunden\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Todlinge]
+Portion[p] Beeren-Simulakrum
+Portionen[p] Beeren-Simulakrum
+Beeren-Simulakrum
+Kritischer Attacke-Wert + 60\nAttacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 10<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Todlinge]
+Portion[p] Eier-Simulakrum
+Portionen[p] Eier-Simulakrum
+Eier-Simulakrum
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 5<Indent/>%\nAusgeteilter physischer Schaden + 25<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Woglinge, Schupplinge] 
+Portion[p] Eigelb-Simulakrum
+Portionen[p] Eigelb-Simulakrum
+Eigelb-Simulakrum
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 15<Indent/>%\nAusgeteilter Schaden + 5<Indent/>%\nMaximal-LP + 35<Indent/>%\nRegeneriert beim Verfüttern 20<Indent/>% LP bei der Bestie.\n[Geeignet für: Saatlinge] 
+Portion[p] Tomaten-Simulakrum
+Portionen[p] Tomaten-Simulakrum
+Tomaten-Simulakrum
+Ausweichrate + 10<Indent/>%\nAusgeteilter physischer Schaden + 10<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Todlinge]
+Portion[p] Milch-Simulakrum
+Portionen[p] Milch-Simulakrum
+Milch-Simulakrum
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 5<Indent/>%\nMaximal-LP + 50<Indent/>%\nRegeneriert beim Verfüttern 26<Indent/>% LP bei der Bestie.\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Woglinge, Schupplinge] 
+Portion[p] Rolanbeerenkäse-Simulakrum
+Portionen[p] Rolanbeerenkäse-Simulakrum
+Rolanbeerenkäse-Simulakrum
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 5<Indent/>%\nAttacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 25<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Woglinge, Schupplinge] 
+Portion[p] Porcinipilz-Simulakrum
+Portionen[p] Porcinipilz-Simulakrum
+Porcinipilz-Simulakrum
+Giftresistenz + 100<Indent/>%\nErlittener Schaden - 10<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Mörchel-Simulakrum
+Portionen[p] Mörchel-Simulakrum
+Mörchel-Simulakrum
+Paralyseresistenz + 100<Indent/>%\nErlittener Schaden - 10<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Schwarztrüffel-Simulakrum
+Portionen[p] Schwarztrüffel-Simulakrum
+Schwarztrüffel-Simulakrum
+Blindresistenz + 100<Indent/>%\nErlittener Schaden - 10<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Weißtrüffel-Simulakrum
+Portionen[p] Weißtrüffel-Simulakrum
+Weißtrüffel-Simulakrum
+Steinresistenz + 100<Indent/>%\nErlittener Schaden - 10<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Champignon-Simulakrum
+Portionen[p] Champignon-Simulakrum
+Champignon-Simulakrum
+Schlafresistenz + 100<Indent/>%\nErlittener Schaden - 10<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Seezungen-Simulakrum
+Portionen[p] Seezungen-Simulakrum
+Seezungen-Simulakrum
+Ausgeteilter physischer Schaden + 20<Indent/>%\nErhöht die TP-Aufladung um 50<Indent/>%.\n[Geeignet für: Wölklinge] 
+Portion[p] Weihwasser-Simulakrum
+Portionen[p] Weihwasser-Simulakrum
+Weihwasser-Simulakrum
+Maximal-LP + 30<Indent/>%\nErlittener Schaden - 15<Indent/>%\nGewährt dir beim Niederstrecken eines Gegners mit einer Wahrscheinlichkeit von 5<Indent/>% 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Rehabilitation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Regeneriert in bestimmten Intervallen LP in Höhe von 3<Indent/>% der Maximal-LP.\nDauer: 6 Sekunden\nMaximal-Stapelzahl: 8\nRegeneriert beim Verfüttern 18<Indent/>% LP bei der Bestie.\n[Geeignet für: Woglinge] 
+Portion[p] Blut-Simulakrum
+Portionen[p] Blut-Simulakrum
+Blut-Simulakrum
+Kritische Trefferrate + 50<Indent/>%\nAusgeteilter Schaden + 35<Indent/>%\nErteilt der Bestie in bestimmten Intervallen Schaden.\n[Geeignet für: Biestlinge] 
+Portion[p] Blaublut-Simulakrum
+Portionen[p] Blaublut-Simulakrum
+Blaublut-Simulakrum
+Maximal-LP + 20<Indent/>%\nKritische Trefferrate + 15<Indent/>%\nGewährt beim Landen eines kritischen Treffers mit einer Wahrscheinlichkeit von 5<Indent/>% 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Rehabilitation<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Regeneriert in bestimmten Intervallen LP in Höhe von 3<Indent/>% der Maximal-LP.\nDauer: 6 Sekunden\nMaximal-Stapelzahl: 8\nRegeneriert beim Verfüttern 13<Indent/>% LP bei der Bestie.\n[Geeignet für: Woglinge] 
+Portion[p] Lilien-Simulakrum
+Portionen[p] Lilien-Simulakrum
+Lilien-Simulakrum
+Ausgeteilter Schaden + 10<Indent/>%\nErlittener Schaden - 10<Indent/>%\nHält Futtereffekte beim Rasten in Zelten aufrecht.\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Flunder-Simulakrum
+Portionen[p] Flunder-Simulakrum
+Flunder-Simulakrum
+Ausgeteilter physischer Schaden + 10<Indent/>%\nErstattet beim Abschluss einer Kombo mit einer instinktiven Bestienfertigkeit mit einer Wahrscheinlichkeit von 30<Indent/>% einen Teil der TP zurück.\n[Geeignet für: Biestlinge, Gezieferlinge, Saatlinge, Woglinge, Schupplinge, Todlinge]
+Portion[p] Weißskorpion-Simulakrum
+Portionen[p] Weißskorpion-Simulakrum
+Weißskorpion-Simulakrum
+Gewährt der Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Reflexion<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, wenn sie gerufen wird.\nWirkung: Reflektiert die meisten magischen Attacken.\nDauer: 60 Sekunden\n[Geeignet für: Schupplinge] 
+Portion[p] Schwarzskorpion-Simulakrum
+Portionen[p] Schwarzskorpion-Simulakrum
+Schwarzskorpion-Simulakrum
+Ausgeteilter Schaden + 15<Indent/>%\nErlittener Schaden - 35<Indent/>%\nVerursacht beim Erleiden von Schaden mit einer Wahrscheinlichkeit von 3<Indent/>% <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gift<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nDauer: 30 Sekunden\n[Geeignet für: Schupplinge] 
+Portion[p] Herings-Simulakrum
+Portionen[p] Herings-Simulakrum
+Herings-Simulakrum
+Attacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 25<Indent/>%\nErstattet beim Abschluss einer Kombo mit einer instinktiven Bestienfertigkeit mit einer Wahrscheinlichkeit von 35<Indent/>% einen Teil der TP zurück.\n[Geeignet für: Wölklinge] 
+Portion[p] Meerengel-Simulakrum
+Portionen[p] Meerengel-Simulakrum
+Meerengel-Simulakrum
+Erlittener Schaden - 10<Indent/>%\nErhöht die TP-Aufladung um 30<Indent/>%.\n[Geeignet für: Biestlinge, Gezieferlinge, Saatlinge, Woglinge, Todlinge]
+Portion[p] Trauben-Simulakrum
+Portionen[p] Trauben-Simulakrum
+Trauben-Simulakrum
+Kritische Trefferrate + 35<Indent/>%\nAusgeteilter physischer Schaden + 15<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Todlinge]
+Portion[p] Orangen-Simulakrum
+Portionen[p] Orangen-Simulakrum
+Orangen-Simulakrum
+Kritische Trefferrate + 25<Indent/>%\nAttacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 20<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Todlinge]
+Portion[p] Wattwurm-Simulakrum
+Portionen[p] Wattwurm-Simulakrum
+Wattwurm-Simulakrum
+Maximal-LP + 30<Indent/>%\nGewährt beim Erleiden von Schaden 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Magische Verwundbarkeit -<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Verringert erlittenen magischen Schaden um 5<Indent/>%.\nDauer: 60 Sekunden\nMaximal-Stapelzahl: 8\nRegeneriert beim Verfüttern 18<Indent/>% LP bei der Bestie.\n[Geeignet für: Ätherlinge] 
+Portion[p] Stimulanztrunk-Simulakrum
+Portionen[p] Stimulanztrunk-Simulakrum
+Stimulanztrunk-Simulakrum
+Gewährt beim Niederstrecken eines Gegners 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hochstimmung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Ausgeteilter Schaden + 15<Indent/>%, erlittener Schaden -<Indent/>8<Indent/>%\nDauer: 60 Sekunden\nMaximal-Stapelzahl: 4\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Karotten-Simulakrum
+Portionen[p] Karotten-Simulakrum
+Karotten-Simulakrum
+Ausweichrate + 10<Indent/>%\nAttacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 5<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Todlinge]
+Portion[p] Zwiebel-Simulakrum
+Portionen[p] Zwiebel-Simulakrum
+Zwiebel-Simulakrum
+Ausweichrate + 15<Indent/>%\nErlittener Schaden - 5<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Todlinge]
+Portion[p] Kopfsalat-Simulakrum
+Portionen[p] Kopfsalat-Simulakrum
+Kopfsalat-Simulakrum
+Ausweichrate + 5<Indent/>%\nGewährt beim Ausweichen einer Attacke 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hochstimmung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Ausgeteilter Schaden + 15<Indent/>%, erlittener Schaden - 8<Indent/>% \nDauer: 60 Sekunden\nMaximal-Stapelzahl: 4\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Todlinge]
+Portion[p] Zitronen-Simulakrum
+Portionen[p] Zitronen-Simulakrum
+Zitronen-Simulakrum
+Attacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 10<Indent/>%\nGewährt beim Landen eines kritischen Treffers 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Blinzeln<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Macht unverwundbar gegen die meisten physischen Attacken. Jede neutralisierte Attacke verbraucht 1 Stapel.\nDauer: 120 Sekunden\nMaximal-Stapelzahl: 5\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Todlinge]
+Portion[p] Stimulanzöl-Simulakrum
+Portionen[p] Stimulanzöl-Simulakrum
+Stimulanzöl-Simulakrum
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 20<Indent/>%\nGewährt dir beim Abschluss einer Kombo mit einer instinktiven Bestienfertigkeit 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hochstimmung<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Ausgeteilter Schaden + 15<Indent/>%, erlittener Schaden - 8<Indent/>% \nDauer: 60 Sekunden\nMaximal-Stapelzahl: 4\n[Geeignet für: Ätherlinge] 
+Portion[p] Schleim-Simulakrum
+Portionen[p] Schleim-Simulakrum
+Schleim-Simulakrum
+Ausgeteilter Schaden + 30<Indent/>%\nErlittener Schaden - 30<Indent/>%\nVerursacht beim Landen eines kritischen Treffers <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Albtraum<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Todlinge]
+Portion[p] Pflanzensaft-Simulakrum
+Portionen[p] Pflanzensaft-Simulakrum
+Pflanzensaft-Simulakrum
+Physische Verwundbarkeit - 40<Indent/>%\nAttacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 20<Indent/>%\n[Geeignet für: Schupplinge] 
+Portion[p] Salz-Simulakrum
+Portionen[p] Salz-Simulakrum
+Salz-Simulakrum
+Ausweichrate + 25<Indent/>%\nGewährt beim Ausweichen einer Attacke mit einer Wahrscheinlichkeit von 15<Indent/>% <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Steinhaut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Verringert erlittenen Schaden in Höhe von 12<Indent/>% der eigenen Maximal-LP.\nDauer: 60 Sekunden\n[Geeignet für: Ätherlinge] 
+Portion[p] Sirup-Simulakrum
+Portionen[p] Sirup-Simulakrum
+Sirup-Simulakrum
+Ausgeteilter Schaden + 30<Indent/>%\nPhysische Verwundbarkeit - 30<Indent/>%\nVerursacht beim Erleiden von Schaden mit einer Wahrscheinlichkeit von 3<Indent/>% <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Paralyse<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nDauer: 30 Sekunden\n[Geeignet für: Gezieferlinge] 
+Portion[p] Frischkäse-Simulakrum
+Portionen[p] Frischkäse-Simulakrum
+Frischkäse-Simulakrum
+Maximal-LP + 50<Indent/>%\nErlittener Schaden - 20<Indent/>%\nGewährt beim Erleiden von Schaden 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Verkürzt die Intervalle zwischen Auto-Attacken und die (Re-)Aktivierungszeiten von Waffenfertigkeiten und Zaubern um 3<Indent/>%.\nDauer: 60 Sekunden\nMaximal-Stapelzahl: 5\nRegeneriert beim Verfüttern 26<Indent/>% LP bei der Bestie.\n[Geeignet für: Saatlinge] 
+Portion[p] Roteier-Simulakrum
+Portionen[p] Roteier-Simulakrum
+Roteier-Simulakrum
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 15<Indent/>%\nAusgeteilter Schaden + 30<Indent/>%\nErteilt in bestimmten Intervallen Schaden.\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Woglinge, Schupplinge] 
+Portion[p] Toast-Simulakrum
+Portionen[p] Toast-Simulakrum
+Toast-Simulakrum
+Magische Verwundbarkeit - 30<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Todlinge]
+Portion[p] Maisbrot-Simulakrum
+Portionen[p] Maisbrot-Simulakrum
+Maisbrot-Simulakrum
+Magische Verwundbarkeit - 40<Indent/>%\nAttacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground>\nMaximal-LP + 15<Indent/>%\nRegeneriert beim Verfüttern 10<Indent/>% LP bei der Bestie.\n[Geeignet für: Gezieferlinge] 
+Portion[p] Alraunen-Simulakrum
+Portionen[p] Alraunen-Simulakrum
+Alraunen-Simulakrum
+Ausgeteilter physischer Schaden + 40<Indent/>%\nVerursacht beim Landen von kritischen Treffern <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Blind<UIGlow>01</UIGlow><UIForeground>01</UIForeground> bei der Bestie.\nDauer: 30 Sekunden\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Tarantel-Simulakrum
+Portionen[p] Tarantel-Simulakrum
+Tarantel-Simulakrum
+Kritische Trefferrate + 25<Indent/>%\nGewährt beim Landen eines kritischen Treffers 1 Stapel <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Schaden +<UIGlow>01</UIGlow><UIForeground>01</UIForeground>.\nWirkung: Erhöht den ausgeteilten Schaden um 10<Indent/>%.\nDauer: 60 Sekunden\nMaximal-Stapelzahl: 5\n[Geeignet für: Ätherlinge] 
+Portion[p] Tollkirschen-Simulakrum
+Portionen[p] Tollkirschen-Simulakrum
+Tollkirschen-Simulakrum
+Erlittener Schaden - 30<Indent/>%\nMaximal-LP + 30<Indent/>%\nVerursacht beim Erleiden von Schaden mit einer Wahrscheinlichkeit von 3<Indent/>% <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Stein<UIGlow>01</UIGlow><UIForeground>01</UIForeground> bei der Bestie.\nDauer: 30 Sekunden\nRegeneriert beim Verfüttern 18<Indent/>% LP bei der Bestie.\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Steak-Simulakrum
+Portionen[p] Steak-Simulakrum
+Steak-Simulakrum
+Führt bei physischen Attacken des Gegners eine Konterattacke mit physischem Schlagschaden aus. Der Schaden der Konterattacke unterliegt dem Einfluss schadenswertstärkender Effekte von anderem Futter und Bändigerutensilien sowie der Stärke der Bestie.\nAttacke-Wert: 350\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Schupplinge, Todlinge]
+Portion[p] Rogen-Simulakrum
+Portionen[p] Rogen-Simulakrum
+Rogen-Simulakrum
+Ausgeteilter physischer Schaden + 10<Indent/>%\nErstattet beim Abschluss einer Kombo mit einer instinktiven Bestienfertigkeit mit einer Wahrscheinlichkeit von 30<Indent/>% einen Teil der TP zurück.\n[Geeignet für: Biestlinge, Gezieferlinge, Saatlinge, Woglinge, Schupplinge, Todlinge]
+Portion[p] Kräutertee-Simulakrum
+Portionen[p] Kräutertee-Simulakrum
+Kräutertee-Simulakrum
+Gewährt der Bestie <UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Steinhaut<UIGlow>01</UIGlow><UIForeground>01</UIForeground>, wenn sie gerufen wird.\nWirkung: Verringert erlittenen Schaden um 24<Indent/>% der Maximal-LP.\nDauer: 60 Sekunden\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Bienenwaben-Simulakrum
+Portionen[p] Bienenwaben-Simulakrum
+Bienenwaben-Simulakrum
+Physische Verwundbarkeit - 30<Indent/>%\nErstattet beim Abschluss einer Kombo mit einer instinktiven Bestienfertigkeit mit einer Wahrscheinlichkeit von 30<Indent/>% einen Teil der TP zurück.\n[Geeignet für: Ätherlinge] 
+Portion[p] Orangensaft-Simulakrum
+Portionen[p] Orangensaft-Simulakrum
+Orangensaft-Simulakrum
+Ausgeteilter physischer Schaden + 30<Indent/>%\nAttacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 15<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Traubensaft-Simulakrum
+Portionen[p] Traubensaft-Simulakrum
+Traubensaft-Simulakrum
+Ausgeteilter physischer Schaden + 30<Indent/>%\nAttacke-Wert von <UIForeground>F201F6</UIForeground><UIGlow>F201F7</UIGlow>Ätherausbruch<UIGlow>01</UIGlow><UIForeground>01</UIForeground> +50<Indent/>%\nMaximal-LP - 80<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Ätherlinge, Todlinge]
+Portion[p] Spieß-Simulakrum
+Portionen[p] Spieß-Simulakrum
+Spieß-Simulakrum
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gemach<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 200<Indent/>%\nAusgeteilter physischer Schaden + 50<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Todlinge]
+Portion[p] Ananassaft-Simulakrum
+Portionen[p] Ananassaft-Simulakrum
+Ananassaft-Simulakrum
+<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Gemach<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 200<Indent/>%\nAusgeteilter magischer Schaden + 50<Indent/>%\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge, Todlinge]
+Portion[p] Austern-Simulakrum
+Portionen[p] Austern-Simulakrum
+Austern-Simulakrum
+Gewährt der Bestie zu Kampfbeginn oder beim Rufen in einem laufenden Kampf 100 TP.\n[Geeignet für: Wölklinge] 
+Portion[p] Blauschimmelkäse-Simulakrum
+Portionen[p] Blauschimmelkäse-Simulakrum
+Blauschimmelkäse-Simulakrum
+Führt bei magischen Attacken des Gegners eine elementneutrale magische Konterattacke aus. Der Schaden der Konterattacke unterliegt dem Einfluss magiestärkender Effekte von anderem Futter und Bändigerutensilien sowie der Intelligenz der Bestie.\nAttacke-Wert: 350\n[Geeignet für: Saatlinge, Woglinge] 
+Portion[p] Hüttenkäse-Simulakrum
+Portionen[p] Hüttenkäse-Simulakrum
+Hüttenkäse-Simulakrum
+Maximal-LP + 30<Indent/>%\n<UIForeground>F201FA</UIForeground><UIGlow>F201FB</UIGlow>Hast<UIGlow>01</UIGlow><UIForeground>01</UIForeground> + 15<Indent/>%\nErstattet beim Abschluss einer Kombo mit einer instinktiven Bestienfertigkeit mit einer Wahrscheinlichkeit von 30<Indent/>% einen Teil der TP zurück.\nRegeneriert beim Verfüttern 18<Indent/>% LP bei der Bestie.\n[Geeignet für: Gezieferlinge] 
+Portion[p] Lassi-Simulakrum
+Portionen[p] Lassi-Simulakrum
+Lassi-Simulakrum
+Maximal-LP + 30<Indent/>%\nRegeneriert die LP beim Rasten im Zelt vollständig.\nRegeneriert beim Verfüttern 18<Indent/>% LP bei der Bestie.\n[Geeignet für: Biestlinge, Gezieferlinge, Wölklinge, Saatlinge, Woglinge, Schupplinge] 

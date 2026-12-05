@@ -1,0 +1,9 @@
+Set Bonus: 
+Sanction: 
+Set Bonus (Capped): 
+Eureka Effect: 
+Save the Queen Area Effect:
+Occult Crescent Effect:
+Occult Crescent Set Bonus: 
+Requires <Value>IntegerParameter(1)</Value> Set <If(Equal(IntegerParameter(1),1))>Piece<Else/>Pieces</If> Equipped
+Crucible Effect:

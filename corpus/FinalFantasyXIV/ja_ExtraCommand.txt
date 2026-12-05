@@ -1,0 +1,8 @@
+グループポーズ（フォトモード）
+グループポーズ（フォトモード）を実行します。\nモード内では、自分やパーティメンバー、フレンドが最後に実行したアクションやエモートのモーションを繰り返し再生します。\nまた、設定メニューを利用することで、モーションを個別に停止したり、カメラの傾きやライトを調整することもできます。\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>テキストコマンド：<UIGlow>01</UIGlow><UIForeground>01</UIForeground>/grouppose(/gpose)\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>キーバインド：<UIGlow>01</UIGlow><UIForeground>01</UIForeground>設定可能
+景観カメラ
+景観カメラを実行します。自分の周囲にいるプレイヤーやNPCに対して、一定間隔でランダムにカメラを当てていきます。被写体にしたい対象をターゲットしてから実行すると、その対象に絞って実行できます。カメラ位置の微調整や、画面にかけるカラーフィルターを設定できます。\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>テキストコマンド：<UIGlow>01</UIGlow><UIForeground>01</UIForeground>/idlingcamera(/icam)\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>キーバインド：<UIGlow>01</UIGlow><UIForeground>01</UIForeground>設定可能
+アラーム
+アラームを起動します。任意の時間に設定し、時間が来たら通知が行われます。設定したアラームはログイン中のみ保持されます。\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>テキストコマンド：<UIGlow>01</UIGlow><UIForeground>01</UIForeground>/alarm\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>キーバインド：<UIGlow>01</UIGlow><UIForeground>01</UIForeground>設定可能
+クイックパネル
+クイックパネルを起動します。\nマウントやミニオン、エモート、ギアセットなどの好みの機能を、自由にスロットに設定して簡単にアクセス・実行ができます。\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>テキストコマンド：<UIGlow>01</UIGlow><UIForeground>01</UIForeground>/quickpanel\n<UIForeground>F201F4</UIForeground><UIGlow>F201F5</UIGlow>キーバインド：<UIGlow>01</UIGlow><UIForeground>01</UIForeground>設定可能
