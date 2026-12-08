@@ -58,9 +58,27 @@ jobs:
       - name: Pokémon games (against the other Pokémon games)
         run: python3 tools/keyness/run_corpus.py ../poke-corpus/corpus --out keyness/pokemon
 
+      - name: Total War games (against each other)
+        run: |
+          mkdir -p ../tw-corpus
+          for g in TotalWarWarhammer TotalWarWarhammer2 TotalWarWarhammer3; do ln -s "$PWD/corpus/$g" ../tw-corpus/$g; done
+          python3 tools/keyness/run_corpus.py ../tw-corpus --out keyness/totalwar --langs en --config none
+
+      - name: Single-game collections (tables only; compared with general language below)
+        run: |
+          single() {  # run game langs
+            for l in ${3//,/ }; do
+              python3 tools/keyness/freq.py "$2" "$l" --corpus corpus --out "keyness/$1/freq" --require "$3" || true
+            done
+          }
+          single ffxiv FinalFantasyXIV ja,en,fr,de &
+          single totk TearsOfTheKingdom ja,en &
+          single warcraft WorldOfWarcraft en,fr,de &
+          wait
+
       - name: Against general language
         run: |
-          for run in fromsoft pokemon; do
+          for run in fromsoft pokemon totalwar ffxiv totk warcraft; do
             for d in keyness/$run/freq/*/; do
               g=$(basename "$d")
               if [ -f "$d/ja.tsv" ] && [ -s refs/bccwj_suw.tsv ]; then
@@ -76,7 +94,7 @@ jobs:
             done
           done
 
-      - name: Franchise tables (Pokémon, against general language)
+      - name: Franchise tables (Pokémon, Total War; against general language)
         run: |
           python3 tools/keyness/aggregate.py keyness/pokemon/freq _Pokemon --exclude HOME,Bank,Champions
           if [ -s refs/bccwj_suw.tsv ]; then
@@ -87,9 +105,15 @@ jobs:
             python3 tools/keyness/keyness.py _Pokemon $l --ref hermitdave:refs/${l}_full.txt \
               --freq keyness/pokemon/freq --out keyness/pokemon/results || true
           done
+          python3 tools/keyness/aggregate.py keyness/totalwar/freq _TotalWar --tables en
+          python3 tools/keyness/keyness.py _TotalWar en --ref hermitdave:refs/en_full.txt \
+            --freq keyness/totalwar/freq --out keyness/totalwar/results || true
 
       - name: Site
-        run: python3 tools/keyness/site.py site "Pokémon=keyness/pokemon" "FromSoftware=keyness/fromsoft"
+        run: >-
+          python3 tools/keyness/site.py site "Pokémon=keyness/pokemon" "FromSoftware=keyness/fromsoft"
+          "Total War=keyness/totalwar" "Final Fantasy XIV=keyness/ffxiv"
+          "The Legend of Zelda=keyness/totk" "Warcraft=keyness/warcraft"
 
       - name: Keep the tables
         uses: actions/upload-artifact@v4
