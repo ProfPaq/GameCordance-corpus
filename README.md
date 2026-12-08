@@ -94,14 +94,15 @@ The pattern is a Python regular expression; `--lang` (ja, en, fr, de, qid) limit
 The keyness figures on [GameCordance](https://gamecordance.miraheze.org/) and on the [keyness site](https://profpaq.github.io/GameCordance-corpus/) say how much more often a word appears in a game's text than in a reference text.
 
 - **Score:** the number shown is the **Log Ratio** (Hardie 2014): the binary logarithm of the ratio between the word's relative frequency in the game and in the reference. 1 means twice as frequent, 2 four times, 10 about a thousand times. A word absent from the reference is counted as 0.5 occurrences there, so words found only in games get very high scores.
-- **Key:** a word is *key* when its Log Ratio is at least 1, its log-likelihood (G², Rayson and Garside 2000) is at least 15.13 (p < 0.0001), and it occurs at least 10 times in at least 3 text units of the game.
+- **Key:** a word is *key* when its Log Ratio is at least 1, its log-likelihood (G², Rayson and Garside 2000) is at least 15.13 (p < 0.0001), and it occurs at least 2 times in at least 2 text units of the game.
 - **References:**
   - Word pages and franchise lists compare with general language: the BCCWJ short-unit frequency list (NINJAL, v1.0, doi:10.15084/00003218) for Japanese; the OpenSubtitles 2018 frequency lists of [Hermit Dave](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 4.0) for English, French and German.
   - Installment lists compare a game with the other games of its franchise (for Pokémon, without HOME, Bank, Champions and the game's own remakes and sequels; see `tools/keyness/pokemon_reference.json`).
   - Term, text and dialogue lists compare the text's or character's lines with the rest of the same game.
-- **Which text counts:** story and lore text (dialogue, voice lines, lore, Pokédex and item descriptions). Menus, settings, battle and system messages and stat text are left out.
+- **Which text counts:** story and lore text (dialogue, voice lines, lore, Pokédex and item descriptions). Menus, settings, battle and system messages, stat text and voice lines about match mechanics (pings, items, shops, objectives) are left out. Story texts with no text in the game files are counted from fan transcriptions, named on the page (for Deadlock, the Deadlock Wiki's transcription of *The Binding of Oathkeeper*).
+- **Spelling:** misspellings, dialect spellings, drawn-out words and run-together forms are counted under the standard spelling (*refridgertaor* → *refrigerator*, *lookin'* → *looking*, *helluva* → *hell of a*). Invented-language words are left as written.
 - **Tokens:** Japanese is split with fugashi and UniDic (lemmas; katakana runs kept whole); English, French and German by letters. Word pages count every spelling the page lists, kanji and kana.
-- **Lists on the wiki:** ranked by Log Ratio. Leftover markup and fragments are removed by hand, and names (Pokémon, characters, people, places, other names) are tagged by hand from the lines that use them.
+- **Lists on the wiki:** ranked by Log Ratio. The top list holds words only; proper names (including words formed from a place name, such as *Ixian*) are listed apart as a top 20. Interjections, leftover markup and word fragments are removed by hand; where a singular and its plural both qualify, the higher-scoring form is listed.
 
 The tools are in `tools/keyness`; the result tables of the last run are on the `keyness-results` branch.
 
