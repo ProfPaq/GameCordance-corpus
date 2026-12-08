@@ -89,6 +89,22 @@ The pattern is a Python regular expression; `--lang` (ja, en, fr, de, qid) limit
 - Message ID = the loc key. Files are grouped by the key's first word (`Character`, `Diplomacy`, `Effects`, `Missions`, `Names`, `Advice` …); small groups are in `Other`.
 - Warhammer III includes much of the text of I and II (Immortal Empires), so the same key can appear in more than one game folder.
 
+## Keyness
+
+The keyness figures on [GameCordance](https://gamecordance.miraheze.org/) and on the [keyness site](https://profpaq.github.io/GameCordance-corpus/) say how much more often a word appears in a game's text than in a reference text.
+
+- **Score:** the number shown is the **Log Ratio** (Hardie 2014): the binary logarithm of the ratio between the word's relative frequency in the game and in the reference. 1 means twice as frequent, 2 four times, 10 about a thousand times. A word absent from the reference is counted as 0.5 occurrences there, so words found only in games get very high scores.
+- **Key:** a word is *key* when its Log Ratio is at least 1, its log-likelihood (G², Rayson and Garside 2000) is at least 15.13 (p < 0.0001), and it occurs at least 10 times in at least 3 text units of the game.
+- **References:**
+  - Word pages and franchise lists compare with general language: the BCCWJ short-unit frequency list (NINJAL, v1.0, doi:10.15084/00003218) for Japanese; the OpenSubtitles 2018 frequency lists of [Hermit Dave](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 4.0) for English, French and German.
+  - Installment lists compare a game with the other games of its franchise (for Pokémon, without HOME, Bank, Champions and the game's own remakes and sequels; see `tools/keyness/pokemon_reference.json`).
+  - Term, text and dialogue lists compare the text's or character's lines with the rest of the same game.
+- **Which text counts:** story and lore text (dialogue, voice lines, lore, Pokédex and item descriptions). Menus, settings, battle and system messages and stat text are left out.
+- **Tokens:** Japanese is split with fugashi and UniDic (lemmas; katakana runs kept whole); English, French and German by letters. Word pages count every spelling the page lists, kanji and kana.
+- **Lists on the wiki:** ranked by Log Ratio. Leftover markup and fragments are removed by hand, and names (Pokémon, characters, people, places, other names) are tagged by hand from the lines that use them.
+
+The tools are in `tools/keyness`; the result tables of the last run are on the `keyness-results` branch.
+
 ## Rights
 
 The text belongs to its publishers (FromSoftware and Bandai Namco; Square Enix; Nintendo; Blizzard Entertainment; Sega, Creative Assembly and Games Workshop). It is collected here for research and citation. Credit for the extraction goes to the authors of the source dumps listed above.
