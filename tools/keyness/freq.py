@@ -40,13 +40,33 @@ form, such as wordfreq. Output then goes to <LANG>.orth.tsv.
 """
 import argparse, collections, csv, os, re, sys, unicodedata
 
-TAG = re.compile(r"<\?[^>]*\?>|<[^>]+>|\[(?:VAR|VNR|WNIT|~)[^\]]*\]")
+TAG = re.compile(r"<\?[^>]*\?>|<[^>]+>|\[[^\]]*\]|\{[^{}|]*\}|\U000F1000[^\U000F1001]*\U000F1001")  # markup: <..>, any [..] tag ([Name:..], [speechbubble], [VAR ..]), leftover {code} braces after ruby, Colosseum/XD file-name segments
 RUBY = re.compile(r"\{([^|{}]*)\|[^{}]*\}")  # PokéCorpus ruby {kanji|reading}
 RUBY_ANGLE = re.compile(r"<([^<>:$;/=]+):[^<>]*>")  # Pokopia ruby <kanji:reading>
 SKIP_POS_JA = {"補助記号", "記号", "空白"}
 
 
+NUMBRNCH = re.compile(r"\[VAR NUMBRNCH\([0-9A-Fa-f]{4},([0-9A-Fa-f]{2})([0-9A-Fa-f]{2})\)\]")
+
+
+def _numbrnch(line):
+    """Keep the singular of a PokéCorpus number branch: [VAR NUMBRNCH(n,PPSS)] + SS singular chars + PP plural chars."""
+    out, pos = [], 0
+    for m in NUMBRNCH.finditer(line):
+        if m.start() < pos:
+            continue
+        plural, singular = int(m.group(1), 16), int(m.group(2), 16)
+        out.append(line[pos:m.start()])
+        out.append(line[m.end():m.end() + singular])
+        pos = m.end() + singular + plural
+    out.append(line[pos:])
+    return "".join(out)
+
+
 def clean(line):
+    if line.startswith("Text File :") or set(line.strip()) <= {"~"}:
+        return ""
+    line = _numbrnch(line)
     line = RUBY_ANGLE.sub(r"\1", RUBY.sub(r"\1", line))
     for code in ("\\n", "\\r", "\\c"):
         line = line.replace(code, " ")

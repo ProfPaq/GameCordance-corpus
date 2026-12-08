@@ -3,8 +3,9 @@ name: Keyness
 # Computes keyness for every game in this repo (FromSoftware) and in PokéCorpus,
 # against the other games of each collection and against general-language
 # lists (BCCWJ for Japanese, OpenSubtitles for English, French and German).
-# Tables are kept as a run artifact; the site is published to GitHub Pages
-# from main once the repository is public.
+# Tables are kept as a run artifact and committed to the keyness-results branch
+# (results only; the reference lists are not committed). The site is published
+# to GitHub Pages from main once the repository is public.
 
 on:
   push:
@@ -15,7 +16,7 @@ on:
     - cron: "17 3 * * 1"  # Mondays, to pick up PokéCorpus updates
 
 permissions:
-  contents: read
+  contents: write
   pages: write
   id-token: write
 
@@ -75,6 +76,18 @@ jobs:
             done
           done
 
+      - name: Franchise tables (Pokémon, against general language)
+        run: |
+          python3 tools/keyness/aggregate.py keyness/pokemon/freq _Pokemon --exclude HOME,Bank,Champions
+          if [ -s refs/bccwj_suw.tsv ]; then
+            python3 tools/keyness/keyness.py _Pokemon ja --ref bccwj:refs/bccwj_suw.tsv \
+              --freq keyness/pokemon/freq --out keyness/pokemon/results || true
+          fi
+          for l in en fr de; do
+            python3 tools/keyness/keyness.py _Pokemon $l --ref hermitdave:refs/${l}_full.txt \
+              --freq keyness/pokemon/freq --out keyness/pokemon/results || true
+          done
+
       - name: Site
         run: python3 tools/keyness/site.py site "Pokémon=keyness/pokemon" "FromSoftware=keyness/fromsoft"
 
@@ -87,6 +100,28 @@ jobs:
             keyness/*/agreement
             keyness/*/summary.tsv
           retention-days: 30
+
+      - name: Commit tables to the keyness-results branch
+        if: github.ref == 'refs/heads/main'
+        env:
+          TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p ../results-branch
+          for d in keyness/*/; do
+            run=$(basename "$d")
+            mkdir -p ../results-branch/$run
+            [ -d "$d/results" ] && cp -r "$d/results" ../results-branch/$run/
+            [ -f "$d/summary.tsv" ] && cp "$d/summary.tsv" ../results-branch/$run/
+          done
+          cd ../results-branch
+          printf 'Keyness tables from run %s (commit %s), PokéCorpus %s.\n' \
+            "${{ github.run_id }}" "${{ github.sha }}" "$POKECORPUS_COMMIT" > README.md
+          git init -q -b keyness-results
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -qm "Keyness tables: run ${{ github.run_id }}"
+          git push -qf "https://x-access-token:${TOKEN}@github.com/${{ github.repository }}.git" keyness-results
 
       - name: Upload site
         if: github.ref == 'refs/heads/main' && !github.event.repository.private
