@@ -94,7 +94,7 @@ The pattern is a Python regular expression; `--lang` (ja, en, fr, de, qid) limit
 The keyness figures on [GameCordance](https://gamecordance.miraheze.org/) and on the [keyness site](https://profpaq.github.io/GameCordance-corpus/) say how much more often a word appears in a game's text than in a reference text.
 
 - **Score:** the number shown is the **Log Ratio** (Hardie 2014): the binary logarithm of the ratio between the word's relative frequency in the game and in the reference. 1 means twice as frequent, 2 four times, 10 about a thousand times. A word absent from the reference is counted as 0.5 occurrences there, so words found only in games get very high scores.
-- **Key:** a word is *key* when its Log Ratio is at least 1, its log-likelihood (G², Rayson and Garside 2000) is at least 15.13 (p < 0.0001), and it occurs at least 2 times in at least 2 text units of the game.
+- **Key:** a word is *key* when its Log Ratio is at least 1, its log-likelihood (G², Rayson and Garside 2000) is at least 15.13 (p < 0.0001), and it occurs at least 2 times, said or written by at least 2 different speakers (each character counts as one speaker; the lore text and the poster and sign lettering count as one speaker each).
 - **References:**
   - Word pages and franchise lists compare with general language: the BCCWJ short-unit frequency list (NINJAL, v1.0, doi:10.15084/00003218) for Japanese; the OpenSubtitles 2018 frequency lists of [Hermit Dave](https://github.com/hermitdave/FrequencyWords) (CC BY-SA 4.0) for English, French and German.
   - Installment lists compare a game with the other games of its franchise (for Pokémon, without HOME, Bank, Champions and the game's own remakes and sequels; see `tools/keyness/pokemon_reference.json`).
