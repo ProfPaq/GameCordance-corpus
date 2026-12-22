@@ -37,6 +37,7 @@ The pattern is a Python regular expression; `--lang` (ja, en, fr, de, qid) limit
 | `TearsOfTheKingdom` | The Legend of Zelda: Tears of the Kingdom (v1.2.1) | [TotkText](https://github.com/sh0wer1ee/TotkText) by sh0wer1ee (MSBT dump) | 47,018 |
 | `WorldOfWarcraft` | World of Warcraft: Classic (1.12) and The Burning Crusade (files ending `_tbc`) | [pfQuest](https://github.com/shagu/pfQuest) by shagu (VMaNGOS and CMaNGOS databases, translations from MaNGOS Extras) | 84,204 |
 | `TotalWarWarhammer`, `TotalWarWarhammer2`, `TotalWarWarhammer3` | Total War: Warhammer I, II, III (English only so far) | `vanilla_english.tsv` from the [Total War Translation Hub](https://github.com/Frodo45127/total_war_translation_hub) by Frodo45127 | 52,231; 120,683; 216,121 |
+| `KingdomHearts2FinalMix` | Kingdom Hearts II Final Mix (PC, Steam release of HD 1.5+2.5 ReMIX; English, French and German so far) | Extracted from the user's own copy: message files cut from `kh2_first.pkg` and `kh2_fifth.pkg`, decrypted and decoded with code ported from [OpenKH](https://github.com/OpenKH/OpenKh) (`tools/kh2pc_to_corpus.py`) | 15,885 |
 
 ### Dark Souls III notes
 
@@ -88,6 +89,14 @@ The pattern is a Python regular expression; `--lang` (ja, en, fr, de, qid) limit
 - English only so far. French and German can be added from the game's own .loc files (RPFM export to TSV) with `tools/twloc_to_corpus.py --lang fr|de`; rows match by loc key. The games have no Japanese.
 - Message ID = the loc key. Files are grouped by the key's first word (`Character`, `Diplomacy`, `Effects`, `Missions`, `Names`, `Advice` …); small groups are in `Other`.
 - Warhammer III includes much of the text of I and II (Immortal Empires), so the same key can appear in more than one game folder.
+
+### Kingdom Hearts II Final Mix notes
+
+- Files are the game's message archives, one per world (`tt` Twilight Town, `hb` Hollow Bastion, `bb` Beast's Castle, `al` Agrabah, `ca` Port Royal, `dc` Disney Castle, `eh` The World That Never Was, `he` Olympus Coliseum, `lk` Pride Lands, `lm` Atlantica, `mu` Land of Dragons, `nm` Halloween Town, `po` 100 Acre Wood, `tr` Space Paranoids, `wi` Timeless River, `wm` world map, `di` Destiny Islands, `es` other), plus `jm` (Jiminy's Journal), `sys` (menus and system text), `gumi` (Gummi Ship) and `title_titl` (title screen). World files hold field dialogue and cutscene subtitles alike.
+- Message IDs are the game's own text IDs; the English, French and German files share them (five `sys` messages exist in English only).
+- The English font table writes the apostrophe as a separate glyph (decoded by OpenKH as ´); the corpus writes it as `'` so that searches for "don't" work.
+- Icons are written `{icon N}`; colour, timing and position codes are dropped. `ₓ` is the game's multiplication sign. Rows empty or filled only with `ₓ` placeholders in every language are dropped.
+- Japanese is not in this release's international files; it needs the Steam Japanese version.
 
 ## Keyness
 
