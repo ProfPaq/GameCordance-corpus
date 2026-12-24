@@ -4,6 +4,7 @@ Word counts from general text in Japanese, English, French and German, as the re
 
 - `general_corpus_<language>.tsv`: one row per word with 40 or more uses. Function word (yes/no); everyday level (core, common, neither, cannot tell); general rate per million words (of the four sources, highest and lowest dropped, the other two averaged); rate per source; neighbour flag with the rate without the flagged pair. Japanese also: part of speech, rate in subtitles (not part of the general rate), reading flag and the readings found in the furigana corpus. A row with a space in it (Japanese: part of speech 連語) is a pair of words counted as one.
 - `neighbours_<language>.tsv.gz`: pairs of words standing directly next to each other, 5 times or more; total and count per source.
+- `examples_<language>.tsv.gz`: up to two sentences per source for each word, for checking a count by reading. The sentence is given for the encyclopedia (Wikipedia, CC BY-SA; the article title is in `credit`) and for books (Aozora Bunko works whose copyright flag is "none"; Project Gutenberg). For news and web only the file, the row or line range and the sentence number are given, not the text.
 - `pairs_<language>.tsv`: the pairs counted as one word, with the joining round that added them.
 
 Known limits: Japanese is counted by spelling, not by reading; words of another language inside a line are still in; the news and web sources hold some advertising; the hand corrections of the keyness tools are not applied.
