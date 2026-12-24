@@ -1,0 +1,23 @@
+# Glosses for words new to the type lists on 12-22 (Claude's).
+NEW = {
+ 'ja': { 'ふわふわ': 'fluffy, floating softly', 'アローラ': 'Alola', '一刀両断': 'cutting in two at one stroke', '一部': 'part', '万年雪': 'perpetual snow', '不気味': 'eerie', '何度': 'how many times, many times', '侵入': 'intrusion', '催眠術': 'hypnotism', '元': 'origin, former state', '光合成': 'photosynthesis', '前': 'front, before', '力自慢': 'proud of its strength', '化学変化': 'chemical change', '同士': 'fellow, among themselves', '呉れる': 'to give (to me or us)', '大海原': 'the open ocean', '実体化': 'materialization', '念波': 'mental waves', '捧げる': 'to offer, dedicate', '推進力': 'propulsive force', '放射': 'emission, radiation', '数匹': 'several (animals)', '曲がる': 'to bend, turn', '栄養分': 'nutrients', '格闘技': 'martial arts', '機械': 'machine', '火事': 'fire (blaze)', '猛吹雪': 'raging blizzard', '生息地': 'habitat', '発電所': 'power plant', '真夜中': 'midnight', '研究者': 'researcher', '簡単': 'easy', '耐える': 'to endure', '見付かる': 'to be found', '超能力': 'psychic power', '達者': 'skilled, adept', '飴': 'candy','HP': 'HP (hit points)', 'たっぷり': 'plenty', 'ぬるぬる': 'slimy', 'びりびり': 'tingling, crackling', 'スクラップ': 'scrap', 'ダンス': 'dance',
+        'ビーチ': 'beach', '一生': 'whole life', '丸い': 'round', '伝える': 'to pass on, to tell', '作り': 'build, structure', '傷付ける': 'to wound',
+        '割れる': 'to crack', '厳しい': 'harsh', '味': 'taste', '喧嘩': 'fight, quarrel', '大岩': 'boulder', '好み': 'liking', '尾': 'tail',
+        '届く': 'to reach', '巡る': 'to go around', '得る': 'to gain', '必要': 'necessary', '手入れ': 'grooming, care', '投げ付ける': 'to hurl',
+        '挑む': 'to challenge', '捕まる': 'to be caught', '方': 'side, direction', '沢山': 'many, a lot', '泣く': 'to cry', '漁師': 'fisherman',
+        '熱する': 'to heat', '目覚める': 'to awaken', '研究': 'research', '示す': 'to show', '科学': 'science', '糞': 'dung', '腕前': 'skill',
+        '葉': 'leaf', '貰う': 'to receive', '跡': 'trace, track', '輝く': 'to shine', '霧': 'mist, fog', '食べ物': 'food', '馳走': 'feast (go-chisō)',
+        '高まる': 'to rise', '鰓': 'gill'},
+ 'fr': {'Alola': 'Alola', 'alola': 'Alola','agir': 'to act', 'arc': 'arc', 'asperger': 'to spray', 'attiser': 'to stoke', 'au-delà': 'the beyond, afterlife', 'camion-benne': 'dump truck',
+        'cendre': 'ash', 'chef': 'leader', 'cher': 'dear', 'considérablement': 'considerably', 'diminuer': 'to decrease', 'dix': 'ten',
+        'envoûter': 'to bewitch', 'exploser': 'to explode', 'flot': 'stream, flood', 'futur': 'future', 'image': 'image', 'marée': 'tide',
+        'monter': 'to rise', 'mucus': 'mucus', 'partie': 'part', 'porter': 'to carry; to deliver (a blow)', 'prise': 'socket, outlet',
+        'préparer': 'to prepare', 'rive': 'bank, shore', 'sûr': 'sure, safe', 'toucher': 'to touch, to hit', 'type': 'type', 'venir': 'to come',
+        'vingt': 'twenty', 'égal': 'equal', 'rater': 'to miss', 'fin': 'thin, fine', 'guide': 'guide'},
+ 'de': {'auflauern': 'to lie in wait', 'blase': 'bubble', 'druck': 'pressure', 'entfachen': 'to kindle', 'feld': 'field', 'fisch-pokémon': 'Fish Pokémon',
+        'füllen': 'to fill', 'massiv': 'massive', 'pokémon-art': 'Pokémon species', 'pokémon-spezies': 'Pokémon species', 'psi-kraft': 'psychic power',
+        'psycho-energie': 'psychic energy', 'psycho-kraft': 'psychic power', 'sinken': 'to sink, to fall', 'spezial-attacke': 'special move',
+        'stelle': 'spot, place', 'stärken': 'to strengthen', 'telekinetisch': 'telekinetic', 'treiben': 'to drift, to drive', 'typ': 'type',
+        'urzeit-pokémon': 'prehistoric Pokémon', 'vogel-pokémon': 'Bird Pokémon', 'vulkanausbruch': 'volcanic eruption', 'wagen': 'to dare',
+        'zufrieden': 'content'},
+}
