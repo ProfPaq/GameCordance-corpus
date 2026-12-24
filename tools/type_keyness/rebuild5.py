@@ -98,6 +98,29 @@ def toks(text, lang):
             out.append(('blase', '', 0, True)); continue
         out.append((g.lower(), '', 0, g[0].isupper()))
     return out
+# 12-24: dictionary forms from the shared module tools/keyness/forms.py (branch general-corpus, commit 86e46ae), in
+# place of lemmatize_freq.lem / defix.de_lem. Pokémon-only fixes passed in as extras; FIX5 stays applied below.
+# ING=0 switches off the module's added English -e rule.
+import forms as _FM, lemmatize_freq as _LMx, defix as _DFx
+def _vocab(lang):
+    v = collections.Counter()
+    for g in os.listdir('freq'):
+        pth = f'freq/{g}/{lang}.tsv'
+        if os.path.exists(pth):
+            for r in csv.DictReader(open(pth, encoding='utf-8'), delimiter='\t'): v[r['word']] += int(r['freq'])
+    return v
+def lemma_fn(lang, gcap):
+    if lang == 'ja':
+        return lambda w: LM.MERGE_JA.get(w, w)
+    xs = {'en': {'leaves': 'leaf', 'minigears': 'minigear'}}.get(lang, {})
+    xl = {k: v for k, v in _DFx.POST.items() if k not in _FM.LEMMA_FIX['de']} if lang == 'de' else {}
+    f = _FM.Forms(lang, cap_share=gcap, vocab=_vocab(lang), names=_LMx.NAMES[lang], extra_surface=xs,
+                  extra_lemma=xl, ing_rule=os.environ.get('ING', '1') == '1')
+    def lem(w):
+        if lang == 'de' and w == 'klauen' and gcap.get(w, 0) >= 0.5: return 'klaue'
+        r = f.lemma(w)
+        return w if r is None else r
+    return lem
 _lemma_fn_base = lemma_fn
 def lemma_fn(lang, gcap):
     base = _lemma_fn_base(lang, gcap)

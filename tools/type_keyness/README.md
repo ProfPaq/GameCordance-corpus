@@ -13,3 +13,9 @@ Scripts and maps behind the type keyness lists (GameCordance type pages), copied
 7. `final_lists6.py`, `gloss_new6.py`, `make_pages6.py` — lists, glosses and the Keyness sections. `funcwords.py` is the function-word filter.
 
 Rules and decisions: `rules/rulebook.md` 5.9a in the project; details: `logs/type-keyness.md`.
+
+## Shared dictionary forms (2026-12-24)
+
+`rebuild5.py` now takes English, French and German dictionary forms from `tools/keyness/forms.py` (taken from the branch `general-corpus`, commit 86e46ae) in place of `lemmatize_freq.lem` and `defix.de_lem`. Passed in: PokeAPI species names as names; `leaves -> leaf`, `minigears -> minigear` (English); the `defix.POST` entries the module does not hold, and `klauen -> klaue` when mostly capitalised (German). `FIX5` is still applied after the module. `ING=0` switches off the module's English -e rule.
+
+Result (type lists, all 18 types, four languages): with the English rule off, no word enters or leaves any list. With it on, English only: Poison Pokédex second list loses *dilute*; Rock Pokédex second list loses *clothe*; Dragon Pokédex second list gains *wing*; Psychic moves: *status condition* moves from the second list to the main list and *barrier* the other way. The rule also leaves *opposing* (517 uses), *devastating*, *irritating*, *diluting* as -ing words, and turns *pores* into *por* and *waning* into *wan*.
