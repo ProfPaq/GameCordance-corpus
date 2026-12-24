@@ -38,6 +38,8 @@ The pattern is a Python regular expression; `--lang` (ja, en, fr, de, qid) limit
 | `WorldOfWarcraft` | World of Warcraft: Classic (1.12) and The Burning Crusade (files ending `_tbc`) | [pfQuest](https://github.com/shagu/pfQuest) by shagu (VMaNGOS and CMaNGOS databases, translations from MaNGOS Extras) | 84,204 |
 | `TotalWarWarhammer`, `TotalWarWarhammer2`, `TotalWarWarhammer3` | Total War: Warhammer I, II, III (English only so far) | `vanilla_english.tsv` from the [Total War Translation Hub](https://github.com/Frodo45127/total_war_translation_hub) by Frodo45127 | 52,231; 120,683; 216,121 |
 | `KingdomHearts2FinalMix` | Kingdom Hearts II Final Mix (PC, Steam release of HD 1.5+2.5 ReMIX; English, French and German so far) | Extracted from the user's own copy: message files cut from `kh2_first.pkg` and `kh2_fifth.pkg`, decrypted and decoded with code ported from [OpenKH](https://github.com/OpenKH/OpenKh) (`tools/kh2pc_to_corpus.py`) | 15,885 |
+| `HarvestMoonFriendsOfMineralTown` | Harvest Moon: Friends of Mineral Town (GBA, 2003; Japanese, US English, German) | [fomt](https://github.com/mineraltown/fomt) by Wokann, StanHash and contributors (matching decompilation), commit of 16 Dec 2026 | 10,175 |
+| `FieldsOfMistria` | Fields of Mistria (English 1.0.9, official French 1.0.2) | [FieldsOfMistria-Mods](https://github.com/AcTePuKc/FieldsOfMistria-Mods) by AcTePuKc (game strings in a Bulgarian translation project), commit of 18 Dec 2026 | 44,160 |
 
 ### Dark Souls III notes
 
@@ -118,3 +120,19 @@ The tools are in `tools/keyness`; the result tables of the last run are on the `
 ## Rights
 
 The text belongs to its publishers (FromSoftware and Bandai Namco; Square Enix; Nintendo; Blizzard Entertainment; Sega, Creative Assembly and Games Workshop). It is collected here for research and citation. Credit for the extraction goes to the authors of the source dumps listed above.
+
+### Harvest Moon: Friends of Mineral Town notes
+
+- Languages: Japanese, English (US), German. The game has no French.
+- The text is what the cartridges print, misspellings included ("prengant", "anythign"). The source's `texts.xlsx` has these corrected and is not used.
+- Message ID = `<File>.<name>`. The names are the decompilation team's, not the game's. Scripts are grouped by event kind (`NPCEvent`, `LoveEvent`, `RivalEvent`, `FestivalEvent`, `TV` ...); `Item`, `ReferenceGuide` (library books) and `Interface` (shops, menus, town map, opening).
+- 424 rows lack at least one language: the versions don't all have the same lines, and the source sometimes names a line differently per version.
+- `{Press}` (wait for a button) is dropped. `{Player}`, `{NickName}`, `{Baby}` and `\xF0` to `\xFF` are fill-in slots.
+- The game breaks lines at a fixed width, also inside a word, so a search can miss a word split over two lines.
+
+### Fields of Mistria notes
+
+- Languages: English and French. The game also has official Japanese, which the source does not include; it has no official German.
+- French is the game's own beta translation from 1.0.2; 2,141 rows have none.
+- Message ID = the game's localization key. `Bank` = the villagers' everyday lines, by character.
+- Placeholders and tags are kept: `[Ari]` (the player), `[farm_name]`, `<she>...</she><he>...</he><they>...</they>`.
