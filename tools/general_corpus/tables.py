@@ -1,6 +1,6 @@
-# Ninth build: word tables. A joined word found (98 % or more) in one source only is deleted from every table. (rate, everyday level, both flags), neighbour tables and example tables.
+# Tenth build (dictionary forms from tools/keyness/forms.py): word tables. A joined word found (98 % or more) in one source only is deleted from every table. (rate, everyday level, both flags), neighbour tables and example tables.
 import pickle,math,collections,gzip,os,csv
-G='/home/claude/gen/'; V=G+'v3/'; OUT=G+'out9/'; NAT=['encyclopedia','news','books','web']
+G='/home/claude/gen/'; V=G+'v3/'; OUT=G+'out10/'; NAT=['encyclopedia','news','books','web']
 JF={'助詞','助動詞','接続詞','代名詞','連体詞','接頭辞','接尾辞','感動詞'}
 fur=pickle.load(open(G+'fur_ja.pkl','rb')); FT,FA,FR=fur[0],fur[1],fur[2]
 def passes(w,D,rate,size):
@@ -13,7 +13,7 @@ def passes(w,D,rate,size):
         if o==0 or o<0.8*e: ok=False
     return es/4>=0.5, ok
 for lang in ('ja','en','fr','de'):
-    D={p:pickle.load(open(f'{G}v9/{lang}_{p}.pkl','rb')) for p in NAT}
+    D={p:pickle.load(open(f'{G}v10/{lang}_{p}.pkl','rb')) for p in NAT}
     fz=set().union(*[set(D[p]['fused']) for p in NAT]); dele=set()
     for w in fz:
         c=[D[p]['U'].get(w,0) for p in NAT]
@@ -23,14 +23,17 @@ for lang in ('ja','en','fr','de'):
         for w in dele:
             for k in ('U','T20','P200','E'): d[k].pop(w,None)
         d['B']={k:v for k,v in d['B'].items() if k[0] not in dele and k[1] not in dele}
-    print(lang,'joined words',len(fz),'deleted as found in one source only',len(dele),'| uses deleted',{p:pickle.load(open(f'{G}v9/{lang}_{p}.pkl','rb'))['n']-D[p]['n'] for p in NAT})
+    print(lang,'joined words',len(fz),'deleted as found in one source only',len(dele),'| uses deleted',{p:pickle.load(open(f'{G}v10/{lang}_{p}.pkl','rb'))['n']-D[p]['n'] for p in NAT})
     N={p:D[p]['n'] for p in NAT}; NN=sum(N.values())
     old={}
     for r in csv.DictReader(open(f'{G}out/t/general_corpus_{lang}.tsv',encoding='utf8'),delimiter='\t',quoting=csv.QUOTE_NONE):
         old[(r['word'],r['part_of_speech']) if lang=='ja' else r['word']]=r
     if lang=='ja': isf=lambda w:w[1] in JF
     else:
-        func=pickle.load(open(f'{G}{lang}_func.pkl','rb')); isf=lambda w:w in func
+        import sys; sys.path.insert(0,'/home/claude/gamecordance-corpus/tools/keyness'); import funcwords
+        # function words: the tagger's list (pos_efd.py), lower-cased, with the type keyness filter's list (funcwords.py)
+        func={w.lower() for w in pickle.load(open(f'{G}{lang}_func.pkl','rb'))}|{'en':funcwords.EN,'fr':funcwords.FR,'de':funcwords.DE}[lang]
+        isf=lambda w:w in func
     words=[w for w in set().union(*[set(D[p]['T20']) for p in NAT]) if sum(D[p]['U'].get(w,0) for p in NAT)>=40]
     # neighbour flag
     best={}
@@ -44,7 +47,7 @@ for lang in ('ja','en','fr','de'):
                 oc=sum(D[q]['B'].get((a,b),0) for q in NAT if q!=p); ou=sum(D[q]['U'].get(w,0) for q in NAT if q!=p)
                 if ou and oc>=0.1*ou: continue
                 if w not in best or c>best[w][3]: best[w]=(p,o,side,c,u)
-    pickle.dump({((w,o) if side=='before' else (o,w)) for w,(p,o,side,c,u) in best.items() if not isf(w)},open(f'{G}pairs6_{lang}.pkl','wb'))
+    pickle.dump({((w,o) if side=='before' else (o,w)) for w,(p,o,side,c,u) in best.items() if not isf(w)},open(f'{G}pairs7n_{lang}.pkl','wb'))
     rows=[]; lev=collections.Counter(); moved=collections.Counter(); nf=nfe=nr=nre=0; top=[]
     for w in words:
         cnt={p:D[p]['U'].get(w,0) for p in NAT}; rate=sum(cnt.values())/NN
