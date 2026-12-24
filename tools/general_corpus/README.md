@@ -8,7 +8,8 @@ Four sources per language (encyclopedia, news, books, web), 20 million words eac
 
 1. Take out repeated lines, templated lines and lines in another language (`boiler.py`).
 2. News: at most 500 documents per site; no sites from another of the languages' countries.
-3. Count words per source in 20 chunks of about 1 million words and 200 of about 100,000, with neighbour pairs and example sentences (`build_ja.py`, `build_efd.py`).
+3. Put every word under its dictionary form the way `tools/keyness/freq.py` does for game text (Japanese: katakana runs joined, numbers left out; English and German: simplemma with the general corrections described in `build_efd.py`).
+3b. Count words per source in 20 chunks of about 1 million words and 200 of about 100,000, with neighbour pairs and example sentences (`build_ja.py`, `build_efd.py`).
 4. Write the tables (`tables.py`): general rate (highest and lowest source dropped), everyday level (core, common, neither, cannot tell), neighbour flag, and for Japanese the reading flag.
 5. Count every flagged pair as one word and build again; repeat until few words are flagged. A joined word found in one source only is deleted.
 

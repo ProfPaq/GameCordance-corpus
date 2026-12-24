@@ -1,11 +1,11 @@
-# Japanese general corpus, seventh build (news from another collection, with a limit per site): lines not in Japanese taken out, repeated text taken out (boiler.py), flagged pairs counted as one word, then in one pass the counts per chunk
+# Japanese general corpus, ninth build (words counted as tools/keyness/freq.py counts game text: katakana runs joined, numbers left out): lines not in Japanese taken out, repeated text taken out (boiler.py), flagged pairs counted as one word, then in one pass the counts per chunk
 # (20 chunks of about 1 million words, 200 of about 100,000), neighbour pairs and example sentences.
-import gzip,json,random,collections,pickle,sys,os
+import gzip,json,random,collections,pickle,sys,os,re,unicodedata
 sys.path.insert(0,'/home/claude/gen/src')
 import pyarrow.parquet as pq
 from fugashi import Tagger
 from boiler import find_repeats,strip3
-RAW='/home/claude/gen/raw/'; G='/home/claude/gen/v7/'; TARGET=int(os.environ.get('TARGET',20_000_000)); NEX=2
+RAW='/home/claude/gen/raw/'; G='/home/claude/gen/v9/'; TARGET=int(os.environ.get('TARGET',20_000_000)); NEX=2
 T=Tagger(); part=sys.argv[1]
 def docs_wiki():
     t=pq.read_table(RAW+'wiki.parquet',columns=['title','text']); ti=t.column('title').to_pylist(); rows=t.column('text').to_pylist()
@@ -55,7 +55,7 @@ def docs_web():
 gen={'encyclopedia':docs_wiki,'news':docs_news,'books':docs_books,'web':docs_web}[part]
 MINLEN=1 if part=='encyclopedia' else 15
 rep=find_repeats(gen,MINLEN,per_doc=part!='web'); stat=[0,0,0,0,0,0,0]; print(part,'repeated lines',len(rep),flush=True)
-SKIP=('補助記号','空白','記号'); END=set('。！？!?')
+SKIP=('補助記号','空白','記号'); END=set('。！？!?'); KATA=re.compile(r'[\u30A0-\u30FF]+'); NUM=re.compile(r'[\d０-９.,]+')
 vid={}; c20=[collections.Counter() for _ in range(20)]; s20=[0]*20; seen=[set() for _ in range(200)]; s200=[0]*200
 bg=collections.Counter(); exc=collections.Counter(); ex=collections.defaultdict(list); ent=[]; n=0; nd=0
 def close(ref,sn,ids,surf):
@@ -94,15 +94,26 @@ for ref,d in gen():
     for line in d.split('\n'):
         line=line.strip()
         if not line: continue
-        ids=[]; surf=[]; seg=[]
-        for w in T(line):
-            f=w.feature
+        ids=[]; surf=[]; seg=[]; ws=list(T(line)); x=0; nw=len(ws)
+        while x<nw:
+            w=ws[x]; f=w.feature
+            if KATA.fullmatch(w.surface):
+                y=x+1
+                while y<nw and KATA.fullmatch(ws[y].surface) and not ws[y].white_space: y+=1
+                if y-x>1:                                   # a run of katakana is one word, as in freq.py --compounds katakana
+                    sf=''.join(t.surface for t in ws[x:y]); k=(unicodedata.normalize('NFKC',sf),'複合'); i=vid.get(k)
+                    if i is None: i=vid[k]=len(vid); vl.append(k)
+                    seg.append(i); surf.append(sf); x=y; continue
+            x+=1
             if f.pos1 in SKIP:
                 flush(seg,c,dset,ids); surf.append(w.surface)
                 if w.surface in END:
                     close(ref,sn,ids,surf); sn+=1; ids=[]; surf=[]
                 continue
-            k=((f.lemma or w.surface).split('-')[0],f.pos1); i=vid.get(k)
+            lm=(f.lemma or w.surface).split('-')[0]
+            if NUM.fullmatch(lm):                           # numbers are not counted, as in freq.py
+                flush(seg,c,dset,ids); surf.append(w.surface); continue
+            k=(lm,f.pos1); i=vid.get(k)
             if i is None: i=vid[k]=len(vid); vl.append(k)
             seg.append(i); surf.append(w.surface)
         flush(seg,c,dset,ids)

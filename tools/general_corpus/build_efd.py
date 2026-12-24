@@ -1,10 +1,10 @@
-# English, French, German general corpus, seventh build: lines in another language taken out, repeated and templated text taken out (boiler.py), flagged pairs counted as one word, then in one pass the counts
+# English, French, German general corpus, ninth build (dictionary forms corrected as in the type-keyness work): lines in another language taken out, repeated and templated text taken out (boiler.py), flagged pairs counted as one word, then in one pass the counts
 # per chunk (20 and 200 chunks), neighbour pairs and example sentences.
 import gzip,json,random,collections,pickle,sys,re,os
 sys.path.insert(0,'/home/claude/gen/src')
 import pyarrow.parquet as pq, simplemma
 from boiler import find_repeats,find_runs,strip3
-R='/home/claude/gen/raw3/'; G='/home/claude/gen/v7/'; G3='/home/claude/gen/v3/'; TARGET=int(os.environ.get('TARGET',20_000_000)); NEX=2
+R='/home/claude/gen/raw3/'; G='/home/claude/gen/v9/'; G3='/home/claude/gen/v3/'; TARGET=int(os.environ.get('TARGET',20_000_000)); NEX=2
 lang,part=sys.argv[1],sys.argv[2]
 L=r"[^\W\d_]"
 TOK={'en':re.compile(rf"{L}+(?:['’]{L}+)?"),
@@ -96,11 +96,42 @@ voc=[None]*len(vid)
 for k,i in vid.items(): voc[i]=k
 uni=collections.Counter()
 for c in c20: uni.update(c)
+# Dictionary forms. simplemma, then the corrections the type-keyness work made by hand, as general rules:
+#  English: a form in -ing that simplemma files under an unlikely "-e" word (growing -> growe, singing -> singe) goes to the
+#   candidate the corpus uses most (grow, sing; hoping stays hope); a lemma in -e that the corpus never writes loses the e.
+#  German: a word written with a capital in most of its uses is a noun: it is lemmatized as written, and keeps its own form
+#   when simplemma would turn it into a lowercase word (Futter -> futtern, Beutel -> beuteln). A word mostly written
+#   lowercase is lemmatized in lowercase, so a verb or adjective that opens a sentence is not counted as a noun.
+#  FIX: wrong roots listed in logs/type-keyness.md that do not depend on the line.
+FIX={'en':{'develope':'develop','growe':'grow','swinge':'swing','thinke':'think','springe':'spring'},
+     'fr':{},
+     'de':{'glaub':'glauben','lach':'lachen','trink':'trinken','riech':'riechen','reib':'reiben','beiß':'beißen','lösch':'löschen','putz':'putzen',
+           'polle':'Pollen','trope':'Tropen','fossilie':'Fossil','außenden':'aussenden','Biß':'Biss','Fluß':'Fluss','Photosynthese':'Fotosynthese'}}[lang]
+cnt={voc[i]:v for i,v in uni.items()}
+low=collections.Counter(); cap=collections.Counter()
+if lang=='de':
+    for w,v in cnt.items():
+        low[w.lower()]+=v
+        if w[:1].isupper(): cap[w.lower()]+=v
+def lemma_of(w):
+    if lang=='de':
+        noun=cap[w.lower()]>=0.5*low[w.lower()]
+        if w[:1].isupper() and not noun: w=w.lower()
+        l=simplemma.lemmatize(w,lang='de')
+        if w[:1].isupper() and noun and l[:1].islower(): l=w
+        return FIX.get(l,l)
+    l=simplemma.lemmatize(w,lang=lang).lower()
+    if lang=='en':
+        if w.endswith('ing') and len(w)>5 and l==w[:-3]+'e':
+            st=w[:-3]; c=[st,st+'e']+([st[:-1]] if len(st)>2 and st[-1]==st[-2] else [])
+            b=max(c,key=lambda x:cnt.get(x,0))
+            if cnt.get(b,0)>cnt.get(l,0): l=b
+        elif l.endswith('e') and cnt.get(l,0)==0 and cnt.get(l[:-1],0)>0: l=l[:-1]
+    return FIX.get(l,l)
 lem={}
 for i,v in uni.items():
     if i in fused: lem[i]=voc[i]
-    elif v>=5:
-        l=simplemma.lemmatize(voc[i],lang=lang); lem[i]=l if lang=='de' else l.lower()
+    elif v>=5: lem[i]=lemma_of(voc[i])
 U=collections.Counter(); T20=collections.defaultdict(lambda:[0]*20); P200=collections.Counter(); B=collections.Counter(); E=collections.defaultdict(list)
 for j,c in enumerate(c20):
     for i,v in c.items():
