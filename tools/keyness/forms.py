@@ -17,11 +17,15 @@ How a word is counted
 - French and German: an inflected form the lemmatizer leaves alone loses its ending when the stem is itself a word
   of the text (German -en -em -er -es, and -t/-et -> -en; French -es -s).
 - English (added 2026-12-24, not in the type keyness builders): the lemmatizer files some forms under a word in -e
-  that is wrong (growing -> growe, singing -> singe, developed -> develope, lenses -> lense). When the text hardly
+  that is wrong (growing -> growe, thinking -> thinke, developed -> develope, winged -> winge). When English hardly
   uses that word in -e (under 3 times, or under 1 in 500 of the form's own uses) and does use the stem without -e
-  (at least a fifth as often as the form), the form goes to the stem (grow, sing, develop, lens). A form in -ing
-  with neither stays as it is (a name such as Fleming). losing -> lose and united -> unite are untouched, because
-  the text uses lose and unite. Switch off with ing_rule=False.
+  (at least a fifth as often as the form), the form goes to the stem (grow, think, develop, wing). Names are left
+  alone: the form and the stem must both be mostly written lowercase. Otherwise the
+  lemmatizer's form stays (losing -> lose, united -> unite, opposing -> oppose).
+  "English" here should be a large text: a small one has too few uses of oppose or pore to judge by (found in the
+  type keyness text, 2026-12-24). Pass ing_vocab and ing_cap = the form counts and capital shares of the general
+  corpus (general_corpus/word_forms_en.tsv.gz; load_word_forms() reads both). Without ing_vocab the rule falls back on
+  vocab. A form the large text does not have is left as the lemmatizer gives it. Switch off with ing_rule=False.
 - SURFACE_FIX and LEMMA_FIX hold the corrections that are true of the language whatever the text. Corrections that
   only hold in one game's text (abbreviations such as atk, a game's own names, French porte -> porter in move
   descriptions) are passed in by the caller as extra_surface and extra_lemma. A value of None drops the word.
@@ -65,7 +69,8 @@ SURFACE_FIX = {
 DE_EARLY = ("dunkeln", "rinde", "beutel", "laut", "ausstoßen", "lösch", "stählen", "stähle", "spannen", "spinne", "biß", "fluß")
 # dictionary form the lemmatizer gives -> the right one (true of the language, not of one game)
 LEMMA_FIX = {
-    "en": {"thinke": "think", "springe": "spring", "develope": "develop", "growe": "grow", "swinge": "swing"},
+    "en": {"thinke": "think", "springe": "spring", "develope": "develop", "growe": "grow", "swinge": "swing",
+           "thanke": "thank"},
     "fr": {},
     "de": {"putz": "putzen", "millionen": "million", "lichen": "licht", "polle": "pollen", "trope": "tropen",
            "fossilie": "fossil", "außenden": "aussenden", "sing": "singen", "gleit": "gleiten", "schwarzer": "schwarz",
@@ -83,9 +88,22 @@ LEMMA_FIX = {
 #   rebuild5.FIX5: every entry not listed in LEMMA_FIX above (abbreviations, region genitives, the French verb forms)
 
 
+def load_word_forms(path):
+    """Read general_corpus/word_forms_<lang>.tsv.gz -> (vocab, cap_share)."""
+    import gzip
+    vocab, cap = {}, {}
+    with gzip.open(path, "rt", encoding="utf-8") as f:
+        next(f)
+        for line in f:
+            w, n, c = line.rstrip("\n").split("\t")
+            vocab[w] = int(n)
+            cap[w] = int(c) / int(n)
+    return vocab, cap
+
+
 class Forms:
     def __init__(self, lang, cap_share=None, vocab=None, names=(), extra_surface=None, extra_lemma=None,
-                 extra_early=(), general_fix=True, ing_rule=True):
+                 extra_early=(), general_fix=True, ing_rule=True, ing_vocab=None, ing_cap=None):
         self.lang = lang
         self.cap = cap_share or {}
         self.vocab = vocab or {}
@@ -95,6 +113,8 @@ class Forms:
         self.lemma_fix = dict(LEMMA_FIX.get(lang, {})) if general_fix else {}
         self.lemma_fix.update(extra_lemma or {})
         self.ing_rule = ing_rule
+        self.ing_vocab = ing_vocab or self.vocab
+        self.ing_cap = ing_cap if ing_vocab else self.cap
         # defix.SURF: German forms settled before the noun rule; other fixed forms go through it
         self.early = (set(DE_EARLY) if general_fix and lang == "de" else set()) | set(extra_early or ())
         self._cache = {}
@@ -123,11 +143,12 @@ class Forms:
                     if w.endswith(suf) and (w[:-len(suf)] + rep) in vocab:
                         r = w[:-len(suf)] + rep
                         break
-        if l == "en" and self.ing_rule and vocab and r.endswith("e") and r != w:
-            n = vocab.get(w, 0)
-            if vocab.get(r, 0) < max(3, 0.002 * n):          # the text hardly uses the word in -e
-                ing = w.endswith("ing") and len(w) > 5 and r == w[:-3] + "e"
-                if ing:
+        iv = self.ing_vocab
+        if l == "en" and self.ing_rule and iv and r.endswith("e") and r != w:
+            n = iv.get(w, 0); ic = self.ing_cap or {}
+            # not for names (Hades, Merced): the form must be mostly written lowercase
+            if n and ic.get(w, 0) < 0.5 and iv.get(r, 0) < max(3, 0.002 * n):       # English hardly uses the word in -e
+                if w.endswith("ing") and len(w) > 5 and r == w[:-3] + "e":
                     st = w[:-3]
                     cands = [st] + ([st[:-1]] if len(st) > 2 and st[-1] == st[-2] else [])
                 elif (w.endswith("ed") or w.endswith("es")) and r == w[:-1]:
@@ -136,11 +157,9 @@ class Forms:
                     cands = [r[:-1]]
                 else:
                     cands = []
-                cands = [c for c in cands if vocab.get(c, 0) >= max(3, 0.2 * n)]   # and uses the stem
+                cands = [c for c in cands if iv.get(c, 0) >= max(3, 0.2 * n) and ic.get(c, 0) < 0.5]   # and uses the stem, as an ordinary word
                 if cands:
-                    r = max(cands, key=lambda x: vocab.get(x, 0))
-                elif ing:
-                    r = w
+                    r = max(cands, key=lambda x: iv.get(x, 0))
         return r
 
     # defix.de_lem(): German nouns

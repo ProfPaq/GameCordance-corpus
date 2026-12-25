@@ -109,13 +109,16 @@ def _vocab(lang):
         if os.path.exists(pth):
             for r in csv.DictReader(open(pth, encoding='utf-8'), delimiter='\t'): v[r['word']] += int(r['freq'])
     return v
+_ING_KW = {}
+if os.path.exists('/home/claude/gc/word_forms_en.tsv.gz'):
+    _iv, _ic = _FM.load_word_forms('/home/claude/gc/word_forms_en.tsv.gz'); _ING_KW['en'] = {'ing_vocab': _iv, 'ing_cap': _ic}
 def lemma_fn(lang, gcap):
     if lang == 'ja':
         return lambda w: LM.MERGE_JA.get(w, w)
     xs = {'en': {'leaves': 'leaf', 'minigears': 'minigear'}}.get(lang, {})
     xl = {k: v for k, v in _DFx.POST.items() if k not in _FM.LEMMA_FIX['de']} if lang == 'de' else {}
     f = _FM.Forms(lang, cap_share=gcap, vocab=_vocab(lang), names=_LMx.NAMES[lang], extra_surface=xs,
-                  extra_lemma=xl, ing_rule=os.environ.get('ING', '1') == '1')
+                  extra_lemma=xl, ing_rule=os.environ.get('ING', '1') == '1', **_ING_KW.get(lang, {}))
     def lem(w):
         if lang == 'de' and w == 'klauen' and gcap.get(w, 0) >= 0.5: return 'klaue'
         r = f.lemma(w)
