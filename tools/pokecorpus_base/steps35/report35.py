@@ -64,9 +64,10 @@ if os.path.exists(os.path.join(OUT, 'step51-52.json')):
 if os.path.exists(os.path.join(OUT, 'step53-54.json')):
     J = json.load(open(os.path.join(OUT, 'step53-54.json'), encoding='utf-8'))
     print('\n### Step 5.3\n')
-    for k, v in J.items():
-        if k in ('examples', '5.4'): continue
-        print(k, v)
-    print('\n### Step 5.4\n')
-    for k, v in J['5.4'].items(): print(k, v)
-    for k, v in J['examples'].items(): print(k, v[:5])
+    print('| Level | Language | Groups with a word that fell short | Passed | every word fell short / fell short and failed / a word passes alone | Passed, full and partial | Words left after 5.3 | No subject | Subject groups tested | Passed |\n|---|---|---|---|---|---|---|---|---|---|')
+    for lv in ('3', '4.1', '4.2', '4.3'):
+        for L in LANGS:
+            d = J[f'{lv} {L}']; f = d.get('full', {}); p = d.get('full+partial', {}); s = J['5.4'].get(f'{lv} {L}', {})
+            print(f"| {lv} | {NAME[L]} | {n(f.get('tested',0))} | {n(f.get('passed',0))} | {n(f.get('every word fell short',0))} / {n(f.get('words that fell short and words that failed',0))} / {n(f.get('a word of the group passes alone',0))} | {n(p.get('passed',0)) if L != 'ja' else '-'} | {n(s.get('words left after 5.3',0))} | {n(s.get('with no subject',0))} | {n(s.get('subject groups tested',0))} | {s.get('passed',0)} |")
+    print('\n### Rare words\n')
+    for L in LANGS: print(NAME[L], json.dumps(J['rare words'][L], ensure_ascii=False))

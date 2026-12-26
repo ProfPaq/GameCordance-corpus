@@ -15,6 +15,10 @@ is left out when its words are the same sequence as an earlier counted message's
 group (reprints.py) as an earlier counted message and their sets of words overlap by at least 80 % of the larger set
 (reprints.py's measure, on this language's words; lines of under 5 different words only by the same sequence). It
 belongs to the game that first wrote it. A retranslated reprint is newly written in the language that retranslated it.
+The order is the release order (config.ORDER) with HOME, Bank and Champions last (12-26, corrected): they collect other
+games' texts (pokemon_reference.json leaves them out of every reference), and their files are updated with each later
+game. With HOME and Bank at their own release dates, the Pokédex entries, item and move descriptions of Omega Ruby and
+Alpha Sapphire, Sun and Moon, Legends: Arceus, Scarlet and Violet, Legends: Z-A and others counted as HOME's or Bank's.
 Output <BUILD>/steps35/corpus_<lang>.pkl.gz."""
 import sys, os, gzip, pickle, collections, csv, re, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -71,11 +75,13 @@ MSG_BY = collections.defaultdict(list)
 for m in MSG: MSG_BY[m[1]].append(m)
 print('messages counted', len(MSG), collections.Counter(m[2] for m in MSG), flush=True)
 # ---- pass 2: words per language ----
+COLLECT = ('Bank', 'HOME', 'Champions')
+NEWORDER = sorted(enumerate(games), key=lambda x: (x[1] in COLLECT, x[0]))
 os.makedirs(C.p('steps35'), exist_ok=True)
 for L in LANGS:
     recs = []; seen_seq = set(); kept_sets = collections.defaultdict(list); stat = collections.Counter()
     intern = {}
-    for gi, g in enumerate(games):
+    for gi, g in NEWORDER:
         LG = pickle.load(gzip.open(C.p('lang', f'{g}.pkl.gz')))
         FM = pickle.load(gzip.open(C.p('forms', L, f'{g}.pkl.gz')))
         JS = {u: v[1] for u, v in pickle.load(gzip.open(C.p('ja_text', f'{g}.pkl.gz'))).items()} if L == 'ja' else None

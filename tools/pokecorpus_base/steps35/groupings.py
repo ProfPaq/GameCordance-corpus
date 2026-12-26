@@ -22,8 +22,10 @@ The runs are those of steps 4.2-4.4 and 5.3-5.4 for types (step34.py, rescue.py)
   5.3: the words that are "cannot tell" in K5 (1 or 2 units of the group), by mirror groups, full members and full
        and partial members (partial members counted only where linked to the group: places_<lang>.tsv.gz);
   5.4: subject groups, as rescue.py.
+A group of words counts once per characteristic group and language, by the words it counts; a pass is recorded for the
+group as one meaning, and every word that fell short keeps its label (method, 12-26), as in rescue.py.
 Output <BUILD>/steps35/groupings43_<lang>.tsv, groupings44_<lang>.tsv, groupings_rescued.tsv.gz,
-groupings_subjects.tsv, groupings.json."""
+groupings_subjects.tsv, groupings_fell_short_<lang>.tsv.gz, groupings.json."""
 import os, sys, gzip, pickle, collections, csv, json, re, time
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -216,15 +218,33 @@ for X in LANGS:
         PC = partial_counts(X, allu)
     shortX = {}
     for (gname, lab), s in short_all.items(): shortX[(gname, lab)] = s
+    # where the words that fell short stand
+    want = set().union(*shortX.values()) if shortX else set()
+    AT = collections.defaultdict(lambda: collections.defaultdict(list))   # (characteristic, group) -> word -> uids
+    WS = {uid: ws for uid, gi, k, u, s, ty, ws, kept in recs if kept}
+    for gname, G in GR.items():
+        for uid, (unit, lab, g_) in G.uid_lab.items():
+            for w in set(WS[uid]):
+                if w in shortX.get((gname, lab), ()): AT[(gname, lab)][w].append((uid, unit))
+    def mates_of(w):
+        if X == 'ja': return [v for v in group_of(w) if v != w]
+        out = set()
+        for v in inv[X].get(w, ()):
+            if content('ja', v): out |= {t for t in CAND[X].get(v, {}) if t != w and content(X, t)}
+        return sorted(out)
+    MATES = {w: mates_of(w) for w in want}
+    fsh = gzip.open(os.path.join(OUT, f'groupings_fell_short_{X}.tsv.gz'), 'wt', encoding='utf-8', newline='')
+    fsw = csv.writer(fsh, delimiter='\t', lineterminator='\n')
+    fsw.writerow(['characteristic', 'group', 'word', 'uses_there', 'units_there', 'messages_there', 'mirror_groups_passed', 'subject_groups_passed', 'common_group_mates_there'])
     for (gname, lab), short in shortX.items():
         G = GR[gname]; k5 = G.k5(lab); tf = G.T[lab]; tn = max(sum(tf.values()), 1)
-        tested = set(); rescued_words = set()
+        tested = set(); seen = {}; bygroup = collections.Counter(); bysubj = collections.defaultdict(list)
         starts = set()
-        if X == 'ja': starts = {w for w in short}
+        if X == 'ja': starts = set(short)
         else:
             for t in short: starts |= {v for v in inv[X].get(t, ()) if content('ja', v)}
-        for v in starts:
-            g = group_of(v)
+        for v in sorted(starts):
+            g = tuple(sorted(group_of(v)))
             if g in tested: continue
             tested.add(g)
             if X == 'ja': variants = [('full', [w for w in g if content('ja', w)], None)]
@@ -243,8 +263,11 @@ for X in LANGS:
                     if us: variants.append(('full+partial', sorted(full), (cnt, us, per)))
             for cname, W, pc in variants:
                 if len(W) < 2 and not pc: continue
-                fell = (set(W) | (set(pc[2]) if pc else set())) & short
+                P = sorted(pc[2]) if pc else []
+                fell = (set(W) | set(P)) & short
                 if not fell: continue
+                key = (cname, frozenset(W), frozenset(P))
+                if pc is None and key in seen: continue
                 idx = set()
                 for w in W: idx.update(k5.users.get(w, []))
                 f = sum(tf[w] for w in W); gcr = sum(Lg.gcrate(w) for w in W) * R.NREF / 1e6
@@ -256,17 +279,19 @@ for X in LANGS:
                     for t, n in pc[2].items():
                         gcr += Lg.gcrate(t) * R.NREF / 1e6 * min(1.0, n / max(Lg.KF[G.kind][t], 1))
                 r5 = k5.test(idx); rg = key1(f, tn, gcr, R.NREF, 2)
-                J[X]['5.3'][f'{gname} {cname}']['tested'] += 1
-                if r5[0] == 'key' and rg == 'key':
-                    alone = any(w in GW[(gname, lab)] for w in W)
-                    J[X]['5.3'][f'{gname} {cname}']['rescued'] += 1
-                    J[X]['5.3'][f'{gname} {cname}']['rescued, a word passes alone' if alone else 'rescued, no word passes alone'] += 1
-                    rescued_words |= set(W) | (set(pc[2]) if pc else set())
-                    rrows.append([X, gname, lab, cname, ' '.join(g), ' '.join(W + (['+'] + sorted(pc[2]) if pc else [])), f, f'K5 key ({r5[1]} units), general key', 'a word passes alone' if alone else 'no word passes alone'])
-        left = short - rescued_words; bysub = collections.defaultdict(set)
+                if key not in seen: seen[key] = False; J[X]['5.3'][f'{gname} {cname}']['tested'] += 1
+                if r5[0] == 'key' and rg == 'key' and not seen[key]:
+                    seen[key] = True
+                    al = sorted((set(W) | set(P)) & GW[(gname, lab)])
+                    J[X]['5.3'][f'{gname} {cname}']['passed'] += 1
+                    J[X]['5.3'][f'{gname} {cname}']['passed, a word passes alone' if al else 'passed, no word passes alone'] += 1
+                    bygroup.update(fell)
+                    rrows.append([X, gname, lab, cname, ' '.join(g), ' '.join(W + (['+'] + P if P else [])), f, f'K5 key ({r5[1]} units), general key',
+                                  ' '.join(al), ' '.join(sorted(fell)), 'a word of the group passes alone' if al else 'no word of the group passes alone'])
+        left = {w for w in short if w not in bygroup}; bysub = collections.defaultdict(set)
         for w in left:
             for s_ in subjects(X, w): bysub[s_].add(w)
-        for s_, ws in bysub.items():
+        for s_, ws in sorted(bysub.items()):
             if len(ws) < 2: continue
             idx = set()
             for w in ws: idx.update(k5.users.get(w, []))
@@ -275,7 +300,14 @@ for X in LANGS:
             J[X]['5.4'][gname]['tested'] += 1
             if r5[0] == 'key' and rg == 'key':
                 J[X]['5.4'][gname]['passed'] += 1
-                srows.append([X, gname, lab, s_, len(ws), ' '.join(sorted(ws, key=lambda w: -tf[w])[:25]), f])
+                for w in ws: bysubj[w].append(s_)
+                srows.append([X, gname, lab, s_, len(ws), ' '.join(sorted(ws, key=lambda w: (-tf[w], w))[:25]), f])
+        for w in sorted(short):
+            at = AT[(gname, lab)].get(w, []); ids = [x[0] for x in at]
+            mt = sorted(((tf[v], v) for v in MATES[w] if v not in short and tf[v] > 0), key=lambda x: (-x[0], x[1]))[:6]
+            fsw.writerow([gname, lab, w, tf[w], len({x[1] for x in at}), ' '.join(ids[:10]) + (f' (+{len(ids) - 10})' if len(ids) > 10 else ''),
+                          bygroup.get(w, 0), ' '.join(sorted(bysubj.get(w, ()))), ' '.join(f'{v}:{n}' for n, v in mt)])
+    fsh.close()
     J[X]['5.3'] = {k: dict(v) for k, v in J[X]['5.3'].items()}; J[X]['5.4'] = {k: dict(v) for k, v in J[X]['5.4'].items()}
     print(X, 'rescue done', round(time.time() - t0), 's', J[X]['5.3'], flush=True)
     del Lg, recs, GR
@@ -287,7 +319,7 @@ for X in LANGS:
     tsv(f'groupings44_{X}.tsv', ['characteristic', 'group', 'member', 'word', 'count_in_member', 'count_in_rest', 'end', 'jargon_or_voice'], rows44[X])
 with gzip.open(os.path.join(OUT, 'groupings_rescued.tsv.gz'), 'wt', encoding='utf-8', newline='') as fh:
     w = csv.writer(fh, delimiter='\t', lineterminator='\n')
-    w.writerow(['language', 'characteristic', 'group', 'count', 'group_ja', 'words_counted', 'uses', 'result', 'make_up']); w.writerows(rrows)
+    w.writerow(['language', 'characteristic', 'group', 'count', 'group_ja', 'words_counted', 'uses', 'result', 'words_that_pass_alone', 'rare_words', 'make_up']); w.writerows(rrows)
 tsv('groupings_subjects.tsv', ['language', 'characteristic', 'group', 'subject', 'words', 'words_most_used', 'uses'], srows)
 json.dump(J, open(os.path.join(OUT, 'groupings.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1)
 print('saved', flush=True)
