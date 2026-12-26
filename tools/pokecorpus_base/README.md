@@ -20,7 +20,7 @@ The scripts in this folder carry out step 1 of the GameCordance method (`drafts/
 
 | Script | Method | What it does |
 |---|---|---|
-| `read_corpus.py` | | Every message of every game. PokéCorpus repeats 135 message IDs; the later rows get `~2`, `~3` (the `uid`). Lines marked as localization tests are left out, as `freq.py` leaves them out. |
+| `read_corpus.py` | | Every message of every game. 131 message IDs occur more than once in PokéCorpus; their 135 later rows get `~2`, `~3` (the `uid`). Lines marked as localization tests are left out, as `freq.py` leaves them out. |
 | `langid.py` | 1.1 | The language each version of a message is written in, and the message's original language (see below). |
 | `prep_ja.py` | 1.3 | The Japanese text each message is counted from: kanji reprints, hand respellings. |
 | `tokenize_game.py` | 1.1, 1.5, 1.7 | Tokens in Japanese, English, French, German and Korean. |
@@ -82,4 +82,4 @@ eflomal in both directions, combined with grow-diag-final-and (`align_run.py`): 
 
 ## Outputs
 
-`tables.py` writes, per game, `messages.tsv.gz`, `tokens_<lang>.tsv.gz` and `align_<a>-<b>.tsv.gz`, and over all games `corrections.tsv.gz` (one line per correction). Columns are described in its docstring. Where the tables are kept: see the project's research doc for this build.
+`tables.py` writes, per game, `messages.tsv.gz`, `tokens_<lang>.tsv.gz` and `align_<a>-<b>.tsv.gz`, and over all games `corrections.tsv.gz` (one line per correction). Columns are described in its docstring. The tables of the build of 2026-12-26 are on branch `pokecorpus-base-data` of this repository (folder `build-2026-12-26/`, with the manifest, the check list of step 1.3 and checksums), kept off `main` because they hold the full cleaned game text.
