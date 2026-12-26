@@ -31,6 +31,9 @@ The scripts in this folder carry out step 1 of the GameCordance method (`drafts/
 | `ja_fixes.py` | 1.3–1.6 | The later fixes of the type keyness work, kanji compounds, split readings. |
 | `check_kana.py` | 1.3 | The list of corrections to read. |
 | `tables.py` | | The tables. |
+| `kinds.py` | 3 | (added 12-26, for steps 3–5) The kind of text of every message, and the story-and-lore flag of rulebook 5.9a. |
+
+Steps 3–5, run on these tables on 12-26, are in `steps35/` (its own `README.md`).
 
 ## The rules, and where each comes from
 
@@ -70,7 +73,7 @@ In this order:
 
 ### Spellings (1.7)
 
-Rulebook 5.9a (12-08): misspellings, dialect spellings and drawn-out words count under the standard spelling, fused forms are split into their words, *ain't* and invented-language words stay as written. `spellings.py` **(new)**: stutters (*W-w-what*, *J-je*, *I-ich*), drawn-out words (*whaaat*, *trooop*, *gaaanz*), English *-in'* for *-ing*, *'em*, *ya*, *'cause*, *cuz*, German *nich*, *nix*, *is*, *nen*, French *p'tit*, and the English fused forms *gonna*, *wanna*, *gotta*, *kinda*, *sorta*, *outta*, *lemme*, *gimme*, *dunno*, *c'mon*, *y'all*. Japanese drawn-out kana are already filed under their word by UniDic (すごーい → 凄い).
+Rulebook 5.9a (12-08): misspellings, dialect spellings and drawn-out words count under the standard spelling, fused forms are split into their words, *ain't* and invented-language words stay as written. `spellings.py` **(new)**: stutters (*W-w-what*, *J-je*, *I-ich*), drawn-out words (*whaaat*, *trooop*, *gaaanz*), English *-in'* for *-ing*, *'em*, *ya*, *'cause*, *cuz*, German *nich*, *nix*, *is*, *nen* (under their dictionary forms *nicht*, *nichts*, *sein*, *ein*; 12-26: *is* and *nen* had been counted under *ist* and *einen*), French *p'tit*, and the English fused forms *gonna*, *wanna*, *gotta*, *kinda*, *sorta*, *outta*, *lemme*, *gimme*, *dunno*, *c'mon*, *y'all*. Japanese drawn-out kana are already filed under their word by UniDic (すごーい → 凄い).
 
 ### Reprint groups
 

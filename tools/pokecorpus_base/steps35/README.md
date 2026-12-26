@@ -1,0 +1,55 @@
+# Steps 3–5 on all of PokéCorpus
+
+These scripts run steps 3, 4 and 5 of the GameCordance method (`drafts/proposed-method.md` in the project) on the cleaned PokéCorpus of step 1 (the tables of `pokecorpus_base`, branch `pokecorpus-base-data`), in Japanese, English, French and German. The user asked for this on 12-26 ("Yes please", to running steps 3–5 on all of PokéCorpus from the base tables). It replaces the trial of 12-25, whose franchise was the Pokédex alone (user, 12-25: "The franchise is the franchise. We have pokécorpus, after all.").
+
+Claude's own decisions are marked **(new)**; readings carried over from the trial are marked **(trial)**.
+
+## Order
+
+| Script | Method | What it does |
+|---|---|---|
+| `../kinds.py` | 3 (which text counts) | The kind of text of every message, and the story-and-lore flag (rulebook 5.9a). |
+| `others.py` | 3 (K2, L4) | The other franchises' story and lore text, counted as PokéCorpus is counted. |
+| `load.py` | 3–5 | The words each message counts under, its user, and whether it is newly written. |
+| `step34.py` | 3, 4 | The runs K1, K2, L3, L4, K3, K4, L2, K5, L1, K6. |
+| `mirrors.py` | 5.1, 5.2 | Mirrors and the labels of every use. |
+| `rescue.py` | 5.3, 5.4 | Mirror groups and subject groups for the words that fell short. |
+
+`runs.py` holds the tests and the counts the scripts share.
+
+## Which text counts
+
+- **Story and lore** (rulebook 5.9a, 12-08: "Dialogue, voice lines, lore, Pokédex and item descriptions; leave out menus, settings, battle and system messages, stat text"). PokéCorpus has no labels for this, so `kinds.py` makes them **(new)**: Pokédex, item, description, dialogue count; names lists, system, battle, move and ability descriptions do not. Move descriptions are counted for the type runs of step 4.3 and as a kind of text in step 4.2, as the type keyness work counts them.
+- **Own versions only:** a message counts in a language when its version in that language is written in that language (`langid.py`).
+- **Reprints count once** (method, "Choosing the corpus" 3; "Members big enough to judge"). Per language, in release order, a message is not newly written when its words are the same sequence as an earlier message's, or when it is in the reprint group of an earlier message (`reprints.py`) and their sets of words overlap by 80 % of the larger set or more. It belongs to the game that first wrote it. A retranslated reprint counts as newly written in the language that retranslated it **(new)**.
+- **Names:** the names joined in step 1 (Pokémon, moves, items, abilities, places, natures, types: PokeAPI's lists) are left out of the runs, as in the trial. Character names, region names and other names not in those lists are counted as words.
+
+## Users and units (new)
+
+The rulebook's general key rule asks for 2 speakers. PokéCorpus has no speaker labels, so: a Pokédex entry's user is its evolution line; a move description's, the move; an item description's, the item (PokeAPI's item flavor texts, matched as `kinds.py` matches them), else its reprint group; a description's, its reprint group; a dialogue line's, its text unit (game, file and message ID without its last part: one map, script or message file). The same units serve step 5.1.
+
+## The other franchises (K2, L4)
+
+The corpus repository's other games (branch `main`, `corpus/`), as franchises: Dark Souls (1, III), Elden Ring, Final Fantasy XIV, The Legend of Zelda (Tears of the Kingdom), Warcraft, Harvest Moon (Friends of Mineral Town), Kingdom Hearts (II Final Mix), Fields of Mistria, Total War: Warhammer (I–III). Their story and lore files were chosen by Claude from the file names and a reading of sample lines **(new)**; the list is in `others.py`. They are counted with the same tokenizer, dictionary forms (forms and capital shares from their own text), spellings and compounds; the kana fix needs aligned translations and is not applied to them. A text repeated word for word within a franchise counts once.
+
+Languages: Japanese has Dark Souls, Elden Ring, Final Fantasy XIV, Harvest Moon and Zelda; English all nine; French Fields of Mistria, Final Fantasy XIV, Kingdom Hearts and Warcraft; German Final Fantasy XIV, Harvest Moon, Kingdom Hearts and Warcraft. The set is small and mixed in genre, so the label "shared by all games" is weak (method, step 3).
+
+## The runs
+
+As `runs.py` states. In short: the general key rule (G² ≥ 15.13, Log Ratio ≥ 1, 2 uses by 2 users) for K1–K4 and K6; the type keyness test for K5 (3 units, rate ratio 2 or more, chance under 1 in 1,000); lockword conditions 1–3 for L2–L4, 1–2 for L1; K1 against 40 million words of the general corpus **(trial)**; condition 3 as every member's 95 % interval inside Log Ratio ±0.5 **(trial)**; Japanese general rows summed over parts of speech **(trial)**.
+
+- **L3 and K3:** the games of `tools/keyness/pokemon_reference.json` (rulebook 5.9a: installment pages): HOME, Bank and Champions left out as members; each game's K3 reference leaves out the game's family.
+- **K4:** each kind of text against the other kinds counted (Pokédex, item, description, dialogue, move) in the games that have that kind.
+- **L2, K5, L1, K6:** Pokédex entries and move descriptions, which have types (`inputs/dex_move_types.tsv`, from the type keyness work: newest type, Mega forms' types). Items, descriptions and dialogue have no types yet.
+
+Two gaps in the general corpus's tables are handled in `runs.py` until its build is fixed **(new)**: English clitic fragments (*s, t, re, d, ll, m*) are marked as content words there and are set aside here; seven German words have no row (*mit, selbst, fort, sport, einst, verheiratet, südwesten*): *mit* is set aside as a preposition, the others get no general rate and K1 cannot tell.
+
+## Step 5
+
+- **Mirrors** (5.1): over the newly written Japanese originals and their own translations; both routes, the second through the links between the translations (`en-fr`, `en-de`, `fr-de`). Forward and back shares are taken over the units where each word occurs **(new: the trial took the translated word's units from its links)**.
+- **Rescue** (5.3): every word that fell short (rare in step 3; "cannot tell" in K3 per game, in K4 or L2 per kind, in K5 per type), in any language. Groups joined as in the trial **(trial)**. A group is rescued where it passes in a language where one of its words fell short. Where the reference has no links (general corpus, other franchises), a partial member's reference count is scaled by its share of uses linked to the group **(new)**.
+- **Subject groups** (5.4): the lexicographer files of Open English WordNet 2024, through the Interlingual Index for the other languages **(trial)**.
+
+## Outputs
+
+`<BUILD>/steps35/`: `step3_<lang>.tsv` (every word: counts, K1, K2, L3, L4, pile, nominated, label), `step41_<lang>.tsv` (key words per game), `step42_<lang>.tsv` (K4 key or L2 locked words per kind), `step43_<lang>.tsv` (the types' words), `step44_<lang>.tsv` (members' key and avoided words), `words_<lang>.tsv`, `mirrors_<lang>.tsv`, `places_<lang>.tsv.gz` (every labelled use), `rescue.tsv`, `subjects.tsv`, and the summaries `steps34.json`, `step51-52.json`, `step53-54.json`.

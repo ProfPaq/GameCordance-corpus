@@ -97,4 +97,4 @@ def apply(lang, text, toks, forms, fixes, also, lem, ref):
             forms[i] = 'petit'; fixes[i] = 'dialect'; forms[i + 1] = ''; fixes[i + 1] = 'dialect'; continue
         if raw in DIALECT.get(lang, {}):
             if raw == 'nen' and here and ch(here[0] - 1) in APOS and ch(here[0] - 2).isalpha(): continue   # verschied'nen
-            forms[i] = DIALECT[lang][raw]; fixes[i] = 'dialect'
+            forms[i] = lem(DIALECT[lang][raw]) or DIALECT[lang][raw]; fixes[i] = 'dialect'   # 12-26: the dictionary form (is -> ist -> sein)
