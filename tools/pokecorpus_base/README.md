@@ -1,0 +1,85 @@
+# PokéCorpus base: step 1 done once
+
+The scripts in this folder carry out step 1 of the GameCordance method (`drafts/proposed-method.md` in the project: clean the text and align the languages) on the whole of PokéCorpus. The user asked for this on 12-25: "I want you to only have to do step 1 once now, and never have to do it again for Pokémon. That means that we need to have a base to work on for future research on future runs." Later steps read the tables built here and do not tokenize, correct or align the game text again.
+
+## Inputs (pinned)
+
+| Input | Version |
+|---|---|
+| PokéCorpus (abcboy101/poke-corpus), `corpus/` | commit 454bdc303e0b10f24035c36fe6b489b53b1f8513 (22 December 2026; adds UNITE) |
+| PokeAPI, `data/v2/csv` | commit b5b860c21d16c158c53cf5a26bc576fac17ea1e9 |
+| General corpus word forms (`general_corpus/word_forms_en.tsv.gz`, `general_corpus_fr.tsv`, `general_corpus_de.tsv`) | branch `general-corpus`, tenth build (commit 8fbabab) |
+| `tools/keyness/freq.py` (cleaning, Japanese tokens), `tools/keyness/forms.py` (dictionary forms) | commit 8fbabab |
+| UniDic (unidic-lite 1.0.8 through fugashi), Kiwi (kiwipiepy 0.26), eflomal 2.0, JMdict (jamdict-data 1.5), hanja 0.15, OpenCC (python reimplementation 0.1.7) | as installed for the build |
+
+`inputs/dex_move_lines.tsv` lists the Pokédex entries and move descriptions the type keyness work identified (message ID, game, kind, subject); some rules below apply to those lines only, because they were made and checked on them.
+
+## Order of the scripts
+
+`run.sh` runs them in order.
+
+| Script | Method | What it does |
+|---|---|---|
+| `read_corpus.py` | | Every message of every game. PokéCorpus repeats 135 message IDs; the later rows get `~2`, `~3` (the `uid`). Lines marked as localization tests are left out, as `freq.py` leaves them out. |
+| `langid.py` | 1.1 | The language each version of a message is written in, and the message's original language (see below). |
+| `prep_ja.py` | 1.3 | The Japanese text each message is counted from: kanji reprints, hand respellings. |
+| `tokenize_game.py` | 1.1, 1.5, 1.7 | Tokens in Japanese, English, French, German and Korean. |
+| `lemmatize.py`, `spellings.py` | 1.4, 1.7 | Dictionary forms of English, French and German; spellings under the word they stand for. |
+| `reprints.py` | 1.1 | Reprint groups. |
+| `align.py` | 1.1 | Word alignment, both directions combined. |
+| `kana_fix.py` | 1.2, 1.3 | Misread kana, decided by the other languages. |
+| `ja_fixes.py` | 1.3–1.6 | The later fixes of the type keyness work, kanji compounds, split readings. |
+| `check_kana.py` | 1.3 | The list of corrections to read. |
+| `tables.py` | | The tables. |
+
+## The rules, and where each comes from
+
+Rules made by the user are in the rulebook (`rules/rulebook.md` in the project, 5.9a). The type keyness work turned them into code (branch `type-keyness-builders`, `tools/type_keyness/`). The scripts here copy that code where it applies and say so in their docstrings. Below, every place where this build does something that code did not is marked **(new)**, with its reason.
+
+### Which text, in which language (1.1)
+
+- **Japanese source.** The kanji text (`ja`) where the game has one, else the kana text (`ja-Hrkt`). Kana-only games: Red/Blue, Yellow, Gold/Silver, Crystal, Stadium 2, Ruby/Sapphire, Emerald, FireRed/LeafGreen, Diamond/Pearl, Platinum, HeartGold/SoulSilver, Ranch, Box, Dream Radar. Box and Dream Radar are **(new)**: the type keyness work had no lines from them. Colosseum, XD and Battle Revolution have kanji text in ruby (`{漢字|かんじ}`); `freq.clean` keeps the kanji, so they count as kanji games.
+- **Gen 1–2 tile codes (new).** `\x60`, `\x6A` and the like stand for graphics such as the title-screen copyright. Their letters were read as words (x, A, F), so they are removed before cleaning.
+- **Language of each line (new).** PokéCorpus files hold lines in other languages: foreign visitors who speak another language than the game (Platinum `pt.143.52`: English in the Japanese game, French in the English one), the foreign-language Pokédex of Diamond/Pearl to Black 2/White 2 (the same English, French, German, Italian and Spanish entries in every file), untranslated Japanese left in translation files, UNITE's China-only lines in Chinese, and placeholders ("Goal dummy text"). Each version gets a status: `own`, `cjk-script`, `foreign:<lang>`, `latin`, `placeholder`. The message's original language is `ja`, the language of the text the Japanese file holds, or `ja?` when the game's Japanese text is not in the copy used (Stadium, and messages without a Japanese row). Latin-script languages are told apart by function words that the five languages do not share; a version counts as foreign only with at least two such words and none of the file's own language, or with three times as many.
+- **Words in Japanese, Chinese or Korean script inside an English, French or German line (new)** are not tokens of that language.
+- Only versions with status `own` are aligned and used as evidence for the kana fix. The tables keep every version with its status, so that counts can leave the others out.
+
+### Tokens and joined words (1.1, 1.5)
+
+As the type keyness builders count them (`rebuild5.py`, `align_prep.py`), on all text: `freq.clean`; line-break hyphens repaired; official move, ability, item and Pokémon names, type compounds and the 11 game terms joined into one token in all four languages (`joinnames.py`; rulebook 5.9a, 12-20 and 12-22); Japanese by `tokens_ja` (UniDic, katakana runs joined); French and German hyphenated words whole, English *Mega* + a capitalized word one term (rulebook 5.9a, 12-20); German noun *Blasen* apart from the verb *blasen*. Korean: Kiwi, content words only, as `ko_prep.py`.
+
+### Japanese corrections (1.2, 1.3, 1.5, 1.6)
+
+In this order:
+
+1. **Kanji reprints** (rulebook 5.9a, 12-21): a kana-only line whose text is the kana text of a line of a game with kanji text is counted from that line's kanji text (`reprint_kanji.py`; here the earliest such game in release order). **(new)** The reprint's text must hold kanji: HOME gives the old kana Pokédex entries as its kanji text as well, and lines counted from such a "reprint" missed the respellings of the kana-only games.
+2. **Hand respellings** of 12-18 to 12-20 (`ja_respell.py`, copied from `kana_fix.py`, `kana_fix3.py`, `ja_fix2.py`, `hana_fix.py`, `kana_fix5.py`), each in its original scope: kana-only games, all games, all games but HOME and Bank, or Pokédex entries and move descriptions. **(new)** The respellings replace a stretch of kana wherever it stands, also inside a longer word: しんりょく (*shinryoku*) → 深緑 inside せいしんりょく (*seishinryoku*, mental strength), えんしんりょく (centrifugal force) and すいしんりょく (propulsion); ほうし → 胞子 (spores) inside かいほうして (*kaihō shite*, releasing); とりポケモン → 鳥ポケモン inside ハエとり (fly-catching). The check of 12-26 found 14 such misfires; `ja_respell.REPAIR` puts them right.
+3. **The kana fix** (rulebook 5.9a, 12-21; `kana_relabel.py`, unchanged in its rules): kana spellings from the hand table, split compounds, homophones, the same sentence elsewhere, each decided by at least two of the aligned English, French, German and Korean words, the Korean line, the Chinese line and the Japanese words around it. One evolution line or move of the type keyness work counts as one reprint group here. **(new)** Auxiliaries and particles are not relabelled as homophones: on all of PokéCorpus the vote turned the auxiliary ない (*nai*, not) into 無い (to be absent) in 10,968 lines, たい (want to) into 対, and the particle かい into 回.
+4. **The two fixes from the check of 12-22** (`kana_check13.py`): 滴 (*teki*, drop) is not relabelled 敵 (enemy); あつい (*atsui*) relabelled 暑い (hot weather) becomes 熱い where the English line is about hot things. **(new)** Also where it is about the heat of a fight (heart, soul, passion, blaze, spirit, get hot).
+4b. **The fixes from the check of 12-26 (new)** (`ja_fixes.check26`): the check of step 1.3 on all of PokéCorpus. Corrections put back where they were wrong in every line read (分ける → 訳, 負ける → 敗, 離す → 放す and eight more), or in the lines a rule picks out (ように kept as 様, not 用; じぶんじしん as 自身, not 自信; はじめた as 始める); and joins made whole (し + てんのう → 四天王, the Elite Four; と + しょ + かん → 図書館; かい + せん → 回戦 in the Battle Dome; すな + じごく → 砂 + 地獄). UniDic files 帰る (*kaeru*, go home) under 返る, so a kana かえる relabelled 返る is left as it is. Names the games write in katakana are put back wherever the kana fix relabelled them as words, also where Korean agreed (the Korean names translate them: テンガン Mt. Coronet is 천관산, トバリ Veilstone is 장막시티): テンガン, トバリ, イッシュ (Unova), エイチ (Lake Acuity), イワヤマ (Rock Tunnel), ノゾミ, ヒガシ, マイル.
+5. **The hand rules of 12-22** (`kana_hand.py`).
+6. **Dictionary-form corrections** (`rebuild5.py`): SURF_JA for every token; REMAP_JA and MERGE_JA for tokens written in kana only **(new: the type keyness work applied them whatever the spelling; a word the game writes in kanji is read from its kanji)**.
+7. **Kanji compounds whole** (rulebook 5.9a, 12-22; `compound_join.py`): two or three neighbouring tokens written all in kanji whose joined spelling is a JMdict headword.
+8. **Split readings under both words** (rulebook 5.9a, 12-22): the four lines found in the check of 12-22.
+
+### English, French and German dictionary forms (1.4)
+
+`forms.py` with the extras the type keyness builders passed to it, then REMAP_L (one spelling, two words, decided by the line) and FIX5 (`rebuild5.py`).
+
+**FIX5 outside Pokédex entries and move descriptions (new).** FIX5 was made from the Pokédex and move lists, and on all text it misfires: English *f* → *fahrenheit* in "B F" and in the copyright line, *ski* → *sky* in "ski slopes", *rug* → *rugged* for Pokopia's rugs; French *porte* → *porter* for "la porte" (the door), *tenue* → *tenir* for clothes, *donnees* → *donner* for "CENTRE DE DONNEES"; German *d* dropped in "JOHN D KRAFT", *v* → *volt* in the name-entry alphabet, *raub* → *rauben* for the noun, *ränke* → *ranke*. So FIX5 applies as it stands to Pokédex entries and move descriptions only (with *ski* → *sky* only from *skies* and *rug* → *rugged* only from *rugged*). Elsewhere only the entries in `latin_fixes.GENERAL` apply (stat abbreviations, region genitives, inflected forms the lemmatizer leaves, lemmatizer artefacts), and the ordinal and unit fragments in `latin_fixes.DIGIT` apply only right after a digit (1st, 2e, 10°F, 10%iger).
+
+### Spellings (1.7)
+
+Rulebook 5.9a (12-08): misspellings, dialect spellings and drawn-out words count under the standard spelling, fused forms are split into their words, *ain't* and invented-language words stay as written. `spellings.py` **(new)**: stutters (*W-w-what*, *J-je*, *I-ich*), drawn-out words (*whaaat*, *trooop*, *gaaanz*), English *-in'* for *-ing*, *'em*, *ya*, *'cause*, *cuz*, German *nich*, *nix*, *is*, *nen*, French *p'tit*, and the English fused forms *gonna*, *wanna*, *gotta*, *kinda*, *sorta*, *outta*, *lemme*, *gimme*, *dunno*, *c'mon*, *y'all*. Japanese drawn-out kana are already filed under their word by UniDic (すごーい → 凄い).
+
+### Reprint groups
+
+Two lines are one text when their sets of Japanese words overlap by at least 80 % of the larger set (as the type keyness work measured it for Pokédex entries of one Pokémon), or are the same sequence of words. Lines with fewer than 5 different words join only by being the same sequence. Lines without Japanese join by their English words. A group's first line is the one of the earliest game in release order (`config.ORDER`).
+
+### Alignment
+
+eflomal in both directions, combined with grow-diag-final-and (`align_run.py`): Japanese with English, French, German and Korean; English with French and German; French with German. Japanese and Korean by the tokenizer's forms, the others by their dictionary forms. A pair of lines that recurs is aligned once. **(new)** eflomal samples at random, and its Python interface takes no seed: a second run gives slightly different links and, through the votes, a slightly different kana fix. The tables hold the run that the check of 12-26 read; later steps read the tables and do not align again.
+
+## Outputs
+
+`tables.py` writes, per game, `messages.tsv.gz`, `tokens_<lang>.tsv.gz` and `align_<a>-<b>.tsv.gz`, and over all games `corrections.tsv.gz` (one line per correction). Columns are described in its docstring. Where the tables are kept: see the project's research doc for this build.
