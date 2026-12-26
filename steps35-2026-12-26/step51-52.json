@@ -1,0 +1,440 @@
+{
+ "en": {
+  "lines": 191451,
+  "candidates": 42146,
+  "routes": {
+   "seen often": 16013,
+   "confirmed": 26133
+  },
+  "members": {
+   "full": 10358,
+   "partial": 31788
+  },
+  "ja content words": {
+   "mirrored": 6995,
+   "no mirror": 21763,
+   "split": 565,
+   "cannot tell": 8246
+  },
+  "labels on ja content-word uses": {
+   "other rendering": 508812,
+   "lumped": 345947,
+   "dropped": 230554,
+   "mirrored": 185840
+  },
+  "added (translated content-word uses)": 285818,
+  "no mirror, most units": [
+   "為る",
+   "居る",
+   "成る",
+   "有る",
+   "事",
+   "良い",
+   "来る",
+   "無い",
+   "言う",
+   "そう",
+   "様",
+   "行く",
+   "出来る",
+   "見る",
+   "呉れる",
+   "物",
+   "持つ",
+   "使う",
+   "時",
+   "どう",
+   "遣る",
+   "上げる",
+   "貰う",
+   "分かる",
+   "為",
+   "中",
+   "今",
+   "もう",
+   "所",
+   "一寸"
+  ],
+  "split, most units": [
+   [
+    "相手",
+    "foe | opponent | target"
+   ],
+   [
+    "海",
+    "ocean | sea"
+   ],
+   [
+    "進化",
+    "evolution | evolve"
+   ],
+   [
+    "怖い",
+    "scare | scary"
+   ],
+   [
+    "最近",
+    "lately | recently"
+   ],
+   [
+    "山",
+    "mountain | mt"
+   ],
+   [
+    "美味しい",
+    "delicious | tasty"
+   ],
+   [
+    "伝説",
+    "legend | legendary"
+   ],
+   [
+    "電気",
+    "electric | electricity"
+   ],
+   [
+    "卵",
+    "egg | egg〈item〉"
+   ],
+   [
+    "香り",
+    "aroma | scent"
+   ],
+   [
+    "御腹",
+    "belly | hungry"
+   ],
+   [
+    "船",
+    "boat | ship"
+   ],
+   [
+    "母",
+    "mom | mother"
+   ],
+   [
+    "父",
+    "dad | father"
+   ]
+  ],
+  "added, most used": [
+   "get",
+   "go",
+   "pokémon",
+   "one",
+   "make",
+   "let",
+   "know",
+   "take",
+   "want",
+   "good",
+   "see",
+   "time",
+   "now",
+   "look",
+   "think",
+   "come",
+   "say",
+   "battle",
+   "well",
+   "right",
+   "way",
+   "sure",
+   "give",
+   "need",
+   "really"
+  ]
+ },
+ "fr": {
+  "lines": 191100,
+  "candidates": 39689,
+  "routes": {
+   "seen often": 13477,
+   "confirmed": 26212
+  },
+  "members": {
+   "full": 9806,
+   "partial": 29883
+  },
+  "ja content words": {
+   "mirrored": 6439,
+   "no mirror": 21812,
+   "split": 518,
+   "cannot tell": 8747
+  },
+  "labels on ja content-word uses": {
+   "other rendering": 562819,
+   "dropped": 311648,
+   "mirrored": 132997,
+   "lumped": 261126
+  },
+  "added (translated content-word uses)": 324304,
+  "no mirror, most units": [
+   "為る",
+   "居る",
+   "成る",
+   "有る",
+   "事",
+   "良い",
+   "来る",
+   "無い",
+   "言う",
+   "そう",
+   "様",
+   "行く",
+   "出来る",
+   "見る",
+   "呉れる",
+   "物",
+   "持つ",
+   "使う",
+   "時",
+   "どう",
+   "遣る",
+   "上げる",
+   "貰う",
+   "分かる",
+   "為",
+   "中",
+   "凄い",
+   "今",
+   "もう",
+   "所"
+  ],
+  "split, most units": [
+   [
+    "相手",
+    "adversaire | ennemi"
+   ],
+   [
+    "捕まえる",
+    "attraper | capturer"
+   ],
+   [
+    "今日",
+    "aujourd | hui"
+   ],
+   [
+    "交換",
+    "échange | échanger"
+   ],
+   [
+    "進化",
+    "évoluer | évolution"
+   ],
+   [
+    "ダメージ",
+    "dégât | infliger"
+   ],
+   [
+    "逃げる",
+    "enfuir | fuir"
+   ],
+   [
+    "山",
+    "mont | montagne"
+   ],
+   [
+    "洞窟",
+    "caverne | grotte"
+   ],
+   [
+    "毒",
+    "empoisonner | poison"
+   ],
+   [
+    "卵",
+    "oeuf | œuf | œuf〈item〉"
+   ],
+   [
+    "雨",
+    "pleuvoir | pluie"
+   ],
+   [
+    "通信",
+    "communication | link"
+   ],
+   [
+    "泳ぐ",
+    "nage | nager"
+   ],
+   [
+    "釣り",
+    "pêche | pêcher"
+   ]
+  ],
+  "added, most used": [
+   "aller",
+   "pouvoir",
+   "bien",
+   "mètre",
+   "dire",
+   "pokémon",
+   "voir",
+   "vouloir",
+   "savoir",
+   "devoir",
+   "bon",
+   "falloir",
+   "là",
+   "petit",
+   "prendre",
+   "alors",
+   "venir",
+   "donner",
+   "trouver",
+   "trop",
+   "tenir",
+   "combat",
+   "temps",
+   "peu",
+   "oh"
+  ]
+ },
+ "de": {
+  "lines": 191165,
+  "candidates": 38533,
+  "routes": {
+   "seen often": 12074,
+   "confirmed": 26459
+  },
+  "members": {
+   "full": 14812,
+   "partial": 23721
+  },
+  "ja content words": {
+   "split": 1430,
+   "no mirror": 18234,
+   "mirrored": 9369,
+   "cannot tell": 8503
+  },
+  "labels on ja content-word uses": {
+   "other rendering": 609354,
+   "dropped": 282417,
+   "lumped": 208381,
+   "mirrored": 168827
+  },
+  "added (translated content-word uses)": 282860,
+  "no mirror, most units": [
+   "為る",
+   "居る",
+   "成る",
+   "有る",
+   "事",
+   "良い",
+   "来る",
+   "無い",
+   "言う",
+   "そう",
+   "様",
+   "行く",
+   "出来る",
+   "見る",
+   "呉れる",
+   "物",
+   "持つ",
+   "使う",
+   "時",
+   "どう",
+   "遣る",
+   "上げる",
+   "貰う",
+   "分かる",
+   "為",
+   "中",
+   "凄い",
+   "今",
+   "もう",
+   "所"
+  ],
+  "split, most units": [
+   [
+    "待つ",
+    "wart | warten"
+   ],
+   [
+    "捕まえる",
+    "fang | gefangen"
+   ],
+   [
+    "買う",
+    "kauf | kaufen"
+   ],
+   [
+    "博士",
+    "prof | professor"
+   ],
+   [
+    "ジムリーダー",
+    "arenaleiter | arenaleiterin"
+   ],
+   [
+    "守る",
+    "beschützen | schützen"
+   ],
+   [
+    "交換",
+    "tausch | tauschen"
+   ],
+   [
+    "進化",
+    "entwickeln | entwicklung"
+   ],
+   [
+    "アローラ",
+    "alola | alola-region"
+   ],
+   [
+    "伝説",
+    "legende | legendär"
+   ],
+   [
+    "電気",
+    "elektrizität | strom"
+   ],
+   [
+    "ポケモンリーグ",
+    "liga | pokémon-liga"
+   ],
+   [
+    "毒",
+    "gift | vergiften"
+   ],
+   [
+    "ジムバッジ",
+    "arenaorden | orden"
+   ],
+   [
+    "御腹",
+    "bauch | hunger"
+   ]
+  ],
+  "added, most used": [
+   "mal",
+   "hier",
+   "jetzt",
+   "gut",
+   "ganz",
+   "sehen",
+   "pokémon",
+   "dann",
+   "also",
+   "geben",
+   "lassen",
+   "gehen",
+   "sagen",
+   "kommen",
+   "einfach",
+   "wissen",
+   "anderer",
+   "zeit",
+   "machen",
+   "wohl",
+   "echt",
+   "schön",
+   "erst",
+   "oh",
+   "dies"
+  ]
+ }
+}

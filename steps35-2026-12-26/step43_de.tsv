@@ -1,0 +1,423 @@
+kind	type	word	units_of_type	log2_MH_ratio	chance	count_in_type_text	L1	everyday_level
+dex	Normal	fell	20	1.746	1.21e-05	69	spread	common
+dex	Normal	zutraulich	8	3.823	3.39e-05	16	cannot tell	neither
+dex	Normal	ständig	19	1.425	1.71e-04	37	cannot tell	common
+dex	Normal	revier	14	1.804	2.50e-04	25	cannot tell	common
+dex	Normal	putzen	4	inf	3.74e-04	11	cannot tell	common
+dex	Normal	picken	5	4.542	4.89e-04	6	cannot tell	neither
+dex	Normal	eigen	19	1.315	5.00e-04	34	cannot tell	core
+dex	Normal	pflegen	6	2.985	5.81e-04	14	cannot tell	core
+dex	Normal	suchen	18	1.213	6.93e-04	26	cannot tell	core
+dex	Normal	ding	13	1.606	7.06e-04	25	cannot tell	core
+dex	Fire	flamme	31	5.375	6.76e-33	197	spread	common
+dex	Fire	feuer	27	5.414	3.04e-27	86	spread	core
+dex	Fire	heiß	24	4.012	1.38e-18	94	spread	core
+dex	Fire	lodern	13	5.669	3.77e-14	43	spread	neither
+dex	Fire	verbrennen	12	5.011	2.12e-11	34	cannot tell	common
+dex	Fire	lodernd	11	5.436	3.89e-11	17	cannot tell	neither
+dex	Fire	feurig	11	4.977	6.64e-11	21	cannot tell	neither
+dex	Fire	oc	15	3.555	3.25e-10	16	cannot tell	neither
+dex	Fire	brennen	9	5.682	1.04e-09	18	cannot tell	core
+dex	Fire	c	15	3.281	3.11e-09	34	cannot tell	common
+dex	Fire	vulkan	8	7.068	6.51e-09	25	cannot tell	common
+dex	Fire	speien	11	4.065	2.16e-08	22	cannot tell	common
+dex	Fire	körpertemperatur	11	3.793	3.69e-08	35	cannot tell	neither
+dex	Fire	brand	6	inf	1.52e-07	8	cannot tell	common
+dex	Fire	feuerball	7	5.118	9.13e-07	30	cannot tell	cannot tell
+dex	Fire	erhitzen	8	3.952	2.31e-06	12	cannot tell	common
+dex	Fire	magma	7	3.713	2.33e-05	51	not spread	neither
+dex	Fire	glühen	7	3.69	2.76e-05	19	cannot tell	neither
+dex	Fire	hitze	9	2.868	3.71e-05	15	cannot tell	common
+dex	Fire	verkohlen	5	5.376	4.28e-05	8	cannot tell	neither
+dex	Fire	flammensack	5	5.18	4.44e-05	15	cannot tell	absent
+dex	Fire	asche	6	4.006	4.62e-05	8	cannot tell	common
+dex	Fire	erreichen	13	1.949	5.26e-05	24	cannot tell	core
+dex	Fire	hell	8	2.734	5.38e-05	17	cannot tell	core
+dex	Fire	glühend	5	4.532	6.24e-05	13	cannot tell	common
+dex	Fire	erlöschen	5	4.205	6.94e-05	12	cannot tell	common
+dex	Fire	rösten	5	4.522	9.86e-05	7	cannot tell	neither
+dex	Fire	schüren	4	inf	1.09e-04	5	cannot tell	neither
+dex	Fire	temperatur	11	2.101	1.25e-04	18	cannot tell	common
+dex	Fire	versengen	4	inf	1.30e-04	6	cannot tell	neither
+dex	Fire	entzünden	4	6.067	1.66e-04	8	cannot tell	common
+dex	Fire	heizen	4	5.352	2.73e-04	5	cannot tell	neither
+dex	Fire	grad	7	2.794	2.93e-04	36	spread	core
+dex	Fire	spucken	7	2.676	3.04e-04	12	cannot tell	neither
+dex	Fire	feuer-energie	5	4.253	3.11e-04	8	cannot tell	absent
+dex	Fire	erkälten	3	inf	3.67e-04	4	cannot tell	neither
+dex	Fire	erleiden	5	3.581	4.53e-04	6	cannot tell	common
+dex	Fire	rauch	3	inf	5.31e-04	8	cannot tell	common
+dex	Fire	verbrennung	5	3.51	6.70e-04	6	cannot tell	neither
+dex	Fire	hüllen	8	2.177	8.67e-04	13	cannot tell	neither
+dex	Fire	innere	9	1.962	9.12e-04	10	cannot tell	common
+dex	Water	wasser	59	2.56	2.62e-28	295	spread	core
+dex	Water	schwimmen	37	4.213	1.73e-23	175	spread	common
+dex	Water	meer	36	2.889	6.21e-16	152	spread	core
+dex	Water	strömung	11	inf	5.25e-09	17	cannot tell	common
+dex	Water	flosse	13	4.683	2.19e-08	50	spread	absent
+dex	Water	fluss	13	4.237	3.07e-08	28	cannot tell	common
+dex	Water	schwimmer	11	5.151	6.38e-08	30	cannot tell	cannot tell
+dex	Water	meeresgrund	13	4.074	9.83e-08	21	cannot tell	neither
+dex	Water	beute	48	1.038	1.62e-07	209	spread	common
+dex	Water	welle	14	3.392	2.51e-07	30	cannot tell	common
+dex	Water	gewässer	13	3.484	4.72e-07	31	cannot tell	common
+dex	Water	fisch-pokémon	10	4.67	5.32e-07	11	cannot tell	absent
+dex	Water	land	25	1.769	1.34e-06	78	spread	core
+dex	Water	see	15	2.601	3.25e-06	39	cannot tell	core
+dex	Water	ufer	12	3.281	3.41e-06	21	cannot tell	common
+dex	Water	tauchen	17	2.212	3.83e-06	32	cannot tell	core
+dex	Water	küste	9	4.357	4.49e-06	14	cannot tell	common
+dex	Water	strand	11	3.634	5.17e-06	26	cannot tell	common
+dex	Water	schwanzflosse	8	5.333	5.76e-06	18	cannot tell	cannot tell
+dex	Water	meerwasser	9	4.509	6.07e-06	25	cannot tell	neither
+dex	Water	teich	10	3.387	2.15e-05	23	cannot tell	common
+dex	Water	ozean	8	4.061	2.23e-05	16	cannot tell	common
+dex	Water	schwarm	14	2.314	4.40e-05	39	cannot tell	common
+dex	Water	meeresboden	8	4.061	4.63e-05	18	cannot tell	neither
+dex	Water	wasseroberfläche	8	3.589	9.50e-05	12	cannot tell	neither
+dex	Water	wasserstrahl	5	inf	1.01e-04	16	cannot tell	neither
+dex	Water	meeresoberfläche	5	inf	1.28e-04	5	cannot tell	absent
+dex	Water	fisch	7	3.735	1.71e-04	13	cannot tell	core
+dex	Water	austrocknen	8	3.149	2.18e-04	13	cannot tell	neither
+dex	Water	jagen	20	1.413	2.47e-04	32	cannot tell	common
+dex	Water	durchdringen	7	3.336	2.75e-04	14	cannot tell	neither
+dex	Water	glitschig	6	3.92	3.95e-04	8	cannot tell	absent
+dex	Water	küstengewässer	4	inf	5.57e-04	5	cannot tell	absent
+dex	Water	treiben	17	1.458	6.53e-04	37	cannot tell	core
+dex	Water	wassersalve	4	inf	6.83e-04	7	cannot tell	absent
+dex	Water	knoten	5	4.671	7.30e-04	15	cannot tell	common
+dex	Water	verschmutzt	4	inf	8.88e-04	6	cannot tell	absent
+dex	Grass	blatt	21	3.66	1.98e-13	119	spread	core
+dex	Grass	pflanze	18	3.969	1.07e-11	31	cannot tell	core
+dex	Grass	blüte	13	5.454	8.03e-11	38	cannot tell	common
+dex	Grass	nährstoff	16	3.631	7.38e-10	43	spread	neither
+dex	Grass	blume	12	3.762	1.04e-07	56	not spread	common
+dex	Grass	duft	15	2.911	1.17e-07	64	spread	common
+dex	Grass	ranke	9	5.029	4.19e-07	49	spread	absent
+dex	Grass	wald	17	2.383	6.96e-07	77	spread	core
+dex	Grass	sonnenlicht	14	2.719	9.25e-07	42	spread	neither
+dex	Grass	süß	12	2.916	2.07e-06	31	cannot tell	common
+dex	Grass	blühen	9	4.093	2.11e-06	22	cannot tell	common
+dex	Grass	verströmen	11	3.325	2.48e-06	21	cannot tell	neither
+dex	Grass	sonne	13	2.565	3.79e-06	38	cannot tell	common
+dex	Grass	anlocken	9	3.157	6.46e-06	13	cannot tell	common
+dex	Grass	fotosynthese	6	inf	6.51e-06	18	cannot tell	cannot tell
+dex	Grass	wurzel	8	3.529	7.30e-06	15	cannot tell	core
+dex	Grass	knospe	7	4.024	1.18e-05	44	spread	neither
+dex	Grass	sporen	5	inf	1.59e-05	24	cannot tell	common
+dex	Grass	verstreuen	11	2.612	4.97e-05	24	cannot tell	common
+dex	Grass	aroma	6	4.564	7.22e-05	17	cannot tell	neither
+dex	Grass	riechen	8	2.777	1.16e-04	15	cannot tell	neither
+dex	Grass	wachsen	20	1.186	1.72e-04	79	spread	core
+dex	Grass	pollen	5	3.838	2.21e-04	24	cannot tell	neither
+dex	Grass	blütenblatt	6	3.39	2.75e-04	22	cannot tell	neither
+dex	Grass	betreiben	6	3.586	5.21e-04	12	cannot tell	common
+dex	Grass	tagsüber	8	2.422	6.07e-04	21	cannot tell	common
+dex	Grass	dschungel	5	3.109	7.93e-04	14	cannot tell	neither
+dex	Grass	nett	4	4.564	9.08e-04	6	cannot tell	common
+dex	Grass	samen	7	2.622	9.25e-04	31	cannot tell	core
+dex	Electric	elektrizität	30	5.221	1.29e-30	222	spread	neither
+dex	Electric	elektrisch	25	5.487	6.62e-27	79	spread	common
+dex	Electric	strom	28	4.817	7.08e-27	91	spread	core
+dex	Electric	entladen	20	6.765	2.99e-23	78	spread	common
+dex	Electric	erzeugen	31	2.291	2.66e-15	117	spread	core
+dex	Electric	blitz	16	5.039	1.57e-14	63	spread	common
+dex	Electric	stromschlag	11	5.441	4.18e-12	22	cannot tell	cannot tell
+dex	Electric	aufladen	8	inf	2.03e-10	23	cannot tell	common
+dex	Electric	laden	10	5.062	7.18e-10	21	cannot tell	core
+dex	Electric	stromstoß	7	inf	1.09e-09	13	cannot tell	absent
+dex	Electric	kraftwerk	6	inf	5.33e-08	18	cannot tell	neither
+dex	Electric	generieren	9	4.209	1.03e-07	15	cannot tell	neither
+dex	Electric	gewitterwolke	7	7.422	2.07e-07	21	cannot tell	cannot tell
+dex	Electric	speichern	16	2.373	3.81e-07	66	spread	neither
+dex	Electric	gewitter	6	inf	7.93e-07	15	cannot tell	common
+dex	Electric	volt	5	6.41	1.01e-06	13	cannot tell	absent
+dex	Electric	funke	8	4.229	1.01e-06	36	cannot tell	absent
+dex	Electric	statisch	6	4.812	1.96e-06	21	cannot tell	neither
+dex	Electric	ladung	6	4.804	2.81e-06	26	cannot tell	common
+dex	Electric	geladen	4	inf	2.70e-05	7	cannot tell	neither
+dex	Electric	donnern	6	4.573	6.58e-05	10	cannot tell	neither
+dex	Electric	organ	9	2.675	8.07e-05	13	cannot tell	common
+dex	Electric	spannung	4	6.08	8.40e-05	6	cannot tell	common
+dex	Electric	stromausfall	3	inf	1.16e-04	12	cannot tell	neither
+dex	Electric	sprühen	6	3.378	1.39e-04	15	cannot tell	neither
+dex	Electric	aufladung	3	inf	1.68e-04	12	cannot tell	neither
+dex	Electric	menge	9	2.242	1.73e-04	12	cannot tell	core
+dex	Electric	lähmen	7	2.679	2.22e-04	16	cannot tell	common
+dex	Electric	energie	21	1.103	3.09e-04	45	cannot tell	common
+dex	Electric	knistern	4	4.205	3.91e-04	11	cannot tell	neither
+dex	Electric	verpassen	5	3.719	4.03e-04	6	cannot tell	neither
+dex	Electric	überschüssige	3	5.682	4.04e-04	3	cannot tell	neither
+dex	Electric	steckdose	3	inf	4.41e-04	6	cannot tell	neither
+dex	Electric	abzapfen	3	inf	4.41e-04	3	cannot tell	absent
+dex	Electric	zapfen	3	inf	4.41e-04	6	cannot tell	neither
+dex	Electric	aneinanderreiben	4	4.184	7.51e-04	4	cannot tell	absent
+dex	Electric	verursachen	9	1.917	7.65e-04	13	cannot tell	core
+dex	Electric	einschlag	3	6.248	8.10e-04	3	cannot tell	common
+dex	Ice	eis	21	5.076	4.93e-21	79	spread	core
+dex	Ice	kalt	22	3.496	8.05e-17	65	spread	core
+dex	Ice	gefrieren	14	6.67	5.81e-16	42	cannot tell	cannot tell
+dex	Ice	schnee	10	5.225	4.14e-11	44	cannot tell	common
+dex	Ice	frieren	9	5.306	4.33e-11	24	cannot tell	neither
+dex	Ice	eisig	11	4.554	6.36e-10	23	cannot tell	neither
+dex	Ice	kälte	13	3.608	1.18e-09	25	cannot tell	common
+dex	Ice	schneesturm	8	6.674	3.19e-09	12	cannot tell	neither
+dex	Ice	gefroren	8	5.693	4.48e-09	14	cannot tell	neither
+dex	Ice	einfrieren	7	8.479	4.22e-08	13	cannot tell	neither
+dex	Ice	c	12	3.025	7.47e-08	20	cannot tell	common
+dex	Ice	verschneien	6	6.277	2.27e-07	14	cannot tell	common
+dex	Ice	eisberg	6	5.303	3.57e-07	9	cannot tell	neither
+dex	Ice	eiszapfen	5	inf	9.84e-07	11	cannot tell	absent
+dex	Ice	schneien	5	inf	1.10e-06	13	cannot tell	neither
+dex	Ice	oc	10	2.962	2.24e-06	9	cannot tell	neither
+dex	Ice	eiskalt	5	6.99	3.79e-06	8	cannot tell	neither
+dex	Ice	schneebedeckt	5	5.695	4.06e-06	8	cannot tell	common
+dex	Ice	eiskristall	4	inf	1.77e-05	7	cannot tell	absent
+dex	Ice	zerschmettern	6	4.075	3.41e-05	9	cannot tell	neither
+dex	Ice	eispanzer	3	inf	7.21e-05	5	cannot tell	absent
+dex	Ice	eiskörper	3	inf	7.21e-05	3	cannot tell	absent
+dex	Ice	berg	11	1.944	8.17e-05	42	cannot tell	core
+dex	Ice	ewig	6	3.387	8.53e-05	10	cannot tell	common
+dex	Ice	bedecken	10	2.103	9.39e-05	13	cannot tell	common
+dex	Ice	eiszeit	3	inf	1.42e-04	13	cannot tell	neither
+dex	Ice	überqueren	4	4.88	1.89e-04	7	cannot tell	neither
+dex	Ice	alola	8	2.197	2.68e-04	10	cannot tell	absent
+dex	Ice	luft	15	1.383	3.27e-04	54	spread	neither
+dex	Fighting	faust	12	4.212	2.66e-10	18	cannot tell	common
+dex	Fighting	trainieren	12	3.366	4.07e-08	34	cannot tell	neither
+dex	Fighting	kämpfen	19	2.129	6.54e-08	26	cannot tell	core
+dex	Fighting	muskel	12	3.184	2.58e-07	40	cannot tell	common
+dex	Fighting	schlag	17	2.056	6.98e-07	46	cannot tell	core
+dex	Fighting	kampftechnik	6	4.828	2.76e-06	9	cannot tell	absent
+dex	Fighting	training	7	4.033	4.67e-06	15	cannot tell	neither
+dex	Fighting	stählen	6	4.808	5.80e-06	12	cannot tell	neither
+dex	Fighting	technik	7	4.447	6.06e-06	9	cannot tell	common
+dex	Fighting	beherrschen	6	4.17	2.55e-05	10	cannot tell	core
+dex	Fighting	niemals	8	2.663	7.20e-05	17	cannot tell	common
+dex	Fighting	attacke	12	1.952	8.70e-05	22	cannot tell	neither
+dex	Fighting	faustschlag	4	5.665	1.75e-04	5	cannot tell	neither
+dex	Fighting	pose	4	5.067	4.87e-04	4	cannot tell	neither
+dex	Fighting	kamerad	6	3.063	6.70e-04	6	cannot tell	common
+dex	Fighting	gürtel	3	inf	6.71e-04	17	cannot tell	common
+dex	Fighting	austeilen	5	3.248	8.75e-04	9	cannot tell	neither
+dex	Fighting	konzentration	3	inf	9.11e-04	5	cannot tell	neither
+dex	Poison	gift	28	4.614	2.17e-24	127	spread	common
+dex	Poison	giftig	27	4.333	2.41e-23	106	spread	common
+dex	Poison	hochgiftig	10	5.14	1.48e-09	12	cannot tell	absent
+dex	Poison	vergiften	8	6.612	5.17e-08	11	cannot tell	common
+dex	Poison	toxin	7	7.438	2.05e-07	17	cannot tell	neither
+dex	Poison	enthalten	15	2.527	2.77e-07	30	cannot tell	core
+dex	Poison	injizieren	7	5.074	2.91e-06	9	cannot tell	neither
+dex	Poison	giftstoff	7	4.612	5.92e-06	10	cannot tell	neither
+dex	Poison	giftstachel	7	4.065	2.64e-05	32	cannot tell	absent
+dex	Poison	besprühen	4	inf	2.86e-05	10	cannot tell	neither
+dex	Poison	flüssigkeit	10	2.486	3.94e-05	38	not spread	common
+dex	Poison	versuchen	12	2.105	4.72e-05	16	cannot tell	core
+dex	Poison	absondern	7	3.26	1.02e-04	9	cannot tell	neither
+dex	Poison	stinken	4	6.03	1.34e-04	7	cannot tell	neither
+dex	Poison	tödlich	6	3.665	1.52e-04	5	cannot tell	common
+dex	Poison	giftgas	4	6.642	1.52e-04	21	cannot tell	cannot tell
+dex	Poison	chemisch	5	4.234	2.30e-04	8	cannot tell	common
+dex	Poison	scheiden	5	3.905	4.86e-04	9	cannot tell	common
+dex	Poison	vergiftung	3	inf	5.82e-04	6	cannot tell	common
+dex	Poison	giftpuder	3	inf	5.88e-04	5	cannot tell	absent
+dex	Poison	verstreuen	8	2.335	6.73e-04	16	cannot tell	common
+dex	Poison	stachel	8	2.453	7.07e-04	40	spread	neither
+dex	Poison	vorsicht	9	1.956	7.24e-04	10	cannot tell	common
+dex	Poison	straßenlaterne	3	inf	7.35e-04	4	cannot tell	neither
+dex	Poison	zustechen	3	inf	8.00e-04	5	cannot tell	absent
+dex	Poison	knospe	5	3.598	9.41e-04	30	cannot tell	neither
+dex	Ground	schlamm	8	4.525	1.21e-07	34	cannot tell	common
+dex	Ground	graben	12	2.717	1.34e-06	57	spread	common
+dex	Ground	schlammig	4	inf	7.59e-06	7	cannot tell	neither
+dex	Ground	sandsturm	5	inf	1.50e-05	20	cannot tell	cannot tell
+dex	Ground	vergraben	7	3.36	6.42e-05	14	cannot tell	neither
+dex	Ground	erde	12	1.98	8.14e-05	61	spread	core
+dex	Ground	erdboden	6	3.666	9.16e-05	11	cannot tell	common
+dex	Ground	erdreich	7	2.881	1.61e-04	32	cannot tell	common
+dex	Ground	haut	13	1.689	1.62e-04	46	spread	common
+dex	Ground	aufhalten	8	2.398	3.82e-04	11	cannot tell	core
+dex	Ground	überziehen	7	2.629	3.90e-04	13	cannot tell	common
+dex	Ground	sand	6	3.258	4.96e-04	48	spread	core
+dex	Ground	tunnelbau	3	inf	5.22e-04	4	cannot tell	cannot tell
+dex	Ground	felsblock	3	inf	5.41e-04	5	cannot tell	neither
+dex	Ground	grab	6	2.999	5.64e-04	26	cannot tell	common
+dex	Ground	wüstensand	4	4.827	6.78e-04	13	cannot tell	absent
+dex	Ground	tonne	5	3.11	7.08e-04	10	cannot tell	common
+dex	Ground	unterirdisch	4	3.972	9.29e-04	7	cannot tell	common
+dex	Flying	fliegen	49	3.001	7.08e-27	200	spread	core
+dex	Flying	flügel	37	3.303	1.02e-20	188	spread	common
+dex	Flying	flug	14	4.598	6.14e-11	27	cannot tell	common
+dex	Flying	flügelschlag	10	4.743	3.10e-08	14	cannot tell	neither
+dex	Flying	luft	31	1.379	1.37e-06	90	spread	neither
+dex	Flying	himmel	14	2.896	1.50e-06	29	cannot tell	core
+dex	Flying	flattern	8	3.893	2.38e-06	11	cannot tell	neither
+dex	Flying	schwinge	10	2.934	1.21e-05	15	cannot tell	neither
+dex	Flying	picken	6	4.74	1.67e-05	9	cannot tell	neither
+dex	Flying	umher	19	1.673	2.67e-05	24	cannot tell	neither
+dex	Flying	umherfliegen	6	4.72	2.98e-05	7	cannot tell	absent
+dex	Flying	feder	10	3.022	3.18e-05	31	cannot tell	common
+dex	Flying	schwarm	11	2.339	7.98e-05	31	cannot tell	common
+dex	Flying	gleiten	10	2.699	8.52e-05	21	cannot tell	common
+dex	Flying	flugfertigkeit	5	5.1	1.87e-04	7	cannot tell	absent
+dex	Flying	nest	17	1.564	3.25e-04	51	spread	common
+dex	Flying	gefieder	6	3.288	3.75e-04	15	cannot tell	neither
+dex	Flying	schwanzfeder	4	inf	4.19e-04	5	cannot tell	absent
+dex	Flying	flugfähigkeit	3	inf	8.77e-04	3	cannot tell	absent
+dex	Psychic	psycho-kraft	29	4.419	1.26e-22	113	not spread	absent
+dex	Psychic	schweben	12	2.767	2.03e-06	24	cannot tell	common
+dex	Psychic	psychokinetisch	5	inf	1.22e-05	14	cannot tell	absent
+dex	Psychic	gedanke	8	3.467	1.98e-05	12	cannot tell	core
+dex	Psychic	kommunizieren	11	2.406	5.13e-05	32	cannot tell	neither
+dex	Psychic	psykraft	5	5.558	1.13e-04	7	cannot tell	absent
+dex	Psychic	telepathisch	4	inf	1.16e-04	9	cannot tell	neither
+dex	Psychic	kontrollieren	14	1.883	1.21e-04	27	cannot tell	common
+dex	Psychic	glauben	10	2.439	1.48e-04	23	cannot tell	core
+dex	Psychic	mystisch	5	4.587	2.31e-04	6	cannot tell	common
+dex	Psychic	verleihen	10	2.134	2.68e-04	11	cannot tell	core
+dex	Psychic	gehirn	10	2.105	4.76e-04	48	spread	common
+dex	Psychic	erlangen	6	3.65	7.25e-04	7	cannot tell	core
+dex	Psychic	intelligenz	6	3.044	8.10e-04	11	cannot tell	common
+dex	Bug	faden	11	5.643	2.28e-11	35	cannot tell	common
+dex	Bug	laub	6	5.649	9.90e-07	15	cannot tell	common
+dex	Bug	honig	7	5.392	1.19e-06	23	cannot tell	common
+dex	Bug	entwicklung	13	2.057	1.87e-05	49	spread	common
+dex	Bug	verstreuen	10	2.59	6.26e-05	24	cannot tell	common
+dex	Bug	hinterleib	4	6.059	7.65e-05	12	cannot tell	neither
+dex	Bug	klebrig	7	3.327	8.35e-05	11	cannot tell	neither
+dex	Bug	puder	5	4.585	1.09e-04	21	cannot tell	neither
+dex	Bug	nest	13	1.8	1.91e-04	24	cannot tell	common
+dex	Bug	antenne	6	3.195	2.44e-04	27	cannot tell	neither
+dex	Bug	panzer	11	1.969	2.79e-04	33	cannot tell	common
+dex	Bug	schere	6	3.037	2.85e-04	27	cannot tell	neither
+dex	Bug	flügel	13	1.673	3.56e-04	65	spread	common
+dex	Bug	baum	14	1.48	4.41e-04	42	spread	core
+dex	Bug	blütennektar	3	inf	4.57e-04	5	cannot tell	absent
+dex	Bug	baumsaft	4	4.992	4.84e-04	10	cannot tell	absent
+dex	Bug	saft	4	5.256	6.22e-04	14	cannot tell	neither
+dex	Bug	dünn	8	2.249	6.71e-04	13	cannot tell	core
+dex	Bug	mundwerkzeug	3	inf	6.73e-04	3	cannot tell	absent
+dex	Bug	regungslos	8	2.404	7.06e-04	10	cannot tell	neither
+dex	Bug	flügelstaub	4	4.996	8.07e-04	14	cannot tell	absent
+dex	Bug	warten	9	2.052	8.17e-04	32	cannot tell	common
+dex	Bug	fühler	5	3.455	9.78e-04	11	cannot tell	neither
+dex	Rock	fossil	11	6.261	3.99e-11	58	spread	neither
+dex	Rock	urzeitlich	9	4.694	1.70e-07	13	cannot tell	absent
+dex	Rock	wiederbeleben	6	inf	2.07e-07	13	cannot tell	neither
+dex	Rock	fels	17	2.104	6.27e-07	41	cannot tell	common
+dex	Rock	million	10	3.648	7.64e-07	40	cannot tell	core
+dex	Rock	zurückverwandeln	6	5.402	6.61e-06	8	cannot tell	absent
+dex	Rock	reproduzieren	4	inf	2.80e-05	10	cannot tell	common
+dex	Rock	reanimieren	5	6.346	3.04e-05	8	cannot tell	cannot tell
+dex	Rock	diamant	7	3.493	4.50e-05	9	cannot tell	common
+dex	Rock	stein	12	1.958	1.00e-04	59	spread	core
+dex	Rock	aussterben	7	3.221	1.13e-04	27	cannot tell	common
+dex	Rock	ernähren	12	1.833	1.37e-04	26	cannot tell	common
+dex	Rock	urzeit-pokémon	3	inf	2.57e-04	6	cannot tell	absent
+dex	Rock	felsbrocken	4	5.073	2.68e-04	9	cannot tell	cannot tell
+dex	Rock	antik	7	2.787	3.16e-04	14	cannot tell	common
+dex	Rock	hart	18	1.203	3.36e-04	68	spread	core
+dex	Rock	prähistorisch	3	inf	7.57e-04	5	cannot tell	neither
+dex	Rock	erdschicht	3	inf	7.71e-04	5	cannot tell	absent
+dex	Rock	beleben	4	4.807	8.03e-04	5	cannot tell	common
+dex	Rock	schal	7	2.372	9.69e-04	34	cannot tell	common
+dex	Ghost	seele	23	5.649	1.55e-21	81	spread	common
+dex	Ghost	verstorben	11	7.531	3.11e-12	14	cannot tell	core
+dex	Ghost	fluch	9	8.858	4.87e-11	23	cannot tell	common
+dex	Ghost	lebensenergie	12	4.294	1.05e-09	23	cannot tell	neither
+dex	Ghost	verfluchen	7	inf	3.89e-08	9	cannot tell	neither
+dex	Ghost	groll	8	4.084	1.40e-06	15	cannot tell	neither
+dex	Ghost	entführen	5	5.678	1.89e-05	9	cannot tell	common
+dex	Ghost	kind	9	2.286	1.09e-04	39	cannot tell	core
+dex	Ghost	aussaugen	5	3.758	2.41e-04	6	cannot tell	neither
+dex	Ghost	stadt	7	2.516	3.93e-04	9	cannot tell	core
+dex	Ghost	saugen	9	2.07	4.97e-04	20	cannot tell	common
+dex	Ghost	angeblich	11	1.769	5.04e-04	17	cannot tell	common
+dex	Ghost	opfer	6	2.714	5.52e-04	20	cannot tell	core
+dex	Ghost	rauben	6	2.953	7.44e-04	8	cannot tell	common
+dex	Ghost	besitz	6	2.705	7.66e-04	9	cannot tell	core
+dex	Ghost	belegen	3	4.524	7.87e-04	8	cannot tell	common
+dex	Ghost	erschrecken	6	2.671	8.15e-04	20	cannot tell	common
+dex	Ghost	quellen	3	5.682	8.78e-04	3	cannot tell	neither
+dex	Dragon	höhle	10	2.901	3.43e-06	27	cannot tell	common
+dex	Dragon	mythos	6	4.721	3.32e-05	6	cannot tell	common
+dex	Dragon	fliegen	14	1.401	5.45e-04	64	spread	core
+dex	Dark	rudel	7	3.698	4.76e-05	21	cannot tell	neither
+dex	Dark	kaltblütig	3	inf	4.78e-04	5	cannot tell	neither
+dex	Steel	stählern	12	5.315	3.75e-11	24	cannot tell	neither
+dex	Steel	stahl	14	3.602	6.21e-09	32	cannot tell	common
+dex	Steel	magnetismus	4	6.13	3.91e-05	10	cannot tell	neither
+dex	Steel	metall	8	2.768	2.67e-04	22	cannot tell	common
+dex	Steel	eisen	5	4.227	4.67e-04	12	cannot tell	common
+dex	Steel	magnetisch	3	5.71	7.51e-04	32	cannot tell	common
+dex	Steel	helm	4	5.018	8.64e-04	4	cannot tell	common
+dex	Fairy	glücklich	7	4.577	7.00e-07	13	cannot tell	common
+dex	Fairy	schutzpatron	4	inf	9.53e-05	12	cannot tell	neither
+dex	Fairy	lächeln	4	4.51	2.60e-04	5	cannot tell	common
+move	Normal	typ	15	2.458	2.03e-05	35	cannot tell	neither
+move	Normal	ähnlichem	7	inf	1.51e-04	9	cannot tell	absent
+move	Normal	elementklasse	6	inf	4.28e-04	7	cannot tell	absent
+move	Normal	ä	6	inf	4.89e-04	6	cannot tell	neither
+move	Normal	ersetzen	8	3.464	5.23e-04	9	cannot tell	core
+move	Normal	erlernen	9	3.437	6.43e-04	8	cannot tell	common
+move	Fire	flamme	21	6.992	1.34e-26	24	spread	common
+move	Fire	verbrennung	20	4.873	2.52e-19	31	spread	neither
+move	Fire	verbrennen	13	7.782	1.43e-16	20	not spread	common
+move	Fire	erleiden	20	2.568	9.96e-11	24	spread	common
+move	Fire	hüllen	7	3.153	5.95e-05	12	cannot tell	neither
+move	Fire	heiß	5	3.938	7.59e-05	7	cannot tell	core
+move	Fire	feuer	4	5.393	7.64e-05	4	cannot tell	core
+move	Fire	vorstürmen	3	6.409	4.14e-04	2	cannot tell	absent
+move	Fire	wahrscheinlichkeit	13	1.528	5.44e-04	9	cannot tell	common
+move	Water	wasser	16	6.933	1.71e-18	24	spread	core
+move	Water	abtauchen	3	inf	4.94e-05	2	cannot tell	neither
+move	Water	welle	4	4.422	2.57e-04	7	cannot tell	common
+move	Grass	nährstoff	5	inf	7.68e-07	5	cannot tell	neither
+move	Grass	blatt	5	inf	2.89e-06	12	cannot tell	core
+move	Grass	samen	5	6.13	5.78e-06	8	cannot tell	core
+move	Grass	absorbieren	5	3.681	1.90e-04	8	cannot tell	neither
+move	Grass	menge	6	3.222	2.22e-04	4	cannot tell	core
+move	Grass	entziehen	4	4.235	3.72e-04	6	cannot tell	core
+move	Grass	verstreuen	5	3.61	4.18e-04	10	cannot tell	common
+move	Grass	gutschreiben	4	4.145	5.25e-04	2	cannot tell	neither
+move	Electric	paralysieren	16	4.438	3.12e-14	37	spread	absent
+move	Electric	elektrisch	11	6.292	1.19e-12	13	cannot tell	common
+move	Electric	elektrizität	10	7.723	3.72e-12	8	cannot tell	neither
+move	Electric	laden	5	4.354	4.84e-05	7	cannot tell	core
+move	Electric	stromstoß	3	5.989	6.53e-04	2	cannot tell	absent
+move	Ice	einfrieren	7	6.239	3.93e-09	15	spread	neither
+move	Ice	eisig	6	7.009	2.76e-08	5	cannot tell	neither
+move	Ice	schnee	6	6.014	9.20e-08	10	cannot tell	common
+move	Ice	frieren	4	4.851	8.04e-05	5	cannot tell	neither
+move	Ice	eisklumpen	3	6.017	2.32e-04	6	cannot tell	absent
+move	Ice	fünf	8	2.277	2.87e-04	9	cannot tell	core
+move	Ice	nebel	3	5.438	3.68e-04	8	cannot tell	common
+move	Fighting	tritt	7	4.273	5.37e-06	22	spread	absent
+move	Fighting	verteidigung	13	1.546	7.55e-04	19	spread	common
+move	Poison	vergiften	23	7.468	9.06e-30	66	spread	common
+move	Poison	giftig	8	inf	4.33e-11	13	cannot tell	common
+move	Poison	ätzend	3	inf	4.29e-05	9	cannot tell	neither
+move	Poison	gas	3	inf	1.06e-04	9	cannot tell	common
+move	Poison	flüssigkeit	3	5.044	2.76e-04	8	cannot tell	common
+move	Poison	wahrscheinlichkeit	11	1.651	7.71e-04	5	cannot tell	common
+move	Poison	schwer	5	3.077	8.57e-04	8	cannot tell	core
+move	Ground	boden	6	4.54	4.39e-06	10	cannot tell	core
+move	Ground	sand	3	inf	4.83e-05	8	cannot tell	core
+move	Ground	knochen	3	6.046	1.47e-04	5	cannot tell	common
+move	Ground	erde	3	5.187	7.31e-04	4	cannot tell	core
+move	Flying	luft	4	4.717	1.97e-04	4	cannot tell	neither
+move	Flying	abheben	3	5.7	2.10e-04	2	cannot tell	common
+move	Psychic	psycho-kraft	9	inf	2.14e-09	9	cannot tell	absent
+move	Psychic	spezial	8	3.498	1.25e-05	15	cannot tell	neither
+move	Psychic	tauschen	8	3.031	8.45e-05	19	cannot tell	core
+move	Psychic	heben	7	2.503	6.06e-04	10	cannot tell	core
+move	Psychic	mysteriös	6	2.924	7.55e-04	4	cannot tell	neither
+move	Psychic	psycho-energie	3	inf	7.89e-04	5	cannot tell	absent
+move	Psychic	energiewelle	3	inf	7.98e-04	2	cannot tell	absent
+move	Psychic	befreien	4	4.187	9.09e-04	3	cannot tell	core
+move	Bug	faden	4	6.115	1.50e-05	8	cannot tell	common
+move	Rock	stein	6	5.841	5.99e-08	10	cannot tell	core
+move	Rock	fels	6	4.353	1.08e-06	11	cannot tell	common
+move	Ghost	schatten	5	inf	6.36e-08	10	cannot tell	common
+move	Steel	hart	6	3.458	6.85e-05	12	cannot tell	core
+move	Steel	zahnrad	3	inf	8.05e-05	3	cannot tell	neither

@@ -20,8 +20,11 @@ build-2026-12-26/
   manifest/langid.tsv                  the language status of each version, per game
   manifest/ja_prep.tsv                 the Japanese source of each line and the respellings made, per game
   manifest/reprints.tsv                the reprint groups
+  tables/kinds.tsv.gz                  the kind of text of every message, and the story-and-lore flag (added 12-26)
+  manifest/kinds.tsv                   the kinds per text unit, and how each was decided (added 12-26)
   check/kana_check.tsv                 the kana corrections that rest on no Korean or Chinese evidence (step 1.3)
   SHA256SUMS                           checksums of the files above
+steps35-2026-12-26/                    the results of steps 3-5 on these tables (added 12-26; see its README.md)
 ```
 
 Text is UTF-8, tab-separated, without quoting; a tab or line break inside a field is a space.
@@ -39,6 +42,12 @@ Text is UTF-8, tab-separated, without quoting; a tab or line break inside a fiel
 **align_<a>-<b>.tsv.gz**: `uid`, `links`: pairs `i-j`, token `i` of the first language with token `j` of the second, both directions combined (grow-diag-final-and). Only versions with status `own` are aligned.
 
 **corrections.tsv.gz**: `game`, `uid`, `lang`, `i`, `raw`, `form`, `fix`.
+
+**kinds.tsv.gz** (added 12-26, `tools/pokecorpus_base/kinds.py`): `uid`, `game`, `kind` (`dex`, `move`, `item`, `ability`, `dialogue`, `description`, `names`, `system`, `battle`; empty for messages with no text), `story_lore` (1 for the kinds rulebook 5.9a counts as story and lore: Pokédex, item, dialogue, description). The kinds are made by Claude: known lines, file names, and a line classifier trained on the files named; of 1,593 text units held out of training, 1,554 (97.6 %) got the right kind.
+
+## Corrections after the build
+
+- **12-26, German `is` and `nen`.** The spelling rule of step 1.7 counted the dialect spellings *is* and *nen* under *ist* and *einen*, which are not dictionary forms; they now count under *sein* and *ein* (1,698 and 363 tokens; `spellings.py` on branch `pokecorpus-base`). Changed: `tokens_de.tsv.gz` of 24 games and `corrections.tsv.gz`. The word alignment was not run again: it links positions, and the positions are unchanged.
 
 ## Counting from the tables
 

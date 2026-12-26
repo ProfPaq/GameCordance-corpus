@@ -1,0 +1,514 @@
+{
+ "ja": {
+  "counts": {
+   "words in step3 table": 37780,
+   "tokens counted (N)": 2836552,
+   "tokens of the table words": 1269131,
+   "N equals the sum of all counted words": 1,
+   "arithmetic rows checked": 400,
+   "L3 rows checked": 300,
+   "mismatches": 0
+  },
+  "mismatches": []
+ },
+ "en": {
+  "counts": {
+   "words in step3 table": 28442,
+   "tokens counted (N)": 3218038,
+   "tokens of the table words": 1398393,
+   "N equals the sum of all counted words": 1,
+   "arithmetic rows checked": 400,
+   "L3 rows checked": 300,
+   "mismatches": 0
+  },
+  "mismatches": [],
+  "K5 vs type keyness lists (old key, new key, both)": {
+   "all types": [
+    464,
+    470,
+    447
+   ],
+   "per type": {
+    "dex Normal": [
+     4,
+     5,
+     4
+    ],
+    "dex Fire": [
+     34,
+     35,
+     34
+    ],
+    "dex Water": [
+     38,
+     38,
+     38
+    ],
+    "dex Grass": [
+     27,
+     27,
+     26
+    ],
+    "dex Electric": [
+     34,
+     34,
+     33
+    ],
+    "dex Ice": [
+     27,
+     27,
+     27
+    ],
+    "dex Fighting": [
+     14,
+     15,
+     14
+    ],
+    "dex Poison": [
+     26,
+     27,
+     26
+    ],
+    "dex Ground": [
+     17,
+     16,
+     15
+    ],
+    "dex Flying": [
+     16,
+     17,
+     16
+    ],
+    "dex Psychic": [
+     20,
+     19,
+     19
+    ],
+    "dex Bug": [
+     18,
+     22,
+     18
+    ],
+    "dex Rock": [
+     21,
+     21,
+     21
+    ],
+    "dex Ghost": [
+     24,
+     25,
+     22
+    ],
+    "dex Dragon": [
+     7,
+     7,
+     6
+    ],
+    "dex Dark": [
+     7,
+     8,
+     7
+    ],
+    "dex Steel": [
+     9,
+     9,
+     9
+    ],
+    "dex Fairy": [
+     5,
+     4,
+     4
+    ],
+    "move Normal": [
+     8,
+     8,
+     7
+    ],
+    "move Fire": [
+     11,
+     12,
+     10
+    ],
+    "move Water": [
+     6,
+     6,
+     6
+    ],
+    "move Grass": [
+     9,
+     8,
+     8
+    ],
+    "move Electric": [
+     12,
+     12,
+     12
+    ],
+    "move Ice": [
+     14,
+     13,
+     13
+    ],
+    "move Fighting": [
+     3,
+     4,
+     3
+    ],
+    "move Poison": [
+     11,
+     12,
+     11
+    ],
+    "move Ground": [
+     5,
+     4,
+     4
+    ],
+    "move Flying": [
+     5,
+     4,
+     4
+    ],
+    "move Psychic": [
+     11,
+     10,
+     10
+    ],
+    "move Bug": [
+     5,
+     5,
+     5
+    ],
+    "move Rock": [
+     4,
+     4,
+     4
+    ],
+    "move Ghost": [
+     3,
+     3,
+     3
+    ],
+    "move Dragon": [
+     1,
+     1,
+     1
+    ],
+    "move Dark": [
+     1,
+     1,
+     1
+    ],
+    "move Steel": [
+     6,
+     6,
+     5
+    ],
+    "move Fairy": [
+     1,
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "fr": {
+  "counts": {
+   "words in step3 table": 34218,
+   "tokens counted (N)": 3279689,
+   "tokens of the table words": 1456103,
+   "N equals the sum of all counted words": 1,
+   "arithmetic rows checked": 400,
+   "L3 rows checked": 300,
+   "mismatches": 0
+  },
+  "mismatches": []
+ },
+ "de": {
+  "counts": {
+   "words in step3 table": 56198,
+   "tokens counted (N)": 3075788,
+   "tokens of the table words": 1397486,
+   "N equals the sum of all counted words": 1,
+   "arithmetic rows checked": 400,
+   "L3 rows checked": 300,
+   "mismatches": 0
+  },
+  "mismatches": [],
+  "K5 vs type keyness lists (old key, new key, both)": {
+   "all types": [
+    482,
+    486,
+    473
+   ],
+   "per type": {
+    "dex Normal": [
+     11,
+     12,
+     11
+    ],
+    "dex Fire": [
+     45,
+     45,
+     44
+    ],
+    "dex Water": [
+     40,
+     40,
+     40
+    ],
+    "dex Grass": [
+     30,
+     30,
+     29
+    ],
+    "dex Electric": [
+     41,
+     42,
+     41
+    ],
+    "dex Ice": [
+     30,
+     30,
+     30
+    ],
+    "dex Fighting": [
+     19,
+     19,
+     19
+    ],
+    "dex Poison": [
+     27,
+     27,
+     27
+    ],
+    "dex Ground": [
+     19,
+     19,
+     18
+    ],
+    "dex Flying": [
+     21,
+     21,
+     21
+    ],
+    "dex Psychic": [
+     17,
+     18,
+     17
+    ],
+    "dex Bug": [
+     25,
+     25,
+     25
+    ],
+    "dex Rock": [
+     24,
+     24,
+     24
+    ],
+    "dex Ghost": [
+     21,
+     22,
+     21
+    ],
+    "dex Dragon": [
+     5,
+     5,
+     5
+    ],
+    "dex Dark": [
+     2,
+     2,
+     2
+    ],
+    "dex Steel": [
+     7,
+     7,
+     7
+    ],
+    "dex Fairy": [
+     3,
+     3,
+     3
+    ],
+    "move Normal": [
+     7,
+     8,
+     6
+    ],
+    "move Fire": [
+     8,
+     10,
+     8
+    ],
+    "move Water": [
+     4,
+     4,
+     4
+    ],
+    "move Grass": [
+     9,
+     9,
+     9
+    ],
+    "move Electric": [
+     9,
+     9,
+     9
+    ],
+    "move Ice": [
+     9,
+     9,
+     9
+    ],
+    "move Fighting": [
+     2,
+     3,
+     2
+    ],
+    "move Poison": [
+     9,
+     9,
+     9
+    ],
+    "move Ground": [
+     5,
+     5,
+     5
+    ],
+    "move Flying": [
+     5,
+     3,
+     3
+    ],
+    "move Psychic": [
+     15,
+     13,
+     12
+    ],
+    "move Bug": [
+     2,
+     2,
+     2
+    ],
+    "move Rock": [
+     4,
+     4,
+     4
+    ],
+    "move Ghost": [
+     2,
+     2,
+     2
+    ],
+    "move Dragon": [
+     1,
+     1,
+     1
+    ],
+    "move Dark": [
+     1,
+     1,
+     1
+    ],
+    "move Steel": [
+     2,
+     2,
+     2
+    ],
+    "move Fairy": [
+     1,
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "reprint examples (en)": [
+  [
+   "pt.429.21",
+   "mira do you get to be so good because you re always with your pokémon yes that have to be it i will try like you",
+   "dp.253.11",
+   "mira do you get to be so good because you re always with your pokémon yes that have to be it mira will try like you",
+   0.95
+  ],
+  [
+   "cmp.iteminfo_syn.ITEMINFO_SYN_2567",
+   "a hold item that allow heatran〈pokémon〉 to mega evolution〈term〉",
+   "cmp.iteminfo_syn.ITEMINFO_SYN_656",
+   "a hold item that allow gengar〈pokémon〉 to mega evolution〈term〉",
+   0.88
+  ],
+  [
+   "usum.common.117.276",
+   "the user attack the target with great power however this also lower the user s attack and defense stat",
+   "home.nx.wazainfo_SV.WAZAINFO_SV_276",
+   "the user attack the target with great power this also lower the user s attack and defense stat",
+   0.93
+  ],
+  [
+   "bw.common.53.520",
+   "it hold pokéathlon record it s a card that show how many time you have won ring drop",
+   "hgss.221.509",
+   "it hold pokéathlon record it s a card that show how many time you have won the hurdle dash",
+   0.83
+  ],
+  [
+   "e.script.BattleFrontier_BattlePikeThreePathRoom.BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom5",
+   "you be currently in the th room",
+   "e.script.BattleFrontier_BattlePikeThreePathRoom.BattleFrontier_BattlePikeThreePathRoom_Text_CurrentlyInRoom1",
+   "you be currently in the room",
+   0.86
+  ],
+  [
+   "la.chap_01.msg_ev013070_talk_03_m",
+   "as captain cyllene tell we have a item at the ready but want to send out a pokémon press x have a pokémon at the ready but want to throw a item press x the capt",
+   "la.chap_01.msg_ev013070_talk_03",
+   "to quote captain cyllene s wise teaching have a item at the ready but want to send out a pokémon press x have a pokémon at the ready but want to throw a item pr",
+   0.88
+  ],
+  [
+   "sm.common.112.577",
+   "the user steal the target s hp with a kiss the user s hp be restore by over half of the damage take by the target",
+   "xy.common.15.577",
+   "the user steal the target s energy with a kiss the user s hp be restore by over half of the damage take by the target",
+   0.94
+  ],
+  [
+   "pt.662.651",
+   "you look like your aunt",
+   "pt.662.383",
+   "you look like your uncle",
+   0.8
+  ],
+  [
+   "za.zukan_comment_A.ZKN_COMMENT_A_665_008",
+   "it live hide within thicket shadow when predator attack it bristle the fur cover its body in a effort to threaten they",
+   "xy.common.7.665",
+   "it live hide within thicket shadow when predator attack it quickly bristle the fur cover its body in a effort to threaten they",
+   0.95
+  ],
+  [
+   "la.iteminfo.ITEMINFO_683",
+   "one of a variety of mysterious mega-stone have garchomp〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
+   "xy.common.99.656",
+   "one variety of the mysterious mega-stone have gengar〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
+   0.89
+  ],
+  [
+   "oras.common.35.1050",
+   "watch out i be go to show you what a runner up at the pokémon world championship can do",
+   "oras.common.34.1050",
+   "watch out i be go to show you what a runner up from the pokémon world championship can do",
+   0.95
+  ],
+  [
+   "rs.script.Route110_TrickHousePuzzle2.UnknownString_819CEF9",
+   "write down the secret code on the door trick master be covet the lock click open",
+   "rs.script.Route110_TrickHouseEnd.UnknownString_819CAD1",
+   "write down the secret code on the door trick master be fabulous the lock click open",
+   0.93
+  ]
+ ]
+}
