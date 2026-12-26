@@ -19,6 +19,10 @@ Text is UTF-8, tab-separated, without quoting.
 | `places_<lang>.tsv.gz` | every labelled use: message, position, language of the word, word, label (mirrored, lumped, other rendering, dropped, added), the words it is linked to. All labels unchecked |
 | `rescued.tsv.gz` | every group rescued (step 5.3): level, context (game, kind or type), language, count (full, or full and partial), the Japanese words of the group, the words counted, uses, result, and its make-up: every word fell short / words that fell short and words that failed / a word of the group passes alone |
 | `subjects.tsv` | every subject group that passes (step 5.4) |
+| `groupings43_<lang>.tsv` | (added 12-26) the words of the groups of the other characteristics (item category, item pocket, damage class, colour, shape, habitat): characteristic, group, word, units of the group, log₂ of the rate ratio, chance, count, L1 label, everyday level |
+| `groupings44_<lang>.tsv.gz` | (added 12-26) per member of those groups: its key words and the group's words it avoids |
+| `groupings_rescued.tsv.gz`, `groupings_subjects.tsv` | (added 12-26) the mirror groups rescued and the subject groups that pass, for those groups |
+| `groupings.json` | (added 12-26) their summary |
 | `steps34.json`, `step51-52.json`, `step53-54.json` | the summaries |
 | `check35.json` | the checks (`check35.py`) |
 | `SHA256SUMS` | checksums |
