@@ -42,7 +42,7 @@ As `runs.py` states. In short: the general key rule (G² ≥ 15.13, Log Ratio �
 - **K4:** each kind of text against the other kinds counted (Pokédex, item, description, dialogue, move) in the games that have that kind.
 - **L2, K5, L1, K6:** Pokédex entries and move descriptions, which have types (`inputs/dex_move_types.tsv`, from the type keyness work: newest type, Mega forms' types). Items, descriptions and dialogue have no types yet.
 
-Two gaps in the general corpus's tables are handled in `runs.py` until its build is fixed **(new)**: English clitic fragments (*s, t, re, d, ll, m*) are marked as content words there and are set aside here; seven German words have no row (*mit, selbst, fort, sport, einst, verheiratet, südwesten*): *mit* is set aside as a preposition, the others get no general rate and K1 cannot tell.
+Two gaps in the general corpus's tables are handled in `runs.py` until its build is fixed **(new)**: English and French clitic fragments (*s, t, re, d, ll, m*; *j, jusqu, puisqu*) are marked as content words there and are set aside here; seven German words have no row (*mit, selbst, fort, sport, einst, verheiratet, südwesten*): *mit* is set aside as a preposition, the others get no general rate and K1 cannot tell.
 
 ## Step 5
 
