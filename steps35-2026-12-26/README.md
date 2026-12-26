@@ -4,6 +4,8 @@ Steps 3, 4 and 5 of the GameCordance method (`drafts/proposed-method.md` in the 
 
 Text is UTF-8, tab-separated, without quoting.
 
+**Third run, 12-26.** The files here are those of the third run. It tracks rare words apart from rescue, counts each group once, and credits a text that HOME, Bank or Champions repeat to the game that first wrote it. The runs before it are in this branch's history.
+
 | File | What it holds |
 |---|---|
 | `counted_<lang>.tsv.gz` | every message counted in the language (story and lore, and move descriptions): `uid`, `game`, `kind`, `user` (evolution line, move, item, reprint group or text unit), `subject`, `types`, `newly_written` (0 for a reprint, counted once in the game that first wrote it) |
@@ -17,12 +19,14 @@ Text is UTF-8, tab-separated, without quoting.
 | `words_<lang>.tsv.gz` | per Japanese content word and translation: units, status (mirrored, split, no mirror, cannot tell), full and partial members, the shares of its uses under each label |
 | `mirrors_<lang>.tsv.gz` | every candidate pair: units linked, forward, back, route (seen often, confirmed), member (full, partial) |
 | `places_<lang>.tsv.gz` | every labelled use: message, position, language of the word, word, label (mirrored, lumped, other rendering, dropped, added), the words it is linked to. All labels unchecked |
-| `rescued.tsv.gz` | every group rescued (step 5.3): level, context (game, kind or type), language, count (full, or full and partial), the Japanese words of the group, the words counted, uses, result, and its make-up: every word fell short / words that fell short and words that failed / a word of the group passes alone |
+| `rescued.tsv.gz` | every mirror group that passes (step 5.3), once per level, context (game, kind or type), language and count (full, or full and partial): the Japanese words of the group, the words counted, uses, result, the words that pass alone, the rare words, and the make-up (every word fell short / words that fell short and words that failed / a word of the group passes alone) |
+| `rare_words_<lang>.tsv.gz` | (added 12-26) one row per rare word, whether or not a group of it passed: rare in the franchise (1) or only in some games, kinds or types; its uses, messages, units, games and kinds; where all its uses are (one unit, one installment, one kind of text, several); the games with its reprints; general rate, everyday level, uses in the other franchises; the levels where a mirror group of it passed; its common group-mates with their counts; its message IDs |
+| `fell_short_<lang>.tsv.gz` | (added 12-26) one row per word, level and context where it fell short: the run, its uses, units and message IDs there, how many mirror groups passed, which subject groups passed, its common group-mates there |
 | `subjects.tsv` | every subject group that passes (step 5.4) |
 | `groupings43_<lang>.tsv` | (added 12-26) the words of the groups of the other characteristics (item category, item pocket, damage class, colour, shape, habitat): characteristic, group, word, units of the group, log₂ of the rate ratio, chance, count, L1 label, everyday level |
 | `groupings44_<lang>.tsv.gz` | (added 12-26) per member of those groups: its key words and the group's words it avoids |
-| `groupings_rescued.tsv.gz`, `groupings_subjects.tsv` | (added 12-26) the mirror groups rescued and the subject groups that pass, for those groups |
+| `groupings_rescued.tsv.gz`, `groupings_subjects.tsv`, `groupings_fell_short_<lang>.tsv.gz` | (added 12-26) the mirror groups and subject groups that pass, and the words that fell short, for those groups |
 | `groupings.json` | (added 12-26) their summary |
 | `steps34.json`, `step51-52.json`, `step53-54.json` | the summaries |
-| `check35.json` | the checks (`check35.py`) |
+| `check35.json`, `check_rare.json` | the checks (`check35.py`, `check_rare.py`) |
 | `SHA256SUMS` | checksums |

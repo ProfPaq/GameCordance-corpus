@@ -1,30 +1,28 @@
 characteristic	group	word	units_of_group	log2_MH_ratio	chance	count_in_group_text	L1	everyday_level
-item category	All machines	相手	140	4.235	8.19e-87	176	spread	core
-item category	All machines	攻撃	126	3.993	9.83e-65	163	spread	common
-item category	All machines	ターン	50	5.41	3.45e-16	72	not spread	neither
-item category	All machines	自分	58	2.139	3.99e-14	58	spread	core
-item category	All machines	事	75	1.575	9.49e-13	88	spread	core
-item category	All machines	敵	36	4.026	6.16e-12	25	not spread	core
-item category	All machines	間	44	2.859	9.33e-12	29	spread	core
-item category	All machines	下げる	31	4.044	6.34e-11	39	spread	common
-item category	All machines	ダメージ	39	3.316	1.00e-10	41	spread	neither
-item category	All machines	体	20	5.6	1.69e-10	14	spread	core
-item category	All machines	激しい	14	inf	3.33e-10	7	cannot tell	core
-item category	All machines	力	41	3.03	4.04e-10	34	spread	core
+item category	All machines	相手	140	4.235	8.19e-87	147	spread	core
+item category	All machines	攻撃	126	3.993	9.83e-65	143	spread	common
+item category	All machines	ターン	50	5.41	3.45e-16	64	not spread	neither
+item category	All machines	自分	58	2.139	3.99e-14	50	spread	core
+item category	All machines	事	75	1.575	9.49e-13	72	spread	core
+item category	All machines	敵	36	4.026	6.16e-12	24	cannot tell	core
+item category	All machines	間	44	2.859	9.33e-12	24	cannot tell	core
+item category	All machines	下げる	31	4.044	6.34e-11	32	spread	common
+item category	All machines	ダメージ	39	3.316	1.00e-10	37	spread	neither
+item category	All machines	体	20	5.6	1.69e-10	11	cannot tell	core
+item category	All machines	激しい	14	inf	3.33e-10	6	cannot tell	core
+item category	All machines	力	41	3.03	4.04e-10	23	cannot tell	core
 item category	All machines	発射	17	inf	5.41e-08	8	cannot tell	common
-item category	All machines	与える	34	2.121	1.10e-06	38	spread	core
+item category	All machines	与える	34	2.121	1.10e-06	35	spread	core
 item category	All machines	怯む	13	3.37	1.87e-05	7	cannot tell	neither
-item category	All machines	状態	36	1.511	2.58e-05	22	spread	core
+item category	All machines	状態	36	1.511	2.58e-05	17	cannot tell	core
 item category	All machines	切り裂く	8	5.31	4.28e-05	4	cannot tell	neither
 item category	All machines	ぐんと	7	6.032	8.79e-05	4	cannot tell	neither
 item category	All machines	当たる	18	2.055	1.00e-04	11	cannot tell	core
 item category	All machines	八	8	inf	1.65e-04	6	cannot tell	common
 item category	All machines	勢い	8	inf	1.66e-04	7	cannot tell	common
-item category	All machines	火傷	14	2.534	2.16e-04	10	cannot tell	common
-item category	All machines	出す	27	1.983	3.31e-04	27	spread	core
-item category	All machines	防御	17	2.326	3.74e-04	7	cannot tell	common
-item category	All machines	毒	13	2.864	4.34e-04	14	spread	common
-item category	All machines	叩き付ける	6	inf	6.18e-04	3	cannot tell	neither
+item category	All machines	火傷	14	2.534	2.16e-04	7	cannot tell	common
+item category	All machines	出す	27	1.983	3.31e-04	24	cannot tell	core
+item category	All machines	毒	13	2.864	4.34e-04	12	cannot tell	common
 item category	All machines	がく	8	inf	7.05e-04	2	cannot tell	absent
 item category	All mail	プリント	28	7.431	8.35e-35	13	spread	neither
 item category	All mail	便箋	23	inf	1.86e-29	12	spread	absent
@@ -132,7 +130,7 @@ item category	Healing	為る	13	1.34	5.48e-06	19	spread	core
 item category	Healing	ポケモン	13	1.207	1.72e-05	17	not spread	neither
 item category	Healing	苦い	3	6.34	3.40e-05	4	cannot tell	common
 item category	Healing	迚も	4	3.625	3.20e-04	6	cannot tell	core
-item category	Held items	持つ	64	1.789	1.33e-28	70	not spread	core
+item category	Held items	持つ	64	1.789	1.33e-28	70	spread	core
 item category	Held items	技	36	2.224	3.03e-16	39	spread	common
 item category	Held items	受ける	17	2.501	1.86e-08	18	cannot tell	core
 item category	Held items	時	24	1.877	2.58e-08	29	spread	core
@@ -141,7 +139,7 @@ item category	Held items	使い捨て	4	inf	4.32e-05	3	cannot tell	neither
 item category	Held items	ダメージ	12	2.081	5.07e-05	12	cannot tell	neither
 item category	Held items	レンズ	3	inf	5.17e-05	4	cannot tell	common
 item category	Held items	凭せる	22	1.235	1.12e-04	21	cannot tell	absent
-item category	Held items	成る	22	1.2	1.39e-04	27	spread	core
+item category	Held items	成る	22	1.2	1.39e-04	27	cannot tell	core
 item category	Held items	長い	7	3.176	2.08e-04	6	cannot tell	core
 item category	Held items	少し	9	2.277	2.72e-04	12	cannot tell	core
 item category	Held items	偶に	3	8.595	3.26e-04	11	cannot tell	common
@@ -297,30 +295,30 @@ item category	Scarves	コンテスト	5	inf	2.68e-09	3	cannot tell	neither
 item category	Scarves	見る	5	6.044	5.62e-08	4	spread	core
 item category	Special balls	ボール	13	5.386	4.08e-20	26	spread	common
 item category	Special balls	捕まえる	11	5.839	2.96e-17	32	spread	common
-item category	Special balls	一寸	11	5.63	6.17e-17	17	not spread	common
-item category	Special balls	変わる	9	4.894	7.13e-13	16	not spread	core
-item category	Special balls	成る	9	2.432	3.78e-06	19	not spread	core
+item category	Special balls	一寸	11	5.63	6.17e-17	17	spread	common
+item category	Special balls	変わる	9	4.894	7.13e-13	16	spread	core
+item category	Special balls	成る	9	2.432	3.78e-06	19	spread	core
 item category	Species-specific	凭せる	11	2.092	4.03e-06	37	not spread	absent
 item category	Species-specific	蜜	4	6.061	4.48e-06	3	cannot tell	neither
 item category	Species-specific	上がる	10	2.43	5.09e-06	37	spread	core
 item category	Species-specific	玉	5	4.386	8.61e-06	9	cannot tell	common
 item category	Species-specific	持つ	16	1.327	2.32e-05	12	cannot tell	core
+item category	Species-specific	fdat	3	6.329	5.53e-05	3	cannot tell	absent
 item category	Species-specific	pocket	3	6.329	5.53e-05	3	cannot tell	absent
 item category	Species-specific	menu	3	6.329	5.53e-05	3	cannot tell	absent
-item category	Species-specific	fdat	3	6.329	5.53e-05	3	cannot tell	absent
 item category	Species-specific	嫌	3	6.071	6.86e-05	9	cannot tell	common
 item category	Species-specific	ドラゴン	3	5.196	2.55e-04	5	cannot tell	neither
 item category	Species-specific	固い	4	3.512	5.85e-04	4	cannot tell	core
 item category	Spelunking	出る	8	5.114	2.18e-11	5	cannot tell	core
 item category	Spelunking	ぐう	6	7.647	4.59e-11	3	cannot tell	neither
 item category	Spelunking	気安い	4	inf	2.24e-08	2	cannot tell	neither
-item category	Spelunking	野生	6	4.291	3.42e-07	9	spread	common
+item category	Spelunking	野生	6	4.291	3.42e-07	9	cannot tell	common
 item category	Spelunking	長い	5	5.224	5.04e-07	5	cannot tell	core
 item category	Spelunking	香水	3	inf	7.67e-07	2	cannot tell	neither
 item category	Spelunking	逃げる	4	5.744	2.93e-06	5	cannot tell	core
 item category	Spelunking	弱い	4	6.063	3.85e-06	3	cannot tell	core
 item category	Spelunking	使う	9	1.993	4.05e-06	6	cannot tell	core
-item category	Spelunking	成る	8	1.955	6.00e-05	10	spread	core
+item category	Spelunking	成る	8	1.955	6.00e-05	10	cannot tell	core
 item category	Spelunking	出会う	3	6.655	7.07e-05	2	cannot tell	core
 item category	Spelunking	珍しい	3	3.966	7.59e-04	2	cannot tell	core
 item category	Standard balls	性能	8	7.229	8.24e-13	4	cannot tell	common
@@ -392,8 +390,8 @@ item category	Vitamins	ポイント	21	7.06	1.24e-24	11	spread	neither
 item category	Vitamins	基礎	19	inf	4.52e-24	4	cannot tell	common
 item category	Vitamins	ポケモン	46	1.473	2.53e-18	18	spread	neither
 item category	Vitamins	レベル	14	6.423	1.02e-13	5	cannot tell	neither
-item category	Vitamins	餅	7	inf	3.57e-10	2	cannot tell	common
 item category	Vitamins	練り込む	7	inf	3.57e-10	2	cannot tell	neither
+item category	Vitamins	餅	7	inf	3.57e-10	2	cannot tell	common
 item category	Vitamins	栄養	6	inf	4.06e-08	2	cannot tell	common
 item category	Vitamins	ドリンク	6	inf	4.06e-08	2	cannot tell	neither
 item category	Vitamins	そう	6	4.12	1.44e-05	5	cannot tell	core
@@ -467,7 +465,7 @@ item pocket	Items	ぐう	8	inf	3.89e-05	5	cannot tell	neither
 item pocket	Items	テーブルクロス	17	inf	5.18e-05	10	cannot tell	absent
 item pocket	Items	石盤	19	inf	6.13e-05	4	cannot tell	absent
 item pocket	Items	好む	17	3.437	1.23e-04	14	cannot tell	core
-item pocket	Items	高い	39	1.241	4.16e-04	30	spread	core
+item pocket	Items	高い	39	1.241	4.16e-04	30	cannot tell	core
 item pocket	Items	買う	18	1.903	7.87e-04	9	cannot tell	core
 item pocket	Items	安い	7	inf	8.28e-04	7	cannot tell	common
 item pocket	Key Items	Z	69	inf	2.48e-24	6	cannot tell	neither
@@ -543,8 +541,8 @@ item pocket	Medicine	スプレー	10	inf	1.10e-10	4	cannot tell	neither
 item pocket	Medicine	異常	9	10.107	1.20e-09	9	cannot tell	core
 item pocket	Medicine	全開	6	9.592	3.51e-09	7	cannot tell	neither
 item pocket	Medicine	塗り	6	inf	3.64e-08	2	cannot tell	neither
-item pocket	Medicine	餅	7	inf	2.00e-07	2	cannot tell	common
 item pocket	Medicine	練り込む	7	inf	2.00e-07	2	cannot tell	neither
+item pocket	Medicine	餅	7	inf	2.00e-07	2	cannot tell	common
 item pocket	Medicine	服する	5	inf	2.40e-07	6	cannot tell	neither
 item pocket	Medicine	素早い	15	2.643	5.04e-07	4	cannot tell	common
 item pocket	Medicine	瀕死	4	7.055	9.61e-07	9	cannot tell	neither
@@ -571,87 +569,86 @@ item pocket	Poké Balls	油断	3	7.633	6.00e-05	2	cannot tell	neither
 item pocket	Poké Balls	最高	3	6.037	2.61e-04	11	not spread	common
 item pocket	Poké Balls	重たい	3	5.311	3.71e-04	2	cannot tell	neither
 item pocket	Poké Balls	真っ直ぐ	3	5.608	5.33e-04	2	cannot tell	common
-item pocket	TMs and HMs	相手	140	4.235	8.19e-87	176	spread	core
-item pocket	TMs and HMs	攻撃	126	3.993	9.83e-65	163	spread	common
-item pocket	TMs and HMs	ターン	50	5.41	3.45e-16	72	not spread	neither
-item pocket	TMs and HMs	自分	58	2.139	3.99e-14	58	spread	core
-item pocket	TMs and HMs	事	75	1.575	9.49e-13	88	spread	core
-item pocket	TMs and HMs	敵	36	4.026	6.16e-12	25	not spread	core
-item pocket	TMs and HMs	間	44	2.859	9.33e-12	29	spread	core
-item pocket	TMs and HMs	下げる	31	4.044	6.34e-11	39	spread	common
-item pocket	TMs and HMs	ダメージ	39	3.316	1.00e-10	41	spread	neither
-item pocket	TMs and HMs	体	20	5.6	1.69e-10	14	spread	core
-item pocket	TMs and HMs	激しい	14	inf	3.33e-10	7	cannot tell	core
-item pocket	TMs and HMs	力	41	3.03	4.04e-10	34	spread	core
+item pocket	TMs and HMs	相手	140	4.235	8.19e-87	147	spread	core
+item pocket	TMs and HMs	攻撃	126	3.993	9.83e-65	143	spread	common
+item pocket	TMs and HMs	ターン	50	5.41	3.45e-16	64	not spread	neither
+item pocket	TMs and HMs	自分	58	2.139	3.99e-14	50	spread	core
+item pocket	TMs and HMs	事	75	1.575	9.49e-13	72	spread	core
+item pocket	TMs and HMs	敵	36	4.026	6.16e-12	24	cannot tell	core
+item pocket	TMs and HMs	間	44	2.859	9.33e-12	24	cannot tell	core
+item pocket	TMs and HMs	下げる	31	4.044	6.34e-11	32	spread	common
+item pocket	TMs and HMs	ダメージ	39	3.316	1.00e-10	37	spread	neither
+item pocket	TMs and HMs	体	20	5.6	1.69e-10	11	cannot tell	core
+item pocket	TMs and HMs	激しい	14	inf	3.33e-10	6	cannot tell	core
+item pocket	TMs and HMs	力	41	3.03	4.04e-10	23	cannot tell	core
 item pocket	TMs and HMs	発射	17	inf	5.41e-08	8	cannot tell	common
-item pocket	TMs and HMs	与える	34	2.121	1.10e-06	38	spread	core
+item pocket	TMs and HMs	与える	34	2.121	1.10e-06	35	spread	core
 item pocket	TMs and HMs	怯む	13	3.37	1.87e-05	7	cannot tell	neither
-item pocket	TMs and HMs	状態	36	1.511	2.58e-05	22	spread	core
+item pocket	TMs and HMs	状態	36	1.511	2.58e-05	17	cannot tell	core
 item pocket	TMs and HMs	切り裂く	8	5.31	4.28e-05	4	cannot tell	neither
 item pocket	TMs and HMs	ぐんと	7	6.032	8.79e-05	4	cannot tell	neither
 item pocket	TMs and HMs	当たる	18	2.055	1.00e-04	11	cannot tell	core
 item pocket	TMs and HMs	八	8	inf	1.65e-04	6	cannot tell	common
 item pocket	TMs and HMs	勢い	8	inf	1.66e-04	7	cannot tell	common
-item pocket	TMs and HMs	火傷	14	2.534	2.16e-04	10	cannot tell	common
-item pocket	TMs and HMs	出す	27	1.983	3.31e-04	27	spread	core
-item pocket	TMs and HMs	防御	17	2.326	3.74e-04	7	cannot tell	common
-item pocket	TMs and HMs	毒	13	2.864	4.34e-04	14	spread	common
-item pocket	TMs and HMs	叩き付ける	6	inf	6.18e-04	3	cannot tell	neither
+item pocket	TMs and HMs	火傷	14	2.534	2.16e-04	7	cannot tell	common
+item pocket	TMs and HMs	出す	27	1.983	3.31e-04	24	cannot tell	core
+item pocket	TMs and HMs	毒	13	2.864	4.34e-04	12	cannot tell	common
 item pocket	TMs and HMs	がく	8	inf	7.05e-04	2	cannot tell	absent
-damage class	physical	繰り出す	40	3.791	8.21e-13	35	spread	common
+damage class	physical	繰り出す	40	3.791	8.21e-13	36	spread	common
 damage class	physical	ダイマックス	20	4.888	1.74e-08	9	cannot tell	absent
-damage class	physical	ぶつかる	20	inf	4.98e-08	17	cannot tell	common
+damage class	physical	ぶつかる	20	inf	4.98e-08	18	cannot tell	common
 damage class	physical	怯む	31	2.761	2.32e-07	53	spread	neither
 damage class	physical	全力	29	2.581	1.14e-06	21	cannot tell	common
 damage class	physical	突進	16	4.655	4.11e-06	17	cannot tell	neither
 damage class	physical	纏う	21	3.104	4.46e-06	22	cannot tell	common
-damage class	physical	パンチ	17	4.526	5.52e-06	31	not spread	neither
+damage class	physical	パンチ	17	4.526	5.52e-06	34	spread	neither
 damage class	physical	回転	14	inf	7.60e-06	22	cannot tell	common
 damage class	physical	突き込む	11	inf	3.31e-05	15	cannot tell	common
-damage class	physical	鋭い	22	2.605	4.76e-05	43	not spread	common
-damage class	physical	噛み付く	12	inf	4.91e-05	13	cannot tell	neither
+damage class	physical	鋭い	22	2.605	4.76e-05	44	not spread	common
+damage class	physical	噛み付く	12	inf	4.91e-05	14	cannot tell	neither
 damage class	physical	叩く	10	inf	9.39e-05	13	cannot tell	common
 damage class	physical	勢い	21	2.38	1.00e-04	27	spread	common
 damage class	physical	尖る	12	3.976	3.36e-04	17	cannot tell	common
 damage class	physical	高い	28	1.708	3.46e-04	23	spread	core
-damage class	physical	固い	19	2.017	7.10e-04	27	spread	core
+damage class	physical	固い	19	2.017	7.10e-04	31	spread	core
 damage class	physical	変わる	28	1.541	7.49e-04	27	spread	core
 damage class	physical	突き刺す	10	3.972	8.22e-04	9	cannot tell	neither
 damage class	special	発射	34	3.414	3.15e-14	50	not spread	common
+damage class	special	有る	78	1.201	1.19e-09	129	spread	core
 damage class	special	光線	10	inf	2.02e-06	11	cannot tell	neither
-damage class	special	吹き付ける	12	4.248	4.99e-06	10	cannot tell	neither
+damage class	special	吹き付ける	12	4.248	4.99e-06	12	cannot tell	neither
 damage class	special	確率	44	1.187	1.67e-05	15	cannot tell	neither
-damage class	special	風	13	3.315	1.90e-05	22	cannot tell	core
-damage class	special	水	17	1.998	9.97e-05	24	spread	core
+damage class	special	風	13	3.315	1.90e-05	22	spread	core
+damage class	special	水	17	1.998	9.97e-05	25	spread	core
 damage class	special	放つ	17	2.234	1.21e-04	16	cannot tell	common
 damage class	special	冷たい	8	4.888	1.21e-04	8	cannot tell	common
-damage class	special	火傷	19	1.86	2.29e-04	26	spread	common
+damage class	special	火傷	19	1.86	2.29e-04	28	spread	common
 damage class	special	電撃	12	2.732	3.00e-04	8	cannot tell	neither
 damage class	special	ビーム	7	4.683	4.86e-04	6	cannot tell	neither
 damage class	special	放出	8	4.309	5.45e-04	6	cannot tell	neither
-damage class	special	反動	8	2.862	9.52e-04	8	cannot tell	common
-damage class	status	上げる	61	2.258	6.59e-15	136	spread	core
-damage class	status	ぐんと	23	4.968	9.86e-11	42	cannot tell	neither
+damage class	special	反動	8	2.862	9.52e-04	9	cannot tell	common
+damage class	status	上げる	61	2.258	6.59e-15	138	spread	core
+damage class	status	ぐんと	23	4.968	9.86e-11	42	spread	neither
 damage class	status	味方	28	2.486	1.28e-07	38	cannot tell	common
-damage class	status	回復	33	2.172	1.93e-07	89	spread	common
-damage class	status	入れ替える	11	inf	2.76e-07	17	cannot tell	common
+damage class	status	回復	33	2.172	1.93e-07	91	spread	common
+damage class	status	入れ替える	11	inf	2.76e-07	18	cannot tell	common
 damage class	status	暫く	24	2.564	2.63e-06	13	cannot tell	core
 damage class	status	全員	14	3.358	5.80e-06	17	cannot tell	common
 damage class	status	超能力	11	4.26	9.03e-06	9	cannot tell	absent
 damage class	status	守る	12	5.117	1.71e-05	16	cannot tell	core
-damage class	status	防御	38	1.366	1.98e-05	43	cannot tell	common
+damage class	status	防御	38	1.366	1.98e-05	44	not spread	common
 damage class	status	最大	22	2.256	2.32e-05	35	cannot tell	common
 damage class	status	防ぐ	9	inf	5.33e-05	10	cannot tell	common
 damage class	status	変化	14	3.069	6.00e-05	13	cannot tell	core
 damage class	status	眠る	12	3.476	1.45e-04	23	cannot tell	common
 damage class	status	誘う	7	inf	1.57e-04	12	cannot tell	core
 damage class	status	利く	14	2.669	1.88e-04	10	cannot tell	common
-damage class	status	仕舞う	37	1.22	2.08e-04	51	not spread	core
+damage class	status	仕舞う	37	1.22	2.08e-04	52	not spread	core
 damage class	status	触れる	8	inf	3.02e-04	7	cannot tell	core
 damage class	status	以外	12	2.961	4.17e-04	10	cannot tell	core
-damage class	status	体	32	1.218	5.31e-04	50	spread	core
+damage class	status	体	32	1.218	5.31e-04	53	spread	core
 damage class	status	がく	15	2.172	6.52e-04	27	cannot tell	absent
-damage class	status	特殊	25	1.511	7.93e-04	29	cannot tell	core
+damage class	status	特殊	25	1.511	7.93e-04	30	cannot tell	core
 damage class	status	率	14	2.46	8.38e-04	31	cannot tell	common
 colour	Black	毒素	6	3.153	3.26e-04	9	cannot tell	neither
 colour	Black	食らう	5	2.785	9.38e-04	9	cannot tell	common
@@ -659,7 +656,7 @@ colour	Black	コミュニケーション	4	3.392	9.93e-04	6	cannot tell	neither
 colour	Blue	泳ぐ	26	2.149	1.74e-08	82	spread	common
 colour	Blue	海	28	1.595	1.78e-06	88	spread	core
 colour	Blue	威力	21	1.593	3.35e-05	28	cannot tell	common
-colour	Blue	水中	13	2.387	3.72e-05	30	spread	common
+colour	Blue	水中	13	2.387	3.72e-05	30	cannot tell	common
 colour	Blue	水	30	1.184	6.05e-05	126	spread	core
 colour	Blue	水面	10	2.343	5.17e-04	15	cannot tell	common
 colour	Blue	強靭	9	2.513	6.18e-04	10	cannot tell	common
@@ -706,14 +703,14 @@ colour	Yellow	電気	17	2.022	1.09e-05	171	spread	core
 colour	Yellow	目覚める	8	3.113	5.94e-05	12	cannot tell	common
 colour	Yellow	火花	5	4.119	5.33e-04	18	cannot tell	neither
 colour	Yellow	落ちる	11	1.758	9.09e-04	31	cannot tell	core
-shape	Armor	糸	8	3.389	1.64e-05	30	spread	common
+shape	Armor	糸	8	3.389	1.64e-05	30	cannot tell	common
 shape	Armor	もげる	5	4.65	5.66e-05	9	cannot tell	absent
 shape	Armor	鋏	5	4.392	1.02e-04	47	spread	common
 shape	Armor	天敵	7	2.771	2.86e-04	8	cannot tell	neither
 shape	Armor	罠	4	4.865	3.54e-04	7	cannot tell	common
 shape	Armor	触覚	3	5.728	5.59e-04	3	cannot tell	neither
 shape	Armor	ねばねば	4	5.3	6.00e-04	6	cannot tell	absent
-shape	Arms	魂	8	2.659	6.46e-05	39	not spread	common
+shape	Arms	魂	8	2.659	6.46e-05	39	spread	common
 shape	Arms	道端	3	6.331	1.04e-04	4	cannot tell	neither
 shape	Arms	彼の世	3	5.331	4.18e-04	6	cannot tell	neither
 shape	Arms	浮かぶ	6	2.723	4.85e-04	8	cannot tell	common
@@ -724,7 +721,7 @@ shape	Ball	不明	6	3.005	3.08e-04	9	cannot tell	core
 shape	Blob	交信	3	6.287	3.85e-04	3	cannot tell	neither
 shape	Blob	重宝	3	4.534	6.04e-04	4	cannot tell	neither
 shape	Blob	再生	5	3.113	8.50e-04	13	cannot tell	common
-shape	Bug wings	鱗粉	7	7.515	1.39e-09	26	cannot tell	absent
+shape	Bug wings	鱗粉	7	7.515	1.39e-09	26	spread	absent
 shape	Bug wings	羽根	11	3.473	3.63e-09	65	spread	common
 shape	Bug wings	羽ばたく	7	3.83	1.37e-06	23	cannot tell	common
 shape	Bug wings	飛ぶ	10	2.222	1.88e-05	34	spread	core
@@ -769,7 +766,7 @@ shape	Tentacles	巻き付く	3	4.991	5.74e-04	4	cannot tell	neither
 shape	Upright	叩きのめす	10	3.168	4.85e-05	14	cannot tell	cannot tell
 shape	Upright	尻尾	35	1.103	1.82e-04	180	spread	common
 shape	Wings	飛ぶ	33	2.801	1.61e-18	107	spread	core
-shape	Wings	羽根	23	3.163	4.93e-14	73	not spread	common
+shape	Wings	羽根	23	3.163	4.93e-14	73	spread	common
 shape	Wings	翼	18	4.2	5.37e-13	52	spread	common
 shape	Wings	大空	11	5.241	1.34e-09	28	cannot tell	neither
 shape	Wings	空	20	2.545	3.41e-09	36	cannot tell	core
@@ -794,10 +791,10 @@ habitat	mountain	山	9	3.117	1.09e-05	54	spread	core
 habitat	mountain	火口	4	5.17	3.37e-04	8	cannot tell	neither
 habitat	rare	姿	9	1.541	8.78e-04	22	cannot tell	core
 habitat	rough terrain	高速	7	3.282	1.71e-05	10	cannot tell	neither
-habitat	rough terrain	砂漠	3	inf	5.00e-04	29	not spread	common
+habitat	rough terrain	砂漠	3	inf	5.00e-04	29	cannot tell	common
 habitat	sea	海	21	3.561	8.68e-17	114	spread	core
-habitat	sea	泳ぐ	16	3.22	8.97e-11	62	spread	common
-habitat	sea	海底	12	7.639	1.77e-10	30	spread	neither
+habitat	sea	泳ぐ	16	3.22	8.97e-11	62	not spread	common
+habitat	sea	海底	12	7.639	1.77e-10	30	cannot tell	neither
 habitat	sea	海面	6	inf	1.19e-05	7	cannot tell	neither
 habitat	sea	海水	6	inf	1.19e-05	18	cannot tell	common
 habitat	sea	砂浜	6	5.015	1.36e-04	10	cannot tell	common
@@ -811,8 +808,8 @@ habitat	urban	種類	6	3.149	3.07e-04	8	cannot tell	core
 habitat	water's edge	川底	8	inf	1.02e-07	18	cannot tell	cannot tell
 habitat	water's edge	川	10	3.018	7.95e-06	35	spread	core
 habitat	water's edge	水辺	8	4.022	8.43e-06	11	cannot tell	neither
-habitat	water's edge	水中	10	2.678	4.13e-05	26	spread	common
-habitat	water's edge	流れ	8	3.191	1.22e-04	20	spread	core
+habitat	water's edge	水中	10	2.678	4.13e-05	26	cannot tell	common
+habitat	water's edge	流れ	8	3.191	1.22e-04	20	cannot tell	core
 habitat	water's edge	泥	5	6.322	1.75e-04	17	cannot tell	common
 habitat	water's edge	泳ぐ	11	2.011	1.90e-04	53	spread	common
 habitat	water's edge	水	14	1.536	1.96e-04	67	spread	core

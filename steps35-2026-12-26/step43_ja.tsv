@@ -38,7 +38,7 @@ dex	Water	泳ぐ	42	4.624	5.30e-29	137	spread	common
 dex	Water	水	50	2.528	5.40e-22	179	spread	core
 dex	Water	海	39	2.855	6.31e-17	161	spread	core
 dex	Water	水中	20	5.09	2.68e-13	49	spread	common
-dex	Water	海底	15	4.496	2.58e-09	36	spread	neither
+dex	Water	海底	15	4.496	2.58e-09	36	cannot tell	neither
 dex	Water	川	17	3.342	3.35e-09	45	spread	core
 dex	Water	深海	9	inf	4.44e-08	32	cannot tell	neither
 dex	Water	流れ	15	3.504	6.74e-08	29	cannot tell	core
@@ -155,9 +155,9 @@ dex	Fighting	格闘	7	inf	2.95e-08	11	cannot tell	common
 dex	Fighting	鍛える	13	3.097	2.97e-08	29	cannot tell	common
 dex	Fighting	パンチ	11	3.822	7.07e-08	41	spread	neither
 dex	Fighting	繰り出す	11	3.262	3.94e-07	22	cannot tell	common
-dex	Fighting	戦う	22	1.502	3.62e-06	36	cannot tell	core
+dex	Fighting	戦う	22	1.502	3.62e-06	36	spread	core
 dex	Fighting	熟す	7	3.907	5.00e-06	7	cannot tell	common
-dex	Fighting	筋肉	12	2.56	8.31e-06	36	cannot tell	common
+dex	Fighting	筋肉	12	2.56	8.31e-06	36	spread	common
 dex	Fighting	強靭	7	3.504	1.53e-05	10	cannot tell	common
 dex	Fighting	鍛え上げる	4	inf	1.86e-05	5	cannot tell	neither
 dex	Fighting	一撃	10	2.731	1.90e-05	11	cannot tell	common
@@ -179,9 +179,9 @@ dex	Fighting	戦い	14	1.477	6.69e-04	19	cannot tell	common
 dex	Fighting	チョップ	3	inf	8.06e-04	9	cannot tell	absent
 dex	Poison	毒	30	4.099	1.13e-25	168	spread	common
 dex	Poison	猛毒	20	5.407	1.04e-18	53	spread	cannot tell
-dex	Poison	毒素	11	3.733	1.24e-07	27	not spread	neither
+dex	Poison	毒素	11	3.733	1.24e-07	27	cannot tell	neither
 dex	Poison	毒液	7	4.631	2.87e-06	16	cannot tell	absent
-dex	Poison	刺す	11	2.633	1.01e-05	25	spread	absent
+dex	Poison	刺す	11	2.633	1.01e-05	25	cannot tell	absent
 dex	Poison	毒針	6	6.162	1.67e-05	37	spread	absent
 dex	Poison	侵す	4	inf	5.97e-05	5	cannot tell	absent
 dex	Poison	犯す	4	5.294	2.11e-04	5	cannot tell	common
@@ -222,7 +222,7 @@ dex	Flying	掴む	9	2.387	3.27e-04	11	cannot tell	common
 dex	Flying	切り立つ	4	inf	6.15e-04	5	cannot tell	neither
 dex	Flying	嘴	7	2.7	6.17e-04	42	spread	neither
 dex	Flying	羽毛	7	2.838	8.37e-04	10	cannot tell	neither
-dex	Psychic	サイコパワー	26	4.939	6.99e-21	100	not spread	absent
+dex	Psychic	サイコパワー	26	4.939	6.99e-21	100	spread	absent
 dex	Psychic	念力	8	6.237	3.97e-07	11	cannot tell	absent
 dex	Psychic	祭る	6	inf	3.05e-06	7	cannot tell	common
 dex	Psychic	超能力	6	inf	3.16e-06	23	cannot tell	absent
@@ -274,7 +274,7 @@ dex	Rock	石	8	2.478	2.85e-04	20	cannot tell	common
 dex	Rock	絶滅	7	2.7	3.79e-04	21	cannot tell	common
 dex	Rock	掘り出す	5	3.79	4.33e-04	7	cannot tell	neither
 dex	Rock	欠ける	4	3.865	8.85e-04	4	cannot tell	common
-dex	Ghost	魂	22	6.293	1.44e-21	84	not spread	common
+dex	Ghost	魂	22	6.293	1.44e-21	84	spread	common
 dex	Ghost	彼の世	5	inf	2.96e-08	15	cannot tell	neither
 dex	Ghost	呪い	8	5.658	3.60e-08	22	cannot tell	common
 dex	Ghost	死者	6	inf	3.39e-07	8	cannot tell	common
@@ -325,49 +325,49 @@ dex	Fairy	守り神	4	4.585	8.94e-04	12	cannot tell	cannot tell
 dex	Fairy	降り注ぐ	3	4.502	9.59e-04	3	cannot tell	common
 move	Normal	覚える	14	2.932	5.67e-05	20	cannot tell	core
 move	Normal	タイプ	14	2.467	1.58e-04	46	cannot tell	common
-move	Fire	火傷	20	4.857	7.99e-20	32	spread	common
-move	Fire	尽くす	4	7.435	3.47e-06	3	cannot tell	common
+move	Fire	火傷	20	4.857	7.99e-20	35	spread	common
+move	Fire	尽くす	4	7.435	3.47e-06	5	cannot tell	common
 move	Fire	燃え滾る	4	inf	3.58e-06	4	cannot tell	absent
-move	Fire	状態	25	1.096	1.59e-05	27	spread	core
-move	Fire	焼く	4	5.113	3.44e-05	3	cannot tell	common
-move	Fire	纏う	7	2.828	1.33e-04	7	cannot tell	common
+move	Fire	状態	25	1.096	1.59e-05	26	spread	core
+move	Fire	焼く	4	5.113	3.44e-05	5	cannot tell	common
+move	Fire	纏う	7	2.828	1.33e-04	6	cannot tell	common
 move	Fire	燃やす	3	inf	3.38e-04	2	cannot tell	common
 move	Fire	激しい	7	2.469	4.91e-04	7	cannot tell	core
-move	Fire	爆発	4	4.025	6.09e-04	5	cannot tell	common
-move	Water	水	22	6.477	4.35e-26	33	spread	core
+move	Fire	爆発	4	4.025	6.09e-04	6	cannot tell	common
+move	Water	水	22	6.477	4.35e-26	35	spread	core
 move	Water	水中	3	inf	4.99e-05	2	cannot tell	common
 move	Water	泡	3	inf	9.88e-05	8	cannot tell	common
-move	Water	発射	8	2.205	6.08e-04	16	not spread	common
+move	Water	発射	8	2.205	6.08e-04	16	cannot tell	common
 move	Grass	葉っぱ	6	inf	8.38e-08	14	spread	neither
 move	Grass	養分	4	inf	1.83e-06	3	cannot tell	neither
-move	Grass	回復	12	2.232	2.16e-05	20	spread	common
+move	Grass	回復	12	2.232	2.16e-05	21	spread	common
 move	Grass	吸い取る	6	3.648	3.78e-05	9	cannot tell	neither
-move	Grass	種	5	4.123	8.88e-05	12	cannot tell	core
-move	Electric	電気	22	6.861	6.61e-25	25	spread	core
+move	Grass	種	5	4.123	8.88e-05	13	cannot tell	core
+move	Electric	電気	22	6.861	6.61e-25	28	spread	core
 move	Electric	電撃	14	7.205	1.65e-16	12	cannot tell	neither
-move	Electric	麻痺	16	4.127	1.44e-13	24	spread	common
-move	Electric	浴びせる	8	2.978	5.14e-05	6	cannot tell	neither
-move	Electric	溜める	5	4.208	7.10e-05	5	cannot tell	common
-move	Electric	纏う	7	2.729	3.13e-04	7	cannot tell	common
+move	Electric	麻痺	16	4.127	1.44e-13	27	spread	common
+move	Electric	浴びせる	8	2.978	5.14e-05	7	cannot tell	neither
+move	Electric	溜める	5	4.208	7.10e-05	6	cannot tell	common
+move	Electric	纏う	7	2.729	3.13e-04	8	cannot tell	common
 move	Electric	雷	3	4.867	6.03e-04	4	cannot tell	common
 move	Ice	凍る	10	6.735	1.99e-12	12	cannot tell	common
-move	Ice	氷	11	5.018	8.58e-12	12	cannot tell	common
+move	Ice	氷	11	5.018	8.58e-12	13	cannot tell	common
 move	Ice	冷たい	6	7.017	2.01e-08	5	cannot tell	common
-move	Ice	冷気	6	7.009	4.35e-08	10	cannot tell	neither
-move	Ice	雪	6	5.998	2.68e-07	7	cannot tell	common
-move	Ice	吹き付ける	5	3.634	1.34e-04	6	cannot tell	neither
+move	Ice	冷気	6	7.009	4.35e-08	11	cannot tell	neither
+move	Ice	雪	6	5.998	2.68e-07	8	cannot tell	common
+move	Ice	吹き付ける	5	3.634	1.34e-04	7	cannot tell	neither
 move	Ice	霰	3	inf	1.61e-04	2	cannot tell	neither
 move	Ice	降らす	3	inf	2.01e-04	2	cannot tell	neither
 move	Fighting	ダメージ	26	1.187	1.74e-05	45	spread	neither
 move	Fighting	繰り出す	10	2.503	4.03e-05	13	cannot tell	common
-move	Fighting	拳	5	4.259	9.24e-05	7	cannot tell	common
-move	Fighting	防御	13	1.632	3.86e-04	15	not spread	common
+move	Fighting	拳	5	4.259	9.24e-05	8	cannot tell	common
+move	Fighting	防御	13	1.632	3.86e-04	17	spread	common
 move	Fighting	キック	4	4.006	6.96e-04	9	cannot tell	neither
-move	Poison	毒	24	6.198	2.42e-31	58	spread	common
-move	Poison	状態	24	1.385	8.14e-08	30	spread	core
-move	Poison	猛毒	5	7.735	6.21e-07	7	cannot tell	cannot tell
-move	Poison	溶かす	4	inf	3.34e-06	6	cannot tell	common
-move	Poison	有る	18	1.476	1.76e-05	29	spread	core
+move	Poison	毒	24	6.198	2.42e-31	59	spread	common
+move	Poison	状態	24	1.385	8.14e-08	31	spread	core
+move	Poison	猛毒	5	7.735	6.21e-07	8	cannot tell	cannot tell
+move	Poison	溶かす	4	inf	3.34e-06	7	cannot tell	common
+move	Poison	有る	18	1.476	1.76e-05	30	spread	core
 move	Poison	侵す	4	6.414	2.58e-05	2	cannot tell	absent
 move	Poison	ガス	3	inf	7.51e-05	7	cannot tell	common
 move	Ground	地面	7	4.395	1.28e-07	16	spread	common
@@ -384,17 +384,17 @@ move	Psychic	超能力	11	7.233	8.92e-12	9	cannot tell	absent
 move	Psychic	不思議	14	3.471	4.61e-09	17	cannot tell	common
 move	Psychic	特殊	13	2.445	2.75e-06	16	cannot tell	core
 move	Psychic	念力	5	inf	2.88e-06	8	cannot tell	absent
-move	Psychic	入れ替える	7	4.142	6.49e-06	11	cannot tell	common
-move	Psychic	サイコパワー	4	inf	5.10e-05	3	cannot tell	absent
+move	Psychic	入れ替える	7	4.142	6.49e-06	12	cannot tell	common
+move	Psychic	サイコパワー	4	inf	5.10e-05	4	cannot tell	absent
 move	Psychic	壁	4	4.295	5.75e-04	10	cannot tell	core
 move	Psychic	送る	4	4.464	6.31e-04	6	cannot tell	core
 move	Psychic	摩訶	3	inf	8.69e-04	2	cannot tell	neither
-move	Bug	糸	4	5.844	3.99e-05	8	cannot tell	common
+move	Bug	糸	4	5.844	3.99e-05	9	cannot tell	common
 move	Bug	呼び出す	3	7.012	2.00e-04	4	cannot tell	common
-move	Rock	岩	10	5.962	8.84e-14	16	not spread	common
-move	Ghost	影	6	inf	2.88e-09	9	cannot tell	common
+move	Rock	岩	10	5.962	8.84e-14	18	spread	common
+move	Ghost	影	6	inf	2.88e-09	10	cannot tell	common
 move	Ghost	怨念	3	inf	1.68e-04	4	cannot tell	absent
 move	Ghost	見せる	3	5.443	2.43e-04	8	cannot tell	core
 move	Steel	鋼鉄	4	inf	1.09e-06	3	cannot tell	neither
-move	Steel	固い	7	3.215	3.77e-05	16	cannot tell	core
+move	Steel	固い	7	3.215	3.77e-05	19	spread	core
 move	Steel	盾	4	6.099	4.03e-05	2	cannot tell	common
