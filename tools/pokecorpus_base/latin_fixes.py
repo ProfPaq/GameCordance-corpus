@@ -22,8 +22,8 @@ FIX5_ALL = {'en': {'atk': 'attack', 'gan': 'go', 'st': None, 'nd': None, 'rd': N
         'ja': {}}
 REMAP_L_ALL = {'fr': {'fils': ('fil', 'en', r'thread|silk|string|web|wire|filament'), 'gelée': ('gelé', 'en', r'froz|freez|frost|\bice|icy')},
            'de': {'schwamm': ('schwimmen', 'en', r'swam|swim'), 'belieben': ('beliebt', 'en', r'popular|loved|favou?rite|well.liked|beloved|adored|prized'),
-                  'mann': ('man', 'de', r'Mann(?:\s|\\[nrc])+kann'),
-                  'o': ('k.o.', 'de', r'K\.\s?O\.'), 'k': ('k.o.', 'de', r'K\.\s?O\.')}}
+                  'mann': ('man', 'de', r'Mann(?:\s|\\[nrc])+kann')}}
+# (12-27: 'o' and 'k' under 'k.o.' taken out of REMAP_L; each K.O. counted twice that way. signs.py joins the two letters.)
 EXTRA_SURFACE = {'en': {'leaves': 'leaf', 'minigears': 'minigear'}}
 POST={'putz':'putzen','millionen':'million','lichen':'licht','polle':'pollen','trope':'tropen','fossilie':'fossil','außenden':'aussenden','funk':'funke',
  'sing':'singen','gleit':'gleiten','schwarzer':'schwarz','hochgiftige':'hochgiftig','psychokinetische':'psychokinetisch',

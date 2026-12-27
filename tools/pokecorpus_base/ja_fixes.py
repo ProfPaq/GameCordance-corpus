@@ -232,6 +232,8 @@ def cry_runs(sf, raw, text):
     if cur: out.append(cur)
     return [(i, j, text[a:b + len(INRUN.match(text[b:]).group())]) for i, j, a, b in out if not any('〈' in raw[k] for k in range(i, j + 1))]
 REALWORDS = set('けいじばん ありがとう それは ボクが みつけた おげんきー するにゃん やるにゃん しないにゃん あくしゆう あくむ くれつくる くろいきり なそのくさ ぬいくるみ ししょー しあわせー がんばろっと おいしいね おはよう こんばんは はじめまして おれもぬし アニキ マーくん ダグくん'.split())     # the English line is a cry, the Japanese is not
+# (new, 12-27, evening) with the printed sounds of signs.py among the cries (Munch: むちゃ is no 無茶, reckless), the Japanese that is a word all the same
+REALWORDS |= set('あいさつ あしがる うれしさ ちくしょう ささやき よなき てたたき はくしゅ くちぶえ よろしく たのもう たたく だれ みがく のみこむ すごい したたり おおきく はばたく つぶやく しずく いかづち はつでん きーる スクラッチする ブルブルふるえる たまたまだ うーみーっ うーみーッ'.split())
 AS_WRITTEN = {'気高': '気高い', '燃': '燃え尽きる', '河原': '川原'}
 WORDFORM, SPELLING = {}, {}
 for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'word_forms_ja.tsv'), encoding='utf-8'), delimiter='\t'):

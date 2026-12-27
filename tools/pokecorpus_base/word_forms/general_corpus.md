@@ -13,3 +13,5 @@ in _fr:                           w = TF.decide('fr', T, i, marks)       (was: T
 ```
 
 3. The dictionary forms of `inputs/word_forms_{en,fr,de}.tsv` that changed on 12-27 (`cons6.py`, FORMS). Not taken over from the general corpus: English *hms* (under *hm*), *nt* (*not*); French *sales* (*sale*), *mme* and *mlle* (as written: rulebook 5.9a, real-world abbreviations), and *tapie, lamine, cana, magne, massé, pa*, which are other words in the games; German *duck* (*ducken*), *pole* (*pol*), *wimmer* (*wimmern*), *sick* (*sich*), *adams* (*adam*).
+
+Also of use, but not needed for the word forms: in the games *K.O.* counts as *ko*, °C as *celsius*, *Wi-Fi* as *wifi* and *e-mail* as *email* (`signs.py`). The general corpus cuts *K.O.* and °C into letters, so its rates of *ko* and *celsius* are too low for K1.

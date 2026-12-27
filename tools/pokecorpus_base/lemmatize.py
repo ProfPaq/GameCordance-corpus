@@ -7,7 +7,7 @@ module needs (form counts, capital shares) are counted over every token of the b
 words, decided by the line) and FIX5 (abbreviations, stems; None = not counted), as rebuild5.py applies them.
 FIX5 applies as it stands to Pokédex entries and move descriptions, where it was made; elsewhere only the entries
 latin_fixes.GENERAL and DIGIT name (see there). Joined tokens (names, type compounds, game terms) keep their joined form.
-Then the spelling rules of spellings.py (step 1.7).
+Then the spelling rules of spellings.py (step 1.7) and what only the marks show (signs.py: K.O., °C, *sigh*).
 (new, 12-26) What forms.py gets wrong is corrected by inputs/word_forms_<lang>.tsv (wordforms.py): 17,500 word forms that it
 filed under the wrong word or left inflected (German participles, adjectives and compounds, English -ing forms, French
 participles and missing accents). A word form in the table skips latin_fixes.GENERAL, which mended some of the same errors for the
@@ -18,7 +18,7 @@ language only (langid.py). build/forms/<lang>/_map.pkl: {word form: dictionary f
 franchises (steps35/general_rates.py, others.py).
 build/forms/<lang>/_split.pkl: {word form decided by the line: {'low', 'cap': uses under each dictionary form, without and with a capital}}.
 Output build/forms/<lang>/<Game>.pkl.gz: {uid: (forms, fixes, also)}: forms[i] is token i's dictionary form ('' = not
-counted); fixes {i: code}: 'remap', 'fix5', 'fix5-drop', 'blasen', 'klauen', 'stutter', 'drawn-out', 'dialect', 'fused';
+counted); fixes {i: code}: 'remap', 'fix5', 'fix5-drop', 'blasen', 'klauen', 'stutter', 'drawn-out', 'dialect', 'fused', and those of signs.py;
 also {i: further words} for fused forms (gonna -> go, also 'to')."""
 import sys, os, gzip, pickle, collections, re, csv
 import config as C
@@ -92,7 +92,7 @@ def after_digit(text, toks):
         if k < 0: out.append(False); continue
         out.append(k > 0 and (text[k - 1].isdigit() or text[k - 1] in '°%')); pos = k + len(s)
     return out
-import spellings as SP, hyphens, twoforms as TF, notwords as NW
+import spellings as SP, hyphens, twoforms as TF, notwords as NW, signs as SG
 REPEATS = {}
 SPLIT = collections.defaultdict(lambda: {'low': collections.Counter(), 'cap': collections.Counter()})
 BYLINE = {'de': {'weiß', 'weiss', 'geschickt', 'krieg', 'liebe'}, 'en': {'rose'}, 'fr': {'nouvelles', 'copieuse', 'donna', 'aura', 'auras', 'blanche', 'blanches', 'élevé', 'élevée', 'élevés', 'élevées'}}[LANG] | TF.FORMS[LANG]
@@ -159,6 +159,7 @@ for g in games:
         if HY.REP:
             for i, L in enumerate(forms):
                 if L in HY.REP and not toks[i][2]: forms[i] = HY(L); fixes.setdefault(i, 'hyphen')
+        SG.apply(LANG, unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(C.restored(mids[uid], LANG, M[uid].get(LANG, '')))), LANG)), toks, forms, fixes, also, lem)
         rep = NW.apply(LANG, C.restored(mids[uid], LANG, M[uid].get(LANG, '')), toks, forms, fixes, also, lem)
         if rep: REPEATS[uid] = rep
         for c in fixes.values(): stats[c] += 1
@@ -173,5 +174,5 @@ with open(q + '.tmp', 'wb') as fh: pickle.dump({w: HY(HY.lemma(w)) for w in voca
 os.replace(q + '.tmp', q)
 with open(C.p('forms', LANG, '_repeats.pkl'), 'wb') as fh: pickle.dump(REPEATS, fh, protocol=5)
 with open(C.p('forms', LANG, '_split.pkl'), 'wb') as fh: pickle.dump({w: {k: dict(v) for k, v in x.items()} for w, x in SPLIT.items()}, fh, protocol=5)
-print(LANG, 'not words', dict(NW.stats))
+print(LANG, 'not words', dict(NW.stats), 'signs', dict(SG.stats))
 print(LANG, dict(stats), 'spellings with and without a hyphen joined', len(HY.REP), flush=True)

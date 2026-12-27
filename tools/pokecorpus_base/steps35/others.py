@@ -16,7 +16,7 @@ repository's other games (branch main, corpus/), counted as the PokéCorpus base
 Counting as the base: Japanese by toklib.toks_ja (UniDic and the kana tagger, katakana runs joined) with kanji compounds
 whole (JMdict, as ja_fixes.py); no kana fix, which needs the aligned translations. English, French, German by
 toklib.toks_latin, the base's dictionary forms (forms/<lang>/_map.pkl; forms.py for a word form the base lacks), then
-spellings.py. Markup ([[...]], {{...}}, <...>,
+spellings.py and signs.py. Markup ([[...]], {{...}}, <...>,
 %n, #(...)) taken out first. A text repeated word for word within a franchise and language counts once.
 A franchise: Dark Souls (1, III), Elden Ring, Final Fantasy XIV, The Legend of Zelda (Tears of the Kingdom), Warcraft,
 Harvest Moon, Kingdom Hearts, Fields of Mistria, Total War: Warhammer (I-III).
@@ -119,7 +119,7 @@ def ja_forms(text):
         if w and KATA.match(w) and KAN.search(sf[i]): forms[i] = AS_WRITTEN.get(sf[i], sf[i])
         elif w in WORDFORM and not KAN.search(sf[i]): forms[i] = WORDFORM[w]
     return [unicodedata.normalize('NFKC', x).upper() if LATIN.search(x) and not NOTLATIN.search(x) else x for w in forms if w for x in w.split(' ')]
-import forms as FM, latin_fixes as LF, spellings as SP, hyphens, twoforms as TF
+import forms as FM, latin_fixes as LF, spellings as SP, hyphens, twoforms as TF, signs as SG
 OUT = pickle.load(gzip.open(C.p('others', 'counts.pkl.gz'))) if len(LANGS) < 4 else {}
 for L in LANGS:
     OUT[L] = {}
@@ -160,6 +160,7 @@ for L in LANGS:
                 forms.append((TF.decide(L, ts, i, start) if two else None) or lem(raw))
             fixes, also = {}, {}
             SP.apply(L, unicodedata.normalize('NFKC', prenorm(s, L)), ts, forms, fixes, also, lem, REF)
+            SG.apply(L, unicodedata.normalize('NFKC', prenorm(s, L)), ts, forms, fixes, also, lem)
             c.update(w for w in forms if w)
             for ws in also.values(): c.update(ws.split())
         OUT[L][fr] = (c, sum(c.values())); print(L, fr, len(TT), sum(c.values()), flush=True)

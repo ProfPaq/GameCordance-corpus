@@ -197,7 +197,7 @@ def apply(lang, text, toks, forms, fixes, also, lem, ref):
             best = max((c for c in candidates(raw) if c in ref and len(c) >= 2 and VOWEL.search(c)), key=lambda c: ref[c], default=None)
             if best and ref[best] >= 20 * ref.get(raw, 0):
                 if lang == 'en' and best in FUSED:                        # kiiinda: kind and of
-                    w = FUSED[best]; forms[i] = lem(w[0]) or w[0]; also[i] = ' '.join(w[1:]); fixes[i] = 'fused'; continue
+                    w = FUSED[best]; forms[i] = lem(w[0]) or w[0]; also[i] = ' '.join(lem(x) or x for x in w[1:]); fixes[i] = 'fused'; continue
                 forms[i] = lem(best) or best; fixes[i] = 'drawn-out'; continue
         if lang == 'en':
             if raw.endswith('in') and raw not in NAMES['en'] and here and ch(here[1]) in APOS and not ch(here[1] + 1).isalpha() \
@@ -205,7 +205,7 @@ def apply(lang, text, toks, forms, fixes, also, lem, ref):
                          any(ref.get(x, 0) >= 50 for x in (raw[:-2], raw[:-2] + 'e', raw[:-3] if raw[-3] == raw[-4] else ''))):
                 forms[i] = lem(raw + 'g') or raw + 'g'; fixes[i] = 'dialect'; continue
             if raw == 'em' and here and ch(here[0] - 1) in APOS:
-                forms[i] = 'them'; fixes[i] = 'dialect'; continue
+                forms[i] = lem('them') or 'them'; fixes[i] = 'dialect'; continue
             if raw == 'cause' and here and ch(here[0] - 1) in APOS:
                 forms[i] = 'because'; fixes[i] = 'dialect'; continue
             if raw == 'c' and here and ch(here[1]) in APOS and nxt and nxt[1] == 'mon' and pos[i + 1] and pos[i + 1][0] == here[1] + 1:
@@ -213,7 +213,7 @@ def apply(lang, text, toks, forms, fixes, also, lem, ref):
             if raw == 'y' and here and ch(here[1]) in APOS and nxt and nxt[1] == 'all' and pos[i + 1] and pos[i + 1][0] == here[1] + 1:
                 forms[i] = 'you'; fixes[i] = 'fused'; continue
             if raw in FUSED:
-                w = FUSED[raw]; forms[i] = lem(w[0]) or w[0]; also[i] = ' '.join(w[1:]); fixes[i] = 'fused'; continue
+                w = FUSED[raw]; forms[i] = lem(w[0]) or w[0]; also[i] = ' '.join(lem(x) or x for x in w[1:]); fixes[i] = 'fused'; continue
         if lang == 'fr' and raw == 'p' and here and ch(here[1]) in APOS and nxt and nxt[1] in ('tit', 'tite', 'tits', 'tites') \
                 and pos[i + 1] and pos[i + 1][0] == here[1] + 1:
             forms[i] = 'petit'; fixes[i] = 'dialect'; forms[i + 1] = ''; fixes[i + 1] = 'dialect'; continue

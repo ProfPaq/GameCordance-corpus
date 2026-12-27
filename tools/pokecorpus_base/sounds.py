@@ -16,6 +16,7 @@ English, French, German: a dictionary form is a sound when
             with them; a speaker's name before a colon is not.
   read      (12-27) it is in inputs/latin_cries.tsv: words of the word lists too (peli, room, robben) that stand, in at least two of three of
             their uses, in lines whose Japanese version is all cries (sounds_ja.tsv); 493 such words were listed and read, 54 were none.
+  printed   (12-27) a sound printed as it is heard, marked by signs.py: *sigh*, *seufz*.
   drawn     (12-27) it is spelled with a letter three times in a row in at least two of three of its uses, stands alone in as many, and is an
             uncommon word (zipf under 3.6 in wordfreq): Phooo, counted under pho (a soup), Armaaa! (Armaldo), Tyrooo! (Tyrunt).
 Japanese: a dictionary form that UniDic tags as an interjection, a particle, an auxiliary, a conjunction, a pronoun, an adnominal, an affix or
@@ -50,6 +51,13 @@ INTJ = {
  hatschi hatschu hau-ruck he hehe hehehe heda heidewitzka hee heia heißa hepp herrje herrjemine hey hi hihi hihihi hii hm hmm hmmm hmpf hmph ho hoch! höhö höhöhö hoho hohoho holla hollahi hollaho hopp hoppla hoppala hops hört-hört hü hü-hott hübsch! huch huhu huhuuu huhuhu hui huiii hups hurra hüstel hust ih igitt iih ja jaa jaaa jaja jawohl jawoll jep jepp jippie jo joa juchhe juchhu juchu juhe juhu juhuu juhuuu juhuhu juchhei klack klaro! klick klirr knall knirsch knurr kicher kikeriki krach krächz
  lalala lala ladida mäh mann-o-mann mhm miau mjam mmh mmm mäuschenstill! moin muh muahaha mwahaha na nä naja nanu näh nana nee nein nö nun! o oh ohh oha ohje oho ohoho oi oink oje ojemine ojeoje oh-oh okay ok okidoki ooh oooh och örks pah papperlapapp patsch peng pff pfff pfft pfui phuh piep piepiep pieps plitsch platsch plopp plumps potz potzblitz prost pst psst puh puuh puuuh pscht quak quiek rätsch rumms rums rumpel schnapp! schnarch schnief schluchz schluck schnauf schnurr schwupp schwuppdiwupp servus seufz sieh-an! so-so soso schwups st stopp! tadaa tada tja tjaja tralala trallala trari trara trippel tröt tschack tschau tschilp tschüs tschüss tschüssi
  tschüssikowski tut tuut uah uaah uff uffz ugh uh uhh uhm ui uiui uiuiui ulala ups urgh urks urgs uups vorsicht! wah waah waaah wau wauwau weh wehe wiehern! willkommen! wow woah wooah whoa wuff wumm wupp wusch wuhu yay yeah yep yo yippie zack zisch zonk zosch zzz grummel ups uiii pardon sorry grüezi servus ciao bon bonjour voilà olé au-weia mist! herrgott donnerwetter gott-o-gott hoi howdy aloha arr hiyah biep happs jippie juchu pika? rawr nom mampf knabber schmatz""") - {'achtung!', 'hoch!', 'hübsch!', 'klaro!', 'mäuschenstill!', 'nun!', 'schnapp!', 'sieh-an!', 'stopp!', 'vorsicht!', 'wiehern!', 'willkommen!', 'mist!', 'pika?', 'au', 'baff', 'bon', 'krach', 'knall', 'hust', 'schluck', 'schnurr', 'rumpel', 'tut', 'st', 'weh', 'ding', 'klick', 'gluck', 'trippel', 'ei', 'heia', 'platsch', 'plumps', 'herrgott', 'donnerwetter', 'dong', 'happs', 'nom', 'bums', 'knurr', 'hach', 'schnauf', 'patsch', 'tröt', 'o', 'ho', 'knabber'}}
+# (new, 12-27, evening) more of them: from a list of every word that mostly stands alone between two marks, read
+for _l, _w in (('en', """sheesh yeesh ack heya naw gee welp arg err whoah hoh meh osu ossu howzit aue ehh okeydokey dokey anyhoo fiddlestick heyo noo hmf ach waugh woh grah oogh cheerio eureka
+ adieu voilà oui non bueno adiós olé indeedy aiyiyi alack whoopee yodelayhihoo arr ayo mufufu gwack caw kaw maa whoof yas nuh dah sup yoo wassup doh danke hoo gotcha innit bye-bye"""),
+ ('fr', """han roh ooh gna teuh aah wouhou peuchère olé yop pffiou pfiouh pfiuu fiouh whaou wouha ouaouh crénom humph tralali youkaïdi youkaïda vindiou taïaut taiaut bigre hom gouah
+ dacodac dakodak boudiou yoho gwa cheh bleh boh bipp beurp burp hoo cohf cof rheu-teu beh hello sorry yes gracias hola adiós adios cimer ci-mer tût mouaiche meh raah hof hue oyez clink-clac"""),
+ ('de', """hach öh hö dö menno manno mnja schnüff huh mh hah aye ack aw aww pöh pfi hoh bamm boing klong tsching bye bye-bye adieu tach tagchen wohlan sapperlot japp jup heieiei huiuiui mannomann
+ supi hossa heureka basta gell halli halli-hallöchen tjoa oui non adios adiós sayonara yes nope hello hipp ding-dong ts ne wa mm boom gosh""")): INTJ[_l] |= _s(_w)
 # (new, 12-27) ordinary words that mostly stand alone, read from the list of 'alone'
 REAL = {'en': _s('nincompoop botheration mildewy moneywise supportively reinitialize phlogiston cheapie whirly lawbreaker fantabulous etcetera droit awkward'),
         'fr': _s('moussaillon ploutocrate pustuleux rougissement sublimissime rancœur anxiogène aide-moi vas-y strike inferno nanard peace'),
@@ -138,7 +146,7 @@ def latin(L):
                     if un[i] and f not in ex: ex[f] = (m[1], ' '.join(toks[j][0] for j in sg)[:60])
     out = []
     for w, c in n.items():
-        why = None if w in REAL[L] else 'read' if w in CRIES[L] else 'list' if w in INTJ[L] else 'pattern' if pattern(w, L, known) else 'alone' if alone[w] >= 2 / 3 * c and w not in known and '〈' not in w and len(w) > 1 and "'" not in w and not word_like(w, L, known, freq) \
+        why = 'printed' if w[:1] == '*' else None if w in REAL[L] else 'read' if w in CRIES[L] else 'list' if w in INTJ[L] else 'pattern' if pattern(w, L, known) else 'alone' if alone[w] >= 2 / 3 * c and w not in known and '〈' not in w and len(w) > 1 and "'" not in w and not word_like(w, L, known, freq) \
             else 'drawn' if drawn[w] >= 2 / 3 * c and alone[w] >= 2 / 3 * c and len(w) > 1 and '〈' not in w else None
         if why: out.append((w, c, why) + ex.get(w, ('', '')))
     return out
