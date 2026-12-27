@@ -58,7 +58,8 @@ Rules made by the user are in the rulebook (`rules/rulebook.md` in the project, 
 |---|---|---|
 | Japanese words in kana, cut in pieces or read as another word | さいきょう (*saikyō*) as 際 + 今日, now 最強; つかった (*tsukatta*) as 浸かる, now 使う | `kanatag/`, `kana_fix.py`, `ja_fixes.py` |
 | Names in katakana, read as the plant or thing of that name | ミアレ (Lumiose) as 御生, アララギ (Juniper) as 蘭 | `kanatag/tables` |
-| Robots, ghosts and foreigners who speak in katakana | スベテ, ウレシイ | `ja_kata.py` |
+| Robots, ghosts and foreigners who speak in katakana; single words in katakana | スベテ, ウレシイ, グアイ (具合) | `ja_kata.py`, `inputs/word_forms_ja.tsv` |
+| Words with kanji read as a person's name | 王子 (prince) as オウジ, 花園 as ハナゾノ | `ja_fixes.py`, step 7f |
 | Wrong or missing dictionary forms | German *oft* under *Ofen*, *machen* under *mach*; English *fishing* apart from *fish*; French *baissée* | `inputs/word_forms_<lang>.tsv` through `wordforms.py`; how they were made: `word_forms/README.md` |
 | Misspellings, dialect, accents, lisps, drawn-out and broken-off words | *mornin'*, *thizzz*, *whaaat*, French-accented German *abär*, カ…カセキ | `spellings.py`, `inputs/spelling_variants.tsv`; `ja_fixes.py` for Japanese |
 | Compounds spelled with and without a hyphen; words spelled out in syllables or letters | German *Link-Tausch* and *Linktausch*, French *rendez-vous* and *rendezvous*; *su-per*, *h-e-l-l-o* | `hyphens.py` (French, German), `spellings.py` (English) |
@@ -69,7 +70,7 @@ Rules made by the user are in the rulebook (`rules/rulebook.md` in the project, 
 | Lines in a language the game does not speak there | English lines in the French file | `langid.py`, `inputs/restored_lines.tsv` |
 | Lists of names inside dialogue files | the six nicknames of every Stadium 2 trainer | `kinds.py`, rule 5 |
 
-Interjections, cries and noises are left as they are spelled, but `sounds.py` lists them, and steps 3–5 set them aside: rulebook 5.9a, "Interjections and other onomatopoeia are not keywords".
+Interjections, cries and noises are left as they are spelled, but `sounds.py` lists them, and steps 3–5 set them aside: rulebook 5.9a, "Interjections and other onomatopoeia are not keywords". A Japanese kana word that no word list has is a cry only when the English word linked to it is a cry or a noise.
 
 ### Tokens and joined words (1.1, 1.5)
 
@@ -95,6 +96,8 @@ In this order:
 7b. **Broken-off words (new, second build)**: one or two letters that the next word begins with, standing alone before a pause (カ…カセキ), are no word of their own.
 7c. **The hand tables of the kana tagger (new, second build)** (`kanatag/tables`), once more at the end, for what the kana fix or the fallback of the tokenizer brought back.
 7d. **Cries (new, second build)**: where the English line is nothing but cries (`sounds.py`), a run of kana stays as written: ぶももっ (*bumomo*, "Bumomo!") has no 桃 (*momo*, peach) in it.
+7f. **Words with kanji read as a name (new, second build)**: UniDic files 王子 (*ōji*, prince) as the name オウジ in 174 lines and as the word in 16, 花園 (*hanazono*, flower garden) as ハナゾノ in 110 of 129. Such a token counts as it is written.
+7g. **Words written in kana in another way (new, second build)** (`inputs/word_forms_ja.tsv`, 1,100 forms, made by `word_forms/ja_kana.py`): ordinary words in katakana (グアイ under 具合, *guai*, condition: 137 uses beside 134), short speech in katakana (タチサレ under 立ち去る, *tachisaru*, begone), drawn-out and shouted words (ストーップ under ストップ, *sutoppu*, stop; ダイゴッ under ダイゴ, *Daigo*, Steven), a word with its particle (さまの under 様).
 7e. **Words in Latin letters (new, second build)** count as one word whatever their case and width (Trade, TRADE).
 8. **Split readings under both words** (rulebook 5.9a, 12-22): the four lines found in the check of 12-22.
 

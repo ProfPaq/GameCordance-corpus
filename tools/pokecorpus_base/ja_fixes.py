@@ -27,6 +27,10 @@ order rebuild5.py applies them (step 1.3–1.6 of drafts/proposed-method.md):
    fallback of the tokenizer (other_kata.txt); すき read 隙 (an opening) or 好き (like) by the words around it (opening)
 6d. (new, 12-26) cries: where the English line is nothing but cries (sounds.py), a run of kana that would hold a word with kanji counts
    as written (ぶももっ, Bumomo!, has no 桃, peach, in it)
+6f. (new, 12-27) words with kanji that UniDic takes for a name of that spelling (王子, prince, as オウジ; 花園, flower garden, as ハナゾノ; 真珠, pearl,
+   as シンジュ) count as they are written
+6g. (new, 12-27) words written in kana in a way no word list has, or in katakana where the base counts them in hiragana or kanji
+   (inputs/word_forms_ja.tsv, made by word_forms/ja_kana.py): グアイ under 具合, ジャマモノ under 邪魔者, ストーップ under ストップ
 6e. (new, 12-27) words in Latin letters count as one word whatever their case and width (Trade, TRADE)
 7. split readings counted under both words (both_map of compound_join.py, 12-22)
 Output build/forms/ja/<Game>.pkl.gz: {uid: (forms, fixes, also)}: forms[i] = the form token i counts under ('' = counted
@@ -207,6 +211,9 @@ def cry_runs(sf, raw, text):
         p = a + len(s)
     if cur: out.append(cur)
     return [(i, j, text[a:b + len(INRUN.match(text[b:]).group())]) for i, j, a, b in out if not any('〈' in raw[k] for k in range(i, j + 1))]
+REALWORDS = set('けいじばん ありがとう それは ボクが みつけた おげんきー するにゃん やるにゃん しないにゃん あくしゆう あくむ くれつくる くろいきり なそのくさ ぬいくるみ ししょー しあわせー がんばろっと おいしいね おはよう こんばんは はじめまして おれもぬし アニキ マーくん ダグくん'.split())     # the English line is a cry, the Japanese is not
+AS_WRITTEN = {'気高': '気高い', '燃': '燃え尽きる', '河原': '川原'}
+WORDFORM = {r['form']: r['counts_as'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'word_forms_ja.tsv'), encoding='utf-8'), delimiter='\t')}
 LATIN = re.compile(r'[A-Za-zＡ-Ｚａ-ｚÀ-ÿ]'); NOTLATIN = re.compile(r'[〈\u3041-\u30ff\u4e00-\u9fff]')
 stats = collections.Counter()
 for g in games:
@@ -331,9 +338,17 @@ for g in games:
         cry = [f for f in EN[u][0] if f] if u in EN else ()
         if cry and all(f in CRY for f in cry) and not any(KAN.search(s) for s in sf):        # ぶももっ / Bumomo!: no 桃 (peach) in it
             for i, j, r in cry_runs(sf, raw, text):
+                if r in REALWORDS: continue
                 if any(KAN.search(forms[k]) for k in range(i, j + 1)):
                     forms[i] = unicodedata.normalize('NFKC', r); fixes[i] = 'cry'; stats['cry'] += 1
                     for k in range(i + 1, j + 1): forms[k] = ''; fixes[k] = 'cry'
+        for i, w in enumerate(forms):
+            if not w or '〈' in w: continue
+            if KAN.search(sf[i]):
+                if KATA.match(w): forms[i] = AS_WRITTEN.get(sf[i], sf[i]); fixes[i] = 'as written'; stats['as written'] += 1
+            elif w in WORDFORM and fixes.get(i) != 'broken off':
+                forms[i], *more = WORDFORM[w].split(' '); fixes[i] = 'word form'; stats['word form'] += 1
+                if more: also[i] = ' '.join(more)
         for i, w in enumerate(forms):                      # words in Latin letters: one word whatever the case (Trade, TRADE)
             if w and LATIN.search(w) and not NOTLATIN.search(w): forms[i] = unicodedata.normalize('NFKC', w).upper()
         for i, w in enumerate(raw):

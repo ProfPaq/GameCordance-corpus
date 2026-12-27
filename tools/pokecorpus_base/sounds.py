@@ -17,6 +17,10 @@ English, French, German: a dictionary form is a sound when
 Japanese: a dictionary form that UniDic tags as an interjection, a particle, an auxiliary, a conjunction, a pronoun, an adnominal, an affix or
 a symbol in most of its uses (the parts of speech step 2.2 sets aside, for words the general corpus lacks), and the mimetic words of
 JMdict (tag on-mim; the mimetic lists of the type pages are made apart).
+(12-27) A kana word that no word list has and that stands alone between marks is a cry only when the English word linked to it is one, or a
+noise (グロロロ, Grrooooo; ガゴン, clang); without a link, when it is spelled like one (a final small tsu or long mark, a small vowel,
+a syllable said twice). Before, every such word was set aside, with 2,500 names and compounds among them (バイトリーダー, シャインピンク).
+A compound that begins with a prefix (異次元, 不可能) is a noun.
 Output <BUILD>/manifest/sounds_<lang>.tsv: word, uses, why, example. Usage: sounds.py [ja en fr de]"""
 import os, sys, re, csv, gzip, pickle, collections, unicodedata
 import config as C, freq as Fq
@@ -121,6 +125,13 @@ def latin(L):
         why = 'list' if w in INTJ[L] else 'pattern' if pattern(w, L, known) else 'alone' if alone[w] >= 2 / 3 * c and w not in known and '〈' not in w and len(w) > 1 and "'" not in w and not word_like(w, L, known, freq) else None
         if why: out.append((w, c, why) + ex.get(w, ('', '')))
     return out
+# English words for noises: a kana word linked to one is a noise
+NOISE = _s("""clang clank clink clunk flap flutter whoosh whir whirr hack cough gasp beep bleep bloop bop thud thump crash smash splash clap click clack snap pop bang boom buzz hum rumble growl
+grumble snore snort sniff sniffle sigh gulp slurp munch chomp crunch nom swish whip zoom vroom ring jingle ding dong tick tock creak squeak screech roar howl bark woof meow mew purr hiss chirp tweet
+caw croak ribbit moo neigh baa oink quack cluck giggle chuckle cackle hiccup burp sneeze achoo choo pant wheeze puff huff scratch rustle crackle sizzle fizz bubble gurgle glug drip plop splish
+squish squelch swoosh whack wham slam thwack thwap bam pow blam twang strum chime toot honk beat drumroll blare feedback riff tap rattle clatter patter stomp swoop shiver tremble twinkle sparkle
+chatter mumble murmur mutter grunt groan moan whine whimper sob wail squeal shriek scream yelp yip yap chitter trill hoot coo cry lick swallow burble crinkle rip tear squeeze swipe wobble boing""")
+CRYLIKE = re.compile(r'[ッー]$|[ァィゥェォ]|^[ンッー]|(.{1,3})\1')
 def japanese():
     """by part of speech and JMdict's tag; then, as for the other languages, by spelling and by standing alone"""
     import sqlite3
@@ -129,6 +140,7 @@ def japanese():
     for table in ('Kanji', 'Kana'):
         mim |= {r[0] for r in con.execute(f"SELECT DISTINCT k.text FROM {table} k JOIN Sense s ON s.idseq = k.idseq JOIN misc m ON m.sid = s.ID WHERE m.text LIKE '%onomatopoeic%'")}
         dic |= {r[0] for r in con.execute(f'SELECT text FROM {table}')}
+    mim -= {'数', '数々', '多々', '転', '熟'}          # kanji of other words as well: 数 number, しばしば often
     kata = lambda x: ''.join(chr(ord(c) + 96) if '\u3041' <= c <= '\u3096' else c for c in x)
     names = {r['word'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'ja_katakana_names.tsv'), encoding='utf-8'), delimiter='\t')}
     gen = {r['word'] for r in csv.DictReader(open(os.path.join(C.GC, 'general_corpus_ja.tsv'), encoding='utf-8'), delimiter='\t')}
@@ -138,26 +150,53 @@ def japanese():
     def odd(f):                                      # kana that no word list has
         if f not in memo: memo[f] = bool(KANA.fullmatch(f)) and kata(f) not in known and kata(f).rstrip('ッー') not in known
         return memo[f]
+    SE = {r['word'] for r in csv.DictReader(open(C.p('manifest', 'sounds_en.tsv'), encoding='utf-8'), delimiter='\t')} | NOISE
+    AL = pickle.load(gzip.open(C.p('align', 'ja-en.pkl.gz'))); VOTE = collections.defaultdict(collections.Counter)
+    kw = {x for x in known if re.fullmatch('[\u30a1-\u30fa\u30fc]+', x)}
+    def compound(w):                                 # スペシャル + セット: a row of known words of two letters or more, one of them longer
+        k = kata(w); dp = [None] * (len(k) + 1); dp[0] = 0
+        for i in range(2, len(k) + 1):
+            for j in range(max(0, i - 14), i - 1):
+                if dp[j] is not None and k[j:i] in kw and k[j] not in 'ーッャュョァィゥェォン': dp[i] = max(dp[i] or 0, dp[j], i - j)
+        return (dp[len(k)] or 0) >= 3 and len(k) >= 5
     CUTS = re.compile(r'[^\u3041-\u3096\u30a1-\u30fa\u30fc\u4e00-\u9fff々A-Za-z0-9]+')
     for g in C.ORDER:
         if not os.path.exists(C.p('tok', f'{g}.pkl.gz')): continue
         FO = pickle.load(gzip.open(C.p('forms', 'ja', f'{g}.pkl.gz'))); JT = pickle.load(gzip.open(C.p('ja_text', f'{g}.pkl.gz')))
+        FE = pickle.load(gzip.open(C.p('forms', 'en', f'{g}.pkl.gz'))); got = {}
+        def links(u):
+            if u not in got:
+                got[u] = collections.defaultdict(list)
+                for a_, b_ in AL.get(u, ()): got[u][int(a_)].append(int(b_))
+            return got[u]
         for uid, rec in pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz'))).items():
             if uid not in FO or not rec.get('ja'): continue
             forms = FO[uid][0]; toks = rec['ja']; text = JT[uid][0]; pos = []; k = 0
-            for (s, raw, p, fl), f in zip(toks, forms):
+            for i, ((s, raw, p, fl), f) in enumerate(zip(toks, forms)):
                 a = text.find(s, k); pos.append(a); k = a + len(s) if a >= 0 else k
-                if f and '〈' not in f: P[f][p.split('-')[0]] += 1; n[f] += 1; ex.setdefault(f, (uid, s))
+                if f and '〈' not in f:
+                    p = p.split('-')[0]
+                    if p == '接頭辞' and i + 1 < len(forms) and not forms[i + 1]: p = '名詞'      # a compound that begins with a prefix: 異次元, 不可能
+                    P[f][p] += 1; n[f] += 1; ex.setdefault(f, (uid, s))
             for i, f in enumerate(forms):
                 if not f or not odd(f) or pos[i] < 0: continue
                 a, b = pos[i], pos[i] + len(toks[i][0])          # the stretch between the marks around it holds nothing else
                 l = CUTS.split(text[max(0, a - 12):a])[-1]; r = CUTS.split(text[b:b + 12])[0]
                 if not l and not r: alone[f] += 1
+                js = links(uid).get(i, ())
+                for j in js:
+                    if j < len(rec.get('en', ())):
+                        w = rec['en'][j][1]; fe = FE[uid][0][j] if uid in FE else ''
+                        VOTE[f]['cry' if w in SE or fe in SE or pattern(w, 'en', ()) else 'word'] += 1
+    def cried(w):
+        v = VOTE[w]
+        if compound(w): return False
+        return v['cry'] >= v['word'] if v else bool(CRYLIKE.search(kata(w)))
     out = []
     for w, c in P.items():
         t = sum(c.values()); a = sum(v for k, v in c.items() if k in SETASIDE_JA)
         why = 'part of speech' if a > t / 2 else 'mimetic' if w in mim or kata(w) in mim or w.rstrip('ッっー') in mim \
-            else 'pattern' if odd(w) and REP.match(kata(w)) else 'alone' if odd(w) and alone[w] >= 2 / 3 * t and len(w) > 1 else None
+            else 'pattern' if odd(w) and REP.match(kata(w)) else 'alone' if odd(w) and alone[w] >= 2 / 3 * t and len(w) > 1 and cried(w) else None
         if why: out.append((w, t, why) + ex[w])
     return out
 if __name__ == '__main__':
