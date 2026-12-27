@@ -153,20 +153,29 @@ def load_gc(L):
     own = L != 'ja'
     sp = {} if own else {r['form']: r['counts_as'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'word_forms_ja.tsv'), encoding='utf-8'), delimiter='\t')
                          if r['reason'] == 'spelling'}                                 # (12-27) one word, two spellings, as ja_fixes.py files them
+    seen = collections.defaultdict(set)
     f = C.p('steps35', f'general_rates_{L}.tsv') if own else os.path.join(C.GC, 'general_corpus_ja.tsv')
     for r in csv.DictReader(open(f, encoding='utf-8'), delimiter='\t'):
         rate = float(r['rate_per_million'] or 0); w = r['word']
         w = sp.get(w, w)
         if L == 'ja' and LATIN.fullmatch(w): w = w.upper()          # (12-27) as ja_fixes.py files them: TRADE for Trade and trade
         tot[w] += rate
+        seen[w].add(r['function_word'])
         if w not in t or rate > t[w][0]:
             t[w] = (rate, r['everyday_level'], r['function_word'] == 'yes')
     out = {w: (tot[w],) + v[1:] for w, v in t.items()}
+    both_ja = {w for w, x in seen.items() if len(x) > 1} if L == 'ja' else set()
     if L == 'ja' and os.path.exists(C.p('manifest', 'ja_read_as_names.tsv')):     # (12-27) 花園 stands under the name ハナゾノ in the general corpus
         for r in csv.DictReader(open(C.p('manifest', 'ja_read_as_names.tsv'), encoding='utf-8'), delimiter='\t'):
             w, k = r['word'], r['name']
             if int(r['uses_as_name']) > int(r['uses_as_word']) and k in out:
                 a = out.get(w, (0, 'absent', False)); out[w] = (a[0] + out[k][0], out[k][1] if out[k][0] > a[0] else a[1], a[2])
+    if L == 'ja':
+        # (12-27) 炎 (honō, flame) has a row as a noun and one as a suffix (-en), about as frequent: the general corpus cannot say which it is.
+        # Where a word has rows of both kinds, the base's own uses decide (sounds.py, 'part of speech'). The mark of the most frequent row
+        # had set aside 炎, 目 (me, eye), 家 (ie, house), 店 (mise, shop), 鋼 (hagane, steel) and some 40 other nouns.
+        meant = {r['word'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'ja_content_words.tsv'), encoding='utf-8'), delimiter='\t')}
+        for w in (both_ja & out.keys()) | (meant & out.keys()): out[w] = out[w][:2] + (False,)
     for w in SETASIDE_EXTRA.get(L, ()): out[w] = (out.get(w, (0, 'cannot tell'))[0], out.get(w, (0, 'cannot tell', False))[1], True)
     return out
 # (new, 12-26) No keywords, so not counted among the words with a content meaning (rulebook 5.9a: "Interjections and other

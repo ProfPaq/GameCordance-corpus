@@ -1,0 +1,285 @@
+written	read_as	before	after	english	counts_as	joins
+せい	生		^なる		聖	0
+せい	星		^なる		聖	0
+せい	性		^なる		聖	0
+せい	正		^なる		聖	0
+せい	生		^が$		精	0
+せい	星		^が$		精	0
+せい	性		^が$		精	0
+せい	性	ガラス$|コーポレーション$|カンパニー$			製	0
+せい	生				所為	0
+せい	星				所為	0
+せい	性				所為	0
+しょう	性		^(?:が|も)$		仕様	0
+しょう	証		^(?:が|も)$		仕様	0
+しょう	章		^(?:が|も)$		仕様	0
+しょう	勝		^(?:が|も)$		仕様	0
+しょう	将		^(?:が|も)$		仕様	0
+しょう	正		^(?:が|も)$		仕様	0
+しょう	賞		^(?:が|も)$		仕様	0
+しょー	性		^(?:が|も)$		仕様	0
+しょー	証		^(?:が|も)$		仕様	0
+しょー	章		^(?:が|も)$		仕様	0
+しょー	勝		^(?:が|も)$		仕様	0
+しょー	将		^(?:が|も)$		仕様	0
+しょー	正		^(?:が|も)$		仕様	0
+しょー	賞		^(?:が|も)$		仕様	0
+しょうー	性		^(?:が|も)$		仕様	0
+しょうー	証		^(?:が|も)$		仕様	0
+しょうー	章		^(?:が|も)$		仕様	0
+しょうー	勝		^(?:が|も)$		仕様	0
+しょうー	将		^(?:が|も)$		仕様	0
+しょうー	正		^(?:が|も)$		仕様	0
+しょうー	賞		^(?:が|も)$		仕様	0
+しょう	章				-	0
+しょう	勝				-	0
+しょー	章				-	0
+しょー	勝				-	0
+ふ	負		^が$	pathetic|worthless|disappoint|useless|shame|apolog|weak	腑甲斐無い	2
+ふ	歩		^が$	pathetic|worthless|disappoint|useless|shame|apolog|weak	腑甲斐無い	2
+ふ	不		^が$	pathetic|worthless|disappoint|useless|shame|apolog|weak	腑甲斐無い	2
+ふ	不				-	0
+ふ	歩				-	0
+ふ	負				-	0
+ふ	二				-	0
+む	無				-	0
+む	夢				-	0
+ぶ	部		^(?:を|に)$	fight	武	0
+ぶ	部				-	0
+ぶ	不				-	0
+おお	大		^(?:まちがい|むかし|たき|かみ|ぶたい|あわて|よろこび|いそぎ|だすかり|もり|あめ|ゆき|なみ|きな|さわぎ|うそ|うみ)		大	0
+おお	大				おお	0
+おお	オオ				おお	0
+ほら	洞			!cave|cavern|hollow|burrow|den\b	ほら	0
+ほれ	掘る			!\bdig|dug|burrow|excavat	-	0
+はい	灰		^(?:ない|なかっ|なく|ねえ|ねぇ|ません)		-	0
+はい	灰			!ash|soot|volcan	-	0
+はいが	灰			!ash|soot|volcan	-	0
+はい	肺			!lung|breath|lose|lost	はい	0
+はい	敗			!lung|breath|lose|lost	はい	0
+から	空				-	0
+ちゃ	茶	^(?!お$)			-	0
+わ	輪		^たち		私	0
+わ	輪			!\bring|circle|wheel|hoop|link	-	0
+けん	ケン				-	0
+けえ	濃い				-	0
+ちる	散る			^(?!.*(?:leaves|petal|scatter|fall))	-	0
+さい	最	(?:る|た|の|この|その)$			際	0
+さい	最				-	0
+さい	際	^(?!.*(?:る|た|の|この|その)$)			-	0
+ちょ	ちょ		^び		チョビン	2
+ちょ	一寸		^び		チョビン	2
+かん	完		^きわま		感	0
+かん	完				-	0
+ほん	掘る				-	0
+けろ	蹴る				-	0
+せん	線	^(?!いい$)		!\blines?\b|ray|beam|wire|stripe	-	0
+てろ	照る				-	0
+じっ	十				-	0
+うろ	売る				-	0
+うりゃ	売る				-	0
+うりゃー	売る				-	0
+うりゃあ	売る				-	0
+はっ	八				-	0
+む	無				-	0
+は	派				-	0
+は	坡				-	0
+は	班				-	0
+は	波			!wave|surf|pulse	-	0
+は	葉			!lea(?:f|ves)	-	0
+は	刃			!blade|edge|sword|knife|scythe	-	0
+は	歯			!t(?:oo|ee)th|fang|\bbit|jaw|chomp|gum	-	0
+やおや	八百屋	お$			-	0
+ろ	炉				-	0
+ろか	濾過				-	0
+ご	後		^(?:ゆっくり|じゃ|ざ|らん|よう|り)		-	0
+ご	語	^$|ご$|ー$|ん$			-	0
+さん	三	^$		!three|third|trio|triple	-	0
+つめ	爪	^(?:|の|は|を|に|と|が|この|その|まだ)$		!claw|nail|talon|hoo(?:f|ves)	-	0
+あら	粗い			!rough|coarse	あら	0
+がち	勝ち			!\bwin|\bwon\b|victor	がち	0
+おっ	伯父		^しゃ		-	0
+ねぇ	姉	^(?!お$)	^(?!さ|ち|ね|た|じゃ)	!sister|\bsis\b|\bma'am|\bmiss\b	ねえ	0
+ねえ	姉	^(?!お$)	^(?!さ|ち|ね|た|じゃ)	!sister|\bsis\b|\bma'am|\bmiss\b	ねえ	0
+しゃ	者	^$|っ$|よろ$|てい$|ヴィーナス$|しゃ$			-	0
+ごご	午後			!afternoon|noon|p\.?m|evening	-	0
+せ	背			!\bback|height|\btall|spine|short	-	0
+もう	猛		^(?!とっくん|ダッシュ|スピード|れんしゅう|こうげき|べんきょう|アタック|しゅう|れつ|プッシュ|チャージ|どく)	!fierce|furious|intens|ferocious	もう	0
+い	異				-	0
+い	意				-	0
+り	裏				-	0
+ず	図			!map|chart|diagram|drawing|figure	-	0
+ざ	座			!seat|throne|place	-	0
+だも	梻				-	0
+き	期				-	0
+〇	零				-	0
+いん	員	^(?!しんぱん|かかり|けんきゅう|かいしゃ|てん|しょく|だん)			-	0
+はん	半		^じゅうりょく		反重力	1
+はん	半		^(?!ズボン|ダース|ぶん|とし|にち|つき)		-	0
+はん	班				-	0
+くそう	臭い				糞	0
+おおお	覆う				-	0
+いない	以内	^(?!じかん|びょう|ふん|ぷん|時間|分|秒|日|にち|ターン|メートル|回)			-	0
+ごめ	米				御免	0
+こ	小		^(?!がら|ばしり|ばかり|いき)		-	0
+が	画				-	0
+やーん	遣る				-	0
+す	素				-	0
+うぅーん	運				-	0
+う	雨				-	0
+ようよう	漸う				-	0
+ほ	保				-	0
+ぶく	服				-	0
+び	美				-	0
+はねー	羽根				-	0
+のこ	鋸			!\bsaw	-	0
+どーゆー	同友				-	0
+し	死			!\bdie|dying|death|dead|kill|fatal	-	0
+ぎょ	魚				-	0
+うお	魚			!fish	-	0
+うおぉぉ	魚			!fish	-	0
+イタ	板				-	0
+はは	母			!mother|\bmom|\bmum	-	0
+だね	種			!seed	-	0
+しょ	書				-	0
+しょ	初				-	0
+おい	伯父				-	0
+むきー	向き				-	0
+ほろ	幌				-	0
+ほろ	掘る				-	0
+じ	自				-	0
+いっか	一家	^$|ま$|まっ$		!family|clan|household	-	0
+じーん	寺院				-	0
+おっ	億			!million|billion	-	0
+ダナ	棚				-	0
+しとら	湿る				-	0
+めー	名				-	0
+の	幅				-	0
+しい	敷く	^ただ			-	0
+かいな	腕			!\barm	-	0
+くれる	暮れる			\bgiv|gave|lend|help|\blet\b	-	0
+ども	友				-	0
+ふうん	不運				-	0
+おーす	押す				-	0
+おーっす	押す				-	0
+どりゃ	取る				-	0
+どりゃ	とる				-	0
+どりゃー	取る				-	0
+どりゃー	とる				-	0
+とりゃ	取る				-	0
+とりゃ	とる				-	0
+とりゃー	取る				-	0
+とりゃー	とる				-	0
+ひぃー	日				-	0
+がっ	月				-	0
+ガツ	月				-	0
+げ	下				-	0
+うきゃ	憂い				-	0
+かと	かっと				-	0
+ほい	其れ				-	0
+くれー	黒い			!black	-	0
+こは	請う	こ$			-	0
+せー	正		^の		-	0
+あい	合い	くださ$			-	0
+くり	繰り	ひっ$|ゆ$|じーっ$			-	0
+び	日			!day|sun|birth	-	0
+ばり	針			!needle|spike|pin	-	0
+へ	屁			!fart|gas|wind	-	0
+かけ	欠ける	が$	^て$	\brun|\bran\b|rush|dash	駆ける	0
+かけ	欠ける			!chip|crack|broken|fragment|missing|incomplete|lack	掛ける	0
+だき	滝	^(?!いて$|て$)		!fall|cave	頂く	0
+しゅ	手	だま$|おおだま$			種	0
+しゅ	手			!hand	-	0
+み	未		^まもり		身	0
+み	未				-	0
+おかし	侵す		^(?:し|いたし)$		貸す	0
+おかし	侵す			candy|candies|sweets|snack|have one|want one|\bone\b	菓子	0
+おかし	侵す	を$			犯す	0
+やす	ヤス	メガ$			安い	0
+くだら	下る		^(?:ない|な|なく|なかっ|なきゃ|なけれ|ねえ|ねぇ|ねー|ぬ|ん|なさ|なさそう|ず|ー)		下らない	0
+つまら	詰まる		^(?:ない|な|なく|なかっ|なきゃ|なけれ|ねえ|ねぇ|ねー|ぬ|ん|なさ|なさそう|ず|ー)		詰まらない	0
+つまん	詰まる		^(?:ない|な|なく|なかっ|なきゃ|なけれ|ねえ|ねぇ|ねー|ぬ|ん|なさ|なさそう|ず|ー)		詰まらない	0
+詰まら	詰まる		^(?:ない|な|なく|なかっ|なきゃ|なけれ|ねえ|ねぇ|ねー|ぬ|ん|なさ|なさそう|ず|ー)		詰まらない	0
+たまら	堪る		^(?:ない|な|なく|なかっ|なきゃ|なけれ|ねえ|ねぇ|ねー|ぬ|ん|なさ|なさそう|ず|ー)		堪らない	0
+たまん	堪る		^(?:ない|な|なく|なかっ|なきゃ|なけれ|ねえ|ねぇ|ねー|ぬ|ん|なさ|なさそう|ず|ー)		堪らない	0
+堪ら	堪る		^(?:ない|な|なく|なかっ|なきゃ|なけれ|ねえ|ねぇ|ねー|ぬ|ん|なさ|なさそう|ず|ー)		堪らない	0
+すま	済む	^(?!(?:気|き|きが|が|は|では|じゃ|に|だけで|と|も)$)	^(?:ない|な|なく|なかっ|なきゃ|なけれ|ねえ|ねぇ|ねー|ぬ|ん|なさ|なさそう|ず|ー)		済まない	0
+済ま	済む	^(?!(?:気|き|きが|が|は|では|じゃ|に|だけで|と|も)$)	^(?:ない|な|なく|なかっ|なきゃ|なけれ|ねえ|ねぇ|ねー|ぬ|ん|なさ|なさそう|ず|ー)		済まない	0
+すま	済む		^(?:ない|な|なく|なかっ|なきゃ|なけれ|ねえ|ねぇ|ねー|ぬ|ん|なさ|なさそう|ず|ー)	sorry|apolog|excuse|forgiv|pardon|thank|appreciat|regret|shame	済まない	0
+済ま	済む		^(?:ない|な|なく|なかっ|なきゃ|なけれ|ねえ|ねぇ|ねー|ぬ|ん|なさ|なさそう|ず|ー)	sorry|apolog|excuse|forgiv|pardon|thank|appreciat|regret|shame	済まない	0
+すみ	済む		^ませ		済まない	0
+すい	済む		^ませ		済まない	0
+済み	済む		^ませ		済まない	0
+あざ	字		^(?:っス|っす|ー|ざ)		有り難う	0
+人型	人形				人型	0
+鑑	鏡				鑑	0
+隙	暇				隙	0
+推し	押す				推し	0
+推す	押す				推す	0
+推さ	押す				推す	0
+推せ	押す				推す	0
+推そ	押す				推す	0
+強き	強気				強い	0
+赫	赤		^月		赫月	1
+討つ	打つ				討つ	0
+討ち	打つ				討つ	0
+討っ	打つ				討つ	0
+討た	打つ				討つ	0
+討て	打つ				討つ	0
+まじない	呪い				まじない	0
+まじない	呪う				まじない	0
+まじか	間近			!\bnear|close|approach|\bsoon|almost	まじ	0
+にくい	憎い	(?:り|え|け|き|し|み|れ|せ|べ|て)$		!hate|darn|rascal|devil	難い	0
+キテル	来る				着る	0
+主に	主に			master|owner|\blord	主	0
+まさしく	正しく				まさしく	0
+なさ	成す		^れ		為さる	0
+もっとも	最も	(?:ぜ|ね|よ|だ|が|な|わ|ぞ|す|た|い|の|か)$|^$		!\bmost\b|\w+est\b|ultimate|\btop\b|\bbest\b	尤も	0
+なっ	鳴る	(?:が|の|も|は)$		^(?!.*(?:grumbl|rumbl|\bring|sound|growl)).*(?:berr|tree|fruit|\bcrop|ripen)	生る	0
+なる	鳴る	(?:が|の|も|は)$		^(?!.*(?:grumbl|rumbl|\bring|sound|growl)).*(?:berr|tree|fruit|\bcrop|ripen)	生る	0
+なり	鳴る	(?:が|の|も|は)$		^(?!.*(?:grumbl|rumbl|\bring|sound|growl)).*(?:berr|tree|fruit|\bcrop|ripen)	生る	0
+まい	巻く			water|spray|scatter|sprinkl|soil|mulch|\bsow|seed|spread|fertiliz|\breap|\bsand	撒く	0
+まく	巻く			water|spray|scatter|sprinkl|soil|mulch|\bsow|seed|spread|fertiliz|\breap|\bsand	撒く	0
+まき	巻く			water|spray|scatter|sprinkl|soil|mulch|\bsow|seed|spread|fertiliz|\breap|\bsand	撒く	0
+まか	巻く			water|spray|scatter|sprinkl|soil|mulch|\bsow|seed|spread|fertiliz|\breap|\bsand	撒く	0
+まけ	巻く			water|spray|scatter|sprinkl|soil|mulch|\bsow|seed|spread|fertiliz|\breap|\bsand	撒く	0
+まこ	巻く			water|spray|scatter|sprinkl|soil|mulch|\bsow|seed|spread|fertiliz|\breap|\bsand	撒く	0
+ばん	晩			!night|evening|dinner|supper	番	0
+たて	盾	(?:り|し|え|み|き|れ|け|い|べ|せ|め)$		!shield	立て	0
+いき	意気	カイナ$|キナギ$|シティ$|タウン$|じま$			行き	0
+いき	意気	むしの$|の$		\bbug|breath|last leg	息	0
+いき	意気	て$|お$	^(?:な|なん)		-	0
+すん	澄む	何$|なに$			-	0
+すん	澄む		^だ	!clear|unclouded|\bpure|serene	済む	0
+かわら	川原			brick|tile	瓦	0
+もっか	目下		^い		一回	1
+かい	下衣				甲斐	0
+がい	買い				甲斐	0
+なまっ	訛る			!accent|dialect|drawl|twang	鈍る	0
+なまる	訛る			!accent|dialect|drawl|twang	鈍る	0
+なまり	訛る			!accent|dialect|drawl|twang	鈍る	0
+いとも	最も				いとも	0
+いたい	致す				痛い	0
+むこう	無効			!invalid|\bvoid|nullif|no effect|negat|cancel|disqualif	向こう	0
+ばー	場		^(?:ちゃん|さん|さま)		婆	0
+じーっ	爺		^(?!ちゃん|さん|さま)		じっと	0
+きかさ	利かす				聞かす	0
+いただき	頂				頂く	0
+しよう	使用			!\buse|usage|using	-	0
+あみ	阿弥				編む	0
+きたへ	鍛える				北	0
+わらわ	童				妾	0
+だーく	抱く				ダーク	0
+アツ	アット				熱い	0
+ケツ	穴				尻	0
+きれー	切れ				綺麗	0
+ブチ	縁				斑	0
+がた	形	(?:あなた|あんた|みなさま|さま|みなさん|様|せんせい)$			方	0
+くだ	管		^(?:せえ|せー|せぇ|さ|せい)		下さる	0
+たより	頼る	お$			便り	0
+せんせい	先制		^(?!こうげき|攻撃|の?つめ)		先生	0
+よく	浴				良い	0
+ヒカリ	光		^(?:くん|を)$		ヒカリ	0
+ひかり	ヒカリ				光	0
+ウマ	馬		^(?:み|い|く|か|さ|そ)		旨い	0
+くそう	臭い				くそ	0

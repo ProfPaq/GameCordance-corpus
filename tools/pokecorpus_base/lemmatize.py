@@ -74,6 +74,8 @@ def byline(raw, flag, t, toks, i):
     if LANG == 'fr':
         if raw == 'nouvelles': return 'nouvelle' if re.search(r'\bnews\b', en) else 'nouveau'       # (new, 12-27) news, or new
         if raw in ('aura', 'auras'): return 'aura' if 'aura' in en else 'avoir'
+        if raw == 'copieuse': return 'copieur' if 'copycat' in en else 'copieux'                    # (new, 12-27) la Copieuse, the Copycat
+        if raw == 'donna': return 'donna' if 'nessa' in en or flag & 1 and i else 'donner'           # (new, 12-27) Donna, Nessa
         if raw in ('blanche', 'blanches'): return 'blanche' if 'whitney' in en or flag & 1 and raw == 'blanche' and not _WHITE.search(en) else 'blanc'
         if raw in ('élevé', 'élevée', 'élevés', 'élevées', 'elevé', 'elevée', 'elevés'): return 'élever' if en and not _HIGH.search(en) else 'élevé'
     return None
@@ -90,9 +92,10 @@ def after_digit(text, toks):
         if k < 0: out.append(False); continue
         out.append(k > 0 and (text[k - 1].isdigit() or text[k - 1] in '°%')); pos = k + len(s)
     return out
-import spellings as SP, hyphens, twoforms as TF
+import spellings as SP, hyphens, twoforms as TF, notwords as NW
+REPEATS = {}
 SPLIT = collections.defaultdict(lambda: {'low': collections.Counter(), 'cap': collections.Counter()})
-BYLINE = {'de': {'weiß', 'weiss', 'geschickt', 'krieg', 'liebe'}, 'en': {'rose'}, 'fr': {'nouvelles', 'aura', 'auras', 'blanche', 'blanches', 'élevé', 'élevée', 'élevés', 'élevées'}}[LANG] | TF.FORMS[LANG]
+BYLINE = {'de': {'weiß', 'weiss', 'geschickt', 'krieg', 'liebe'}, 'en': {'rose'}, 'fr': {'nouvelles', 'copieuse', 'donna', 'aura', 'auras', 'blanche', 'blanches', 'élevé', 'élevée', 'élevés', 'élevées'}}[LANG] | TF.FORMS[LANG]
 REF = SP.reference(LANG, vocab)
 HY = hyphens.Hyphens(LANG, vocab, lem, (lambda w: SP.verb_pronoun(w, lem, REF)) if LANG == 'fr' else (lambda w: None))
 CAPS_PL = re.compile(r'[A-ZÄÖÜ]{2,}s')
@@ -118,11 +121,13 @@ for g in games:
             nm = pokename(raw) if len(raw) >= 3 and '-' not in raw else None
             if nm: forms.append(nm); fixes[i] = 'name'; continue
             by = byline(raw, flag, M[uid], toks, i)
-            if by is None and two: by = TF.decide(LANG, toks, i, start[i] if start else False, M[uid])
+            if by is None and two: by = TF.decide(LANG, toks, i, start, M[uid])
             if by is not None:
                 forms.append(by); fixes[i] = 'line'; continue
             if LANG == 'de' and raw == 'klauen' and cap.get(raw, 0) >= 0.5:
                 L = 'klaue'; fixes[i] = 'klauen'
+            elif s in ('S', 'AI') and (LANG, s) in (('de', 'S'), ('en', 'AI')) and not (i and toks[i - 1][0].isupper() and len(toks[i - 1][0]) > 1):
+                L = raw                                                            # 2S, a floor (Stock), no 's; the AI, no form of be
             else:
                 L = lem(raw)
                 L = raw if L is None else L
@@ -140,7 +145,7 @@ for g in games:
                     if nw is None: L = ''; fixes[i] = 'fix5-drop'
                     else: L = nw; fixes[i] = 'fix5'
             elif L in DIG and digit is not None and digit[i]:
-                nw = DIG[L]
+                nw = DIG[L] if L != 'f' or 'degree' in _low(M[uid].get('en')) or '°' in M[uid].get('en', '') else L      # 10 degrees F; 1F is a floor
                 if nw is None: L = ''; fixes[i] = 'fix5-drop'
                 else: L = nw; fixes[i] = 'fix5'
             elif L in GEN and not lem.settled(raw) and raw not in LF.GENERAL_NOT_FROM.get((LANG, L), ()) and raw in LF.GENERAL_ONLY_FROM.get((LANG, L), {raw}):
@@ -154,6 +159,8 @@ for g in games:
         if HY.REP:
             for i, L in enumerate(forms):
                 if L in HY.REP and not toks[i][2]: forms[i] = HY(L); fixes.setdefault(i, 'hyphen')
+        rep = NW.apply(LANG, C.restored(mids[uid], LANG, M[uid].get(LANG, '')), toks, forms, fixes, also, lem)
+        if rep: REPEATS[uid] = rep
         for c in fixes.values(): stats[c] += 1
         for i, t in enumerate(toks):
             if t[1] in BYLINE and not t[2] and forms[i]: SPLIT[t[1]]['cap' if t[3] & 1 else 'low'][forms[i]] += 1
@@ -164,5 +171,7 @@ for g in games:
 q = C.p('forms', LANG, '_map.pkl')
 with open(q + '.tmp', 'wb') as fh: pickle.dump({w: HY(HY.lemma(w)) for w in vocab}, fh, protocol=5)
 os.replace(q + '.tmp', q)
+with open(C.p('forms', LANG, '_repeats.pkl'), 'wb') as fh: pickle.dump(REPEATS, fh, protocol=5)
 with open(C.p('forms', LANG, '_split.pkl'), 'wb') as fh: pickle.dump({w: {k: dict(v) for k, v in x.items()} for w, x in SPLIT.items()}, fh, protocol=5)
+print(LANG, 'not words', dict(NW.stats))
 print(LANG, dict(stats), 'spellings with and without a hyphen joined', len(HY.REP), flush=True)

@@ -58,12 +58,14 @@ def votes(raw, lines):
     return sum(bool(t and rx.search(t)) for rx, t in zip(SHOWS[raw], (lines.get('fr'), lines.get('de'), lines.get('ja') or lines.get('ja-Hrkt'))))
 _END = re.compile(r'[.!?…:;„“”"»«()\[\]–—♪♥☆★~*•・|/]|\s-\s')
 def starts(text, toks):
-    """For each token: does a sentence begin with it (or may it, after a colon or a quotation mark)? Told by the marks before the token."""
+    """For each token: does a sentence begin with it (or may it, after a colon or a quotation mark)? Told by the marks before the token.
+    2: it does, and a colon follows it (Tipp: …, Stimme: …, a label, so a noun)."""
     out, pos = [], 0
     for j, t in enumerate(toks):
         k = text.find(t[0], pos)
         if k < 0: out.append(True); continue
-        out.append(j == 0 or bool(_END.search(text[pos:k]))); pos = k + len(t[0])
+        b = j == 0 or bool(_END.search(text[pos:k])); pos = k + len(t[0])
+        out.append(2 if b and text[pos:pos + 1] == ':' else b)
     return out
 def _en(raw, toks, i, lines):
     r = lambda j: toks[j][1] if 0 <= j < len(toks) else ''
@@ -93,7 +95,7 @@ def _fr(raw, toks, i):
     if rule == 'ant-own': return None
     if (n in OBJ or n in WEAK) and p not in DET and p not in ETRE and p not in DEG: return v
     return v if rule == 'ant-verb' and p not in DET and p not in ETRE and p not in DEG else None
-def _de(raw, toks, i, start, lines):
+def _de(raw, toks, i, start, nstart, lines):
     s = toks[i][0]; low = not s[:1].isupper()
     r = lambda j: toks[j][1] if 0 <= j < len(toks) else ''
     if raw == 'heiße': return 'heißen' if 'ich' in (r(i - 1), r(i + 1)) else 'heiß'
@@ -101,15 +103,25 @@ def _de(raw, toks, i, start, lines):
         return 'fallen' if low and lines and re.search(r'\b(?:fell|fall(?:s|en|ing)?|dropp?(?:ed|s)?|collapsed)\b', (lines.get('en') or '').lower()) else 'gefallen'
     if raw == 'weise' : return ('weisen' if r(i - 1) == 'ich' or r(i + 1) in ('dich', 'sie', 'ihn', 'euch', 'darauf') else 'weise') if low else 'weise'
     lo, up, rule = TABLE['de'][raw]
+    if rule.startswith('english:'):                                  # hier gewohnt (lived here); das bin ich gewohnt (used to it)
+        return up if lines and re.search(rule[8:], (lines.get('en') or '').lower()) else lo
+    if rule.startswith('name:'):                                     # Violette (Jacinthe), violette Blüten
+        return up if not low and (re.search(rule[5:], lines.get('en') or '', re.I) if lines and lines.get('en') else not start) else lo
     if low: return lo
     if len(s) > 1 and s.isupper(): return None
-    if rule == 'adjective': return lo if i + 1 < len(toks) and toks[i + 1][0][:1].isupper() else up          # Weite Wüste; das Weite suchen
+    nxt = i + 1 < len(toks) and toks[i + 1][0][:1].isupper() and not nstart
+    if rule == 'adjective': return lo if nxt else up          # Weite Wüste; das Weite suchen
+    if start == 2 and rule != 'infinitive': return up         # Tipp: …
+    if rule == 'start-low': return lo if start else up        # wegen, all, haut: words that begin sentences; der Weg, das All, die Haut do not alone
+    if rule == 'start-adjective': return lo if start and nxt else up
     if start: return lo if rule == 'infinitive' or r(i + 1) in (PRON if raw in PAST else VERB_AFTER) else up
     return lo if rule == 'infinitive' and r(i - 1) in INF_BEFORE else up
-def decide(lang, toks, i, start=False, lines=None):
+def decide(lang, toks, i, start=None, lines=None):
     """The dictionary form the words beside token i show, or None (the form's usual one). toks: (surface, raw, part of speech or kind, flag);
-    start: a sentence may begin with the token (German); lines: the message in the other languages, if there is one."""
+    start: the list of starts() (German); lines: the message in the other languages, if there is one."""
     raw = toks[i][1]
     if raw not in FORMS.get(lang, ()): return None
     if lang == 'en': return (EN_NOUN if _en(raw, toks, i, lines) else EN)[raw]
-    return _fr(raw, toks, i) if lang == 'fr' else _de(raw, toks, i, start, lines)
+    if lang == 'fr': return _fr(raw, toks, i)
+    st = start[i] if start else False; ns = start[i + 1] if start and i + 1 < len(toks) else True
+    return _de(raw, toks, i, st, ns, lines)

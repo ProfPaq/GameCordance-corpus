@@ -1,0 +1,19 @@
+game	messages	text	kind	why
+UNITE	.		system	shop, event, account and settings messages; UNITE has no story text
+TCGPocket	POKESPEC_		names	the data line of a card: number, category, height, weight
+TCGPocket	\.(ATTACK|ABILITY|TRAINER)_DESC_		ability	rules text of a card
+TCGPocket	MISSION_DESC_ACTIVITY_|\.NEWS_|PACK_NAME|PeripheralGoods|MACRO_		system	missions, notices, names of packs and goods
+Sleep	MD_event_item_packs|EventBonusList|MD_BannerPopupText|LocalNotification_GROUP		system	shop bundles, event bonuses, news, notifications of the telephone
+Sleep	md_cooking_foods_name_		names	names of dishes
+HOME	topics_contents		description	collections to fill, each with a description
+Bank	^bank\.(58|60)\.		dex	Pokédex entries of Sun and Moon
+RubySapphire	^rs\.common\.strings2\.		system	link, record and menu messages
+Stadium	^stad\.11\.		move	move descriptions
+Stadium	^stad\.12\.	PP/	names	the data of a TM's move
+Stadium	^stad\.12\.		item	item descriptions
+Stadium	^stad\.(0|28|29|43|44)\.		system	Game Pak check, controls of the mini-games, the photo album
+Stadium	^stad\.23\.		description	places of Stadium
+Stadium2	^stad2\.11\.	PP/	names	the data of a TM's move
+Stadium2	^stad2\.(9|11)\.		item	item descriptions
+Stadium2	^stad2\.50\.		system	rules and scores of the mini-games
+Stadium2	^stad2\.69\.		battle	battle and evolution messages

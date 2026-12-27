@@ -3,7 +3,9 @@ spéciale beside spécial, shelves under shelve; and dictionary forms that are n
 the inflected forms that go to different dictionary forms, the dictionary forms that are themselves an inflected form of another one, and
 the word forms that the word lists have as a dictionary form of their own; all read. Nouns and adjectives of one spelling stay as they were
 (Tiefe and tief, partie and parti). Adds to inputs/word_forms_<lang>.tsv. Usage: cons6.py [-n] (after de5.py, on a built base)
-WORDS: every form filed under the first word goes to the second; FORMS: single word forms."""
+WORDS: every form filed under the first word goes to the second; FORMS: single word forms. The last ones were found by comparing how each form
+of a word is translated with how its other forms are (fällt, falls, had stood under fällen, to fell; Kalos under a word kalo), and by
+listing the dictionary forms that the texts themselves never have."""
 import csv, os, pickle, re, sys, collections, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import config as C
@@ -17,7 +19,7 @@ WORDS['en'] = _d("""lense>lens shelve>shelf thieve>thief mimick>mimic calve>calf
  hurray>hooray hurrah>hooray hullo>hello hallo>hello deja>déjà
  clubmates>clubmate showoffs>showoff ghosties>ghostie hotelmates>hotelmate kneepads>kneepad eyestalks>eyestalk moondials>moondial lunks>lunk phytoncides>phytoncide
  noncelebrities>noncelebrity brainspaces>brainspace pickax>pickaxe darndest>darn darest>dare interfererererererere>interfere""")
-FORMS["en"] = _d("""specie>species lay>lay psyched>psych outskirt>outskirts shears>shear justys>justy prologues>prologue condominums>condominium belay>belay ora>ora tamer>tamer judg>judge shelved>shelve shelve>shelve thieving>thieve thieve>thieve""")
+FORMS["en"] = _d("""duking>duking somek>somek jes>jes media>media specie>species lay>lay psyched>psych outskirt>outskirts shears>shear justys>justy prologues>prologue condominums>condominium belay>belay ora>ora tamer>tamer judg>judge shelved>shelve shelve>shelve thieving>thieve thieve>thieve""")
 WORDS['fr'] = _d("""spéciale>spécial certains>certain défensive>défensif offensive>offensif dorsale>dorsal caudale>caudal verticale>vertical horizontale>horizontal
  maximale>maximal initiale>initial interdimensionnelle>interdimensionnel joyeuse>joyeux explosive>explosif agressive>agressif patronne>patron partners>partner
  fertipousses>fertipousse fertihumides>fertihumide fertistables>fertistable fertiglus>fertiglu mystécristaux>mystécristal voltazélites>voltazélite
@@ -36,7 +38,9 @@ WORDS['fr'] = _d("""spéciale>spécial certains>certain défensive>défensif off
  mentore>mentor couturière>couturier chienne>chien extrasensorielles>extrasensoriel antérieurs>antérieur boguée>bogué roulante>roulant taillante>taillant
  rotative>rotatif courante>courant gé-niale>gé-nial bienvenue>bienvenu ados>ado labs>lab tags>tag tips>tip egos>ego noobs>noob blobs>blob pouets>pouet
  court-circuite>court-circuiter court-circuité>court-circuiter zolis>zoli zolie>zoli zolies>zoli chtite>chtit""")
-FORMS['fr'] = _d("""avant-première>avant-première avant-premières>avant-première balai-brosse>balai-brosse bien-fondé>bien-fondé caresse-joue>caresse-joue chassé-croisé>chassé-croisé
+FORMS['fr'] = _d("""argenta>argenta amarree>amarrée maria>maria melo>melo angeline>angeline trov>trov ondes-sur-mer>ondes-sur-mer auffrac-les-congères>auffrac-les-congères leo>léo memoria>mémoria alizee>alizée alizée>alizée
+ levy>lévy serena>séréna jerome>jérôme irene>irène kevin>kévin cuiller>cuillère cuillers>cuillère baille>bâiller ailes-royales>aile-royale fesait>faire
+ avant-première>avant-première avant-premières>avant-première balai-brosse>balai-brosse bien-fondé>bien-fondé caresse-joue>caresse-joue chassé-croisé>chassé-croisé
  chassés-croisés>chassé-croisé ci-jointes>ci-joint ci-joint>ci-joint code-barres>code-barres compte-rendu>compte-rendu comptes-rendus>compte-rendu contre-la-montre>contre-la-montre coordon-né>coordonné
  croque-croque>croque-croque cueilleur-né>cueilleur-né nageur-né>nageur-né douce-amère>doux-amer as-tu-vu>as-tu-vu de-la-mort-qui-tue>de-la-mort-qui-tue république-unie>république-unie
  sauf-conduit>sauf-conduit saltimbanque-né>saltimbanque-né saltimbanques-nés>saltimbanque-né sous-entendus>sous-entendu sous-entendu>sous-entendu pièce-jointe>pièce-jointe pièces-jointes>pièce-jointe pêle-mêle>pêle-mêle
@@ -71,7 +75,11 @@ FORMS['fr'] = _d("""avant-première>avant-première avant-premières>avant-premi
  surkiffe>surkiffer surmotivés>surmotivé cornaque>cornaquer enjaille>enjailler purpurine>purpurin streame>streamer drupéoles>drupéole phytoncides>phytoncide nigiris>nigiri maturés>maturé
  fusionnels>fusionnel émédaillé>médailler embenés>embêter
  abîme>abîme abime>abîme eleve>élève pêcha>pêcha pecha>pêcha épice>épice epice>épice""")
-WORDS['de'] = _d("""kühlend>kühlen vibrierend>vibrieren wehklagend>wehklagen joggend>joggen skatend>skaten gierend>gieren gellend>gellen herannahend>herannahen lohend>lohen läuternd>läutern leerend>leeren verwesend>verwesen schwindelnd>schwindeln
+WORDS['de'] = _d("""multiplen>multipel multiple>multipel kamerakäuze>kamerakauz rankenhieben>rankenhieb herbstfarben>herbstfarbe pastellhaarfarben>pastellhaarfarbe illumina-megaletten>illumina-megalette illumina-ultragigaletten>illumina-ultragigalette intergalaktische>intergalaktisch
+ mitgliedschaftsspezifische>mitgliedschaftsspezifisch hightech-monitoren>hightech-monitor effektmimen>effektmime drachenklauen>drachenklaue giftklauen>giftklaue stahlklauen>stahlklaue attacken-type>attacken-typ megakrasse>megakrass
+ holowear-sammelboni>holowear-sammelbonus ba-sisordens>basisorden pokémon-schutzaktionen>pokémon-schutzaktion pokémon-schutzprojekts>pokémon-schutzprojekt pokémon-schutzverbände>pokémon-schutzverband
+ sinnoh-tanzwettbewerbs>sinnoh-tanzwettbewerb spitzenmäßige>spitzenmäßig stadtbauskills>stadtbauskill superwasserdüsenfälle>superwasserdüsenfall team-star-absatzschuhe>team-star-absatzschuh
+ kühlend>kühlen vibrierend>vibrieren wehklagend>wehklagen joggend>joggen skatend>skaten gierend>gieren gellend>gellen herannahend>herannahen lohend>lohen läuternd>läutern leerend>leeren verwesend>verwesen schwindelnd>schwindeln
  schneidend>schneiden knospend>knospen kündend>künden dreinblickend>dreinblicken einend>einen ermattend>ermatten fiepend>fiepen gleichend>gleichen grenzend>grenzen herumlungernd>herumlungern herumtollend>herumtollen piksend>piksen rockend>rocken
  rivalisierend>rivalisieren wetteifernd>wetteifern revitalisierend>revitalisieren terakristallisierend>terakristallisieren kaspernd>kaspern aufheiternd>aufheitern globale>global bunte>bunt unschlagbare>unschlagbar goldene>golden traumhafte>traumhaft pinke>pink verfügbare>verfügbar offene>offen saftige>saftig
  südliche>südlich schräge>schräg flache>flach bisherige>bisherig japanische>japanisch feierliche>feierlich innere>inner innerste>inner allgemeine>allgemein
@@ -115,7 +123,10 @@ WORDS['de'] = _d("""kühlend>kühlen vibrierend>vibrieren wehklagend>wehklagen j
  maloch>malochen lechz>lechzen zermahl>zermahlen zerschnippel>zerschnippeln zugucke>zugucken lufthol>luftholen unterstutze>unterstützen unterstutzen>unterstützen
  spieldate>spieldaten bilddatum>bilddaten anmessen>angemessen tüt>tüte georgie>georgien bedienstete>bediensteter untergebene>untergebener
  forschungsreisende>forschungsreisender leidtragende>leidtragender bedürftige>bedürftiger springbrunn>springbrunnen medaill>medaille""")
-FORMS['de'] = _d("""aufleveln>aufleveln aufzumischen>aufmischen dazwischenzufunken>dazwischenfunken dorthingelangen>dorthingelangen draufloszumalen>drauflosmalen einflauschen>einflauschen
+FORMS['de'] = _d("""fällt>fallen fällst>fallen hinunterfällst>hinunterfallen gelangen>gelangen gelangst>gelangen angelangst>angelangen bereiten>bereiten daten>daten sprachdaten>sprachdaten videodaten>videodaten selben>selbe herzens>herz
+ etikette>etikette nischt>nichts würdige>würdig behände>behände käpten>kapitän käpt>kapitän zurate>zurate tip>tipp fotto>foto kabus>kabu
+ kalos>kalos erzelingen>erzelingen emeritae>emeritae laven>laven dome>dome salvatore>salvatore norme>norme
+ aufleveln>aufleveln aufzumischen>aufmischen dazwischenzufunken>dazwischenfunken dorthingelangen>dorthingelangen draufloszumalen>drauflosmalen einflauschen>einflauschen
  hinunterzuzischen>hinunterzischen hierherzugelangen>hierhergelangen neuzuknüpfen>neuknüpfen einmuscheln>einmuscheln großgewachsene>großgewachsen dazuzählen>dazuzählen rausstarren>rausstarren
  steig>steigen überreife>überreif überreifen>überreif zwirbel>zwirbel gefallen>gefallen fur>für zuruck>zurück uber>über heruberwandern>herüberwandern spure>spüren rollläden>rollladen debut>debüt parfum>parfüm pokemon>pokémon crypto-pokemon>crypto-pokémon city-cafe>city-café
  bekannterweise>bekannterweise leichtfällt>leichtfallen drauffällt>drauffallen kühlgehalten>kühlhalten näherstanden>näherstehen näherzuziehen>näherziehen kampunfähigen>kampfunfähig umflechten>umflechten

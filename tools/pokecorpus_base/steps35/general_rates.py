@@ -12,7 +12,8 @@ taken apart and filed again:
   forms (laisse-moi) under the verb and the pronoun, as spellings.py has them;
 - a word form without a row (a gap of the tenth build: mit, selbst, fort and four more German words) counts as uses per million words;
 - everyday level and function-word mark come from the old row that gives the new word most of its rate; without a row the mark comes
-  from the list the general corpus itself uses (tools/keyness/funcwords.py). A word that gets most of its rate from a divided word form
+  from the list the general corpus itself uses (tools/keyness/funcwords.py), as it does for a word of that list whose old row is
+  another word's (mit stood under Mitte, middle). A word that gets most of its rate from a divided word form
   (below) keeps the marks of its own old row; without one its level is "cannot tell" (Bleibe must not be everyday because bleiben is).
 - (12-27) a word form that the base files under one word or another by the line (left, parti, weiß; lemmatize.py, twoforms.py) is divided as
   the base divides it, uses with and without a capital apart (_split.pkl): the general corpus has no lines to read, but it counts capitals.
@@ -22,6 +23,12 @@ import os, sys, csv, gzip, pickle, collections
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import config as C, forms as FM, apostrophes as AP, spellings as SP, funcwords, hyphens
 FUNC = {'en': funcwords.EN, 'fr': funcwords.FR, 'de': funcwords.DE}
+# (12-27) words with a meaning that the general corpus marks as function words, because a preposition, a pronoun or an ending is spelled like them:
+# German Kraft (power; kraft, by virtue of), Dank (thanks; dank, owing to), laut (loud; laut, according to), sicher (sure); French creux, somme, séjour
+CONTENT = {'en': set('outing ironwork quack kid'.split()), 'fr': set('creux somme séjour complément kid sir land angela kate walter'.split()),
+           'de': set('kraft dank danken laut sicher nah'.split())}
+# and function words that the general corpus files under another word: jeglicher (any), thyself
+FUNC['de'] = FUNC['de'] | {'jeglich'}; FUNC['en'] = FUNC['en'] | {'thyself'}
 for L in sys.argv[1:] or ['en', 'fr', 'de']:
     uses, caps = {}, {}
     with gzip.open(os.path.join(C.GC, f'word_forms_{L}.tsv.gz'), 'rt', encoding='utf-8') as f:
@@ -75,7 +82,9 @@ for L in sys.argv[1:] or ['en', 'fr', 'de']:
         if nu[w] < 40: continue
         o = max(part[w], key=lambda k: (part[w][k], k))
         if divided[w] > r / 2 and o != w: o = w
-        lv, fn = (rows[o][1], rows[o][2]) if o in rows else ('cannot tell', w in FUNC[L])
+        lv, fn = (rows[o][1], rows[o][2]) if o in rows else ('cannot tell', False)
+        if o != w: fn = False                                                       # another word's mark: wollen's for Wolle (wool)
+        fn = (fn or w in FUNC[L]) and w not in CONTENT[L]                           # mit stood under Mitte
         out.append((w, r, lv, fn))
     have = {w for w, *_ in out}
     for w, (r, lv, fn) in rows.items():       # pairs of words, and rows whose word forms are all under 5 uses

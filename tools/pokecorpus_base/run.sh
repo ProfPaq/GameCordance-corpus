@@ -17,6 +17,7 @@ for p in "ja en" "ja fr" "ja de" "ja ko" "en fr" "en de" "fr de"; do python3 ali
 for l in en fr de; do python3 sounds.py "$l"; done      # 2.2 interjections, cries and noises
 python3 kana_fix.py               # 1.2-1.3 misread kana, by the evidence of the other languages
 python3 ja_fixes.py               # 1.3-1.6 later fixes, compounds, split readings (reads the English cries)
+python3 fold_align.py             # 1.1 the links of lines that the file repeats, moved to the first copy
 python3 check_kana.py             # the list for the check of 1.3
 python3 sounds.py ja              # 2.2 the Japanese interjections, cries and noises
 python3 tables.py                 # the tables

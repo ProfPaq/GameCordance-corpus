@@ -18,6 +18,8 @@ lines, lore, Pokédex and item descriptions; leave out menus, settings, battle a
    is a name: at most four words (Japanese: 14 characters) and no sentence mark in any of its languages. These are the lists that stand inside
    a unit of dialogue: the six nicknames of every trainer's team in Stadium 2 (GOLAGE, REMORADY), menu choices, name choices,
    Pokédex categories (SEED), "no data", N/A.
+6. (new, 12-27) Some files of the applications and the Stadium games were read, and their kind set by hand (inputs/kinds_by_hand.tsv): the classifier
+   had taken the shop and event messages of UNITE and the data lines of TCG Pocket's cards for dialogue.
 
 Kinds: dex, move, item, ability, dialogue, description, names, system, battle. Story and lore: dex, item, dialogue,
 description. Output: <BUILD>/kinds/kinds.pkl.gz {uid: kind}; <BUILD>/manifest/kinds.tsv (one row per unit)."""
@@ -183,6 +185,21 @@ for key, L in UNITS.items():
         else: KIND[uid] = str(uk)
 print(collections.Counter(KIND.values()), flush=True)
 
+# (new, 12-27) lines whose kind was decided by reading them (inputs/kinds_by_hand.tsv); known lines keep theirs
+HAND = collections.defaultdict(list)
+for r in csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'inputs', 'kinds_by_hand.tsv'), encoding='utf-8'), delimiter='\t'):
+    HAND[r['game']].append((re.compile(r['messages']), re.compile(r['text']) if r['text'] else None, r['kind']))
+nh = collections.Counter()
+for key, L in UNITS.items():
+    if key[0] not in HAND: continue
+    done = 0
+    for uid, mid, t in L:
+        if uid in known: continue
+        for rx, tx, k in HAND[key[0]]:
+            if rx.search(mid) and (tx is None or tx.search(t.get('en') or '')):
+                nh[(key[0], KIND[uid], k)] += KIND[uid] != k; KIND[uid] = k; done += 1; break
+    if done >= 0.5 * len(L): UNITKIND[key] = (collections.Counter(KIND[uid] for uid, mid, t in L).most_common(1)[0][0], *UNITKIND[key][1:3], 'hand', UNITKIND[key][4])
+print('by hand', sorted(nh.items(), key=lambda x: -x[1])[:25], flush=True)
 STORY = {'dex', 'item', 'dialogue', 'description'}
 MARK = re.compile(r'[.!?…。！？」～~♪:："”»*]')
 def label(t):

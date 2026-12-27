@@ -157,7 +157,7 @@ for L in LANGS:
             forms = []; two = any(t[1] in TF.FORMS[L] for t in ts)
             start = TF.starts(unicodedata.normalize('NFKC', prenorm(s, L)), ts) if two and L == 'de' else None
             for i, (sfc, raw, pos, flag) in enumerate(ts):        # word forms of two words by the words beside them, as lemmatize.py
-                forms.append((TF.decide(L, ts, i, start[i] if start else False) if two else None) or lem(raw))
+                forms.append((TF.decide(L, ts, i, start) if two else None) or lem(raw))
             fixes, also = {}, {}
             SP.apply(L, unicodedata.normalize('NFKC', prenorm(s, L)), ts, forms, fixes, also, lem, REF)
             c.update(w for w in forms if w)

@@ -67,6 +67,10 @@ add('fr','misspelling','cooooooo-operation=coopération;cooooooon-fiance=confian
 add('fr','dialect','réuzzi=réussir;chûr=sûr')
 add('en','drawn-out','heerrre=here')
 add('de','stutter','endli=endlich')
+add('de','stutter','wo-wo=wo')
+add('de','misspelling','imf=in;außnahmezustand=ausnahmezustand')
+add('de','dialect','viehdersehn=wiedersehen')
+add('fr','drawn-out','dé-cal-quée=décalquée;cours-cours-cours=cours')
 T=[t for t in T if not (t[0]=='fr' and t[1] in ('pafcal','fanfaronnade','keum','mec','ha-ouais','beuglu','veuvais'))]
 add('de','dialect',"""anschaun=anschauen;immä=immer;verzaubärn=verzaubern;pokémönn=pokémon;wiktig=wichtig;riktig=richtig;moktest=möchtest;moglick=möglich;makt=macht;weeß=weiß;kuckst=guckst;kuckt=guckt;kucken=gucken;kuck=guck;ankucken=angucken;ewisch=ewig;fordär=fordere;kapitulierän=kapitulieren;kapitulierön=kapitulieren;volltreffär=volltreffer;aufgäbänn=aufgaben;bezaubärndör=bezaubernder;erschräckönn=erschrecken;enttäuschünk=enttäuschung;ferlorn=verloren;fertich=fertig;gewonn=gewonnen;könnts=könnt es;sagänn=sagen;zuviele=zu viele;sühr=sehr;färvändung=verwendung;faszi=faszi;drauf=drauf;kemfen=kämpfen;jämmerlischä=jämmerliche;konsäntriert=konzentriert;enttäuschänd=enttäuschend;gäbänn=geben;äbbenfalls=ebenfalls;teorä=theorie;züfällisch=zufällig;züfellig=zufällig;verfüfu=verfügung;zufriefrieden=zufrieden;wüuste=wüste""")
 add('de','misspelling',"""attk=attacke;atta=attacke;bewußtlosigkeit=bewusstlosigkeit;zerstörungwütig=zerstörungswütig;relugär=regulär;aktepzabel=akzeptabel;hyperkraß=hyperkrass;hairzlich=herzlich;hairzallerliebst=herzallerliebst;zertrümerer=zertrümmerer;gewi=gewinn;pkiachu=pikachu;qumpel=kumpel;kaltschnäuzig=kaltschnäuzig;brulée=brûlée;eokapar=eokapar""")

@@ -39,6 +39,10 @@ order rebuild5.py applies them (step 1.3–1.6 of drafts/proposed-method.md):
    kana words that no word list has and that are no row of known words (815, all read): words cut by a dash or a wavy line (クリスタルバ−ジョン,
    カムバ～ック), speech in katakana (ソダッタ), slang endings (ダッセー: ださい), pieces of words, the kana table read aloud;
    and the 445 rare kana words whose reading is a native word (ヒトツ: 一つ, スキ: 隙, オシリ: 尻)
+6j. (new, 12-27) forms filed under the wrong word that also occur rightly read elsewhere, so that 6i could not see them (inputs/ja_written_as.tsv): のせいで,
+   because of, stood under 生 (raw) and 星 (star), しょうがない under 性 (sex), シルバ (Silva) under シルバー (silver), 人型 (humanoid) under 人形 (doll),
+   つまらない (boring) under 詰まる (to be stuffed). Found by comparing how each written form of a word is translated with how its other forms are, and by
+   asking for each form in kana how often its English line holds one of the word's meanings; the forms below one in five were read (827)
 6e. (new, 12-27) words in Latin letters count as one word whatever their case and width (Trade, TRADE); four or more of them in a row are a
    sentence in another language (the visitors of Black 2/White 2, the television programme that teaches English) and no Japanese words
 7. split readings counted under both words (both_map of compound_join.py, 12-22)
@@ -58,6 +62,8 @@ HEAD = {r[0] for r in _sql.execute('select text from Kanji')} | {r[0] for r in _
 READ = collections.defaultdict(set)
 def hira(x): return ''.join(chr(ord(c) - 96) if '\u30a1' <= c <= '\u30f6' else c for c in x)
 from kanatag.words import WRONG, LONGCUT, homophone, cutword
+import notwords as NW
+REPEATS = {}
 VERBAL = ('ます', 'まし', 'ませ', 'ちゃ', 'てる', 'たい', 'たく', 'そう')      # いざないましょう, すいて きちゃった: verbs, not 誘い, 水滴
 def opening(sf, i):
     """すき, スキ: 隙 (an opening) or 好き (like), by the words around it; None: no telling"""
@@ -239,12 +245,21 @@ MISREAD = {(r['written'], r['read_as'], r['before'], r['after']): '' if r['count
 MISREAD2 = {k[:2] for k in MISREAD}
 MISWORD = {r['read_as']: (re.compile(r['before']), re.compile(r['after']), '' if r['counts_as'] == '-' else r['counts_as'])
            for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'ja_misread_words.tsv'), encoding='utf-8'), delimiter='\t')}
+# step 6j: a form as written and the word it was read as, by the words around it and the English line: {(written, read as): [(before, after,
+# English, English must not match, counts as, tokens it takes in)]}, the first that fits
+WRITTEN = collections.defaultdict(list)
+for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'ja_written_as.tsv'), encoding='utf-8'), delimiter='\t', quoting=csv.QUOTE_NONE):
+    e = r['english']; neg = e.startswith('!')
+    WRITTEN[(r['written'], r['read_as'])].append((re.compile(r['before']), re.compile(r['after']), re.compile(e[neg:], re.S) if e else None, neg,
+                                                  '' if r['counts_as'] == '-' else r['counts_as'], int(r['joins'])))
 import joinnames as _JN
 IWA = next(_JN._canon('move', e, 'ja') for (k, e), v in _JN.NAMES.items() if k == 'move' and 'いわくだき' in v.get('ja', ()))      # Rock Smash
 NAMEWORD = {k: re.compile(v, re.I) if v else None for k, v in (x.split('=') for x in """カツラ= ヤマブキ= シオン= キハダ= ギンガ= コンゴウ= グアイ= ミアレ= ノゾミ=nadia
 ミキ=miki|\\bjo\\b|zoe|andrea テン=elan\\b タカ=\\bjon\\b|\\bdar\\b カコ=\\bkay\\b|lila シシ=deertrack ナツ=\\bkira\\b ウミ=\\beda\\b カイ=irida コブシ=magnus クロ=\\bbitt\\b ヒカリ=\\bdawn\\b ホシ=jael トリ=\\bjude\\b
 イマ=\\brory\\b トシ=toshi ジン=\\bjed\\b ナベ=darryl バラ=bryony ツツジ=roxanne カスミ=misty ヤロー=milo フジ=pond トウトウ=caf[eé] ハナ=rosebud トコ=\\bkay\\b|\\btia\\b ヨロイ=\\bisle\\b
-カンムリ=tundra|shrine|temple イチョウ=ginkgo|guild サビ=syndicate""".split())}
+カンムリ=tundra|shrine|temple イチョウ=ginkgo|guild サビ=syndicate
+ケジメ=maximo ハマナス= アオキ= ズイ=solaceon スグ=kiki グリ=grisham バンジロウ= ハップン=\\bpep\\b ムクロジ=soapberry ツバ=drayster シゲキ=morimoto
+シルバ= オーバ=flint オリーヴ= バディ= シーツ= マー=\\bmo\\b|soffy|molayne|sophocles""".split())}
 MASK = re.compile(r'\bmask', re.I)          # オモテ: 面, a mask (the Festival of Masks), not 表, the front
 stats = collections.Counter(); READASNAME, ASWORD = collections.Counter(), collections.Counter()
 for g in games:
@@ -323,10 +338,11 @@ for g in games:
             for L in (3, 2):
                 idx = range(i, i + L)
                 if i + L > len(raw) or any('〈' in raw[j] for j in idx): continue
-                if all(KANJI.match(sf[j] or '') and j not in busy for j in idx): s = ''.join(sf[j] for j in idx); ok = s in text and head(s)
+                if all(KANJI.match(sf[j] or '') and j not in busy for j in idx): s = ''.join(sf[j] for j in idx); ok = s in text and head(s) and s != '大大'      # 大大大発生, a massive mass outbreak: 大, 大, 大発生
                 elif all(sf[j] and not KAN.search(sf[j]) and KANJI.match(forms[j] or '') and forms[j] not in COMMON_JA for j in idx):
                     s = ''.join(forms[j] for j in idx); k = ''.join(sf[j] for j in idx)
-                    ok = k in text and hira(k) in readings(s) and kana_compound(s, [forms[j] for j in idx]); stats['compound in kana'] += ok
+                    ok = k in text and hira(k) in readings(s) and kana_compound(s, [forms[j] for j in idx]) and not (s == '成る程' and i and sf[i - 1][-1:] in tuple('くに'))      # つよくなる ほど
+                    stats['compound in kana'] += ok
                 else: continue
                 if ok:
                     forms[i] = s; fixes[i] = 'compound'
@@ -378,6 +394,12 @@ for g in games:
             if not w or '〈' in w: continue
             m = MISREAD.get((sf[i], w, sf[i - 1] if i else '^', sf[i + 1] if i + 1 < len(sf) else '$')) if (sf[i], w) in MISREAD2 else None
             if m is not None: forms[i] = m; fixes[i] = 'misread'; stats['misread'] += 1; also.pop(i, None); continue
+            pv = sf[i - 1] if i else ''; nx = sf[i + 1] if i + 1 < len(sf) else ''
+            m = next((x for x in WRITTEN.get((sf[i], w), ()) if x[0].search(pv) and x[1].search(nx) and (x[2] is None or bool(x[2].search(entext)) != x[3])), None)
+            if m is not None:
+                forms[i] = m[4]; fixes[i] = 'misread'; stats['written as'] += 1; also.pop(i, None)
+                for j in range(i + 1, min(i + 1 + m[5], len(forms))): forms[j] = ''; fixes[j] = 'misread'; also.pop(j, None)
+                continue
             if w in MISWORD and not KAN.search(sf[i]):
                 b, f, m = MISWORD[w]
                 if b.search(sf[i - 1] if i else '') and f.search(sf[i + 1] if i + 1 < len(sf) else ''):
@@ -386,8 +408,9 @@ for g in games:
                     forms[i], *more = m.split(' '); fixes[i] = 'misread'; stats['misread'] += 1; also.pop(i, None)
                     if more: also[i] = ' '.join(more)
                     continue
-            if sf[i] in NAMEWORD and w != sf[i] and (NAMEWORD[sf[i]] is None or NAMEWORD[sf[i]].search(t.get('en') or '')):
-                forms[i] = sf[i]; fixes[i] = 'name as written'; stats['name as written'] += 1; also.pop(i, None); continue
+            if sf[i] in NAMEWORD and (NAMEWORD[sf[i]] is None or NAMEWORD[sf[i]].search(t.get('en') or '')):
+                if w != sf[i]: forms[i] = sf[i]; fixes[i] = 'name as written'; stats['name as written'] += 1; also.pop(i, None)
+                continue
             if w == '戦ぐ' and '戦' in sf[i]: w = forms[i] = '戦い'; fixes[i] = 'misread'        # 戦いで: in battle, not そよぐ (rustle)
             if w == '開会' and 'ー' in sf[i]: w = forms[i] = sf[i]; fixes[i] = 'cry'                # かーいかい, Machamp
             if sf[i] == 'オモテ' and w == '表' and MASK.search(t.get('en') or ''): w = forms[i] = '面'; fixes[i] = 'word form'
@@ -410,10 +433,14 @@ for g in games:
         for i, w in enumerate(raw):
             k = BOTH_MID.get((mid, forms[i]))
             if k and sf[i] in ('あと', 'こおり'): also[i] = k; stats['both'] += 1
+        src = JT[u][1] if u in JT else ''
+        rep = NW.apply('ja', C.restored(mid, 'ja', t.get(src) or t.get('ja') or t.get('ja-Hrkt') or ''), toks, forms, fixes, also)
+        if rep: REPEATS[u] = rep
         out[u] = (forms, fixes, also)
     with gzip.open(C.p('forms', 'ja', f'{g}.pkl.gz'), 'wb', compresslevel=3) as fh: pickle.dump(out, fh, protocol=5)
     print(g, len(out), flush=True)
 print(dict(stats))
+print('not words', dict(NW.stats)); pickle.dump(REPEATS, open(C.p('forms', 'ja', '_repeats.pkl'), 'wb'), protocol=5)
 # words UniDic reads as a name more often than as the word: the general corpus has them under the name (steps35/runs.py)
 with open(C.p('manifest', 'ja_read_as_names.tsv'), 'w', encoding='utf-8') as fh:
     fh.write('word\tname\tuses_as_name\tuses_as_word\n')

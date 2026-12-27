@@ -291,7 +291,7 @@ de	jungen	jung	junge	adjective
 de	ferne	fern	ferne	adjective
 de	tiefe	tief	tiefe	adjective
 de	finale	final	finale	adjective
-de	treue	treu	treue	adjective
+de	treue	treu	treue	start-adjective
 de	reife	reif	reife	adjective
 de	stille	still	stille	adjective
 de	faden	fade	faden	adjective
@@ -927,3 +927,29 @@ fr	étouffant	étouffer		ant-own
 fr	étourdissant	étourdir		ant-own
 fr	étudiant	étudier		ant-own
 fr	évacuant	évacuer		ant-verb
+de	krall	krallen	krall	capital
+de	grad	gerade	grad	start-low
+de	schwingen	schwingen	schwinge	infinitive
+de	haut	hauen	haut	start-low
+de	lob	loben	lob	capital
+de	klauen	klauen	klaue	capital
+de	puste	pusten	puste	capital
+de	klingen	klingen	klinge	capital
+de	backen	backen	backe	infinitive
+de	dreh	drehen	dreh	capital
+de	schwärmen	schwärmen	schwarm	capital
+de	schweifen	schweifen	schweif	capital
+de	ranken	ranken	ranke	capital
+de	putz	putzen	putz	start-low
+de	roll	rollen	roll	start-low
+de	all	alle	all	start-low
+de	spitzen	spitz	spitze	adjective
+de	gewissen	gewiss	gewissen	start-low
+de	wegen	wegen	weg	start-low
+de	ruf	rufen	ruf	capital
+de	sage	sagen	sage	capital
+de	sagen	sagen	sage	infinitive
+de	naht	nahen	naht	capital
+de	schlappe	schlapp	schlappe	start-adjective
+de	violette	violett	violette	name:jacinthe
+de	gewohnt	gewohnt	wohnen	english:\bliv(?:e|ed|es|ing)\b|\bhome\b

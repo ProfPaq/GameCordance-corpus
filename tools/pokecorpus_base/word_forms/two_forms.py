@@ -42,6 +42,36 @@ hacke:hacken:hacke werft:werfen:werft
 runde:rund:runde runden:rund:runde alter:alt:alter jungen:jung:junge ferne:fern:ferne tiefe:tief:tiefe finale:final:finale treue:treu:treue reife:reif:reife stille:still:stille faden:fade:faden wunden:wund:wunde matte:matt:matte matten:matt:matte
 moderne:modern:moderne offensive:offensiv:offensive defensive:defensiv:defensive platten:platt:platte strenge:streng:strenge alternative:alternativ:alternative dürre:dürr:dürre weite:weit:weite enge:eng:enge leere:leer:leere frische:frisch:frische
 zentrale:zentral:zentrale antike:antik:antike"""
+# (12-27, later) found by comparing how a form is translated with and without its capital (variants/decase.py): form, without, with, rule. The rules
+# are those of twoforms._de: start-low, a word that begins sentences without being the noun (Wegen des Sturms); start-adjective; name: and
+# english:, the English line tells
+DE_MORE = r"""krall krallen krall capital
+grad gerade grad start-low
+schwingen schwingen schwinge infinitive
+haut hauen haut start-low
+lob loben lob capital
+klauen klauen klaue capital
+puste pusten puste capital
+klingen klingen klinge capital
+backen backen backe infinitive
+treue treu treue start-adjective
+dreh drehen dreh capital
+schwärmen schwärmen schwarm capital
+schweifen schweifen schweif capital
+ranken ranken ranke capital
+putz putzen putz start-low
+roll rollen roll start-low
+all alle all start-low
+spitzen spitz spitze adjective
+gewissen gewiss gewissen start-low
+wegen wegen weg start-low
+ruf rufen ruf capital
+sage sagen sage capital
+sagen sagen sage infinitive
+naht nahen naht capital
+schlappe schlapp schlappe start-adjective
+violette violett violette name:jacinthe
+gewohnt gewohnt wohnen english:\bliv(?:e|ed|es|ing)\b|\bhome\b"""
 FR_AUX = """parti:partir partis:partir partie:partir parties:partir passé:passer écrit:écrire écrits:écrire aperçu:apercevoir aperçus:apercevoir revenu:revenir revenus:revenir vue:voir vues:voir couvert:couvrir couverts:couvrir couvertes:couvrir
 prise:prendre prises:prendre marché:marcher arrivée:arriver mise:mettre mises:mettre faits:faire donnée:donner données:donner invité:inviter invitée:inviter invités:inviter invitées:inviter surprise:surprendre surprises:surprendre
 exposé:exposer exposés:exposer sortie:sortir sorties:sortir produit:produire produits:produire mort:mourir morte:mourir morts:mourir mortes:mourir relevé:relever relevés:relever entrée:entrer entrées:entrer découverte:découvrir découvertes:découvrir
@@ -60,6 +90,8 @@ if __name__ == '__main__':
     rows = []
     for x in DE.split():
         raw, lo, up = x.split(':'); inf = raw.endswith('+'); raw = raw.rstrip('+'); rows.append(('de', raw, lo, up, 'infinitive' if inf else 'adjective' if lo in ADJ else 'capital'))
+    more = {f: (a, b, r) for f, a, b, r in (l.split(' ', 3) for l in DE_MORE.split('\n'))}
+    rows = [r for r in rows if r[1] not in more] + [('de', f, *x) for f, x in more.items()]
     for x in FR_AUX.split():
         raw, v = x.split(':'); rows.append(('fr', raw, v, '', 'aux'))
     for b in sorted(N):

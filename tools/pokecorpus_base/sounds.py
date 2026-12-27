@@ -37,16 +37,16 @@ from toklib import prenorm, preclean
 def _s(x): return set(x.split())
 INTJ = {
 'en': _s("""ah aha ahem ahh ahhh ahoy alas argh aargh arf arrgh atchoo aw aww awww ay aye ayup aiyah badum bah bam baa bing blah blam blech bleh bling boing boo boohoo boop bop bravo brr brrr bye bzz bzzt cha cheep chirp choo ciao clink clunk cock-a-doodle-doo
- cripes crikey dang darn dee doo dooby drat duh dum eek eep egad eh ek er erm ew eww eyah eyup fie fiddlesticks fizz fwee fwip gah gak gasp gee geez giddyup golly goodbye goodness gosh gr grr grrr grunt gulp ha haa haah hah haha hahah hahaha har heave heck heh hehe
+ cripes crikey dang darn dee doo dooby drat duh dum eek eep egad eh ek er erm ew eww eyah eyup fie fiddlesticks fizz fwee fwip gah gak gasp gee geez giddyup golly goodbye goodness gosh gr grr grrr grunt gulp ha haa haah hah haha hahah hahaha har heave da dadada heck heh hehe
  hee heehee hello hey hi hic hiya hm hmm hmmm hmph hmpf ho hoho hohoho hoo hoorah hooray hoy hoorah howdy huff huh huhu hullo hum humph hup hurrah hurray hush huzzah hyah hyuk hyuck ick ich jeez kaboom kapow kerplunk kay lah la lala las lo lalala mm mmm mhm mmhm m'hm
  mwah mwahaha my-my nah nay neigh nom nope oh ohh ohho oho oi oink ok okay okey ole ooh oof ooo oop oopsie oops ouch ouchie ow oy oww oyez pah pff pfft phew phooey pish plop poof pow pst psst psh pshaw puh purr quack ra rah rawr ribbit roar sh shh shhh shoo sigh sniff sniffle
  snort squee squeak swish ta tada ta-da tch thud thump thwack tic toc tick tock tra tsk tut tweet twang ugh uh uhh uhm uh-huh uh-oh um umm uwah vroom wah waah waaah wahey wahoo whee wheee whew whizz whoa whoo whoop whoops whoopsie whoosh wo woah woe woo woof woohoo woot wow wowee wowie wowza
  yadda yah yahoo yay yeah yech yeehaw yep yes yikes yip yipes yippee yo yoink yoohoo yoo-hoo yow yowch yowza yuck yum yummy yup zap zing zip zoinks zoom zowie zz zzz zzt kerpow kersplash gotcha! tee bada ding dong bong gong gack hoot meow mew moo splat blub bloop glub pop pfah pooh brrring ring-ring hyup hoi ey oo ooh-la-la oh-ho tootle-oo toodle-oo toodles adios au-revoir sayonara merci bonjour salut hola gracias konnichiwa arigato alola? darnit dagnabbit shucks blimey tarnation gadzooks hallelujah hosanna amen""") - {'gotcha!', 'alola?', 'pop', 'ring-ring', 'roar', 'ding', 'gong', 'zip', 'zoom', 'zap', 'tic', 'purr', 'grunt', 'squeak', 'chirp', 'thud', 'thump', 'fizz', 'huff', 'gulp', 'gasp', 'sigh', 'sniff', 'snort', 'hoot', 'plop', 'splat', 'tweet', 'whizz', 'whoosh', 'swish', 'twang', 'thwack', 'heck', 'amen', 'mew', 'goodness', 'las', 'ich', 'tee', 'gee', 'tick', 'toc', 'tock', 'sniffle', 'cock-a-doodle-doo', 'ole', 'quack', 'hush', 'woe', 'la', 'clink', 'clunk', 'hum', 'dum', 'neigh', 'tut', 'ra', 'dee', 'roar', 'yummy', 'yuck', 'bing', 'bop', 'moo', 'ta', 'my-my'},
-'fr': _s("""ah aaah adieu aglagla aha ahah ahem aïe aïeaïeaïe allô allo argh arf arrgh atchoum au-revoir badaboum bah ben beuh beurk beuark bim bing bip bis bla blabla blablabla bof boing bon-bon bonjour bonsoir boum bouh bravo brr brrr broum bye chiche chut ciao clac clap clic cling clong coin-coin coucou couic crac cric cronch crr
+'fr': _s("""ah ahh wah tadam aaah adieu aglagla aha ahah ahem aïe aïeaïeaïe allô allo argh arf arrgh atchoum au-revoir badaboum bah ben beuh beurk beuark bim bing bip bis bla blabla blablabla bof boing bon-bon bonjour bonsoir boum bouh bravo brr brrr broum bye chiche chut ciao clac clap clic cling clong coin-coin coucou couic crac cric cronch crr
  cui dame da damned diantre ding dong dring eh euh eurêka fi fichtre fiou flap flop flouf floup froush gasp gla glagla glou gloups gloup gniark gnark gnn grr grrr groumpf ha hah haha hahaha hé héhé hééé heh hein hélas hem hep heu heuh heeeu hey hi hihi hihihi hihan hin hiii hip ho hoho hohoho hoquet hop hopla holà hou houla houlà houp hourra hou-hou hu hue huhu hum hmm hm hmpf hmph
  kaï kof ladida lalala lala la-la là-là mamma-mia mazette mdr merci meuh miam mince minute miom mm mmh mmm mouais moui mouarf mouahaha mwahaha nan nananère nenni niark nian non nyark oh ohé oho ohh oh-oh ohoh olala ouah ouaf ouais ouaip ouch oui ouille ouf ouh ouhla oulah oulala oula oups oust ouste ouin oust ouïe paf pan pardi patapouf patatras pouah peuh pff pfff pffft pfiou pfiouu pfut pif plaf plic ploc plof plouf pof pom poum pouet pouêt pouic
  psst pst quoi! rah rataplan ron ronflement rrr salut santé! saperlipopette scrontch scratch sapristi slurp smack snif sniff snirf splash splatch splotch squitch stop! tac tada tadaa tagada tatata tchac tchak tchao tchi tchin tchou tic tic-tac toc top! tralala tsé tsk tss tut uh ugh vlan vli vlam voilà voici vroum waouh wahou waouw waou wouah wouaf woua wow yahou yaha yeah yé yep yo youhou youpi youplà youpie youpla zip zou zut zzz ouste gnnn hisse ouhou oh-la-la cocorico meuuuh bêêê oki okay ok okidoki d'accord bonne-nuit""") - {'quoi!', 'santé!', 'stop!', 'top!', 'coin-coin', 'minute', 'mince', 'ronflement', 'patapouf', 'dame', 'da', 'bis', 'clac', 'clic', 'top', 'ding', 'pan', 'ron', 'chiche', 'hoquet', 'clap', 'cric', 'splash', 'scratch', 'tac', 'toc', 'tic', 'tic-tac', 'pif', 'flop', 'couic', 'zip', 'fi', 'tsé', 'hisse', 'cui'},
-'de': _s("""aah aaah ach achtung! ah aha ahem ahoi ächz äh ähem ähm argh arrgh arrr atsch ätsch au aua autsch autschi auweia bäh baff bah bäm bitte bla blabla blablabla blubb boah boh bravo brr brrr brumm bumm bums buh buhu buhuhu bussi bzz danke danke-danke dankeschön ding dong doing ey eh ehm ei eieiei eijeijei grr grrr gluck gähn hä hach haha hahaha hähä hähähä hallihallo hallo hallöchen halleluja
+'de': _s("""ha heh tse aah aaah ach achtung! ah aha ahem ahoi ächz äh ähem ähm argh arrgh arrr atsch ätsch au aua autsch autschi auweia bäh baff bah bäm bitte bla blabla blablabla blubb boah boh bravo brr brrr brumm bumm bums buh buhu buhuhu bussi bzz danke danke-danke dankeschön ding dong doing ey eh ehm ei eieiei eijeijei grr grrr gluck gähn hä hach haha hahaha hähä hähähä hallihallo hallo hallöchen halleluja
  hatschi hatschu hau-ruck he hehe hehehe heda heidewitzka hee heia heißa hepp herrje herrjemine hey hi hihi hihihi hii hm hmm hmmm hmpf hmph ho hoch! höhö höhöhö hoho hohoho holla hollahi hollaho hopp hoppla hoppala hops hört-hört hü hü-hott hübsch! huch huhu huhuuu huhuhu hui huiii hups hurra hüstel hust ih igitt iih ja jaa jaaa jaja jawohl jawoll jep jepp jippie jo joa juchhe juchhu juchu juhe juhu juhuu juhuuu juhuhu juchhei klack klaro! klick klirr knall knirsch knurr kicher kikeriki krach krächz
  lalala lala ladida mäh mann-o-mann mhm miau mjam mmh mmm mäuschenstill! moin muh muahaha mwahaha na nä naja nanu näh nana nee nein nö nun! o oh ohh oha ohje oho ohoho oi oink oje ojemine ojeoje oh-oh okay ok okidoki ooh oooh och örks pah papperlapapp patsch peng pff pfff pfft pfui phuh piep piepiep pieps plitsch platsch plopp plumps potz potzblitz prost pst psst puh puuh puuuh pscht quak quiek rätsch rumms rums rumpel schnapp! schnarch schnief schluchz schluck schnauf schnurr schwupp schwuppdiwupp servus seufz sieh-an! so-so soso schwups st stopp! tadaa tada tja tjaja tralala trallala trari trara trippel tröt tschack tschau tschilp tschüs tschüss tschüssi
  tschüssikowski tut tuut uah uaah uff uffz ugh uh uhh uhm ui uiui uiuiui ulala ups urgh urks urgs uups vorsicht! wah waah waaah wau wauwau weh wehe wiehern! willkommen! wow woah wooah whoa wuff wumm wupp wusch wuhu yay yeah yep yo yippie zack zisch zonk zosch zzz grummel ups uiii pardon sorry grüezi servus ciao bon bonjour voilà olé au-weia mist! herrgott donnerwetter gott-o-gott hoi howdy aloha arr hiyah biep happs jippie juchu pika? rawr nom mampf knabber schmatz""") - {'achtung!', 'hoch!', 'hübsch!', 'klaro!', 'mäuschenstill!', 'nun!', 'schnapp!', 'sieh-an!', 'stopp!', 'vorsicht!', 'wiehern!', 'willkommen!', 'mist!', 'pika?', 'au', 'baff', 'bon', 'krach', 'knall', 'hust', 'schluck', 'schnurr', 'rumpel', 'tut', 'st', 'weh', 'ding', 'klick', 'gluck', 'trippel', 'ei', 'heia', 'platsch', 'plumps', 'herrgott', 'donnerwetter', 'dong', 'happs', 'nom', 'bums', 'knurr', 'hach', 'schnauf', 'patsch', 'tröt', 'o', 'ho', 'knabber'}}
@@ -148,7 +148,7 @@ grumble snore snort sniff sniffle sigh gulp slurp munch chomp crunch nom swish w
 caw croak ribbit moo neigh baa oink quack cluck giggle chuckle cackle hiccup burp sneeze achoo choo pant wheeze puff huff scratch rustle crackle sizzle fizz bubble gurgle glug drip plop splish
 squish squelch swoosh whack wham slam thwack thwap bam pow blam twang strum chime toot honk beat drumroll blare feedback riff tap rattle clatter patter stomp swoop shiver tremble twinkle sparkle
 chatter mumble murmur mutter grunt groan moan whine whimper sob wail squeal shriek scream yelp yip yap chitter trill hoot coo cry lick swallow burble crinkle rip tear squeeze swipe wobble boing""")
-INTJ_JA = _s('ようこそ おはよう こんにちは こんばんは さようなら さよなら さらば おめでとう ありがとう 御早う 今日は 今晩は 有り難う 初めまして')      # greetings, as INTJ has them for the other languages
+INTJ_JA = _s('ようこそ おはよう こんにちは こんばんは さようなら さよなら さらば おめでとう ありがとう 御早う 今日は 今晩は 有り難う 初めまして どす ハッ')      # greetings, as INTJ has them for the other languages
 CRYLIKE = re.compile(r'[ッー]$|[ァィゥェォ]|^[ンッー]|(.{1,3})\1')
 def japanese():
     """by part of speech and JMdict's tag; then, as for the other languages, by spelling and by standing alone"""
@@ -164,7 +164,7 @@ def japanese():
     gen = {r['word'] for r in csv.DictReader(open(os.path.join(C.GC, 'general_corpus_ja.tsv'), encoding='utf-8'), delimiter='\t')}
     known = {kata(x) for x in dic | gen} | names
     REP = re.compile(r'(.{1,3}?)\1\1+.?[ッー]*$|(.)\2\2'); KANA = re.compile(r'[\u3041-\u3096\u30a1-\u30fa\u30fc]+')
-    P = collections.defaultdict(collections.Counter); ex = {}; alone = collections.Counter(); n = collections.Counter(); memo = {}
+    P = collections.defaultdict(collections.Counter); PC = collections.defaultdict(collections.Counter); ex = {}; alone = collections.Counter(); n = collections.Counter(); memo = {}
     def odd(f):                                      # kana that no word list has
         if f not in memo: memo[f] = bool(KANA.fullmatch(f)) and kata(f) not in known and kata(f).rstrip('ッー') not in known
         return memo[f]
@@ -182,7 +182,9 @@ def japanese():
     ORD = {w for w, x in get_frequency_dict('en', wordlist='best').items() if x >= 10 ** (2.5 - 9)}          # ordinary English words
     KIND = pickle.load(gzip.open(C.p('kinds', 'kinds.pkl.gz'))); CK = {'dex', 'item', 'description', 'dialogue'}; ALLKANA = re.compile(r'[\u3041-\u3096\u30a1-\u30fa\u30fc゛゜~]+')
     LINE, TOLD = collections.Counter(), collections.Counter()
+    SEEN = set()
     READ = {r['word'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'ja_cries.tsv'), encoding='utf-8'), delimiter='\t')}
+    MEANT = {r['word'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'ja_content_words.tsv'), encoding='utf-8'), delimiter='\t')}    # 大きな, big: an adnominal word with a meaning
     NOCRY = _s('ファイヤー ボマー シビルドンナイト ゲイン ナーコ 鰐 ネイチャー')
     for g in C.ORDER:
         if not os.path.exists(C.p('tok', f'{g}.pkl.gz')): continue
@@ -200,12 +202,15 @@ def japanese():
                 en = rec.get('en'); TOLD.update(f for f in forms if f)
                 if en and all(ALLKANA.fullmatch(t[0]) for t in toks) and \
                         all(not t[2] and (t[1] in SE or t[1] not in ORD or pattern(t[1], 'en', ())) for t in en): LINE.update(f for f in forms if f)
+            new = KIND.get(uid) in CK and tuple(forms) not in SEEN
+            if new: SEEN.add(tuple(forms))
             for i, ((s, raw, p, fl), f) in enumerate(zip(toks, forms)):
                 a = text.find(s, k); pos.append(a); k = a + len(s) if a >= 0 else k
                 if f and '〈' not in f:
                     p = p.split('-')[0]
                     if p == '接頭辞' and i + 1 < len(forms) and not forms[i + 1]: p = '名詞'      # a compound that begins with a prefix: 異次元, 不可能
                     P[f][p] += 1; n[f] += 1; ex.setdefault(f, (uid, s))
+                    if new: PC[f][p] += 1        # (12-27) the part of speech in the texts counted, each line once: 本 is a book there, a counting suffix in menus and reprinted Pokédex entries
             for i, f in enumerate(forms):
                 if not f or not odd(f) or pos[i] < 0: continue
                 a, b = pos[i], pos[i] + len(toks[i][0])          # the stretch between the marks around it holds nothing else
@@ -222,8 +227,8 @@ def japanese():
         return v['cry'] >= v['word'] if v else bool(CRYLIKE.search(kata(w)))
     out = []
     for w, c in P.items():
-        t = sum(c.values()); a = sum(v for k, v in c.items() if k in SETASIDE_JA)
-        why = 'list' if w in INTJ_JA else 'read' if w in READ else 'part of speech' if a > t / 2 else 'mimetic' if w in mim or kata(w) in mim or w.rstrip('ッっー') in mim \
+        t = sum(c.values()); q = PC.get(w) or c; fw = w not in MEANT and 2 * sum(v for k, v in q.items() if k in SETASIDE_JA) > sum(q.values())
+        why = 'list' if w in INTJ_JA else 'read' if w in READ else 'part of speech' if fw else 'mimetic' if w in mim or kata(w) in mim or w.rstrip('ッっー') in mim \
             else 'pattern' if odd(w) and REP.match(kata(w)) else 'alone' if odd(w) and alone[w] >= 2 / 3 * t and len(w) > 1 and cried(w) \
             else 'line' if LINE[w] and LINE[w] >= 2 / 3 * TOLD[w] and w not in names and w not in NOCRY and '〈' not in w else None
         if why: out.append((w, t, why) + ex[w])
