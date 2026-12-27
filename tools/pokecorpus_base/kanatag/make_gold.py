@@ -37,7 +37,7 @@ def nospace(t):
 seen = {}
 for g in C.ORDER:
     if g in KANA_ONLY or not os.path.exists(C.p('messages', f'{g}.pkl.gz')): continue
-    for uid, mid, stem, row, t in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz'))):
+    for uid, mid, stem, row, t in C.messages(g):
         if 'ja' in t and 'ja-Hrkt' in t and KANJI.search(t['ja']) and not KANJI.search(t['ja-Hrkt']):
             k = norm(t['ja-Hrkt'])
             if len(k) >= 6 and k not in seen: seen[k] = (g, uid, F.clean(preclean(t['ja-Hrkt'])), F.clean(preclean(t['ja'])), F.clean(preclean(t.get('en', ''))).lower())

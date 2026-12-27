@@ -5,6 +5,7 @@
 set -e
 cd "$(dirname "$0")"
 python3 read_corpus.py            # every message of every game
+python3 name_lists.py             # 1.5 the names of moves, items, abilities and Pokémon as the games' own lists write them
 python3 langid.py                 # 1.1 the language of each line; the original
 python3 prep_ja.py                # 1.3 the Japanese text counted: kanji reprints, hand respellings, speech in katakana
 kanatag/train.sh $1               # 1.3 the kana tagger

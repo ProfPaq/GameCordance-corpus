@@ -49,7 +49,7 @@ for g in games:
     FM = pickle.load(gzip.open(C.p('forms', 'ja', f'{g}.pkl.gz')))
     tok = pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz')))
     JT = pickle.load(gzip.open(C.p('ja_text', f'{g}.pkl.gz')))
-    msgs = {m[0]: (m[1], m[4]) for m in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz')))}
+    msgs = {m[0]: (m[1], m[4]) for m in C.messages(g)}
     for uid, (forms, fixes, also) in FM.items():
         toks = tok[uid]['ja']
         for i, code in sorted(fixes.items()):

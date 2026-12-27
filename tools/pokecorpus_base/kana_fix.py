@@ -250,7 +250,7 @@ JT = {}
 for g in games:
     ja, tgt = load_game(g)
     JT = pickle.load(gzip.open(C.p('ja_text', f'{g}.pkl.gz')))
-    M = {m[0]: m[4] for m in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz')))}
+    M = {m[0]: m[4] for m in C.messages(g)}
     kmap.update(decide_game(g, ja, tgt, M))
     print('pass 2', g, len(kmap), round(time.time() - t00), flush=True)
 # ---- pass 4: the same sentence elsewhere

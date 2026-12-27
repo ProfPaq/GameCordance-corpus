@@ -4,7 +4,7 @@ the inflected forms that go to different dictionary forms, the dictionary forms 
 the word forms that the word lists have as a dictionary form of their own; all read. Nouns and adjectives of one spelling stay as they were
 (Tiefe and tief, partie and parti). Adds to inputs/word_forms_<lang>.tsv. Usage: cons6.py [-n] (after de5.py, on a built base)
 WORDS: every form filed under the first word goes to the second; FORMS: single word forms."""
-import csv, os, pickle, re, sys, collections
+import csv, os, pickle, re, sys, collections, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import config as C
 def _d(s): return dict(x.split('>') for x in s.split())
@@ -13,7 +13,10 @@ WORDS['en'] = _d("""lense>lens shelve>shelf thieve>thief mimick>mimic calve>calf
  currie>curry overlie>overlay exemplifie>exemplify spacial>spatial localisation>localization disk>disc filet>fillet towards>toward backwards>backward
  forwards>forward afterwards>afterward outwards>outward onwards>onward upwards>upward skywards>skyward anyways>anyway amongst>among whilst>while
  unlinked>unlink unlinking>unlink unpaired>unpair unpairing>unpair uninstalled>uninstall moonbathing>moonbathe boppoyamas>boppoyama sootopolitans>sootopolitan
- bandwagoners>bandwagoner burnables>burnable castelias>castelia""")
+ bandwagoners>bandwagoner burnables>burnable castelias>castelia okay>ok doughnut>donut speciality>specialty ambience>ambiance sizeable>sizable
+ hurray>hooray hurrah>hooray hullo>hello hallo>hello deja>déjà
+ clubmates>clubmate showoffs>showoff ghosties>ghostie hotelmates>hotelmate kneepads>kneepad eyestalks>eyestalk moondials>moondial lunks>lunk phytoncides>phytoncide
+ noncelebrities>noncelebrity brainspaces>brainspace pickax>pickaxe darndest>darn darest>dare interfererererererere>interfere""")
 FORMS["en"] = _d("""belay>belay ora>ora tamer>tamer judg>judge shelved>shelve shelve>shelve thieving>thieve thieve>thieve""")
 WORDS['fr'] = _d("""spéciale>spécial certains>certain défensive>défensif offensive>offensif dorsale>dorsal caudale>caudal verticale>vertical horizontale>horizontal
  maximale>maximal initiale>initial interdimensionnelle>interdimensionnel joyeuse>joyeux explosive>explosif agressive>agressif patronne>patron partners>partner
@@ -42,7 +45,24 @@ FORMS['fr'] = _d("""tenus>tenir sacré>sacré sacrée>sacré sacrés>sacré sacr
  moussa>moussa ecume>écume dress>dress relaxante>relaxer relaxantes>relaxer relaxants>relaxer entraînante>entraîner tournoyante>tournoyer rougeoyante>rougeoyer
  rougeoyantes>rougeoyer rebondissante>rebondir rebondissants>rebondir flippante>flipper flippantes>flipper immobilisante>immobiliser immobilisantes>immobiliser
  galvanisante>galvaniser perturbantes>perturber renforçante>renforcer griffants>griffer griffantes>griffer repu>repu reclus>reclus croisées>croiser équipée>équiper
- équipées>équiper suspecte>suspect coquettes>coquet photographies>photographie adresses>adresse assemblées>assemblée triomphes>triomphe""")
+ équipées>équiper suspecte>suspect coquettes>coquet photographies>photographie adresses>adresse assemblées>assemblée triomphes>triomphe
+ mele-mele>mele-mele offri-aura>offri-aura offri-auras>offri-aura o-aura>o-aura o-auras>o-aura elsa-mina>elsa-mina marie-lise>marie-lise nord-est>nord-est sud-est>sud-est
+ vice-versa>vice-versa cache-cache>cache-cache soi-disant>soi-disant états-unis>états-unis etats-unis>états-unis royaume-uni>royaume-uni qui-vive>qui-vive
+ ci-joint>ci-joint ci-jointe>ci-joint ci-joints>ci-joint vis-à-vis>vis-à-vis passe-passe>passe-passe déjà-vu>déjà-vu cogne-cogne>cogne-cogne
+ va-et-vient>va-et-vient outre-tombe>outre-tombe aigue-marine>aigue-marine main-forte>main-forte danse-folle>danse-folle vise-et-tire>vise-et-tire
+ sans-gêne>sans-gêne eau-hisse>eau-hisse tout-va>tout-va ya-ta>ya-ta sanda-su>sanda-su sucré-salé>sucré-salé quelques-uns>quelques-uns quelques-unes>quelques-uns
+ moti-soutiens>moti-soutien nouveau-né>nouveau-né nouveau-nés>nouveau-né nouveau-née>nouveau-né dernier-né>dernier-né dresseur-né>dresseur-né dresseurs-nés>dresseur-né
+ dresseuse-née>dresseur-né nageur-né>nageur-né saltimbanques-nés>saltimbanque-né bien-aimé>bien-aimé bien-aimée>bien-aimé bien-aimés>bien-aimé bien-aimées>bien-aimé
+ impo-psy-ble>impo-psy-ble nord-pas-de-calais>nord-pas-de-calais virginie-occidentale>virginie-occidentale mongolie-intérieure>mongolie-intérieure
+ australie-occidentale>australie-occidentale australie-méridionale>australie-méridionale terre-neuve>terre-neuve jean-charge>jean-charge
+ poussinets>poussinet abajoues>abajoue ultraperformante>ultraperformant volcanophiles>volcanophile abracadabrantesques>abracadabrantesque dravites>dravite snowboarders>snowboarder
+ cronuts>cronut cocotterais>cocotteraie photosynthétise>photosynthétiser roxxes>roxxer téléverse>téléverser téléversé>téléverser smurfe>smurfer envéré>enverrer brutasses>brutasse
+ cheaté>cheater classieuses>classieux compactées>compacter dézingué>dézinguer pluricentenaires>pluricentenaire pugilistiques>pugilistique virelangues>virelangue topissimes>topissime
+ ferrovipathes>ferrovipathe ferroviphiles>ferroviphile ferromodélistes>ferromodéliste incognoscibles>incognoscible extraprofessionnelles>extraprofessionnel extracurriculaires>extracurriculaire
+ extrasensationnels>extrasensationnel ajoutables>ajoutable recapte>recapter remélange>remélanger repapillonne>repapillonner retonifie>retonifier réutilisera>réutiliser splitte>splitter
+ surkiffe>surkiffer surmotivés>surmotivé cornaque>cornaquer enjaille>enjailler purpurine>purpurin streame>streamer drupéoles>drupéole phytoncides>phytoncide nigiris>nigiri maturés>maturé
+ fusionnels>fusionnel émédaillé>médailler embenés>embêter
+ abîme>abîme abime>abîme eleve>élève pêcha>pêcha pecha>pêcha épice>épice epice>épice""")
 WORDS['de'] = _d("""globale>global bunte>bunt unschlagbare>unschlagbar goldene>golden traumhafte>traumhaft pinke>pink verfügbare>verfügbar offene>offen saftige>saftig
  südliche>südlich schräge>schräg flache>flach bisherige>bisherig japanische>japanisch feierliche>feierlich innere>inner innerste>inner allgemeine>allgemein
  drahtlose>drahtlos ideale>ideal nördliche>nördlich internationale>international automatische>automatisch kosmische>kosmisch schlammige>schlammig coolste>cool
@@ -98,6 +118,35 @@ FORMS['de'] = _d("""sicher>sicher dieser>dieser sollen>sollen danken>danken trot
  schwächelnde>schwächeln wackelnde>wackeln wackelndes>wackeln geschehene>geschehen playliste>playlist kartomaten>kartomat zehnte>zehnter zehntes>zehnter
  vierte>vierter vierten>vierter viertes>vierter jahrgangsbesten>jahrgangsbester marker>marker checker>checker campen>campen picknicker>picknicker
  picknickern>picknicker stopper>stopper anleitungssets>anleitungsset kompliziert>kompliziert komplizierte>kompliziert komplizierten>kompliziert
+ pokécoupons>pokécoupon elysien-tempelruinen>elysien-tempelruine theia-himmelsruinen>theia-himmelsruine pokédex-forschungsvereins>pokédex-forschungsverein hypertranks>hypertrank
+ hypertränke>hypertrank supertränke>supertrank supertranks>supertrank pokémon-zweierkombos>pokémon-zweierkombo miltank-käseschnitten>miltank-käseschnitte z-kraftrings>z-kraftring
+ blumenfarben>blumenfarbe dachfarben>dachfarbe fensterfarben>fensterfarbe dornendinger>dornending trainergespanne>trainergespann donutläden>donutladen dyna-riesennester>dyna-riesennest
+ rattfratzmägen>rattfratzmagen bingo-einsatzpunkte>bingo-einsatzpunkt attacken-effekteinstellungen>attacken-effekteinstellung beruehrt>berühren einzel-wechselkampfs>einzel-wechselkampf
+ multikampf-räumen>multikampfraum doppelkampf-räumen>doppelkampfraum einzelkampf-räumen>einzelkampfraum
+ nicer>nice nices>nice nicen>nice meganices>meganice giga-nicer>giga-nice giga-nices>giga-nice super-nices>super-nice ultrastellares>ultrastellar bezirzte>bezirzen
+ giftgetränkten>giftgetränkt sickernde>sickern springfideles>springfidel zwiegespaltene>zwiegespalten freshere>fresh freshe>fresh großblättrige>großblättrig haarfeine>haarfein
+ halbstarke>halbstark hippeste>hipp sauerstofffreier>sauerstofffrei schmerzverzerrte>schmerzverzerrt schnippse>schnipsen selbstgefangenes>selbstgefangen sublimes>sublim
+ ultramoderne>ultramodern zerborstene>zerbersten abendfinstres>abendfinster altersgemäße>altersgemäß ausgeblichen>ausbleichen baubegabten>baubegabt beklufteten>bekluftet
+ bezopftes>bezopft blattgoldener>blattgolden blumenübersäte>blumenübersät bretterte>brettern bretterst>brettern dahergesurften>dahersurfen ergatternde>ergattern
+ frischverliebten>frischverliebt halbgares>halbgar hellpinke>hellpink hinfortspülten>hinfortspülen hochexquisite>hochexquisit megakrasse>megakrass meerumspülte>meerumspült
+ neunmalkluge>neunmalklug neunmalklugen>neunmalklug ortsweiten>ortsweit plüschene>plüschen shoppe>shoppen sicherererere>sicher stachelbewehrten>stachelbewehrt
+ steingewordene>steingeworden superdicke>superdick superkrasse>superkrass superlauten>superlaut supermegaseltenes>supermegaselten topfitten>topfit träller>trällern
+ ultrafetten>ultrafett unsensible>unsensibel unsensibler>unsensibel vergorene>vergären verknäulten>verknäult krauser>kraus verrohteste>verroht verklicker>verklickern
+ geflunkert>flunkern gefrizzelt>frizzeln brizzelt>brizzeln gebrizzelt>brizzeln gebritzelt>britzeln britzelst>britzeln rummst>rummsen stubbst>stupsen angeteast>anteasen
+ aufgelevelt>aufleveln abkupfert>abkupfern gehyped>hypen hypt>hypen vorbeigedüst>vorbeidüsen hergedüst>herdüsen herbeigedüst>herbeidüsen davongedüst>davondüsen endkrassen>endkrass
+ rankenumschlungenen>rankenumschlungen dichtbewachsenen>dichtbewachsen megaheißen>megaheiß büroeigenen>büroeigen arkanen>arkan geskatet>skaten getoastet>toasten
+ heruntergespult>herunterspulen hinuntergesogen>hinuntersaugen hochgeheimen>hochgeheim kampfbesessenen>kampfbesessen krassestens>krass massivst>massiv
+ nebelverhangenen>nebelverhangen rosaweißen>rosaweiß rotgesehen>rotsehen rumposaunt>rumposaunen herumposaunt>herumposaunen soulfullen>soulful stählst>stählen
+ starrköpfigst>starrköpfig spazierengeschwommen>spazierenschwimmen wegputzel>wegputzeln wegbrutzel>wegbrutzeln weggepilzt>wegpilzen weggeslasht>wegslashen weiterziehn>weiterziehen
+ zuckel>zuckeln zusammenfriemelst>zusammenfriemeln zusammengeklöppelt>zusammenklöppeln zartbitteren>zartbitter locker-flockiges>locker-flockig hinzugelangen>hingelangen
+ rauszuwinden>rauswinden rumzuschrauben>rumschrauben rumzublödeln>rumblödeln rumzunerven>rumnerven wegzunicken>wegnicken herumzuposaunen>herumposaunen herumzuzwirbeln>herumzwirbeln
+ herunterzuspulen>herunterspulen hinunterzurutschen>hinunterrutschen herzurutschen>herrutschen loszurollen>losrollen mitzuwippen>mitwippen nachzuspionieren>nachspionieren
+ hochzugondeln>hochgondeln reinzupflanzen>reinpflanzen umherzuschwingen>umherschwingen davonzublasen>davonblasen wiederzubeschaffen>wiederbeschaffen
+ wiederzuverwerten>wiederverwerten wiederzutreffen>wiedertreffen anzugelangen>angelangen herauszuächzen>herausächzen
+ z-wechseldich>z-wechseldich z-bunker>z-bunker giga-schlacke>giga-schlacke tohaido-düse>tohaido-düse mimikry-zirkel>mimikry-zirkel piff-paff>piff-paff
+ knack-knack>knack-knack schwarz-weiß>schwarz-weiß rupps-klink>rupps-klink pokémon-bändiger>pokémon-bändiger auto-koch>auto-koch zisch-spritz>zisch-spritz
+ klapp-klapp-klapp>klapp-klapp-klapp angr-wert>angriffs-wert vert-wert>verteidigungs-wert init-wert>initiative-wert spez-wert>spezial-wert spez-werte>spezial-wert
+ vert-werte>verteidigungs-wert
  vergangen>vergangen vergangenem>vergangen vergangenen>vergangen vergangenes>vergangen vergangene>vergangen vergangener>vergangen
  ausgewachsen>ausgewachsen ausgewachsene>ausgewachsen ausgewachsenen>ausgewachsen ausgewachsener>ausgewachsen ausgewachsenes>ausgewachsen
  raffinierte>raffiniert verspielte>verspielt verträumte>verträumt verträumten>verträumt erbitterte>erbittert begnadete>begnadet verlotterten>verlottert
@@ -109,7 +158,31 @@ NOPART = set("""vertraut angestellt auserwählt erwachsen verbündet vorgesetzt 
  gebot gehalt gebet gefährt verdienst begleit betracht behält verrät verbot unterricht verzicht gestalt geschicht verbund geleit erspart geliebt gebiet verkauf verlust
  angebot unterlegen verblieben gewonn gefund vermiet bewohn erfind entfern vertret verein verwalt verlern ergeben bescheiden verlegen verschieden""".split())
 PART = re.compile(r'(?:\w*?ge\w+(?:t|en)|\w+iert|(?:\w*?)(?:ver|be|er|ent|zer|über|unter|miss|voll|wieder|um|hinter)\w+(?:t|en)|\w+end)$')
+# (new, 12-27) the first parts of separable verbs, longest first; words that look like one and are none
+SEP = sorted('''ab an auf aus bei durch ein fort her hin los mit nach um vor weg zu zurück zusammen weiter wieder nieder empor vorbei raus rein rum rüber runter rauf
+ ran hoch heraus herein herum herüber herunter heran hinaus hinein hinüber hinunter hinauf hinab hinweg hinfort hierher hierhin hier dorthin dahin daher dahinter da dabei
+ daneben danieder darnieder darüber darunter dar davon davor daran darauf dazu dazwischen dagegen drauf drauflos drüber drunter drein drin durcheinander entzwei beiseite
+ beisammen gegeneinander nebeneinander ineinander übereinander untereinander voneinander zueinander auseinander aufeinander aneinander heim hinterher hervor herbei herab
+ herauf hinzu voran voraus vorüber zurecht zuteil zunichte fest frei bereit bloß klar kennen kaputt fertig statt teil übrig überein umher aufrecht entgegen entlang gleich
+ gut gern wohl irre krank lahm leicht leise nahe offen preis schief schlapp schwarz sauber still tot wahr weh weich weis warm wach wett wichtig klein lang leer lieb satt
+ stand voll allein gerade groß'''.split(), key=len, reverse=True)
+SELF = set('umzäunen hierhergelangen dazuschreiben hinzubauen wohlvertraut hochinteressiert altbewährt hinzugeben hinzukommen hinzunehmen hinzufügen hinzuziehen hinzugewinnen hinzutun'.split())
+INF = re.compile('(?:en|ern|eln|tun|sein)$')
+def refs(L):
+    """uses per word form in the general corpus and in the base"""
+    import gzip
+    ref, uses, low = {}, collections.Counter(), collections.Counter()      # low: written without a capital
+    with gzip.open(os.path.join(C.GC, f'word_forms_{L}.tsv.gz'), 'rt', encoding='utf-8') as f:
+        next(f)
+        for x in f: w, n, _ = x.rstrip('\n').split('\t'); ref[w] = int(n)
+    for g in C.ORDER:
+        if os.path.exists(C.p('tok', f'{g}.pkl.gz')):
+            for rec in pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz'))).values():
+                for t in rec.get(L, ()):
+                    if not t[2]: uses[t[1]] += 1; low[t[1]] += t[0][:1].islower()
+    return ref, uses, low
 def run(L, write):
+    REF, USES, LOW = refs(L)
     P = os.path.join(C.HERE, 'inputs', f'word_forms_{L}.tsv')
     MAP = pickle.load(open(C.p('forms', L, '_map.pkl'), 'rb')); inv = collections.defaultdict(list)
     for k, v in MAP.items(): inv[v].append(k)
@@ -122,6 +195,26 @@ def run(L, write):
         if k in MAP: T[k] = u
         elif k == 'anleitungssets': T[k] = u              # only as the last part of a compound
         else: gone.append(k)
+    if L == 'de':                       # separable verbs whose infinitive the texts do not have: hierhergezogen, dabeihat, rumzuhocken
+        for w in MAP:
+            if MAP[w] != w or w in T or '-' in w or REF.get(w, 0) > 20 or LOW.get(w, 0) < USES.get(w, 0) / 2 or w in SELF: continue
+            for p in SEP:
+                f = w[len(p):]
+                if not w.startswith(p) or len(f) < 3: continue
+                z = f[2:]
+                if f.startswith('zu') and MAP.get(z) == z and INF.search(z): T[w] = p + z; break
+                if MAP.get(f, f) != f and INF.search(MAP[f]) and not f.endswith('end'): T[w] = p + MAP[f]; break
+    if L == 'fr':                       # names in capitals without accents: CELADOPOLE beside Céladopole
+        flat = lambda x: ''.join(c for c in unicodedata.normalize('NFD', x) if not unicodedata.combining(c)).replace('œ', 'oe')
+        acc = collections.defaultdict(list)
+        for w in MAP:
+            if flat(w) != w: acc[flat(w)].append(w)
+        for w in MAP:
+            if w in T or w not in acc or len(w) < 4 or REF.get(w, 0) >= 40 or flat(MAP[w]) != w or w in ('regi', 'hola', 'thais'): continue
+            a = max(acc[w], key=lambda x: USES.get(x, 0))
+            if a[-1] == 'é' and w[-1] == 'e' and REF.get(w, 0): continue      # mite is a moth, mité moth-eaten
+            if USES.get(a, 0) >= 2 and MAP[w] != MAP[a] and REF.get(w, 0) <= 5 * REF.get(a, 0) + 5: T[w] = T.get(a, MAP[a])
+        if '-n' in sys.argv: print('accents:', ' '.join(f'{k}>{u}:{USES.get(k, 0)}' for k, u in T.items() if k in acc and k not in FORMS[L] and MAP[k] != u))
     if L == 'de':
         for b, v in MAP.items():
             if b in NOPART or b in T or '-' in b or len(b) < 5 or not PART.match(b): continue

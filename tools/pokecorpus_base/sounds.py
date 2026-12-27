@@ -83,7 +83,7 @@ def latin(L):
     for g in C.ORDER:
         if not os.path.exists(C.p('tok', f'{g}.pkl.gz')): continue
         lang = pickle.load(gzip.open(C.p('lang', f'{g}.pkl.gz'))); FO = pickle.load(gzip.open(C.p('forms', L, f'{g}.pkl.gz')))
-        MS = {m[0]: m for m in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz')))}
+        MS = {m[0]: m for m in C.messages(g)}
         for uid, rec in pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz'))).items():
             toks = rec.get(L)
             if not toks or K.get(uid) not in CK or not C.tr_usable(lang.get(uid), L): continue

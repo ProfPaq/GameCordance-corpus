@@ -48,7 +48,7 @@ MSG = []            # (uid, game index, kind, mid, stem, group first)
 item_of = {}        # uid -> item id
 grp_subj, grp_item = {}, {}
 for gi, g in enumerate(games):
-    for uid, mid, stem, row, t in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz'))):
+    for uid, mid, stem, row, t in C.messages(g):
         k = KIND.get(uid)
         if k not in COUNTED: continue
         grp, first = GROUP.get(uid, (None, uid))

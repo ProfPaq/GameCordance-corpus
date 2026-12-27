@@ -19,7 +19,7 @@ for gi, g in enumerate(games):
     T = pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz')))
     LG = pickle.load(gzip.open(C.p('lang', f'{g}.pkl.gz')))
     JS = {u: v[1] for u, v in pickle.load(gzip.open(C.p('ja_text', f'{g}.pkl.gz'))).items()}
-    for uid, mid, stem, row, t in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz'))):
+    for uid, mid, stem, row, t in C.messages(g):
         r = T.get(uid)
         if not r: continue
         lang = None

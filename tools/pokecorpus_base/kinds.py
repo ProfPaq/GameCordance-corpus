@@ -73,7 +73,7 @@ def clean_en(t): return F.clean(preclean(t.get('en') or ''))
 # ---- load ----
 UNITS = collections.OrderedDict()
 for g in C.ORDER:
-    for uid, mid, stem, row, t in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz'))):
+    for uid, mid, stem, row, t in C.messages(g):
         UNITS.setdefault((g, stem, mid.rsplit('.', 1)[0]), []).append((uid, mid, t))
 # ---- known kinds per line, and propagated through reprint groups ----
 known = {}

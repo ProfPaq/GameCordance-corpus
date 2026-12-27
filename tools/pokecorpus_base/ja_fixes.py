@@ -212,7 +212,7 @@ stats = collections.Counter()
 for g in games:
     tok = pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz')))
     JT = pickle.load(gzip.open(C.p('ja_text', f'{g}.pkl.gz')))
-    msgs = {m[0]: (m[1], m[4]) for m in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz')))}
+    msgs = {m[0]: (m[1], m[4]) for m in C.messages(g)}
     EN = pickle.load(gzip.open(C.p('forms', 'en', f'{g}.pkl.gz')))
     out = {}
     for u, rec in tok.items():

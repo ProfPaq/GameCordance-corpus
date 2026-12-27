@@ -16,6 +16,15 @@ names per language stood beside the same name joined ("typhlosion" and "typhlosi
 - Any other name needs no mark when its line is the name alone in one language and another language names the same thing
   (item lists), or when it is no word of the language (general corpus and wordfreq) and another language names it.
 
+(new, 12-27) Two more, found the same way:
+- The names as the games' own lists write them (name_lists.py): LEVIATOR (Léviator), SOLARBEAM (Solar Beam), FAINT ATTACK (now
+  Feint Attack), Rare Candies, Pokébälle count as the name too.
+- The name of a move, item or ability that is one ordinary word of the language (at least one use per million words in the general
+  corpus) counts as the name only where the Japanese line names the same thing: "Egg" had
+  counted as the sandwich topping of Scarlet and Violet (スライスエッグ) in 490 lines about Pokémon Eggs, "Pearl" as the item in
+  "Pokémon Pearl". Moves and items in capitals in a line that is not (Don't SURF on your POKéMON) stay names, as the old games mark them
+  so, and a move with a capital inside a sentence where the Japanese line has its verb ("even if the foe used Protect": まもっていても).
+
 hits(v) -> {lang: [(start, end, token)]} on freq.clean(text). Tokens carry a kind marker: "hyperstrahl〈move〉".
 TOKEN_INFO[token] = (kind, English name) for the lists."""
 import csv, re, collections, unicodedata
@@ -70,8 +79,63 @@ def _canon(kind, e, lang):
     s = sorted(NAMES[(kind, e)][lang])[0] if NAMES[(kind, e)].get(lang) else EN[(kind, e)]
     return s.lower() + '〈' + kind + '〉'
 
+def _flat(s): return ''.join(c for c in unicodedata.normalize('NFD', s) if not unicodedata.combining(c)).replace('œ', 'oe').replace('Œ', 'OE')
+# (new, 12-27) the names of the games' own lists: {lang: {name in lower case: {(kind, id)}}}
+ALIAS = {'en': {}, 'fr': {}, 'de': {}, 'ja': {}}
+def _load_aliases():
+    import config as C
+    f = os.path.join(C.BUILD, 'names', 'game_names.tsv')
+    if not os.path.exists(f): return
+    for r in csv.DictReader(open(f, encoding='utf-8'), delimiter='\t'):
+        if r['name'].lower() in ('angeln', 'angelns'): continue      # rather fishing than fishing rods
+        ALIAS[r['lang']].setdefault(r['name'].lower(), set()).update((r['kind'], e) for e in r['ids'].split(','))
+_load_aliases()
+class _Finder:
+    """Where the names stand in a text, longest name first, without overlaps. Latin letters: whole words (no letter, digit, hyphen
+    or, before the name, apostrophe next to them), any case; plural: a final -s may follow. Japanese: anywhere; apart: not inside a
+    longer run of katakana. (The same matches as one regular expression over all names, which is far slower.)"""
+    def __init__(self, names, ja, plural=False, apart=False, quote="’'"):
+        self.ja, self.plural, self.apart, self.by = ja, plural, apart, {}
+        self.before = re.compile(r'[\w\-' + quote + ']')
+        for n in names: self.by.setdefault(n[:2] if ja else re.match(r'\w+|\W', n).group(), []).append(n)
+        for v in self.by.values(): v.sort(key=len, reverse=True)
+    WORD = re.compile(r'\w+|[^\w\s]')
+    AFTER = re.compile(r'[\w\-]')
+    KATA = re.compile('[\u30a1-\u30fa\u30fc]')
+    def __call__(self, text):
+        out = []
+        if self.ja:
+            p, n = 0, len(text)
+            while p < n - 1:
+                hit = None
+                for w in self.by.get(text[p:p + 2], ()):
+                    if text.startswith(w, p):
+                        e = p + len(w)
+                        if self.apart and (p and self.KATA.match(text[p - 1]) or e < n and self.KATA.match(text[e])): continue
+                        hit = (p, e, w); break
+                if hit: out.append(hit); p = hit[1]
+                else: p += 1
+            return out
+        low = text.lower()
+        if len(low) != len(text): low = ''.join(c.lower() if len(c.lower()) == 1 else c for c in text)
+        end, n = 0, len(text)
+        for m in self.WORD.finditer(low):
+            p = m.start()
+            t = m.group(); cand = self.by.get(t, ())
+            if self.plural and t[-1] == 's' and t[:-1] in self.by: cand = [*cand, *self.by[t[:-1]]]
+            if not cand or p < end or p and self.before.match(text[p - 1]): continue
+            for w in cand:
+                if not low.startswith(w, p): continue
+                e = p + len(w)
+                if self.plural and e < n and low[e] == 's' and not (e + 1 < n and self.AFTER.match(text[e + 1])): e += 1
+                elif e < n and self.AFTER.match(text[e]): continue
+                out.append((p, e, w)); end = e; break
+        return out
+_CUE = re.compile(r'\b(?:moves?|capacit[ée]s?|attaques?|attacken?|abilit(?:y|ies)|talents?|fähigkeit(?:en)?)$', re.I)      # "the move Stockpile", "la capacité Abîme"
+_KATA_HIRA = {c: c - 0x60 for c in range(0x30a1, 0x30f7)}
+def _hira(s): return s.translate(_KATA_HIRA)
 TOKEN_INFO = {}
-_rx, _lookup = {}, {}
+_find, _lookup = {}, {}
 for lang in ('en', 'fr', 'de', 'ja'):
     look = {}
     for (kind, e), v in NAMES.items():
@@ -79,26 +143,47 @@ for lang in ('en', 'fr', 'de', 'ja'):
             if s in SKIP[lang] or len(s) < (2 if lang == 'ja' else 3): continue
             key = s if lang == 'ja' else s.lower()
             look.setdefault(key, set()).add((kind, e))
-    alts = sorted(look, key=len, reverse=True)
-    body = '|'.join(re.escape(a) for a in alts)
-    if lang == 'ja':
-        _rx[lang] = re.compile(body)
-    else:
-        _rx[lang] = re.compile(r'(?<![\w\-’\'])(?:' + body + r')(?![\w\-])', re.I)
-    _lookup[lang] = look
+    for k, es in ALIAS[lang].items(): look.setdefault(k, set()).update(es)
+    if lang == 'ja':                    # names of kana and kanji mixed, all in hiragana: きずぐすり beside キズぐすり
+        for k, es in list(look.items()):
+            if len(k) > 3 and _hira(k) != k and re.search('[\u3041-\u3096]', k): look.setdefault(_hira(k), set()).update(es)
+    _find[lang] = _Finder(look, lang == 'ja'); _lookup[lang] = look
 # (new, 12-26) Pokémon names that are no ordinary words, by themselves enough to count as the name
-_SURE, _sure_rx = {}, {}
+_SURE, _sure = {}, {}
 for lang in ('en', 'fr', 'de', 'ja'):
-    sure = {}
+    sure = {}; ordinary_ = ORDINARY[lang] | {_flat(x) for x in ORDINARY[lang]}
     for (kind, e), v in NAMES.items():
         if kind != 'pokémon': continue
         for s in v.get(lang, ()):
             k = s if lang == 'ja' else s.lower()
             if len(k) >= (2 if lang == 'ja' else 3) and k not in ORDINARY[lang] and not (lang == 'ja' and len(k) < 3): sure[k] = (kind, e)
+    for k, es in ALIAS[lang].items():
+        if k not in ordinary_ and k not in sure and all(x[0] == 'pokémon' for x in es): sure[k] = sorted(es, key=lambda x: int(x[1]))[0]
     _SURE[lang] = sure
-    body = '|'.join(re.escape(a) for a in sorted(sure, key=len, reverse=True))
-    if lang == 'ja': _sure_rx[lang] = re.compile(r'(?<![\u30a1-\u30fa\u30fc])(?:' + body + r')(?![\u30a1-\u30fa\u30fc])')
-    else: _sure_rx[lang] = re.compile(r"(?<![\w\-])(" + body + r')' + ('(?:s)?' if lang in ('en', 'de') else '') + r'(?![\w\-])', re.I)
+    _sure[lang] = _Finder(sure, lang == 'ja', plural=lang in ('en', 'de'), apart=lang == 'ja', quote='')
+# (new, 12-27) names of one ordinary word; toppings and ingredients of Scarlet and Violet's sandwiches and Sword and Shield's curries
+_ORD2 = {'en': {'black belt'}, 'fr': set(), 'de': set()}      # Black Belt: also a class of Trainers
+INGREDIENT = {('item', r['id']) for r in csv.DictReader(open(D + 'items.csv', encoding='utf-8')) if r['category_id'] in ('51', '53')}
+_CAPS_NOT = set('ruby sapphire pearl pearls journal journals rubis saphir perle perles journaux rubin perlen the carte cartes karte karten'.split())   # versions, a magazine, maps
+_JA_KEYS = {}
+def _ja_names(e):
+    """The Japanese names of a thing in hiragana (the games write きずぐすり and キズぐすり), and the stems of names that are verbs."""
+    if e not in _JA_KEYS:
+        ns = {_hira(n) for n in NAMES[e].get('ja', ()) if len(n) > 2}
+        _JA_KEYS[e] = ns, {n[:-1] for n in ns if n[-1] in 'うくぐすつぬぶむる'}
+    return _JA_KEYS[e]
+_FORMS = {}
+def is_ordinary(lang, s):
+    """Is a name one ordinary word of the language: at least one use per million words in the general corpus?"""
+    s = s.lower()
+    if s in _ORD2[lang]: return True
+    if not re.fullmatch(r"[^\W\d_]+", s): return False
+    if lang not in _FORMS:
+        import config as C, gzip
+        with gzip.open(os.path.join(C.GC, f'word_forms_{lang}.tsv.gz'), 'rt', encoding='utf-8') as f:
+            next(f); n = {w: int(k) for w, k, _ in (x.rstrip('\n').split('\t') for x in f)}
+        t = sum(n.values()); _FORMS[lang] = {w for w, k in n.items() if k * 1e6 >= t}
+    return s in _FORMS[lang]
 
 # ---- type compounds
 TYPES = {}
@@ -118,12 +203,12 @@ for t, v in TYPES.items():
     E = TYPE_EN[t]
     tok = {'move': f'{E.lower()}-type move〈type〉', 'pokémon': f'{E.lower()}-type pokémon〈type〉', 'type': f'{E.lower()}-type〈type〉'}
     for k, s in tok.items(): TOKEN_INFO[s] = ('type', s[:-6])
-    en, fr, de, ja = _alt(v['en']), _alt(v['fr']), _alt(v['de'] | set(DE_ADJ.get(E, [])) | set(DE_FUGE.get(E, []))), _alt(v['ja'])
+    en, fr, de, ja = _alt(v['en']), _alt(v['fr'] | {_flat(x) for x in v['fr']}), _alt(v['de'] | set(DE_ADJ.get(E, [])) | set(DE_FUGE.get(E, []))), _alt(v['ja'])
     MV_EN = r'(?:moves?|attacks?|attack\s+moves?|techniques?)'
     TYPE_RX['en'] += [(re.compile(rf'(?<![\w\-]){en}[\-\s]type\s+{MV_EN}\b', re.I), tok['move']),
                       (re.compile(rf'(?<![\w\-]){en}[\-\s]type\s+Pok[eé]mon\b', re.I), tok['pokémon']),
                       (re.compile(rf'(?<![\w\-]){en}[\-\s]type\b', re.I), tok['type'])]
-    TYPE_RX['fr'] += [(re.compile(rf'\b(?:attaques?|capacités?)\s+(?:de\s+)?type\s+{fr}\b', re.I), tok['move']),
+    TYPE_RX['fr'] += [(re.compile(rf'\b(?:attaques?|capacit[ée]s?)\s+(?:de\s+)?type\s+{fr}\b', re.I), tok['move']),
                       (re.compile(rf'\bPok[eé]mon\s+(?:de\s+)?type\s+{fr}\b', re.I), tok['pokémon']),
                       (re.compile(rf'\b(?:de\s+)?type\s+{fr}\b', re.I), tok['type'])]
     TYPE_RX['de'] += [(re.compile(rf'(?<![\w\-]){de}[\-\s]?Attacke(?:n)?\b', re.I), tok['move']),
@@ -158,19 +243,19 @@ GAME_TERMS = {   # English key: ({lang: display form}, {lang: [(pattern, flags, 
     'status condition': ({'en': 'status condition', 'fr': 'altération de statut', 'de': 'Statusproblem', 'ja': '状態異常'},
         {'en': [(r'\bstatus\s+(?:conditions?|problems?|abnormalit(?:y|ies)|ailments?)\b', _I, None),
                 (r'\bstatus\s+changes?\b', _I, _is_status)],
-         'fr': [(r"\b(?:problèmes?|altérations?)\s+(?:de\s+statut|d['’]état)\b", _I, None),
+         'fr': [(r"\b(?:probl[èe]mes?|alt[ée]rations?)\s+(?:de\s+statut|d['’][ée]tat)\b", _I, None),
                 (r'\b(?:changements?|chgts)\s+de\s+statut\b', _I, _is_status)],
          'de': [(r'\bStatusprobl\w*\.?', _I, None), (r'\bStatus-?(?:ver)?änder\w*\.?', _I, _is_status)],
          'ja': [(r'状態\s?異常|じょうたい\s?いじょう', 0, None)]}),
     'Special Attack': ({'en': 'Special Attack', 'fr': 'Attaque Spéciale', 'de': 'Spezial-Angriff', 'ja': '特攻'},
-        {'en': [(r'\bSp(?:\.|cl\.?)\s*Atk\b\.?', _I, None), (r'\bSpecial Attack\b', 0, None)],
-         'fr': [(r'\bAttaque Spéciale\b', 0, None), (r'\bAtq\.?\s?Spé\b\.?', _I, None)],
-         'de': [(r'\bSpezial-Angriff\w*', _I, None), (r'\bSp(?:ez)?\.-?\s?Angr?\b\.?', _I, None)],
+        {'en': [(r'\bSp(?:\.|cl\.?)\s*(?:Atk|Attack)\b\.?', _I, None), (r'\b(?:Special Attack|SPECIAL ATTACK)\b', 0, None)],
+         'fr': [(r'\b(?:Attaque Spéciale|ATTAQUE SPECIALE)\b', 0, None), (r'\bA(?:tq|tt)\.?\s?Sp[ée]\b\.?', _I, None)],
+         'de': [(r'\bSpezial-Angriff\w*', _I, None), (r'\bSPEZIAL ?ANGRIFF\b', 0, None), (r'\bSp(?:ez)?\.?[\s-]{0,2}Ang(?:r(?:iff)?)?\b\.?', _I, None)],
          'ja': [(r'特攻|とくこう', 0, None)]}),
     'Special Defense': ({'en': 'Special Defense', 'fr': 'Défense Spéciale', 'de': 'Spezial-Verteidigung', 'ja': '特防'},
-        {'en': [(r'\bSp(?:\.|cl\.?)\s*Def\b\.?', _I, None), (r'\bSpecial Defen[cs]e\b', 0, None)],
-         'fr': [(r'\bDéfense Spéciale\b', 0, None), (r'\bDéf\.?\s?Spé\b\.?', _I, None)],
-         'de': [(r'\bSpezial-Verteidigung\w*', _I, None), (r'\bSp(?:ez)?\.-?\s?Vert\b\.?', _I, None)],
+        {'en': [(r'\bSp(?:\.|cl\.?)\s*(?:Def|Defen[cs]e)\b\.?', _I, None), (r'\b(?:Special Defen[cs]e|SPECIAL DEFENSE)\b', 0, None)],
+         'fr': [(r'\b(?:Défense Spéciale|DEFENSE SPECIALE|DEFENSE SPEC\b\.?)', 0, None), (r'\bD[ée]f\.?\s?Sp[ée]\b\.?', _I, None)],
+         'de': [(r'\bSpezial-Verteidigung\w*', _I, None), (r'\bSPEZIAL ?VERTEIDIGUNG\b', 0, None), (r'\bSp(?:ez)?\.?[\s-]{0,2}Ver(?:t(?:eidigung)?)?\b\.?', _I, None)],
          'ja': [(r'特防|とくぼう', 0, None)]}),
     'stat change': ({'en': 'stat change', 'fr': 'changement de stats', 'de': 'Statusveränderung', 'ja': '能力変化'},
         {'en': [(r'\bstats?\s+changes?\b', _I, None), (r'\bstatus\s+changes?\b', _I, _is_stat)],
@@ -199,17 +284,31 @@ for key, (disp, pats) in GAME_TERMS.items():
         for pat, fl, cond in ps: TERM_RX[l].append((re.compile(pat, fl), tok, cond))
 
 def _clean(s): return unicodedata.normalize('NFKC', s)
+_JA = re.compile('[\u3041-\u30fa\u4e00-\u9fff]')
+_TYPE_WORD = {'en': ('type',), 'fr': ('type',), 'de': ('typ', 'attacke', 'pok'), 'ja': ('タイプ',)}      # what every pattern of TYPE_RX holds
 
 def hits(v, move=False):
     """v: {lang: cleaned text}; move: the line is a move description. Returns {lang: [(start, end, token)]},
     non-overlapping, on the NFKC text. Game terms first, then type compounds, then names."""
     txt = {l: _clean(v[l]) for l in ('en', 'fr', 'de', 'ja')}
     found = {}
-    for l in txt:
+    for l in txt: found[l] = [(a, b, _lookup[l][w]) for a, b, w in _find[l](txt[l])]
+    # (new, 12-27) one ordinary word is the name only where the Japanese line names the same thing
+    ja_ents = {e for _, _, es in found['ja'] for e in es}; ja_line = bool(_JA.search(txt['ja'])); ja_hira = _hira(txt['ja'])
+    for l in ('en', 'fr', 'de'):
         ms = []
-        for m in _rx[l].finditer(txt[l]):
-            key = m.group() if l == 'ja' else m.group().lower()
-            ms.append((m.start(), m.end(), _lookup[l].get(key, set())))
+        for a, b, es in found[l]:
+            s = txt[l][a:b]
+            if is_ordinary(l, s):
+                if ja_line:
+                    caps = len(s) > 2 and s.isupper() and not txt[l].isupper() and s.lower() not in _CAPS_NOT
+                    before = txt[l][:a].rstrip()
+                    inside = l != 'de' and s[:1].isupper() and bool(before) and before[-1] not in '.!?…:"“«»('
+                    if s[:1].isupper() and _CUE.search(before): ms.append((a, b, {e for e in es if e[0] in ('move', 'ability')} or es)); continue
+                    es = {e for e in es if e in ja_ents or e[0] == 'pokémon' or not NAMES[e].get('ja') or caps and e[0] in ('move', 'item') and e not in INGREDIENT
+                          or any(n in ja_hira for n in _ja_names(e)[0]) or inside and e[0] == 'move' and any(n in ja_hira for n in _ja_names(e)[1])}
+                else: es = es - INGREDIENT
+            if es: ms.append((a, b, es))
         found[l] = ms
     # an entity counts as named in the line when some language marks the match as a name: English or French
     # capitalised away from a sentence start (or in capitals, as the old games print names), Japanese in 「」 or 『』
@@ -243,7 +342,8 @@ def hits(v, move=False):
                 if any(m.start() < b and a < m.end() for a, b, _ in taken): continue
                 taken.append((m.start(), m.end(), tok))
         # type compounds (longest patterns first in each type's list)
-        for rx, tok in TYPE_RX[l]:
+        low = txt[l].lower()
+        for rx, tok in (TYPE_RX[l] if any(x in low for x in _TYPE_WORD[l]) else ()):
             for m in rx.finditer(txt[l]):
                 if any(m.start() < b and a < m.end() for a, b, _ in taken): continue
                 taken.append((m.start(), m.end(), tok))
@@ -255,12 +355,12 @@ def hits(v, move=False):
             tok = _canon(kind, e, l)
             TOKEN_INFO[tok] = (kind, EN[(kind, e)])
             taken.append((a, b, tok))
-        for m in _sure_rx[l].finditer(txt[l]):   # (new, 12-26)
-            if any(m.start() < y and x < m.end() for x, y, _ in taken): continue
-            kind, e = _SURE[l][m.group() if l == 'ja' else m.group(1).lower().replace('ı', 'i').replace('ſ', 's')]   # re.I matches those two as i and s
+        for a, b, w in _sure[l](txt[l]):   # (new, 12-26)
+            if any(a < y and x < b for x, y, _ in taken): continue
+            kind, e = _SURE[l][w]
             tok = _canon(kind, e, l)
             TOKEN_INFO[tok] = (kind, EN[(kind, e)])
-            taken.append((m.start(), m.end(), tok))
+            taken.append((a, b, tok))
         out[l] = sorted(taken)
     return out, txt
 

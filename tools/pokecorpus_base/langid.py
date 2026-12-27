@@ -42,7 +42,7 @@ def _simplified_only():
     s2t = OpenCC('s2t'); zh, ja = set(), set()
     for g in C.ORDER:
         if not os.path.exists(C.p('messages', f'{g}.pkl.gz')): continue
-        for m in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz'))):
+        for m in C.messages(g):
             t = m[4]
             for l in ('zh-Hans', 'zh-Hans-CN'):
                 if t.get(l): zh.update(HAN.findall(t[l]))
@@ -98,7 +98,7 @@ def same_text_pass(g, out, rows):
                 if x != l and p >= 0.9: ver[l] = f'foreign:{x}'
 for g in games:
     out = {}; rows = []
-    for uid, mid, stem, row, t in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz'))):
+    for uid, mid, stem, row, t in C.messages(g):
         ver = {}
         clean = {l: F.clean(preclean(t[l])) for l in ('ja', 'ja-Hrkt', 'en', 'fr', 'de') if t.get(l)}
         jk = 'ja' if 'ja' in clean else ('ja-Hrkt' if 'ja-Hrkt' in clean else None)

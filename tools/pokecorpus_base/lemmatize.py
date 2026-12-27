@@ -94,7 +94,7 @@ HY = hyphens.Hyphens(LANG, vocab, lem, (lambda w: SP.verb_pronoun(w, lem, REF)) 
 CAPS_PL = re.compile(r'[A-ZÄÖÜ]{2,}s')
 stats = collections.Counter()
 for g in games:
-    MS = pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz')))
+    MS = C.messages(g)
     M = {m[0]: m[4] for m in MS}; mids = {m[0]: m[1] for m in MS}; del MS
     out = {}
     for uid, rec in pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz'))).items():

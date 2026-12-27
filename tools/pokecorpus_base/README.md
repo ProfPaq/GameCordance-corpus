@@ -24,6 +24,7 @@ The scripts in this folder carry out step 1 of the GameCordance method (`drafts/
 |---|---|---|
 | `read_corpus.py` | | Every message of every game. 131 message IDs occur more than once in PokéCorpus; their 135 later rows get `~2`, `~3` (the `uid`). Lines marked as localization tests are left out, as `freq.py` leaves them out. |
 | `langid.py` | 1.1 | The language each version of a message is written in, and the message's original language (see below). |
+| `name_lists.py` | 1.5 | (new, second build) The names of moves, items, abilities and Pokémon as the games' own lists write them (LEVIATOR, SOLARBEAM, Rare Candies). |
 | `prep_ja.py`, `ja_kata.py` | 1.3, 1.7 | The Japanese text each message is counted from: kanji reprints, hand respellings, speech written in katakana. |
 | `kanatag/train.sh` | 1.3 | (new, second build) The kana tagger: reads the words of text written in kana (its own `README.md`). |
 | `tokenize_game.py` | 1.1, 1.5, 1.7 | Tokens in Japanese, English, French, German and Korean. |
@@ -62,7 +63,9 @@ Rules made by the user are in the rulebook (`rules/rulebook.md` in the project, 
 | Misspellings, dialect, accents, lisps, drawn-out and broken-off words | *mornin'*, *thizzz*, *whaaat*, French-accented German *abär*, カ…カセキ | `spellings.py`, `inputs/spelling_variants.tsv`; `ja_fixes.py` for Japanese |
 | Compounds spelled with and without a hyphen; words spelled out in syllables or letters | German *Link-Tausch* and *Linktausch*, French *rendez-vous* and *rendezvous*; *su-per*, *h-e-l-l-o* | `hyphens.py` (French, German), `spellings.py` (English) |
 | Words with an apostrophe, cut in two | *o'clock*, *aujourd'hui*, *Ch'ing* | `apostrophes.py` |
-| Words cut at the end of a line or by a code | *expe-/rience*, *Dresseu[r/se]* | `toklib.py`, `inputs/line_breaks.tsv` |
+| Words cut at the end of a line or by a code | *expe-/rience*, *Dresseu[r/se]* | `toklib.py`, `inputs/line_breaks.tsv`, `config.codes` |
+| Words the game stores as a code | *#MON* (POKéMON) read as *mon*, そろ`<TTE>`る as そろ + る, *PKMN* | `config.codes` |
+| Names in capitals, without accents, in an old spelling or in the plural | *LEVIATOR* (Léviator), *SOLARBEAM* (Solar Beam), *Pokébälle*, きずぐすり (キズぐすり) | `name_lists.py`, `joinnames.py` |
 | Lines in a language the game does not speak there | English lines in the French file | `langid.py`, `inputs/restored_lines.tsv` |
 | Lists of names inside dialogue files | the six nicknames of every Stadium 2 trainer | `kinds.py`, rule 5 |
 
@@ -71,6 +74,10 @@ Interjections, cries and noises are left as they are spelled, but `sounds.py` li
 ### Tokens and joined words (1.1, 1.5)
 
 As the type keyness builders count them (`rebuild5.py`, `align_prep.py`), on all text: `freq.clean`; line-break hyphens repaired; official move, ability, item and Pokémon names, type compounds and the 11 game terms joined into one token in all four languages (`joinnames.py`; rulebook 5.9a, 12-20 and 12-22); Japanese by `tokens_ja` (UniDic, katakana runs joined), the words written in kana by the kana tagger (`kanatag/`, second build); French and German hyphenated words whole, English *Mega* + a capitalized word one term (rulebook 5.9a, 12-20); German noun *Blasen* apart from the verb *blasen*. Korean: Kiwi, content words only, as `ko_prep.py`.
+
+**Codes that stand for words (new, second build).** `freq.clean` takes every code out, and with some of them the word went too. `config.codes` writes them out first, for every script that reads the text: in Red/Blue to Crystal `#` is POKé in the translations and ポケモン in Japanese (*mon* had stood about 6,000 times apart from *pokémon*), and Japanese tiles print whole words or endings (`<WATASHI>`, `<TTE>`); in Ruby/Sapphire to Emerald `[POKEBLOCK]` is the word POKéBLOCK (791 times); in Diamond/Pearl to Black 2/White 2 PKMN is written with two signs; in Brilliant Diamond/Shining Pearl, Pokopia and other new games the forms for a boy or a girl, for one or several, stand inside a code, and the first (boy, singular) is counted. Endings in brackets (*un(e)*, *Set(s)*) are left off. `read_corpus.py` and `tables.py` keep the text as PokéCorpus has it.
+
+**Which names count as names (new, second build).** `joinnames.py` used PokeAPI's names, which are those of the newest game. `name_lists.py` adds the names as each game's own lists write them. And a move, item or ability whose name is one ordinary word (at least one use per million words in the general corpus) counts as the name only where the Japanese line names the same thing, where the line itself says so (*the move Stockpile*), or where an old game prints it in capitals: *Egg* had counted as the sandwich topping of Scarlet and Violet in 490 lines about Pokémon Eggs.
 
 ### Japanese corrections (1.2, 1.3, 1.5, 1.6)
 

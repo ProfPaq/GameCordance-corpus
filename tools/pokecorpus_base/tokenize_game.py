@@ -19,7 +19,7 @@ GAME = sys.argv[1]
 WANT = sys.argv[2].split(',') if len(sys.argv) > 2 else ['ja', 'en', 'fr', 'de', 'ko']
 DEXMOVE = {r['message_id']: r['kind'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'dex_move_lines.tsv'), encoding='utf-8'), delimiter='\t')}
 
-M = pickle.load(gzip.open(C.p('messages', f'{GAME}.pkl.gz')))
+M = C.messages(GAME)
 JT = pickle.load(gzip.open(C.p('ja_text', f'{GAME}.pkl.gz')))
 out = {}
 for uid, mid, stem, row, t in M:

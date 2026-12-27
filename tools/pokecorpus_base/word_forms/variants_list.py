@@ -13,7 +13,7 @@ def add(lang,kind,s):
 add('en','fused',"""gotcha=got you;getcha=get you;betcha=bet you;meetcha=meet you;whatcha=what you;dontcha=do not you;doncha=do not you;hafta=have to;oughta=ought to;lotsa=lots of;lotta=lot of;whatta=what a;buncha=bunch of;shoulda=should have;woulda=would have;coulda=could have;
  musta=must have;mighta=might have;wouldja=would you;didja=did you;couldja=could you;sortsa=sorts of;kindsa=kinds of;offa=off of;innit=is not it;mma imma=going to;helluva=hell of a;typa=type of;hunka=hunk of;fulla=full of;atta=that a;
  howdja=how did you;whaddya whaddaya=what do you;tryna=trying to;useta=used to;supposta=supposed to;outa=out of;cuppa=cup of;whadda=what a;gonnae=going to;alotta=a lot of;wontcha=will not you;cmon=come on;lemmie=let me;dunnoh=do not know;winna=will not;
- whodunnit=whodunit;soona=sooner;im=i am;ive=i have;wassup=what is up;whassup=what is up;gimmie=give me;okeydoke=okay""")
+ whodunnit=whodunit;soona=sooner;im=i am;ive=i have;wassup=what is up;whassup=what is up;gimmie=give me;okeydoke=ok""")
 add('en','dialect',"""yer=your;yers=yours;yerself=yourself;meself=myself;fer=for;yeh=yeah;yah=yeah;ye=you;widdle=little;wittle=little;weally=really;rully=really;rilly=really;reely=really;dahling=darling;zis=this;zat=that;ze=the;zo=so;wis=with;purdy=pretty;purty=pretty;sumpthin=something;nuttin=nothing;
  nuthin=nothing;whupped=whipped;ewolve=evolve;pwecious=precious;wovely=lovely;stwong=strong;spweed=speed;zomewhere=somewhere;dizappear=disappear;zees=these;ees=is;thang=thing;jes=just;jest=just;git=get;dat=that;dis=this;dem=them;da=the;wuz=was;luv=love;mebbe=maybe;prolly=probably;probs=probably;awright=all right;
  yessir=yes sir;yeppers=yep;plenny=plenty;numba=number;unnerstand=understand;nother=another;nuff=enough;summat=something;somewheres=somewhere;anywheres=anywhere;nowheres=nowhere;favoritest=favorite;bestest=best;sslime=slime;chorrect=correct;ruff=rough;
@@ -73,6 +73,13 @@ DROP={('de',w) for w in 'uff tamera stahli net jut mei macken'.split()}|{('fr',w
 T=[t for t in T if (t[0],t[1]) not in DROP]
 add('de','dialect','nock=noch;naturlick=natürlich;hore=höre;dackte=dachte;spracke=sprache;sprecken=sprechen;einfack=einfach;ricktige=richtige')
 add('en','dialect','gan=can')
+# (12-27) cannot is can + not, as can't is; Fantina's French-accented German in Diamond/Pearl, Platinum and their remakes, small words
+add('en','fused','cannot=can not')
+add('de','dialect','dü=du;ünd=und;äs=es;zü=zu;nün=nun;üns=uns;jüng=jung;genüg=genug;güt=gut;üm=um;vön=von;nür=nur;män=man;däs=das;dör=der;dümmes=dummes;damä=dame;värgäbens=vergebens;kostümierän=kostümieren')
+add('de','dialect','einfak=einfach;wahrlik=wahrlich;braukst=brauchst;siker=sicher;ursprunglike=ursprünglich;rischtisch=richtig;einzigartisch=einzigartig;vielleift=vielleicht;faft=fast;ift=ist;bift=bist;nifft=nicht;niff=nicht;miff=mich;diff=dich;daf=das;waff=was;iff=ich;heifft=heißt;ferfteft=verstehst;verlaffe=verlasse;onderä=andere;gonzä=ganze;bisdö=bist;überleche=überlege;übsch=hübsch;iest=ist;nikt=nicht;wirscht=wirst;erzallerliebst=herzallerliebst;richtich=richtig;meinöh=meine;laff=lass;neunfehn=neunzehn;schwierisch=schwierig;traurisch=traurig;trauriesch=traurig;freshere=fresh;wirklik=wirklich')
+add('de','misspelling','movitiert=motiviert;genalal=genial')
+# a visitor from another region in Omega Ruby/Alpha Sapphire, written with a southern accent
+add('fr','dialect','aimeuh=aime;deuh=de;ceuh=ce;commeuh=comme;appelleuh=appelle;boucheuh=bouche;coutumeuh=coutume;donneuh=donne;direuh=dire;faiteuh=faite;gommeuh=gomme;jeuh=je;langageuh=langage;leuh=le;miracleuh=miracle;neuh=ne;queuh=que;uneuh=une;mereuhveilleux=merveilleux;bouleuh=boule;typeu=type;régiong=région;gamaing=gamin;gamaingeuh=gamin;gamineuh=gamine;viaing=viens;quoué=quoi;ouilleuh=ouille')
 seen={}
 for l,w,s,k in T: seen[(l,w)]=(s,k)
 OUT='/home/claude/profpaq/gamecordance-corpus/tools/pokecorpus_base/inputs/spelling_variants.tsv'

@@ -32,7 +32,7 @@ assert set(games) == {f[:-7] for f in os.listdir(C.p('messages'))}, 'game missin
 index = {}
 for g in games:
     if g in KANA_ONLY: continue
-    for uid, mid, stem, row, t in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz'))):
+    for uid, mid, stem, row, t in C.messages(g):
         if 'ja' in t and 'ja-Hrkt' in t and KAN.search(t['ja']):   # (new, 12-26) a reprint only counts if it has kanji
             nk = norm(t['ja-Hrkt'])
             if len(nk) >= 6 and nk not in index: index[nk] = (t['ja'], uid)
@@ -40,7 +40,7 @@ print('kana -> kanji index:', len(index), 'texts', flush=True)
 stats, kata, where = collections.Counter(), collections.Counter(), {}
 for g in games:
     out = {}
-    for uid, mid, stem, row, t in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz'))):
+    for uid, mid, stem, row, t in C.messages(g):
         if 'ja' in t and g not in KANA_ONLY: raw, src = t['ja'], 'ja'
         elif 'ja-Hrkt' in t: raw, src = t['ja-Hrkt'], 'ja-Hrkt'
         elif 'ja' in t: raw, src = t['ja'], 'ja'
