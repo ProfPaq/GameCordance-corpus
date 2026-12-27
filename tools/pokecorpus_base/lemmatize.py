@@ -8,7 +8,7 @@ words, decided by the line) and FIX5 (abbreviations, stems; None = not counted),
 FIX5 applies as it stands to Pokédex entries and move descriptions, where it was made; elsewhere only the entries
 latin_fixes.GENERAL and DIGIT name (see there). Joined tokens (names, type compounds, game terms) keep their joined form.
 Then the spelling rules of spellings.py (step 1.7).
-(new, 12-26) What forms.py gets wrong is corrected by inputs/word_forms_<lang>.tsv (wordforms.py): 15,700 word forms that it
+(new, 12-26) What forms.py gets wrong is corrected by inputs/word_forms_<lang>.tsv (wordforms.py): 17,500 word forms that it
 filed under the wrong word or left inflected (German participles, adjectives and compounds, English -ing forms, French
 participles and missing accents). A word form in the table skips latin_fixes.GENERAL, which mended some of the same errors for the
 word it was made for only (funk, drachen). BYLINE: one spelling, two words, decided by the English line (weiß: wissen or white;
