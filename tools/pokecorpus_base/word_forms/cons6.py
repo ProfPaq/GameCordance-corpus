@@ -193,6 +193,22 @@ SEP = sorted('''ab an auf aus bei durch ein fort her hin los mit nach um vor weg
  stand voll allein gerade groß'''.split(), key=len, reverse=True)
 SELF = set('umzäunen hierhergelangen dazuschreiben hinzubauen wohlvertraut hochinteressiert altbewährt hinzugeben hinzukommen hinzunehmen hinzufügen hinzuziehen hinzugewinnen hinzutun'.split())
 INF = re.compile('(?:en|ern|eln|tun|sein)$')
+# (new, 12-27) forms that the chat which builds the general corpus filed differently (general_corpus/forms_differing_from_games.tsv, 213 forms), read in
+# the lines of the games. Taken over from there but for: hms, sales, massé, magne, tapie, lamine, adams, sick (the games mean something else),
+# mme and mlle (abbreviations stay as written, rulebook 5.9a), and some 50 German spellings that are two words (word_forms/two_forms.py).
+# The French pronouns and possessives stand under their own word now (je apart from moi, votre apart from son), as there. l', d', n' are handled in
+# apostrophes.py; a letter that stands alone is a letter (N, the character; C).
+FORMS['en'].update(_d("""utilise>utilize protege>protégé sans>sans mars>mars armored>armor goodies>goody ca>ca gamer>gamer pied>pied premises>premises bois>bois sears>sears analyse>analyze brooks>brooks dolores>dolores organise>organize saute>sauté
+ symbolise>symbolize opera>opera sanders>sanders andreas>andreas nils>nils licence>license inning>inning spade>spade galen>galen redd>redd utilisation>utilization maladies>malady lun>lun ment>ment pura>pura rhodes>rhodes fleming>fleming hicks>hicks
+ morales>morales cancellations>cancellation greaves>greaves thoughts>thought mixing>mix mixes>mix mixin>mix"""))
+FORMS['fr'].update(_d("""je>je des>des tu>tu l>l d>d c>c j>j m>m n>n s>s t>t me>me te>te mon>mon votre>votre ils>il mes>mon ma>mon leur>leur tes>ton vos>votre notre>notre nos>notre leurs>leur elles>elle eux>eux moi>moi toi>toi lui>lui
+ usa>usa pa>pa rené>rené philippines>philippines casas>casas rama>rama fût>être mina>mina lorraine>lorraine vine>vine skies>skies galles>galles toscane>toscane wells>wells hughes>hughes laos>laos presqu>presque salarié>salarié lima>lima nes>nes
+ campos>campos paris>paris roberts>roberts toma>toma indienne>indien indiennes>indien state>state states>states modéré>modéré modérée>modéré fia>fia tomas>tomas pisa>pisa press>press santos>santos conjointe>conjoint conjoints>conjoint pana>pana tale>tale
+ poussa>pousser"""))
+FORMS['de'].update(_d("""dice>dice tips>tipp gräbern>grab lost>lost personalisierten>personalisieren personalisierte>personalisieren personalisierter>personalisieren met>met pick>pick nick>nick aires>aires swing>swing damien>damien milk>milk turtle>turtle sehn>sehen
+ port>port arte>arte manier>manier ordre>ordre vorhergehende>vorhergehen vorhergehenden>vorhergehen gare>gare konnt>können funden>fund durchfahrt>durchfahrt mala>mala states>states letzteren>letzterer letztere>letzterer letzteres>letzterer
+ letzterem>letzterer walker>walker mutmaßliche>mutmaßlich planer>planer peters>peters bit>bit werdenden>werden vormals>vormals rogers>rogers hughes>hughes demütig>demütig reichert>reichert tucker>tucker durchblicken>durchblicken
+ niederschlagen>niederschlagen bewuchs>bewuchs frühstücken>frühstücken well>well sick>sich"""))
 def refs(L):
     """uses per word form in the general corpus and in the base"""
     import gzip

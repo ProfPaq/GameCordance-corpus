@@ -47,6 +47,11 @@ EN_WHOLE = _t("""li'l=little; ma'am=ma'am; o'clock=o'clock; s'pose,s'ppose=suppo
  g'night=good night; g'morning,g'mornin=good morning; g'day=good day; g'way=go away; ne'er=never; o'er=over; prob'ly=probably; m'self=myself; m'lady=my lady; m'm=ma'am; m'kay=okay; n'more=no more; c'n=can; gen'rous=generous; diff'rent=different; guv'nor=governor;
  tryin'a=try to; kind'a=kind of; o'th=of the; s'long=so long; s'more=s'more; com'st=come; electrifyin'ly=electrifyingly; kapow'ed=kapow; hao'oli=hau'oli; i'unno=i do not know; i'mma=i be go to; rock'n'roll=rock'n'roll; m'hm=m'hm; d'oh=d'oh; hors d'oeuvres=hors d'oeuvre""")
 EN_NAMES = set("ula'ula hau'oli o'nare pa'u kala'e o'neill shin'ichi o'leary o'hare laule'a farfetch'd sirfetch'd ke'oke'o po'u lili'i ho'ohale pe'a".split())
+# (12-27) the word before n't: won't is will, not win. Found by the chat that builds the general corpus, for won't; the others stood as pieces of
+# their own (haven, hasn, shouldn) or under another word (wouldn't under will, though would counts as would)
+EN_NT = {'don': 'do', 'won': 'will', 'shan': 'shall', 'can': 'can', 'doesn': 'do', 'didn': 'do', 'isn': 'be', 'aren': 'be', 'wasn': 'be', 'weren': 'be', 'hasn': 'have',
+         'haven': 'have', 'hadn': 'have', 'wouldn': 'would', 'couldn': 'could', 'shouldn': 'should', 'mustn': 'must', 'mightn': 'might', 'needn': 'need', 'daren': 'dare',
+         'oughtn': 'ought'}
 EN_YOU = {'know', 'see', 'hear', 'think', 'need', 'like', 'have', 'ask', 'already', 'all', 'knooow', 'unnerstand', 'aaaaaall', 'mean', 'want', 'got'}
 EN_LEAD = _t("""n=and; bout=about; kay,k=okay; round=around; ello=hello; til=until; scuse,scuze=excuse; un,uns=one; tis,twas=it be; twould=it would; ere=here; er=her; im=him; fraid=afraid; fore=before; unno=do not know; preciate=appreciate; nough=enough; cos,cuz,cauzzze=because;
  stead=instead; ave=have; aven=have not; specially=especially; shrooms=mushroom; magination=imagination; pologize=apologize; tude=attitude; volve=evolve""")
@@ -141,6 +146,7 @@ def _en(run, lead, trail, lem, known, name):
         if n == 1 and lead and core in EN_LEAD: put(0, EN_LEAD[core])
         elif n == 1 and trail and core in EN_AFTER: put(0, EN_AFTER[core])
         elif n > 1 and lead and core in ('tis', 'twas'): put(0, EN_LEAD[core])
+        elif n > 1 and run[1] == 't' and core in EN_NT: out[0] = (EN_NT[core], '', 'elided')
         return out
     if core in EN_WHOLE:
         v = EN_WHOLE[core]
@@ -155,8 +161,8 @@ def _en(run, lead, trail, lem, known, name):
         if a == 'd' and b in ('you', 'ya'): out[0] = ('do', '', 'fused'); return out
         if b in ('tcha', 'cha'): out[1] = ('you', '', 'fused'); return out
         if a == 't' and b in ('be', 'see', 'me', 'would'): out[0] = ('to' if b != 'would' else 'it', '', 'fused'); return out
-        if b == 'em': out[1] = ('them', '', 'dialect'); return out
-        if b == 'er': out[1] = ('her', '', 'dialect'); return out
+        if b == 'em': put(1, 'them'); return out
+        if b == 'er': put(1, 'her'); return out
         if b == 'n': out[1] = ('than', '', 'dialect') if a in ('more', 'better', 'bigger', 'farther', 'trouble', 'less') else ('one', '', 'dialect'); return out
     return out
 def resolve(lang, run, lead, trail, lem, known, name):

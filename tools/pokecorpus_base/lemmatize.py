@@ -111,8 +111,8 @@ for g in games:
         dexmove = mids[uid] in DM
         digit = None; start = None
         two = any(x[1] in TF.FORMS[LANG] for x in toks)
-        if two and LANG == 'de':
-            start = TF.starts(unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(C.restored(mids[uid], LANG, M[uid].get(LANG, '')))), LANG)), toks)
+        if two:
+            start = TF.marks(LANG, unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(C.restored(mids[uid], LANG, M[uid].get(LANG, '')))), LANG)), toks)
         if not dexmove and any(x[1] in DIG for x in toks):
             digit = after_digit(unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(C.restored(mids[uid], LANG, M[uid].get(LANG, '')))), LANG)), toks)
         for i, (s, raw, pos, flag) in enumerate(toks):

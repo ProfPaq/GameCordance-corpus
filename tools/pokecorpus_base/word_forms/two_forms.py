@@ -34,7 +34,7 @@ weide:weiden:weide eintritt:eintreten:eintritt verlaufe:verlaufen:verlauf preise
 pfeife:pfeifen:pfeife pfeifen+:pfeifen:pfeife blitzen:blitzen:blitz klagen:klagen:klage hinweisen:hinweisen:hinweis reihen:reihen:reihe ahnen:ahnen:ahn betten:betten:bett zwang:zwingen:zwang anstand:anstehen:anstand bestand:bestehen:bestand
 fluten:fluten:flut deck:decken:deck braut:brauen:braut streife:streifen:streife rätseln:rätseln:rätsel ausreden:ausreden:ausrede winden:winden:wind wehr:wehren:wehr scherze:scherzen:scherz gesellen:gesellen:geselle spinne:spinnen:spinne
 leuchte:leuchten:leuchte schneide:schneiden:schneide zimmern:zimmern:zimmer locke:locken:locke schleifen:schleifen:schleife hecken:hecken:hecke spalten:spalten:spalte trank:trinken:trank schütze:schützen:schütze bremsen+:bremsen:bremse
-reizen:reizen:reiz ausdrücke:ausdrücken:ausdruck trieb:treiben:trieb reime:reimen:reim reimen:reimen:reim falten:falten:falte hallen:hallen:halle betrug:betrügen:betrug türmen:türmen:turm schildern:schildern:schild sonnen:sonnen:sonne pumpen:pumpen:pumpe
+reizen:reizen:reiz ausdrücke:ausdrücken:ausdruck trieb:treiben:trieb reime:reimen:reim reimen:reimen:reim falten:falten:falte hallen:hallen:halle betrug:betragen:betrug türmen:türmen:turm schildern:schildern:schild sonnen:sonnen:sonne pumpen:pumpen:pumpe
 gruben:graben:grube erben:erben:erbe vergleiche:vergleichen:vergleich anrufe:anrufen:anruf genüge:genügen:genüge boten:bieten:bote messe:messen:messe verband:verbinden:verband pauke:pauken:pauke pauken:pauken:pauke rutsche:rutschen:rutsche
 schäume:schäumen:schaum peitschen:peitschen:peitsche schminke:schminken:schminke senke:senken:senke streite:streiten:streit trauern:trauern:trauer erfolgen:erfolgen:erfolg häuten:häuten:haut binde:binden:binde kleide:kleiden:kleid
 trommeln+:trommeln:trommel verleih:verleihen:verleih strafen:strafen:strafe drucke:drucken:druck küsse:küssen:kuss sperre:sperren:sperre knick:knicken:knick löffeln:löffeln:löffel filtern:filtern:filter splittern:splittern:splitter lotse:lotsen:lotse
@@ -70,16 +70,135 @@ sage sagen sage capital
 sagen sagen sage infinitive
 naht nahen naht capital
 schlappe schlapp schlappe start-adjective
+warte warten warte start-low
+sucht suchen sucht start-low
+grade gerade grad start-low
+fliegen fliegen fliege infinitive-low
+leuchten leuchten leuchte infinitive-low
+weinen weinen wein infinitive-low
+glauben glauben glaube capital
+wand winden wand capital
+unterschied unterscheiden unterschied capital
+wende wenden wende capital
+lese lesen lese capital
+flossen fließen flosse capital
+pack packen pack start-low
+biss beißen biss capital
+strich streichen strich capital
+maß messen maß capital
+maßen messen maß capital
+weine weinen wein start-low
+betrieben betreiben betrieb capital
+austritt austreten austritt capital
+antritt antreten antritt capital
+red reden red capital
+aufstand aufstehen aufstand capital
+sinnen sinnen sinn capital
+sitze sitzen sitz capital
+gebot gebieten gebot capital
+floh fliehen floh capital
+verbündeten verbünden verbündeter capital
+platze platzen platz capital
+unterschieden unterscheiden unterschied capital
+kippe kippen kippe capital
+weihe weihen weihe capital
+spross sprießen spross capital
+schloß schließen schloss capital
+riß reißen riss capital
+schleppe schleppen schleppe capital
+taufe taufen taufe capital
+bummel bummeln bummel capital
+vertrieb vertreiben vertrieb capital
+unterhalt unterhalten unterhalt capital
+bremse bremsen bremse capital
+grase grasen gras capital
+brecht brechen brecht capital
+penn pennen penn capital
+klatsche klatschen klatsche capital
+verbot verbieten verbot capital
+predigt predigen predigt capital
+ausstieg aussteigen ausstieg capital
+blast blasen blast capital
+abgaben abgeben abgabe capital
+ertrag ertragen ertrag capital
+staube stauben staub capital
+haft haften haft capital
+wachs wachsen wachs capital
+aufbauten aufbauen aufbau capital
+qualm qualmen qualm capital
+schaukel schaukeln schaukel capital
+jagst jagen jagst capital
+schnalle schnallen schnalle capital
+wippe wippen wippe capital
+schliche schleichen schlich capital
+flick flicken flick capital
+wucher wuchern wucher capital
+mord morden mord capital
+morde morden mord capital
+drift driften drift capital
+wedel wedeln wedel capital
+griffe greifen griff capital
+ahn ahnen ahn capital
+hänsel hänseln hänsel capital
+schützen schützen schütze infinitive
+messen messen messe infinitive
+hängen hängen hang infinitive
+sitzen sitzen sitz infinitive
+raten raten rate infinitive
+vereinen vereinen verein infinitive
+lüften lüften luft infinitive
+wetten wetten wette infinitive
+wiegen wiegen wiege infinitive
+locken locken locke infinitive
+lagern lagern lager infinitive
+segeln segeln segel infinitive
+anrufen anrufen anruf infinitive
+irren irren irre infinitive
+urteilen urteilen urteil infinitive
+binden binden binde infinitive
+tönen tönen ton infinitive
+steuern steuern steuer infinitive
+grüßen grüßen gruß infinitive
+aufrufen aufrufen aufruf infinitive
+spiegeln spiegeln spiegel infinitive
+hacken hacken hacke infinitive
+zusammenhängen zusammenhängen zusammenhang infinitive
+planen planen plane infinitive
+wehen wehen wehe infinitive
+fesseln fesseln fessel infinitive
+tasten tasten taste infinitive
+spinnen spinnen spinne infinitive
+zweifeln zweifeln zweifel infinitive
+grillen grillen grille infinitive
+buchen buchen buche infinitive
+küssen küssen kuss infinitive
+schlachten schlachten schlacht infinitive
+streichen streichen streich infinitive
+lasten lasten last infinitive
+knien knien knie infinitive
+lehnen lehnen lehne infinitive
+mieten mieten miete infinitive
+listen listen liste infinitive
+weiden weiden weide infinitive
+spritzen spritzen spritze infinitive
+gliedern gliedern glied infinitive
+vögeln vögeln vogel infinitive
+sperren sperren sperre infinitive
+brauen brauen braue infinitive
+erwachsene erwachsen erwachsener start-adjective
+erwachsenen erwachsen erwachsener start-adjective
+dichter dicht dichter start-adjective
+taube taub taube start-adjective
+toten tot toter start-adjective
+freiwillige freiwillig freiwilliger start-adjective
+einheimischer einheimisch einheimischer start-adjective
+scheuer scheu scheuer start-adjective
+vierer vier vierer start-adjective
+totem tot totem start-adjective
+runde rund runde capital
+runden rund runde capital
 violette violett violette name:jacinthe
 gewohnt gewohnt wohnen english:\bliv(?:e|ed|es|ing)\b|\bhome\b"""
-FR_AUX = """parti:partir partis:partir partie:partir parties:partir passé:passer écrit:écrire écrits:écrire aperçu:apercevoir aperçus:apercevoir revenu:revenir revenus:revenir vue:voir vues:voir couvert:couvrir couverts:couvrir couvertes:couvrir
-prise:prendre prises:prendre marché:marcher arrivée:arriver mise:mettre mises:mettre faits:faire donnée:donner données:donner invité:inviter invitée:inviter invités:inviter invitées:inviter surprise:surprendre surprises:surprendre
-exposé:exposer exposés:exposer sortie:sortir sorties:sortir produit:produire produits:produire mort:mourir morte:mourir morts:mourir mortes:mourir relevé:relever relevés:relever entrée:entrer entrées:entrer découverte:découvrir découvertes:découvrir
-tenue:tenir tenues:tenir montée:monter montées:monter teint:teindre plongée:plonger plongées:plonger remise:remettre remises:remettre traité:traiter traités:traiter traitée:traiter rangée:ranger rangées:ranger réfugié:réfugier réfugiés:réfugier
-portée:porter portées:porter volée:voler volées:voler revue:revoir gorgée:gorger gorgées:gorger marié:marier mariés:marier mariée:marier poussée:pousser poussées:pousser traversée:traverser traversées:traverser bouchée:boucher avancée:avancer
-avancées:avancer résumé:résumer procédé:procéder garantie:garantir garanties:garantir mêlée:mêler diplômé:diplômer ralenti:ralentir jetée:jeter retenue:retenir tournée:tourner tournées:tourner conduite:conduire saisie:saisir contenu:contenir
-contenue:contenir contenues:contenir allées:aller atteinte:atteindre extrait:extraire extraits:extraire employé:employer employés:employer employée:employer destinée:destiner dégradé:dégrader mandé:mander nichée:nicher étendue:étendre
-défaite:défaire contrainte:contraindre pensée:penser armée:armer accoutumée:accoutumer accusé:accuser polies:polir pavés:paver"""
 ADJ = set('rund alt jung fern tief final treu reif still fade wund matt modern offensiv defensiv platt streng alternativ dürr weit eng leer frisch zentral antik'.split())
 ANT_PREP = set('pendant durant concernant maintenant devant suivant moyennant nonobstant'.split())      # prepositions and adverbs: the verb after en only
 ANT_VERB = 'croulant désirant jaillissant renouvelant migrant gardant bruissant résonnant coûtant incombant déclinant altérant dirigeant'.split()
@@ -92,8 +211,6 @@ if __name__ == '__main__':
         raw, lo, up = x.split(':'); inf = raw.endswith('+'); raw = raw.rstrip('+'); rows.append(('de', raw, lo, up, 'infinitive' if inf else 'adjective' if lo in ADJ else 'capital'))
     more = {f: (a, b, r) for f, a, b, r in (l.split(' ', 3) for l in DE_MORE.split('\n'))}
     rows = [r for r in rows if r[1] not in more] + [('de', f, *x) for f, x in more.items()]
-    for x in FR_AUX.split():
-        raw, v = x.split(':'); rows.append(('fr', raw, v, '', 'aux'))
     for b in sorted(N):
         v = MAP.get(G[b], G[b])
         if v == b: continue

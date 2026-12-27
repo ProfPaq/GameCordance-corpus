@@ -1,98 +1,88 @@
-"""The general corpus's rates under the base's dictionary forms (English, French, German); (new, 12-26).
+"""The general corpus's rates under the base's dictionary forms (English, French, German); rewritten 12-27 for the eleventh build.
 
-The general corpus (tenth build) files its words by forms.py alone, the base by forms.py corrected with inputs/word_forms_<lang>.tsv:
-machen stood under "mach" on one side and under "machen" on the other. Its tables cannot be corrected row by row, because a row adds
-up word forms that now go to different words. word_forms_<lang>.tsv.gz has the uses of every word form (5 uses or more), so each row is
-taken apart and filed again:
-- a word form's old row is what forms.py gives it with the general corpus's own counts (tools/general_corpus/build_efd.py);
-- its share of the row's rate is its share of the row's uses (the rate is the mean of the two middle sources of four; the uses per
-  source are not kept per word form);
-- its new dictionary form is the base's (build/forms/<lang>/_map.pkl, written by lemmatize.py), for a word form the base does not have the
-  base's form of the old dictionary form; French elided words (l', j', qu') and aujourd'hui as apostrophes.py has them, verb + pronoun
-  forms (laisse-moi) under the verb and the pronoun, as spellings.py has them;
-- a word form without a row (a gap of the tenth build: mit, selbst, fort and four more German words) counts as uses per million words;
-- everyday level and function-word mark come from the old row that gives the new word most of its rate; without a row the mark comes
-  from the list the general corpus itself uses (tools/keyness/funcwords.py), as it does for a word of that list whose old row is
-  another word's (mit stood under Mitte, middle). A word that gets most of its rate from a divided word form
-  (below) keeps the marks of its own old row; without one its level is "cannot tell" (Bleibe must not be everyday because bleiben is).
-- (12-27) a word form that the base files under one word or another by the line (left, parti, weiß; lemmatize.py, twoforms.py) is divided as
-  the base divides it, uses with and without a capital apart (_split.pkl): the general corpus has no lines to read, but it counts capitals.
-A dictionary form with fewer than 40 uses has no row, as in the general corpus.
+Since the eleventh build the general corpus files its words by the base's dictionary forms and decides spellings with two dictionary forms in the
+sentence, so its tables can be read as they are for 99.8 % of the uses. What the base has corrected since (won't, the French spellings that are a noun and a
+verb, German nouns with a capital) is filed again here, from form_counts_<lang>.tsv.gz: the uses of every word form under every dictionary form,
+per source.
+- A word form that the general corpus has under one dictionary form goes to the base's (build/forms/<lang>/_map.pkl), per source and exactly.
+- A word form that both divide by the sentence stays as the general corpus divided it.
+- A word form that only the base divides so far (OWN: the lists of twoforms.py and french_readings.py that are not yet in the general corpus's
+  tools/keyness/) is divided as the base divides it (_split.pkl): in German by the general corpus's own counts of capitals, in French and
+  English in the same shares as in the games. That is an estimate; it ends when the general corpus is counted with the same lists.
+- The rate is made as there: the highest and the lowest of the four sources dropped, the other two averaged.
+- Everyday level: the row's own, when the row keeps most of its rate; else that of the row which gives the word most of its rate, or "cannot tell".
+- Function words: the general corpus's list (tools/keyness/function_words.tsv, one mark per spelling, read by hand) by dictionary form.
+A dictionary form with fewer than 40 uses has no row, as in the general corpus. Rows of joined pairs (a space in the word) are taken over.
 Output <BUILD>/steps35/general_rates_<lang>.tsv, read by runs.py. Usage: general_rates.py en fr de"""
 import os, sys, csv, gzip, pickle, collections
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-import config as C, forms as FM, apostrophes as AP, spellings as SP, funcwords, hyphens
-FUNC = {'en': funcwords.EN, 'fr': funcwords.FR, 'de': funcwords.DE}
-# (12-27) words with a meaning that the general corpus marks as function words, because a preposition, a pronoun or an ending is spelled like them:
-# German Kraft (power; kraft, by virtue of), Dank (thanks; dank, owing to), laut (loud; laut, according to), sicher (sure); French creux, somme, séjour
-CONTENT = {'en': set('outing ironwork quack kid'.split()), 'fr': set('creux somme séjour complément kid sir land angela kate walter'.split()),
-           'de': set('kraft dank danken laut sicher nah'.split())}
-# and function words that the general corpus files under another word: jeglicher (any), thyself
-FUNC['de'] = FUNC['de'] | {'jeglich'}; FUNC['en'] = FUNC['en'] | {'thyself'}
-for L in sys.argv[1:] or ['en', 'fr', 'de']:
-    uses, caps = {}, {}
-    with gzip.open(os.path.join(C.GC, f'word_forms_{L}.tsv.gz'), 'rt', encoding='utf-8') as f:
-        next(f)
-        for line in f:
-            w, n, c = line.rstrip('\n').split('\t'); uses[w] = int(n); caps[w] = int(c)
-    F = FM.Forms(L, cap_share={w: caps[w] / n for w, n in uses.items()}, vocab=uses)
-    MAP = pickle.load(open(C.p('forms', L, '_map.pkl'), 'rb'))
-    rows = {}
-    for r in csv.DictReader(open(os.path.join(C.GC, f'general_corpus_{L}.tsv'), encoding='utf-8'), delimiter='\t'):
-        rate = float(r['rate_per_million'] or 0)
-        if r['word'] not in rows or rate > rows[r['word']][0]: rows[r['word']] = (rate, r['everyday_level'], r['function_word'] == 'yes')
-    HY = hyphens.reps(MAP, L); BYL = pickle.load(open(C.p('forms', L, '_split.pkl'), 'rb'))
-    def last(w):                       # a word form the base does not have
-        if L != 'en' and '-' in w:
-            a, b = w.rsplit('-', 1); o = a + '-' + (MAP.get(b) or F.lemma(b) or b)
-        else: o = F.lemma(w) or w; o = MAP.get(o, o)
-        return HY.get(o.replace('-', ''), o)      # Linktausch under Link-Tausch, as the base has it (hyphens.py)
-    old, new, osum, split = {}, {}, collections.Counter(), {}
-    for w, n in uses.items():
-        o = F.lemma(w) or w; old[w] = o; osum[o] += n
-        if L == 'fr' and w in AP.FR_ELIDED: x = MAP.get(AP.FR_ELIDED[w], AP.FR_ELIDED[w])
-        elif L == 'fr' and w == 'aujourd': x = "aujourd'hui"
-        elif L == 'fr' and w == 'hui': x = None
-        elif L == 'de' and w == 's': x = 'es'
-        else: x = MAP[w] if w in MAP else last(w)
-        if L == 'fr' and '-' in w:                     # laisse-moi: laisser and moi (rulebook 5.9a, 12-26)
-            vp = SP.verb_pronoun(w, lambda y: MAP.get(y, y), None)
-            if vp: split[w] = vp; x = vp[0]
-        new[w] = x
-    tot = sum(uses.values())
-    rate, nu, part = collections.Counter(), collections.Counter(), collections.defaultdict(collections.Counter); norow = collections.Counter(); divided = collections.Counter()
-    for w, n in uses.items():
-        o, x = old[w], new[w]
-        if not x: continue
-        parts = [(x, n)]
-        if w in split: parts = [(y, n) for y in split[w]]
-        if w in BYL:
-            lo, up = BYL[w]['low'], BYL[w]['cap']; both = collections.Counter(lo) + collections.Counter(up); d = collections.Counter()
-            for k, m in ((lo, n - caps[w]), (up, caps[w])):
-                k = k if sum(k.values()) >= 5 else both; s = sum(k.values())
-                for y, c in k.items(): d[y] += m * c / s
-            parts = [(y, m) for y, m in d.items() if m]
-        for x, m in parts:
-            r = rows[o][0] * m / osum[o] if o in rows else m * 1e6 / tot
-            if o not in rows: norow[o] += m
-            rate[x] += r; nu[x] += m; part[x][o] += r
-            if w in BYL: divided[x] += r
-    out = []
-    for w, r in rate.items():
-        if nu[w] < 40: continue
-        o = max(part[w], key=lambda k: (part[w][k], k))
-        if divided[w] > r / 2 and o != w: o = w
-        lv, fn = (rows[o][1], rows[o][2]) if o in rows else ('cannot tell', False)
-        if o != w: fn = False                                                       # another word's mark: wollen's for Wolle (wool)
-        fn = (fn or w in FUNC[L]) and w not in CONTENT[L]                           # mit stood under Mitte
-        out.append((w, r, lv, fn))
-    have = {w for w, *_ in out}
-    for w, (r, lv, fn) in rows.items():       # pairs of words, and rows whose word forms are all under 5 uses
-        if w not in osum and w not in have: out.append((w, r, lv, fn))
-    out.sort(key=lambda x: (-x[1], x[0]))
-    p = C.p('steps35', f'general_rates_{L}.tsv')
-    with open(p, 'w', encoding='utf-8', newline='') as fh:
-        wr = csv.writer(fh, delimiter='\t', lineterminator='\n'); wr.writerow(['word', 'rate_per_million', 'everyday_level', 'function_word'])
-        for w, r, lv, fn in out: wr.writerow([w, round(r, 4), lv, 'yes' if fn else 'no'])
-    moved = sum(n for w, n in uses.items() if new[w] != old[w]); big = sorted(((n, w) for w, n in norow.items() if n >= 1000), reverse=True)[:15]
-    print(L, 'word forms', len(uses), '| rows before', len(rows), 'after', len(out), f'| uses filed under another word {100 * moved / tot:.2f} %', '| without a row before:', ' '.join(f'{w}:{n}' for n, w in big), flush=True)
+import config as C, twoforms as TF, french_readings as FR
+SRC = ['encyclopedia', 'news', 'books', 'web']
+TOOLS = os.path.join(C.GC, '..', 'tools', 'keyness')                 # the general corpus's own rules: branch general-corpus
+def rd(p):
+    o = gzip.open(p, 'rt', encoding='utf-8') if p.endswith('.gz') else open(p, encoding='utf-8')
+    with o as f: yield from csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE)
+def theirs(L):
+    """spellings that the general corpus divides by the sentence"""
+    out = {r['form'] for r in rd(os.path.join(TOOLS, 'two_forms.tsv')) if r['language'] == L}
+    if L == 'fr' and os.path.exists(os.path.join(TOOLS, 'readings_fr.tsv')): out |= {r['form'] for r in rd(os.path.join(TOOLS, 'readings_fr.tsv')) if r['applied'] == 'yes'} | {'est', 'été'}
+    if L == 'de' and 'warte' in out: out |= set(TF.EXTRA['de'])
+    if L == 'en': out |= set(TF.EN) | (set(TF.EN2) if '_en2' in open(os.path.join(TOOLS, 'twoforms.py'), encoding='utf-8').read() else set())
+    return out
+if __name__ == '__main__':
+    FW = collections.defaultdict(set)
+    for r in rd(os.path.join(TOOLS, 'function_words.tsv')): FW[r['language']].add(r['word'])
+    for L in sys.argv[1:] or ['en', 'fr', 'de']:
+        MAP = pickle.load(open(C.p('forms', L, '_map.pkl'), 'rb')); BYL = pickle.load(open(C.p('forms', L, '_split.pkl'), 'rb')); T = theirs(L)
+        rows = {r['word']: r for r in rd(os.path.join(C.GC, f'general_corpus_{L}.tsv'))}
+        F = collections.defaultdict(dict)
+        for r in rd(os.path.join(C.GC, f'form_counts_{L}.tsv.gz')): F[r['form']][r['counts_as']] = ([int(r[s]) for s in SRC], int(r['uses_with_capital']) / max(1, int(r['uses'])))
+        top = max((r for r in rows.values() if ' ' not in r['word']), key=lambda r: float(r['rate_per_million']))['word']
+        per = [sum(v[top][0][k] for w, v in F.items() if top in v) / float(rows[top][s]) for k, s in enumerate(SRC)]        # million words per source
+        N = collections.defaultdict(lambda: [0.0] * 4); GIVE = collections.defaultdict(collections.Counter); moved = own = 0.0; tot = 0; OWNW = collections.Counter()
+        UNDER = collections.Counter(); U4 = collections.defaultdict(lambda: [0] * 4)      # uses under each of the general corpus's dictionary forms
+        for w, v in F.items():
+            for o, (n, cap) in v.items():
+                UNDER[o] += sum(n)
+                for k in range(4): U4[o][k] += n[k]
+        # the table's rate leaves out the uses in joined pairs (united states has a row of its own): the same share comes off here
+        LESS = {o: [float(rows[o][s] or 0) * per[k] / u[k] if u[k] else 1 for k, s in enumerate(SRC)] for o, u in U4.items() if o in rows}
+        def add(x, n, o):
+            f = LESS.get(o, (1, 1, 1, 1))
+            for k in range(4): N[x][k] += n[k] * f[k]
+            GIVE[x][o] += sum(n)
+        for w, v in F.items():
+            sp = BYL.get(w); known = {y for y in list(sp['low']) + list(sp['cap']) if y} if sp else {MAP[w]} if MAP.get(w) else set()
+            for o, (n, cap) in v.items():
+                m0 = sum(n); tot += m0
+                if len(known) > 1 and len(v) == 1 and w not in T:              # divided by the base only: as the base divides it
+                    lo, up = sp['low'], sp['cap']; both = collections.Counter(lo) + collections.Counter(up)
+                    for c, share in ((lo, 1 - cap), (up, cap)):
+                        c = c if sum(c.values()) >= 5 else both; z = sum(c.values())
+                        for y, m in c.items():
+                            if y and m and share: add(y, [a * share * m / z for a in n], o)
+                    own += m0; OWNW[w] += m0; continue
+                if len(v) > 1 or o in known: x = o                              # divided there by the sentence, or filed alike
+                elif known: x = MAP.get(w) or o
+                else: x = MAP[o] if MAP.get(o) and o not in BYL else o          # a word form the games do not have
+                if x != o: moved += m0
+                add(x, n, o)
+        out = []
+        for w, n in N.items():
+            if sum(GIVE[w].values()) < 40: continue
+            r = sorted(a / b for a, b in zip(n, per)); rate = (r[1] + r[2]) / 2
+            o = max(GIVE[w], key=lambda k: (GIVE[w][k], k))
+            if w in rows and GIVE[w].get(w, 0) >= sum(GIVE[w].values()) / 2: lv = rows[w]['everyday_level']
+            elif o in rows and GIVE[w][o] >= UNDER[o] / 2: lv = rows[o]['everyday_level']           # the whole row under a new name: goodie, goody
+            else: lv = 'cannot tell'
+            out.append((w, rate, lv, w in FW[L]))
+        for w, r in rows.items():
+            if ' ' in w and w not in N: out.append((w, float(r['rate_per_million'] or 0), r['everyday_level'], r['function_word'] == 'yes'))
+        out.sort(key=lambda x: (-x[1], x[0])); 
+        with open(C.p('steps35', f'general_rates_{L}.tsv'), 'w', encoding='utf-8', newline='') as fh:
+            wr = csv.writer(fh, delimiter='\t', lineterminator='\n'); wr.writerow(['word', 'rate_per_million', 'everyday_level', 'function_word'])
+            for w, r, lv, fn in out: wr.writerow([w, round(r, 4), lv, 'yes' if fn else 'no'])
+        # a check: words nobody moved must come out with the general corpus's own rate
+        R = {w: r for w, r, lv, fn in out}; same = [w for w in N if w in rows and w in R and set(GIVE[w]) == {w} and abs(GIVE[w][w] - UNDER[w]) < 1]
+        d = max((abs(R[w] - float(rows[w]['rate_per_million'])) / max(.01, float(rows[w]['rate_per_million'])), w) for w in same)
+        print(L, 'rows', len(rows), '->', len(out), f'| filed under another word {100 * moved / tot:.2f} % of the uses | divided as in the games {100 * own / tot:.2f} % ({len(OWNW)} spellings) | largest difference from the table for a word nobody moved: {100 * d[0]:.2f} % ({d[1]})', flush=True)

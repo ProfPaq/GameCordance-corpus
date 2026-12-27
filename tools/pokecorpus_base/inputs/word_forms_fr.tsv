@@ -1,10 +1,10 @@
 form	counts_as	forms_py	reason	uses
-d	d	de	by hand	84901
-m	m	mètre	by hand	40414
+d	d	de	by hand, one word one form	84901
+m	m	mètre	by hand, one word one form	40414
 qu	que	qu	by hand	34654
-n	n	ne	by hand	32401
-s	s	avoir	by hand	28545
-te	toi	le	by hand	20888
+n	n	ne	by hand, one word one form	32401
+s	s	avoir	by hand, one word one form	28545
+te	te	le	by hand, one word one form	20888
 jusqu	jusque	jusqu	by hand	6548
 dominant	dominant	dominer	by hand	6075
 tenue	tenue	tenu	by hand	3537
@@ -2684,7 +2684,7 @@ mitigés	mitiger	mitigé	participle	4
 mouillées	mouiller	mouillé	participle	4
 munis	munir	muni	participle	4
 mêlés	mêler	mêlé	participle	4
-nes	naître	nes	accents, one	4
+nes	nes	nes	by hand, one word one form	4
 nichés	nicher	niché	participle	4
 nèf	nef	nèf	accents, one	4
 observées	observer	observé	participle	4
@@ -3493,7 +3493,7 @@ memorial	mémorial	memorial	accents, one	2
 memos	mémo	memo	accents, one	2
 menacés	menacer	menacé	participle	2
 metro	métro	metro	accents, one	2
-modéré	modérer	modéré	participle, also a noun	2
+modéré	modéré	modéré	by hand, one word one form	2
 motivées	motiver	motivé	participle	2
 moucheté	moucheter	moucheté	participle, also a noun	2
 mout	moût	mout	accents, one	2
@@ -3813,8 +3813,8 @@ conditionné	conditionner	conditionné	participle, also a noun	1
 confere	conférer	confere	accents, one	1
 confiné	confiner	confiné	participle	1
 confrontée	confronter	confronté	participle	1
-conjointe	conjoindre	conjoint	participle, also a noun	1
-conjoints	conjoindre	conjoint	participle, also a noun	1
+conjointe	conjoint	conjoint	by hand, one word one form	1
+conjoints	conjoint	conjoint	by hand, one word one form	1
 connections	connecter	connection	list	1
 consignées	consigner	consigné	participle	1
 consterné	consterner	consterné	participle	1
@@ -4153,7 +4153,7 @@ mesurons	mesurer	mesuron	list, one	1
 meublée	meubler	meublé	participle	1
 mimétiques	mimétique	mimétiques	list, one	1
 modelé	modeler	modelé	participle, also a noun	1
-modérée	modérer	modéré	participle, also a noun	1
+modérée	modéré	modéré	by hand, one word one form	1
 mol	mou	mol	list, one	1
 molles	mou	mol	list, one	1
 mordorée	mordorer	mordoré	participle, also a noun	1
@@ -5028,3 +5028,51 @@ cuiller	cuillère	cuiller	by hand, one word one form
 cuillers	cuillère	cuiller	by hand, one word one form	
 baille	bâiller	baille	by hand, one word one form	
 ailes-royales	aile-royale	aile-royal	by hand, one word one form	
+l	l	l	by hand, one word one form	
+je	je	moi	by hand, one word one form	
+des	des	un	by hand, one word one form	
+tu	tu	toi	by hand, one word one form	
+c	c	c	by hand, one word one form	
+j	j	j	by hand, one word one form	
+me	me	moi	by hand, one word one form	
+t	t	t	by hand, one word one form	
+mon	mon	son	by hand, one word one form	
+votre	votre	son	by hand, one word one form	
+ils	il	lui	by hand, one word one form	
+mes	mon	son	by hand, one word one form	
+ma	mon	son	by hand, one word one form	
+leur	leur	son	by hand, one word one form	
+tes	ton	son	by hand, one word one form	
+vos	votre	son	by hand, one word one form	
+notre	notre	son	by hand, one word one form	
+nos	notre	son	by hand, one word one form	
+leurs	leur	son	by hand, one word one form	
+elles	elle	lui	by hand, one word one form	
+eux	eux	lui	by hand, one word one form	
+pa	pa	p-a	by hand, one word one form	
+rené	rené	renaître	by hand, one word one form	
+philippines	philippines	philippin	by hand, one word one form	
+fût	être	fût	by hand, one word one form	
+mina	mina	miner	by hand, one word one form	
+lorraine	lorraine	lorrain	by hand, one word one form	
+vine	vine	viner	by hand, one word one form	
+galles	galles	galle	by hand, one word one form	
+toscane	toscane	toscan	by hand, one word one form	
+wells	wells	well	by hand, one word one form	
+hughes	hughes	hugh	by hand, one word one form	
+laos	laos	lao	by hand, one word one form	
+salarié	salarié	salarier	by hand, one word one form	
+paris	paris	pari	by hand, one word one form	
+roberts	roberts	robert	by hand, one word one form	
+toma	toma	tomer	by hand, one word one form	
+indienne	indien	indienne	by hand, one word one form	
+fia	fia	fier	by hand, one word one form	
+tomas	tomas	toma	by hand, one word one form	
+press	press	pres	by hand, one word one form	
+santos	santos	santo	by hand, one word one form	
+pana	pana	paner	by hand, one word one form	
+poussa	pousser	poussa	by hand, one word one form	
+etes-vous	êtes-vous	etes-vous	by hand, one word one form	
+etait-ce	était-ce	etait-ce	by hand, one word one form	
+kawai	kawaï	kawai	by hand, one word one form	
+etais-tu	étais-tu	etais-tu	by hand, one word one form	
