@@ -2,7 +2,7 @@
 ja_fixes.py (step 6f). Found by listing every kana form of the counted text that no word list has, and every word written in katakana
 that JMdict has in hiragana only, each with its line and the English word linked to it (the lists were read by Claude).
 
-HAND  ordinary words in katakana (グアイ: 具合, condition; ジャマモノ: 邪魔者, nuisance), speech in katakana that ja_kata.py left alone (タチサレ:
+HAND  ordinary words in katakana (オヤブン: 親分, boss; ジャマモノ: 邪魔者, nuisance), speech in katakana that ja_kata.py left alone (タチサレ:
       立ち去る, begone; シマシタ: する), a word with its particle or ending (さまの: 様). Two words: both are counted.
 LONG  drawn-out and shouted words: a long mark, a small tsu or a small vowel that only lengthens the letter before it left out, when what
       is left is a word or name (ストーップ: ストップ; グリーンッ: グリーン; ダイゴッ: ダイゴ, Steven). The longest such word. Where the word left is one
@@ -10,14 +10,15 @@ LONG  drawn-out and shouted words: a long mark, a small tsu or a small vowel tha
 SPELL one word written with other kanji or other endings: 子守唄 and 子守歌 (lullaby), 探求心 and 探究心, 生息 and 棲息, 任す and 任せる. Found by listing
       every JMdict entry of which the counted text has two kanji spellings, and every verb in -eru beside one in -u (all read). Under the spelling
       the games use more. Not joined: words JMdict only shares a rare reading for (街 and 町), and different kanji for shades of one word that
-      UniDic keeps apart (解ける and 溶ける, 初め and 始め).
+      UniDic keeps apart (解ける and 溶ける, 初め and 始め). 釣る (to fish) stood under three words: UniDic files it under 吊る (to hang), the kana
+      tagger under 釣る and 釣れる; only what is written 吊 stays 吊る (ja_fixes.py, others.py).
 Names stay as they are written (rulebook 5.9a: names are not merged)."""
 import collections, csv, gzip, os, pickle, re, sqlite3, sys
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import config as C, joinnames as JN
 from jamdict import Jamdict
 HAND = dict(x.split('>') for x in """
-グアイ>具合 オヤブン>親分 ナマイキ>生意気 ゴキゲン>御＋機嫌 ヒジュツ>秘術 オシマイ>御＋仕舞い コッチ>此方 スミゴコチ>住み心地 ジャマモノ>邪魔者 ゲンコツ>拳骨 モッカン>木簡 イジワル>意地悪 モット>もっと クルシイ>苦しい
+オヤブン>親分 ナマイキ>生意気 ゴキゲン>御＋機嫌 ヒジュツ>秘術 オシマイ>御＋仕舞い コッチ>此方 スミゴコチ>住み心地 ジャマモノ>邪魔者 ゲンコツ>拳骨 モッカン>木簡 イジワル>意地悪 モット>もっと クルシイ>苦しい
 イッパツ>一発 キアイ>気合い ツミ>罪 ミブリ>身振り アカン>あかん マルゴシ>丸腰 ニンショウ>認証 コダイ>古代 クレル>呉れる キモ>肝 ムネ>胸 ハンセイ>反省 ハッケン>発見 セツジョク>雪辱 スッパイ>酸っぱい シナイ>為る シタイ>為る
 カンカク>感覚 オモカジ>面舵 イカガ>如何 アネゴ>姉御 アイショウ>相性 ヨカン>予感 モドキ>擬き マテ>待つ ピリカラ>ぴり辛 ヒレツ>卑劣 ハヤク>早い ナンカ>なんか ナシ>無し ドンナ>どんな ドンゾコ>どん底 ダイニ>第二 ダイゴミ>醍醐味
 タスカル>助かる タカラモノ>宝物 ソヤツ>其奴 ゼッコウチョウ>絶好調 ゼッコーチョー>絶好調 スッゴイ>凄い スッゲエ>凄い スッゲー>凄い スッゲ>凄い スゴッ>凄い ショクアタリ>食中り シュミ>趣味 サラバ>さらば サジ>匙 サイアク>最悪 コマル>困る
@@ -48,7 +49,7 @@ HAND = dict(x.split('>') for x in """
 さまの>様 さまも>様 さんも>さん までは>まで ままでは>侭 つかいの>使い かせには>博士 こぞうの>小僧 であった>であった オヤァイッ>オヤァイッ かぐま>家具 ごつめ>ごつい すっぽかし>素っ放かす できへん>出来る ほっかほか>ほかほか からっから>からから オーカルチャー>オーカルチャー
 ウオーッス>ウオーッス ウッス>ウッス ウスッ>ウスッ ウース>ウース イエー>イエー イエーッ>イエーッ スリーッ>スリー ユメユ>ユメユ ムッカー>ムッカー ヒヨッ>ひよ トトッ>トトッ キャンッ>キャンッ のーぷろぶれむ>ノープロブレム ぱわふる>パワフル すとーん>ストン ヒマヒマ>暇 シブサ>渋い オトク>御＋得 オゲンキデスカ>御＋元気 メンドクサイ>面倒＋臭い オカワリ>御＋代わり ミソ>味噌 イイコ>良い＋子 ガイコクジン>外国人 オマカセ>御＋任せる オジャマ>御＋邪魔 ゴチソウ>御＋馳走 ジクウ>時空 ミダレ>乱れる オウギ>扇
 オレタチ>俺＋達 コッパミジン>木っ端微塵 バカウケ>馬鹿受け ソシタラ>そうしたら カタクリコ>片栗粉 フリョ>不慮 イツツボシ>五つ星 フタツボシ>二つ星 ヒトツボシ>一つ星 ムツボシ>六つ星 ナナツボシ>七つ星 セツナサ>切ない
-終>対 さきは>先 じゅくの>塾 だんの>団 ための>為 かんでも>何 もこおの>もこお もこおが>もこお もこおも>もこお たままの>侭
+御生>ミアレ 終>対 さきは>先 じゅくの>塾 だんの>団 ための>為 かんでも>何 もこおの>もこお もこおが>もこお もこおも>もこお たままの>侭
 グラーッス>グラス ボンバァー>ボンバー カッコイー>カッコイイ ソウカー>そう ファイヤーッ>ファイヤー ストラーーイク>ストライク オウジ>王子 ハナゾノ>花園 ミカツキ>三日月 カワベ>川辺 オガワ>小川 タイコウボウ>太公望 ホッキョク>北極
 ザマス>ざます ゴワス>ごわす
 モー>モー ツウ>通 ラチ>埓 モチ>勿論 イタ>板 ウキ>浮き デキ>出来 サシ>差し カケ>賭け バチ>罰 コー>こう クライ>くらい スグ>スグ モシ>モシ ナント>なんと ムシャ>ムシャ スル>為る クル>来る イキ>イキ カイセキ>懐石 キタ>来る ベキ>べし タル>タル
@@ -122,7 +123,7 @@ def main():
     V = pickle.load(open('/home/claude/base/variants/ja_vocab_kanji.pkl', 'rb')) if os.path.exists('/home/claude/base/variants/ja_vocab_kanji.pkl') else {}
     print('not in the base:', ' '.join(f'{r[0]}>{x}' for r in rows for x in r[1].split() if not (allf.get(x) or V.get(x) or '〈' in x)))
 SPELL = dict(x.split('>') for x in """子守唄>子守歌 石盤>石板 交じり合う>混じり合う 日日>日々 又又>又々 奧>奥 入用>入り用 流線形>流線型 探求心>探究心 星型>星形 何才>何歳 丸事>丸毎 胡坐>胡座
-歯型>歯形 上書>上書き 棲息>生息 絶対絶命>絶体絶命 体形>体型 二又>二股 廃鉱>廃坑 跳び越える>飛び越える 不愛想>無愛想 無用心>不用心 一軒屋>一軒家 一切合財>一切合切 捨身>捨て身 皹>罅 街中>町中
+歯型>歯形 上書>上書き 棲息>生息 絶対絶命>絶体絶命 体形>体型 二又>二股 廃鉱>廃坑 跳び越える>飛び越える 吊る>釣る 釣れる>釣る 絡繰>絡繰り 現す>表わす 叩き落す>叩き落とす 戯事>戯言 効く>利く 不愛想>無愛想 無用心>不用心 一軒屋>一軒家 一切合財>一切合切 捨身>捨て身 皹>罅 街中>町中
 合わす>合わせる 任す>任せる 食らわす>食らわせる 震わす>震わせる 煩わす>煩わせる 知らす>知らせる 張り巡らせる>張り巡らす 研ぎ澄ませる>研ぎ澄ます 揺らせる>揺らす 賑わせる>賑わす 負かせる>負かす 赴ける>赴く""".split())
 OUT = os.path.join(C.HERE, 'inputs', 'word_forms_ja.tsv')
 if __name__ == '__main__': main()

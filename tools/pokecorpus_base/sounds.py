@@ -41,6 +41,10 @@ INTJ = {
  hatschi hatschu hau-ruck he hehe hehehe heda heidewitzka hee heia heißa hepp herrje herrjemine hey hi hihi hihihi hii hm hmm hmmm hmpf hmph ho hoch! höhö höhöhö hoho hohoho holla hollahi hollaho hopp hoppla hoppala hops hört-hört hü hü-hott hübsch! huch huhu huhuuu huhuhu hui huiii hups hurra hüstel hust ih igitt iih ja jaa jaaa jaja jawohl jawoll jep jepp jippie jo joa juchhe juchhu juchu juhe juhu juhuu juhuuu juhuhu juchhei klack klaro! klick klirr knall knirsch knurr kicher kikeriki krach krächz
  lalala lala ladida mäh mann-o-mann mhm miau mjam mmh mmm mäuschenstill! moin muh muahaha mwahaha na nä naja nanu näh nana nee nein nö nun! o oh ohh oha ohje oho ohoho oi oink oje ojemine ojeoje oh-oh okay ok okidoki ooh oooh och örks pah papperlapapp patsch peng pff pfff pfft pfui phuh piep piepiep pieps plitsch platsch plopp plumps potz potzblitz prost pst psst puh puuh puuuh pscht quak quiek rätsch rumms rums rumpel schnapp! schnarch schnief schluchz schluck schnauf schnurr schwupp schwuppdiwupp servus seufz sieh-an! so-so soso schwups st stopp! tadaa tada tja tjaja tralala trallala trari trara trippel tröt tschack tschau tschilp tschüs tschüss tschüssi
  tschüssikowski tut tuut uah uaah uff uffz ugh uh uhh uhm ui uiui uiuiui ulala ups urgh urks urgs uups vorsicht! wah waah waaah wau wauwau weh wehe wiehern! willkommen! wow woah wooah whoa wuff wumm wupp wusch wuhu yay yeah yep yo yippie zack zisch zonk zosch zzz grummel ups uiii pardon sorry grüezi servus ciao bon bonjour voilà olé au-weia mist! herrgott donnerwetter gott-o-gott hoi howdy aloha arr hiyah biep happs jippie juchu pika? rawr nom mampf knabber schmatz""") - {'achtung!', 'hoch!', 'hübsch!', 'klaro!', 'mäuschenstill!', 'nun!', 'schnapp!', 'sieh-an!', 'stopp!', 'vorsicht!', 'wiehern!', 'willkommen!', 'mist!', 'pika?', 'au', 'baff', 'bon', 'krach', 'knall', 'hust', 'schluck', 'schnurr', 'rumpel', 'tut', 'st', 'weh', 'ding', 'klick', 'gluck', 'trippel', 'ei', 'heia', 'platsch', 'plumps', 'herrgott', 'donnerwetter', 'dong', 'happs', 'nom', 'bums', 'knurr', 'hach', 'schnauf', 'patsch', 'tröt', 'o', 'ho', 'knabber'}}
+# (new, 12-27) ordinary words that mostly stand alone, read from the list of 'alone'
+REAL = {'en': _s('nincompoop botheration mildewy moneywise supportively reinitialize phlogiston cheapie whirly lawbreaker fantabulous'),
+        'fr': _s('moussaillon ploutocrate pustuleux rougissement sublimissime rancœur'),
+        'de': _s('fünfundsiebzig spinnwebe umtaufen schmetterer frohlocket')}
 VOW = re.compile(r'[aeiouyàâäéèêëîïôöùûüÿæœáíóúãõåøəɑ]'); RUN = re.compile(r'(.)\1\1')
 ABBR = _s('mr mrs ms dr jr sr st tv pc cd dvd bbq vip rpg npc pkmn bgm vs lv lvl hp pp pts pt nr str kg km cm mm ml gps dj mc pvp pve sfx vfx rnd xl xxl tm hm cs ds gb gbc gba nds db mb tcg sms dna dns svp rdv nb tjr tjrs slt bcp mdr ptdr gmbh usw bzw ggf ca vgl nr zb tsd mio mrd std min sek')
 NOVOWEL = _s('hrm hrmm hrmph hmph hmpf hmpff bzt brzt bzzrt tsk tch psh pfft pft pst ngh nghh fwsh rmm mrr krk zrt zrp zrmm grmbl mpf mhm grm brm krch kch skrk tss pscht schh klk')
@@ -122,7 +126,7 @@ def latin(L):
                     if un[i] and f not in ex: ex[f] = (m[1], ' '.join(toks[j][0] for j in sg)[:60])
     out = []
     for w, c in n.items():
-        why = 'list' if w in INTJ[L] else 'pattern' if pattern(w, L, known) else 'alone' if alone[w] >= 2 / 3 * c and w not in known and '〈' not in w and len(w) > 1 and "'" not in w and not word_like(w, L, known, freq) else None
+        why = None if w in REAL[L] else 'list' if w in INTJ[L] else 'pattern' if pattern(w, L, known) else 'alone' if alone[w] >= 2 / 3 * c and w not in known and '〈' not in w and len(w) > 1 and "'" not in w and not word_like(w, L, known, freq) else None
         if why: out.append((w, c, why) + ex.get(w, ('', '')))
     return out
 # English words for noises: a kana word linked to one is a noise

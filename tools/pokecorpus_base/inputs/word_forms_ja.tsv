@@ -1,10 +1,7 @@
 form	counts_as	reason	uses
-石盤	石板	spelling	689
 オウジ	王子	hand	183
 オヤブン	親分	hand	156
-グアイ	具合	hand	137
 ハナゾノ	花園	hand	123
-張り巡らせる	張り巡らす	spelling	82
 ヒジュツ	秘術	hand	42
 ハハハッ	ははは	long	41
 バイバーイ	バイバイ	long	40
@@ -15,10 +12,11 @@ form	counts_as	reason	uses
 キビキビー	きびきび	long	35
 オシマイ	御 仕舞い	hand	32
 オーッス	オッス	long	32
+石盤	石板	spelling	30
 マース	ます	hand	29
 プラーズマー	プラズマ	long	28
 カッチカチ	かちかち	long	26
-任す	任せる	spelling	26
+御生	ミアレ	hand	24
 カワベ	川辺	hand	23
 ワカラン	分かる	hand	23
 スタートッ	スタート	long	22
@@ -27,7 +25,6 @@ form	counts_as	reason	uses
 ウォーッチ	ウォッチ	long	21
 コウハイ	後輩	hand	21
 バトルッ	バトル	long	21
-皹	罅	spelling	21
 ラララー	ららら	long	20
 オカミサン	女将 さん	hand	18
 コッチ	此方	hand	18
@@ -166,6 +163,7 @@ form	counts_as	reason	uses
 ムッキムキ	むきむき	long	5
 ヤベェ	やばい	hand	5
 ーワケ	訳	hand	5
+皹	罅	spelling	5
 街中	町中	spelling	5
 いっひっひ	イヒヒ	long	4
 うっふん	うふん	long	4
@@ -617,6 +615,7 @@ form	counts_as	reason	uses
 上書	上書き	spelling	2
 不愛想	無愛想	spelling	2
 二又	二股	spelling	2
+任す	任せる	spelling	2
 体形	体型	spelling	2
 又又	又々	spelling	2
 奧	奥	spelling	2
@@ -640,6 +639,7 @@ form	counts_as	reason	uses
 ごっつん	ごつん	long	1
 ごつめ	ごつい	hand	1
 さきは	先	hand	1
+さっさっ	さっさ	long	1
 さまも	様	hand	1
 さんも	さん	hand	1
 ざっくざく	ざくざく	long	1
@@ -1169,6 +1169,7 @@ form	counts_as	reason	uses
 ーーーーースト	ースト	long	1
 丸事	丸毎	spelling	1
 何才	何歳	spelling	1
+張り巡らせる	張り巡らす	spelling	1
 揺らせる	揺らす	spelling	1
 終	対	hand	1
 絶対絶命	絶体絶命	spelling	1

@@ -30,7 +30,9 @@ order rebuild5.py applies them (step 1.3–1.6 of drafts/proposed-method.md):
 6f. (new, 12-27) words with kanji that UniDic takes for a name of that spelling (王子, prince, as オウジ; 花園, flower garden, as ハナゾノ; 真珠, pearl,
    as シンジュ) count as they are written
 6g. (new, 12-27) words written in kana in a way no word list has, or in katakana where the base counts them in hiragana or kanji
-   (inputs/word_forms_ja.tsv, made by word_forms/ja_kana.py): グアイ under 具合, ジャマモノ under 邪魔者, ストーップ under ストップ
+   (inputs/word_forms_ja.tsv, made by word_forms/ja_kana.py): オヤブン under 親分, ジャマモノ under 邪魔者, ストーップ under ストップ; and one word
+   spelled two ways in kanji (reason "spelling"): 子守唄 under 子守歌
+6h. (new, 12-27) names in katakana that the tokenizer files under an ordinary word count as they are written (NAMEWORD)
 6e. (new, 12-27) words in Latin letters count as one word whatever their case and width (Trade, TRADE)
 7. split readings counted under both words (both_map of compound_join.py, 12-22)
 Output build/forms/ja/<Game>.pkl.gz: {uid: (forms, fixes, also)}: forms[i] = the form token i counts under ('' = counted
@@ -217,6 +219,14 @@ WORDFORM, SPELLING = {}, {}
 for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'word_forms_ja.tsv'), encoding='utf-8'), delimiter='\t'):
     (SPELLING if r['reason'] == 'spelling' else WORDFORM)[r['form']] = r['counts_as']
 LATIN = re.compile(r'[A-Za-zＡ-Ｚａ-ｚÀ-ÿ]'); NOTLATIN = re.compile(r'[〈\u3041-\u30ff\u4e00-\u9fff]')
+# (new, 12-27) step 6h: names of people, places and groups in katakana that the tokenizer (or 6g) files under an ordinary word: カツラ (Blaine)
+# under 鬘 (wig), シオン (Lavender Town) under 子音 (consonant). They count as they are written (rulebook 5.9a: names are not merged). Found by
+# comparing the games' own lists of names and the speakers' names with the English line. The English the line must hold; None: always.
+NAMEWORD = {k: re.compile(v, re.I) if v else None for k, v in (x.split('=') for x in """カツラ= ヤマブキ= シオン= キハダ= ギンガ= コンゴウ= グアイ= ミアレ= ノゾミ=nadia
+ミキ=miki|\\bjo\\b|zoe|andrea テン=elan\\b タカ=\\bjon\\b|\\bdar\\b カコ=\\bkay\\b|lila シシ=deertrack ナツ=\\bkira\\b ウミ=\\beda\\b カイ=irida コブシ=magnus クロ=\\bbitt\\b ヒカリ=\\bdawn\\b ホシ=jael トリ=\\bjude\\b
+イマ=\\brory\\b トシ=toshi ジン=\\bjed\\b ナベ=darryl バラ=bryony ツツジ=roxanne カスミ=misty ヤロー=milo フジ=pond トウトウ=caf[eé] ハナ=rosebud トコ=\\bkay\\b|\\btia\\b ヨロイ=\\bisle\\b
+カンムリ=tundra|shrine|temple イチョウ=ginkgo|guild サビ=syndicate""".split())}
+MASK = re.compile(r'\bmask', re.I)          # オモテ: 面, a mask (the Festival of Masks), not 表, the front
 stats = collections.Counter(); READASNAME, ASWORD = collections.Counter(), collections.Counter()
 for g in games:
     tok = pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz')))
@@ -347,7 +357,10 @@ for g in games:
                     for k in range(i + 1, j + 1): forms[k] = ''; fixes[k] = 'cry'
         for i, w in enumerate(forms):
             if not w or '〈' in w: continue
-            if w in SPELLING: w = forms[i] = SPELLING[w]; fixes[i] = 'spelling'; stats['spelling'] += 1
+            if sf[i] in NAMEWORD and w != sf[i] and (NAMEWORD[sf[i]] is None or NAMEWORD[sf[i]].search(t.get('en') or '')):
+                forms[i] = sf[i]; fixes[i] = 'name as written'; stats['name as written'] += 1; also.pop(i, None); continue
+            if sf[i] == 'オモテ' and w == '表' and MASK.search(t.get('en') or ''): w = forms[i] = '面'; fixes[i] = 'word form'
+            if w in SPELLING and not (w == '吊る' and '吊' in sf[i]): w = forms[i] = SPELLING[w]; fixes[i] = 'spelling'; stats['spelling'] += 1
             if KAN.search(sf[i]):
                 if KATA.match(w): forms[i] = AS_WRITTEN.get(sf[i], sf[i]); fixes[i] = 'as written'; stats['as written'] += 1; READASNAME[(forms[i], w)] += (LG.get(u) or ' ')[0] == 'ja'
                 elif KANJI.match(sf[i]) and w == sf[i]: ASWORD[w] += 1

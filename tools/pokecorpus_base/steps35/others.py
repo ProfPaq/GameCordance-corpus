@@ -115,7 +115,7 @@ def ja_forms(text):
                 i += L; hit = True; break
         if not hit: i += 1
     for i, w in enumerate(forms):                    # as ja_fixes.py, steps 6f and 6g
-        if w in SPELLING: w = forms[i] = SPELLING[w]
+        if w in SPELLING and not (w == '吊る' and '吊' in sf[i]): w = forms[i] = SPELLING[w]
         if w and KATA.match(w) and KAN.search(sf[i]): forms[i] = AS_WRITTEN.get(sf[i], sf[i])
         elif w in WORDFORM and not KAN.search(sf[i]): forms[i] = WORDFORM[w]
     return [unicodedata.normalize('NFKC', x).upper() if LATIN.search(x) and not NOTLATIN.search(x) else x for w in forms if w for x in w.split(' ')]

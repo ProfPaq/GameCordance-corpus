@@ -57,18 +57,27 @@ print('alignments loaded', round(time.time() - t00), flush=True)
 JID, TID = {}, {L: {} for L in LS}
 def jid(w): return JID.setdefault(w, len(JID))
 ku_rows, kp_rows, nb_rows = [], {L: [] for L in LS}, []
+# (new, 12-27) Words the games write in kana even where they use kanji (いつ, くれる, これ, どれ: 何時, 呉れる, 此れ, 何れ) had no evidence of
+# their own, and lost to any word with two votes (いつ counted under 一 1,199 times). Theirs is taken from those lines.
+oku_rows, okp_rows, onb_rows = [], {L: [] for L in LS}, []
 # packed keys: word << 40 | other << 21 | group (groups < 2**21, other words < 2**19)
 def pk3(a, b, c): return (a << 40) | (b << 21) | c
 lines_with = collections.Counter(); n_lines = 0
 for g in games:
     ja, tgt = load_game(g)
     a_ku, a_kp, a_nb = [], {L: [] for L in LS}, []
+    b_ku, b_kp, b_nb = [], {L: [] for L in LS}, []
     for u, toks in ja.items():
         unit = GROUP[u]
         seq = [x[1] for x in toks]; ids = [jid(w) for w in seq]
         n_lines += 1; lines_with.update(set(ids))
         kan = [i for i, x in enumerate(toks) if KAN.search(x[0])]
         if not kan: continue
+        ks2 = {i for i, x in enumerate(toks) if x[0] and not KAN.search(x[0]) and x[2] not in ('助動詞', '助詞', '接頭辞') and '〈' not in x[1]}
+        for i in ks2:
+            b_ku.append(pk3(ids[i], 0, unit))
+            for x in ids[max(0, i - 2):i] + ids[i + 1:i + 3]:
+                if x != ids[i]: b_nb.append(pk3(ids[i], x, unit))
         for i in kan:
             a_ku.append(pk3(ids[i], 0, unit))
             for x in ids[max(0, i - 2):i] + ids[i + 1:i + 3]:
@@ -82,8 +91,11 @@ for g in games:
             td = TID[L]
             for i, j in lk.tolist():
                 if i in ks and j < len(tg): a_kp[L].append(pk3(ids[i], td.setdefault(tg[j], len(td)), unit))
+                if i in ks2 and j < len(tg): b_kp[L].append(pk3(ids[i], td.setdefault(tg[j], len(td)), unit))
     ku_rows.append(np.array(a_ku, dtype=np.int64)); nb_rows.append(np.array(a_nb, dtype=np.int64))
     for L in LS: kp_rows[L].append(np.array(a_kp[L], dtype=np.int64))
+    oku_rows.append(np.unique(np.array(b_ku, dtype=np.int64))); onb_rows.append(np.unique(np.array(b_nb, dtype=np.int64)))
+    for L in LS: okp_rows[L].append(np.unique(np.array(b_kp[L], dtype=np.int64)))
     print('pass 1', g, len(ja), round(time.time() - t00), flush=True)
 WORD = {i: w for w, i in JID.items()}; TWORD = {L: {i: w for w, i in TID[L].items()} for L in LS}
 assert max(len(JID), max(len(TID[L]) for L in LS)) < 2 ** 19 and len(GROUP) < 2 ** 21
@@ -103,7 +115,21 @@ k, cnt = uniq_count(nb_rows)
 nprof = collections.defaultdict(set)
 for (w, x), c in zip(k, cnt):
     if c >= 2 and x not in COMMON: nprof[w].add(x)
-del ku_rows, kp_rows, nb_rows
+# KANAWORD: found in kana in 50 groups of lines that have kanji, and five times as often as in kanji. A translation counts from one use in
+# 25 on, so that いつか (someday) and いつでも (any time) count beside いつも (always).
+k, cnt = uniq_count(oku_rows); OKU = {w: c for (w, _), c in zip(k, cnt)}
+KANAWORD = {w for w, c in OKU.items() if c >= 50 and c >= 5 * KU.get(w, 0)}
+oprof = collections.defaultdict(lambda: {L: set() for L in LS})
+for L in LS:
+    k, cnt = uniq_count(okp_rows[L])
+    for (w, t), c in zip(k, cnt):
+        if w in KANAWORD and c >= 2 and c >= 0.04 * OKU[w] and TWORD[L][t] not in FUNC.get(L, ()): oprof[w][L].add(TWORD[L][t])
+k, cnt = uniq_count(onb_rows)
+onprof = collections.defaultdict(set)
+for (w, x), c in zip(k, cnt):
+    if w in KANAWORD and c >= 2 and x not in COMMON: onprof[w].add(x)
+print('written in kana', len(KANAWORD), ' '.join(WORD[w] for w in sorted(KANAWORD, key=lambda w: -OKU[w])[:400]), flush=True)
+del ku_rows, kp_rows, nb_rows, oku_rows, okp_rows, onb_rows
 print('profiles', len(prof), 'neighbour profiles', len(nprof), round(time.time() - t00), flush=True)
 tg_ = fugashi.Tagger()
 def reading(w):
@@ -142,6 +168,11 @@ for w, n in KU.items():
     if n >= 2 and len(KAN.findall(s)) >= 2:
         r = reading(s)
         if r and len(r) >= 3: rk[w] = r; byprefix[r[:2]].add(w)
+# (new, 12-27) Corrections of this kind read on the second build and found wrong (check_kana.py): never made. (from, to)
+BLOCK = {tuple(x.split('>')) for x in '''何時>一 何時>言う 何時>入る 呉れる>来る 呉れる>君 こう>好 渡す>私 付ける>着く 否>言う いー>行く 発条>羽根 因る>四 何れ>取る いや>言う 嫌>否 良い>言う 人>一
+大>多い 然う然う>早々 入る>一 入れる>要る 此れ>来る 此れ>今 行く>要る 初め>始める 様>良く 様>要 界>皆 言う>一 達>館 達>立つ いえ>言う そう>双 そう>素 すっ>素 ばっ>婆 つく>対 体>大
+大きい>多い 寂れる>錆びる 祠>誇る 颯爽>察する つい>着く ねえ>無い 役>訳 掻く>回 書く>各 無い>内 但し>正しい 但し>正す 分ける>沸く 彼れ>何 敵う>可能 消化>上下 深い>不覚 知れる>真 葬送>早々 行く>生きる
+被る>頭 言う>要る 訪ねる>尋ねる 送る>遅れる 氷>凍る 妾>少年 居る>以内 御>面白い で>出掛ける か>火炎 変える>火炎 匹>引き換え た>宝探し おっ>御腹 ね>年中'''.split()}
 def near(a, b):
     return sum(bool(prof[a][L] & prof[b][L]) for L in LS) >= 2 if (a in prof and b in prof) else False
 print('readings', len(read), 'compound readings', len(rk), round(time.time() - t00), flush=True)
@@ -188,11 +219,14 @@ def decide_game(g, ja, tgt, M):
         def ctx_vote(k, cur, idx):
             i0, i1 = min(idx), max(idx)
             around = {x for x in seq[max(0, i0 - 2):i0] + seq[i1 + 1:i1 + 3] if x not in COMMON}
-            return bool(around & nprof[k]) and not (k != cur and around & nprof[cur])
+            if cur is None: return bool(around & nprof[k])
+            if k == cur: return bool(around & (nprof[k] | onprof.get(k, set())))
+            return bool(around & nprof[k]) and not around & (nprof[cur] | onprof.get(cur, set()))
         def votes(k, idx, use_free, cur=None):
             v, how = 0, []
-            if ctx_vote(k, cur if cur is not None else k, idx): v += 1; how.append('ja')
+            if ctx_vote(k, cur, idx): v += 1; how.append('ja')
             pk = prof[k] if k in prof else {L: set() for L in LS}
+            if k == cur and k in oprof: pk = {L: pk[L] | oprof[k][L] for L in LS}      # the tokenizer's own word
             for L in LS:
                 a = set().union(*(al[L][i] for i in idx))
                 if match(L, a, pk[L]) or (use_free and match(L, free(L, idx), pk[L])) or (L == 'ko' and hanja_has(k)):
@@ -215,7 +249,7 @@ def decide_game(g, ja, tgt, M):
                 if joined not in text: continue
                 sj = kata(joined)
                 for k in byprefix.get(sj[:2], ()):
-                    if k in seq[i:i + n] or sj != rk[k]: continue
+                    if k in seq[i:i + n] or sj != rk[k] or (WORD[seq[i]], WORD[k]) in BLOCK: continue
                     v, how = votes(k, list(idx), False)
                     if v >= 2: cand.append((v, n, i, k, how))
         for v, n, i, k, how in sorted(cand, key=lambda c: (-c[0], -c[1], c[2])):
@@ -230,7 +264,7 @@ def decide_game(g, ja, tgt, M):
             if toks[i][2] in ('助動詞', '助詞'): continue   # auxiliaries and particles are not misread words (見ない is not 無い)
             if s == ws and s in GAMENAME: continue
             pool = {k for k in (same[read[w]] if w in read else set()) | same.get(kata(s), set()) if fits(s, read[k])} | FORMS.get(s, set())
-            cands = [k for k in pool if k != w and KU.get(k, 0) >= 2
+            cands = [k for k in pool if k != w and KU.get(k, 0) >= 2 and (ws, WORD[k]) not in BLOCK
                      and not (KAN.search(ws) and set(KAN.findall(WORD[k])) == set(KAN.findall(ws)))
                      and not near(w, k)]
             if not cands: continue

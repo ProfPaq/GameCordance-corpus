@@ -151,9 +151,12 @@ LATIN = re.compile(r'[A-Za-zÀ-ÿ]+')
 def load_gc(L):
     t = {}; tot = collections.Counter()
     own = L != 'ja'
+    sp = {} if own else {r['form']: r['counts_as'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'word_forms_ja.tsv'), encoding='utf-8'), delimiter='\t')
+                         if r['reason'] == 'spelling'}                                 # (12-27) one word, two spellings, as ja_fixes.py files them
     f = C.p('steps35', f'general_rates_{L}.tsv') if own else os.path.join(C.GC, 'general_corpus_ja.tsv')
     for r in csv.DictReader(open(f, encoding='utf-8'), delimiter='\t'):
         rate = float(r['rate_per_million'] or 0); w = r['word']
+        w = sp.get(w, w)
         if L == 'ja' and LATIN.fullmatch(w): w = w.upper()          # (12-27) as ja_fixes.py files them: TRADE for Trade and trade
         tot[w] += rate
         if w not in t or rate > t[w][0]:
