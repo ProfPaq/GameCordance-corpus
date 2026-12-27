@@ -1,28 +1,28 @@
 {
  "en": {
-  "lines": 182295,
-  "candidates": 37244,
+  "lines": 182294,
+  "candidates": 37241,
   "routes": {
-   "seen often": 15609,
-   "confirmed": 21635
+   "seen often": 15608,
+   "confirmed": 21633
   },
   "members": {
-   "full": 9163,
-   "partial": 28081
+   "full": 9165,
+   "partial": 28076
   },
   "ja content words": {
-   "mirrored": 4610,
-   "no mirror": 16868,
+   "mirrored": 4611,
+   "no mirror": 16867,
    "split": 360,
    "cannot tell": 5034
   },
   "labels on ja content-word uses": {
-   "mirrored": 187806,
-   "lumped": 324747,
+   "mirrored": 187809,
+   "lumped": 324744,
    "other rendering": 500705,
    "dropped": 166919
   },
-  "added (translated content-word uses)": 221610,
+  "added (translated content-word uses)": 221606,
   "no mirror, most units": [
    "為る",
    "居る",
@@ -146,29 +146,29 @@
   ]
  },
  "fr": {
-  "lines": 181966,
-  "candidates": 34955,
+  "lines": 181965,
+  "candidates": 34958,
   "routes": {
-   "confirmed": 21676,
-   "seen often": 13279
+   "confirmed": 21673,
+   "seen often": 13285
   },
   "members": {
-   "full": 8117,
-   "partial": 26838
+   "full": 8123,
+   "partial": 26835
   },
   "ja content words": {
-   "split": 325,
-   "no mirror": 17109,
-   "mirrored": 4057,
+   "split": 326,
+   "no mirror": 17104,
+   "mirrored": 4061,
    "cannot tell": 5349
   },
   "labels on ja content-word uses": {
-   "mirrored": 138319,
-   "other rendering": 562726,
-   "lumped": 250418,
+   "mirrored": 138348,
+   "other rendering": 562429,
+   "lumped": 250686,
    "dropped": 226422
   },
-  "added (translated content-word uses)": 237546,
+  "added (translated content-word uses)": 237538,
   "no mirror, most units": [
    "為る",
    "居る",
@@ -292,29 +292,29 @@
   ]
  },
  "de": {
-  "lines": 182017,
-  "candidates": 33857,
+  "lines": 182016,
+  "candidates": 33859,
   "routes": {
-   "confirmed": 21807,
-   "seen often": 12050
+   "confirmed": 21802,
+   "seen often": 12057
   },
   "members": {
    "partial": 21591,
-   "full": 12266
+   "full": 12268
   },
   "ja content words": {
-   "mirrored": 6594,
+   "mirrored": 6592,
    "no mirror": 14014,
-   "split": 955,
+   "split": 957,
    "cannot tell": 5294
   },
   "labels on ja content-word uses": {
-   "lumped": 200251,
-   "other rendering": 599397,
-   "mirrored": 170804,
+   "lumped": 200131,
+   "other rendering": 599184,
+   "mirrored": 171137,
    "dropped": 207817
   },
-  "added (translated content-word uses)": 213718,
+  "added (translated content-word uses)": 213756,
   "no mirror, most units": [
    "為る",
    "居る",
@@ -381,6 +381,10 @@
     "elektrizität | strom"
    ],
    [
+    "炎",
+    "feuer | flamme"
+   ],
+   [
     "ポケモンリーグ",
     "liga | pokémon-liga"
    ],
@@ -403,10 +407,6 @@
    [
     "イッシュ",
     "einall | einall-region"
-   ],
-   [
-    "星",
-    "stern | wölkchen"
    ]
   ],
   "added, most used": [

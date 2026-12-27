@@ -93,8 +93,8 @@ item category	Dex completion	piece	7	6.166	4.11e-10	7	cannot tell	core
 item category	Dex completion	part	8	4.851	6.01e-10	10	cannot tell	core
 item category	Dex completion	look	8	5.016	7.90e-10	8	cannot tell	core
 item category	Dex completion	sea	6	6.835	2.49e-09	6	cannot tell	core
-item category	Dex completion	dwelling	4	inf	1.72e-07	3	cannot tell	common
 item category	Dex completion	seafloor	4	inf	1.72e-07	3	cannot tell	neither
+item category	Dex completion	dwelling	4	inf	1.72e-07	3	cannot tell	common
 item category	Dex completion	land	5	3.929	2.62e-05	5	cannot tell	core
 item category	Effort drop	friendly	6	inf	1.22e-10	5	spread	core
 item category	Effort drop	base	6	7.033	8.52e-10	5	spread	core
@@ -146,8 +146,8 @@ item category	Healing	single	13	3.399	1.82e-12	13	spread	core
 item category	Healing	consume	8	5.99	1.74e-09	9	not spread	core
 item category	Healing	one	13	2.0	5.05e-08	9	not spread	core
 item category	Healing	spray	5	8.32	8.42e-07	4	cannot tell	common
-item category	Healing	topical	5	8.32	8.42e-07	3	cannot tell	neither
 item category	Healing	apply	5	8.32	8.42e-07	3	cannot tell	core
+item category	Healing	topical	5	8.32	8.42e-07	3	cannot tell	neither
 item category	Healing	use	13	1.336	1.18e-05	13	not spread	core
 item category	Healing	wound	4	inf	2.35e-05	4	cannot tell	core
 item category	Healing	type	5	4.512	2.96e-05	4	cannot tell	core
@@ -275,11 +275,11 @@ item category	Picnic	design	13	4.313	2.05e-10	8	spread	core
 item category	Picnic	popular	14	4.608	2.89e-10	8	spread	core
 item category	Picnic	dish	13	3.905	1.13e-09	5	spread	common
 item category	Picnic	table	5	6.75	9.66e-07	5	spread	core
-item category	Picnic	mood	6	inf	3.57e-06	3	spread	common
 item category	Picnic	plenty	6	inf	3.57e-06	3	spread	common
+item category	Picnic	mood	6	inf	3.57e-06	3	spread	common
 item category	Picnic	light	10	2.948	4.01e-06	6	spread	core
-item category	Picnic	plaid	3	inf	4.60e-06	3	spread	neither
 item category	Picnic	fabric	3	inf	4.60e-06	3	spread	common
+item category	Picnic	plaid	3	inf	4.60e-06	3	spread	neither
 item category	Picnic	blue	7	3.73	2.02e-05	5	spread	core
 item category	Picnic	bottle	6	4.003	4.75e-05	4	spread	common
 item category	Picnic	handy	4	6.196	5.14e-05	2	spread	common
@@ -452,8 +452,8 @@ item category	Unused	power	23	2.263	3.03e-09	17	not spread	core
 item category	Unused	mina	7	inf	3.28e-09	2	cannot tell	neither
 item category	Unused	petal	8	5.134	5.19e-09	3	cannot tell	neither
 item category	Unused	separate	4	inf	2.79e-04	3	cannot tell	core
-item category	Unused	chimney	3	7.513	5.89e-04	3	cannot tell	neither
 item category	Unused	mt	3	7.513	5.89e-04	3	cannot tell	neither
+item category	Unused	chimney	3	7.513	5.89e-04	3	cannot tell	neither
 item category	Unused	turbo	3	3.588	9.25e-04	3	cannot tell	neither
 item category	Vitamins	increase	36	5.266	2.99e-38	6	cannot tell	core
 item category	Vitamins	candy	25	9.025	1.68e-30	7	cannot tell	common
@@ -466,9 +466,9 @@ item category	Vitamins	stat	33	2.435	1.99e-18	8	cannot tell	neither
 item category	Vitamins	pokémon	48	1.196	2.57e-17	41	spread	neither
 item category	Vitamins	level	15	5.58	2.37e-15	7	cannot tell	core
 item category	Vitamins	consume	13	5.025	8.97e-14	5	cannot tell	core
+item category	Vitamins	dough	7	inf	6.75e-12	2	cannot tell	common
 item category	Vitamins	knead	7	inf	6.75e-12	2	cannot tell	neither
 item category	Vitamins	mochi	7	inf	6.75e-12	2	cannot tell	absent
-item category	Vitamins	dough	7	inf	6.75e-12	2	cannot tell	common
 item category	Vitamins	nutritious	6	7.037	8.81e-09	4	cannot tell	neither
 item category	Vitamins	slightly	7	3.673	1.14e-05	5	cannot tell	core
 item category	Vitamins	hp	7	2.999	6.61e-05	10	cannot tell	neither
@@ -590,8 +590,8 @@ item pocket	Key Items	chance	7	2.897	3.47e-04	8	cannot tell	core
 item pocket	Key Items	require	9	5.903	4.17e-04	12	cannot tell	core
 item pocket	Key Items	steed	6	inf	4.35e-04	5	cannot tell	neither
 item pocket	Key Items	signal	3	inf	4.36e-04	6	cannot tell	core
-item pocket	Key Items	chimney	4	inf	5.94e-04	4	cannot tell	neither
 item pocket	Key Items	mt	4	inf	5.94e-04	5	cannot tell	neither
+item pocket	Key Items	chimney	4	inf	5.94e-04	4	cannot tell	neither
 item pocket	Key Items	storage	4	inf	8.33e-04	4	cannot tell	common
 item pocket	Key Items	shiny	4	3.306	9.17e-04	6	cannot tell	common
 item pocket	Mail	print	28	inf	3.10e-37	13	spread	core
@@ -844,7 +844,7 @@ shape	Bug wings	wing	12	3.027	7.96e-09	97	spread	core
 shape	Bug wings	flap	9	3.645	8.88e-08	22	cannot tell	common
 shape	Bug wings	nectar	5	5.477	2.52e-06	7	cannot tell	neither
 shape	Bug wings	scale	7	3.98	2.94e-06	24	cannot tell	core
-shape	Bug wings	fly	11	1.87	4.44e-05	47	spread	core
+shape	Bug wings	fly	11	1.852	4.69e-05	47	spread	core
 shape	Bug wings	flit	3	7.304	1.08e-04	5	cannot tell	neither
 shape	Bug wings	flutter	5	3.398	2.88e-04	6	cannot tell	neither
 shape	Bug wings	collect	4	3.728	4.03e-04	10	cannot tell	core
@@ -858,6 +858,7 @@ shape	Heads	together	10	2.635	7.19e-07	23	cannot tell	core
 shape	Heads	twin	3	6.304	2.01e-04	7	cannot tell	common
 shape	Heads	magnetic	3	5.719	3.59e-04	16	cannot tell	common
 shape	Heads	three	5	2.835	7.66e-04	26	cannot tell	core
+shape	Heads	form	10	1.42	9.67e-04	29	cannot tell	core
 shape	Humanoid	finger	8	4.186	1.08e-05	16	cannot tell	core
 shape	Humanoid	skill	17	1.901	5.47e-05	25	cannot tell	core
 shape	Humanoid	pleasant	8	2.888	2.59e-04	10	cannot tell	common

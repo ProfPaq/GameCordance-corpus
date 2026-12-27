@@ -2,7 +2,7 @@
  "ja": {
   "counts": {
    "words in step3 table": 26962,
-   "tokens counted (N)": 2746748,
+   "tokens counted (N)": 2746747,
    "tokens of the table words": 1177943,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
@@ -14,8 +14,8 @@
  "en": {
   "counts": {
    "words in step3 table": 17551,
-   "tokens counted (N)": 3126046,
-   "tokens of the table words": 1289247,
+   "tokens counted (N)": 3126045,
+   "tokens of the table words": 1289128,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 300,
@@ -214,9 +214,9 @@
  },
  "fr": {
   "counts": {
-   "words in step3 table": 19625,
-   "tokens counted (N)": 3225919,
-   "tokens of the table words": 1309797,
+   "words in step3 table": 19605,
+   "tokens counted (N)": 3225965,
+   "tokens of the table words": 1309693,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 300,
@@ -226,9 +226,9 @@
  },
  "de": {
   "counts": {
-   "words in step3 table": 39559,
-   "tokens counted (N)": 3024438,
-   "tokens of the table words": 1281776,
+   "words in step3 table": 39575,
+   "tokens counted (N)": 3024379,
+   "tokens of the table words": 1281865,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 300,
@@ -238,7 +238,7 @@
   "K5 vs type keyness lists (old key, new key, both)": {
    "all types": [
     482,
-    501,
+    502,
     446
    ],
    "per type": {
@@ -394,7 +394,7 @@
     ],
     "move Rock": [
      4,
-     3,
+     4,
      3
     ],
     "move Ghost": [
@@ -426,13 +426,6 @@
   }
  },
  "reprint examples (en)": [
-  [
-   "sv.iteminfo.ITEMINFO_2425",
-   "a set of chair that be ideal for picnic their design be inspire by the red plaid tablecloth",
-   "sv.iteminfo.ITEMINFO_2418",
-   "a set of chair that be ideal for picnic their design be inspire by the academy tablecloth〈item〉",
-   0.82
-  ],
   [
    "sv.bunpu_comment_dlc2_B.BUNPU_COMMENT_DLC2_B_123_000_01",
    "live in the savanna biome",
@@ -509,6 +502,13 @@
    "sm.common.45.200",
    "a value set of poké ball〈item〉",
    0.8
+  ],
+  [
+   "dp.587.53",
+   "the foe be scorch with a intense blast of fire the target may also be leave with a burn",
+   "xy.common.15.53",
+   "the target be scorch with a intense blast of fire this may also leave the target with a burn",
+   0.93
   ]
  ]
 }

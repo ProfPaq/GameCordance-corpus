@@ -114,7 +114,7 @@ ja	item category	Plot advancement	noun.object	24	喉 宇宙 山 流星 滝 パ�
 ja	item category	Plot advancement	noun.person	29	道具 娘 男の子 番 社長 シルフ センター フレア ママ 丈夫 人形 人物 人間 変化 太陽 女の子 守り 巨人 常連 店員 心 機械 神 穴 自ら	34
 ja	item category	Plot advancement	noun.possession	6	入り セキュリティー 変化 大事 用 財布	7
 ja	item category	Plot advancement	noun.shape	9	笛 フレア 丈夫 塔 外れ 木 穴 鈴 頭	11
-ja	item category	Plot advancement	noun.state	17	セキュリティー パワー 丈夫 不完全 乾き 元気 守り 感じ 熱 秘密 穴 自由 衝撃 跡 輝き 頭 願い	17
+ja	item category	Plot advancement	noun.state	16	セキュリティー パワー 丈夫 不完全 乾き 元気 守り 感じ 熱 秘密 穴 自由 衝撃 跡 輝き 頭	16
 ja	item category	Plot advancement	verb.change	24	落ちる 入れる 動かす 乾く 変わる 外す 付ける 出す 吹く 固まる 掛ける 放つ 旅立つ 来る 溶ける 潤す 現われる 秘める 空ける 組み込む 縮める 育つ 育てる 見せる	34
 ja	item category	Plot advancement	verb.creation	10	動かす 奏でる 見える 見付ける 付ける 彫る 掛ける 現われる 縫う 育てる	15
 ja	item category	Plot advancement	verb.motion	12	落ちる 動かす 外す 拾う 出す 固まる 寝る 掛ける 来る 現われる 育てる 飛び回る	19
@@ -538,7 +538,7 @@ en	shape	Blob	adj.pert	21	magnetic fahrenheit green hypnotic digestive fossil ar
 en	shape	Bug wings	adj.pert	12	nocturnal digestive floral territorial volcanic critical fahrenheit human melodic mural ritual tropical	20
 en	habitat	rare	noun.quantity	21	sea seven hundred million sight first atmosphere exposure foot gain pack drop hair half meter number point run second ton way	48
 en	habitat	water's edge	adj.pert	25	fossil mystical nocturnal pacific prehistoric tidal athletic chemical marine microscopic mucous pectoral poetic structural agricultural ancestral caudal digestive dynamic hydraulic japanese professional proficient specific zero	52
-fr	item category	All machines	noun.event	40	fuir rotation tremblement décharge fond hasard ouvrir rassembler torrent voyager balayer concentration côté danse durée déplacement feu foudre idée mouvement piétiner répéter souffle séisme tourbillon	39
+fr	item category	All machines	noun.event	40	fuir rotation tremblement fond hasard ouvrir rassembler torrent voyager balayer concentration côté danse durée déplacement feu foudre idée mouvement part piétiner répéter souffle séisme tourbillon	38
 fr	item category	All mail	adj.all	21	monde aimer bleu froid luxuriant mécanique peu recouvrir rouge solide sous-marin trois vide colorer floral gigantesque magnifique mobile multicolore ravissant voûte	14
 fr	item category	All mail	noun.act	15	dessin aimer air champ froid geler herbe mine mécanique parler question remerciement répondre ligne voûte	15
 fr	item category	All mail	noun.artifact	19	dessin arche bleu brique champ charbon courrier herbe mine neige peu sous-marin trois vide acier cœur ligne mobile voûte	16
@@ -592,6 +592,7 @@ fr	item category	Collectibles	noun.quantity	2	minerai couronne	2
 fr	item category	Collectibles	noun.substance	4	sel fond minerai bleu	11
 fr	item category	Collectibles	verb.change	16	sel écaille forme apparaître blanc bleu branche lancer obtenir partir porter pousser saler éclat jaune vert	22
 fr	item category	Collectibles	verb.cognition	7	grotte endroit forme surprise obtenir partir porter	19
+fr	item category	Collectibles	verb.contact	12	grotte sel pur écaille lancer obtenir partir porter pousser ravir saler servir	31
 fr	item category	Collectibles	verb.creation	9	écaille apparaître fabriquer lancer obtenir orner partir porter pousser	11
 fr	item category	Collectibles	verb.emotion	4	adorer briller convoiter ravir	4
 fr	item category	Collectibles	verb.perception	5	sel apparaître briller partir saler	10
@@ -684,7 +685,6 @@ fr	item category	Gameplay	verb.body	21	recevoir cacher chaussure mettre porter p
 fr	item category	Gameplay	verb.cognition	45	recevoir aller destiner expérience garder lire mettre noter partir plante porter remplir requérir réaliser sceau vouloir aider appeler apprendre apprécier capturer catalogue connaître contrôler dessiner	62
 fr	item category	Gameplay	verb.competition	27	battre protéger servir aller garder mettre participer partir porter sceau commencer contrôler dessiner donner déposer herbe jeu meilleur placer prendre présenter rencontrer renfermer sujet tempête	40
 fr	item category	Gameplay	verb.consumption	21	arroser rapidement recevoir servir aller destiner mettre partir porter remplir requérir aide aider charger dessiner donner force herbe jeu pique-nique prendre	37
-fr	item category	Gameplay	verb.contact	62	planter pierre recevoir servir aller cacher capsule mettre partir plante porter ramasser rassembler remplir requérir réaliser sceau transporter vouloir émettre œuf appeler bord capturer charger	88
 fr	item category	Gameplay	verb.creation	36	recevoir aller destiner lire mettre partir porter remplir réaliser cadeau catalogue commencer constituer créer cuisiner cultiver dessiner devoir donner fabriquer faciliter favoriser force inscrire jeu	46
 fr	item category	Gameplay	verb.perception	25	protéger recevoir signaler cacher garder mettre partir œil anneau bonbon cas clignoter contrôler créer entendre favoriser inscrire prendre présenter refléter rencontrer sujet terre voir soigner	35
 fr	item category	Gameplay	verb.social	57	battre protéger recevoir servir aller expérience garder mettre participer partir porter ramasser rassembler remplir rouler réaliser transporter aide aider appeler cadeau capitaine charger commencer constituer	75
@@ -875,12 +875,13 @@ fr	item pocket	Poké Balls	noun.event	10	concours coup mesure occasion événeme
 fr	item pocket	Poké Balls	noun.location	8	parc endroit sombre sûr début lieu milieu tendance	17
 fr	item pocket	Poké Balls	noun.possession	5	espèce action gagner ressource réserver	6
 fr	item pocket	Poké Balls	verb.contact	10	parc grotte sous-marin capsule décorer forêt jeter partir prendre sac	18
-fr	item pocket	TMs and HMs	noun.event	40	fuir rotation tremblement décharge fond hasard ouvrir rassembler torrent voyager balayer concentration côté danse durée déplacement feu foudre idée mouvement piétiner répéter souffle séisme tourbillon	39
+fr	item pocket	TMs and HMs	noun.event	40	fuir rotation tremblement fond hasard ouvrir rassembler torrent voyager balayer concentration côté danse durée déplacement feu foudre idée mouvement part piétiner répéter souffle séisme tourbillon	38
 fr	shape	Legs	noun.plant	27	liane peau branche arbre pétale spore bourgeon graine racine baie oreille balle barbe fleur gland noix noyau voile amertume caoutchouc corne grappe paume pollen protubérance	121
 de	item category	All machines	adj.all	127	bezwingbar bekannt empor energiegeladen stählern allerdings außerdem brutal einsetzbar extrem folgend gewaltig kalt leicht mindestens nah platt unbarmherzig unbeliebt unmöglich verheerend vielleicht virtuell vollkommen allmählich	104
 de	item category	All machines	noun.cognition	25	fähigkeit kralle art verwirrung feld laden ablenkung aura baum bewegung einfluss hindernis raumzeit richtung stechen vertrauen zufall fall gehirn kopie lockvogel plage rücksicht teil weise	29
+de	item category	All machines	noun.event	22	beben umfeld anzahl bein brand erscheinen geheimnis schwall strudel wiederholung zeitraum fest höhe lichtblitz misserfolg rennen schrei schwung stoß strom verlust vibration	17
 de	item category	All machines	noun.phenomenon	16	folge auswirkung bewegung blut einfluss nebel schwall spannung windstoß wucht elektrizität luftwiderstand schwung strom wasserhose wetter	11
-de	item category	All machines	noun.state	27	verwirrung feld schatten schutz status umfeld ablenkung bewegung brand einfluss erfolg lage rauheit spannung sturm vertrauen widerstand abhängen aufruhr fall fokus plage selbsthypnose spitze stoß	24
+de	item category	All machines	noun.state	26	verwirrung feld schatten schutz status umfeld ablenkung bewegung brand einfluss erfolg lage rauheit spannung sturm vertrauen widerstand abhängen aufruhr fall fokus plage selbsthypnose stoß tief	24
 de	item category	All machines	verb.body	18	beben verzerren beeinflussen brechen handeln hypnotisieren strahlen verfallen abhängen agieren atmen betören erneuern erzittern speien täuschen weinen übertragen	15
 de	item category	All machines	verb.contact	60	reizen blockieren surfen verzerren besiegen entführen fressen graben kämpfen laden polieren walzen auslösen auswählen bezwingen brechen dienen eingraben einrichten enden enthalten fegen handeln heimsuchen klappen	58
 de	item category	All machines	verb.emotion	12	reizen hervorrufen aufladen beruhigen bewegen auslösen gefallen irritieren entspannen erzürnen stimulieren weinen	20
@@ -955,7 +956,7 @@ de	item category	Evolution	noun.object	8	drache klumpen menge riss schicht sonne
 de	item category	Evolution	noun.quantity	4	beutel schachtel box kanne	6
 de	item category	Evolution	noun.state	5	gerät haut dunkel schicht loch	9
 de	item category	Flutes	adj.all	3	blau gelb rot	9
-de	item category	Gameplay	adj.all	55	unsichtbar recht schick toll voll automatisch doppelt gerade gewiss hilfreich lang schillernd speziell stilvoll unbekannt wichtig wundervoll absolut aktuell alt bisher bunt dank dort egal	78
+de	item category	Gameplay	adj.all	54	unsichtbar recht toll voll automatisch doppelt gerade gewiss hilfreich lang schillernd speziell stilvoll unbekannt wichtig wundervoll absolut aktuell alt bisher bunt dank dort egal eigentlich	75
 de	item category	Gameplay	noun.Tops	2	pflanze set	4
 de	item category	Gameplay	noun.artifact	43	gegenstand koffer stein brille etui gerade gießkanne glas kern laden rad set zelle accessoire anzug armreif auswahl band flöte heft hochgeschwindigkeitszug kontaktlinse kunst menge motor	57
 de	item category	Gameplay	noun.attribute	18	belang recht info nutzen spezialität band daten genehmigung heft hoch körper lautstärke macht menge miteinander punkt spektakel zugang	25
@@ -967,8 +968,8 @@ de	item category	Gameplay	noun.person	6	person gras kern art fußgänger fuß	9
 de	item category	Gameplay	noun.possession	4	münze nutzen pension tasche	6
 de	item category	Gameplay	noun.quantity	8	sack tüte gefäß keil korb macht sorte tasche	10
 de	item category	Gameplay	noun.relation	2	gegenstand person	6
-de	item category	Gameplay	verb.contact	32	auslösen aufnehmen enthalten entlarven festhalten integrieren laden nutzen schicken schützen öffnen ablegen abnutzen anpflanzen aufschlagen bedienen befestigen erreichen freisetzen kommunizieren lösen registrieren scheinen setzen spüren	44
-de	item category	Gameplay	verb.motion	16	gießen reisen schicken ablegen auflisten begegnen durchqueren erleben erreichen erstellen rollen schütteln stecken transportieren wackeln ziehen	21
+de	item category	Gameplay	verb.contact	31	auslösen aufnehmen enthalten entlarven festhalten integrieren laden nutzen schützen öffnen ablegen abnutzen anpflanzen aufschlagen bedienen befestigen erreichen freisetzen kommunizieren lösen registrieren scheinen setzen spüren stecken	42
+de	item category	Gameplay	verb.motion	15	gießen reisen ablegen auflisten begegnen durchqueren erleben erreichen erstellen rollen schütteln stecken transportieren wackeln ziehen	19
 de	item category	Gameplay	verb.perception	10	scannen aufnehmen fangen blinken glitzern piepen registrieren spüren verstecken widerspiegeln	14
 de	item category	Healing	adj.all	10	vollständig bitter rein still süß gesamt hoch hundertprozentig nährstoffreich medizinisch	19
 de	item category	Healing	adv.all	2	bitter äußerst	4
@@ -1006,7 +1007,7 @@ de	item category	PP recovery	noun.attribute	2	punkt angriffspunkt	4
 de	item category	PP recovery	noun.cognition	3	punkt mittel reaktion	6
 de	item category	PP recovery	noun.communication	2	punkt mittel	5
 de	item category	PP recovery	noun.location	2	punkt wild	4
-de	item category	Picnic	adj.all	59	gewiss salzhaltig allemal alt anders angenehm automatisch außerdem bestens charakteristisch divers dunkelblau durchweg ebenso echt eigenwillig einmal einzig engmaschig federführend fein festlich gerade gespannt golden	56
+de	item category	Picnic	adj.all	60	gewiss salzhaltig allemal alt anders angenehm automatisch außerdem bestens charakteristisch divers dunkelblau durchweg ebenso echt eigenwillig einmal einzig engmaschig federführend fein festlich gerade gespannt golden	57
 de	item category	Picnic	noun.artifact	23	essen wolle akademie ding duft finger form garn gerade gericht geschäft klinge linie masche original papier rand rolle schüler stecken wappen zauberstab rüstung	25
 de	item category	Picnic	noun.attribute	23	abenteuerlust anlass aussehen charme duft eindruck eleganz fassungsvermögen form gefühl geschäft gesicht hauch hingabe hoch leuchten luxus magie platz ruhe tatendrang beige türkis	21
 de	item category	Picnic	noun.communication	14	abzeichen angebot anklang anlass aufbewahrung bruchstück eindruck gesicht gesichtsausdruck hingucker papier platz spaß kichern	13
@@ -1015,10 +1016,9 @@ de	item category	Picnic	noun.object	3	portion titan schinden	5
 de	item category	Picnic	noun.substance	7	wolle bruchstück edelstahl hauch regen weiß zubereitung	8
 de	item category	Picnic	verb.body	4	anführen sprudeln versehen kichern	3
 de	item category	Picnic	verb.change	15	mitnehmen abbrennen abnutzen eingießen entstehen füllen kultivieren lösen rosten stören treten veredeln verlangsamen verschmelzen ziehen	16
-de	item category	Picnic	verb.communication	9	führen stapeln abbilden anführen empfehlen fliegen glauben schicken verheißen	10
 de	item category	Picnic	verb.consumption	4	essen benötigen brauchen verstauen	6
-de	item category	Picnic	verb.motion	10	mitnehmen werfen anführen schicken stecken stören transportieren treten wehen ziehen	12
-de	item category	Plot advancement	adj.all	73	drei neu sichtbar zwei altehrwürdig aromatisch blau fantastisch goldig leicht leuchtend licht logo schön seltsam unsichtbar wichtig antik ausreichend beliebig beruhigend biegsam bitter buchstäblich dank	95
+de	item category	Picnic	verb.motion	9	mitnehmen werfen anführen stecken stören transportieren treten wehen ziehen	11
+de	item category	Plot advancement	adj.all	72	drei neu sichtbar zwei altehrwürdig aromatisch blau fantastisch goldig leicht leuchtend licht logo schön seltsam unsichtbar wichtig antik ausreichend beliebig beruhigend biegsam bitter buchstäblich dank	94
 de	item category	Plot advancement	noun.act	27	aufzug fahrt foto zutritt abhandlung bedienung bleiben einsatz entstehen erfüllung erkenntnis fliegen gang hilfe illustration kleben markt mr reise schreiben schädel strafe ton tor versehen	32
 de	item category	Plot advancement	noun.artifact	57	eiland gerät juwel aufzug bord feder form gebiss linse maske medizin päckchen rand supermarkt zeichnung anzug arena bauteil bedienung café ding einsatz fahrstuhl gang geldbörse	79
 de	item category	Plot advancement	noun.cognition	28	klang form gutschein medizin rand schön ding erkenntnis geschmack grund held kern kupon laden melodie name prototyp raum rechnen stoff teil ton vorlage welt wert	33
@@ -1030,7 +1030,7 @@ de	item category	Plot advancement	noun.process	6	gebiss entstehen grün härten 
 de	item category	Plot advancement	noun.state	15	gerät durst ehrlichkeit licht aussehen dunkel erfüllung erschütterung kern loch name raum tief zeichen schatten	20
 de	item category	Plot advancement	verb.competition	6	abbrechen aufhalten ausgehen handeln teilnehmen überziehen	6
 de	item category	Plot advancement	verb.contact	31	aktivieren enthalten erfüllen fahren setzen abbrechen anfertigen aufschlagen ausgehen bergen berühren bringen einarbeiten einpflanzen einschlagen entwickeln fliegen glänzen handeln kleben laden liegen löschen nehmen nähen	35
-de	item category	Plot advancement	verb.perception	12	abbilden hören berühren fühlen glitzern glänzen herausbringen läuten löschen riechen suchen wirken	14
+de	item category	Plot advancement	verb.perception	12	abbilden berühren fühlen glitzern glänzen herausbringen hören läuten löschen riechen suchen wirken	13
 de	item category	Revival	adj.all	4	bitter maximal gesamt medizinisch	7
 de	item category	Revival	noun.cognition	2	medizin geschmack	4
 de	item category	Revival	verb.change	4	erfrischen abrunden stellen wiederherstellen	5
@@ -1097,6 +1097,7 @@ de	item pocket	Battle Items	verb.social	5	heilen verhindern fallen verfügen wir
 de	item pocket	Key Items	noun.communication	60	klang thema aufbewahrung ausweis band eingabe eintrittskarte emblem grund gutschein info logo passwort punkt signal sprung sticker teil tipp ton zeichen zugang abhandlung abzeichen album	84
 de	item pocket	Key Items	noun.person	32	juwel kern prof präsident dame gras rute wärter bedienung betrachter bouquet direktor erschaffer fußgänger gigant held mensch mitglied mutter mädchen personal preis rüpel schnitzer schutzpatron	42
 de	item pocket	Key Items	noun.state	26	kern umgebung aussehen durst ehrlichkeit tag teilnahme zeichen abenteuer auswahl dschungel dunkel erfüllung erschütterung fallen ideal land loch mal raum schuh tief trennung verbindung wahrheit	35
+de	item pocket	Key Items	verb.perception	20	scannen abbilden aufnehmen darbieten duften blinken fühlen glänzen herausbringen hören läuten löschen piepen registrieren spüren suchen verschwinden verstecken widerspiegeln wirken	26
 de	item pocket	Key Items	verb.stative	30	symbolisieren schlafen abbilden aufnehmen aussehen festhalten integrieren reagieren zubereiten anhaben annehmen aufheben bleiben empfangen entstehen erreichen gelten glänzen kritzeln leisten nähen stammen unterschreiben verbringen vergessen	42
 de	item pocket	Mail	adj.all	15	bezaubernd edel extravagant grün heiß niedlich possierlich rot weit bunt dunkel hübsch massiv riesig stählern	9
 de	item pocket	Mail	noun.act	3	abbildung farbe streifen	3
@@ -1113,8 +1114,9 @@ de	item pocket	Poké Balls	verb.communication	8	garantieren veranlassen dauern a
 de	item pocket	Poké Balls	verb.motion	4	werfen dauern hängen weglaufen	7
 de	item pocket	TMs and HMs	adj.all	127	bezwingbar bekannt empor energiegeladen stählern allerdings außerdem brutal einsetzbar extrem folgend gewaltig kalt leicht mindestens nah platt unbarmherzig unbeliebt unmöglich verheerend vielleicht virtuell vollkommen allmählich	104
 de	item pocket	TMs and HMs	noun.cognition	25	fähigkeit kralle art verwirrung feld laden ablenkung aura baum bewegung einfluss hindernis raumzeit richtung stechen vertrauen zufall fall gehirn kopie lockvogel plage rücksicht teil weise	29
+de	item pocket	TMs and HMs	noun.event	22	beben umfeld anzahl bein brand erscheinen geheimnis schwall strudel wiederholung zeitraum fest höhe lichtblitz misserfolg rennen schrei schwung stoß strom verlust vibration	17
 de	item pocket	TMs and HMs	noun.phenomenon	16	folge auswirkung bewegung blut einfluss nebel schwall spannung windstoß wucht elektrizität luftwiderstand schwung strom wasserhose wetter	11
-de	item pocket	TMs and HMs	noun.state	27	verwirrung feld schatten schutz status umfeld ablenkung bewegung brand einfluss erfolg lage rauheit spannung sturm vertrauen widerstand abhängen aufruhr fall fokus plage selbsthypnose spitze stoß	24
+de	item pocket	TMs and HMs	noun.state	26	verwirrung feld schatten schutz status umfeld ablenkung bewegung brand einfluss erfolg lage rauheit spannung sturm vertrauen widerstand abhängen aufruhr fall fokus plage selbsthypnose stoß tief	24
 de	item pocket	TMs and HMs	verb.body	18	beben verzerren beeinflussen brechen handeln hypnotisieren strahlen verfallen abhängen agieren atmen betören erneuern erzittern speien täuschen weinen übertragen	15
 de	item pocket	TMs and HMs	verb.contact	60	reizen blockieren surfen verzerren besiegen entführen fressen graben kämpfen laden polieren walzen auslösen auswählen bezwingen brechen dienen eingraben einrichten enden enthalten fegen handeln heimsuchen klappen	58
 de	item pocket	TMs and HMs	verb.emotion	12	reizen hervorrufen aufladen beruhigen bewegen auslösen gefallen irritieren entspannen erzürnen stimulieren weinen	20
@@ -1123,10 +1125,11 @@ de	damage class	physical	noun.body	14	ei extremität hammer bein maul wange zapf
 de	damage class	status	verb.body	25	übertragen atmen betören fallen handeln täuschen weinen abhängen bedecken brüllen heulen lachen ruhen agieren ausstrecken gähnen herabsetzen mitmachen quälen reagieren schlummern starren verfallen zerbrechen hypnotisieren	46
 de	damage class	status	verb.communication	55	beenden locken wunsch übertragen singen besitzen bündeln entspannen täuschen weinen wählen annehmen brüllen fliegen fordern gewährleisten heulen rufen schießen schmeicheln spinnen zurücksetzen anspornen aufwecken befehlen	98
 de	damage class	status	verb.emotion	14	stimulieren entspannen erschrecken weinen brüllen einschüchtern erzürnen aktivieren anspornen beruhigen hervorrufen irritieren quälen ängstigen	27
-de	damage class	status	verb.perception	22	ansehen funktionieren spannen verbergen annullieren besuchen blinken brennen fassen läuten zurückwerfen anstarren auftauchen entdecken erkennen erwischen fangen fühlen hervorrufen kratzen manipulieren reflektieren	37
+de	damage class	status	verb.perception	23	hören ansehen funktionieren spannen verbergen annullieren besuchen blinken brennen fassen läuten zurückwerfen anstarren auftauchen entdecken erkennen erwischen fangen fühlen hervorrufen kratzen manipulieren reflektieren	42
 de	colour	Pink	noun.feeling	28	schmerz angst liebe scheu durst erschrecken gedanke idee ruhe appetit fröhlichkeit furcht leiden nachdenken schrecken spaß spitze empfindsamkeit gemüt glücksgefühl hang heimweh hingabe inspiration problem	63
 de	colour	Red	noun.substance	22	dampf decke weiß öl ausstrahlung brennstoff ca dna dns knochen kot material nass sauerstoff schwefel allergen ausscheidung gas giftgas hauch pelz stamm	41
-de	colour	Yellow	verb.consumption	23	trocken anfeuern benötigen brauchen schlucken schmecken aushalten einnehmen erfreuen kosten verbrauchen abhängen auflesen beherbergen betreiben ermutigen füttern kauen konsumieren lecken strapazieren verwöhnen verzehren	60
+de	colour	Yellow	verb.consumption	24	trocken anfeuern benötigen brauchen schlucken schmecken aushalten einnehmen erfreuen kosten verbrauchen abhängen auflesen beherbergen betreiben ermutigen füttern kauen konsumieren lecken stillen strapazieren verwöhnen verzehren	61
+de	shape	Blob	noun.feeling	20	impuls geschmack freude lebenskraft nähe feindseligkeit gedanke gier glück hass herz lust müdigkeit mühe qual schatten schrecken spitze temperament wunsch	32
 de	shape	Heads	noun.quantity	9	km einheit kilometer unmenge dreier haufen typ bewegungsfreiheit nase	32
 de	shape	Squiggle	noun.substance	18	schleim gas asche gift knochen schnee stein ausstrahlung dampf felsbrocken sauerstoff strecken felsgestein hauch haufen kies stamm stoff	55
 de	habitat	rough terrain	noun.phenomenon	15	impuls blut elektrizität strahl strom ergebnis wolke wucht anziehungskraft zug bote flocke folge meer naturenergie	46

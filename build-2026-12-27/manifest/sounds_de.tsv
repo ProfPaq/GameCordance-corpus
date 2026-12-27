@@ -1,7 +1,7 @@
 word	uses	why	message	example
 ja	14902	list	rb.MtMoon1F.MtMoon1FHikerBattleText	Du bist ja nur ein Kind
 oh	9156	list	rb.text_1.ItsABiteText	Oh
-bitte	7771	list	rb.SilphCo2F.SilphCo2FSilphWorkerFPleaseTakeThisText	Bitte nicht
+bitte	7553	list	rb.SilphCo2F.SilphCo2FSilphWorkerFPleaseTakeThisText	Bitte nicht
 na	4225	list	rb.MtMoonB2F.MtMoonB2FSuperNerdOkIllShareText	Na gut
 nein	3256	list	rb.MtMoon1F.MtMoon1FCooltrainerF1EndBattleText	Nein
 ach	3188	list	rb.MtMoon1F.MtMoon1FHikerBattleText	Ach
@@ -105,8 +105,10 @@ ooh	103	list	gs.RadioTower1F.RadioTower1FLuckyNumberManWeakMatchText	Ooh
 knipsen	101	read		
 mauz	95	alone	hgss.68.7	Mauz
 soso	95	list	colo.150.15107	Soso
+hahahaha	94	list	rb.Route10.Route10Hiker1BattleText	Ha-ha-ha-ha
 zzz	94	list	gs.common_1.OakTimeWokeUpText	Zzz
 ohoho	92	list	e.script.trainers.Route134_Text_KelvinDefeat	Ohoooohooo
+*schluck*	91	printed		
 wuff	90	list	b2w2.script.69.21	Wuff
 buh	89	list	rb.PokemonTower4F.PokemonTower4FChanneler2BattleText	Buuuh
 groar	89	alone	rs.script.trainers.Route125_Text_1C11ED	Grrrrooooaaar
@@ -211,7 +213,7 @@ buhuhu	37	list	rb.PokemonTower4F.PokemonTower4FChanneler3BattleText	Buhuhu
 *schnupper*	36	printed		
 bonjour	36	list	xd.370.37035	Bonjour
 fiep	36	alone	hgss.535.2	Fiiiep
-hahahahaha	36	pattern	gs.LavRadioTower1F.LavRadioTower1FGentlemanText_GotExpnCard	Hahahahaha
+hahahahaha	36	list	gs.LavRadioTower1F.LavRadioTower1FGentlemanText_GotExpnCard	Hahahahaha
 öhm	36	alone	bw.script.203.16	Öhm
 *ding*	35	printed	sm.common.104.778	Diiing
 boing	35	list	frlg.script.TwoIsland.TwoIsland_Text_HaveYouTriedJumpingGame	Boing

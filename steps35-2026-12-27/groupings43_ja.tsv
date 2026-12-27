@@ -191,8 +191,8 @@ item category	Mulch	土	4	4.833	1.45e-06	7	spread	core
 item category	Mulch	畑	3	inf	4.63e-06	3	not spread	common
 item category	Mulch	使う	7	2.45	7.50e-06	8	spread	core
 item category	Mulch	増える	3	5.495	9.91e-05	3	spread	core
-item category	Nature mints	嗅ぐ	21	inf	5.25e-32	2	spread	neither
 item category	Nature mints	ミント	21	inf	5.25e-32	2	spread	neither
+item category	Nature mints	嗅ぐ	21	inf	5.25e-32	2	spread	neither
 item category	Nature mints	香り	21	5.989	6.45e-28	2	spread	common
 item category	Nature mints	上がる	20	3.863	5.33e-20	2	spread	core
 item category	Nature mints	ポケモン	21	1.66	1.21e-10	2	spread	neither
@@ -227,8 +227,8 @@ item category	Picnic	軽い	6	4.133	4.87e-05	4	spread	common
 item category	Picnic	食卓	4	inf	1.33e-04	3	spread	common
 item category	Picnic	皿	6	inf	3.36e-04	2	spread	common
 item category	Picnic	使い分ける	6	inf	3.36e-04	2	spread	neither
-item category	Picnic	変身	3	inf	4.80e-04	2	spread	neither
 item category	Picnic	厚手	3	inf	4.80e-04	2	spread	neither
+item category	Picnic	変身	3	inf	4.80e-04	2	spread	neither
 item category	Picnic	ボール	8	2.743	5.87e-04	6	spread	common
 item category	Plates	得る	19	inf	2.51e-26	2	spread	core
 item category	Plates	石板	19	inf	2.51e-26	3	spread	neither
@@ -245,8 +245,8 @@ item category	Plot advancement	豊穣	7	6.318	1.33e-07	6	cannot tell	neither
 item category	Plot advancement	捨てる	6	6.122	4.43e-07	3	cannot tell	core
 item category	Plot advancement	王	7	5.254	6.55e-07	6	cannot tell	common
 item category	Plot advancement	パス	5	inf	6.79e-07	4	cannot tell	neither
-item category	Plot advancement	メモ	4	inf	1.98e-05	3	cannot tell	neither
 item category	Plot advancement	ピオニー	4	inf	1.98e-05	3	cannot tell	absent
+item category	Plot advancement	メモ	4	inf	1.98e-05	3	cannot tell	neither
 item category	Plot advancement	届ける	4	inf	2.77e-05	3	cannot tell	core
 item category	Plot advancement	博士	4	5.655	1.61e-04	4	cannot tell	common
 item category	Plot advancement	デボン	4	5.387	2.08e-04	4	cannot tell	cannot tell
@@ -510,8 +510,8 @@ item pocket	Mail	書く	7	3.089	3.73e-05	5	not spread	core
 item pocket	Mail	模様	4	4.713	5.51e-04	2	cannot tell	core
 item pocket	Medicine	ポケモン	103	1.668	2.71e-45	56	spread	neither
 item pocket	Medicine	回復	36	5.101	2.37e-31	42	spread	common
-item pocket	Medicine	嗅ぐ	21	inf	1.75e-24	2	cannot tell	neither
 item pocket	Medicine	ミント	21	inf	1.75e-24	2	cannot tell	neither
+item pocket	Medicine	嗅ぐ	21	inf	1.75e-24	2	cannot tell	neither
 item pocket	Medicine	ポイント	25	6.879	8.12e-24	10	cannot tell	neither
 item pocket	Medicine	上げる	40	3.121	1.45e-21	14	cannot tell	core
 item pocket	Medicine	詰まる	25	5.777	1.95e-21	6	cannot tell	common

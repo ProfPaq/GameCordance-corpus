@@ -149,7 +149,7 @@ pardi	48	list	e.script.match_call.MatchCall_Text_MrStone1	pardi
 atchoum	46	list	rs.script.Route102.Route102_Text_16D431	Atchoum
 *cui*	45	printed	c.jose_overworld.JoseRematchText	Cuuuiiii
 gné	44	alone	pt.614.157	Gné
-hahahaha	44	pattern	rb.Route9.Route9Hiker3AfterBattleText	Hahahaha
+hahahaha	44	list	rb.Route9.Route9Hiker3AfterBattleText	Hahahaha
 slurp	44	list	bw.script.271.64	Slurp
 woh	44	alone	rb.Route21.Route21Swimmer5EndBattleText	Woh
 couaf	42	alone	xy.script.5.2	Couaf
@@ -251,7 +251,7 @@ gou	22	read	sm.script.402.5	Gou
 mwahaha	22	list	dp.171.3	Mwahaha
 youkaïda	22	list	bw.script.462.60	YOUKAÏDA
 youkaïdi	22	list	bw.script.462.60	YOUKAÏDI
-hahahahaha	21	pattern	c.trainer_text.BTLossF10Text	Hahahahaha
+hahahahaha	21	list	c.trainer_text.BTLossF10Text	Hahahahaha
 holà	21	list	rb.SilphCo11F.SilphCo11FRocket1BattleText	Holà toi
 magner	21	alone	c.ralph_caller.RalphHurryText	Magne-toi
 ouch	21	list	rb.Route8.Route8SuperNerd1EndBattleText	Ouch
@@ -356,6 +356,7 @@ patatras	13	list	dp.558.2064	Patatras
 queur	13	alone	lgpe.t008r0201.msg_t008r0201_dig_01	Queur
 ze	13	drawn	xy.script.158.0	Zéééé
 *chuchote*	12	printed		
+*fouille*	12	printed		
 *ting*	12	printed		
 areuh	12	alone	dp.98.23	Areuh areuh
 bourri-hihihi	12	drawn	sm.script.133.0	Bourriii-hihihi
@@ -1118,6 +1119,7 @@ zayox	3	alone	za.sub_130.msg_Ev_sub_130_020_wait_01	Zayox
 zigzaaatooon	3	pattern	rs.script.SlateportCity_PokemonFanClub.SlateportCity_PokemonFanClub_Text_17E164	Zigzaaatooon
 zipp	3	alone	rb.Route13.Route13BikerEndBattleText	Zipp
 *frisson*	2	printed	swsh.z_t0701.msg_t0701_poke4_01_pop	Frissooon
+*murmure*	2	printed		
 a-ta-ta-ta-taaa	2	alone	sv.trmsg.TRID_AREA17_TRAINER_KARATE_1_TRMSG_FIGHT_POPUP	A-ta-ta-ta-taaa
 aaaahahahahahaha	2	pattern	bw.common.184.463	Aaaahahahahahaha
 aahh	2	alone	gs.Route44.FisherWilton1SeenText	Aahh

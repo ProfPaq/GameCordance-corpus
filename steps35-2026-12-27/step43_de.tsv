@@ -54,8 +54,8 @@ dex	Water	flosse	13	4.748	2.33e-08	50	spread	common
 dex	Water	meeresgrund	13	4.116	8.53e-08	20	cannot tell	neither
 dex	Water	schwimmer	11	5.05	8.73e-08	30	cannot tell	common
 dex	Water	beute	48	1.063	1.06e-07	206	spread	common
-dex	Water	fluss	16	2.853	1.25e-07	53	spread	core
 dex	Water	land	25	2.002	1.38e-07	78	spread	core
+dex	Water	fluss	16	2.825	1.52e-07	53	spread	core
 dex	Water	welle	14	3.412	2.69e-07	29	cannot tell	common
 dex	Water	gewässer	13	3.379	5.69e-07	31	cannot tell	common
 dex	Water	fisch-pokémon	10	4.577	8.40e-07	11	cannot tell	absent
@@ -77,7 +77,7 @@ dex	Water	jagen	20	1.438	2.01e-04	32	cannot tell	common
 dex	Water	durchdringen	7	3.385	2.48e-04	14	cannot tell	neither
 dex	Water	glitschig	6	3.946	2.75e-04	8	cannot tell	absent
 dex	Water	verschmutzen	6	3.778	4.20e-04	10	cannot tell	neither
-dex	Water	fangen	25	1.081	6.23e-04	41	spread	core
+dex	Water	fangen	25	1.081	6.23e-04	42	spread	core
 dex	Water	küstengewässer	4	inf	6.49e-04	5	cannot tell	absent
 dex	Water	knoten	5	4.841	7.08e-04	15	cannot tell	common
 dex	Water	wassersalve	4	inf	7.17e-04	7	cannot tell	absent
@@ -148,8 +148,8 @@ dex	Electric	aufladung	3	inf	1.68e-04	12	cannot tell	neither
 dex	Electric	lähmen	7	2.693	2.65e-04	17	cannot tell	common
 dex	Electric	energie	21	1.081	3.53e-04	45	spread	common
 dex	Electric	steckdose	3	inf	4.41e-04	6	cannot tell	neither
-dex	Electric	zapfen	3	inf	4.41e-04	6	cannot tell	neither
 dex	Electric	abzapfen	3	inf	4.41e-04	3	cannot tell	absent
+dex	Electric	zapfen	3	inf	4.41e-04	6	cannot tell	neither
 dex	Electric	verursachen	9	1.908	7.65e-04	12	cannot tell	core
 dex	Electric	aneinanderreiben	4	4.066	7.91e-04	4	cannot tell	absent
 dex	Electric	überschüssig	3	4.956	8.81e-04	3	cannot tell	neither
@@ -316,13 +316,13 @@ dex	Rock	reproduzieren	4	inf	8.90e-06	10	cannot tell	common
 dex	Rock	beleben	6	5.035	1.12e-05	5	cannot tell	common
 dex	Rock	reanimieren	5	6.931	1.85e-05	8	cannot tell	cannot tell
 dex	Rock	aussterben	8	3.445	2.24e-05	26	cannot tell	common
-dex	Rock	diamant	7	3.532	4.53e-05	9	cannot tell	common
+dex	Rock	diamant	7	3.485	5.08e-05	9	cannot tell	common
 dex	Rock	urzeit-pokémon	3	inf	9.79e-05	10	cannot tell	absent
 dex	Rock	antik	7	3.038	1.16e-04	9	cannot tell	common
 dex	Rock	stein	12	1.916	1.44e-04	58	spread	core
-dex	Rock	ernähren	12	1.815	1.84e-04	26	cannot tell	common
+dex	Rock	ernähren	12	1.823	1.77e-04	26	cannot tell	common
 dex	Rock	felsbrocken	4	5.066	3.25e-04	9	cannot tell	cannot tell
-dex	Rock	hart	18	1.183	3.98e-04	68	spread	core
+dex	Rock	hart	18	1.179	4.03e-04	68	spread	core
 dex	Rock	prähistorisch	3	inf	4.81e-04	5	cannot tell	neither
 dex	Rock	schale	7	2.397	8.64e-04	34	cannot tell	common
 dex	Rock	pokémon-spezies	3	inf	9.62e-04	4	cannot tell	absent
@@ -343,7 +343,7 @@ dex	Ghost	saugen	9	2.019	6.28e-04	20	cannot tell	common
 dex	Ghost	rauben	6	2.953	7.44e-04	10	cannot tell	common
 dex	Ghost	belegen	3	4.524	7.87e-04	8	cannot tell	common
 dex	Ghost	quellen	3	5.682	8.78e-04	3	cannot tell	neither
-dex	Dragon	höhle	10	2.862	3.62e-06	26	cannot tell	common
+dex	Dragon	höhle	10	2.947	2.56e-06	26	cannot tell	common
 dex	Dragon	mythos	6	4.867	2.24e-05	6	cannot tell	common
 dex	Dark	rudel	7	3.608	4.48e-05	21	cannot tell	neither
 dex	Dark	böse	7	3.155	2.05e-04	8	cannot tell	common
@@ -363,21 +363,21 @@ dex	Fairy	glücklich	7	4.672	9.48e-07	13	cannot tell	common
 dex	Fairy	schutzpatron	4	inf	9.53e-05	12	cannot tell	neither
 dex	Fairy	lächeln	4	4.213	4.58e-04	5	cannot tell	common
 dex	Fairy	federn	3	4.7	9.81e-04	6	cannot tell	neither
-move	Normal	typ	15	2.335	4.31e-05	35	cannot tell	common
+move	Normal	typ	15	2.316	4.70e-05	35	cannot tell	common
 move	Normal	elementklasse	6	inf	4.54e-04	7	cannot tell	absent
-move	Normal	ähnlich	7	5.11	5.23e-04	10	cannot tell	core
-move	Normal	erlernen	9	3.281	6.14e-04	8	cannot tell	common
+move	Normal	ähnlich	7	5.104	5.66e-04	10	cannot tell	core
+move	Normal	erlernen	9	3.306	5.95e-04	8	cannot tell	common
 move	Normal	ersetzen	8	3.401	6.15e-04	9	cannot tell	core
-move	Fire	flamme	21	7.638	1.01e-27	28	spread	common
-move	Fire	verbrennung	20	4.931	8.92e-20	36	spread	neither
-move	Fire	verbrennen	13	inf	4.90e-18	22	not spread	common
-move	Fire	erleiden	20	2.55	8.97e-11	23	spread	common
-move	Fire	brennen	5	5.954	2.66e-06	4	cannot tell	core
-move	Fire	feuer	4	6.409	5.16e-05	4	cannot tell	core
-move	Fire	heiß	5	4.101	5.90e-05	8	cannot tell	core
-move	Fire	hüllen	7	3.153	6.71e-05	12	cannot tell	neither
-move	Fire	wahrscheinlichkeit	13	1.606	3.27e-04	9	cannot tell	common
-move	Water	wasser	16	7.216	1.63e-18	28	spread	core
+move	Fire	flamme	21	7.638	1.13e-27	28	spread	common
+move	Fire	verbrennung	20	4.932	8.59e-20	36	spread	neither
+move	Fire	verbrennen	13	inf	6.43e-18	22	not spread	common
+move	Fire	erleiden	20	2.566	7.64e-11	23	spread	common
+move	Fire	brennen	5	5.951	3.07e-06	4	cannot tell	core
+move	Fire	feuer	4	6.417	4.05e-05	4	cannot tell	core
+move	Fire	hüllen	7	3.197	6.03e-05	12	cannot tell	neither
+move	Fire	heiß	5	3.93	9.56e-05	8	cannot tell	core
+move	Fire	wahrscheinlichkeit	13	1.571	4.08e-04	9	cannot tell	common
+move	Water	wasser	16	7.39	7.61e-19	28	spread	core
 move	Water	abtauchen	3	inf	6.59e-05	2	cannot tell	neither
 move	Water	welle	4	5.098	1.04e-04	6	cannot tell	common
 move	Grass	nährstoff	5	inf	9.96e-07	5	cannot tell	neither
@@ -390,13 +390,13 @@ move	Grass	entziehen	4	4.39	4.80e-04	5	cannot tell	core
 move	Grass	gutschreiben	4	4.384	4.80e-04	2	cannot tell	neither
 move	Grass	heilen	7	2.553	6.60e-04	8	cannot tell	common
 move	Grass	kp	13	1.476	9.38e-04	26	spread	neither
-move	Electric	paralysieren	16	4.764	7.23e-15	45	spread	absent
-move	Electric	elektrisch	11	6.287	1.32e-12	14	cannot tell	common
-move	Electric	elektrizität	10	7.706	1.16e-11	12	cannot tell	common
-move	Electric	laden	6	5.303	1.14e-06	10	cannot tell	core
+move	Electric	paralysieren	16	4.654	1.36e-14	45	spread	absent
+move	Electric	elektrisch	11	6.289	1.15e-12	14	cannot tell	common
+move	Electric	elektrizität	10	7.708	1.17e-11	12	cannot tell	common
+move	Electric	laden	6	5.195	1.40e-06	10	cannot tell	core
 move	Electric	blitz	4	5.253	7.01e-05	3	cannot tell	common
 move	Electric	elektro-schlag	3	inf	2.39e-04	3	cannot tell	absent
-move	Electric	stromstoß	3	5.995	4.88e-04	4	cannot tell	absent
+move	Electric	stromstoß	3	5.989	6.08e-04	4	cannot tell	absent
 move	Ice	einfrieren	7	5.912	6.52e-09	16	spread	neither
 move	Ice	eisig	6	6.678	6.78e-08	7	cannot tell	neither
 move	Ice	schnee	6	5.687	1.70e-07	11	cannot tell	common
@@ -405,15 +405,15 @@ move	Ice	frieren	5	4.84	1.25e-05	7	cannot tell	common
 move	Ice	eisklumpen	3	5.706	1.61e-04	6	cannot tell	absent
 move	Ice	fünf	8	2.253	3.15e-04	9	cannot tell	core
 move	Ice	nebel	3	5.415	5.54e-04	8	cannot tell	common
-move	Fighting	verteidigung	13	1.837	1.52e-04	22	spread	common
-move	Fighting	treten	6	3.441	2.02e-04	14	cannot tell	core
-move	Poison	vergiften	23	7.617	1.17e-30	70	spread	common
-move	Poison	giftig	8	inf	4.81e-11	13	cannot tell	common
+move	Fighting	verteidigung	13	1.842	1.25e-04	22	spread	common
+move	Fighting	treten	6	3.418	1.92e-04	14	cannot tell	core
+move	Poison	vergiften	23	7.766	1.58e-30	70	spread	common
+move	Poison	giftig	8	inf	4.28e-11	13	cannot tell	common
 move	Poison	gas	3	inf	9.29e-05	9	cannot tell	common
-move	Poison	ätzend	3	inf	1.41e-04	9	cannot tell	neither
-move	Poison	flüssigkeit	3	5.215	5.32e-04	8	cannot tell	common
-move	Poison	schwer	5	3.208	5.50e-04	9	cannot tell	core
-move	Poison	wahrscheinlichkeit	11	1.683	6.24e-04	5	cannot tell	common
+move	Poison	ätzend	3	inf	9.39e-05	9	cannot tell	neither
+move	Poison	flüssigkeit	3	5.22	4.17e-04	8	cannot tell	common
+move	Poison	schwer	5	3.113	7.04e-04	9	cannot tell	core
+move	Poison	wahrscheinlichkeit	11	1.645	7.68e-04	5	cannot tell	common
 move	Ground	boden	6	4.096	1.10e-05	10	cannot tell	core
 move	Ground	sand	3	inf	5.37e-05	8	cannot tell	common
 move	Ground	knochen	3	4.7	8.28e-04	5	cannot tell	common
@@ -423,17 +423,18 @@ move	Flying	abheben	3	5.706	1.32e-04	2	cannot tell	common
 move	Flying	flügel	3	7.001	2.91e-04	9	cannot tell	common
 move	Flying	schnabel	3	4.706	9.00e-04	6	cannot tell	common
 move	Psychic	psycho-kraft	9	inf	1.38e-09	10	cannot tell	absent
-move	Psychic	tauschen	9	3.14	1.14e-05	24	spread	common
-move	Psychic	spezial	4	6.388	5.98e-05	4	cannot tell	neither
+move	Psychic	tauschen	9	3.161	9.60e-06	24	spread	common
+move	Psychic	spezial	4	6.384	6.72e-05	4	cannot tell	neither
 move	Psychic	telekinetisch	4	inf	1.59e-04	5	cannot tell	absent
 move	Psychic	mysteriös	6	3.139	3.29e-04	5	cannot tell	neither
 move	Psychic	psycho-energie	3	inf	6.20e-04	5	cannot tell	absent
-move	Psychic	heben	7	2.4	8.50e-04	7	cannot tell	core
-move	Psychic	spezial-attacke	4	4.434	8.56e-04	4	cannot tell	absent
+move	Psychic	spezial-attacke	4	4.533	7.86e-04	4	cannot tell	absent
+move	Psychic	heben	7	2.387	8.85e-04	7	cannot tell	core
 move	Bug	faden	4	5.626	2.95e-05	9	cannot tell	common
 move	Bug	untergebener	3	inf	1.11e-04	5	cannot tell	neither
-move	Rock	stein	6	6.017	5.93e-08	11	cannot tell	core
-move	Rock	fels	6	5.014	1.92e-07	14	cannot tell	common
-move	Ghost	schatten	5	inf	1.19e-07	11	cannot tell	common
-move	Steel	hart	6	3.807	2.91e-05	15	cannot tell	core
+move	Rock	stein	6	6.21	4.43e-08	11	cannot tell	core
+move	Rock	fels	6	4.927	2.70e-07	14	cannot tell	common
+move	Rock	riesig	4	3.399	9.82e-04	6	cannot tell	common
+move	Ghost	schatten	5	inf	1.34e-07	11	cannot tell	common
+move	Steel	hart	6	3.765	3.50e-05	15	cannot tell	core
 move	Steel	zahnrad	3	8.006	1.48e-04	3	cannot tell	neither
