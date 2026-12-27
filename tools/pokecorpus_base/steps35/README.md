@@ -9,6 +9,8 @@ Claude's own decisions are marked **(new)**; readings carried over from the tria
 | Script | Method | What it does |
 |---|---|---|
 | `../kinds.py` | 3 (which text counts) | The kind of text of every message, and the story-and-lore flag (rulebook 5.9a). |
+| `../sounds.py` | 2.2 | (second run) The interjections, cries and noises, which are no keywords. |
+| `general_rates.py` | 3 (K1, L4) | (second run) The general corpus's rates of English, French and German words under the base's dictionary forms. |
 | `others.py` | 3 (K2, L4) | The other franchises' story and lore text, counted as PokéCorpus is counted. |
 | `load.py` | 3–5 | The words each message counts under, its user, and whether it is newly written. |
 | `step34.py` | 3, 4 | The runs K1, K2, L3, L4, K3, K4, L2, K5, L1, K6. |
@@ -18,7 +20,9 @@ Claude's own decisions are marked **(new)**; readings carried over from the tria
 
 `runs.py` holds the tests and the counts the scripts share. `check35.py` and `check_rare.py` check the results; `report35.py` prints the tables of the research doc.
 
-Run three times on 12-26: first as built; then with the comparisons within each kind; then with the rare words tracked apart from rescue and with HOME, Bank and Champions last in the order of "newly written" (below).
+Run three times on 12-26 on the first build of the base: first as built; then with the comparisons within each kind; then with the rare words tracked apart from rescue and with HOME, Bank and Champions last in the order of "newly written" (below).
+
+**Second build (12-26).** The user, on the count of rare words of those runs: "That seems suspicious, though. That could be a case of minor variations of the same word not being grouped that arguably should be, similar to words of the same lemma being counted separately". The base was corrected (`../README.md`, "Words written in more than one way"), and steps 3–5 were run again on it, with the general corpus filed under the same dictionary forms and the sounds set aside. `order.sh` runs everything in order.
 
 ## Which text counts
 
@@ -45,7 +49,9 @@ As `runs.py` states. In short: the general key rule (G² ≥ 15.13, Log Ratio �
 - **K4:** each kind of text against the other kinds counted (Pokédex, item, description, dialogue, move) in the games that have that kind.
 - **L2, K5, L1, K6:** Pokédex entries and move descriptions, which have types (`inputs/dex_move_types.tsv`, from the type keyness work: newest type, Mega forms' types). Items, descriptions and dialogue have no types yet.
 
-Two gaps in the general corpus's tables are handled in `runs.py` until its build is fixed **(new)**: English and French clitic fragments (*s, t, re, d, ll, m*; *j, jusqu, puisqu*) are marked as content words there and are set aside here; seven German words have no row (*mit, selbst, fort, sport, einst, verheiratet, südwesten*): *mit* is set aside as a preposition, the others get no general rate and K1 cannot tell.
+**What is set aside as no keyword** (method, step 2.2; `runs.content`), at one place for all steps: function words as the general corpus's tables mark them; interjections, cries and noises (`../sounds.py`; rulebook 5.9a, 12-08: "Interjections and other onomatopoeia are not keywords"); single letters; numbers; names of step 1.
+
+**The general corpus's rates (new, second build).** The tenth build files its words by `forms.py` alone. The base corrects that module's errors, so the same word stood under two dictionary forms (*machen* under *mach* there and under *machen* here) and got a wrong rate or none. `general_rates.py` takes each row of the general corpus apart by its word forms (`word_forms_<lang>.tsv.gz`) and files them as the base files them. It also fills the rows the tenth build lacks (German *mit, selbst, fort, sport, einst, verheiratet, südwesten*). Japanese needs none of this: both sides use UniDic's dictionary forms. The general corpus's Japanese text is written with kanji as a rule, so the kana tagger is not applied to it.
 
 ## Step 5
 

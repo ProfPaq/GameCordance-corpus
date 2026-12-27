@@ -60,7 +60,7 @@ GROUPINGS = {   # name: (kind, function(uid, user, subject) -> (unit, label) or 
 # ---------------- mirror groups (as rescue.py) ----------------
 M = pickle.load(gzip.open(os.path.join(OUT, 'mirrors.pkl.gz'))); CAND, WU = M['CAND'], M['WU']
 GCT = {X: R.load_gc(X) for X in LANGS}
-def content(X, w): return bool(w) and not isname(w) and not GCT[X].get(w, (0, '', False))[2]
+content = R.content
 inv = {L: collections.defaultdict(set) for L in TL}
 for L in TL:
     for w, d in CAND[L].items():

@@ -5,12 +5,19 @@ work. Japanese and Korean are aligned by the tokenizer's forms, English, French 
 A pair of lines that occurs more than once (reprints) is aligned once, and its links are given to every message.
 Only messages whose two sides are written in their languages are aligned (langid.py: Japanese as the original,
 English, French and German as their own language).
-Output build/align/<src>-<tgt>.pkl.gz: {uid: links}, links a numpy int16 array of (source index, target index) rows."""
+Output build/align/<src>-<tgt>.pkl.gz: {uid: links}, links a numpy int16 array of (source index, target index) rows.
+
+A correction of the base (new, 12-26): python3 align.py <src> <tgt> <earlier build>. eflomal draws at random, so a second
+full run would move links, and with them kana corrections, in lines that did not change. Instead every pair of lines
+with the same tokens on both sides as in the earlier build keeps its links (also when a token's dictionary form was corrected: a link
+joins positions), and only the other pairs are aligned, with
+the kept links as eflomal's priors (how often each word was linked to each other word, jumps, and links per word)."""
 import sys, os, gzip, pickle, time, collections
 import numpy as np
 import eflomal
 import config as C
 S, T = sys.argv[1], sys.argv[2]
+OLD = sys.argv[3] if len(sys.argv) > 3 else None
 games = [g for g in C.ORDER if os.path.exists(C.p('tok', f'{g}.pkl.gz'))]
 def seqs(lang, g, tok):
     if lang in ('ja', 'ko'):
@@ -35,11 +42,34 @@ src = [None] * len(uniq); trg = [None] * len(uniq); n_src = [0] * len(uniq); n_t
 for (x, y), i in uniq.items():
     src[i], trg[i] = x, y
     n_src[i] = 0 if x == '∅' else x.count(' ') + 1; n_trg[i] = 0 if y == '∅' else y.count(' ') + 1
+links = [None] * len(src)
+if OLD:
+    al = pickle.load(gzip.open(os.path.join(OLD, 'align', f'{S}-{T}.pkl.gz')))
+    raw = lambda r, lang: [x[1] for x in r.get(lang) or ()]
+    for g in games:
+        if not os.path.exists(os.path.join(OLD, 'tok', f'{g}.pkl.gz')): continue
+        tok = pickle.load(gzip.open(os.path.join(OLD, 'tok', f'{g}.pkl.gz'))); new = pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz')))
+        for u, r in new.items():
+            if u not in key_of or u not in al or links[key_of[u]] is not None or u not in tok: continue
+            if raw(r, S) == raw(tok[u], S) and raw(r, T) == raw(tok[u], T): links[key_of[u]] = al[u]
+    del al, tok, new
 del uniq
+todo = [i for i in range(len(src)) if links[i] is None]
 print(S, T, 'messages', len(key_of), 'distinct pairs', len(src), 'left out (a side not in its language, langid.py)', skipped, flush=True)
 fwd_f, rev_f = C.p('align', f'tmp_{S}-{T}.fwd'), C.p('align', f'tmp_{S}-{T}.rev')
 t0 = time.time()
-eflomal.Aligner().align(src, trg, links_filename_fwd=fwd_f, links_filename_rev=rev_f, quiet=True)
+kw = {}
+if OLD:
+    keep = [i for i in range(len(src)) if links[i] is not None]
+    print(S, T, 'kept', len(keep), 'to align', len(todo), flush=True)
+    kl = [' '.join(f'{x}-{y}' for x, y in links[i].tolist()) for i in keep]
+    pr = eflomal.calculate_priors([src[i] for i in keep], [trg[i] for i in keep], kl, kl)
+    pf = C.p('align', f'tmp_{S}-{T}.priors')
+    with open(pf, 'w', encoding='utf-8') as fh: eflomal.write_priors(fh, *pr)
+    del pr, kl
+    kw['priors_input'] = open(pf, encoding='utf-8')
+eflomal.Aligner().align([src[i] for i in todo], [trg[i] for i in todo], links_filename_fwd=fwd_f, links_filename_rev=rev_f, quiet=True, **kw)
+if OLD: kw['priors_input'].close(); os.remove(pf)
 print(S, T, 'aligned in', round(time.time() - t0), 's', flush=True)
 NB = [(-1, 0), (0, -1), (1, 0), (0, 1), (-1, -1), (-1, 1), (1, -1), (1, 1)]
 def gdfa(f, r):
@@ -60,8 +90,7 @@ def gdfa(f, r):
 def read(fn):
     for l in open(fn):
         yield {tuple(map(int, p.split('-'))) for p in l.split()}
-links = [None] * len(src)
-for i, (f, r) in enumerate(zip(read(fwd_f), read(rev_f))):
+for i, (f, r) in zip(todo, zip(read(fwd_f), read(rev_f))):
     n, m = n_src[i], n_trg[i]
     a = [(x, y) for x, y in gdfa(f, r) if x < n and y < m]
     links[i] = np.array(a, dtype=np.int16).reshape(-1, 2)

@@ -12,11 +12,26 @@ order rebuild5.py applies them (step 1.3–1.6 of drafts/proposed-method.md):
 5. dictionary-form corrections (rebuild5.py SURF_JA for every token; REMAP_JA and lemmatize_freq.MERGE_JA for tokens
    written in kana only, since a word the game writes in kanji is read from its kanji)
 6. kanji compounds counted whole (compound_join.py, 12-22): two or three neighbouring tokens written all in kanji whose
-   joined spelling is a JMdict headword
+   joined spelling is a JMdict headword. (new, 12-26) The same compound written in kana (じてん + しゃ, 自転車), so that both spellings
+   count as one word: neighbouring tokens written in kana whose dictionary forms are all kanji, when the joined forms are a
+   JMdict headword, the joined kana is one of its readings, and the lines with kanji write it all in kanji more often than
+   half in kana (私たち, お金, ギンガ団 stay two words there, so わたしたち, おかね, ギンガだん do here); where no line with kanji has it,
+   it is joined unless a part is お/ご, たち, ら, さま or ども
+6a. (new, 12-27) a word that the lines with kanji have whole and the kana tagger cuts in pieces (かんがえ + なおす, 考え直す; じつりょく + しゃ, 実力者):
+   two to four neighbouring tokens written in kana, none of them a particle, an auxiliary or a verb like する, whose joined kana (five letters or
+   more) is a spelling of that word, in any inflected form (kanatag/dict.tsv) or as a reading of the compound (JMdict)
+6b. (new, 12-26) a word begun and broken off (カ…カセキ, ス…スタジアム, し、しんじられない): one or two letters that the next word
+   begins with, standing alone before a pause, are no word of their own; they count as written, and one kana letter alone is not a word (load.py)
+6c. (new, 12-26) the hand tables of the kana tagger (kanatag/tables): words it still cuts in two (cut_words.txt),
+   homophones the English line tells apart (gloss_words.tsv), wrong readings brought back by a later step or by the
+   fallback of the tokenizer (other_kata.txt); すき read 隙 (an opening) or 好き (like) by the words around it (opening)
+6d. (new, 12-26) cries: where the English line is nothing but cries (sounds.py), a run of kana that would hold a word with kanji counts
+   as written (ぶももっ, Bumomo!, has no 桃, peach, in it)
+6e. (new, 12-27) words in Latin letters count as one word whatever their case and width (Trade, TRADE)
 7. split readings counted under both words (both_map of compound_join.py, 12-22)
 Output build/forms/ja/<Game>.pkl.gz: {uid: (forms, fixes, also)}: forms[i] = the form token i counts under ('' = counted
 in the token before it); fixes {i: code}; also {i: second word} for split readings."""
-import os, gzip, pickle, collections, re, csv
+import os, gzip, pickle, collections, re, csv, sqlite3, unicodedata
 import config as C
 import ja_respell as R
 import ja_lemma_fixes as JL
@@ -25,12 +40,24 @@ games = [g for g in C.ORDER if os.path.exists(C.p('tok', f'{g}.pkl.gz'))]
 KMAP = pickle.load(gzip.open(C.p('kana', 'kana_map.pkl.gz')))
 KAN = re.compile(r'[\u4e00-\u9fff々]'); KANJI = re.compile(r'^[\u4e00-\u9fff々]+$')
 PART = {'の', 'に', 'を', 'が', 'は', 'と', 'も', 'へ', 'より', 'から', 'で', 'や'}
-jd = Jamdict()
-JCACHE = C.p('kana', 'jmdict_cache.pkl')   # lookups kept between runs (JMdict does not change within a build)
-jcache = pickle.load(open(JCACHE, 'rb')) if os.path.exists(JCACHE) else {}
-def head(s):
-    if s not in jcache: jcache[s] = bool(jd.lookup(s, strict_lookup=True).entries)
-    return jcache[s]
+_sql = sqlite3.connect(Jamdict().db_file)         # JMdict: its headwords, and the readings of those with kanji
+HEAD = {r[0] for r in _sql.execute('select text from Kanji')} | {r[0] for r in _sql.execute('select text from Kana')}
+READ = collections.defaultdict(set)
+def hira(x): return ''.join(chr(ord(c) - 96) if '\u30a1' <= c <= '\u30f6' else c for c in x)
+from kanatag.words import WRONG, LONGCUT, homophone, cutword
+VERBAL = ('ます', 'まし', 'ませ', 'ちゃ', 'てる', 'たい', 'たく', 'そう')      # いざないましょう, すいて きちゃった: verbs, not 誘い, 水滴
+def opening(sf, i):
+    """すき, スキ: 隙 (an opening) or 好き (like), by the words around it; None: no telling"""
+    p1 = sf[i - 1] if i else ''; p2 = sf[i - 2] if i > 1 else ''; n1 = sf[i + 1] if i + 1 < len(sf) else ''; n2 = sf[i + 2] if i + 2 < len(sf) else ''
+    if n1 == 'を' and n2[:1] in tuple('つ突ね狙み見与作窺うさ') and n2 or n1 == 'が' and (n2[:2] in ('でき', '出来', 'みあ', '見あ', '見当', 'うま', '生ま') or n2[:1] == 'な' and n2[:2] != 'なん') \
+            or n1.startswith('だら') or n1 == 'など' or n1 == 'の' and n2[:1] in ('な', '無') and n2: return '隙'
+    if n1 == 'に' and (p1 in ('その', 'ない', 'た', 'る', 'いる', 'てる', 'だ') or p1 == 'の' and p2 in ('るす', '留守')): return '隙'
+    if p1 in ('だい', '大', 'が') and n1 not in ('を', 'に', 'が', 'の'): return '好き'
+    return None
+KANA1 = re.compile(r'^[\u3041-\u3096\u30a1-\u30fa][っッ]?$|^[\u3041-\u3096\u30a1-\u30fa][ゃゅょャュョーぁぃぅぇぉァィゥェォ][っッ]?$')
+for w, y in _sql.execute('select k.text, n.text from Kanji k join Kana n on n.idseq = k.idseq'): READ[w].add(hira(y))
+def head(s): return s in HEAD
+def readings(s): return READ.get(s, ())
 DM = {}
 for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'dex_move_lines.tsv'), encoding='utf-8'), delimiter='\t'):
     DM.setdefault((r['subject'], r['game']), []).append(r['message_id'])
@@ -114,6 +141,73 @@ def check26(km, sf, raw, forms, fixes, en):
             put(i, '新星', code)
         else: continue
         stats['check26 changed'] += 1
+from func_words import FUNC
+COMMON_JA = set(FUNC['ja'])
+# how the lines with kanji write a compound: all in kanji (joined by the rule of 12-22) or half in kana (not joined)
+WHOLE, HALF = collections.Counter(), collections.Counter()
+SOLO, SPELLED = collections.Counter(), collections.defaultdict(collections.Counter)      # words with kanji the tokenizer has whole; the compounds as written
+KANA_PARTS = {'御', '達', '等', '様', '共'}
+for g in games:
+    JT = pickle.load(gzip.open(C.p('ja_text', f'{g}.pkl.gz')))
+    for u, rec in pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz'))).items():
+        toks = rec.get('ja') or ()
+        if not any(KAN.search(x[0]) for x in toks): continue
+        for x in toks:
+            if KAN.search(x[0]) and '〈' not in x[1]: SOLO[x[1]] += 1
+        text = JT[u][0] if u in JT else ''; full = [bool(KANJI.match(x[0])) for x in toks]; lk = [bool(KANJI.match(x[1])) for x in toks]
+        for i in range(len(toks) - 1):
+            for L in (3, 2):
+                idx = range(i, i + L)
+                if i + L > len(toks) or not any(full[j] for j in idx) or not all(lk[j] for j in idx): continue
+                w = ''.join(toks[j][1] for j in idx); sj = ''.join(toks[j][0] for j in idx)
+                if sj not in text: continue
+                if all(full[j] for j in idx):
+                    if head(sj): WHOLE[w] += 1; SPELLED[w][sj] += 1
+                elif head(w): HALF[w] += 1
+def kana_compound(w, parts):
+    if WHOLE[w] or HALF[w]: return WHOLE[w] >= HALF[w]
+    return not KANA_PARTS & set(parts)
+# the kana spellings (five letters or more) of the words the lines with kanji have whole, in every inflected form (the tagger's
+# dictionary), and of the compounds joined there (JMdict's readings): {kana: the word}, where one word clearly leads
+_whole = collections.defaultdict(collections.Counter)
+for l in open(C.p('kanatag', 'dict.tsv'), encoding='utf-8'):
+    s_, _, _, _, w_ = l.split('\t', 5)[:5]
+    if len(s_) >= 5 and SOLO[w_] and KAN.search(w_) and not KAN.search(s_): _whole[hira(s_)][w_] = SOLO[w_]
+for w_, n_ in WHOLE.items():
+    if n_ >= HALF[w_]:
+        sj = SPELLED[w_].most_common(1)[0][0]
+        for y in readings(sj):
+            if len(y) >= 5: _whole[y][sj] += n_
+INPIECES = {}
+for y, c in _whole.items():
+    (w_, n_), *rest = c.most_common(2)
+    if not rest or n_ >= 3 * rest[0][1]: INPIECES[y] = w_
+del _whole
+NOTWHOLE = {'しょうぶごと'}              # しょうぶごとに: 勝負 and 毎, after each battle, not 勝負事
+import fugashi
+_tg = fugashi.Tagger(); _rk = {}
+def R_KANA(s, w, tok):
+    """the word in kana as it begins (化石: カセキ)"""
+    if not KAN.search(s): return s
+    if s not in _rk: _rk[s] = ''.join((getattr(t.feature, 'kana', None) or t.surface) for t in _tg(s))
+    return _rk[s]
+# cries (sounds.py en: spelled like one, or in no word list and only cried out; not the ordinary interjections)
+CRY = {r['word'] for r in csv.DictReader(open(C.p('manifest', 'sounds_en.tsv'), encoding='utf-8'), delimiter='\t') if r['why'] != 'list'}
+INRUN = re.compile(r'[ーっッ～〜]*')
+def cry_runs(sf, raw, text):
+    """the runs of a line that pauses, spaces and marks leave: (first token, last token, text), names left out"""
+    out, p, cur = [], 0, None
+    for i, s in enumerate(sf):
+        a = text.find(s, p) if s else -1
+        if a < 0: return []
+        if cur and INRUN.fullmatch(text[p:a]): cur[1] = i; cur[3] = a + len(s)
+        else:
+            if cur: out.append(cur)
+            cur = [i, i, a, a + len(s)]
+        p = a + len(s)
+    if cur: out.append(cur)
+    return [(i, j, text[a:b + len(INRUN.match(text[b:]).group())]) for i, j, a, b in out if not any('〈' in raw[k] for k in range(i, j + 1))]
+LATIN = re.compile(r'[A-Za-zＡ-Ｚａ-ｚÀ-ÿ]'); NOTLATIN = re.compile(r'[〈\u3041-\u30ff\u4e00-\u9fff]')
 stats = collections.Counter()
 for g in games:
     tok = pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz')))
@@ -129,7 +223,7 @@ for g in games:
         forms = list(raw); fixes = {}; also = {}
         for i, w in enumerate(raw):
             if w in R.JF2_DISPLAY: forms[i] = R.JF2_DISPLAY[w]; fixes[i] = 'ja_fix2'
-        en = ' '.join(EN[u][0]) if u in EN else ''
+        en = ' '.join(EN[u][0]) if u in EN else ''; entext = (t.get('en') or '').lower()
         taken = set(); km = {}
         for i, a, b, how, src in sorted(KMAP.get(u, ()), key=lambda c: c[0]):
             if b == '敵' and a == '滴': fixes[i] = 'kana:reverted'; taken.add(i); stats['check13 滴'] += 1; continue
@@ -189,18 +283,63 @@ for g in games:
             hit = False
             for L in (3, 2):
                 idx = range(i, i + L)
-                if i + L > len(raw) or any(j in busy or not KANJI.match(sf[j] or '') or '〈' in raw[j] for j in idx): continue
-                s = ''.join(sf[j] for j in idx)
-                if head(s):
+                if i + L > len(raw) or any('〈' in raw[j] for j in idx): continue
+                if all(KANJI.match(sf[j] or '') and j not in busy for j in idx): s = ''.join(sf[j] for j in idx); ok = s in text and head(s)
+                elif all(sf[j] and not KAN.search(sf[j]) and KANJI.match(forms[j] or '') and forms[j] not in COMMON_JA for j in idx):
+                    s = ''.join(forms[j] for j in idx); k = ''.join(sf[j] for j in idx)
+                    ok = k in text and hira(k) in readings(s) and kana_compound(s, [forms[j] for j in idx]); stats['compound in kana'] += ok
+                else: continue
+                if ok:
                     forms[i] = s; fixes[i] = 'compound'
                     for j in idx[1:]: forms[j] = ''; fixes[j] = 'compound'
                     stats['compound'] += 1; i += L; hit = True; break
             if not hit: i += 1
+        i = 0
+        while i < len(raw):                                # a word the lines with kanji have whole, in pieces: 考える + 直す, 実力 + 射
+            hit = 0
+            for L in (4, 3, 2):
+                idx = range(i, i + L)
+                if i + L > len(raw) or any('〈' in raw[j] or not sf[j] or not forms[j] or KAN.search(sf[j]) or toks[j][2] in ('助詞', '助動詞')
+                                           or raw[j] in COMMON_JA for j in idx): continue
+                k = ''.join(sf[j] for j in idx); y = hira(k)
+                if len(y) >= 5 and y in INPIECES and y not in NOTWHOLE and k in text:
+                    forms[i] = INPIECES[y]; fixes[i] = 'in pieces'; hit = L; stats['in pieces'] += 1
+                    for j in idx[1:]: forms[j] = ''; fixes[j] = 'in pieces'
+                    break
+            i += hit or 1
+        for i, s in enumerate(sf[:-1]):
+            if s and KANA1.match(s) and sf[i + 1] and '〈' not in raw[i] and forms[i] and toks[i][2] not in ('助詞', '助動詞') \
+                    and hira(R_KANA(sf[i + 1], raw[i + 1], toks[i + 1])).startswith(hira(s.rstrip('っッー'))) and hira(sf[i + 1]) != hira(s):
+                near_ = re.search(r'(?<![\w])' + re.escape(s) + r'(?:[\s…‥・.、,，―～〜！!？?-]+|ー+[\s…‥・.、,，]+)' + re.escape(sf[i + 1]), text)
+                if near_: forms[i] = s; fixes[i] = 'broken off'; stats['broken off'] += 1
+        for i, s in enumerate(sf):
+            if not s or KAN.search(s) or not forms[i] or '〈' in forms[i]: continue
+            k = ''; hit = None
+            for j in range(i, min(i + 6, len(sf))):            # a word cut in two
+                if not sf[j] or KAN.search(sf[j]) or '〈' in raw[j]: break
+                k += sf[j]
+                if len(k) > LONGCUT or k not in text: break
+                w = cutword(k, entext)
+                if w and not (j + 1 < len(sf) and sf[j + 1].startswith(VERBAL)): hit = (j, w)
+            if hit and not (hit[0] == i and forms[i] == hit[1]):
+                forms[i] = hit[1]; fixes[i] = 'cut word'; stats['cut word'] += 1
+                for j in range(i + 1, hit[0] + 1): forms[j] = ''; fixes[j] = 'cut word'
+                continue
+            w = opening(sf, i) if s in ('すき', 'スキ') and forms[i] in ('隙', '好き') else homophone(s, forms[i], entext) or WRONG.get((s, forms[i]))
+            if w == forms[i]: continue
+            if w: forms[i] = w; fixes[i] = 'word table'; stats['word table'] += 1
+        cry = [f for f in EN[u][0] if f] if u in EN else ()
+        if cry and all(f in CRY for f in cry) and not any(KAN.search(s) for s in sf):        # ぶももっ / Bumomo!: no 桃 (peach) in it
+            for i, j, r in cry_runs(sf, raw, text):
+                if any(KAN.search(forms[k]) for k in range(i, j + 1)):
+                    forms[i] = unicodedata.normalize('NFKC', r); fixes[i] = 'cry'; stats['cry'] += 1
+                    for k in range(i + 1, j + 1): forms[k] = ''; fixes[k] = 'cry'
+        for i, w in enumerate(forms):                      # words in Latin letters: one word whatever the case (Trade, TRADE)
+            if w and LATIN.search(w) and not NOTLATIN.search(w): forms[i] = unicodedata.normalize('NFKC', w).upper()
         for i, w in enumerate(raw):
             k = BOTH_MID.get((mid, forms[i]))
             if k and sf[i] in ('あと', 'こおり'): also[i] = k; stats['both'] += 1
         out[u] = (forms, fixes, also)
     with gzip.open(C.p('forms', 'ja', f'{g}.pkl.gz'), 'wb', compresslevel=3) as fh: pickle.dump(out, fh, protocol=5)
     print(g, len(out), flush=True)
-pickle.dump(jcache, open(JCACHE, 'wb'))
 print(dict(stats))

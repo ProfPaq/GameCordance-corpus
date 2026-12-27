@@ -14,7 +14,7 @@ CHOICE there, and they are kept):
   the eight moves that changed type left out); a word counts once per unit, over all the unit's entries; units in 10
   bands by how many different words they use; key: at least 3 units of the type, Mantel-Haenszel rate ratio >= 2, exact
   chance (labels shuffled within bands) under 1/1000; 1/1000 to 1/100 is the second list."""
-import os, sys, gzip, pickle, collections, csv, json, math
+import os, re, sys, gzip, pickle, collections, csv, json, math
 import numpy as np
 from scipy.stats import beta as _beta
 from scipy.special import gammaln
@@ -141,27 +141,39 @@ class K5:
         return self.test(s)
 
 # ---------------- general corpus ----------------
-# (new, 12-26) Two gaps in the general corpus's tables (tenth build), handled here until its build is fixed:
-# - English and French: the tokenizer splits clitics at the apostrophe, and the tables mark English s, t, re, d, ll, m
-#   and French j, jusqu, puisqu as content words. They stand for auxiliaries, the negation, the possessive, a pronoun,
-#   a preposition and a conjunction (it's, don't, you're, I'd, I'll, I'm; j'ai, jusqu'à, puisqu'il), which step 2.2
-#   sets aside by part of speech: set aside here.
-# - German: seven frequent words have no row, though word_forms_de counts them (mit 750,531 uses): mit, selbst, fort,
-#   sport, einst, verheiratet, suedwesten (found by lemmatizing the 3,000 most frequent forms of word_forms_<lang> and
-#   looking each up; English and French have no such gap but words of other languages). mit is a preposition and is
-#   set aside; the other six get no general rate, so K1 is "cannot tell" for them.
-SETASIDE_EXTRA = {'en': {'s', 't', 're', 'd', 'll', 'm'}, 'fr': {'j', 'jusqu', 'puisqu'}, 'de': {'mit'}}
-NO_RATE = {'de': {'selbst', 'fort', 'sport', 'einst', 'verheiratet', 'südwesten'}}
+# (new, 12-26) English, French and German rates come from general_rates.py: the general corpus's own counts per word form,
+# filed under the base's dictionary forms, so that both sides of every comparison file a word the same way (German oft
+# stood under Ofen, machen under mach). Japanese: the general corpus's table.
+# Set aside besides the function words: the English clitic letters (it's, don't, you're, I'd, I'll, I'm), which the
+# general corpus's tokenizer cuts off and counts as content words.
+SETASIDE_EXTRA = {'en': {'s', 't', 're', 'd', 'll', 'm'}}
+LATIN = re.compile(r'[A-Za-zÀ-ÿ]+')
 def load_gc(L):
     t = {}; tot = collections.Counter()
-    for r in csv.DictReader(open(os.path.join(C.GC, f'general_corpus_{L}.tsv'), encoding='utf-8'), delimiter='\t'):
-        rate = float(r['rate_per_million'] or 0); w = r['word']; tot[w] += rate
+    own = L != 'ja'
+    f = C.p('steps35', f'general_rates_{L}.tsv') if own else os.path.join(C.GC, 'general_corpus_ja.tsv')
+    for r in csv.DictReader(open(f, encoding='utf-8'), delimiter='\t'):
+        rate = float(r['rate_per_million'] or 0); w = r['word']
+        if L == 'ja' and LATIN.fullmatch(w): w = w.upper()          # (12-27) as ja_fixes.py files them: TRADE for Trade and trade
+        tot[w] += rate
         if w not in t or rate > t[w][0]:
             t[w] = (rate, r['everyday_level'], r['function_word'] == 'yes')
     out = {w: (tot[w],) + v[1:] for w, v in t.items()}
     for w in SETASIDE_EXTRA.get(L, ()): out[w] = (out.get(w, (0, 'cannot tell'))[0], out.get(w, (0, 'cannot tell', False))[1], True)
-    for w in NO_RATE.get(L, ()): out[w] = (None, 'cannot tell', False)
     return out
+# (new, 12-26) No keywords, so not counted among the words with a content meaning (rulebook 5.9a: "Interjections and other
+# onomatopoeia are not keywords"): the interjections, cries and noises sounds.py lists, and single letters.
+def load_sounds(L):
+    f = C.p('manifest', f'sounds_{L}.tsv')
+    return {r['word'] for r in csv.DictReader(open(f, encoding='utf-8'), delimiter='\t')}
+LETTER = re.compile(r'[A-Za-zà-öø-ÿœßа-я]|[\u3041-\u3096\u30a1-\u30fa][ーっッゃゅょャュョぁぃぅぇぉァィゥェォ]*')
+
+_CT = {}
+def content(L, w):
+    """Lang.content without the counts (mirrors.py, rescue.py)"""
+    if L not in _CT: _CT[L] = (load_gc(L), load_sounds(L))
+    gc, so = _CT[L]
+    return bool(w) and not isname(w) and not gc.get(w, (0, '', False))[2] and w not in so and not LETTER.fullmatch(w)
 
 # ---------------- the counts of one language ----------------
 class Lang:
@@ -169,7 +181,7 @@ class Lang:
         self.L = L
         d = pickle.load(gzip.open(C.p('steps35', f'corpus_{L}.pkl.gz')))
         self.games = d['games']; self.load_stat = d['stat']; recs = d['recs']
-        self.GC = load_gc(L)
+        self.GC = load_gc(L); self.SOUNDS = load_sounds(L)
         o = pickle.load(gzip.open(os.environ.get('OTHERS_COUNTS') or C.p('others', 'counts.pkl.gz')))[L]
         self.OTH = {fr: c for fr, (c, n) in o.items() if n}
         self.O = collections.Counter()
@@ -211,7 +223,7 @@ class Lang:
         r = self.GC.get(w, (0, 'absent', False))[0]
         return r if r is not None else float('nan')
     def level(self, w): return self.GC.get(w, (0, 'absent', False))[1]
-    def setaside(self, w): return self.GC.get(w, (0, '', False))[2]
+    def setaside(self, w): return self.GC.get(w, (0, '', False))[2] or w in self.SOUNDS or bool(LETTER.fullmatch(w))
     def content(self, w): return bool(w) and not isname(w) and not self.setaside(w)
     # K5 comparisons
     def k5(self, kind, T):

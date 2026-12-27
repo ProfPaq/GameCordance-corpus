@@ -16,7 +16,9 @@ Passes, on tokens whose written form has no kanji:
 2. Split compounds: two or three neighbouring kana tokens, written together, whose joined kana is the reading of a
    word of two or more kanji (written in kanji in >= 2 groups) become that word, with >= 2 votes.
 3. Homophones: a token takes another word with the same reading (or read as the token is written) that fits its kana,
-   with >= 2 votes, more than the token's own word, and no tie. Auxiliaries and particles (UniDic 助動詞, 助詞) are
+   with >= 2 votes, more than the token's own word, and no tie. (new, 12-26) Also a word one of whose inflected forms is
+   written like the token (つかっ is 使う as well as 浸かる, かて 勝つ as well as 糅る): the dictionary of the kana tagger lists
+   them. Names the games write in katakana (inputs/ja_katakana_names.tsv, speakers, and joinnames.py) are left alone. Auxiliaries and particles (UniDic 助動詞, 助詞) are
    left alone (added 12-26 after the check: the negative ない of 見ない had been relabelled 無い, 10,968 times). Not candidates: the same kanji with other okurigana,
    and words sharing main translations in two languages; near-synonyms tied with each other: the one written in kanji
    in more groups.
@@ -119,6 +121,18 @@ def fits(surface, r):
     s = kata(surface)
     if s and r and s[0] != r[0] and VOICED.get(s[0]) == r[0]: s = r[0] + s[1:]
     return s == r or (len(r) >= 2 and s.startswith(r[:-1]) and len(s) <= len(r) + 2)
+# (new, 12-26) every word a kana spelling can stand for, inflected forms too (kanatag/make_dict.py)
+FORMS = collections.defaultdict(set)
+with open(C.p('kanatag', 'dict.tsv'), encoding='utf-8') as fh:
+    for l in fh:
+        r = l.split('\t')
+        if not KAN.search(r[0]) and KAN.search(r[4]) and KU.get(JID.get(r[4]), 0) >= 2: FORMS[r[0]].add(JID[r[4]])
+import csv, joinnames
+PLAIN = re.compile(r'^[\u30a1-\u30fa\u30fc]{2,}$')
+GAMENAME = {r['word'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'ja_katakana_names.tsv'), encoding='utf-8'), delimiter='\t') if r['speaker'] == '1'}
+GAMENAME |= {x for v in joinnames.NAMES.values() for x in v.get('ja', ()) if PLAIN.match(x)}
+from ja_kata import NOT_NAMES
+GAMENAME -= set(SPELL) | NOT_NAMES
 t2s = OpenCC('t2s')
 JP2S = dict(zip('気巣仮鉄竜歩沢浜黒図応戦単弾獣蔵拡関発売読楽薬様権鉱粋砕帯霊険験銭対斉剤済営栄労実処総臓脳悩絵縁継続緑縄鳴塩層歳児揺稲乗剣検伝転軽経圧囲壊拠挙価巻涙焼暁蛍覚観歓勧収従渋獲穫広両満闘亀県変芸亜悪圏渓隠穏曽姫郷聴徳髪抜仏辺弁舗黙訳瀬頼覧隣塁譲醸錠壌',
                 '气巢假铁龙步泽滨黑图应战单弹兽藏扩关发卖读乐药样权矿粹碎带灵险验钱对齐剂济营荣劳实处总脏脑恼绘缘继续绿绳鸣盐层岁儿摇稻乘剑检传转轻经压围坏据举价卷泪烧晓萤觉观欢劝收从涩获获广两满斗龟县变艺亚恶圈溪隐稳曾姬乡听德发拔佛边辩铺默译濑赖览邻垒让酿锭壤'))
@@ -214,10 +228,11 @@ def decide_game(g, ja, tgt, M):
             ws = WORD[w]
             if i in used or not s or KAN.search(s) or '〈' in ws or ws in FUNC['ja']: continue
             if toks[i][2] in ('助動詞', '助詞'): continue   # auxiliaries and particles are not misread words (見ない is not 無い)
-            pool = (same[read[w]] if w in read else set()) | same.get(kata(s), set())
+            if s == ws and s in GAMENAME: continue
+            pool = {k for k in (same[read[w]] if w in read else set()) | same.get(kata(s), set()) if fits(s, read[k])} | FORMS.get(s, set())
             cands = [k for k in pool if k != w and KU.get(k, 0) >= 2
                      and not (KAN.search(ws) and set(KAN.findall(WORD[k])) == set(KAN.findall(ws)))
-                     and not near(w, k) and fits(s, read[k])]
+                     and not near(w, k)]
             if not cands: continue
             uf = len(read.get(w) or kata(s)) >= 3
             own = votes(w, [i], uf, w)[0]

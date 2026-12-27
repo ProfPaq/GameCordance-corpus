@@ -42,7 +42,7 @@ M = pickle.load(gzip.open(os.path.join(OUT, 'mirrors.pkl.gz')))
 CAND, WU, OCC, OCCU, GAMES = M['CAND'], M['WU'], M['occ'], M['occu'], M['games']
 RES = {X: pickle.load(gzip.open(os.path.join(OUT, f'rescue_{X}.pkl.gz'))) for X in LANGS}
 GC = {X: R.load_gc(X) for X in LANGS}
-def content(X, w): return bool(w) and not R.isname(w) and not GC[X].get(w, (0, '', False))[2]
+content = R.content
 inv = {L: collections.defaultdict(set) for L in TL}
 for L in TL:
     for w, d in CAND[L].items():

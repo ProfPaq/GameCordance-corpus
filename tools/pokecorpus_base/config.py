@@ -43,3 +43,14 @@ def tr_usable(langrec, lang):
     """Is a message's English, French or German text written in that language (langid.py)? Korean is not checked."""
     if lang == 'ko': return True
     return bool(langrec) and langrec[1].get(lang) == 'own'
+
+_RESTORED = None
+def restored(mid, lang, text):
+    """(new, 12-26) The words a deliberately garbled line stands for (Scarlet and Violet's AI professor, the page of the
+    Scarlet/Violet Book with blots), from inputs/restored_lines.tsv; any other line unchanged."""
+    global _RESTORED
+    if _RESTORED is None:
+        import csv
+        _RESTORED = {(r['message_id'], r['lang']): r['text'] for r in
+                     csv.DictReader(open(os.path.join(HERE, 'inputs', 'restored_lines.tsv'), encoding='utf-8'), delimiter='\t')}
+    return _RESTORED.get((mid, 'ja' if lang.startswith('ja') else lang), text)

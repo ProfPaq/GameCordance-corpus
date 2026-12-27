@@ -3,6 +3,14 @@ line). PokéCorpus files hold lines in other languages: foreign visitors who spe
 (Platinum pt.143.52: English in the Japanese game, French in the English one), the foreign-language Pokédex of
 Diamond/Pearl to HeartGold/SoulSilver (the same English, French, German, Italian and Spanish entries in every file),
 untranslated Japanese left in a translation's file, and placeholders ("Goal dummy text").
+(new, 12-26) Two more passes over texts that stand unchanged in the English, French and German files, where the function
+words of a single line often decide nothing (325 of the 493 Italian Pokédex entries had stayed "own", and their words
+were counted as English, French and German):
+- a text unit (one file of one game) whose lines are the same in all three files is a file in one language: every line
+  of it gets the language most of its decided lines have (the foreign-language Pokédex, 18 units);
+- any other line that is the same in two of the files, four words or more, gets the language lingua gives with a
+  probability of 0.9 or more (the five-language sample entries of Diamond and Pearl, battle greetings in other languages).
+Lines that mix languages on purpose (Lt. Surge's French English) differ between the files and stay "own".
 Each version of a message gets one status:
   own              written in the file's language
   cjk-script       a translation's file holds Japanese or Chinese text (mostly kana or Chinese characters)
@@ -55,8 +63,41 @@ def detect(text):
     return l1, (n1 >= 2 and n2 == 0) or (n1 >= 3 and n1 >= 3 * n2)
 games = [g for g in C.ORDER if os.path.exists(C.p('messages', f'{g}.pkl.gz'))]
 stats = collections.Counter()
+_lingua = None
+def lingua(text):
+    """(language, probability) among English, French, German, Spanish and Italian."""
+    global _lingua
+    if _lingua is None:
+        from lingua import Language as X, LanguageDetectorBuilder
+        names = {'en': X.ENGLISH, 'fr': X.FRENCH, 'de': X.GERMAN, 'es': X.SPANISH, 'it': X.ITALIAN}
+        _lingua = (LanguageDetectorBuilder.from_languages(*names.values()).with_preloaded_language_models().build(), {v: k for k, v in names.items()})
+    det, back = _lingua
+    v = det.compute_language_confidence_values(' '.join(LAT.findall(text)))[0]
+    return back[v.language], v.value
+def same_text_pass(g, out, rows):
+    """The two passes of 12-26 over the lines that are the same in several files. rows: (uid, unit, {lang: clean text})."""
+    units = collections.defaultdict(list)
+    for uid, unit, clean in rows: units[unit].append((uid, clean))
+    for unit, us in units.items():
+        long_ = [(u, c) for u, c in us if all(c.get(l) for l in ('en', 'fr', 'de')) and len([w for w in LAT.findall(c['en']) if len(w) >= 2]) >= 4]
+        same = [(u, c) for u, c in long_ if c['en'] == c['fr'] == c['de']]
+        whole = None
+        if len(same) >= 50 and len(same) >= 0.8 * len(long_):
+            d = collections.Counter(x for x, ok in (detect(c['en']) for u, c in same) if ok)
+            if d and sum(d.values()) >= 0.3 * len(same) and d.most_common(1)[0][1] >= 0.8 * sum(d.values()): whole = d.most_common(1)[0][0]
+        for uid, c in us:
+            ver = out[uid][1]
+            for l in ('en', 'fr', 'de'):
+                if ver.get(l) not in ('own',) and not (whole and ver.get(l, '').startswith('foreign:')): continue
+                if whole:
+                    ver[l] = 'own' if whole == l else f'foreign:{whole}'
+                    out[uid] = (whole, ver) if 'own' not in (ver.get('ja'), ver.get('ja-Hrkt')) else out[uid]
+                    continue
+                if not any(c.get(o) == c[l] for o in ('en', 'fr', 'de') if o != l) or len([w for w in LAT.findall(c[l]) if len(w) >= 2]) < 4: continue
+                x, p = lingua(c[l])
+                if x != l and p >= 0.9: ver[l] = f'foreign:{x}'
 for g in games:
-    out = {}
+    out = {}; rows = []
     for uid, mid, stem, row, t in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz'))):
         ver = {}
         clean = {l: F.clean(preclean(t[l])) for l in ('ja', 'ja-Hrkt', 'en', 'fr', 'de') if t.get(l)}
@@ -79,6 +120,9 @@ for g in games:
             s = ver.get(jk, 'own')
             orig = 'ja' if s == 'own' else (s.split(':')[1] if s.startswith('foreign:') else ('ja' if s == 'latin' else 'ja?'))
         out[uid] = (orig, ver)
+        rows.append((uid, mid.rsplit('.', 1)[0], clean))
+    same_text_pass(g, out, rows)
+    for uid, (orig, ver) in out.items():
         stats[(g, 'orig ' + orig)] += 1
         for l, s in ver.items():
             if s != 'own': stats[(g, f'{l} {s}')] += 1

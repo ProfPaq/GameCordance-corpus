@@ -8,6 +8,14 @@ away from a sentence start or in capitals, Japanese in 「」 or 『』. The nam
 Type compounds: "Fire-type move" / "capacité de type Feu" / "Feuer-Attacke" / "ほのおタイプの わざ" -> one word,
 and the same for "... Pokémon" and for the bare type ("Fire-type", "de type Feu", "Typ Feuer", "ほのおタイプ").
 
+(new, 12-26) Two gaps closed, found by reading the words used only once in the franchise, where 280 to 367 Pokémon
+names per language stood beside the same name joined ("typhlosion" and "typhlosion〈pokémon〉"):
+- A Pokémon name that is no ordinary word of the language (all but ORDINARY) counts as the name wherever it is written,
+  also at the start of a sentence and when no other language names it ("Typhlosion obscures itself ...", Bulbizarre in a
+  French joke); English and German also with a plural or genitive -s (two Bidoofs).
+- Any other name needs no mark when its line is the name alone in one language and another language names the same thing
+  (item lists), or when it is no word of the language (general corpus and wordfreq) and another language names it.
+
 hits(v) -> {lang: [(start, end, token)]} on freq.clean(text). Tokens carry a kind marker: "hyperstrahl〈move〉".
 TOKEN_INFO[token] = (kind, English name) for the lists."""
 import csv, re, collections, unicodedata
@@ -25,6 +33,38 @@ for kind, (fn, col) in KIND_FILES.items():
 EN = {e: sorted(v.get('en', {''}))[0] for e, v in NAMES.items()}
 # a few names that are ordinary words in a language and never a name in Pokédex or move text
 SKIP = {'ja': {'ポケモン'}, 'en': set(), 'fr': set(), 'de': set()}
+
+# (new, 12-26) Pokémon names that are also ordinary words (or first names, surnames, places) of the language: they need
+# the marks below. English: from the general corpus's word forms (written without a capital); French, German, Japanese:
+# from the general corpus, and for Japanese the JMdict headwords.
+ORDINARY = {
+    'en': {'aron', 'ditto', 'durant', 'electrode', 'gloom', 'golem', 'haunter', 'kabuto', 'klang', 'mew', 'persian', 'scraggy',
+           'slaking', 'seaking', 'abra'},
+    'fr': {'abo', 'clic', 'frison', 'mélo', 'spectrum', 'tic', 'électrode'},
+    'de': {'ditto', 'griffel', 'endivie', 'eisenhand', 'eisenhals', 'eisenkrieger', 'eisenbündel', 'eisenfalter', 'eisendorn',
+           'eisenblatt', 'eisenfels', 'eisenhaupt', 'eisenrad'},
+    'ja': {'クラブ', 'コイル', 'ゴースト', 'ゴーリキー', 'サンダー', 'サンダース', 'サンド', 'ストライク', 'スリープ', 'ブルー',
+           'ブースター', 'ポリゴン', 'ラッキー', 'ヒトカゲ', 'リザード', 'ゼニガメ', 'コクーン', 'ポッポ', 'ピクシー', 'プリン',
+           'ラフレシア', 'パラス', 'ギャロップ', 'カモネギ', 'ドードー', 'ジュゴン', 'ゴース', 'スリーパー', 'タマタマ', 'カラカラ',
+           'ガラガラ', 'イーブイ', 'フリーザー', 'ファイヤー', 'ベイリーフ', 'ホーホー', 'アンノーン', 'オクタン', 'ドンファン',
+           'バルキー', 'レントラー', 'ゴンベ', 'フェローチェ', 'ソーナノ', 'ソーナンス'}}
+_WORDS = {}
+def _known(lang):
+    """Words of the language: the general corpus's words with a rate, and (not Japanese) wordfreq's."""
+    if lang not in _WORDS:
+        import config as C
+        ws = {r['word'] for r in csv.DictReader(open(os.path.join(C.GC, f'general_corpus_{lang}.tsv'), encoding='utf-8'), delimiter='\t')}
+        if lang != 'ja':
+            from wordfreq import get_frequency_dict
+            ws |= set(get_frequency_dict(lang, wordlist='best'))
+        _WORDS[lang] = ws
+    return _WORDS[lang]
+_NOWORD = {}
+def noword(lang, name):
+    """Is a one-word name no word of the language? (Names of several words are told by their marks only.)"""
+    k = (lang, name)
+    if k not in _NOWORD: _NOWORD[k] = bool(re.fullmatch(r"[^\W\d_]+", name)) and name not in _known(lang)
+    return _NOWORD[k]
 
 def _canon(kind, e, lang):
     s = sorted(NAMES[(kind, e)][lang])[0] if NAMES[(kind, e)].get(lang) else EN[(kind, e)]
@@ -46,6 +86,19 @@ for lang in ('en', 'fr', 'de', 'ja'):
     else:
         _rx[lang] = re.compile(r'(?<![\w\-’\'])(?:' + body + r')(?![\w\-])', re.I)
     _lookup[lang] = look
+# (new, 12-26) Pokémon names that are no ordinary words, by themselves enough to count as the name
+_SURE, _sure_rx = {}, {}
+for lang in ('en', 'fr', 'de', 'ja'):
+    sure = {}
+    for (kind, e), v in NAMES.items():
+        if kind != 'pokémon': continue
+        for s in v.get(lang, ()):
+            k = s if lang == 'ja' else s.lower()
+            if len(k) >= (2 if lang == 'ja' else 3) and k not in ORDINARY[lang] and not (lang == 'ja' and len(k) < 3): sure[k] = (kind, e)
+    _SURE[lang] = sure
+    body = '|'.join(re.escape(a) for a in sorted(sure, key=len, reverse=True))
+    if lang == 'ja': _sure_rx[lang] = re.compile(r'(?<![\u30a1-\u30fa\u30fc])(?:' + body + r')(?![\u30a1-\u30fa\u30fc])')
+    else: _sure_rx[lang] = re.compile(r"(?<![\w\-])(" + body + r')' + ('(?:s)?' if lang in ('en', 'de') else '') + r'(?![\w\-])', re.I)
 
 # ---- type compounds
 TYPES = {}
@@ -172,6 +225,12 @@ def hits(v, move=False):
                 start = not before or before[-1] in '.!?…:"“«»('
                 ok = (s[:1].isupper() and not start) or (len(s) > 2 and s.isupper() and s != s.lower())
             if ok: strong |= es if l != 'fr' else {e for e in es if e in en_ents}
+    # (new, 12-26) the line is the name alone; or the name is no word of the language (with another language naming the
+    # same thing, asked below for every name)
+    for l in ('en', 'fr', 'de', 'ja'):
+        for a, b, es in found[l]:
+            s = txt[l][a:b]
+            if not re.search(r'\w', txt[l][:a] + txt[l][b:]) or noword(l, s if l == 'ja' else s.lower()): strong |= es
     ents = {l: {e for _, _, es in found[l] for e in es} & strong for l in txt}
     out = {}
     for l in txt:
@@ -196,6 +255,12 @@ def hits(v, move=False):
             tok = _canon(kind, e, l)
             TOKEN_INFO[tok] = (kind, EN[(kind, e)])
             taken.append((a, b, tok))
+        for m in _sure_rx[l].finditer(txt[l]):   # (new, 12-26)
+            if any(m.start() < y and x < m.end() for x, y, _ in taken): continue
+            kind, e = _SURE[l][m.group() if l == 'ja' else m.group(1).lower().replace('ı', 'i').replace('ſ', 's')]   # re.I matches those two as i and s
+            tok = _canon(kind, e, l)
+            TOKEN_INFO[tok] = (kind, EN[(kind, e)])
+            taken.append((m.start(), m.end(), tok))
         out[l] = sorted(taken)
     return out, txt
 

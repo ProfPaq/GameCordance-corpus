@@ -13,9 +13,10 @@ repository's other games (branch main, corpus/), counted as the PokéCorpus base
     title_titl); Fields of Mistria: Bank, Conversations, Cutscenes, Letters, Quests, and the sentences of Items and
     Museum; Total War: Warhammer I-III: the sentences of Ancillaries, Missions, Diplomacy, Technologies, Character,
     Scripted and Effect.
-Counting as the base: Japanese by toklib.toks_ja (UniDic, katakana runs joined) with kanji compounds whole (JMdict, as
-ja_fixes.py); no kana fix, which needs the aligned translations. English, French, German by toklib.toks_latin and
-forms.py (form counts and capital shares from these texts), then spellings.py. Markup ([[...]], {{...}}, <...>,
+Counting as the base: Japanese by toklib.toks_ja (UniDic and the kana tagger, katakana runs joined) with kanji compounds
+whole (JMdict, as ja_fixes.py); no kana fix, which needs the aligned translations. English, French, German by
+toklib.toks_latin, the base's dictionary forms (forms/<lang>/_map.pkl; forms.py for a word form the base lacks), then
+spellings.py. Markup ([[...]], {{...}}, <...>,
 %n, #(...)) taken out first. A text repeated word for word within a franchise and language counts once.
 A franchise: Dark Souls (1, III), Elden Ring, Final Fantasy XIV, The Legend of Zelda (Tears of the Kingdom), Warcraft,
 Harvest Moon, Kingdom Hearts, Fields of Mistria, Total War: Warhammer (I-III).
@@ -64,7 +65,7 @@ def clean(s): return re.sub(r'\s+', ' ', MARKUP.sub(' ', s or '')).strip()
 def is_sent(s, L):
     if L == 'ja': return len(s) >= 8 and bool(SENT.search(s))
     return len(s.split()) >= 4 and bool(SENT.search(s))
-LANGS = ('ja', 'en', 'fr', 'de')
+LANGS = tuple(sys.argv[1:]) or ('ja', 'en', 'fr', 'de')       # some languages only: the others keep their counts
 texts = {L: collections.defaultdict(dict) for L in LANGS}   # L -> franchise -> {text: game}
 man = []
 for game in sorted(FRANCHISE):
@@ -90,12 +91,11 @@ for game in sorted(FRANCHISE):
     print(game, flush=True)
 # ---- tokens and forms ----
 from jamdict import Jamdict
-jd = Jamdict(); JCACHE = C.p('kana', 'jmdict_cache.pkl')
-jcache = pickle.load(open(JCACHE, 'rb')) if os.path.exists(JCACHE) else {}
+import sqlite3
+_sql = sqlite3.connect(Jamdict().db_file); HEAD = {r[0] for t in ('Kanji', 'Kana') for r in _sql.execute(f'select text from {t}')}
 KANJI = re.compile(r'^[\u4e00-\u9fff々]+$')
-def head(s):
-    if s not in jcache: jcache[s] = bool(jd.lookup(s, strict_lookup=True).entries)
-    return jcache[s]
+LATIN = re.compile(r'[A-Za-zＡ-Ｚａ-ｚÀ-ÿ]'); NOTLATIN = re.compile(r'[\u3041-\u30ff\u4e00-\u9fff]')      # as ja_fixes.py, step 6e
+def head(s): return s in HEAD
 def ja_forms(text):
     toks = toks_ja(text); sf = [t[0] for t in toks]; forms = [t[1] for t in toks]; i = 0
     while i < len(toks):
@@ -109,9 +109,9 @@ def ja_forms(text):
                 for j in idx[1:]: forms[j] = ''
                 i += L; hit = True; break
         if not hit: i += 1
-    return [w for w in forms if w]
-import forms as FM, latin_fixes as LF, spellings as SP
-OUT = {}
+    return [unicodedata.normalize('NFKC', w).upper() if LATIN.search(w) and not NOTLATIN.search(w) else w for w in forms if w]
+import forms as FM, latin_fixes as LF, spellings as SP, hyphens
+OUT = pickle.load(gzip.open(C.p('others', 'counts.pkl.gz'))) if len(LANGS) < 4 else {}
 for L in LANGS:
     OUT[L] = {}
     if L == 'ja':
@@ -131,23 +131,35 @@ for L in LANGS:
         iv, ic = FM.load_word_forms(os.path.join(C.GC, 'word_forms_en.tsv.gz')); kw = {'ing_vocab': iv, 'ing_cap': ic}
     xl = {k: v for k, v in LF.POST.items() if k not in FM.LEMMA_FIX['de']} if L == 'de' else {}
     Fm = FM.Forms(L, cap_share=cap, vocab=vocab, names=set(), extra_surface=LF.EXTRA_SURFACE.get(L, {}), extra_lemma=xl, ing_rule=True, **kw)
+    MAP = pickle.load(open(C.p('forms', L, '_map.pkl'), 'rb')); memo = {}; HY = hyphens.reps(MAP, L)
+    def lem(raw):
+        """(new, 12-26) the base's dictionary form of the word form; for a word form the base does not have, the base's
+        form of what forms.py gives (as general_rates.py), so that every count files a word the same way"""
+        if raw not in memo:
+            if raw in MAP: x = MAP[raw]
+            elif L != 'en' and '-' in raw: a, b = raw.rsplit('-', 1); x = a + '-' + (MAP.get(b) or Fm.lemma(b) or b)
+            else: o = Fm.lemma(raw) or raw; x = MAP.get(o, o)
+            memo[raw] = HY.get(x.replace('-', ''), x) if x else x
+        return memo[raw]
     REF = SP.reference(L, vocab)
     for fr, TT in tok.items():
         c = collections.Counter()
         for s, ts in TT:
             forms = []
             for sfc, raw, pos, flag in ts:
-                lm = Fm.lemma(raw); forms.append(raw if lm is None else lm)
+                forms.append(lem(raw))
             fixes, also = {}, {}
-            SP.apply(L, unicodedata.normalize('NFKC', prenorm(s, L)), ts, forms, fixes, also, Fm.lemma, REF)
+            SP.apply(L, unicodedata.normalize('NFKC', prenorm(s, L)), ts, forms, fixes, also, lem, REF)
             c.update(w for w in forms if w)
-            for ws in also.values(): c.update(ws if isinstance(ws, (list, tuple)) else [ws])
+            for ws in also.values(): c.update(ws.split())
         OUT[L][fr] = (c, sum(c.values())); print(L, fr, len(TT), sum(c.values()), flush=True)
-pickle.dump(jcache, open(JCACHE, 'wb'))
+    del tok, TT, vocab, capn, cap, Fm, REF; texts[L].clear()
 os.makedirs(C.p('others'), exist_ok=True)
 with gzip.open(C.p('others', 'counts.pkl.gz'), 'wb') as fh: pickle.dump(OUT, fh, protocol=5)
-with open(C.p('manifest', 'others.tsv'), 'w', encoding='utf-8') as fh:
-    fh.write('franchise\tgame\tfile\trule\tlanguage\tdistinct_texts_added\n')
+MF = C.p('manifest', 'others.tsv')
+kept = [l for l in open(MF, encoding='utf-8') if l.split('\t')[0] != 'franchise' and l.split('\t')[4] not in LANGS and l.split('\t')[1] != '(all)'] if len(LANGS) < 4 and os.path.exists(MF) else []
+with open(MF, 'w', encoding='utf-8') as fh:
+    fh.write('franchise\tgame\tfile\trule\tlanguage\tdistinct_texts_added\n'); fh.writelines(kept)
     for row in man: fh.write('\t'.join(map(str, row)) + '\n')
-    for L in LANGS:
+    for L in OUT:
         for fr, (c, n) in OUT[L].items(): fh.write(f'{fr}\t(all)\t(all)\ttokens\t{L}\t{n}\n')

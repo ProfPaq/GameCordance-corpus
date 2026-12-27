@@ -26,7 +26,7 @@ d = pickle.load(gzip.open(C.p('steps35', 'corpus_ja.pkl.gz'))); games = d['games
 INFO = {uid: (gi, k, u, ty) for uid, gi, k, u, s, ty, ws, kept in d['recs'] if kept}
 del d
 GC = {L: R.load_gc(L) for L in ('ja',) + TL}
-def content(L, w): return bool(w) and not R.isname(w) and not GC[L].get(w, (0, '', False))[2]
+content = R.content
 # ---- the lines ----
 AL = {}
 for p in ('ja-en', 'ja-fr', 'ja-de', 'en-fr', 'en-de', 'fr-de'):

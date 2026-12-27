@@ -8,6 +8,13 @@ words, decided by the line) and FIX5 (abbreviations, stems; None = not counted),
 FIX5 applies as it stands to Pokédex entries and move descriptions, where it was made; elsewhere only the entries
 latin_fixes.GENERAL and DIGIT name (see there). Joined tokens (names, type compounds, game terms) keep their joined form.
 Then the spelling rules of spellings.py (step 1.7).
+(new, 12-26) What forms.py gets wrong is corrected by inputs/word_forms_<lang>.tsv (wordforms.py): 15,700 word forms that it
+filed under the wrong word or left inflected (German participles, adjectives and compounds, English -ing forms, French
+participles and missing accents). A word form in the table skips latin_fixes.GENERAL, which mended some of the same errors for the
+word it was made for only (funk, drachen). BYLINE: one spelling, two words, decided by the English line (weiß: wissen or white;
+aura: avoir or the aura; rose: rise or the flower). The two count tables of forms.py are taken over lines written in the
+language only (langid.py). build/forms/<lang>/_map.pkl: {word form: dictionary form}, for the general corpus and the other
+franchises (steps35/general_rates.py, others.py).
 Output build/forms/<lang>/<Game>.pkl.gz: {uid: (forms, fixes, also)}: forms[i] is token i's dictionary form ('' = not
 counted); fixes {i: code}: 'remap', 'fix5', 'fix5-drop', 'blasen', 'klauen', 'stutter', 'drawn-out', 'dialect', 'fused';
 also {i: further words} for fused forms (gonna -> go, also 'to')."""
@@ -19,7 +26,9 @@ LANG = sys.argv[1]
 games = [g for g in C.ORDER if os.path.exists(C.p('tok', f'{g}.pkl.gz'))]
 vocab, capn = collections.Counter(), collections.Counter()
 for g in games:
+    lang = pickle.load(gzip.open(C.p('lang', f'{g}.pkl.gz')))
     for uid, rec in pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz'))).items():
+        if not C.tr_usable(lang.get(uid), LANG): continue
         for s, raw, pos, flag in rec.get(LANG, ()):
             if pos: continue
             vocab[raw] += 1; capn[raw] += flag & 1
@@ -31,6 +40,41 @@ if LANG == 'en':
 xl = {k: v for k, v in LF.POST.items() if k not in FM.LEMMA_FIX['de']} if LANG == 'de' else {}
 F = FM.Forms(LANG, cap_share=cap, vocab=vocab, names=LF.NAMES[LANG], extra_surface=LF.EXTRA_SURFACE.get(LANG, {}),
              extra_lemma=xl, ing_rule=True, **kw)
+import wordforms
+lem = wordforms.Lemma(LANG, F)
+def _low(t): return (t or '').lower()
+_KNOW = re.compile(r"\b(?:know\w*|knew|tell|sure|idea|remember\w*|understand|dunno|forg[eo]t\w*|wonder|aware|recall|learn\w*)\b")
+_WHITE = re.compile(r'\b(?:white\w*|pale|snowy|ivory)\b')
+_SKILL = re.compile(r"\b(?:adept\w*|skil\w*|deft\w*|dexter\w*|nimbl\w*|clever\w*|agil\w*|adroit\w*|art\w*|smart\w*|craft\w*|expert\w*|talent\w*|handy|cunning\w*|ingenious\w*|tactful\w*|good (?:at|with)|great (?:at|with)|masterful\w*|proficient\w*)\b")
+_HIGH = re.compile(r'\b(?:high\w*|tall\w*|great\w*|elevated|large\w*|steep\w*|lofty|more|most|extreme\w*)\b')
+_ROSE_BEFORE = {'a', 'red', 'blue', 'white', 'pink', 'black', 'wild', 'golden', 'beautiful', 'single', 'mature', 'the'}
+_ROSE_AFTER = {'colored', 'coloured', 'corsage', 'petal', 'petals', 'garden', 'gardens', 'bush', 'bushes', 'hip', 'hips', 'scent', 'gold', 'incense', 'bouquet', 'se', 'thorn', 'thorns', 'bud'}
+def pokename(raw):
+    """A Pokémon name that is no ordinary word, left apart by joinnames.py because a hyphen or an apostrophe stands next to it (English
+    cuts words at both): the name's token."""
+    k = JN._SURE[LANG].get(raw) or (JN._SURE[LANG].get(raw[:-1]) if raw.endswith('s') and LANG != 'fr' else None)
+    return JN._canon(k[0], k[1], LANG) if k else None
+def byline(raw, flag, t, toks, i):
+    """One spelling, two words: the dictionary form the line decides, or None."""
+    en = _low(t.get('en'))
+    if LANG == 'de':
+        if raw in ('weiß', 'weiss'):
+            if en: return 'weiß' if _WHITE.search(en) and not _KNOW.search(en) else 'wissen' if not _WHITE.search(en) else ('weiß' if flag & 1 else 'wissen')
+            return 'weiß' if flag & 1 and i else 'wissen'
+        if raw == 'geschickt': return 'geschickt' if en and _SKILL.search(en) else 'schicken'
+        # (new, 12-27) Krieg (war) and krieg (get); Liebe (love), ich liebe (I love) and liebe Trainer (dear)
+        if raw == 'krieg': return 'krieg' if re.search(r'\bwars?\b', en) or not en and flag & 1 and i else 'kriegen'
+        if raw == 'liebe' and re.search(r'\bdear', en): return 'lieb'
+        if raw == 'liebe' and flag & 1 and i: return 'liebe'
+    if LANG == 'en' and raw == 'rose' and not flag & 1:
+        prv = toks[i - 1][1] if i else ''; nxt = toks[i + 1][1] if i + 1 < len(toks) else ''
+        return 'rose' if prv in _ROSE_BEFORE or nxt in _ROSE_AFTER else 'rise'
+    if LANG == 'fr':
+        if raw == 'nouvelles': return 'nouvelle' if re.search(r'\bnews\b', en) else 'nouveau'       # (new, 12-27) news, or new
+        if raw in ('aura', 'auras'): return 'aura' if 'aura' in en else 'avoir'
+        if raw in ('blanche', 'blanches'): return 'blanche' if 'whitney' in en or flag & 1 and raw == 'blanche' and not _WHITE.search(en) else 'blanc'
+        if raw in ('élevé', 'élevée', 'élevés', 'élevées', 'elevé', 'elevée', 'elevés'): return 'élever' if en and not _HIGH.search(en) else 'élevé'
+    return None
 FIX5 = LF.FIX5_ALL[LANG]; RL = LF.REMAP_L_ALL.get(LANG, {})
 GEN = LF.GENERAL[LANG]; DIG = LF.DIGIT.get(LANG, {})
 DM = {r['message_id'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'dex_move_lines.tsv'), encoding='utf-8'), delimiter='\t')}
@@ -44,8 +88,10 @@ def after_digit(text, toks):
         if k < 0: out.append(False); continue
         out.append(k > 0 and (text[k - 1].isdigit() or text[k - 1] in '°%')); pos = k + len(s)
     return out
-import spellings as SP
+import spellings as SP, hyphens
 REF = SP.reference(LANG, vocab)
+HY = hyphens.Hyphens(LANG, vocab, lem, (lambda w: SP.verb_pronoun(w, lem, REF)) if LANG == 'fr' else (lambda w: None))
+CAPS_PL = re.compile(r'[A-ZÄÖÜ]{2,}s')
 stats = collections.Counter()
 for g in games:
     MS = pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz')))
@@ -58,19 +104,28 @@ for g in games:
         dexmove = mids[uid] in DM
         digit = None
         if not dexmove and any(x[1] in DIG for x in toks):
-            digit = after_digit(unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(M[uid].get(LANG, ''))), LANG)), toks)
+            digit = after_digit(unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(C.restored(mids[uid], LANG, M[uid].get(LANG, '')))), LANG)), toks)
         for i, (s, raw, pos, flag) in enumerate(toks):
             if pos:   # joined name, type compound or game term
                 forms.append(raw); continue
+            nm = pokename(raw) if len(raw) >= 3 and '-' not in raw else None
+            if nm: forms.append(nm); fixes[i] = 'name'; continue
+            by = byline(raw, flag, M[uid], toks, i)
+            if by is not None:
+                forms.append(by); fixes[i] = 'line'; continue
             if LANG == 'de' and raw == 'klauen' and cap.get(raw, 0) >= 0.5:
                 L = 'klaue'; fixes[i] = 'klauen'
             else:
-                L = F.lemma(raw)
+                L = lem(raw)
                 L = raw if L is None else L
+                if LANG != 'en' and '-' in raw:
+                    h = HY.lemma(raw)
+                    if h != L: L = h; fixes[i] = 'hyphen'
+                if CAPS_PL.fullmatch(s) and L == raw: L = raw[:-1]; fixes[i] = 'plural'     # APs, IDs, TRAINERs
                 if flag & 2: fixes[i] = 'blasen'
             if L in RL:
                 nw, fld, rx = RL[L]
-                if re.search(rx, M[uid].get(fld, ''), re.I if fld == 'en' else 0): L = nw; fixes[i] = 'remap'
+                if re.search(rx, M[uid].get(fld, ''), re.I if fld == 'en' else 0): L = lem(nw) or nw if nw.isalpha() else nw; fixes[i] = 'remap'
             if dexmove:
                 if L in FIX5 and raw in LF.FIX5_ONLY_FROM.get((LANG, L), {raw}):
                     nw = FIX5[L]
@@ -80,15 +135,21 @@ for g in games:
                 nw = DIG[L]
                 if nw is None: L = ''; fixes[i] = 'fix5-drop'
                 else: L = nw; fixes[i] = 'fix5'
-            elif L in GEN and raw not in LF.GENERAL_NOT_FROM.get((LANG, L), ()) and raw in LF.GENERAL_ONLY_FROM.get((LANG, L), {raw}):
+            elif L in GEN and not lem.settled(raw) and raw not in LF.GENERAL_NOT_FROM.get((LANG, L), ()) and raw in LF.GENERAL_ONLY_FROM.get((LANG, L), {raw}):
                 nw = GEN[L]
                 if nw is None: L = ''; fixes[i] = 'fix5-drop'
                 else: L = nw; fixes[i] = 'fix5'
             forms.append(L)
         also = {}
-        SP.apply(LANG, unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(M[uid].get(LANG, ''))), LANG)),
-                 toks, forms, fixes, also, F.lemma, REF)
+        SP.apply(LANG, unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(C.restored(mids[uid], LANG, M[uid].get(LANG, '')))), LANG)),
+                 toks, forms, fixes, also, lem, REF)
+        if HY.REP:
+            for i, L in enumerate(forms):
+                if L in HY.REP and not toks[i][2]: forms[i] = HY(L); fixes.setdefault(i, 'hyphen')
         for c in fixes.values(): stats[c] += 1
         out[uid] = (forms, fixes, also)
-    with gzip.open(C.p('forms', LANG, f'{g}.pkl.gz'), 'wb', compresslevel=3) as fh: pickle.dump(out, fh, protocol=5)
-print(LANG, dict(stats), flush=True)
+    q = C.p('forms', LANG, f'{g}.pkl.gz')
+    with gzip.open(q + '.tmp', 'wb', compresslevel=3) as fh: pickle.dump(out, fh, protocol=5)
+    os.replace(q + '.tmp', q)
+with open(C.p('forms', LANG, '_map.pkl'), 'wb') as fh: pickle.dump({w: HY(HY.lemma(w)) for w in vocab}, fh, protocol=5)
+print(LANG, dict(stats), 'spellings with and without a hyphen joined', len(HY.REP), flush=True)

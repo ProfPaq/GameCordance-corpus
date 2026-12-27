@@ -18,20 +18,24 @@ The scripts in this folder carry out step 1 of the GameCordance method (`drafts/
 
 `run.sh` runs them in order.
 
+**Second build, 12-26.** The user on the first run's count of rare words: "That seems suspicious, though. That could be a case of minor variations of the same word not being grouped that arguably should be, similar to words of the same lemma being counted separately". That was so. Everything marked **(new, second build)** below puts it right.
+
 | Script | Method | What it does |
 |---|---|---|
 | `read_corpus.py` | | Every message of every game. 131 message IDs occur more than once in PokéCorpus; their 135 later rows get `~2`, `~3` (the `uid`). Lines marked as localization tests are left out, as `freq.py` leaves them out. |
 | `langid.py` | 1.1 | The language each version of a message is written in, and the message's original language (see below). |
-| `prep_ja.py` | 1.3 | The Japanese text each message is counted from: kanji reprints, hand respellings. |
+| `prep_ja.py`, `ja_kata.py` | 1.3, 1.7 | The Japanese text each message is counted from: kanji reprints, hand respellings, speech written in katakana. |
+| `kanatag/train.sh` | 1.3 | (new, second build) The kana tagger: reads the words of text written in kana (its own `README.md`). |
 | `tokenize_game.py` | 1.1, 1.5, 1.7 | Tokens in Japanese, English, French, German and Korean. |
-| `lemmatize.py`, `spellings.py` | 1.4, 1.7 | Dictionary forms of English, French and German; spellings under the word they stand for. |
+| `lemmatize.py`, `wordforms.py`, `spellings.py`, `apostrophes.py`, `hyphens.py` | 1.4, 1.7 | Dictionary forms of English, French and German; spellings under the word they stand for. |
 | `reprints.py` | 1.1 | Reprint groups. |
+| `kinds.py` | 3 | The kind of text of every message, and the story-and-lore flag of rulebook 5.9a. |
 | `align.py` | 1.1 | Word alignment, both directions combined. |
 | `kana_fix.py` | 1.2, 1.3 | Misread kana, decided by the other languages. |
 | `ja_fixes.py` | 1.3–1.6 | The later fixes of the type keyness work, kanji compounds, split readings. |
 | `check_kana.py` | 1.3 | The list of corrections to read. |
+| `sounds.py` | 2.2 | (new, second build) Interjections, cries and noises, which are no keywords (rulebook 5.9a). |
 | `tables.py` | | The tables. |
-| `kinds.py` | 3 | (added 12-26, for steps 3–5) The kind of text of every message, and the story-and-lore flag of rulebook 5.9a. |
 
 Steps 3–5, run on these tables on 12-26, are in `steps35/` (its own `README.md`).
 
@@ -47,9 +51,26 @@ Rules made by the user are in the rulebook (`rules/rulebook.md` in the project, 
 - **Words in Japanese, Chinese or Korean script inside an English, French or German line (new)** are not tokens of that language.
 - Only versions with status `own` are aligned and used as evidence for the kana fix. The tables keep every version with its status, so that counts can leave the others out.
 
+### Words written in more than one way (new, second build)
+
+| What was counted apart | Example | Where it is put right |
+|---|---|---|
+| Japanese words in kana, cut in pieces or read as another word | さいきょう (*saikyō*) as 際 + 今日, now 最強; つかった (*tsukatta*) as 浸かる, now 使う | `kanatag/`, `kana_fix.py`, `ja_fixes.py` |
+| Names in katakana, read as the plant or thing of that name | ミアレ (Lumiose) as 御生, アララギ (Juniper) as 蘭 | `kanatag/tables` |
+| Robots, ghosts and foreigners who speak in katakana | スベテ, ウレシイ | `ja_kata.py` |
+| Wrong or missing dictionary forms | German *oft* under *Ofen*, *machen* under *mach*; English *fishing* apart from *fish*; French *baissée* | `inputs/word_forms_<lang>.tsv` through `wordforms.py`; how they were made: `word_forms/README.md` |
+| Misspellings, dialect, accents, lisps, drawn-out and broken-off words | *mornin'*, *thizzz*, *whaaat*, French-accented German *abär*, カ…カセキ | `spellings.py`, `inputs/spelling_variants.tsv`; `ja_fixes.py` for Japanese |
+| Compounds spelled with and without a hyphen; words spelled out in syllables or letters | German *Link-Tausch* and *Linktausch*, French *rendez-vous* and *rendezvous*; *su-per*, *h-e-l-l-o* | `hyphens.py` (French, German), `spellings.py` (English) |
+| Words with an apostrophe, cut in two | *o'clock*, *aujourd'hui*, *Ch'ing* | `apostrophes.py` |
+| Words cut at the end of a line or by a code | *expe-/rience*, *Dresseu[r/se]* | `toklib.py`, `inputs/line_breaks.tsv` |
+| Lines in a language the game does not speak there | English lines in the French file | `langid.py`, `inputs/restored_lines.tsv` |
+| Lists of names inside dialogue files | the six nicknames of every Stadium 2 trainer | `kinds.py`, rule 5 |
+
+Interjections, cries and noises are left as they are spelled, but `sounds.py` lists them, and steps 3–5 set them aside: rulebook 5.9a, "Interjections and other onomatopoeia are not keywords".
+
 ### Tokens and joined words (1.1, 1.5)
 
-As the type keyness builders count them (`rebuild5.py`, `align_prep.py`), on all text: `freq.clean`; line-break hyphens repaired; official move, ability, item and Pokémon names, type compounds and the 11 game terms joined into one token in all four languages (`joinnames.py`; rulebook 5.9a, 12-20 and 12-22); Japanese by `tokens_ja` (UniDic, katakana runs joined); French and German hyphenated words whole, English *Mega* + a capitalized word one term (rulebook 5.9a, 12-20); German noun *Blasen* apart from the verb *blasen*. Korean: Kiwi, content words only, as `ko_prep.py`.
+As the type keyness builders count them (`rebuild5.py`, `align_prep.py`), on all text: `freq.clean`; line-break hyphens repaired; official move, ability, item and Pokémon names, type compounds and the 11 game terms joined into one token in all four languages (`joinnames.py`; rulebook 5.9a, 12-20 and 12-22); Japanese by `tokens_ja` (UniDic, katakana runs joined), the words written in kana by the kana tagger (`kanatag/`, second build); French and German hyphenated words whole, English *Mega* + a capitalized word one term (rulebook 5.9a, 12-20); German noun *Blasen* apart from the verb *blasen*. Korean: Kiwi, content words only, as `ko_prep.py`.
 
 ### Japanese corrections (1.2, 1.3, 1.5, 1.6)
 
@@ -62,7 +83,12 @@ In this order:
 4b. **The fixes from the check of 12-26 (new)** (`ja_fixes.check26`): the check of step 1.3 on all of PokéCorpus. Corrections put back where they were wrong in every line read (分ける → 訳, 負ける → 敗, 離す → 放す and eight more), or in the lines a rule picks out (ように kept as 様, not 用; じぶんじしん as 自身, not 自信; はじめた as 始める); and joins made whole (し + てんのう → 四天王, the Elite Four; と + しょ + かん → 図書館; かい + せん → 回戦 in the Battle Dome; すな + じごく → 砂 + 地獄). UniDic files 帰る (*kaeru*, go home) under 返る, so a kana かえる relabelled 返る is left as it is. Names the games write in katakana are put back wherever the kana fix relabelled them as words, also where Korean agreed (the Korean names translate them: テンガン Mt. Coronet is 천관산, トバリ Veilstone is 장막시티): テンガン, トバリ, イッシュ (Unova), エイチ (Lake Acuity), イワヤマ (Rock Tunnel), ノゾミ, ヒガシ, マイル.
 5. **The hand rules of 12-22** (`kana_hand.py`).
 6. **Dictionary-form corrections** (`rebuild5.py`): SURF_JA for every token; REMAP_JA and MERGE_JA for tokens written in kana only **(new: the type keyness work applied them whatever the spelling; a word the game writes in kanji is read from its kanji)**.
-7. **Kanji compounds whole** (rulebook 5.9a, 12-22; `compound_join.py`): two or three neighbouring tokens written all in kanji whose joined spelling is a JMdict headword.
+7. **Kanji compounds whole** (rulebook 5.9a, 12-22; `compound_join.py`): two or three neighbouring tokens written all in kanji whose joined spelling is a JMdict headword. **(new, second build)** The same compound written in kana counts as the lines with kanji write it, so that both spellings file under one word: じてんしゃ (*jitensha*) as 自転車, but わたしたち (*watashi-tachi*, we), おかね (*okane*, money) and ギンガだん (*Ginga-dan*, Team Galactic) as two words, because those lines write 私たち, お金 and ギンガ団 more often than 私達, 御金 and 銀河団. A compound that no line with kanji has is joined, unless a part of it is お/ご, たち, ら, さま or ども.
+7a. **Words cut in pieces (new, second build)**: two to four neighbouring kana tokens, none of them a particle, an auxiliary or a verb like する, whose joined kana (five letters or more) spells a word that the lines with kanji have whole: かんがえ + なおす → 考え直す (*kangaenaosu*, reconsider), じつりょく + しゃ → 実力者 (*jitsuryokusha*).
+7b. **Broken-off words (new, second build)**: one or two letters that the next word begins with, standing alone before a pause (カ…カセキ), are no word of their own.
+7c. **The hand tables of the kana tagger (new, second build)** (`kanatag/tables`), once more at the end, for what the kana fix or the fallback of the tokenizer brought back.
+7d. **Cries (new, second build)**: where the English line is nothing but cries (`sounds.py`), a run of kana stays as written: ぶももっ (*bumomo*, "Bumomo!") has no 桃 (*momo*, peach) in it.
+7e. **Words in Latin letters (new, second build)** count as one word whatever their case and width (Trade, TRADE).
 8. **Split readings under both words** (rulebook 5.9a, 12-22): the four lines found in the check of 12-22.
 
 ### English, French and German dictionary forms (1.4)
@@ -71,9 +97,11 @@ In this order:
 
 **FIX5 outside Pokédex entries and move descriptions (new).** FIX5 was made from the Pokédex and move lists, and on all text it misfires: English *f* → *fahrenheit* in "B F" and in the copyright line, *ski* → *sky* in "ski slopes", *rug* → *rugged* for Pokopia's rugs; French *porte* → *porter* for "la porte" (the door), *tenue* → *tenir* for clothes, *donnees* → *donner* for "CENTRE DE DONNEES"; German *d* dropped in "JOHN D KRAFT", *v* → *volt* in the name-entry alphabet, *raub* → *rauben* for the noun, *ränke* → *ranke*. So FIX5 applies as it stands to Pokédex entries and move descriptions only (with *ski* → *sky* only from *skies* and *rug* → *rugged* only from *rugged*). Elsewhere only the entries in `latin_fixes.GENERAL` apply (stat abbreviations, region genitives, inflected forms the lemmatizer leaves, lemmatizer artefacts), and the ordinal and unit fragments in `latin_fixes.DIGIT` apply only right after a digit (1st, 2e, 10°F, 10%iger).
 
+**One word, one dictionary form (new, second build).** Inflected forms of one word that went to two words, and dictionary forms that are no words, are put right in `inputs/word_forms_<lang>.tsv` (`word_forms/cons6.py`): *spéciale* counts under *spécial*, *bunte* under *bunt*, *shelves* under *shelf*. Three German and French spellings stand for two words each and are decided by the English line: *Krieg* (war) or *kriegen* (to get), *Liebe*, *lieb* or *lieben*, *nouvelles* (news) or *nouveau* (new).
+
 ### Spellings (1.7)
 
-Rulebook 5.9a (12-08): misspellings, dialect spellings and drawn-out words count under the standard spelling, fused forms are split into their words, *ain't* and invented-language words stay as written. `spellings.py` **(new)**: stutters (*W-w-what*, *J-je*, *I-ich*), drawn-out words (*whaaat*, *trooop*, *gaaanz*), English *-in'* for *-ing*, *'em*, *ya*, *'cause*, *cuz*, German *nich*, *nix*, *is*, *nen* (under their dictionary forms *nicht*, *nichts*, *sein*, *ein*; 12-26: *is* and *nen* had been counted under *ist* and *einen*), French *p'tit*, and the English fused forms *gonna*, *wanna*, *gotta*, *kinda*, *sorta*, *outta*, *lemme*, *gimme*, *dunno*, *c'mon*, *y'all*. Japanese drawn-out kana are already filed under their word by UniDic (すごーい → 凄い).
+Rulebook 5.9a (12-08): misspellings, dialect spellings and drawn-out words count under the standard spelling, fused forms are split into their words, *ain't* and invented-language words stay as written. `spellings.py` **(new)**: stutters (*W-w-what*, *J-je*, *I-ich*), drawn-out words (*whaaat*, *trooop*, *gaaanz*), English *-in'* for *-ing*, *'em*, *ya*, *'cause*, *cuz*, German *nich*, *nix*, *is*, *nen* (under their dictionary forms *nicht*, *nichts*, *sein*, *ein*; 12-26: *is* and *nen* had been counted under *ist* and *einen*), French *p'tit*, and the English fused forms *gonna*, *wanna*, *gotta*, *kinda*, *sorta*, *outta*, *lemme*, *gimme*, *dunno*, *c'mon*, *y'all*. Japanese drawn-out speech is read by the kana tagger (すっごーい → 凄い, しまーす → します; second build). **(new, second build)** English words spelled out in syllables or letters (*PER-FECT*, *H-e-l-l-o*) are one word; French verb + pronoun forms (*laisse-moi*) are the verb and the pronoun (rulebook 5.9a, 12-26: "Agreed."). French and German compounds that the games spell with and without a hyphen count under the spelling they use more (*Link-Tausch* 125 times, *Linktausch* 90), and words spelled out in syllables or letters under the word (`hyphens.py`).
 
 ### Reprint groups
 

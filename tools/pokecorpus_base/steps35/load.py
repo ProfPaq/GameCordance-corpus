@@ -24,7 +24,7 @@ import sys, os, gzip, pickle, collections, csv, re, unicodedata
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import config as C, freq as F
 from toklib import preclean
-LANGS = ('ja', 'en', 'fr', 'de')
+LANGS = tuple(sys.argv[1:]) or ('ja', 'en', 'fr', 'de')
 COUNTED = {'dex', 'item', 'dialogue', 'description', 'move'}
 STORY = {'dex', 'item', 'dialogue', 'description'}
 INP = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'inputs')

@@ -14,6 +14,10 @@ lines, lore, Pokédex and item descriptions; leave out menus, settings, battle a
    a unit of 500 lines or more where no kind has 70 % keeps the kind of each line ("mixed"). On units held out of
    training, the unit kind was right for 1,554 of 1,593 (97.6 %).
 4. A unit whose lines are mostly not sentences (under 30 % with four words or more and a sentence end) is a names list.
+5. (new, 12-26, found by reading the words used only once in the franchise) A line of a story-and-lore unit that is no text but a label
+   is a name: at most four words (Japanese: 14 characters) and no sentence mark in any of its languages. These are the lists that stand inside
+   a unit of dialogue: the six nicknames of every trainer's team in Stadium 2 (GOLAGE, REMORADY), menu choices, name choices,
+   Pokédex categories (SEED), "no data", N/A.
 
 Kinds: dex, move, item, ability, dialogue, description, names, system, battle. Story and lore: dex, item, dialogue,
 description. Output: <BUILD>/kinds/kinds.pkl.gz {uid: kind}; <BUILD>/manifest/kinds.tsv (one row per unit)."""
@@ -180,6 +184,20 @@ for key, L in UNITS.items():
 print(collections.Counter(KIND.values()), flush=True)
 
 STORY = {'dex', 'item', 'dialogue', 'description'}
+MARK = re.compile(r'[.!?…。！？」～~♪:："”»*]')
+def label(t):
+    seen = False
+    for l in ('en', 'fr', 'de', 'ja'):
+        x = unicodedata.normalize('NFKC', F.clean(preclean(t.get(l) or ''))).strip()
+        if not x: continue
+        seen = True
+        if MARK.search(x) or len(x.split()) > 4 or l == 'ja' and len(x) > 14: return False
+    return seen
+nl = collections.Counter()
+for key, L in UNITS.items():
+    for uid, mid, t in L:
+        if KIND[uid] in STORY and mid not in DM and label(t): nl[KIND[uid]] += 1; KIND[uid] = 'names'
+print('labels inside story-and-lore units', dict(nl), flush=True)
 os.makedirs(C.p('kinds'), exist_ok=True)
 with gzip.open(C.p('kinds', 'kinds.pkl.gz'), 'wb') as fh: pickle.dump({u: str(k) for u, k in KIND.items()}, fh, protocol=5)
 with open(C.p('manifest', 'kinds.tsv'), 'w', encoding='utf-8') as fh:

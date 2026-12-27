@@ -8,12 +8,15 @@
    kana Pokédex entries as its kanji text too, and a line counted from such a "reprint" lost the respellings of the
    kana-only games (225 lines).
 3. The hand respellings of the type keyness work (ja_respell.py), each in its original scope.
+4. (new, 12-26) Speech written in katakana goes to hiragana (ja_kata.py), and lines the game garbles on purpose are read
+   as the words they stand for (inputs/restored_lines.tsv, config.restored()).
 Output build/ja_text/<Game>.pkl.gz: {uid: (text after freq.clean, source, [(rule, count)])}; source is ja, ja-Hrkt or
-reprint:<uid>. build/manifest/ja_prep.tsv: counts per game and rule."""
+reprint:<uid>. build/manifest/ja_prep.tsv: counts per game and rule; ja_katakana.tsv: every kind of rule 4's respelling."""
 import os, re, gzip, pickle, unicodedata, collections, csv
 import config as C
 import freq as F
 import ja_respell as R
+import ja_kata as KT
 from toklib import preclean
 KANA_ONLY = {'RedBlue', 'Yellow', 'GoldSilver', 'Crystal', 'Stadium2', 'RubySapphire', 'Emerald', 'FireRedLeafGreen',
              'DiamondPearl', 'Platinum', 'HeartGoldSoulSilver', 'Ranch', 'Box', 'DreamRadar'}
@@ -34,7 +37,7 @@ for g in games:
             nk = norm(t['ja-Hrkt'])
             if len(nk) >= 6 and nk not in index: index[nk] = (t['ja'], uid)
 print('kana -> kanji index:', len(index), 'texts', flush=True)
-stats = collections.Counter()
+stats, kata, where = collections.Counter(), collections.Counter(), {}
 for g in games:
     out = {}
     for uid, mid, stem, row, t in pickle.load(gzip.open(C.p('messages', f'{g}.pkl.gz'))):
@@ -46,9 +49,12 @@ for g in games:
         if kana:
             hit = index.get(norm(raw))
             if hit: raw, src = hit[0], 'reprint:' + hit[1]; kana = False
-        text = F.clean(preclean(raw))
+        text = F.clean(preclean(C.restored(mid, 'ja', raw)))
         tr = ' '.join(t.get(l, '') for l in ('en', 'fr', 'de'))
         text, log = R.apply(text, kana, True, g not in NO_HANA, mid in DEXMOVE, tr)
+        text, ch = KT.respell(text)
+        if ch: log = list(log) + [('katakana', len(ch))]
+        for c in ch: kata[c] += 1; where.setdefault(c, (uid, text))
         out[uid] = (text, src, log)
         stats[(g, 'lines')] += 1; stats[(g, src.split(':')[0])] += 1
         for rule, k in log: stats[(g, 'rule ' + rule)] += k
@@ -57,3 +63,7 @@ for g in games:
 with open(C.p('manifest', 'ja_prep.tsv'), 'w', encoding='utf-8', newline='') as fh:
     w = csv.writer(fh, delimiter='\t', lineterminator='\n'); w.writerow(['game', 'what', 'count'])
     for (g, what), n in sorted(stats.items()): w.writerow([g, what, n])
+with open(C.p('manifest', 'ja_katakana.tsv'), 'w', encoding='utf-8', newline='') as fh:   # every kind of respelling, with an example
+    w = csv.writer(fh, delimiter='\t', lineterminator='\n', quoting=csv.QUOTE_NONE, quotechar=None, escapechar='\\')
+    w.writerow(['katakana', 'respelled', 'times', 'first_uid', 'text'])
+    for c, n in sorted(kata.items(), key=lambda x: (-x[1], x[0])): w.writerow([*c, n, where[c][0], re.sub(r'\s+', ' ', where[c][1])[:200]])
