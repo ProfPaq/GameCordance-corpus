@@ -1,21 +1,17 @@
 # General corpus (trial)
 
-Scripts that build a general-language corpus for Japanese, English, French and German, as the reference for keyness against general language. Trial build of 24 December 2026; nothing on the wiki rests on it yet. The scripts are kept as they were run: paths point to the workspace they ran in (`/home/claude/gen/`) and need changing before a run elsewhere. No corpus data is in this repository.
+Scripts that build a general-language corpus for Japanese, English, French and German, as the reference for keyness against general language. Trial build of 27 December 2026 (the eleventh); nothing on the wiki rests on it yet. The scripts are kept as they were run: paths point to the workspace they ran in (`/home/claude/gen/`) and need changing before a run elsewhere. No corpus text is in this repository, apart from the example sentences in `general_corpus/`.
 
 ## What a build does
 
 Four sources per language (encyclopedia, news, books, web), 20 million words each, seed 1223.
 
-1. Take out repeated lines, templated lines and lines in another language (`boiler.py`).
-2. News: at most 500 documents per site; no sites from another of the languages' countries.
-3. Put every word under its dictionary form with the code the game-text tools use: Japanese as `tools/keyness/freq.py` (katakana runs joined, numbers left out); English, French and German with `tools/keyness/forms.py`. That module needs, per language, how often each word form is used and how often it is capitalised; `stats_efd.py` counts this over the four sources before the build.
-3b. Count words per source in 20 chunks of about 1 million words and 200 of about 100,000, with neighbour pairs and example sentences (`build_ja.py`, `build_efd.py`).
-4. Write the tables (`tables.py`): general rate (highest and lowest source dropped), everyday level (core, common, neither, cannot tell), neighbour flag, and for Japanese the reading flag.
-5. Count every flagged pair as one word and build again; repeat until few words are flagged. A joined word found in one source only is deleted.
+1. **Clean** (`clean_efd.py`; for Japanese inside `build_ja.py`): repeated lines, templated lines and lines in another language out (`boiler.py`); news at most 500 documents per site, no sites from another of the languages' countries. The cleaned text is stored once, outside the repository.
+2. **Count** (`build_efd.py`, `build_ja.py`): invisible hyphens and zero-width characters taken out of the words (94,000 places, mostly in German and French news and web text), then every sentence through the reader the game text can use too: `tools/keyness/sentence_forms.py` for English, French and German, `tools/keyness/freq.py` for Japanese. Flagged pairs count as one word. In one pass: uses in 20 chunks of about 1 million words and 200 of about 100,000, neighbour pairs, example sentences, uses of every word form.
+3. **Tables** (`tables.py`): general rate (highest and lowest source dropped), everyday level (core, common, neither, cannot tell), function-word mark (`tools/keyness/function_words.tsv`), neighbour flag, and for Japanese the reading flag. A joined word found in one source only is deleted.
+4. Count every flagged pair as one word and build again; repeat until few words are flagged. The eleventh build uses the pairs of the first three rounds; no round was run after the dictionary forms changed (184 English, 115 French, 181 German words are flagged).
 
-`pos_efd.py` makes the function-word lists for English, French and German. `fur.py` compares the tokenizer's Japanese readings with a furigana corpus. `tables.py` also reads the word tables of an earlier build, for the Japanese subtitles column and for comparison.
-
-Order of a full rebuild: build with empty pair lists → tables (gives the pairs) → build again with the pairs → tables.
+`word_form_tables/` holds the scripts and hand-read lists behind the shared tables of dictionary forms and function words. `checks/` holds the scripts used to test and read the build. `stats_efd.py` counts how often each word form is used and capitalised, for the tables. `pos_efd.py` made the first function-word lists, by a tagger. `fur.py` compares the tokenizer's Japanese readings with a furigana corpus.
 
 ## Sources (downloaded when building, not kept here)
 
@@ -27,4 +23,4 @@ Order of a full rebuild: build with empty pair lists → tables (gives the pairs
 | Web | CC-100, `range3/cc100-ja`, train_13 | OSCAR sample, `nthngdy/oscar-small` |
 | Readings | NDL Lab furigana corpus of Aozora Bunko, copy `Calvin-Xu/Furigana-Aozora` | |
 
-All from Hugging Face. Needs: pyarrow, fugashi, unidic-lite, simplemma, spacy with the small English, French and German models.
+All from Hugging Face. Needs: pyarrow, fugashi, unidic-lite, simplemma.
