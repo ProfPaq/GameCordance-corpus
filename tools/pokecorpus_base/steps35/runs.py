@@ -159,6 +159,11 @@ def load_gc(L):
         if w not in t or rate > t[w][0]:
             t[w] = (rate, r['everyday_level'], r['function_word'] == 'yes')
     out = {w: (tot[w],) + v[1:] for w, v in t.items()}
+    if L == 'ja' and os.path.exists(C.p('manifest', 'ja_read_as_names.tsv')):     # (12-27) 花園 stands under the name ハナゾノ in the general corpus
+        for r in csv.DictReader(open(C.p('manifest', 'ja_read_as_names.tsv'), encoding='utf-8'), delimiter='\t'):
+            w, k = r['word'], r['name']
+            if int(r['uses_as_name']) > int(r['uses_as_word']) and k in out:
+                a = out.get(w, (0, 'absent', False)); out[w] = (a[0] + out[k][0], out[k][1] if out[k][0] > a[0] else a[1], a[2])
     for w in SETASIDE_EXTRA.get(L, ()): out[w] = (out.get(w, (0, 'cannot tell'))[0], out.get(w, (0, 'cannot tell', False))[1], True)
     return out
 # (new, 12-26) No keywords, so not counted among the words with a content meaning (rulebook 5.9a: "Interjections and other

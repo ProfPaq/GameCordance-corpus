@@ -151,5 +151,7 @@ for g in games:
     q = C.p('forms', LANG, f'{g}.pkl.gz')
     with gzip.open(q + '.tmp', 'wb', compresslevel=3) as fh: pickle.dump(out, fh, protocol=5)
     os.replace(q + '.tmp', q)
-with open(C.p('forms', LANG, '_map.pkl'), 'wb') as fh: pickle.dump({w: HY(HY.lemma(w)) for w in vocab}, fh, protocol=5)
+q = C.p('forms', LANG, '_map.pkl')
+with open(q + '.tmp', 'wb') as fh: pickle.dump({w: HY(HY.lemma(w)) for w in vocab}, fh, protocol=5)
+os.replace(q + '.tmp', q)
 print(LANG, dict(stats), 'spellings with and without a hyphen joined', len(HY.REP), flush=True)

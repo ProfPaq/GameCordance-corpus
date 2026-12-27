@@ -63,10 +63,23 @@ SPLIT_VERB_PRONOUN = True
 _PRON = {'je', 'tu', 'il', 'elle', 'on', 'nous', 'vous', 'ils', 'elles', 'moi', 'toi', 'lui', 'leur', 'le', 'la', 'les', 'y', 'en', 'ce', 'm', 't', 'l'}
 _WHOLE_FR = {'rendez-vous', 'cessez-le-feu', 'laissez-passer', 'va-et-vient', 'couche-toi-là', 'sot-l-y-laisse', 'peut-être', 'suivez-moi-jeune-homme'}
 _VERB = {r['form']: r['verb'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'fr_verb_forms.tsv'), encoding='utf-8'), delimiter='\t')}
+# (new, 12-27) the same forms written as they are spoken: achève-moiii, accroche-toué, Passe-me; p-pardonne-moi; with ça; est-ce-que; and
+# verbs Lefff does not have
+_PRON_AS = (re.compile(r'^(?:moii+|moué|moâ+|môa|moa|me)$'), 'moi'), (re.compile(r'^(?:toii+|toué|toâ+|tôa)$'), 'toi')
+_VERB_MORE = {'règlerez': 'régler', 'trompé': 'tromper', 'prévieeens': 'prévenir', 'esbigne': 'esbigner', 'néantisez': 'néantiser', 'indiffère': 'indifférer', 'risqué': 'risquer', 'possèderais': 'posséder'}
 def verb_pronoun(raw, lem, ref):
     """[verb, pronoun, ...] of a French verb with its pronouns, or None. The verbs of the first parts: inputs/fr_verb_forms.tsv (Lefff 3.4)."""
     if raw in _WHOLE_FR: return None
-    ps = raw.split('-'); k = len(ps)
+    if raw == 'est-ce-que': return ['être', 'ce', 'que']
+    ps = raw.split('-')
+    while len(ps) > 2 and ps[1].startswith(ps[0]) and len(ps[0]) < 3 and ps[0] != ps[1]: ps = ps[1:]      # a stutter before it
+    if len(ps) > 1 and ps[0] in _VERB and ps[0] not in ('ai', 'a', 'as'):
+        for i in range(1, len(ps)):
+            for rx, x in _PRON_AS:
+                if rx.match(ps[i]): ps[i] = x
+        if ps[-1] == 'ça' and len(ps) == 2: return [_VERB[ps[0]], lem('ça') or 'ça']
+    if ps[0] in _VERB_MORE and all(x in _PRON for x in ps[1:]): return [_VERB_MORE[ps[0]]] + [lem(x) or x for x in ps[1:] if x != 't']
+    k = len(ps)
     while k > 1 and ps[k - 1] in _PRON: k -= 1
     if k != 1 or len(ps) < 2 or ps[0] not in _VERB: return None
     v = 'être' if ps[0] == 'suis' and ps[1] == 'je' else _VERB[ps[0]]
@@ -144,6 +157,9 @@ def apply(lang, text, toks, forms, fixes, also, lem, ref):
                 for k, r in enumerate(AP.resolve(lang, [toks[k][1] for k in range(i, j + 1)], lead, trail, lem, known, name)):
                     if r is None: continue
                     forms[i + k], more, fixes[i + k] = r[0], r[1], r[2]; done.add(i + k)
+                    if lang == 'fr' and '-' in (r[0] or '') and not more:          # r'garde-moi: regarder and moi
+                        vp = verb_pronoun(r[0], lem, ref)
+                        if vp: forms[i + k], more = vp[0], ' '.join(vp[1:])
                     if more: also[i + k] = more
             i = j + 1
     for i, (s, raw, p, flag) in enumerate(toks):

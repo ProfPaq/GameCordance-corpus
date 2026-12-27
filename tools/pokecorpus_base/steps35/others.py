@@ -21,7 +21,7 @@ spellings.py. Markup ([[...]], {{...}}, <...>,
 A franchise: Dark Souls (1, III), Elden Ring, Final Fantasy XIV, The Legend of Zelda (Tears of the Kingdom), Warcraft,
 Harvest Moon, Kingdom Hearts, Fields of Mistria, Total War: Warhammer (I-III).
 Output <BUILD>/others/counts.pkl.gz: {lang: {franchise: (Counter of forms, tokens)}}; <BUILD>/manifest/others.tsv."""
-import sys, os, re, gzip, pickle, collections, unicodedata
+import sys, os, re, gzip, pickle, collections, unicodedata, csv
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 import config as C, freq as F
 from toklib import toks_ja, toks_latin, prenorm, preclean
@@ -95,6 +95,11 @@ import sqlite3
 _sql = sqlite3.connect(Jamdict().db_file); HEAD = {r[0] for t in ('Kanji', 'Kana') for r in _sql.execute(f'select text from {t}')}
 KANJI = re.compile(r'^[\u4e00-\u9fff々]+$')
 LATIN = re.compile(r'[A-Za-zＡ-Ｚａ-ｚÀ-ÿ]'); NOTLATIN = re.compile(r'[\u3041-\u30ff\u4e00-\u9fff]')      # as ja_fixes.py, step 6e
+KATA = re.compile(r'^[\u30a1-\u30fa\u30fc]+$'); KAN = re.compile(r'[\u4e00-\u9fff々]')
+AS_WRITTEN = {'気高': '気高い', '燃': '燃え尽きる', '河原': '川原'}
+WORDFORM, SPELLING = {}, {}
+for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'word_forms_ja.tsv'), encoding='utf-8'), delimiter='\t'):
+    (SPELLING if r['reason'] == 'spelling' else WORDFORM)[r['form']] = r['counts_as']
 def head(s): return s in HEAD
 def ja_forms(text):
     toks = toks_ja(text); sf = [t[0] for t in toks]; forms = [t[1] for t in toks]; i = 0
@@ -109,7 +114,11 @@ def ja_forms(text):
                 for j in idx[1:]: forms[j] = ''
                 i += L; hit = True; break
         if not hit: i += 1
-    return [unicodedata.normalize('NFKC', w).upper() if LATIN.search(w) and not NOTLATIN.search(w) else w for w in forms if w]
+    for i, w in enumerate(forms):                    # as ja_fixes.py, steps 6f and 6g
+        if w in SPELLING: w = forms[i] = SPELLING[w]
+        if w and KATA.match(w) and KAN.search(sf[i]): forms[i] = AS_WRITTEN.get(sf[i], sf[i])
+        elif w in WORDFORM and not KAN.search(sf[i]): forms[i] = WORDFORM[w]
+    return [unicodedata.normalize('NFKC', x).upper() if LATIN.search(x) and not NOTLATIN.search(x) else x for w in forms if w for x in w.split(' ')]
 import forms as FM, latin_fixes as LF, spellings as SP, hyphens
 OUT = pickle.load(gzip.open(C.p('others', 'counts.pkl.gz'))) if len(LANGS) < 4 else {}
 for L in LANGS:

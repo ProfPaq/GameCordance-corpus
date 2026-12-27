@@ -131,6 +131,7 @@ grumble snore snort sniff sniffle sigh gulp slurp munch chomp crunch nom swish w
 caw croak ribbit moo neigh baa oink quack cluck giggle chuckle cackle hiccup burp sneeze achoo choo pant wheeze puff huff scratch rustle crackle sizzle fizz bubble gurgle glug drip plop splish
 squish squelch swoosh whack wham slam thwack thwap bam pow blam twang strum chime toot honk beat drumroll blare feedback riff tap rattle clatter patter stomp swoop shiver tremble twinkle sparkle
 chatter mumble murmur mutter grunt groan moan whine whimper sob wail squeal shriek scream yelp yip yap chitter trill hoot coo cry lick swallow burble crinkle rip tear squeeze swipe wobble boing""")
+INTJ_JA = _s('ようこそ おはよう こんにちは こんばんは さようなら さよなら さらば おめでとう ありがとう 御早う 今日は 今晩は 有り難う 初めまして')      # greetings, as INTJ has them for the other languages
 CRYLIKE = re.compile(r'[ッー]$|[ァィゥェォ]|^[ンッー]|(.{1,3})\1')
 def japanese():
     """by part of speech and JMdict's tag; then, as for the other languages, by spelling and by standing alone"""
@@ -195,7 +196,7 @@ def japanese():
     out = []
     for w, c in P.items():
         t = sum(c.values()); a = sum(v for k, v in c.items() if k in SETASIDE_JA)
-        why = 'part of speech' if a > t / 2 else 'mimetic' if w in mim or kata(w) in mim or w.rstrip('ッっー') in mim \
+        why = 'list' if w in INTJ_JA else 'part of speech' if a > t / 2 else 'mimetic' if w in mim or kata(w) in mim or w.rstrip('ッっー') in mim \
             else 'pattern' if odd(w) and REP.match(kata(w)) else 'alone' if odd(w) and alone[w] >= 2 / 3 * t and len(w) > 1 and cried(w) else None
         if why: out.append((w, t, why) + ex[w])
     return out

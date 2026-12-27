@@ -213,14 +213,17 @@ def cry_runs(sf, raw, text):
     return [(i, j, text[a:b + len(INRUN.match(text[b:]).group())]) for i, j, a, b in out if not any('〈' in raw[k] for k in range(i, j + 1))]
 REALWORDS = set('けいじばん ありがとう それは ボクが みつけた おげんきー するにゃん やるにゃん しないにゃん あくしゆう あくむ くれつくる くろいきり なそのくさ ぬいくるみ ししょー しあわせー がんばろっと おいしいね おはよう こんばんは はじめまして おれもぬし アニキ マーくん ダグくん'.split())     # the English line is a cry, the Japanese is not
 AS_WRITTEN = {'気高': '気高い', '燃': '燃え尽きる', '河原': '川原'}
-WORDFORM = {r['form']: r['counts_as'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'word_forms_ja.tsv'), encoding='utf-8'), delimiter='\t')}
+WORDFORM, SPELLING = {}, {}
+for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'word_forms_ja.tsv'), encoding='utf-8'), delimiter='\t'):
+    (SPELLING if r['reason'] == 'spelling' else WORDFORM)[r['form']] = r['counts_as']
 LATIN = re.compile(r'[A-Za-zＡ-Ｚａ-ｚÀ-ÿ]'); NOTLATIN = re.compile(r'[〈\u3041-\u30ff\u4e00-\u9fff]')
-stats = collections.Counter()
+stats = collections.Counter(); READASNAME, ASWORD = collections.Counter(), collections.Counter()
 for g in games:
     tok = pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz')))
     JT = pickle.load(gzip.open(C.p('ja_text', f'{g}.pkl.gz')))
     msgs = {m[0]: (m[1], m[4]) for m in C.messages(g)}
     EN = pickle.load(gzip.open(C.p('forms', 'en', f'{g}.pkl.gz')))
+    LG = pickle.load(gzip.open(C.p('lang', f'{g}.pkl.gz')))
     out = {}
     for u, rec in tok.items():
         toks = rec.get('ja')
@@ -344,8 +347,10 @@ for g in games:
                     for k in range(i + 1, j + 1): forms[k] = ''; fixes[k] = 'cry'
         for i, w in enumerate(forms):
             if not w or '〈' in w: continue
+            if w in SPELLING: w = forms[i] = SPELLING[w]; fixes[i] = 'spelling'; stats['spelling'] += 1
             if KAN.search(sf[i]):
-                if KATA.match(w): forms[i] = AS_WRITTEN.get(sf[i], sf[i]); fixes[i] = 'as written'; stats['as written'] += 1
+                if KATA.match(w): forms[i] = AS_WRITTEN.get(sf[i], sf[i]); fixes[i] = 'as written'; stats['as written'] += 1; READASNAME[(forms[i], w)] += (LG.get(u) or ' ')[0] == 'ja'
+                elif KANJI.match(sf[i]) and w == sf[i]: ASWORD[w] += 1
             elif w in WORDFORM and fixes.get(i) != 'broken off':
                 forms[i], *more = WORDFORM[w].split(' '); fixes[i] = 'word form'; stats['word form'] += 1
                 if more: also[i] = ' '.join(more)
@@ -358,3 +363,8 @@ for g in games:
     with gzip.open(C.p('forms', 'ja', f'{g}.pkl.gz'), 'wb', compresslevel=3) as fh: pickle.dump(out, fh, protocol=5)
     print(g, len(out), flush=True)
 print(dict(stats))
+# words UniDic reads as a name more often than as the word: the general corpus has them under the name (steps35/runs.py)
+with open(C.p('manifest', 'ja_read_as_names.tsv'), 'w', encoding='utf-8') as fh:
+    fh.write('word\tname\tuses_as_name\tuses_as_word\n')
+    for (w, k), n in READASNAME.most_common():
+        if n: fh.write(f'{w}\t{k}\t{n}\t{ASWORD[w]}\n')

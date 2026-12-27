@@ -5,10 +5,13 @@ grouped that arguably should be"). Two cases:
 - a word spelled out in syllables or letters: su-per, ga-ran-tieren, h-e-l-l-o. It counts under the word, if the games use the unbroken
   spelling more. (English cuts words at the hyphen;
   spellings.py joins them there.)
+- French, the plural of a compound whose first part is inflected: grands-pères, sacs-poubelle, courts-circuits. They count under the
+  singular (grand-père, sac-poubelle, court-circuit); lemmatizing the last part alone left them words of their own.
 Verb + pronoun forms (est-elle) are left to spellings.py; KEEP holds the other forms whose letters happen to spell another word.
 lemmatize.py applies it; general_rates.py and others.py (steps35) file their words by the same table (reps)."""
 import collections
 KEEP = {'fr': {'de-là', 't-on', 'la-s', 'la-n', 't-être', 't-êt', 'est-elle', 'a-t'}, 'de': set(), 'en': set()}
+KEEP_PL = {'les', 'des', 'dés', 'quelques', 'galles', 'galle', 'thanks', 'états', 'sous', 'plus', 'très', 'plusieurs', 'dans', 'sans', 'pays', 'vis'}      # no plurals, or names (Nouvelle-Galles-du-Sud, États-Unis)
 class Hyphens:
     def __init__(self, lang, vocab, lem, split=lambda w: None):
         """vocab: uses of every word form; lem: its dictionary form; split: the parts of a verb + pronoun form, or None"""
@@ -32,7 +35,15 @@ class Hyphens:
         if self.lang != 'en' and '-' in w and w not in KEEP[self.lang]:
             j = w.replace('-', '')
             if len(j) > 2 and self.vocab.get(j, 0) > max(1, self.vocab.get(w, 0)) and not self.split(w): return self.lem(j) or j
-        return self.lem(w) or w
+        l = self.lem(w) or w
+        if self.lang == 'fr' and '-' in l and not self.split(w):
+            ps = l.split('-')
+            for i, p in enumerate(ps[:-1]):
+                if len(p) > 2 and p[-1] in 'sx' and p not in KEEP_PL:
+                    q = self.lem(p)
+                    if q and (q == p[:-1] or p.endswith('aux') and q == p[:-2] + 'l'): ps[i] = q
+            l = '-'.join(ps)
+        return l
     def __call__(self, l): return self.REP.get(l, l)
 def reps(MAP, lang):
     """{letters: the spelling the base counts under}, from lemmatize.py's map, for word forms the base does not have"""

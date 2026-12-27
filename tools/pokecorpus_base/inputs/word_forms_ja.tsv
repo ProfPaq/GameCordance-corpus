@@ -1,8 +1,10 @@
 form	counts_as	reason	uses
+石盤	石板	spelling	689
 オウジ	王子	hand	183
 オヤブン	親分	hand	156
 グアイ	具合	hand	137
 ハナゾノ	花園	hand	123
+張り巡らせる	張り巡らす	spelling	82
 ヒジュツ	秘術	hand	42
 ハハハッ	ははは	long	41
 バイバーイ	バイバイ	long	40
@@ -16,13 +18,16 @@ form	counts_as	reason	uses
 マース	ます	hand	29
 プラーズマー	プラズマ	long	28
 カッチカチ	かちかち	long	26
+任す	任せる	spelling	26
 カワベ	川辺	hand	23
 ワカラン	分かる	hand	23
 スタートッ	スタート	long	22
 チミ	君	hand	22
+研ぎ澄ませる	研ぎ澄ます	spelling	22
 ウォーッチ	ウォッチ	long	21
 コウハイ	後輩	hand	21
 バトルッ	バトル	long	21
+皹	罅	spelling	21
 ラララー	ららら	long	20
 オカミサン	女将 さん	hand	18
 コッチ	此方	hand	18
@@ -32,9 +37,12 @@ form	counts_as	reason	uses
 ウオーッ	うお	long	16
 シマシタ	為る	hand	16
 ワンダールーーームッ	ワンダールーム	long	16
+子守唄	子守歌	spelling	16
+日日	日々	spelling	16
 いくぞ	行く	hand	15
 アーーップ	アップ	long	15
 タブン	多分	hand	15
+捨身	捨て身	spelling	15
 ぴっちぴち	ぴちぴち	long	14
 ウワーンッ	ウワーン	long	14
 スッゲー	凄い	hand	14
@@ -101,6 +109,7 @@ form	counts_as	reason	uses
 ポーケモーン	ポケモン	long	8
 モット	もっと	hand	8
 ヤッホーーー	ヤッホー	long	8
+合わす	合わせる	spelling	8
 ちっちっ	ちち	long	7
 アカン	あかん	hand	7
 キアイ	気合い	hand	7
@@ -111,6 +120,7 @@ form	counts_as	reason	uses
 ボンジョールノ	ボンジョルノ	long	7
 マラサダー	マラサダ	long	7
 ーディスク	ディスク	hand	7
+食らわす	食らわせる	spelling	7
 かっくん	カクン	long	6
 がつーん	がつん	long	6
 アローラー	アローラ	long	6
@@ -138,6 +148,7 @@ form	counts_as	reason	uses
 ユーカイ	誘拐	hand	6
 ルルルー	ルルル	long	6
 アカシ	証し	hand	5
+イツツボシ	五つ星	hand	5
 オキャクサマ	御 客 様	hand	5
 カンジー	感じ	hand	5
 キテル	来る	hand	5
@@ -146,6 +157,7 @@ form	counts_as	reason	uses
 グッバーイ	グッバイ	long	5
 コングラッチュレーション	コングラチュレーション	long	5
 ゴワス	ごわす	hand	5
+セツナサ	切ない	hand	5
 ダメー	駄目	hand	5
 チャーンス	チャンス	long	5
 ドッバーン	どばん	long	5
@@ -154,6 +166,7 @@ form	counts_as	reason	uses
 ムッキムキ	むきむき	long	5
 ヤベェ	やばい	hand	5
 ーワケ	訳	hand	5
+街中	町中	spelling	5
 いっひっひ	イヒヒ	long	4
 うっふん	うふん	long	4
 かせには	博士	hand	4
@@ -196,6 +209,7 @@ form	counts_as	reason	uses
 サンキューッ	サンキュー	long	4
 サンサン	燦々	hand	4
 シンクロー	シンクロ	long	4
+ジクウ	時空	hand	4
 ジュジュー	じゅじゅ	long	4
 スタートー	スタート	long	4
 スマーッシュ	スマッシュ	long	4
@@ -211,13 +225,16 @@ form	counts_as	reason	uses
 ニンショウ	認証	hand	4
 ヌレルゼカエレヨ	濡れる 返る	hand	4
 ハーッハッハッハ	はははは	long	4
+バカウケ	馬鹿受け	hand	4
 パシャッ	パシャ	long	4
+ヒトツボシ	一つ星	hand	4
 ヒュゥゥゥゥゥ	ヒュゥゥ	long	4
 ビリビリー	びりびり	long	4
 ピチピチッ	ぴちぴち	long	4
 フォッー	フォッ	long	4
 フォーーッ	フォッ	long	4
 フオォォォ	フオォ	long	4
+フタツボシ	二つ星	hand	4
 フダ	札	hand	4
 ブブーッ	ブブッ	long	4
 プレゼントー	プレゼント	long	4
@@ -241,6 +258,8 @@ form	counts_as	reason	uses
 ワニッ	鰐	hand	4
 ワンワーンー	わんわん	long	4
 ーヤツ	奴	hand	4
+一軒屋	一軒家	spelling	4
+知らす	知らせる	spelling	4
 いぇーい	イェイ	long	3
 うっひょう	うひょう	long	3
 とっとっ	トット	long	3
@@ -286,6 +305,7 @@ form	counts_as	reason	uses
 シタイ	為る	hand	3
 シテキタ	為る 来る	hand	3
 シナイ	為る	hand	3
+シブサ	渋い	hand	3
 シロ	為る	hand	3
 ジキ	時期	hand	3
 スッッパイ	酸っぱい	hand	3
@@ -329,6 +349,11 @@ form	counts_as	reason	uses
 ワンポイントアドバイスー	ワンポイントアドバイス	long	3
 ーデス	です	hand	3
 ーポケモン	ポケモン	hand	3
+交じり合う	混じり合う	spelling	3
+入用	入り用	spelling	3
+棲息	生息	spelling	3
+歯型	歯形	spelling	3
+流線形	流線型	spelling	3
 あたしたちは	私 達	hand	2
 いやーーーん	イヤーン	long	2
 いるの	居る	hand	2
@@ -344,8 +369,11 @@ form	counts_as	reason	uses
 さまの	様	hand	2
 ざぶーん	ザブン	long	2
 しゅわぁぁぁ	シュワ	long	2
+じゅくの	塾	hand	2
 すとーん	ストン	hand	2
 すぱーん	スパン	long	2
+たままの	侭	hand	2
+ための	為	hand	2
 つかいの	使い	hand	2
 とろっとろ	とろとろ	long	2
 にっこにこ	にこにこ	long	2
@@ -378,6 +406,9 @@ form	counts_as	reason	uses
 ウワアーッ	うわ	long	2
 エンポウニ	遠方	hand	2
 エーテルパラダイスー	エーテルパラダイス	long	2
+オウギ	扇	hand	2
+オカワリ	御 代わり	hand	2
+オゲンキデスカ	御 元気	hand	2
 オチャメ	御 茶目	hand	2
 オッシャル	仰る	hand	2
 オバチャン	伯母 ちゃん	hand	2
@@ -385,11 +416,13 @@ form	counts_as	reason	uses
 オレウツッテルカモ	俺 写る	hand	2
 オレオレ	俺	hand	2
 オレコイツモッテル	俺 此奴 持つ	hand	2
+オレタチ	俺 達	hand	2
 オーバーテクノロジーーー	オーバーテクノロジー	long	2
 カァーット	カット	long	2
 カイジョ	解除	hand	2
 カイハツ	開発	hand	2
 カカリチョウ	係長	hand	2
+カタクリコ	片栗粉	hand	2
 カモンッ	カモン	long	2
 カモーーン	カモーン	long	2
 カンセイ	感性	hand	2
@@ -484,6 +517,7 @@ form	counts_as	reason	uses
 ドンナ	どんな	hand	2
 ナイガーン	ナイガン	long	2
 ナシ	無し	hand	2
+ナナツボシ	七つ星	hand	2
 ナニシテ	何 為る	hand	2
 ナンカ	なんか	hand	2
 ニゲテ	逃げる	hand	2
@@ -551,6 +585,7 @@ form	counts_as	reason	uses
 ミャオー	みゃお	long	2
 ミラレタラ	見る	hand	2
 ムッシャムシャ	むしゃむしゃ	long	2
+ムツボシ	六つ星	hand	2
 モドキ	擬き	hand	2
 ヤッテキマッシャー	遣る 来る	hand	2
 ヤッベー	やばい	hand	2
@@ -578,17 +613,33 @@ form	counts_as	reason	uses
 ーーーーーーーー	ーーーーーーー	long	2
 ーーーーーーーーーーーーーー	ーーーーーーーーーー	long	2
 ーーーーーーーーーーーーーーーーー	ーーーーーーーーーー	long	2
+一切合財	一切合切	spelling	2
+上書	上書き	spelling	2
+不愛想	無愛想	spelling	2
+二又	二股	spelling	2
+体形	体型	spelling	2
+又又	又々	spelling	2
+奧	奥	spelling	2
+廃鉱	廃坑	spelling	2
+探求心	探究心	spelling	2
+星型	星形	spelling	2
+無用心	不用心	spelling	2
+煩わす	煩わせる	spelling	2
+胡坐	胡座	spelling	2
+賑わせる	賑わす	spelling	2
 うきゃーーーー	ウキャー	long	1
 えねるぎい	エネルギー	hand	1
 かぐま	家具	hand	1
 からっから	からから	hand	1
 からは	から	hand	1
+かんでも	何	hand	1
 がちゃーん	がちゃん	long	1
 きゃっふ	きゃふ	long	1
 きゅーるる	きゅるる	long	1
 ぐおーん	ぐおん	long	1
 ごっつん	ごつん	long	1
 ごつめ	ごつい	hand	1
+さきは	先	hand	1
 さまも	様	hand	1
 さんも	さん	hand	1
 ざっくざく	ざくざく	long	1
@@ -602,6 +653,7 @@ form	counts_as	reason	uses
 ずーるる	ズルル	long	1
 そよふく	戦ぐ 吹く	hand	1
 だだーーん	ダダン	long	1
+だんの	団	hand	1
 ちちゅっ	チチュ	long	1
 できへん	出来る	hand	1
 でごじゃる	御座る	hand	1
@@ -619,6 +671,9 @@ form	counts_as	reason	uses
 ままでは	侭	hand	1
 みゅーじかるで	ミュージカル	hand	1
 みーみっ	ミミッ	long	1
+もこおが	もこお	hand	1
+もこおの	もこお	hand	1
+もこおも	もこお	hand	1
 もっちもっち	もちもち	long	1
 よっろしっくね	宜しい	hand	1
 わしは	わし	hand	1
@@ -643,6 +698,7 @@ form	counts_as	reason	uses
 アンギャー	アンギャ	long	1
 アントニオーッ	アントニオ	long	1
 イイカンジ	良い 感じ	hand	1
+イイコ	良い 子	hand	1
 イイヤツ	良い 奴	hand	1
 イカンイカン	行く	hand	1
 イガイ	以外	hand	1
@@ -678,13 +734,16 @@ form	counts_as	reason	uses
 オコサマ	御 子 様	hand	1
 オサラバ	さらば	hand	1
 オシャレー	御洒落	hand	1
+オジャマ	御 邪魔	hand	1
 オソレ	恐れ	hand	1
 オッケーッ	オーケー	long	1
 オッシャレ	御洒落	hand	1
 オッスー	オッス	long	1
 オッース	オッス	long	1
+オトク	御 得	hand	1
 オノリクダサイ	御 乗る 下さる	hand	1
 オハヨ	御早う	hand	1
+オマカセ	御 任せる	hand	1
 オモウ	思う	hand	1
 オラオラァ	オラオラ	long	1
 オラオラー	オラオラ	long	1
@@ -706,6 +765,7 @@ form	counts_as	reason	uses
 カンケイシャ	関係者	hand	1
 カンリ	管理	hand	1
 ガアーア	ガアア	long	1
+ガイコクジン	外国人	hand	1
 ガガガガッ	ガガガガ	long	1
 ガシャーンッ	ガシャン	long	1
 ガビガビッ	ガビガビ	long	1
@@ -777,6 +837,7 @@ form	counts_as	reason	uses
 グールグル	ぐるぐる	long	1
 ゲンカイ	限界	hand	1
 ココデ	此処	hand	1
+コッパミジン	木っ端微塵	hand	1
 コノヘン	此の 辺	hand	1
 コラーッ	こら	long	1
 コロシアムゥゥゥ	コロシアム	long	1
@@ -786,6 +847,7 @@ form	counts_as	reason	uses
 ゴォーールッ	ゴール	long	1
 ゴオーン	ごーん	long	1
 ゴクジョウ	極上	hand	1
+ゴチソウ	御 馳走	hand	1
 ゴホゴホッ	ごほごほ	long	1
 ゴホンッ	ごほん	long	1
 ゴメンネ	御免	hand	1
@@ -854,6 +916,7 @@ form	counts_as	reason	uses
 ゼッコーチョー	絶好調	hand	1
 ソウカー	そう	hand	1
 ソウナン	遭難	hand	1
+ソシタラ	そうしたら	hand	1
 ソマツ	粗末	hand	1
 ソンザイヒテイ	存在 否定	hand	1
 ソーカイ	爽快	hand	1
@@ -976,6 +1039,7 @@ form	counts_as	reason	uses
 パーフェクトッ	パーフェクト	long	1
 ヒツヨウ	必要	hand	1
 ヒネリ	捻り	hand	1
+ヒマヒマ	暇	hand	1
 ヒヨッ	ひよ	hand	1
 ビカビカッ	びかびか	long	1
 ビターン	びたん	long	1
@@ -1005,6 +1069,7 @@ form	counts_as	reason	uses
 フッカフカ	ふかふか	long	1
 フッサフサ	ふさふさ	long	1
 フッフゥーン	ふふん	long	1
+フリョ	不慮	hand	1
 フリーダムー	フリーダム	long	1
 フロンティアパスー	フロンティアパス	long	1
 フワッフワッ	ふわふわ	long	1
@@ -1045,7 +1110,9 @@ form	counts_as	reason	uses
 マンネン	万年	hand	1
 ミガキ	磨き	hand	1
 ミジュク	未熟	hand	1
+ミソ	味噌	hand	1
 ミゾ	溝	hand	1
+ミダレ	乱れる	hand	1
 ミテクダサーイ	見る 下さる	hand	1
 ミーッケ	見付ける	hand	1
 ミーツケタ	見付ける	hand	1
@@ -1056,6 +1123,7 @@ form	counts_as	reason	uses
 ムンムーンッ	むんむん	long	1
 ムーーーッシューー	ムッシュー	long	1
 メリッサッ	メリッサ	long	1
+メンドクサイ	面倒 臭い	hand	1
 メーガネ	眼鏡	hand	1
 モトム	求める	hand	1
 モノサシ	物差し	hand	1
@@ -1099,3 +1167,12 @@ form	counts_as	reason	uses
 ープレゼント	プレゼント	hand	1
 ーワザ	技	hand	1
 ーーーーースト	ースト	long	1
+丸事	丸毎	spelling	1
+何才	何歳	spelling	1
+揺らせる	揺らす	spelling	1
+終	対	hand	1
+絶対絶命	絶体絶命	spelling	1
+負かせる	負かす	spelling	1
+赴ける	赴く	spelling	1
+跳び越える	飛び越える	spelling	1
+震わす	震わせる	spelling	1

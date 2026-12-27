@@ -89,6 +89,7 @@ de	fürn	für ein	dialect	4	4
 de	gewonn	gewonnen	dialect	4	4
 de	großö	große	dialect	4	4
 de	həraus	heraus	misspelling	4	0
+de	jedermon	jedermann	dialect	4	4
 de	laff	lass	dialect	4	4
 de	moktest	möchtest	dialect	4	4
 de	nachm	nach dem	dialect	4	4
@@ -246,6 +247,7 @@ de	trainör	trainer	dialect	2	2
 de	traurisch	traurig	dialect	2	2
 de	trotzdäm	trotzdem	dialect	2	2
 de	trɑums	traums	misspelling	2	0
+de	unglaublik	unglaublich	dialect	2	2
 de	ursprunglike	ursprünglich	dialect	2	2
 de	vehaftet	verhaftet	misspelling	2	2
 de	verfugung	verfügung	misspelling	2	2
@@ -314,6 +316,7 @@ de	bissel	bisschen	dialect	1	1
 de	bittä	bitte	dialect	1	1
 de	braukt	braucht	misspelling	1	1
 de	brulée	brûlée	misspelling	1	1
+de	brülljant	brillant	dialect	1	1
 de	bösüch	besuch	dialect	1	1
 de	bügermeister	bürgermeister	misspelling	1	1
 de	bühenstar	bühnenstar	misspelling	1	1
@@ -370,8 +373,10 @@ de	furchtba	furchtbar	misspelling	1	1
 de	färvändung	verwendung	dialect	1	1
 de	fünmal	fünfmal	misspelling	1	1
 de	ganzö	ganze	dialect	1	1
+de	geatmöt	geatmet	dialect	1	1
 de	gefallön	gefallen	dialect	1	1
 de	gefündän	gefunden	dialect	1	1
+de	gegeneinonder	gegeneinander	dialect	1	1
 de	gegön	gegen	dialect	1	1
 de	gekommän	gekommen	dialect	1	1
 de	genalal	genial	misspelling	1	1
@@ -388,6 +393,7 @@ de	gäbä	gebe	dialect	1	1
 de	gäbänn	geben	dialect	1	1
 de	gärnö	gerne	dialect	1	1
 de	gäwinnen	gewinnen	dialect	1	1
+de	güd	gut	dialect	1	1
 de	güt	gut	dialect	1	1
 de	hairzallerliebst	herzallerliebst	misspelling	1	1
 de	hallö	hallo	dialect	1	1
@@ -400,7 +406,9 @@ de	jefälligst	gefälligst	dialect	1	1
 de	jeschnitten	geschnitten	dialect	1	1
 de	kammf	kampf	dialect	1	1
 de	kampfzofe	kampfzone	dialect	1	1
+de	kannscht	kannst	dialect	1	1
 de	kapitulierön	kapitulieren	dialect	1	1
+de	kemft	kämpft	dialect	1	1
 de	kletin	klein	dialect	1	1
 de	kommfunizieren	kommunizieren	dialect	1	1
 de	konsitenz	konsistenz	misspelling	1	1
@@ -419,14 +427,18 @@ de	makrofon	mikrofon	misspelling	1	1
 de	meinöh	meine	dialect	1	1
 de	meistör	meister	dialect	1	1
 de	menfen	menschen	dialect	1	1
+de	menophänal	phänomenal	dialect	1	1
 de	mistreiters	mitstreiters	misspelling	1	1
 de	mitm	mit dem	dialect	1	1
 de	movitiert	motiviert	misspelling	1	1
 de	män	man	dialect	1	1
 de	mäschtiger	mächtiger	dialect	1	1
 de	möchest	möchtest	misspelling	1	1
+de	möffte	möchte	dialect	1	1
 de	namö	name	dialect	1	1
 de	neunfehn	neunzehn	dialect	1	1
+de	niescht	nicht	dialect	1	1
+de	nieschts	nichts	dialect	1	1
 de	niff	nicht	dialect	1	1
 de	nit	nicht	dialect	1	1
 de	nähmän	nehmen	dialect	1	1
@@ -435,6 +447,9 @@ de	nür	nur	dialect	1	1
 de	odnung	ordnung	misspelling	1	1
 de	owean	ozean	misspelling	1	1
 de	paswort	passwort	misspelling	1	1
+de	pfritten	dritten	dialect	1	1
+de	pfurück	zurück	dialect	1	1
+de	pfähne	zähne	dialect	1	1
 de	pkiachu	pikachu	misspelling	1	1
 de	platzier	platzieren	misspelling	1	1
 de	pokémo	pokémon	misspelling	1	1
@@ -667,7 +682,9 @@ en	herə	here	misspelling	2	0
 en	hting		fragment	2	0
 en	hunka	hunk of	fused	2	2
 en	imɑgine	imagine	misspelling	2	0
+en	jusd	just	dialect	2	2
 en	luniar	lunar	misspelling	2	0
+en	luvly	lovely	dialect	2	2
 en	nother	another	dialect	2	2
 en	ntion		fragment	2	0
 en	nuttin	nothing	dialect	2	2
@@ -682,6 +699,7 @@ en	powa	power	dialect	2	2
 en	prettifyin	prettify	dialect	2	2
 en	probabılity	probability	misspelling	2	0
 en	radise		fragment	2	0
+en	rndrshhnd	understand	dialect	2	2
 en	suþerior	superior	misspelling	2	0
 en	tawk	talk	dialect	2	2
 en	thang	thing	dialect	2	2
@@ -703,6 +721,7 @@ en	wut	what	dialect	2	2
 en	wuvly	lovely	dialect	2	2
 en	wınning	winning	misspelling	2	0
 en	wıthin	within	misspelling	2	0
+en	zackly	exactly	dialect	2	2
 en	ın	in	misspelling	2	0
 en	ıt	it	misspelling	2	0
 en	ɑllowed	allowed	misspelling	2	0
@@ -741,6 +760,7 @@ en	criticial	critical	misspelling	1	0
 en	ction		fragment	1	1
 en	dadication	dedication	misspelling	1	1
 en	decieve	deceive	misspelling	1	1
+en	dedigashun	dedication	dialect	1	1
 en	dem	them	dialect	1	1
 en	depar		fragment	1	1
 en	difuse	diffuse	misspelling	1	1
@@ -760,6 +780,7 @@ en	fing	thing	dialect	1	1
 en	formidible	formidable	misspelling	1	1
 en	funnest	fun	dialect	1	1
 en	gallivantin	gallivant	dialect	1	1
+en	galumphin	galumph	dialect	1	1
 en	ganderin	gander	dialect	1	1
 en	geting	getting	misspelling	1	1
 en	glamourous	glamorous	misspelling	1	1
@@ -770,8 +791,10 @@ en	goopin	goop	dialect	1	1
 en	handsomly	handsomely	misspelling	1	1
 en	humidifyin	humidify	dialect	1	1
 en	humoongus	humongous	misspelling	1	1
+en	ib	if	dialect	1	1
 en	ilence		fragment	1	1
 en	imma	going to	fused	1	1
+en	inflooenser	influencer	dialect	1	1
 en	irresitible	irresistible	misspelling	1	1
 en	ishing		fragment	1	1
 en	iving		fragment	1	0
@@ -788,6 +811,7 @@ en	luv	love	dialect	1	0
 en	lynchpin	linchpin	misspelling	1	1
 en	maketh	make	dialect	1	1
 en	meanst	mean	dialect	1	1
+en	meetchoo	meet you	dialect	1	1
 en	mighta	might have	fused	1	1
 en	mightcha	might you	dialect	1	1
 en	mistakin	mistaken	misspelling	1	1
@@ -800,6 +824,7 @@ en	mubch	much	dialect	1	1
 en	muscliest	muscly	dialect	1	1
 en	nevah	never	dialect	1	0
 en	nomore	no more	dialect	1	1
+en	nootrients	nutrients	dialect	1	1
 en	nosey	nosy	misspelling	1	1
 en	numba	number	dialect	1	1
 en	nuthin	nothing	dialect	1	1
@@ -848,6 +873,7 @@ en	urses		fragment	1	1
 en	uzelezz	useless	dialect	1	1
 en	walkest	walk	dialect	1	1
 en	watcha	what you	dialect	1	1
+en	whad	what	dialect	1	1
 en	whatchoo	what you	dialect	1	1
 en	whatchu	what you	dialect	1	1
 en	whatevs	whatever	dialect	1	1
@@ -859,6 +885,7 @@ en	xcited		fragment	1	1
 en	yelleavin	you leaving	dialect	1	1
 en	yerselves	yourself	dialect	1	1
 en	yous	you	dialect	1	1
+en	zese	these	dialect	1	1
 en	zomewhere	somewhere	dialect	1	1
 en	ɑncıent	ancient	misspelling	1	0
 en	ɑnt	ant	misspelling	1	0
@@ -913,6 +940,7 @@ fr	merti	merci	dialect	4	3
 fr	môa	moi	dialect	4	4
 fr	oune	un	dialect	4	4
 fr	résist	résister	misspelling	4	4
+fr	suber	super	dialect	4	4
 fr	zeront	être	dialect	4	4
 fr	zeter	jeter	dialect	4	4
 fr	atchûme	atchoum	dialect	3	3
@@ -931,14 +959,21 @@ fr	tro	trop	dialect	3	2
 fr	zur	sur	dialect	3	3
 fr	zurprizes	surprise	dialect	3	3
 fr	aimeuh	aime	dialect	2	2
+fr	armeure	armure	dialect	2	2
 fr	arrété	arrêter	misspelling	2	2
 fr	auzi	aussi	dialect	2	2
+fr	baban	maman	dialect	2	2
 fr	berveilleux	merveilleux	dialect	2	2
+fr	bes	mon	dialect	2	2
+fr	beu	peu	dialect	2	2
+fr	boix	voix	dialect	2	2
 fr	boûche	bouche	dialect	2	2
+fr	braibent	vraiment	dialect	2	2
 fr	caphé	café	misspelling	2	2
 fr	ceuh	ce	dialect	2	2
 fr	chtit	petit	dialect	2	2
 fr	chtite	petit	dialect	2	2
+fr	cobencer	commencer	dialect	2	2
 fr	commeuh	comme	dialect	2	2
 fr	consôcrée	consacrer	dialect	2	2
 fr	couraige	courage	dialect	2	2
@@ -950,8 +985,10 @@ fr	driste	triste	dialect	2	2
 fr	débarasser	débarrasser	misspelling	2	1
 fr	dépenzé	dépenser	dialect	2	2
 fr	ennuit	ennuyer	misspelling	2	2
+fr	enrubée	enrhumer	dialect	2	2
 fr	forche	force	dialect	2	2
 fr	fuper	super	dialect	2	2
+fr	gand	quand	dialect	2	2
 fr	grɑmme	gramme	misspelling	2	0
 fr	hommaige	hommage	dialect	2	2
 fr	impressionant	impressionnant	misspelling	2	2
@@ -992,6 +1029,7 @@ fr	voyoge	voyage	dialect	2	2
 fr	vrait	vrai	misspelling	2	2
 fr	vré	vrai	dialect	2	2
 fr	vəut	vouloir	misspelling	2	0
+fr	willecomme	bienvenue	dialect	2	2
 fr	zamais	jamais	dialect	2	2
 fr	zans	sans	dialect	2	2
 fr	zette	cette	dialect	2	2
@@ -1002,6 +1040,7 @@ fr	zoreilles	oreille	dialect	2	2
 fr	zorores	aurore	dialect	2	2
 fr	zuste	juste	dialect	2	2
 fr	ârtiste	artiste	dialect	2	2
+fr	ébizion	émission	dialect	2	2
 fr	édait	être	dialect	2	2
 fr	énérgie	énergie	misspelling	2	2
 fr	achement	vachement	misspelling	1	1
@@ -1015,9 +1054,11 @@ fr	attrappez	attraper	misspelling	1	1
 fr	auchi	aussi	dialect	1	1
 fr	aufourd	aujourd'hui	misspelling	1	1
 fr	aute	autre	dialect	1	1
+fr	aveg	avec	dialect	1	1
 fr	bagnifique	magnifique	dialect	1	1
 fr	baladie	maladie	dialect	1	1
 fr	beaugoup	beaucoup	dialect	1	1
+fr	beux	pouvoir	dialect	1	1
 fr	bezoin	besoin	dialect	1	1
 fr	bicylette	bicyclette	misspelling	1	1
 fr	bizarr	bizarre	misspelling	1	1
@@ -1031,6 +1072,7 @@ fr	cholie	joli	dialect	1	1
 fr	choze	chose	dialect	1	1
 fr	chui	je être	dialect	1	1
 fr	chépakoi	ne savoir pas quoi	dialect	1	1
+fr	cobence	commencer	dialect	1	1
 fr	coincidence	coïncidence	misspelling	1	1
 fr	combrenez	comprendre	dialect	1	1
 fr	commenche	commencer	dialect	1	1
@@ -1052,12 +1094,14 @@ fr	diffichile	difficile	dialect	1	1
 fr	direuh	dire	dialect	1	1
 fr	donneuh	donne	dialect	1	1
 fr	douchement	doucement	dialect	1	1
+fr	drabaille	travailler	dialect	1	1
 fr	drois	trois	dialect	1	1
 fr	débarazzer	débarrasser	misspelling	1	1
 fr	délichieux	délicieux	dialect	1	1
 fr	détrituts	détritus	misspelling	1	1
 fr	efprimer	exprimer	dialect	1	1
 fr	egale	égaler	dialect	1	1
+fr	embenés	emmener	dialect	1	1
 fr	esbère	espérer	dialect	1	1
 fr	espèze	espèce	dialect	1	1
 fr	esscuse	excuser	dialect	1	1
@@ -1072,7 +1116,9 @@ fr	fontionne	fonctionner	misspelling	1	1
 fr	furprise	surprise	dialect	1	1
 fr	félicidations	félicitations	dialect	1	1
 fr	gamaing	gamin	dialect	1	1
+fr	garabinée	carabiné	dialect	1	1
 fr	gommeuh	gomme	dialect	1	1
+fr	gribbe	grippe	dialect	1	1
 fr	grois	croire	dialect	1	1
 fr	guand	quand	dialect	1	1
 fr	holodisdk	holodisk	misspelling	1	1
@@ -1080,6 +1126,7 @@ fr	illusioniste	illusionniste	misspelling	1	0
 fr	interpelé	interpeller	misspelling	1	1
 fr	jeuh	je	dialect	1	1
 fr	jornaliste	journaliste	misspelling	1	1
+fr	konba	combat	dialect	1	1
 fr	konssentré	concentrer	dialect	1	1
 fr	langageuh	langage	dialect	1	1
 fr	larbes	larme	dialect	1	1
@@ -1137,6 +1184,8 @@ fr	trové	trouver	misspelling	1	1
 fr	typeu	type	dialect	1	1
 fr	télespectateurs	téléspectateur	misspelling	1	1
 fr	téléscope	télescope	misspelling	1	1
+fr	vaillans	vaillant	dialect	1	1
+fr	vaute	faute	dialect	1	1
 fr	vaïbe	vibe	dialect	1	1
 fr	viaing	viens	dialect	1	1
 fr	viendrô	venir	dialect	1	1

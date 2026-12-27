@@ -17,7 +17,7 @@ WORDS['en'] = _d("""lense>lens shelve>shelf thieve>thief mimick>mimic calve>calf
  hurray>hooray hurrah>hooray hullo>hello hallo>hello deja>déjà
  clubmates>clubmate showoffs>showoff ghosties>ghostie hotelmates>hotelmate kneepads>kneepad eyestalks>eyestalk moondials>moondial lunks>lunk phytoncides>phytoncide
  noncelebrities>noncelebrity brainspaces>brainspace pickax>pickaxe darndest>darn darest>dare interfererererererere>interfere""")
-FORMS["en"] = _d("""belay>belay ora>ora tamer>tamer judg>judge shelved>shelve shelve>shelve thieving>thieve thieve>thieve""")
+FORMS["en"] = _d("""prologues>prologue condominums>condominium belay>belay ora>ora tamer>tamer judg>judge shelved>shelve shelve>shelve thieving>thieve thieve>thieve""")
 WORDS['fr'] = _d("""spéciale>spécial certains>certain défensive>défensif offensive>offensif dorsale>dorsal caudale>caudal verticale>vertical horizontale>horizontal
  maximale>maximal initiale>initial interdimensionnelle>interdimensionnel joyeuse>joyeux explosive>explosif agressive>agressif patronne>patron partners>partner
  fertipousses>fertipousse fertihumides>fertihumide fertistables>fertistable fertiglus>fertiglu mystécristaux>mystécristal voltazélites>voltazélite
@@ -36,7 +36,14 @@ WORDS['fr'] = _d("""spéciale>spécial certains>certain défensive>défensif off
  mentore>mentor couturière>couturier chienne>chien extrasensorielles>extrasensoriel antérieurs>antérieur boguée>bogué roulante>roulant taillante>taillant
  rotative>rotatif courante>courant gé-niale>gé-nial bienvenue>bienvenu ados>ado labs>lab tags>tag tips>tip egos>ego noobs>noob blobs>blob pouets>pouet
  court-circuite>court-circuiter court-circuité>court-circuiter zolis>zoli zolie>zoli zolies>zoli chtite>chtit""")
-FORMS['fr'] = _d("""tenus>tenir sacré>sacré sacrée>sacré sacrés>sacré sacrées>sacré sacree>sacré carrée>carré carrées>carré cliche>cliché cliches>cliché clichées>cliché
+FORMS['fr'] = _d("""avant-première>avant-première avant-premières>avant-première balai-brosse>balai-brosse bien-fondé>bien-fondé caresse-joue>caresse-joue chassé-croisé>chassé-croisé
+ chassés-croisés>chassé-croisé ci-jointes>ci-joint ci-joint>ci-joint code-barres>code-barres compte-rendu>compte-rendu comptes-rendus>compte-rendu contre-la-montre>contre-la-montre coordon-né>coordonné
+ croque-croque>croque-croque cueilleur-né>cueilleur-né nageur-né>nageur-né douce-amère>doux-amer as-tu-vu>as-tu-vu de-la-mort-qui-tue>de-la-mort-qui-tue république-unie>république-unie
+ sauf-conduit>sauf-conduit saltimbanque-né>saltimbanque-né saltimbanques-nés>saltimbanque-né sous-entendus>sous-entendu sous-entendu>sous-entendu pièce-jointe>pièce-jointe pièces-jointes>pièce-jointe pêle-mêle>pêle-mêle
+ quatre-heures>quatre-heures qui-vous-savez>qui-vous-savez prêchi-prêcha>prêchi-prêcha sucrées-salées>sucré-salé sucrée-salée>sucré-salé tout-venant>tout-venant presse-papiers>presse-papiers
+ remue-nageoires>remue-nageoires souffle-spores>souffle-spores guets-apens>guet-apens guet-apens>guet-apens pique-niqueurs>pique-niqueur starting-blocks>starting-block espace-brisé>espace-brisé
+ magnétoscope>magnétoscope magnetoscope>magnétoscope triathlète>triathlète triathlètes>triathlète triathletes>triathlète gigote-ment>gigotement time-rate>time-rate
+ tenus>tenir sacré>sacré sacrée>sacré sacrés>sacré sacrées>sacré sacree>sacré carrée>carré carrées>carré cliche>cliché cliches>cliché clichées>cliché
  affilée>affilée affilées>affilée affilee>affilée présentes>présent exposée>exposer exposées>exposer soupes>soupe terrasse>terrasse terrasses>terrasse terra>terra
  agonie>agonie assemblée>assemblée chaussée>chaussée piété>piété écosse>écosse vitres>vitre séquences>séquence stries>strie oeuvre>œuvre oeuvres>œuvre
  lite>lite basta>basta enclos>enclos vernis>vernis pavé>pavé pavés>pavé rosé>rosé reprise>reprise nécessité>nécessité matcha>matcha voila>voilà camera>caméra
@@ -105,7 +112,10 @@ WORDS['de'] = _d("""globale>global bunte>bunt unschlagbare>unschlagbar goldene>g
  maloch>malochen lechz>lechzen zermahl>zermahlen zerschnippel>zerschnippeln zugucke>zugucken lufthol>luftholen unterstutze>unterstützen unterstutzen>unterstützen
  spieldate>spieldaten bilddatum>bilddaten anmessen>angemessen tüt>tüte georgie>georgien bedienstete>bediensteter untergebene>untergebener
  forschungsreisende>forschungsreisender leidtragende>leidtragender bedürftige>bedürftiger springbrunn>springbrunnen medaill>medaille""")
-FORMS['de'] = _d("""sicher>sicher dieser>dieser sollen>sollen danken>danken trotzen>trotzen schonen>schonen statten>statten mehren>mehren wilder>wild lieben>lieben
+FORMS['de'] = _d("""aufleveln>aufleveln aufzumischen>aufmischen dazwischenzufunken>dazwischenfunken dorthingelangen>dorthingelangen draufloszumalen>drauflosmalen einflauschen>einflauschen
+ hinunterzuzischen>hinunterzischen hierherzugelangen>hierhergelangen neuzuknüpfen>neuknüpfen einmuscheln>einmuscheln großgewachsene>großgewachsen dazuzählen>dazuzählen rausstarren>rausstarren
+ bekannterweise>bekannterweise leichtfällt>leichtfallen drauffällt>drauffallen kühlgehalten>kühlhalten näherstanden>näherstehen näherzuziehen>näherziehen kampunfähigen>kampfunfähig umflechten>umflechten
+ sicher>sicher dieser>dieser sollen>sollen danken>danken trotzen>trotzen schonen>schonen statten>statten mehren>mehren wilder>wild lieben>lieben
  raue>rau rauen>rau offenbaren>offenbaren versteckte>verstecken beliebte>beliebt beliebten>beliebt up-grade>up-grade
  erhalte>erhalten laufe>laufen baue>bauen empfange>empfangen weste>weste ältesten>alt allerstärkste>allerstark allergrößte>allergroß allerfeinstes>allerfein
  allercoolste>allercool interessanteste>interessant genialste>genial schlechteste>schlecht nötigste>nötig nötigst>nötig reichste>reich innigst>innig
