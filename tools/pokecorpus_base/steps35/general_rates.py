@@ -12,9 +12,11 @@ taken apart and filed again:
   forms (laisse-moi) under the verb and the pronoun, as spellings.py has them;
 - a word form without a row (a gap of the tenth build: mit, selbst, fort and four more German words) counts as uses per million words;
 - everyday level and function-word mark come from the old row that gives the new word most of its rate; without a row the mark comes
-  from the list the general corpus itself uses (tools/keyness/funcwords.py).
-A dictionary form with fewer than 40 uses has no row, as in the general corpus. weiß (know, or white) and geschickt go whole to the
-word the table gives them: the general corpus has no second language to tell them apart by.
+  from the list the general corpus itself uses (tools/keyness/funcwords.py). A word that gets most of its rate from a divided word form
+  (below) keeps the marks of its own old row; without one its level is "cannot tell" (Bleibe must not be everyday because bleiben is).
+- (12-27) a word form that the base files under one word or another by the line (left, parti, weiß; lemmatize.py, twoforms.py) is divided as
+  the base divides it, uses with and without a capital apart (_split.pkl): the general corpus has no lines to read, but it counts capitals.
+A dictionary form with fewer than 40 uses has no row, as in the general corpus.
 Output <BUILD>/steps35/general_rates_<lang>.tsv, read by runs.py. Usage: general_rates.py en fr de"""
 import os, sys, csv, gzip, pickle, collections
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -32,7 +34,7 @@ for L in sys.argv[1:] or ['en', 'fr', 'de']:
     for r in csv.DictReader(open(os.path.join(C.GC, f'general_corpus_{L}.tsv'), encoding='utf-8'), delimiter='\t'):
         rate = float(r['rate_per_million'] or 0)
         if r['word'] not in rows or rate > rows[r['word']][0]: rows[r['word']] = (rate, r['everyday_level'], r['function_word'] == 'yes')
-    HY = hyphens.reps(MAP, L)
+    HY = hyphens.reps(MAP, L); BYL = pickle.load(open(C.p('forms', L, '_split.pkl'), 'rb'))
     def last(w):                       # a word form the base does not have
         if L != 'en' and '-' in w:
             a, b = w.rsplit('-', 1); o = a + '-' + (MAP.get(b) or F.lemma(b) or b)
@@ -51,21 +53,29 @@ for L in sys.argv[1:] or ['en', 'fr', 'de']:
             if vp: split[w] = vp; x = vp[0]
         new[w] = x
     tot = sum(uses.values())
-    rate, nu, part = collections.Counter(), collections.Counter(), collections.defaultdict(collections.Counter); norow = collections.Counter()
+    rate, nu, part = collections.Counter(), collections.Counter(), collections.defaultdict(collections.Counter); norow = collections.Counter(); divided = collections.Counter()
     for w, n in uses.items():
         o, x = old[w], new[w]
         if not x: continue
         parts = [(x, n)]
         if w in split: parts = [(y, n) for y in split[w]]
-        if L == 'en' and w == 'rose': parts = [('rise', n - caps[w]), ('rose', caps[w])]     # as lemmatize.py: lower case is the verb
+        if w in BYL:
+            lo, up = BYL[w]['low'], BYL[w]['cap']; both = collections.Counter(lo) + collections.Counter(up); d = collections.Counter()
+            for k, m in ((lo, n - caps[w]), (up, caps[w])):
+                k = k if sum(k.values()) >= 5 else both; s = sum(k.values())
+                for y, c in k.items(): d[y] += m * c / s
+            parts = [(y, m) for y, m in d.items() if m]
         for x, m in parts:
             r = rows[o][0] * m / osum[o] if o in rows else m * 1e6 / tot
             if o not in rows: norow[o] += m
             rate[x] += r; nu[x] += m; part[x][o] += r
+            if w in BYL: divided[x] += r
     out = []
     for w, r in rate.items():
         if nu[w] < 40: continue
-        o = max(part[w], key=lambda k: (part[w][k], k)); lv, fn = (rows[o][1], rows[o][2]) if o in rows else ('cannot tell', w in FUNC[L])
+        o = max(part[w], key=lambda k: (part[w][k], k))
+        if divided[w] > r / 2 and o != w: o = w
+        lv, fn = (rows[o][1], rows[o][2]) if o in rows else ('cannot tell', w in FUNC[L])
         out.append((w, r, lv, fn))
     have = {w for w, *_ in out}
     for w, (r, lv, fn) in rows.items():       # pairs of words, and rows whose word forms are all under 5 uses

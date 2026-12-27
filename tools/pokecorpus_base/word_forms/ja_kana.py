@@ -122,7 +122,7 @@ def main():
     for c in surf.values(): allf.update(c)
     V = pickle.load(open('/home/claude/base/variants/ja_vocab_kanji.pkl', 'rb')) if os.path.exists('/home/claude/base/variants/ja_vocab_kanji.pkl') else {}
     print('not in the base:', ' '.join(f'{r[0]}>{x}' for r in rows for x in r[1].split() if not (allf.get(x) or V.get(x) or '〈' in x)))
-SPELL = dict(x.split('>') for x in """子守唄>子守歌 石盤>石板 交じり合う>混じり合う 日日>日々 又又>又々 奧>奥 入用>入り用 流線形>流線型 探求心>探究心 星型>星形 何才>何歳 丸事>丸毎 胡坐>胡座
+SPELL = dict(x.split('>') for x in """子守唄>子守歌 灯火>灯し火 石盤>石板 交じり合う>混じり合う 日日>日々 又又>又々 奧>奥 入用>入り用 流線形>流線型 探求心>探究心 星型>星形 何才>何歳 丸事>丸毎 胡坐>胡座
 歯型>歯形 上書>上書き 棲息>生息 絶対絶命>絶体絶命 体形>体型 二又>二股 廃鉱>廃坑 跳び越える>飛び越える 吊る>釣る 釣れる>釣る 絡繰>絡繰り 現す>表わす 叩き落す>叩き落とす 戯事>戯言 効く>利く 不愛想>無愛想 無用心>不用心 一軒屋>一軒家 一切合財>一切合切 捨身>捨て身 皹>罅 街中>町中
 合わす>合わせる 任す>任せる 食らわす>食らわせる 震わす>震わせる 煩わす>煩わせる 知らす>知らせる 張り巡らせる>張り巡らす 研ぎ澄ませる>研ぎ澄ます 揺らせる>揺らす 賑わせる>賑わす 負かせる>負かす 赴ける>赴く""".split())
 OUT = os.path.join(C.HERE, 'inputs', 'word_forms_ja.tsv')

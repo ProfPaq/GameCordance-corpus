@@ -17,7 +17,7 @@ WORDS['en'] = _d("""lense>lens shelve>shelf thieve>thief mimick>mimic calve>calf
  hurray>hooray hurrah>hooray hullo>hello hallo>hello deja>déjà
  clubmates>clubmate showoffs>showoff ghosties>ghostie hotelmates>hotelmate kneepads>kneepad eyestalks>eyestalk moondials>moondial lunks>lunk phytoncides>phytoncide
  noncelebrities>noncelebrity brainspaces>brainspace pickax>pickaxe darndest>darn darest>dare interfererererererere>interfere""")
-FORMS["en"] = _d("""prologues>prologue condominums>condominium belay>belay ora>ora tamer>tamer judg>judge shelved>shelve shelve>shelve thieving>thieve thieve>thieve""")
+FORMS["en"] = _d("""specie>species lay>lay psyched>psych outskirt>outskirts shears>shear justys>justy prologues>prologue condominums>condominium belay>belay ora>ora tamer>tamer judg>judge shelved>shelve shelve>shelve thieving>thieve thieve>thieve""")
 WORDS['fr'] = _d("""spéciale>spécial certains>certain défensive>défensif offensive>offensif dorsale>dorsal caudale>caudal verticale>vertical horizontale>horizontal
  maximale>maximal initiale>initial interdimensionnelle>interdimensionnel joyeuse>joyeux explosive>explosif agressive>agressif patronne>patron partners>partner
  fertipousses>fertipousse fertihumides>fertihumide fertistables>fertistable fertiglus>fertiglu mystécristaux>mystécristal voltazélites>voltazélite
@@ -42,6 +42,7 @@ FORMS['fr'] = _d("""avant-première>avant-première avant-premières>avant-premi
  sauf-conduit>sauf-conduit saltimbanque-né>saltimbanque-né saltimbanques-nés>saltimbanque-né sous-entendus>sous-entendu sous-entendu>sous-entendu pièce-jointe>pièce-jointe pièces-jointes>pièce-jointe pêle-mêle>pêle-mêle
  quatre-heures>quatre-heures qui-vous-savez>qui-vous-savez prêchi-prêcha>prêchi-prêcha sucrées-salées>sucré-salé sucrée-salée>sucré-salé tout-venant>tout-venant presse-papiers>presse-papiers
  remue-nageoires>remue-nageoires souffle-spores>souffle-spores guets-apens>guet-apens guet-apens>guet-apens pique-niqueurs>pique-niqueur starting-blocks>starting-block espace-brisé>espace-brisé
+ r'pêcherai>repêcher scriptes>scripter scripter>scripter granités>granité foret>forêt forets>forêt episode>épisode episodes>épisode assène>asséner assènent>asséner cafét>cafèt ecorcia>écorcia ebènelle>ébènelle pokemon>pokémon
  magnétoscope>magnétoscope magnetoscope>magnétoscope triathlète>triathlète triathlètes>triathlète triathletes>triathlète gigote-ment>gigotement time-rate>time-rate
  tenus>tenir sacré>sacré sacrée>sacré sacrés>sacré sacrées>sacré sacree>sacré carrée>carré carrées>carré cliche>cliché cliches>cliché clichées>cliché
  affilée>affilée affilées>affilée affilee>affilée présentes>présent exposée>exposer exposées>exposer soupes>soupe terrasse>terrasse terrasses>terrasse terra>terra
@@ -70,7 +71,9 @@ FORMS['fr'] = _d("""avant-première>avant-première avant-premières>avant-premi
  surkiffe>surkiffer surmotivés>surmotivé cornaque>cornaquer enjaille>enjailler purpurine>purpurin streame>streamer drupéoles>drupéole phytoncides>phytoncide nigiris>nigiri maturés>maturé
  fusionnels>fusionnel émédaillé>médailler embenés>embêter
  abîme>abîme abime>abîme eleve>élève pêcha>pêcha pecha>pêcha épice>épice epice>épice""")
-WORDS['de'] = _d("""globale>global bunte>bunt unschlagbare>unschlagbar goldene>golden traumhafte>traumhaft pinke>pink verfügbare>verfügbar offene>offen saftige>saftig
+WORDS['de'] = _d("""kühlend>kühlen vibrierend>vibrieren wehklagend>wehklagen joggend>joggen skatend>skaten gierend>gieren gellend>gellen herannahend>herannahen lohend>lohen läuternd>läutern leerend>leeren verwesend>verwesen schwindelnd>schwindeln
+ schneidend>schneiden knospend>knospen kündend>künden dreinblickend>dreinblicken einend>einen ermattend>ermatten fiepend>fiepen gleichend>gleichen grenzend>grenzen herumlungernd>herumlungern herumtollend>herumtollen piksend>piksen rockend>rocken
+ rivalisierend>rivalisieren wetteifernd>wetteifern revitalisierend>revitalisieren terakristallisierend>terakristallisieren kaspernd>kaspern aufheiternd>aufheitern globale>global bunte>bunt unschlagbare>unschlagbar goldene>golden traumhafte>traumhaft pinke>pink verfügbare>verfügbar offene>offen saftige>saftig
  südliche>südlich schräge>schräg flache>flach bisherige>bisherig japanische>japanisch feierliche>feierlich innere>inner innerste>inner allgemeine>allgemein
  drahtlose>drahtlos ideale>ideal nördliche>nördlich internationale>international automatische>automatisch kosmische>kosmisch schlammige>schlammig coolste>cool
  schmale>schmal kaputte>kaputt lässige>lässig rissige>rissig hellblaue>hellblau mobile>mobil anwesende>anwesend ehrwürdige>ehrwürdig psychische>psychisch
@@ -114,6 +117,7 @@ WORDS['de'] = _d("""globale>global bunte>bunt unschlagbare>unschlagbar goldene>g
  forschungsreisende>forschungsreisender leidtragende>leidtragender bedürftige>bedürftiger springbrunn>springbrunnen medaill>medaille""")
 FORMS['de'] = _d("""aufleveln>aufleveln aufzumischen>aufmischen dazwischenzufunken>dazwischenfunken dorthingelangen>dorthingelangen draufloszumalen>drauflosmalen einflauschen>einflauschen
  hinunterzuzischen>hinunterzischen hierherzugelangen>hierhergelangen neuzuknüpfen>neuknüpfen einmuscheln>einmuscheln großgewachsene>großgewachsen dazuzählen>dazuzählen rausstarren>rausstarren
+ steig>steigen überreife>überreif überreifen>überreif zwirbel>zwirbel gefallen>gefallen fur>für zuruck>zurück uber>über heruberwandern>herüberwandern spure>spüren rollläden>rollladen debut>debüt parfum>parfüm pokemon>pokémon crypto-pokemon>crypto-pokémon city-cafe>city-café
  bekannterweise>bekannterweise leichtfällt>leichtfallen drauffällt>drauffallen kühlgehalten>kühlhalten näherstanden>näherstehen näherzuziehen>näherziehen kampunfähigen>kampfunfähig umflechten>umflechten
  sicher>sicher dieser>dieser sollen>sollen danken>danken trotzen>trotzen schonen>schonen statten>statten mehren>mehren wilder>wild lieben>lieben
  raue>rau rauen>rau offenbaren>offenbaren versteckte>verstecken beliebte>beliebt beliebten>beliebt up-grade>up-grade

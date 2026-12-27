@@ -119,7 +119,7 @@ def ja_forms(text):
         if w and KATA.match(w) and KAN.search(sf[i]): forms[i] = AS_WRITTEN.get(sf[i], sf[i])
         elif w in WORDFORM and not KAN.search(sf[i]): forms[i] = WORDFORM[w]
     return [unicodedata.normalize('NFKC', x).upper() if LATIN.search(x) and not NOTLATIN.search(x) else x for w in forms if w for x in w.split(' ')]
-import forms as FM, latin_fixes as LF, spellings as SP, hyphens
+import forms as FM, latin_fixes as LF, spellings as SP, hyphens, twoforms as TF
 OUT = pickle.load(gzip.open(C.p('others', 'counts.pkl.gz'))) if len(LANGS) < 4 else {}
 for L in LANGS:
     OUT[L] = {}
@@ -154,9 +154,10 @@ for L in LANGS:
     for fr, TT in tok.items():
         c = collections.Counter()
         for s, ts in TT:
-            forms = []
-            for sfc, raw, pos, flag in ts:
-                forms.append(lem(raw))
+            forms = []; two = any(t[1] in TF.FORMS[L] for t in ts)
+            start = TF.starts(unicodedata.normalize('NFKC', prenorm(s, L)), ts) if two and L == 'de' else None
+            for i, (sfc, raw, pos, flag) in enumerate(ts):        # word forms of two words by the words beside them, as lemmatize.py
+                forms.append((TF.decide(L, ts, i, start[i] if start else False) if two else None) or lem(raw))
             fixes, also = {}, {}
             SP.apply(L, unicodedata.normalize('NFKC', prenorm(s, L)), ts, forms, fixes, also, lem, REF)
             c.update(w for w in forms if w)

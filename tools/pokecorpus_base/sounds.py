@@ -14,6 +14,10 @@ English, French, German: a dictionary form is a sound when
             its uses it stands between two punctuation marks with nothing but such unlisted words and sounds, and an exclamation
             mark, a question mark or three dots follow ("Bwam!", "Pirl pirl!"). A name that is only ever called out is set aside
             with them; a speaker's name before a colon is not.
+  read      (12-27) it is in inputs/latin_cries.tsv: words of the word lists too (peli, room, robben) that stand, in at least two of three of
+            their uses, in lines whose Japanese version is all cries (sounds_ja.tsv); 493 such words were listed and read, 54 were none.
+  drawn     (12-27) it is spelled with a letter three times in a row in at least two of three of its uses, stands alone in as many, and is an
+            uncommon word (zipf under 3.6 in wordfreq): Phooo, counted under pho (a soup), Armaaa! (Armaldo), Tyrooo! (Tyrunt).
 Japanese: a dictionary form that UniDic tags as an interjection, a particle, an auxiliary, a conjunction, a pronoun, an adnominal, an affix or
 a symbol in most of its uses (the parts of speech step 2.2 sets aside, for words the general corpus lacks), and the mimetic words of
 JMdict (tag on-mim; the mimetic lists of the type pages are made apart).
@@ -21,6 +25,11 @@ JMdict (tag on-mim; the mimetic lists of the type pages are made apart).
 noise (グロロロ, Grrooooo; ガゴン, clang); without a link, when it is spelled like one (a final small tsu or long mark, a small vowel,
 a syllable said twice). Before, every such word was set aside, with 2,500 names and compounds among them (バイトリーダー, シャインピンク).
 A compound that begins with a prefix (異次元, 不可能) is a noun.
+(12-27) line: the Japanese line is all kana, the English line holds no ordinary word (Paaa, Sprrr, Ali ali), and at least two of three of the
+word's uses are in such lines: オハ (Passimian), はんにゃ (Sprigatito; 般若, a mask), 442 words, read; names of people are left out. read: the
+cries, noises and exclamations among the rare kana words that no word list has, and those whose English line holds one ordinary word
+(inputs/ja_cries.tsv, read one by one: 327 words of the 815 that no word list has, 107 of those
+whose English line holds one ordinary word, and 77 of the 445 whose reading is a native word: シッシッ, びたん).
 Output <BUILD>/manifest/sounds_<lang>.tsv: word, uses, why, example. Usage: sounds.py [ja en fr de]"""
 import os, sys, re, csv, gzip, pickle, collections, unicodedata
 import config as C, freq as Fq
@@ -42,9 +51,9 @@ INTJ = {
  lalala lala ladida mäh mann-o-mann mhm miau mjam mmh mmm mäuschenstill! moin muh muahaha mwahaha na nä naja nanu näh nana nee nein nö nun! o oh ohh oha ohje oho ohoho oi oink oje ojemine ojeoje oh-oh okay ok okidoki ooh oooh och örks pah papperlapapp patsch peng pff pfff pfft pfui phuh piep piepiep pieps plitsch platsch plopp plumps potz potzblitz prost pst psst puh puuh puuuh pscht quak quiek rätsch rumms rums rumpel schnapp! schnarch schnief schluchz schluck schnauf schnurr schwupp schwuppdiwupp servus seufz sieh-an! so-so soso schwups st stopp! tadaa tada tja tjaja tralala trallala trari trara trippel tröt tschack tschau tschilp tschüs tschüss tschüssi
  tschüssikowski tut tuut uah uaah uff uffz ugh uh uhh uhm ui uiui uiuiui ulala ups urgh urks urgs uups vorsicht! wah waah waaah wau wauwau weh wehe wiehern! willkommen! wow woah wooah whoa wuff wumm wupp wusch wuhu yay yeah yep yo yippie zack zisch zonk zosch zzz grummel ups uiii pardon sorry grüezi servus ciao bon bonjour voilà olé au-weia mist! herrgott donnerwetter gott-o-gott hoi howdy aloha arr hiyah biep happs jippie juchu pika? rawr nom mampf knabber schmatz""") - {'achtung!', 'hoch!', 'hübsch!', 'klaro!', 'mäuschenstill!', 'nun!', 'schnapp!', 'sieh-an!', 'stopp!', 'vorsicht!', 'wiehern!', 'willkommen!', 'mist!', 'pika?', 'au', 'baff', 'bon', 'krach', 'knall', 'hust', 'schluck', 'schnurr', 'rumpel', 'tut', 'st', 'weh', 'ding', 'klick', 'gluck', 'trippel', 'ei', 'heia', 'platsch', 'plumps', 'herrgott', 'donnerwetter', 'dong', 'happs', 'nom', 'bums', 'knurr', 'hach', 'schnauf', 'patsch', 'tröt', 'o', 'ho', 'knabber'}}
 # (new, 12-27) ordinary words that mostly stand alone, read from the list of 'alone'
-REAL = {'en': _s('nincompoop botheration mildewy moneywise supportively reinitialize phlogiston cheapie whirly lawbreaker fantabulous'),
-        'fr': _s('moussaillon ploutocrate pustuleux rougissement sublimissime rancœur'),
-        'de': _s('fünfundsiebzig spinnwebe umtaufen schmetterer frohlocket')}
+REAL = {'en': _s('nincompoop botheration mildewy moneywise supportively reinitialize phlogiston cheapie whirly lawbreaker fantabulous etcetera droit awkward'),
+        'fr': _s('moussaillon ploutocrate pustuleux rougissement sublimissime rancœur anxiogène aide-moi vas-y strike inferno nanard peace'),
+        'de': _s('fünfundsiebzig spinnwebe umtaufen schmetterer frohlocket energiefokus uhu awkward panda patina torus')}
 VOW = re.compile(r'[aeiouyàâäéèêëîïôöùûüÿæœáíóúãõåøəɑ]'); RUN = re.compile(r'(.)\1\1')
 ABBR = _s('mr mrs ms dr jr sr st tv pc cd dvd bbq vip rpg npc pkmn bgm vs lv lvl hp pp pts pt nr str kg km cm mm ml gps dj mc pvp pve sfx vfx rnd xl xxl tm hm cs ds gb gbc gba nds db mb tcg sms dna dns svp rdv nb tjr tjrs slt bcp mdr ptdr gmbh usw bzw ggf ca vgl nr zb tsd mio mrd std min sek')
 NOVOWEL = _s('hrm hrmm hrmph hmph hmpf hmpff bzt brzt bzzrt tsk tch psh pfft pft pst ngh nghh fwsh rmm mrr krk zrt zrp zrmm grmbl mpf mhm grm brm krch kch skrk tss pscht schh klk')
@@ -75,6 +84,8 @@ def word_like(w, lang, known, freq):
             if b in known and len(b) >= 4 and any(x in known and len(x) >= 3 for x in (a, a[:-1] if a[-1] in 'sn' else a, a[:-2] if a.endswith(('es', 'en', 'er')) else a, a + 'e')): return True
     return False
 CUT = re.compile(r'[.!?…,;:—–"“”„«»()\[\]♪♥★☆\n]|\s-\s|\\n|\\r|\\c')
+CRIES = collections.defaultdict(set)
+for _r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'latin_cries.tsv'), encoding='utf-8'), delimiter='\t'): CRIES[_r['language']].add(_r['word'])
 def latin(L):
     K = pickle.load(gzip.open(C.p('kinds', 'kinds.pkl.gz'))); CK = {'dex', 'item', 'description', 'dialogue', 'move'}
     known = set()
@@ -86,8 +97,8 @@ def latin(L):
     known |= set(__import__('wordforms').table(L))
     from wordfreq import get_frequency_dict
     freq = get_frequency_dict(L, wordlist='best')
-    n = collections.Counter(); alone = collections.Counter(); ex = {}
-    names = collections.Counter()
+    n = collections.Counter(); alone = collections.Counter(); drawn = collections.Counter(); ex = {}
+    uncommon = lambda f, raw: bool(RUN.search(raw)) and freq.get(f, 0) < 10 ** (3.6 - 9)
     for g in C.ORDER:
         if not os.path.exists(C.p('tok', f'{g}.pkl.gz')): continue
         lang = pickle.load(gzip.open(C.p('lang', f'{g}.pkl.gz'))); FO = pickle.load(gzip.open(C.p('forms', L, f'{g}.pkl.gz')))
@@ -96,7 +107,7 @@ def latin(L):
             toks = rec.get(L)
             if not toks or K.get(uid) not in CK or not C.tr_usable(lang.get(uid), L): continue
             forms = FO[uid][0]
-            un = [bool(f) and not p and '〈' not in f and (f in INTJ[L] or f not in known and raw not in known or pattern(f, L, known)) for (s, raw, p, fl), f in zip(toks, forms)]
+            un = [bool(f) and not p and '〈' not in f and (f in INTJ[L] or f not in known and raw not in known or pattern(f, L, known) or uncommon(f, raw)) for (s, raw, p, fl), f in zip(toks, forms)]
             if not any(un):
                 for f, (s, raw, p, fl) in zip(forms, toks):
                     if f and not p: n[f] += 1
@@ -123,10 +134,12 @@ def latin(L):
                     if toks[i][2]: continue
                     n[f] += 1
                     if un[i] and al: alone[f] += 1
+                    if uncommon(f, toks[i][1]): drawn[f] += 1
                     if un[i] and f not in ex: ex[f] = (m[1], ' '.join(toks[j][0] for j in sg)[:60])
     out = []
     for w, c in n.items():
-        why = None if w in REAL[L] else 'list' if w in INTJ[L] else 'pattern' if pattern(w, L, known) else 'alone' if alone[w] >= 2 / 3 * c and w not in known and '〈' not in w and len(w) > 1 and "'" not in w and not word_like(w, L, known, freq) else None
+        why = None if w in REAL[L] else 'read' if w in CRIES[L] else 'list' if w in INTJ[L] else 'pattern' if pattern(w, L, known) else 'alone' if alone[w] >= 2 / 3 * c and w not in known and '〈' not in w and len(w) > 1 and "'" not in w and not word_like(w, L, known, freq) \
+            else 'drawn' if drawn[w] >= 2 / 3 * c and alone[w] >= 2 / 3 * c and len(w) > 1 and '〈' not in w else None
         if why: out.append((w, c, why) + ex.get(w, ('', '')))
     return out
 # English words for noises: a kana word linked to one is a noise
@@ -165,6 +178,12 @@ def japanese():
                 if dp[j] is not None and k[j:i] in kw and k[j] not in 'ーッャュョァィゥェォン': dp[i] = max(dp[i] or 0, dp[j], i - j)
         return (dp[len(k)] or 0) >= 3 and len(k) >= 5
     CUTS = re.compile(r'[^\u3041-\u3096\u30a1-\u30fa\u30fc\u4e00-\u9fff々A-Za-z0-9]+')
+    from wordfreq import get_frequency_dict
+    ORD = {w for w, x in get_frequency_dict('en', wordlist='best').items() if x >= 10 ** (2.5 - 9)}          # ordinary English words
+    KIND = pickle.load(gzip.open(C.p('kinds', 'kinds.pkl.gz'))); CK = {'dex', 'item', 'description', 'dialogue'}; ALLKANA = re.compile(r'[\u3041-\u3096\u30a1-\u30fa\u30fc゛゜~]+')
+    LINE, TOLD = collections.Counter(), collections.Counter()
+    READ = {r['word'] for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'ja_cries.tsv'), encoding='utf-8'), delimiter='\t')}
+    NOCRY = _s('ファイヤー ボマー シビルドンナイト ゲイン ナーコ 鰐 ネイチャー')
     for g in C.ORDER:
         if not os.path.exists(C.p('tok', f'{g}.pkl.gz')): continue
         FO = pickle.load(gzip.open(C.p('forms', 'ja', f'{g}.pkl.gz'))); JT = pickle.load(gzip.open(C.p('ja_text', f'{g}.pkl.gz')))
@@ -177,6 +196,10 @@ def japanese():
         for uid, rec in pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz'))).items():
             if uid not in FO or not rec.get('ja'): continue
             forms = FO[uid][0]; toks = rec['ja']; text = JT[uid][0]; pos = []; k = 0
+            if KIND.get(uid) in CK:
+                en = rec.get('en'); TOLD.update(f for f in forms if f)
+                if en and all(ALLKANA.fullmatch(t[0]) for t in toks) and \
+                        all(not t[2] and (t[1] in SE or t[1] not in ORD or pattern(t[1], 'en', ())) for t in en): LINE.update(f for f in forms if f)
             for i, ((s, raw, p, fl), f) in enumerate(zip(toks, forms)):
                 a = text.find(s, k); pos.append(a); k = a + len(s) if a >= 0 else k
                 if f and '〈' not in f:
@@ -200,8 +223,9 @@ def japanese():
     out = []
     for w, c in P.items():
         t = sum(c.values()); a = sum(v for k, v in c.items() if k in SETASIDE_JA)
-        why = 'list' if w in INTJ_JA else 'part of speech' if a > t / 2 else 'mimetic' if w in mim or kata(w) in mim or w.rstrip('ッっー') in mim \
-            else 'pattern' if odd(w) and REP.match(kata(w)) else 'alone' if odd(w) and alone[w] >= 2 / 3 * t and len(w) > 1 and cried(w) else None
+        why = 'list' if w in INTJ_JA else 'read' if w in READ else 'part of speech' if a > t / 2 else 'mimetic' if w in mim or kata(w) in mim or w.rstrip('ッっー') in mim \
+            else 'pattern' if odd(w) and REP.match(kata(w)) else 'alone' if odd(w) and alone[w] >= 2 / 3 * t and len(w) > 1 and cried(w) \
+            else 'line' if LINE[w] and LINE[w] >= 2 / 3 * TOLD[w] and w not in names and w not in NOCRY and '〈' not in w else None
         if why: out.append((w, t, why) + ex[w])
     return out
 if __name__ == '__main__':

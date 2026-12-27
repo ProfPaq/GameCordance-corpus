@@ -12,9 +12,11 @@ Then the spelling rules of spellings.py (step 1.7).
 filed under the wrong word or left inflected (German participles, adjectives and compounds, English -ing forms, French
 participles and missing accents). A word form in the table skips latin_fixes.GENERAL, which mended some of the same errors for the
 word it was made for only (funk, drachen). BYLINE: one spelling, two words, decided by the English line (weiß: wissen or white;
-aura: avoir or the aura; rose: rise or the flower). The two count tables of forms.py are taken over lines written in the
+aura: avoir or the aura; rose: rise or the flower). (12-27) Word forms that belong to two words (left, bleibe, parti) go where the
+words beside them put them: twoforms.py. The two count tables of forms.py are taken over lines written in the
 language only (langid.py). build/forms/<lang>/_map.pkl: {word form: dictionary form}, for the general corpus and the other
 franchises (steps35/general_rates.py, others.py).
+build/forms/<lang>/_split.pkl: {word form decided by the line: {'low', 'cap': uses under each dictionary form, without and with a capital}}.
 Output build/forms/<lang>/<Game>.pkl.gz: {uid: (forms, fixes, also)}: forms[i] is token i's dictionary form ('' = not
 counted); fixes {i: code}: 'remap', 'fix5', 'fix5-drop', 'blasen', 'klauen', 'stutter', 'drawn-out', 'dialect', 'fused';
 also {i: further words} for fused forms (gonna -> go, also 'to')."""
@@ -88,7 +90,9 @@ def after_digit(text, toks):
         if k < 0: out.append(False); continue
         out.append(k > 0 and (text[k - 1].isdigit() or text[k - 1] in '°%')); pos = k + len(s)
     return out
-import spellings as SP, hyphens
+import spellings as SP, hyphens, twoforms as TF
+SPLIT = collections.defaultdict(lambda: {'low': collections.Counter(), 'cap': collections.Counter()})
+BYLINE = {'de': {'weiß', 'weiss', 'geschickt', 'krieg', 'liebe'}, 'en': {'rose'}, 'fr': {'nouvelles', 'aura', 'auras', 'blanche', 'blanches', 'élevé', 'élevée', 'élevés', 'élevées'}}[LANG] | TF.FORMS[LANG]
 REF = SP.reference(LANG, vocab)
 HY = hyphens.Hyphens(LANG, vocab, lem, (lambda w: SP.verb_pronoun(w, lem, REF)) if LANG == 'fr' else (lambda w: None))
 CAPS_PL = re.compile(r'[A-ZÄÖÜ]{2,}s')
@@ -102,7 +106,10 @@ for g in games:
         if not toks: continue
         forms, fixes = [], {}
         dexmove = mids[uid] in DM
-        digit = None
+        digit = None; start = None
+        two = any(x[1] in TF.FORMS[LANG] for x in toks)
+        if two and LANG == 'de':
+            start = TF.starts(unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(C.restored(mids[uid], LANG, M[uid].get(LANG, '')))), LANG)), toks)
         if not dexmove and any(x[1] in DIG for x in toks):
             digit = after_digit(unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(C.restored(mids[uid], LANG, M[uid].get(LANG, '')))), LANG)), toks)
         for i, (s, raw, pos, flag) in enumerate(toks):
@@ -111,6 +118,7 @@ for g in games:
             nm = pokename(raw) if len(raw) >= 3 and '-' not in raw else None
             if nm: forms.append(nm); fixes[i] = 'name'; continue
             by = byline(raw, flag, M[uid], toks, i)
+            if by is None and two: by = TF.decide(LANG, toks, i, start[i] if start else False, M[uid])
             if by is not None:
                 forms.append(by); fixes[i] = 'line'; continue
             if LANG == 'de' and raw == 'klauen' and cap.get(raw, 0) >= 0.5:
@@ -147,6 +155,8 @@ for g in games:
             for i, L in enumerate(forms):
                 if L in HY.REP and not toks[i][2]: forms[i] = HY(L); fixes.setdefault(i, 'hyphen')
         for c in fixes.values(): stats[c] += 1
+        for i, t in enumerate(toks):
+            if t[1] in BYLINE and not t[2] and forms[i]: SPLIT[t[1]]['cap' if t[3] & 1 else 'low'][forms[i]] += 1
         out[uid] = (forms, fixes, also)
     q = C.p('forms', LANG, f'{g}.pkl.gz')
     with gzip.open(q + '.tmp', 'wb', compresslevel=3) as fh: pickle.dump(out, fh, protocol=5)
@@ -154,4 +164,5 @@ for g in games:
 q = C.p('forms', LANG, '_map.pkl')
 with open(q + '.tmp', 'wb') as fh: pickle.dump({w: HY(HY.lemma(w)) for w in vocab}, fh, protocol=5)
 os.replace(q + '.tmp', q)
+with open(C.p('forms', LANG, '_split.pkl'), 'wb') as fh: pickle.dump({w: {k: dict(v) for k, v in x.items()} for w, x in SPLIT.items()}, fh, protocol=5)
 print(LANG, dict(stats), 'spellings with and without a hyphen joined', len(HY.REP), flush=True)

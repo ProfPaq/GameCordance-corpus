@@ -188,6 +188,8 @@ def apply(lang, text, toks, forms, fixes, also, lem, ref):
         if RUN.search(raw):
             best = max((c for c in candidates(raw) if c in ref and len(c) >= 2 and VOWEL.search(c)), key=lambda c: ref[c], default=None)
             if best and ref[best] >= 20 * ref.get(raw, 0):
+                if lang == 'en' and best in FUSED:                        # kiiinda: kind and of
+                    w = FUSED[best]; forms[i] = lem(w[0]) or w[0]; also[i] = ' '.join(w[1:]); fixes[i] = 'fused'; continue
                 forms[i] = lem(best) or best; fixes[i] = 'drawn-out'; continue
         if lang == 'en':
             if raw.endswith('in') and raw not in NAMES['en'] and here and ch(here[1]) in APOS and not ch(here[1] + 1).isalpha() \

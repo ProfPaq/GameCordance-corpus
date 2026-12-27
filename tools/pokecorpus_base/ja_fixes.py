@@ -35,8 +35,12 @@ order rebuild5.py applies them (step 1.3–1.6 of drafts/proposed-method.md):
 6h. (new, 12-27) names in katakana that the tokenizer files under an ordinary word count as they are written (NAMEWORD)
 6i. (new, 12-27) misreadings of kana found by reading every word with kanji that the text has only in kana and whose English line holds none of
    its dictionary meanings: rare words line by line (inputs/ja_misread.tsv, made by word_forms/ja_misread.py: わしの まごは, my grandson, had been
-   read as 語派, a branch of languages), others by the word (inputs/ja_misread_words.tsv: こーゆー, such: 公有, publicly owned)
-6e. (new, 12-27) words in Latin letters count as one word whatever their case and width (Trade, TRADE)
+   read as 語派, a branch of languages), others by the word (inputs/ja_misread_words.tsv: こーゆー, such: 公有, publicly owned); then the rare
+   kana words that no word list has and that are no row of known words (815, all read): words cut by a dash or a wavy line (クリスタルバ−ジョン,
+   カムバ～ック), speech in katakana (ソダッタ), slang endings (ダッセー: ださい), pieces of words, the kana table read aloud;
+   and the 445 rare kana words whose reading is a native word (ヒトツ: 一つ, スキ: 隙, オシリ: 尻)
+6e. (new, 12-27) words in Latin letters count as one word whatever their case and width (Trade, TRADE); four or more of them in a row are a
+   sentence in another language (the visitors of Black 2/White 2, the television programme that teaches English) and no Japanese words
 7. split readings counted under both words (both_map of compound_join.py, 12-22)
 Output build/forms/ja/<Game>.pkl.gz: {uid: (forms, fixes, also)}: forms[i] = the form token i counts under ('' = counted
 in the token before it); fixes {i: code}; also {i: second word} for split readings."""
@@ -384,6 +388,8 @@ for g in games:
                     continue
             if sf[i] in NAMEWORD and w != sf[i] and (NAMEWORD[sf[i]] is None or NAMEWORD[sf[i]].search(t.get('en') or '')):
                 forms[i] = sf[i]; fixes[i] = 'name as written'; stats['name as written'] += 1; also.pop(i, None); continue
+            if w == '戦ぐ' and '戦' in sf[i]: w = forms[i] = '戦い'; fixes[i] = 'misread'        # 戦いで: in battle, not そよぐ (rustle)
+            if w == '開会' and 'ー' in sf[i]: w = forms[i] = sf[i]; fixes[i] = 'cry'                # かーいかい, Machamp
             if sf[i] == 'オモテ' and w == '表' and MASK.search(t.get('en') or ''): w = forms[i] = '面'; fixes[i] = 'word form'
             if w in SPELLING and not (w == '吊る' and '吊' in sf[i]): w = forms[i] = SPELLING[w]; fixes[i] = 'spelling'; stats['spelling'] += 1
             if KAN.search(sf[i]):
@@ -394,6 +400,13 @@ for g in games:
                 if more: also[i] = ' '.join(more)
         for i, w in enumerate(forms):                      # words in Latin letters: one word whatever the case (Trade, TRADE)
             if w and LATIN.search(w) and not NOTLATIN.search(w): forms[i] = unicodedata.normalize('NFKC', w).upper()
+        la = [bool(LATIN.search(s or '')) and not NOTLATIN.search(s) and '〈' not in raw[i] for i, s in enumerate(sf)]; i = 0
+        while i < len(la):
+            j = i
+            while j < len(la) and la[j]: j += 1
+            if j - i >= 4:
+                for k in range(i, j): forms[k] = ''; fixes[k] = 'other language'; stats['other language'] += 1
+            i = j + 1
         for i, w in enumerate(raw):
             k = BOTH_MID.get((mid, forms[i]))
             if k and sf[i] in ('あと', 'こおり'): also[i] = k; stats['both'] += 1
