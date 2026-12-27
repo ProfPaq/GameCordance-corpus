@@ -349,8 +349,8 @@
      "dropped by the general-language test": [
       "か",
       "何",
-      "らしい",
       "一部",
+      "らしい",
       "昔",
       "小さな"
      ],
@@ -615,14 +615,14 @@
       "だ",
       "様",
       "飴",
-      "林檎",
       "形",
+      "林檎",
       "喜ぶ",
       "美味しい",
       "くるくる",
       "茶",
-      "回る",
       "細工",
+      "回る",
       "兎に角"
      ],
      "words": 8,
@@ -815,8 +815,8 @@
      "dropped by the general-language test": [
       "影響",
       "あらゆる",
-      "あしらう",
-      "木彫り"
+      "木彫り",
+      "あしらう"
      ],
      "words": 14,
      "L1": {
@@ -1001,9 +1001,9 @@
       "出来る",
       "も",
       "食べる",
-      "させる",
       "ポフィン",
       "材料",
+      "させる",
       "注意",
       "直す",
       "投げる",
@@ -1192,8 +1192,8 @@
       "core": 1
      },
      "top": [
-      "嗅ぐ",
       "ミント",
+      "嗅ぐ",
       "香り",
       "上がる",
       "ポケモン",
@@ -1355,8 +1355,8 @@
       "食卓",
       "皿",
       "使い分ける",
-      "厚手",
       "変身",
+      "厚手",
       "ボール"
      ],
      "cannot tell": 234,
@@ -2075,8 +2075,8 @@
       "ポイント",
       "ポケモン",
       "レベル",
-      "餅",
       "練り込む",
+      "餅",
       "与える",
       "木の実",
       "素早い"
@@ -2532,8 +2532,8 @@
      "top": [
       "ポケモン",
       "回復",
-      "嗅ぐ",
       "ミント",
+      "嗅ぐ",
       "ポイント",
       "上げる",
       "詰まる",
@@ -2549,7 +2549,7 @@
       "異常",
       "防御",
       "素早い",
-      "餅"
+      "練り込む"
      ],
      "cannot tell": 84,
      "4.4": {
@@ -5398,19 +5398,19 @@
     "passed, a word passes alone": 14
    },
    "colour full": {
-    "tested": 8192,
+    "tested": 8188,
     "passed": 49,
     "passed, no word passes alone": 16,
     "passed, a word passes alone": 33
    },
    "shape full": {
-    "tested": 8884,
+    "tested": 8879,
     "passed": 39,
     "passed, a word passes alone": 29,
     "passed, no word passes alone": 10
    },
    "habitat full": {
-    "tested": 5167,
+    "tested": 5163,
     "passed": 31,
     "passed, no word passes alone": 8,
     "passed, a word passes alone": 23
@@ -5615,13 +5615,13 @@
      },
      "everyday": {
       "core": 9,
-      "common": 2,
-      "neither": 2
+      "neither": 2,
+      "common": 2
      },
      "top": [
       "print",
-      "delivery",
       "stationery",
+      "delivery",
       "feature",
       "let",
       "hold",
@@ -5996,15 +5996,15 @@
       "will",
       "grow",
       "ingredient",
-      "consume",
       "point",
+      "consume",
       "feed",
       "poffin",
       "lose",
+      "soil",
       "plant",
       "pokéblock",
-      "loamy",
-      "soil"
+      "loamy"
      ],
      "words": 6,
      "L1": {
@@ -6036,8 +6036,8 @@
      "K5 key": 16,
      "second list": 2,
      "dropped by the general-language test": [
-      "more",
       "in",
+      "more",
       "its",
       "quickly",
       "level",
@@ -6111,8 +6111,8 @@
       "around",
       "exceptionally",
       "happily",
-      "delicious",
       "shape",
+      "delicious",
       "spin",
       "tea"
      ],
@@ -6152,8 +6152,8 @@
       "single",
       "high",
       "price",
-      "buy",
       "maniac",
+      "buy",
       "lovely",
       "admire"
      ],
@@ -6283,8 +6283,8 @@
       "consume",
       "one",
       "spray",
-      "topical",
       "apply",
+      "topical",
       "use",
       "wound",
       "type",
@@ -6337,9 +6337,9 @@
       "terrain",
       "mask",
       "wield",
-      "carve",
       "wooden",
       "adorn",
+      "carve",
       "persist"
      ],
      "words": 9,
@@ -6471,8 +6471,8 @@
       "when",
       "only",
       "will",
-      "time",
       "one",
+      "time",
       "boost",
       "and",
       "but",
@@ -7022,8 +7022,8 @@
      "second list": 0,
      "dropped by the general-language test": [
       "with",
-      "use",
       "when",
+      "use",
       "on",
       "allow",
       "and",
@@ -7098,8 +7098,8 @@
       "harvest",
       "team",
       "hoenn",
-      "peony",
       "clue",
+      "peony",
       "region",
       "tone",
       "galactic",
@@ -7870,9 +7870,9 @@
       "stat",
       "pokémon",
       "consume",
-      "dough",
-      "mochi",
       "knead",
+      "mochi",
+      "dough",
       "nutritious",
       "slightly",
       "hp",
@@ -8318,13 +8318,13 @@
      },
      "everyday": {
       "core": 9,
-      "common": 2,
-      "neither": 2
+      "neither": 2,
+      "common": 2
      },
      "top": [
       "print",
-      "delivery",
       "stationery",
+      "delivery",
       "feature",
       "let",
       "hold",
@@ -8388,8 +8388,8 @@
       "pack",
       "base",
       "mint",
-      "mochi",
       "knead",
+      "mochi",
       "injure",
       "heal",
       "nutritious",
@@ -8718,8 +8718,8 @@
      "K5 key": 19,
      "second list": 15,
      "dropped by the general-language test": [
-      "data",
-      "dummy"
+      "dummy",
+      "data"
      ],
      "words": 16,
      "L1": {
@@ -9511,8 +9511,8 @@
      "second list": 9,
      "dropped by the general-language test": [
       "white",
-      "anywhere",
-      "trust"
+      "trust",
+      "anywhere"
      ],
      "words": 1,
      "L1": {
@@ -11312,7 +11312,7 @@
   },
   "5.3": {
    "item category full+partial": {
-    "tested": 1168,
+    "tested": 1172,
     "passed": 24,
     "passed, a word passes alone": 18,
     "passed, no word passes alone": 6
@@ -11346,36 +11346,36 @@
     "passed, no word passes alone": 1
    },
    "colour full+partial": {
-    "tested": 5330,
+    "tested": 5333,
     "passed": 27,
     "passed, a word passes alone": 17,
     "passed, no word passes alone": 10
    },
    "colour full": {
-    "tested": 1202,
+    "tested": 1205,
     "passed": 4,
     "passed, a word passes alone": 4
    },
    "shape full": {
-    "tested": 1393,
+    "tested": 1397,
     "passed": 5,
     "passed, no word passes alone": 1,
     "passed, a word passes alone": 4
    },
    "shape full+partial": {
-    "tested": 6054,
+    "tested": 6060,
     "passed": 19,
     "passed, a word passes alone": 8,
     "passed, no word passes alone": 11
    },
    "habitat full+partial": {
-    "tested": 3493,
+    "tested": 3497,
     "passed": 17,
     "passed, a word passes alone": 15,
     "passed, no word passes alone": 2
    },
    "habitat full": {
-    "tested": 835,
+    "tested": 839,
     "passed": 6,
     "passed, a word passes alone": 6
    }
@@ -11951,14 +11951,14 @@
       "plus",
       "son",
       "mais",
-      "baie",
       "pour",
+      "baie",
       "ingrédient",
       "poffin",
       "stat",
       "avoir",
-      "pokébloc",
-      "planter"
+      "planter",
+      "pokébloc"
      ],
      "words": 4,
      "L1": {
@@ -12698,13 +12698,13 @@
       "spread": 4
      },
      "everyday": {
-      "neither": 1,
       "core": 2,
+      "neither": 1,
       "common": 1
      },
      "top": [
-      "aromate",
       "développer",
+      "aromate",
       "humer",
       "défense"
      ],
@@ -12833,8 +12833,8 @@
       "auprès",
       "table",
       "doux",
-      "soi",
       "emporter",
+      "soi",
       "enfant",
       "donc",
       "texture"
@@ -13045,8 +13045,8 @@
       "bien",
       "encore",
       "auquel",
-      "possibilité",
-      "infini"
+      "infini",
+      "possibilité"
      ],
      "words": 20,
      "L1": {
@@ -13449,8 +13449,8 @@
      "second list": 1,
      "dropped by the general-language test": [
       "attaque",
-      "exotique",
-      "curieux"
+      "curieux",
+      "exotique"
      ],
      "words": 7,
      "L1": {
@@ -13544,8 +13544,8 @@
       "porteur",
       "collectionner",
       "épreuve",
-      "oléa",
-      "presser"
+      "presser",
+      "oléa"
      ],
      "words": 10,
      "L1": {
@@ -17025,13 +17025,13 @@
     "passed, a word passes alone": 5
    },
    "colour full+partial": {
-    "tested": 4224,
+    "tested": 4227,
     "passed": 18,
     "passed, no word passes alone": 7,
     "passed, a word passes alone": 11
    },
    "shape full+partial": {
-    "tested": 4786,
+    "tested": 4798,
     "passed": 15,
     "passed, a word passes alone": 9,
     "passed, no word passes alone": 6
@@ -17047,7 +17047,7 @@
     "passed, a word passes alone": 6
    },
    "habitat full+partial": {
-    "tested": 2704,
+    "tested": 2711,
     "passed": 11,
     "passed, a word passes alone": 9,
     "passed, no word passes alone": 2
@@ -17553,9 +17553,9 @@
       "wie",
       "land",
       "aussehen",
+      "lebzeit",
       "teilstück",
       "rätsel",
-      "lebzeit",
       "grau",
       "vorzeit"
      ],
@@ -17611,15 +17611,15 @@
      "K5 key": 22,
      "second list": 2,
      "dropped by the general-language test": [
-      "machen",
       "zutraulich",
+      "machen",
       "knursp-zutat",
       "verwendung",
       "reduzieren",
       "freundschaft",
+      "permanent",
       "euer",
       "zutraulichkeit",
-      "permanent",
       "damit",
       "wachsen",
       "pokériegel-zutat"
@@ -17792,8 +17792,8 @@
      "dropped by the general-language test": [
       "ihr",
       "letzter",
-      "hemd",
       "dafür",
+      "hemd",
       "sammler",
       "her"
      ],
@@ -17804,13 +17804,13 @@
      },
      "everyday": {
       "common": 2,
-      "absent": 1,
-      "neither": 1
+      "neither": 1,
+      "absent": 1
      },
      "top": [
       "glas",
-      "spielzeugflöte",
       "gläsern",
+      "spielzeugflöte",
       "flöte"
      ],
      "cannot tell": 10,
@@ -17973,8 +17973,8 @@
       "träger",
       "item",
       "tragen",
-      "verlängern",
       "dauer",
+      "verlängern",
       "attacke",
       "schaden",
       "geben",
@@ -18079,8 +18079,8 @@
       "item",
       "zum",
       "vom",
-      "verstärken",
       "tragen",
+      "verstärken",
       "stärke"
      ],
      "words": 2,
@@ -18558,10 +18558,10 @@
       "beliebt",
       "design",
       "material",
-      "laune",
+      "variieren",
       "picknickteller",
       "teller",
-      "variieren",
+      "laune",
       "speise",
       "robust",
       "flasche",
@@ -18591,8 +18591,8 @@
       "sie",
       "item",
       "zum",
-      "verstärken",
-      "tragen"
+      "tragen",
+      "verstärken"
      ],
      "words": 8,
      "L1": {
@@ -18663,8 +18663,8 @@
       "galaktik",
       "devon",
       "professor",
-      "ross",
-      "treu"
+      "treu",
+      "ross"
      ],
      "cannot tell": 422,
      "4.4": {
@@ -19182,8 +19182,8 @@
      "second list": 0,
      "dropped by the general-language test": [
       "werden",
-      "duftkraut",
       "räucherwerk",
+      "duftkraut",
       "effektivität"
      ],
      "words": 6,
@@ -19277,15 +19277,15 @@
       "cannot tell": 13
      },
      "everyday": {
-      "common": 3,
-      "neither": 4,
       "absent": 4,
+      "neither": 4,
+      "common": 3,
       "core": 2
      },
      "top": [
-      "bedarf",
-      "vervielfachen",
       "aufstufen",
+      "vervielfachen",
+      "bedarf",
       "kristallisieren",
       "automatisch",
       "z-attacke",
@@ -19453,8 +19453,8 @@
       "wert",
       "gebrauch",
       "mitstreiter",
-      "spielzeugflöte",
-      "gläsern"
+      "gläsern",
+      "spielzeugflöte"
      ],
      "cannot tell": 48,
      "4.4": {
@@ -19683,9 +19683,9 @@
       "karte",
       "automatisch",
       "speichern",
-      "bedarf",
-      "vervielfachen",
       "aufstufen",
+      "vervielfachen",
+      "bedarf",
       "innewohnen",
       "kristall",
       "pokéathlon-rekord",
@@ -20138,8 +20138,8 @@
      "K5 key": 15,
      "second list": 14,
      "dropped by the general-language test": [
-      "data",
-      "dummy"
+      "dummy",
+      "data"
      ],
      "words": 11,
      "L1": {
@@ -22700,7 +22700,7 @@
   },
   "5.3": {
    "item category full+partial": {
-    "tested": 742,
+    "tested": 743,
     "passed": 19,
     "passed, a word passes alone": 17,
     "passed, no word passes alone": 2
@@ -22735,7 +22735,7 @@
     "passed, a word passes alone": 2
    },
    "colour full+partial": {
-    "tested": 4460,
+    "tested": 4463,
     "passed": 23,
     "passed, a word passes alone": 18,
     "passed, no word passes alone": 5
@@ -22747,7 +22747,7 @@
     "passed, a word passes alone": 14
    },
    "shape full+partial": {
-    "tested": 5097,
+    "tested": 5099,
     "passed": 22,
     "passed, no word passes alone": 9,
     "passed, a word passes alone": 13

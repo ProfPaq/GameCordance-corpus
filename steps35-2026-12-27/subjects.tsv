@@ -209,7 +209,7 @@ level	context	language	subject	words	words_most_used	uses	result
 3		en	verb.weather	4	inflame liquefy rekindle spatter	4	ordinary (K1 not, K2 not, L3 cannot)
 4.1	Crystal	en	noun.animal	34	claw cross baby bear adult coat belly female mane pincer antenna drill brush pika web throat layer lip rail feeler insect fisher antler hoof offspring wrack chicken ounce bull critter	45	K3 key
 4.1	DreamRadar	en	noun.communication	70	thing call first guess leave head start item play name turn stop end check close special welcome spot matter hand form fire return rest stuff space idea collect air touch	166	K3 key
-4.1	DreamRadar	en	noun.object	18	need head run break white ice sun drink ring hole surface row upgrade flat lick shore sample rapid	44	K3 key
+4.1	DreamRadar	en	noun.object	17	need head run white ice sun drink ring hole surface row upgrade flat lick shore sample rapid	40	K3 key
 4.1	DreamRadar	en	noun.phenomenon	14	work head change luck air front sun charge current blast pressure influence magnetism serendipity	42	K3 key
 4.1	DreamRadar	en	noun.shape	12	turn space lead ring hole balance cup orb bend angle cone vortex	55	K3 key
 4.1	Ranch	en	adj.pert	5	fossil galactic green national evolutionary	19	K3 key
@@ -221,7 +221,7 @@ level	context	language	subject	words	words_most_used	uses	result
 4.1	Ranch	en	noun.time	16	run full set last sleep watch year fall tomorrow half nap slot era period friday calendar	44	K3 key
 4.1	Ranch	en	verb.motion	40	work run face set fall walk ride send carry miss dig draw stick remain arrive correct lower chase spin trip quit blast introduce board left shy lift square stroll dive	78	K3 key
 4.1	RedBlue	en	adj.pert	22	ideal physical local self volcanic specific coastal japanese mystical solar floral territorial aquatic tragic muscular graphic vocal lunar carnivorous pectoral maternal traumatic	22	K3 key
-4.1	RubySapphire	en	noun.phenomenon	23	issue fog puff chop flood blizzard magnetism fireball sunshine rainstorm thaw gravity hailstorm daylight fume hazard raindrop snowfall friction haze radiation windstorm propulsion	60	K3 key
+4.1	RubySapphire	en	noun.phenomenon	24	issue fog puff chop flood blizzard magnetism fireball sunshine rainstorm thaw gravity hailstorm daylight fume hazard raindrop snowfall friction haze radiation windstorm outgrowth propulsion	62	K3 key
 4.1	Sleep	en	noun.animal	27	human dragon cross baby fang pad worker mane rod tusk pincer whisker web layer bay sole feeler paw wool flicker knee vent bass perch forepaw sleeper shaft	38	K3 key
 4.1	Sleep	en	noun.food	44	grass round delicious shake green mushroom plate sake bread whip chew tongue puff sour herb chop gem roast sage pulse tuck sole dip meat batter breakfast kiss smoothie soda bun	44	K3 key
 4.1	Sleep	en	noun.plant	33	stone grass rocket key ear hop mushroom branch harvest pink rush pad crown herb cap poke bark pollen spore sage needle bay pod palm meat pulp savory foliage avocado climber	40	K3 key
@@ -387,7 +387,7 @@ level	context	language	subject	words	words_most_used	uses	result
 4.1	TCGPocket	fr	adj.all	90	aller devoir alors ici peu monde maintenant vrai mieux beau seul vivre mal dernier moins humain niveau côté rencontrer voler terre loin gros incroyable près jeu étrange lumière couleur vieux	94	K3 key
 4.1	TCGPocket	fr	adj.pert	13	humain énorme futur objectif physique scientifique acide critique nocturne céleste génétique astronomique onirique	13	K3 key
 4.1	TCGPocket	fr	noun.animal	23	monde tour seul tête attaque humain côté voler terre main jeu proie pied aile bleu fruit griffe géant plume antenne humanité chiot lapin	23	K3 key
-4.1	TCGPocket	fr	noun.artifact	81	aller devoir peu tour objet point changer cas tête dernier œil niveau côté cœur voler porte terre île lancer main feu pousser jeu lumière face pied carte aile argent jeter	89	K3 key
+4.1	TCGPocket	fr	noun.artifact	81	aller devoir peu tour objet point cas changer tête dernier œil niveau côté cœur voler porte terre île lancer main feu pousser jeu lumière face pied carte aile argent jeter	89	K3 key
 4.1	TCGPocket	fr	noun.attribute	68	devoir peu utiliser vrai point mal changer tomber attention niveau heure côté cœur énergie question porte toucher gros feu problème pousser jeu lumière couleur face peine courage esprit doute hâte	70	K3 key
 4.1	TCGPocket	fr	noun.body	25	cas tête œil côté cœur gros porter main face pied bras visage bouche origine oreille onde plaque physique cou lame front racine poitrine torse mucus	27	K3 key
 4.1	TCGPocket	fr	noun.cognition	67	vouloir trouver là monde penser vrai beau objet endroit point cas tête œil attention niveau côté cœur question terre histoire toucher main ciel problème jeu proie lumière couleur peine courage	72	K3 key
@@ -402,9 +402,9 @@ level	context	language	subject	words	words_most_used	uses	result
 4.1	TCGPocket	fr	noun.state	45	vouloir devoir fois endroit mal cas tête attaque niveau énergie terre toucher problème jeu lumière peine esprit hâte jeter entier dégât lien honneur bas sommeil bouche danger colère rêver contrôle	47	K3 key
 4.1	TCGPocket	fr	noun.substance	20	là terre feu couleur face carte argent bleu neige contrôle souffle diamant toxique gaz acide liquide lave argile bronze lapin	21	K3 key
 4.1	TCGPocket	fr	verb.perception	33	voir trouver penser croire montrer chercher cas œil rencontrer voler créer terre suivre toucher agir poser face soleil apparaître tirer visage odeur apercevoir lune rêver produire contrôler rose révéler causer	37	K3 key
-4.1	TCGPocket	fr	verb.possession	40	devoir trouver croire gagner devenir rester rendre endroit appeler chercher changer tomber rencontrer voler porte terre suivre augmenter porter main feu pousser lumière poser pied tirer jeter bras reprendre honneur	46	K3 key
+4.1	TCGPocket	fr	verb.possession	40	devoir trouver croire gagner devenir rester endroit rendre appeler chercher changer tomber rencontrer voler porte terre suivre augmenter porter main feu pousser lumière poser pied tirer jeter bras reprendre honneur	46	K3 key
 4.1	UltraSunUltraMoon	fr	noun.process	29	opération fumée fonctionnement transformation activation culture formation civilisation transport survie mécanisme récupération congeler rouille intrusion rénovation reprise diffusion renouveau succession traitement approvisionnement fonte régénération synthèse sécrétion conservation polluant pulsion	58	K3 key
-4.1	Yellow	fr	adj.all	151	monde nouveau mieux beau champion dernier moment meilleur humain prêt niveau plutôt trois loin parfait pierre rare impossible seulement instant propre faible classe quatre mystérieux grave doux argent mur technique	157	K3 key
+4.1	Yellow	fr	adj.all	151	monde nouveau mieux beau champion moment dernier meilleur humain prêt niveau plutôt trois loin parfait pierre rare impossible seulement instant propre faible classe quatre mystérieux grave doux argent mur technique	157	K3 key
 4.1	Yellow	fr	noun.act	110	tour compter chercher cas truc dernier prêt envie sortir accord part chemin idée suite porter cadeau cours garde acheter impression effet propre classe service tirer jeter technique cause répondre courant	119	K3 key
 4.1	Yellow	fr	noun.artifact	119	nouveau tour objet cas truc dernier type niveau cœur part trois chemin photo pierre suite genre train coin cours impression forêt mont garder pied classe machine service argent jeter mur	132	K3 key
 4.1	Yellow	fr	noun.attribute	84	truc moment tomber meilleur niveau nom cœur accord part chemin pierre suite genre garde impression effet courage propre faible classe argent tirer abandonner cause courir brûler beauté espace bleu honneur	91	K3 key
@@ -412,7 +412,7 @@ level	context	language	subject	words	words_most_used	uses	result
 4.1	Yellow	fr	noun.food	27	cœur parfait œuf glace bleu concentrer entrée mordre flotter avaler jaune éclair champignon rond commun table miel fragile hôte vapeur corail iceberg blé pognon radis hargneux kawa	29	K3 key
 4.1	Yellow	fr	noun.location	32	nom sortir région chemin pierre coin cours bout pied espace partager sombre origine hauteur champ nid rond habitat gare sauvegarde mâle couche manoir développement réunion racine ceinture trajet buisson sillage	36	K3 key
 4.1	Yellow	fr	noun.object	42	monde niveau chemin pierre coin cours impression forêt mont mur glace courant courir espace bleu placer rapide plage champ nuage océan volcan tunnel caverne nid rond table os voisin cascade	46	K3 key
-4.1	Yellow	fr	noun.person	84	beau champion cas meilleur type nom groupe pierre genre coin garde membre fille pied grave machine service doux sorte mur cause élève légende beauté sœur bleu ball voyager chéri vague	93	K3 key
+4.1	Yellow	fr	noun.person	84	beau cas champion meilleur type nom groupe pierre genre coin garde membre fille pied grave machine service doux sorte mur cause élève légende beauté sœur bleu ball voyager chéri vague	93	K3 key
 4.1	Yellow	fr	noun.phenomenon	28	moment suite fleur acheter effet cause courant âge pluie vague champ nuage souffle événement éclair champignon foudre pression signal ultrason âgé impact trajet averse charge gel gravité sillage	30	K3 key
 4.1	Yellow	fr	noun.plant	13	pierre fleur œuf oreille champignon pollen racine buisson casque blé radis bulbe roseau	15	K3 key
 4.1	Yellow	fr	noun.process	23	fleur sorte grandir défense ruine geler souffle transporter action activité stocker équilibre sauvegarde expression développement loi fusion photographie vapeur variation extinction incendie gel	26	K3 key

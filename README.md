@@ -4,7 +4,7 @@ This branch holds data only. It is the output of step 1 of the GameCordance meth
 
 It replaces the first build (branch `pokecorpus-base-data`, `build-2026-12-26/`), which counted many spellings and forms of one word apart. What the second build puts right is in the scripts' `README.md`, "Words written in more than one way".
 
-- Scripts: branch `pokecorpus-base`, folder `tools/pokecorpus_base/` (commit `f9baa1c`). Its `README.md` sets out every rule and where it comes from.
+- Scripts: branch `pokecorpus-base`, folder `tools/pokecorpus_base/` (commit `5cb4b82`). Its `README.md` sets out every rule and where it comes from.
 - Built 2026-12-26 to 12-27 from PokéCorpus (abcboy101/poke-corpus) commit `454bdc303e0b10f24035c36fe6b489b53b1f8513` (37 games, 1,180,628 messages) and PokeAPI commit `b5b860c21d16c158c53cf5a26bc576fac17ea1e9`.
 - To fetch this branch alone: `git clone --branch pokecorpus-base-data-2 --single-branch https://github.com/ProfPaq/GameCordance-corpus.git`.
 
@@ -69,7 +69,7 @@ Text is UTF-8, tab-separated, without quoting; a tab or line break inside a fiel
 | tokens en | 7,708,093 |
 | corrections en | 112,558 |
 | tokens fr | 7,589,348 |
-| corrections fr | 511,824 |
+| corrections fr | 512,534 |
 | tokens de | 6,997,688 |
 | corrections de | 150,228 |
 | aligned ja-en | 815,792 |

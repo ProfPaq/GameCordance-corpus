@@ -160,6 +160,7 @@
     "海"
    ]
   },
+  "one installment only, too few to be key": 767,
   "step4.1": {
    "RedBlue": {
     "tokens": 32386,
@@ -265,7 +266,7 @@
     "tokens": 84944,
     "words tested": 4155,
     "key": 213,
-    "cannot tell": 1812,
+    "cannot tell": 1819,
     "top": [
      "ポロック",
      "カゼノ",
@@ -332,7 +333,7 @@
     "tokens": 68539,
     "words tested": 3470,
     "key": 194,
-    "cannot tell": 1694,
+    "cannot tell": 1697,
     "top": [
      "ポケナビ",
      "タグ",
@@ -352,7 +353,7 @@
     "tokens": 90819,
     "words tested": 3624,
     "key": 267,
-    "cannot tell": 1752,
+    "cannot tell": 1762,
     "top": [
      "シャドー",
      "ダークポケモン",
@@ -372,7 +373,7 @@
     "tokens": 124244,
     "words tested": 5206,
     "key": 273,
-    "cannot tell": 2316,
+    "cannot tell": 2331,
     "top": [
      "ギンガ",
      "ナナカマド",
@@ -452,7 +453,7 @@
     "tokens": 109189,
     "words tested": 4853,
     "key": 292,
-    "cannot tell": 2157,
+    "cannot tell": 2172,
     "top": [
      "電話",
      "ポケスロン",
@@ -472,7 +473,7 @@
     "tokens": 162080,
     "words tested": 6034,
     "key": 335,
-    "cannot tell": 2724,
+    "cannot tell": 2756,
     "top": [
      "プラズマ",
      "ブラックシティ",
@@ -492,7 +493,7 @@
     "tokens": 236619,
     "words tested": 7577,
     "key": 402,
-    "cannot tell": 3013,
+    "cannot tell": 3120,
     "top": [
      "プラズマ",
      "監督",
@@ -532,7 +533,7 @@
     "tokens": 131503,
     "words tested": 6236,
     "key": 380,
-    "cannot tell": 2942,
+    "cannot tell": 2973,
     "top": [
      "フレア",
      "カロス",
@@ -552,7 +553,7 @@
     "tokens": 117629,
     "words tested": 5656,
     "key": 293,
-    "cannot tell": 2698,
+    "cannot tell": 2735,
     "top": [
      "秘密基地",
      "ホウエン",
@@ -572,7 +573,7 @@
     "tokens": 140294,
     "words tested": 6632,
     "key": 320,
-    "cannot tell": 3005,
+    "cannot tell": 3046,
     "top": [
      "アローラ",
      "試練",
@@ -592,7 +593,7 @@
     "tokens": 95760,
     "words tested": 5198,
     "key": 276,
-    "cannot tell": 2346,
+    "cannot tell": 2355,
     "top": [
      "ロト",
      "アローラ",
@@ -632,7 +633,7 @@
     "tokens": 149699,
     "words tested": 6906,
     "key": 398,
-    "cannot tell": 2884,
+    "cannot tell": 2931,
     "top": [
      "ガラル",
      "ジムチャレンジ",
@@ -679,7 +680,7 @@
     "tokens": 105771,
     "words tested": 4859,
     "key": 427,
-    "cannot tell": 2141,
+    "cannot tell": 2193,
     "top": [
      "ヒスイ",
      "調査隊",
@@ -699,7 +700,7 @@
     "tokens": 208003,
     "words tested": 8316,
     "key": 678,
-    "cannot tell": 3157,
+    "cannot tell": 3324,
     "top": [
      "パルデア",
      "先生",
@@ -759,7 +760,7 @@
     "tokens": 211672,
     "words tested": 6775,
     "key": 496,
-    "cannot tell": 2807,
+    "cannot tell": 2921,
     "top": [
      "ミアレ",
      "暴走",
@@ -779,7 +780,7 @@
     "tokens": 267257,
     "words tested": 5808,
     "key": 460,
-    "cannot tell": 2283,
+    "cannot tell": 2367,
     "top": [
      "住処",
      "作る",
@@ -1861,8 +1862,8 @@
     "words": [
      "炎",
      "火傷",
-     "焼く",
      "尽くす",
+     "焼く",
      "燃え滾る",
      "状態",
      "纏う",
@@ -4812,6 +4813,7 @@
     "attack"
    ]
   },
+  "one installment only, too few to be key": 385,
   "step4.1": {
    "RedBlue": {
     "tokens": 22516,
@@ -4937,7 +4939,7 @@
     "tokens": 88344,
     "words tested": 4229,
     "key": 212,
-    "cannot tell": 1719,
+    "cannot tell": 1727,
     "top": [
      "pokéblock",
      "rydel",
@@ -5004,7 +5006,7 @@
     "tokens": 77319,
     "words tested": 3618,
     "key": 180,
-    "cannot tell": 1541,
+    "cannot tell": 1542,
     "top": [
      "pokénav",
      "frontier",
@@ -5024,7 +5026,7 @@
     "tokens": 92097,
     "words tested": 3437,
     "key": 246,
-    "cannot tell": 1456,
+    "cannot tell": 1466,
     "top": [
      "cipher",
      "shadow",
@@ -5044,7 +5046,7 @@
     "tokens": 124667,
     "words tested": 4759,
     "key": 245,
-    "cannot tell": 1893,
+    "cannot tell": 1905,
     "top": [
      "galactic",
      "pokétch",
@@ -5104,7 +5106,7 @@
     "tokens": 72856,
     "words tested": 3681,
     "key": 190,
-    "cannot tell": 1621,
+    "cannot tell": 1628,
     "top": [
      "galactic",
      "rowan",
@@ -5124,7 +5126,7 @@
     "tokens": 105314,
     "words tested": 3748,
     "key": 242,
-    "cannot tell": 1527,
+    "cannot tell": 1533,
     "top": [
      "pokéathlon",
      "number",
@@ -5144,7 +5146,7 @@
     "tokens": 160280,
     "words tested": 4439,
     "key": 280,
-    "cannot tell": 1746,
+    "cannot tell": 1758,
     "top": [
      "plasma",
      "bianca",
@@ -5164,7 +5166,7 @@
     "tokens": 239588,
     "words tested": 5298,
     "key": 296,
-    "cannot tell": 1891,
+    "cannot tell": 1925,
     "top": [
      "plasma",
      "brycen",
@@ -5204,7 +5206,7 @@
     "tokens": 160646,
     "words tested": 4961,
     "key": 271,
-    "cannot tell": 1950,
+    "cannot tell": 1977,
     "top": [
      "kalos",
      "lumiose",
@@ -5224,7 +5226,7 @@
     "tokens": 153671,
     "words tested": 5232,
     "key": 222,
-    "cannot tell": 2060,
+    "cannot tell": 2078,
     "top": [
      "mauville",
      "hoenn",
@@ -5244,7 +5246,7 @@
     "tokens": 175288,
     "words tested": 5187,
     "key": 252,
-    "cannot tell": 2022,
+    "cannot tell": 2037,
     "top": [
      "alola",
      "island",
@@ -5264,7 +5266,7 @@
     "tokens": 116061,
     "words tested": 4241,
     "key": 197,
-    "cannot tell": 1674,
+    "cannot tell": 1685,
     "top": [
      "alola",
      "trial",
@@ -5304,7 +5306,7 @@
     "tokens": 188342,
     "words tested": 5416,
     "key": 256,
-    "cannot tell": 1956,
+    "cannot tell": 1972,
     "top": [
      "galar",
      "dynamax",
@@ -5351,7 +5353,7 @@
     "tokens": 133353,
     "words tested": 4398,
     "key": 363,
-    "cannot tell": 1637,
+    "cannot tell": 1665,
     "top": [
      "corps",
      "clan",
@@ -5371,7 +5373,7 @@
     "tokens": 277866,
     "words tested": 6634,
     "key": 434,
-    "cannot tell": 2161,
+    "cannot tell": 2254,
     "top": [
      "academy",
      "paldea",
@@ -5431,7 +5433,7 @@
     "tokens": 253869,
     "words tested": 5852,
     "key": 320,
-    "cannot tell": 2126,
+    "cannot tell": 2179,
     "top": [
      "lumiose",
      "rogue",
@@ -5451,7 +5453,7 @@
     "tokens": 309830,
     "words tested": 5093,
     "key": 348,
-    "cannot tell": 1819,
+    "cannot tell": 1860,
     "top": [
      "home",
      "nice",
@@ -9677,13 +9679,13 @@
    "reprint (80 %)": 15097
   },
   "messages counted (newly written)": {
-   "dialogue": 179738,
+   "dialogue": 179737,
    "dex": 11183,
    "move": 2855,
    "item": 3102,
-   "description": 3421
+   "description": 3422
   },
-  "tokens (story and lore)": 3224083,
+  "tokens (story and lore)": 3224100,
   "other franchises": {
    "Fields of Mistria": 415882,
    "Final Fantasy XIV": 8369560,
@@ -9692,30 +9694,30 @@
   },
   "L3 games": 34,
   "step3": {
-   "words": 19659,
+   "words": 19583,
    "piles": {
-    "rare": 6015,
-    "ordinary": 9118,
-    "franchise keyword": 4526
+    "rare": 5975,
+    "ordinary": 9100,
+    "franchise keyword": 4508
    },
    "K1": {
-    "cannot": 6019,
-    "not": 9929,
-    "key": 3711
+    "cannot": 5979,
+    "not": 9910,
+    "key": 3694
    },
    "K2": {
-    "cannot": 6019,
-    "not": 11120,
-    "key": 2520
+    "cannot": 5979,
+    "not": 11087,
+    "key": 2517
    },
    "L3": {
-    "cannot": 16262,
-    "not": 3397
+    "cannot": 16190,
+    "not": 3393
    },
    "L4": {
-    "cannot": 10374,
-    "not": 9278,
-    "locked": 7
+    "cannot": 10310,
+    "not": 9267,
+    "locked": 6
    },
    "nominated": [],
    "n nominated": 0,
@@ -9832,6 +9834,7 @@
     "jamais"
    ]
   },
+  "one installment only, too few to be key": 421,
   "step4.1": {
    "RedBlue": {
     "tokens": 23153,
@@ -9935,9 +9938,9 @@
    },
    "Crystal": {
     "tokens": 23237,
-    "words tested": 1850,
+    "words tested": 1849,
     "key": 87,
-    "cannot tell": 891,
+    "cannot tell": 890,
     "top": [
      "numéro",
      "buena",
@@ -9955,9 +9958,9 @@
    },
    "RubySapphire": {
     "tokens": 92533,
-    "words tested": 4189,
+    "words tested": 4186,
     "key": 212,
-    "cannot tell": 1672,
+    "cannot tell": 1674,
     "top": [
      "pokébloc",
      "timmy",
@@ -9982,9 +9985,9 @@
    },
    "Colosseum": {
     "tokens": 55252,
-    "words tested": 2653,
+    "words tested": 2644,
     "key": 158,
-    "cannot tell": 1685,
+    "cannot tell": 1677,
     "top": [
      "bouledisco",
      "obscur",
@@ -10022,9 +10025,9 @@
    },
    "Emerald": {
     "tokens": 77262,
-    "words tested": 3456,
+    "words tested": 3450,
     "key": 165,
-    "cannot tell": 1477,
+    "cannot tell": 1472,
     "top": [
      "combat",
      "pokénav",
@@ -10042,9 +10045,9 @@
    },
    "XD": {
     "tokens": 89138,
-    "words tested": 3389,
-    "key": 228,
-    "cannot tell": 1478,
+    "words tested": 3382,
+    "key": 227,
+    "cannot tell": 1477,
     "top": [
      "obscur",
      "ombre",
@@ -10062,9 +10065,9 @@
    },
    "DiamondPearl": {
     "tokens": 129457,
-    "words tested": 4999,
+    "words tested": 4993,
     "key": 233,
-    "cannot tell": 1977,
+    "cannot tell": 1984,
     "top": [
      "pokémontre",
      "sorbier",
@@ -10082,9 +10085,9 @@
    },
    "BattleRevolution": {
     "tokens": 24292,
-    "words tested": 1894,
+    "words tested": 1892,
     "key": 202,
-    "cannot tell": 1122,
+    "cannot tell": 1120,
     "top": [
      "ennemi",
      "pokétopia",
@@ -10102,9 +10105,9 @@
    },
    "Ranch": {
     "tokens": 6328,
-    "words tested": 682,
+    "words tested": 681,
     "key": 40,
-    "cannot tell": 493,
+    "cannot tell": 492,
     "top": [
      "ranch",
      "pokémon",
@@ -10122,8 +10125,8 @@
    },
    "Platinum": {
     "tokens": 76956,
-    "words tested": 4032,
-    "key": 195,
+    "words tested": 4024,
+    "key": 194,
     "cannot tell": 1703,
     "top": [
      "square",
@@ -10142,9 +10145,9 @@
    },
    "HeartGoldSoulSilver": {
     "tokens": 121670,
-    "words tested": 4579,
+    "words tested": 4574,
     "key": 258,
-    "cannot tell": 1728,
+    "cannot tell": 1737,
     "top": [
      "radio",
      "pokéathlon",
@@ -10162,9 +10165,9 @@
    },
    "BlackWhite": {
     "tokens": 169284,
-    "words tested": 5637,
+    "words tested": 5625,
     "key": 260,
-    "cannot tell": 2363,
+    "cannot tell": 2383,
     "top": [
      "bianca",
      "tcheren",
@@ -10181,10 +10184,10 @@
     ]
    },
    "Black2White2": {
-    "tokens": 248787,
-    "words tested": 6756,
+    "tokens": 248813,
+    "words tested": 6741,
     "key": 299,
-    "cannot tell": 2453,
+    "cannot tell": 2520,
     "top": [
      "plasma",
      "zhuman",
@@ -10221,9 +10224,9 @@
    },
    "XY": {
     "tokens": 154994,
-    "words tested": 5903,
+    "words tested": 5895,
     "key": 273,
-    "cannot tell": 2321,
+    "cannot tell": 2347,
     "top": [
      "kalos",
      "illumis",
@@ -10240,10 +10243,10 @@
     ]
    },
    "OmegaRubyAlphaSapphire": {
-    "tokens": 164376,
-    "words tested": 5948,
+    "tokens": 164367,
+    "words tested": 5941,
     "key": 217,
-    "cannot tell": 2338,
+    "cannot tell": 2351,
     "top": [
      "lavandia",
      "hoenn",
@@ -10261,9 +10264,9 @@
    },
    "SunMoon": {
     "tokens": 176424,
-    "words tested": 6203,
+    "words tested": 6191,
     "key": 256,
-    "cannot tell": 2360,
+    "cannot tell": 2383,
     "top": [
      "alola",
      "île",
@@ -10281,9 +10284,9 @@
    },
    "UltraSunUltraMoon": {
     "tokens": 116093,
-    "words tested": 5378,
+    "words tested": 5373,
     "key": 190,
-    "cannot tell": 2233,
+    "cannot tell": 2246,
     "top": [
      "alola",
      "lilie",
@@ -10301,9 +10304,9 @@
    },
    "LetsGoPikachuLetsGoEevee": {
     "tokens": 54334,
-    "words tested": 3504,
+    "words tested": 3500,
     "key": 125,
-    "cannot tell": 1678,
+    "cannot tell": 1677,
     "top": [
      "rocket",
      "jessie",
@@ -10321,9 +10324,9 @@
    },
    "SwordShield": {
     "tokens": 186277,
-    "words tested": 6260,
+    "words tested": 6252,
     "key": 295,
-    "cannot tell": 2237,
+    "cannot tell": 2255,
     "top": [
      "galar",
      "dynamax",
@@ -10348,9 +10351,9 @@
    },
    "BrilliantDiamondShiningPearl": {
     "tokens": 107281,
-    "words tested": 4550,
+    "words tested": 4543,
     "key": 141,
-    "cannot tell": 1960,
+    "cannot tell": 1961,
     "top": [
      "sceau",
      "pokémontre",
@@ -10368,9 +10371,9 @@
    },
    "LegendsArceus": {
     "tokens": 129289,
-    "words tested": 4356,
+    "words tested": 4350,
     "key": 333,
-    "cannot tell": 1605,
+    "cannot tell": 1612,
     "top": [
      "hisui",
      "clan",
@@ -10388,9 +10391,9 @@
    },
    "ScarletViolet": {
     "tokens": 284816,
-    "words tested": 7047,
+    "words tested": 7033,
     "key": 427,
-    "cannot tell": 2195,
+    "cannot tell": 2259,
     "top": [
      "paldea",
      "myrtille",
@@ -10408,9 +10411,9 @@
    },
    "Sleep": {
     "tokens": 14543,
-    "words tested": 1828,
+    "words tested": 1826,
     "key": 121,
-    "cannot tell": 990,
+    "cannot tell": 988,
     "top": [
      "dormir",
      "sommeil",
@@ -10447,9 +10450,9 @@
    },
    "LegendsZA": {
     "tokens": 236806,
-    "words tested": 6005,
+    "words tested": 5993,
     "key": 322,
-    "cannot tell": 2071,
+    "cannot tell": 2099,
     "top": [
      "illumis",
      "café",
@@ -10467,9 +10470,9 @@
    },
    "Pokopia": {
     "tokens": 324751,
-    "words tested": 5739,
+    "words tested": 5717,
     "key": 361,
-    "cannot tell": 1888,
+    "cannot tell": 1920,
     "top": [
      "trop",
      "endroit",
@@ -10489,7 +10492,7 @@
   "step4.2": {
    "dex": {
     "tokens": 240838,
-    "reference tokens": 2804950,
+    "reference tokens": 2804967,
     "games": 27,
     "K4": {
      "cannot": 2308,
@@ -10542,7 +10545,7 @@
    },
    "item": {
     "tokens": 46924,
-    "reference tokens": 3177588,
+    "reference tokens": 3177605,
     "games": 30,
     "K4": {
      "cannot": 1393,
@@ -10587,13 +10590,13 @@
     "cannot tell (to step 5)": 1377
    },
    "description": {
-    "tokens": 43724,
-    "reference tokens": 2734759,
+    "tokens": 43750,
+    "reference tokens": 2734750,
     "games": 26,
     "K4": {
      "cannot": 1549,
      "not": 1781,
-     "key": 471
+     "key": 470
     },
     "L2": "no types for this kind of text",
     "style words": 0,
@@ -10633,13 +10636,13 @@
     "cannot tell (to step 5)": 1531
    },
    "dialogue": {
-    "tokens": 2892597,
-    "reference tokens": 363071,
+    "tokens": 2892588,
+    "reference tokens": 363097,
     "games": 34,
     "K4": {
-     "cannot": 7753,
-     "not": 12825,
-     "key": 819
+     "cannot": 7713,
+     "not": 12790,
+     "key": 818
     },
     "L2": "no types for this kind of text",
     "style words": 0,
@@ -10676,11 +10679,11 @@
      "encore",
      "non"
     ],
-    "cannot tell (to step 5)": 5964
+    "cannot tell (to step 5)": 5924
    },
    "move": {
     "tokens": 40253,
-    "reference tokens": 3186003,
+    "reference tokens": 3186020,
     "games": 32,
     "K4": {
      "key": 335,
@@ -14817,6 +14820,7 @@
     "genau"
    ]
   },
+  "one installment only, too few to be key": 1096,
   "step4.1": {
    "RedBlue": {
     "tokens": 22163,
@@ -14942,7 +14946,7 @@
     "tokens": 83520,
     "words tested": 5120,
     "key": 270,
-    "cannot tell": 2409,
+    "cannot tell": 2418,
     "top": [
      "radla",
      "pokériegel",
@@ -15009,7 +15013,7 @@
     "tokens": 70412,
     "words tested": 4186,
     "key": 228,
-    "cannot tell": 2053,
+    "cannot tell": 2063,
     "top": [
      "pokénav",
      "magma",
@@ -15029,7 +15033,7 @@
     "tokens": 83577,
     "words tested": 4495,
     "key": 299,
-    "cannot tell": 2245,
+    "cannot tell": 2268,
     "top": [
      "crypto-pokémon",
      "crypto",
@@ -15049,7 +15053,7 @@
     "tokens": 115628,
     "words tested": 5988,
     "key": 291,
-    "cannot tell": 2820,
+    "cannot tell": 2858,
     "top": [
      "galaktik",
      "eibe",
@@ -15109,7 +15113,7 @@
     "tokens": 74673,
     "words tested": 4864,
     "key": 222,
-    "cannot tell": 2433,
+    "cannot tell": 2448,
     "top": [
      "galaktik",
      "eibe",
@@ -15129,7 +15133,7 @@
     "tokens": 133530,
     "words tested": 6601,
     "key": 330,
-    "cannot tell": 2982,
+    "cannot tell": 3025,
     "top": [
      "city",
      "telefonnummer",
@@ -15149,7 +15153,7 @@
     "tokens": 171526,
     "words tested": 7445,
     "key": 352,
-    "cannot tell": 3457,
+    "cannot tell": 3511,
     "top": [
      "plasma",
      "bell",
@@ -15169,7 +15173,7 @@
     "tokens": 249141,
     "words tested": 8885,
     "key": 376,
-    "cannot tell": 3643,
+    "cannot tell": 3767,
     "top": [
      "plasma",
      "sandro",
@@ -15209,7 +15213,7 @@
     "tokens": 145311,
     "words tested": 7474,
     "key": 385,
-    "cannot tell": 3398,
+    "cannot tell": 3446,
     "top": [
      "flare",
      "illumina",
@@ -15229,7 +15233,7 @@
     "tokens": 169255,
     "words tested": 8250,
     "key": 304,
-    "cannot tell": 3657,
+    "cannot tell": 3712,
     "top": [
      "malvenfroh",
      "geheimbasis",
@@ -15249,7 +15253,7 @@
     "tokens": 158439,
     "words tested": 7489,
     "key": 326,
-    "cannot tell": 3283,
+    "cannot tell": 3322,
     "top": [
      "alola",
      "inselwanderschaft",
@@ -15269,7 +15273,7 @@
     "tokens": 107204,
     "words tested": 6636,
     "key": 248,
-    "cannot tell": 3148,
+    "cannot tell": 3170,
     "top": [
      "alola",
      "inselwanderschaft",
@@ -15309,7 +15313,7 @@
     "tokens": 172649,
     "words tested": 8139,
     "key": 377,
-    "cannot tell": 3392,
+    "cannot tell": 3448,
     "top": [
      "delion",
      "arena-challenge",
@@ -15336,7 +15340,7 @@
     "tokens": 100839,
     "words tested": 6271,
     "key": 206,
-    "cannot tell": 3257,
+    "cannot tell": 3277,
     "top": [
      "sticker",
      "galaktik",
@@ -15356,7 +15360,7 @@
     "tokens": 111290,
     "words tested": 5421,
     "key": 409,
-    "cannot tell": 2339,
+    "cannot tell": 2369,
     "top": [
      "forschungstrupp",
      "hisui",
@@ -15376,7 +15380,7 @@
     "tokens": 242988,
     "words tested": 9444,
     "key": 539,
-    "cannot tell": 3558,
+    "cannot tell": 3767,
     "top": [
      "akademie",
      "paldea",
@@ -15436,7 +15440,7 @@
     "tokens": 213113,
     "words tested": 8167,
     "key": 494,
-    "cannot tell": 3346,
+    "cannot tell": 3431,
     "top": [
      "illumina",
      "z-a",
@@ -15456,7 +15460,7 @@
     "tokens": 298764,
     "words tested": 8610,
     "key": 585,
-    "cannot tell": 3290,
+    "cannot tell": 3516,
     "top": [
      "bleibe",
      "bauen",
@@ -15992,9 +15996,9 @@
      "aufladung",
      "lähmen",
      "energie",
+     "zapfen",
      "steckdose",
      "abzapfen",
-     "zapfen",
      "verursachen",
      "aneinanderreiben",
      "überschüssig",

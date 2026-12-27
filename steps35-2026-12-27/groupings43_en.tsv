@@ -30,8 +30,8 @@ item category	All machines	psychic	9	4.423	5.14e-04	3	cannot tell	neither
 item category	All machines	hit	28	1.665	7.29e-04	17	cannot tell	core
 item category	All machines	flame	6	5.085	9.90e-04	4	cannot tell	common
 item category	All mail	print	28	inf	3.10e-37	13	spread	core
-item category	All mail	delivery	24	inf	4.69e-34	24	not spread	common
 item category	All mail	stationery	24	inf	4.69e-34	26	not spread	neither
+item category	All mail	delivery	24	inf	4.69e-34	24	not spread	common
 item category	All mail	feature	28	6.882	2.03e-33	17	spread	core
 item category	All mail	let	24	7.243	7.50e-31	16	not spread	core
 item category	All mail	hold	35	2.454	4.53e-25	31	spread	core
@@ -146,8 +146,8 @@ item category	Healing	single	13	3.399	1.82e-12	13	spread	core
 item category	Healing	consume	8	5.99	1.74e-09	9	not spread	core
 item category	Healing	one	13	2.0	5.05e-08	9	not spread	core
 item category	Healing	spray	5	8.32	8.42e-07	4	cannot tell	common
-item category	Healing	topical	5	8.32	8.42e-07	3	cannot tell	neither
 item category	Healing	apply	5	8.32	8.42e-07	3	cannot tell	core
+item category	Healing	topical	5	8.32	8.42e-07	3	cannot tell	neither
 item category	Healing	use	13	1.336	1.18e-05	13	not spread	core
 item category	Healing	wound	4	inf	2.35e-05	4	cannot tell	core
 item category	Healing	type	5	4.512	2.96e-05	4	cannot tell	core
@@ -313,15 +313,15 @@ item category	Plot advancement	legend	6	5.468	1.81e-06	4	cannot tell	common
 item category	Plot advancement	harvest	7	4.56	3.36e-06	6	cannot tell	common
 item category	Plot advancement	team	7	4.835	3.59e-06	8	cannot tell	common
 item category	Plot advancement	hoenn	3	inf	2.35e-05	2	cannot tell	absent
-item category	Plot advancement	peony	4	inf	8.46e-05	3	cannot tell	cannot tell
 item category	Plot advancement	clue	4	inf	8.46e-05	3	cannot tell	common
+item category	Plot advancement	peony	4	inf	8.46e-05	3	cannot tell	cannot tell
 item category	Plot advancement	region	7	2.787	1.20e-04	6	cannot tell	core
 item category	Plot advancement	tone	3	inf	2.04e-04	3	cannot tell	core
 item category	Plot advancement	galactic	3	inf	4.42e-04	3	cannot tell	neither
 item category	Plot advancement	unlock	3	inf	4.72e-04	2	cannot tell	common
 item category	Plot advancement	steed	4	4.847	7.15e-04	3	cannot tell	neither
-item category	Plot advancement	silph	3	6.248	8.11e-04	5	cannot tell	absent
 item category	Plot advancement	co	3	6.248	8.11e-04	5	cannot tell	core
+item category	Plot advancement	silph	3	6.248	8.11e-04	5	cannot tell	absent
 item category	Plot advancement	belong	4	5.106	8.51e-04	4	cannot tell	core
 item category	Plot advancement	shiny	3	3.945	8.59e-04	2	cannot tell	common
 item category	Plot advancement	devon	4	5.193	9.88e-04	6	cannot tell	common
@@ -465,9 +465,9 @@ item category	Vitamins	base	19	4.48	1.85e-18	10	cannot tell	core
 item category	Vitamins	stat	33	2.435	1.99e-18	8	cannot tell	neither
 item category	Vitamins	pokémon	48	1.201	2.17e-17	41	spread	neither
 item category	Vitamins	consume	13	5.025	8.97e-14	5	cannot tell	core
-item category	Vitamins	dough	7	inf	6.75e-12	2	cannot tell	common
-item category	Vitamins	mochi	7	inf	6.75e-12	2	cannot tell	absent
 item category	Vitamins	knead	7	inf	6.75e-12	2	cannot tell	neither
+item category	Vitamins	mochi	7	inf	6.75e-12	2	cannot tell	absent
+item category	Vitamins	dough	7	inf	6.75e-12	2	cannot tell	common
 item category	Vitamins	nutritious	6	7.037	8.81e-09	4	cannot tell	neither
 item category	Vitamins	slightly	7	3.673	1.14e-05	5	cannot tell	core
 item category	Vitamins	hp	7	2.999	6.61e-05	10	cannot tell	neither
@@ -594,8 +594,8 @@ item pocket	Key Items	chimney	4	inf	5.94e-04	4	cannot tell	neither
 item pocket	Key Items	storage	4	inf	8.33e-04	4	cannot tell	common
 item pocket	Key Items	shiny	4	3.306	9.17e-04	6	cannot tell	common
 item pocket	Mail	print	28	inf	3.10e-37	13	spread	core
-item pocket	Mail	delivery	24	inf	4.69e-34	24	not spread	common
 item pocket	Mail	stationery	24	inf	4.69e-34	26	not spread	neither
+item pocket	Mail	delivery	24	inf	4.69e-34	24	not spread	common
 item pocket	Mail	feature	28	6.882	2.03e-33	17	spread	core
 item pocket	Mail	let	24	7.243	7.50e-31	16	not spread	core
 item pocket	Mail	hold	35	2.454	4.53e-25	31	spread	core
@@ -619,8 +619,8 @@ item pocket	Medicine	restore	22	4.316	9.53e-16	72	spread	core
 item pocket	Medicine	pack	25	3.873	4.77e-15	7	cannot tell	core
 item pocket	Medicine	base	19	3.063	2.44e-14	10	cannot tell	core
 item pocket	Medicine	mint	21	8.667	4.11e-13	5	cannot tell	common
-item pocket	Medicine	mochi	7	inf	6.75e-12	2	cannot tell	absent
 item pocket	Medicine	knead	7	inf	6.75e-12	2	cannot tell	neither
+item pocket	Medicine	mochi	7	inf	6.75e-12	2	cannot tell	absent
 item pocket	Medicine	injure	11	10.288	6.00e-10	10	cannot tell	core
 item pocket	Medicine	heal	13	5.214	9.11e-10	31	spread	common
 item pocket	Medicine	nutritious	7	7.217	1.25e-09	8	cannot tell	neither

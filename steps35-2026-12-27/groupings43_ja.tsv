@@ -191,8 +191,8 @@ item category	Mulch	土	4	4.833	1.45e-06	7	spread	core
 item category	Mulch	畑	3	inf	4.63e-06	3	not spread	common
 item category	Mulch	使う	7	2.45	7.50e-06	8	spread	core
 item category	Mulch	増える	3	5.495	9.91e-05	3	spread	core
-item category	Nature mints	嗅ぐ	21	inf	5.25e-32	2	spread	neither
 item category	Nature mints	ミント	21	inf	5.25e-32	2	spread	neither
+item category	Nature mints	嗅ぐ	21	inf	5.25e-32	2	spread	neither
 item category	Nature mints	香り	21	5.989	6.45e-28	2	spread	common
 item category	Nature mints	上がる	20	3.863	5.33e-20	2	spread	core
 item category	Nature mints	ポケモン	21	1.66	1.21e-10	2	spread	neither
@@ -227,8 +227,8 @@ item category	Picnic	軽い	6	4.133	4.87e-05	4	spread	common
 item category	Picnic	食卓	4	inf	1.33e-04	3	spread	common
 item category	Picnic	皿	6	inf	3.36e-04	2	spread	common
 item category	Picnic	使い分ける	6	inf	3.36e-04	2	spread	neither
-item category	Picnic	厚手	3	inf	4.80e-04	2	spread	neither
 item category	Picnic	変身	3	inf	4.80e-04	2	spread	neither
+item category	Picnic	厚手	3	inf	4.80e-04	2	spread	neither
 item category	Picnic	ボール	8	2.743	5.87e-04	6	spread	common
 item category	Plates	得る	19	inf	2.51e-26	2	spread	core
 item category	Plates	石板	19	inf	2.51e-26	3	spread	neither
@@ -288,8 +288,8 @@ item category	Sandwich ingredients	味	3	inf	1.30e-04	3	spread	common
 item category	Sandwich ingredients	スライス	3	inf	1.78e-04	3	spread	neither
 item category	Sandwich ingredients	パン	4	4.664	3.39e-04	4	spread	common
 item category	Sandwich ingredients	欠かす	3	inf	4.25e-04	3	spread	common
-item category	Sandwich ingredients	未知数	3	inf	6.42e-04	2	spread	absent
 item category	Sandwich ingredients	可能性	3	inf	6.42e-04	2	spread	absent
+item category	Sandwich ingredients	未知数	3	inf	6.42e-04	2	spread	absent
 item category	Sandwich ingredients	扱う	3	inf	6.42e-04	3	spread	core
 item category	Scarves	参加	5	inf	2.68e-09	3	cannot tell	common
 item category	Scarves	コンテスト	5	inf	2.68e-09	3	cannot tell	neither
@@ -387,8 +387,8 @@ item category	Vitamins	基礎	19	inf	3.71e-24	7	cannot tell	common
 item category	Vitamins	ポイント	21	6.257	2.32e-23	9	cannot tell	neither
 item category	Vitamins	ポケモン	46	1.557	1.18e-19	16	spread	neither
 item category	Vitamins	レベル	14	6.763	1.11e-14	5	cannot tell	neither
-item category	Vitamins	餅	7	inf	1.19e-10	2	cannot tell	common
 item category	Vitamins	練り込む	7	inf	1.19e-10	2	cannot tell	neither
+item category	Vitamins	餅	7	inf	1.19e-10	2	cannot tell	common
 item category	Vitamins	与える	7	2.84	1.24e-04	3	cannot tell	core
 item category	Vitamins	木の実	7	2.54	3.05e-04	2	cannot tell	neither
 item category	Vitamins	素早い	6	2.966	3.79e-04	2	cannot tell	common
@@ -510,8 +510,8 @@ item pocket	Mail	書く	7	3.089	3.73e-05	5	not spread	core
 item pocket	Mail	模様	4	4.713	5.51e-04	2	cannot tell	core
 item pocket	Medicine	ポケモン	103	1.668	2.71e-45	56	spread	neither
 item pocket	Medicine	回復	36	5.101	2.37e-31	42	spread	common
-item pocket	Medicine	嗅ぐ	21	inf	1.75e-24	2	cannot tell	neither
 item pocket	Medicine	ミント	21	inf	1.75e-24	2	cannot tell	neither
+item pocket	Medicine	嗅ぐ	21	inf	1.75e-24	2	cannot tell	neither
 item pocket	Medicine	ポイント	25	6.879	8.12e-24	10	cannot tell	neither
 item pocket	Medicine	上げる	40	3.121	1.45e-21	14	cannot tell	core
 item pocket	Medicine	詰まる	25	5.777	1.95e-21	6	cannot tell	common
@@ -527,8 +527,8 @@ item pocket	Medicine	スプレー	10	inf	3.36e-11	3	cannot tell	neither
 item pocket	Medicine	異常	9	9.125	5.68e-10	7	cannot tell	core
 item pocket	Medicine	防御	16	3.268	7.39e-09	2	cannot tell	common
 item pocket	Medicine	素早い	15	3.046	1.01e-08	3	cannot tell	common
-item pocket	Medicine	餅	7	inf	1.31e-08	2	cannot tell	common
 item pocket	Medicine	練り込む	7	inf	1.31e-08	2	cannot tell	neither
+item pocket	Medicine	餅	7	inf	1.31e-08	2	cannot tell	common
 item pocket	Medicine	塗り	6	inf	6.51e-08	3	cannot tell	neither
 item pocket	Medicine	名物	6	8.548	6.04e-07	7	cannot tell	common
 item pocket	Medicine	傷薬	5	inf	8.11e-07	3	cannot tell	absent

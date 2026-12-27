@@ -214,9 +214,9 @@
  },
  "fr": {
   "counts": {
-   "words in step3 table": 19659,
-   "tokens counted (N)": 3224083,
-   "tokens of the table words": 1325099,
+   "words in step3 table": 19583,
+   "tokens counted (N)": 3224100,
+   "tokens of the table words": 1325105,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 300,
@@ -427,48 +427,6 @@
  },
  "reprint examples (en)": [
   [
-   "home.nx.SWSH_iteminfo.ITEMINFO_309",
-   "a item to be hold by a pokémon this stone tablet be imbue with the essence of rock and boost the power of the holder s rock-type move〈type〉",
-   "sv.iteminfo.ITEMINFO_298",
-   "a item to be hold by a pokémon this stone tablet be imbue with the essence of fire and boost the power of the holder s fire-type move〈type〉",
-   0.91
-  ],
-  [
-   "home.nx.SV_iteminfo.ITEMINFO_648",
-   "a item to be hold by a pokémon this single use luminous moss〈item〉 boost the special defense〈term〉 stat if the holder be damage by a water-type move〈type〉",
-   "sv.iteminfo.ITEMINFO_545",
-   "a item to be hold by a pokémon this single use bulb boost the special attack〈term〉 stat if the holder be damage by a water-type move〈type〉",
-   0.89
-  ],
-  [
-   "la.iteminfo.ITEMINFO_057",
-   "a item that sharply boost the attack stat of a pokémon during a battle it wear off once the pokémon be withdraw",
-   "xy.common.99.58",
-   "a item that boost the defense stat of a pokémon during a battle it wear off once the pokémon be withdraw",
-   0.89
-  ],
-  [
-   "xy.common.15.326",
-   "the user attack with a odd unseeable power this may also make the target flinch",
-   "dp.587.326",
-   "the user attack with a odd unseeable power it may also make the foe flinch",
-   0.86
-  ],
-  [
-   "home.nx.SV_iteminfo.ITEMINFO_976",
-   "a huge candy that be pack with energy when give to a pokémon at lv or high it will increase that pokémon s special defense〈term〉 stat",
-   "lgpe.iteminfo.ITEMINFO_966",
-   "a big candy that be pack with energy when give to a pokémon at lv or high it will increase that pokémon s hp",
-   0.86
-  ],
-  [
-   "home.nx.wazainfo_BDSP.WAZAINFO_BDSP_247",
-   "the user hurl a shadowy blob at the target this may also lower the target s special defense〈term〉 stat",
-   "bw.common.53.357",
-   "the user hurl a shadowy blob at the target it may also lower the target s special defense〈term〉 stat",
-   0.93
-  ],
-  [
    "bdsp.dp_pokedex_diamond.DP_pokedex_diamond_203",
    "its tail have a separate small brain the tail bite to repel any foe try to sneak up on the pokémon from behind",
    "dp.615.203",
@@ -509,6 +467,48 @@
    "sv.iteminfo.ITEMINFO_2315",
    "a polka dot pattern bottle that s small light and even come with a cup the detachable strap make it handy for walk around with",
    0.91
+  ],
+  [
+   "sv.bunpu_comment_dlc2_A.BUNPU_COMMENT_DLC2_A_752_000_01",
+   "live in the coastal biome",
+   "sv.bunpu_comment_dlc2_A.BUNPU_COMMENT_DLC2_A_037_001_01",
+   "live in the polar biome",
+   0.8
+  ],
+  [
+   "za.iteminfo.ITEMINFO_032",
+   "a very sweet and refresh drink it can be use to restore hp to a pokémon",
+   "lgpe.iteminfo.ITEMINFO_032",
+   "a very sweet and refresh drink it can be use to restore hp to a single pokémon",
+   0.93
+  ],
+  [
+   "za.iteminfo.ITEMINFO_1779",
+   "a item to be hold by giratina〈pokémon〉 this large glow gem well with power and allow the pokémon to change form",
+   "sv.iteminfo.ITEMINFO_1777",
+   "a item to be hold by dialga〈pokémon〉 this large glow gem well with power and allow the pokémon to change form",
+   0.95
+  ],
+  [
+   "dp.283.32",
+   "i will direct you to your multi battle room now",
+   "rs.script.BattleTower_Lobby.BattleTower_Lobby_Text_19A0A8",
+   "i will direct you to your battle room now",
+   0.9
+  ],
+  [
+   "home.nx.zukan_comment_shield.ZKN_SHIELD_711_003",
+   "a supersize pumpkaboo〈pokémon〉 evolve into a supersize gourgeist〈pokémon〉 its bodily proportion also get pass on to its descendant",
+   "swsh.zukan_comment_B.ZKN_COMMENT_B_711_001",
+   "a small size pumpkaboo〈pokémon〉 evolve into a small size gourgeist〈pokémon〉 its bodily proportion also get pass on to its descendant",
+   0.88
+  ],
+  [
+   "swsh.wazainfo.WAZAINFO_008",
+   "the target be punch with a icy fist this may also leave the target freeze",
+   "sv.wazainfo.WAZAINFO_008",
+   "the target be attack with a icy punch this may also leave the target freeze",
+   0.92
   ]
  ]
 }
