@@ -20,6 +20,7 @@ um	1081	list	gs.elm.ElmPhoneDisasterText	um
 heh	1053	list	rb.OaksLab.OaksLabRivalGoAheadAndChooseText	Heh
 bye	769	list	rb.text_2.MonWasReleasedText	Bye
 hmmm	702	list	rb.text_7.WrongMon2Text	Hmmm
+*la*	641	printed	b2w2.common.257.17	La la la laaa
 eh	590	list	rb.Route9.Route9Hiker1BattleText	eh
 tch	509	list	rb.Route12.Route12Fisher1EndBattleText	Tch
 ho	479	list	rb.SSAnneKitchen.SSAnneKitchenCook4Text	Hum de hum de ho
@@ -31,6 +32,7 @@ ooh	472	list	rb.Route19.Route19CooltrainerM2EndBattleText	Ooh
 wah	437	list	gs.SeafoamGym.BlaineIntroText	Waaah
 ugh	415	list	rb.Route6.Route6CooltrainerF1EndBattleText	Ugh
 aww	364	list	rb.Route14.Route14CooltrainerM3EndBattleText	Aww
+*munch*	342	printed	swsh.sub_event_021.sub_event_021_pokemon_02	Muuunch
 phew	335	list	colo.200.20191	Phew
 oops	318	list	rb.RockTunnelB1F.RockTunnelB1FHiker1EndBattleText	Oops
 whew	310	list	rb.SSAnneCaptainsRoom.SSAnneCaptainsRoomCaptainIFeelMuchBetterText	Whew
@@ -39,6 +41,9 @@ zzt	295	list	bw.script.462.160	Zzt
 da	288	list	c.alan_overworld.AlanGiftText	Ta da
 yup	286	list	stad2.148.17	yup
 hahaha	272	list	rb.SilphCo7F.SilphCo7FRivalWaitedHereText	Hahaha
+*sigh*	268	printed	za.sub_141.msg_Ev_sub_141_01_talk_01	siiigh
+*sniff*	259	printed	pokopia.Habitat_FirstMeet.Habitat_FirstMeet_0230	sniiifff sniff sniff You re giving off an aura
+*beep*	253	printed	gs.common_1.BugCatchingContestTimeUpText	BEEEP
 hoo	240	list	rb.BrunosRoom.BrunoBeforeBattleText	Hoo hah
 hmph	233	list	stad2.56.66	Hmph
 darn	232	list	rb.text_1.CardKeyFailText	Darn
@@ -48,36 +53,53 @@ ouch	225	list	rb.Route4.Route4CooltrainerF1Text	Ouch
 gah	218	list	gs.VioletGym.BirdKeeperRodBeatenText	Gaaah
 woo	217	list	y.AgathasRoom.AgathaEndBattleText	Woo hoo
 humph	214	list	rb.SSAnne2F.SSAnne2FRivalDefeatedText	Humph
+*huff*	202	printed	dp.558.649	Hufff huff
 zzz	201	list	gs.common_1.OakTimeWokeUpText	Zzz
 gosh	197	list	rs.script.Route111.Route111_Text_16F8A6	gosh
 hehehe	197	pattern	rb.CeladonChiefHouse.CeladonChiefHouseChiefText	Hehehe
+*ta*	194	printed		
 ow	194	list	rb.Route8.Route8SuperNerd1EndBattleText	Ow
 cha	186	list	bw.common.184.780	cha cha cha
+*farewell*	184	printed		
 whoop	184	list	gs.std_text.CoinVendor_CoinCaseFullText	Whoops
+*tee*	179	printed		
 ahaha	179	pattern	rs.script.trainers.Route107_Text_1B92B7	Ahaha
+*ding*	178	printed		
 haha	172	list	rb.SSAnneB1FRooms.SSAnneB1FRoomsSailor1AfterBattleText	Haha
 yah	171	list	stad2.86.0	Hi yaaah
 hiya	169	list	rb.BillsHouse.BillsHouseBillImNotAPokemonText	Hiya
+*yawn*	161	printed	hgss.219.1	Yaaaaaaawn
 mm	157	list	bw.script.67.38	Mm
 hehe	156	list	c.irwin_caller.IrwinCalledRightAwayText	Hehe
 nope	155	list	rb.text_2.VermilionGymTrashText	Nope
 dang	151	list	rb.SilphCo5F.SilphCo5FScientistEndBattleText	Dang
 aha	149	list	y.SilphCo7F.SilphCo7FRocket1BattleText	Aha
+*gasp*	141	printed		
 bravo	133	list	stad2.56.24	Bravo
 mmm	132	list	stad2.129.25	Mmm
 yep	132	list	gs.Route34.OfficerKeithAfterText	Yep
+*pant*	125	printed		
 umm	125	list	rs.script.SlateportCity_SternsShipyard_1F.SlateportCity_SternsShipyard_1F_Text_17C14B	Umm
 ahh	122	list	rb.Route21.Route21Swimmer5BattleText	Ahh
 boo	122	list	gs.OlivineCity.OlivineCityRivalText	Boo hoo
+*puff*	121	printed	za.sub_008.msg_Ev_sub_008_010_talk_16	Puuuff
 howdy	121	list	gs.trainers.PhoneMaleGreetDayText	howdy
+*greetings*	119	printed	swsh.pokemoncenter.msg_pokecen_roto_housing_00	Greetingzzz
+*goodness*	115	printed		
+*giggle*	114	printed		
+*gulp*	112	printed		
 zzzt	112	pattern	oras.script.536.2	Zzzt
 nah	111	list	c.wilton_caller.WiltonHaventFoundAnythingText	Nah
+*sniffle*	110	printed	dp.159.13	Sniffle
 ahem	109	list	gs.common_1.RocketRadioText1	Ahem
 grrr	105	list	stad2.56.96	Grrr
+ack	104	list	gs.OlivineLighthouse4F.LassConnie1BeatenText	Aaack
 aye	104	list	stad2.153.14	aye
 bloop	103	list	hgss.697.11	might be it s a BLOOP or a PLOOSH or a BLOOSH
 hunh	103	alone	rs.script.LilycoveCity.LilycoveCity_Text_168675	Hunh
+sheesh	103	list	gs.Route19.SwimmerfDawnAfterBattleText	Sheesh
 yahoo	103	list	gs.Route32.MeetFriedaText	Yahoo
+*rumble*	102	printed	pokopia.Story_Event048.Story_Event048_0038	rrruuummmble
 hohoho	102	list	c.EcruteakCity.EcruteakCityGramps3Text	Hohoho
 mwahaha	102	list	b2w2.common.50.512	Mwahaha
 meow	98	list	rb.Route8.Route8CooltrainerF2BattleText	meow
@@ -85,6 +107,9 @@ pew	97	read
 wahaha	97	pattern	rs.script.AquaHideout_1F.AquaHideout_1F_Text_196AFD	Wahaha
 arrgh	96	list	rb.SilphCo4F.SilphCo4FRocket1EndBattleText	Arrgh
 oof	95	list	rb.RocketHideoutB3F.RocketHideoutB3FRocket1EndBattleText	Oof
+*cough*	94	printed		
+*glug*	93	printed	rb.SaffronGates.SaffronGateGuardYouCanGoOnThroughText	Glug glug
+non	92	list	stad.11.98	A non stop attack move
 heheh	87	pattern	rb.SilphCo6F.SilphCo6FSilphWorkerMWeGotEngagedText	Heheh
 eek	85	list	rb.RockTunnel1F.RockTunnel1FCooltrainerF1BattleText	Eek
 ek	84	list	rb.SilphCo2F.SilphCo2FSilphWorkerFPleaseTakeThisText	Eeek
@@ -92,6 +117,8 @@ hyah	82	list	bw.script.2.25	Hyah
 urgh	82	alone	rb.MtMoonB2F.MtMoonB2FRocket1EndBattleText	Urgh
 fufufu	79	pattern	gs.FuchsiaGym.LassAliceBeforeText	Fufufu
 glub	79	list	rb.Route19.Route19Swimmer2EndBattleText	Glub
+*sob*	78	printed		
+gee	77	list	rb.SaffronGates.SaffronGateGuardGeeImThirstyText	Gee
 ohh	77	list	rb.Route10.Route10CooltrainerF1EndBattleText	Ohh
 yippee	74	list	stad2.108.13	Yippee
 ahoy	73	list	rb.SSAnneBow.SSAnneBowSailor3BattleText	Ahoy there
@@ -99,13 +126,15 @@ bam	73	list	colo.160.16301	Bam bam
 zzzzt	73	pattern	sm.common.72.9	Zzzzt
 hiyah	71	alone	rs.script.trainers.Route109_Text_1B9A1C	Hiyah
 hya	71	read	usum.script.441.22	Hyaaaaa
+*wa*	68	printed	rb.SilphCo10F.SilphCo10FSilphWorkerFImScaredText	Waaaaa
 gro	68	drawn	b2w2.common.207.2	Grrrroooo
 kay	68	list	e.script.JaggedPass.JaggedPass_Text_GoWhereverYouWant	oh kay
-thud	68	read		
+sup	68	list	pt.614.300	sup
 tsk	68	list	stad2.154.25	Tsk
 ahahaha	65	pattern	stad2.272.2	Ahahaha
 ciao	65	list	dp.357.0	Ciao
 bonjour	63	list	rb.SSAnne1F.SSAnne1FWaiterText	Bonjour
+*thud*	62	printed		
 hooray	62	list	stad2.320.3	hooray
 agh	60	alone	colo.200.23333	Agh
 hmhm	60	alone	rs.script.Route104_MrBrineysHouse.Route104_MrBrineysHouse_Text_191AAD	Hmhm
@@ -113,39 +142,64 @@ yikes	60	list	gs.Route35.BirdKeeperBryanBeatenText	Yikes
 oi	58	list	pt.614.420	Oi
 urk	58	alone	gs.GoldenrodUndergroundSwitchRoomEntrances.GruntM13BeatenText	Urk
 zzrt	58	pattern	sm.common.84.16	Zzrt
+*grumble*	57	printed	pokopia.Habitat_FirstMeet.Habitat_FirstMeet_0273	GRUUUUUMBLE
 hnurrr	57	pattern	dp.446.40	Hnurrr
+*chew*	56	printed	swsh.sub_event_021.sub_event_021_pokemon_01	Chewww
 waah	56	list	rb.CinnabarGym.CinnabarGymSuperNerd3EndBattleText	Waah
 snivel	55	alone	rb.SSAnneKitchen.SSAnneKitchenCook6Text	Snivel
+*mumble*	53	printed		
+*splash*	53	printed	lgpe.main_event_1010.msg_main1010_poke_n_01	Splaaash
 blah	53	list	rb.CinnabarGym.CinnabarGymSuperNerd1AfterBattleText	Blah
 dong	53	list	rb.text_2.TimesUpText	Ding dong
 hyuck	52	list	gs.TeamRocketBaseB3F.GruntM28SeenText	Hyuck hyuck hyuck
 plink	52	alone	oras.script.183.0	Plink
 hyuk	51	list	xd.370.37244	Hyuk hyuk hyuk
+*boom*	50	printed	b2w2.common.257.85	Booooooooooooooom
+*bop*	50	printed		
 bah	50	list	colo.200.20523	Bah
+heya	50	list	dp.558.478	Heya
+osu	50	list	dp.558.98	Osu
+*hum*	49	printed	bw.common.184.584	Hummmm
 bzzzt	49	pattern	rs.script.Route110_TrickHousePuzzle5.Route110_TrickHousePuzzle5_Text_19D5CF	BZZZT
 ro	49	read		
+*bleep*	48	printed	b2w2.common.247.31	Beep bloop bop bleep
+*crash*	48	printed	usum.script.481.9	craaaaash
 gwahaha	48	pattern	b2w2.common.381.2204	Gwahaha
+*moo*	47	printed	gs.Route39.Route39MiltankText	Mooo
 grr	47	list	colo.160.17110	Grr
 aiyee	46	alone	stad2.88.15	Aiyee
 hoho	46	list	frlg.script.pokedex_rating.PokedexRating_Text_LessThan70	Hoho
+*pi*	45	printed	hgss.413.6	Piii
 gahaha	44	pattern	frlg.script.CeladonCity_GameCorner_PrizeRoom.CeladonCity_GameCorner_PrizeRoom_Text_RakedItInToday	Gahaha
 hola	44	list	e.script.apprentice.gText_ApprenticeWhatHeldItem9	Hola
 keh	44	alone	stad2.149.2	Keeeh
 nom	44	list	b2w2.common.51.67	Nom nom nom nom
 wahahaha	44	pattern	gs.FuchsiaGym.CamperBarryBeforeText	Wahahaha
 aah	43	alone	colo.160.16481	Aah
+arg	43	list	b2w2.common.183.21	Arg
 brrr	43	list	stad2.203.24	Brrr
 zzzrt	43	pattern	sm.common.84.64	Zzzrt
+*snip*	42	printed		
+adieu	42	list	e.script.tv.gTVSecretBaseVisitText13	I bid you adieu
 alas	42	list	dp.480.0	but alas
 bada	42	list	pokopia.Story_Event047.Story_Event047_0016	Bada bada bada bada bada bada
 geez	42	list	dp.534.5	Oh geez
+yeesh	42	list	b2w2.common.311.11	Yeesh
+*bang*	41	printed		
+*clang*	41	printed	b2w2.common.225.19	Claaaang
 ahahahaha	41	pattern	stad2.272.2	Ahahahaha
+naw	41	list	xy.common.115.279	Naw
+*rats*	40	printed		
 ehehe	40	pattern	rs.script.trainers.Route121_Text_1BFDC1	Ehehe
+*slurp*	39	printed	oras.common.23.2327	Slurp
+*whisper*	39	printed		
 hahah	39	list	rb.Route10.Route10Hiker1BattleText	Ha hahah ah ha
 hahahaha	39	pattern	rb.Route9.Route9Hiker3BattleText	Hahahaha
 hrmmm	39	pattern	oras.script.535.72	Hrmmm
 yow	39	list	rb.Route21.Route21Swimmer5EndBattleText	Yow
+*chomp*	38	printed		
 merci	38	list	bw.common.184.359	Merci
+*crunch*	37	printed		
 eeyaah	37	alone	stad2.80.20	Eeyaah
 guh	36	alone	colo.200.23008	Gggguh
 mrawr	35	alone	xy.script.136.3	Mrawr
@@ -155,6 +209,7 @@ boop	34	list	dp.555.616	boop
 hahahah	34	pattern	gs.Route10South.HikerJimSeenText	Hahahah
 murr	34	drawn	xy.script.136.1	Murrr murrrrrr
 poof	34	list	rb.text_4.PoofText	Poof
+*tweet*	33	printed	c.jose_overworld.JoseRematchText	Tweeeet
 bleah	33	alone	gs.CeladonGym.LassMichelleBeatenText	bleah
 blub	33	list	rs.script.trainers.Route126_Text_1C16C5	Blub
 gwah	33	alone	gs.RadioTower2F.GruntM4BeatenText	Gwah
@@ -163,9 +218,12 @@ hmmph	33	pattern	oras.common.23.483	Hmmph
 hup	33	list	xd.360.36007	Hup
 lalala	33	list	gs.GoldenrodFlowerShop.GoldenrodFlowerShopTeacherLalalaHavePlentyOfWaterText	Lalala lalalala
 duh	32	list	gs.TeamRocketBaseB2F.GruntM17SeenText	duh
+*crackle*	31	printed		
+*rustle*	31	printed		
 gwaaah	31	pattern	gs.Route12.FisherMartinBeatenText	Gwaaah
 ki	31	read		
 yeahah	31	pattern	rs.script.MauvilleCity_Gym.MauvilleCity_Gym_Text_180956	whoah yeahah
+*groan*	30	printed		
 hnn	30	pattern	oras.common.83.18	This is an HNN special report
 mwa	30	alone	bw.common.189.700	Mwa haha
 wahahahaha	30	pattern	rs.script.MauvilleCity.MauvilleCity_Text_1661C1	wahahahaha
@@ -175,30 +233,46 @@ lo	29	list	bw.common.189.1011	Lo siento
 ohoho	29	pattern	e.script.match_call.MatchCall_PersonalizedText29	Ohoho
 rah	29	list	pt.614.220	Raaaah
 whoo	29	list	rb.SilphCo8F.SilphCo8FRocket2EndBattleText	Whoo
+*dun*	28	printed	pt.419.11	Bababa duuuuuuun
+*roar*	28	printed	rb.ViridianGym.ViridianGymHiker1BattleText	Rrrroar
+*scratch*	28	printed		
+*squeak*	28	printed	bw.common.68.110	Squeeeak
 eee	28	pattern	dp.555.354	Eee yeah
+*gracious*	27	printed		
+*whoosh*	27	printed	stad2.321.23	Whoosh
 heehee	27	list	bw.common.184.24	Heehee
 lalalala	27	pattern	gs.GoldenrodFlowerShop.GoldenrodFlowerShopTeacherLalalaHavePlentyOfWaterText	Lalala lalalala
 mrowr	27	alone	sm.script.26.10	Mrowr
 shhh	27	list	colo.200.22099	Shhh
+*shucks*	26	printed	stad2.56.6	Shucks
+*wheeze*	26	printed	pt.614.650	Wheeze
+*yuck*	26	printed		
 achoo	26	alone	xd.370.37060	Achoo
 adios	26	list	e.script.apprentice.gText_ApprenticeLevelModeThanks9	Adios
 argle	26	alone	b2w2.common.217.4	Argle
 bzzz	26	pattern	b2w2.script.145.24	Bzzz
+dah	26	list	stad2.118.11	Dah
 oop	26	list	oras.common.23.2510	Bloop oop
 shoo	26	list	rb.GameCorner.GameCornerGentlemanThrowingMeOffText	shoo
 yek	26	alone	bw.common.184.639	Yeeek
 yowch	26	list	rb.Route20.Route20Swimmer3EndBattleText	Yowch
+*click*	25	printed		
 brr	25	list	dp.558.530	Brr
 erm	25	list	rb.text_2.IntroduceRivalText	Erm
 hmmmmmm	25	pattern	xy.common.22.1229	Hmmmmmm
 ngh	25	pattern	xy.common.32.564	Ngh
-agia	24	alone	sv.s2_sub_042.s2_sub_042_legend_01	Agia gias
+*flap*	24	printed		
+*mutter*	24	printed		
+*scratching*	24	printed		
 drat	24	list	rb.Route8.Route8Gambler1EndBattleText	Drat
 fwahahaha	24	pattern	rb.SilphCo4F.SilphCo4FRocket1AfterBattleText	Fwahahaha
 mmmm	24	pattern	gs.Route45.HikerMichaelAfterBattleText	Mmmm
 mmmph	24	pattern	hgss.728.1482	Mmmph mmmmphh
 soffy	24	alone	sm.common.84.97	Soffy
 urp	24	alone	rs.script.AbandonedShip_Rooms_B1F.AbandonedShip_Rooms_B1F_Text_1986FE	Urrrrppp
+*di*	23	printed	swsh.rigel1_sub_011.msg_rigel1_sub011_dig_09	Diii
+*knock*	23	printed		
+*snore*	23	printed	xd.360.36082	Ssssnore
 aack	23	alone	rb.SilphCo7F.SilphCo7FRocket2EndBattleText	Aack
 bzzt	23	list	rs.script.MauvilleCity_Gym.MauvilleCity_Gym_Text_180815	Bzzt
 fwaah	23	alone	colo.200.20829	Fwaah
@@ -207,14 +281,20 @@ kaboom	23	list	rb.Route16.Route16Biker4EndBattleText	Kaboom
 kyun	23	alone	colo.200.23169	Kyun kyuun
 pow	23	list	stad2.55.279	x x Ka pow
 sha	23	drawn	usum.script.1012.1	Shaaa
+*mi*	22	printed	usum.script.649.11	Miii
 augh	22	alone	b2w2.common.199.14	Augh
 bzz	22	list	xy.common.18.48	Bzz
 eep	22	list	pbr.2.4815	Eep
 fwee	22	list	rb.WardensHouse.WardensHouseWardenGibberish1Text	Heff hee fwee
 vroom	22	list	colo.200.20801	Vrooom
 wahahahah	22	pattern	rs.script.MauvilleCity_Gym.MauvilleCity_Gym_Text_180C32	Wahahahah
+*chatter*	21	printed	b2w2.script.585.1	Chatttteeeer
+*clap*	21	printed		
+*zoom*	21	printed	bw.common.184.448	Zooooom
+eureka	21	list	stad2.119.19	Eureka
 fuhohoho	21	pattern	colo.200.20297	Fuhohoho
 pss	21	pattern	xy.common.136.22	Connect to the Internet via the PSS and use the Vs. Recorder
+yoo	21	list	hgss.108.27	yoo hoo
 zzzzzt	21	pattern	sm.common.71.319	Zz zzzzzt
 deegeegaaaan	20	pattern	b2w2.common.205.19	Deegeegaaaan
 fuhahaha	20	pattern	e.script.SootopolisCity.SootopolisCity_Text_AfterAllOurScheming	Fuhahaha
@@ -226,11 +306,18 @@ oww	20	list	rb.RocketHideoutB1F.RocketHideoutB1FRocket1EndBattleText	Oww
 pfft	20	list	e.script.BattleFrontier_OutsideWest.BattleFrontier_OutsideWest_Text_DomeAceLookedBecauseOfMyCheering	Pfft
 uhh	20	list	b2w2.common.51.114	Uhh
 wowzers	20	alone	xy.script.8.3	Wowzers
+*ra*	19	printed	sm.script.60.3	Raaaa oooooohhh
 ayup	19	list	colo.200.20531	Ayup
 buh	19	alone	gs.EcruteakPokecenter1F.EcruteakPokecenter1F_BillText2	Buh bye
+err	19	list	bw.script.154.45	err
 hrmm	19	pattern	b2w2.common.51.246	Hrmm
 mrrr	19	pattern	bw.common.184.47	Mrrr
 ouaf	19	alone	xy.script.5.2	Ouaf
+welp	19	list	oras.script.429.3	Welp
+*bing*	18	printed		
+*dee*	18	printed	b2w2.common.239.57	Deee
+*swish*	18	printed		
+*tap*	18	printed		
 ay	18	list	b2w2.common.51.581	Ay ay ay
 bzzzzt	18	pattern	gs.common_2.PokecenterPCCantUseText	Bzzzzt
 fouaf	18	alone	xy.script.17.2	Fouaf
@@ -240,34 +327,48 @@ gyaaah	18	pattern	stad2.86.20	Gyaaah
 har	18	list	b2w2.common.255.92	Mwa ha hardy har ha
 heheheh	18	pattern	colo.200.20806	Heheheh
 ohohoho	18	pattern	colo.160.16247	Ohohoho
+ossu	18	list	bw.script.462.111	OSSU
+oui	18	list	dp.29.6	oui
 ssh	18	pattern	rb.ViridianForest.ViridianForestYoungster2AfterBattleText	Ssh
 ughh	18	alone	bw.common.189.1185	UGHH
+voilà	18	list	bw.script.462.54	Voilà
 yowza	18	list	rb.CinnabarGym.CinnabarGymSuperNerd6EndBattleText	Yowza
 yum	18	list	gs.Route45.HikerMichaelAfterBattleText	yum
 zzzzrt	18	pattern	usum.common.89.82	Zzzzrt
+*dum*	17	printed		
 aiyah	17	list	rb.VictoryRoad2F.VictoryRoad2FHikerEndBattleText	Aiyah
 choo	17	list	rb.Route10.Route10Hiker1EndBattleText	Haha ha choo
 fufufufu	17	pattern	gs.TeamRocketBaseB2F.RocketBaseBossRetreatText	Fufufufu
+meh	17	list	b2w2.script.609.1794	Meh
 nay	17	list	bw.script.462.110	Ka wah ii po kay mon da nay
 wowee	17	list	rs.script.trainers.Route107_Text_1B9707	Wowee
+*scrub*	16	printed		
+*wham*	16	printed	b2w2.common.257.85	Whaaaaaaaaaaaaam
 eww	16	list	dp.277.1	eww
 gahahaha	16	pattern	gs.CeladonGameCorner.CeladonGameCornerFisherText1	Gahahaha
 gyah	16	alone	dp.558.1907	Gyah
 hfff	16	pattern	b2w2.common.231.31	Hfff
 hrm	16	pattern	b2w2.script.651.8	Hrm
+nuh	16	list	c.buena.BuenaPhoneFavoriteSlotMachineAnswerText	Nuh uh
 rrr	16	pattern	xy.script.273.8	Rrr rill
 urf	16	alone	rb.SSAnneBow.SSAnneBowCooltrainerMText	Urf
 whee	16	list	e.script.safari_zone.SafariZone_Southeast_Text_LittleGirl	Whee
+whoah	16	list	stad2.153.12	Whoooah
 yip	16	list	bw.script.52.9	Yip yap
+*whir*	15	printed	hgss.345.15	Whirrrrrr
 ahahah	15	pattern	gs.Route10South.HikerJimAfterBattleText	Ahahah CHOO
 aiyeeeh	15	pattern	rs.script.SlateportCity_OceanicMuseum_1F.SlateportCity_OceanicMuseum_1F_Text_17E582	Aiyeeeh
 gaah	15	alone	rb.SilphCo11F.SilphCo11FRocket2EndBattleText	Gaah
+howzit	15	list	sm.script.29.12	Howzit
 mwahahah	15	pattern	dp.558.1414	Mwahahah
 ooohohoho	15	pattern	sv.popup.popup_s1_sub_003_woman_01	Ooohohoho
 pfwee	15	alone	sv.s1_sub_003.s1_sub_003_man_08	Pfwee
 woot	15	list	colo.160.16382	Woot
 zeh	15	alone	bw.script.462.145	Zeh nee ga me
 zzzzzrt	15	pattern	usum.common.89.195	Zzzzzrt
+*rub*	14	printed		
+*scritch*	14	printed	swsh.tower_msg.mes_tower_tr_153_00	scritch scritch scritch Wood carving
+*thump*	14	printed		
 boing	14	list	frlg.script.TwoIsland.TwoIsland_Text_HaveYouTriedJumpingGame	Boing
 bwark	14	alone	sm.script.40.20	Bwark
 graaah	14	pattern	colo.160.17041	Graaah
@@ -276,11 +377,14 @@ gwa	14	alone	dp.47.21	Gwa
 gweh	14	alone	dp.123.4	Gweh
 heave	14	list	e.common.pokedex_text.gMudkipPokedexText	it can powerfully lift large boulders by planting its four f
 hehehehe	14	pattern	gs.common_2.HerbShopLadyIntroText	Hehehehe
+hoh	14	list	dp.555.680	Hoh
+olé	14	list	bw.common.189.1099	Olé
 pu	14	read	sv.common_1075.common_1075_poke_01a	Puuu
 uhm	14	list	c.buena.BuenaPhoneGotAColdText	Uhm sorry uh got uh code dite now
 ulp	14	alone	hgss.682.3	Ulp
 woof	14	list	b2w2.script.315.43	Ba woof
 zzzzz	14	pattern	gs.ViridianCity.ViridianCityDreamEaterFisherGotDreamEaterText	Zzzzz
+*rattle*	13	printed		
 arghh	13	alone	bw.common.184.883	Arghh
 bong	13	list	sv.sdc02_0060.sdc02_0060_system_01	bing bong bong bing
 ehehehe	13	pattern	c.BattleTowerOutside.BattleTowerOutsideSailorText_Mobile	Ehehehe
@@ -293,11 +397,17 @@ psst	13	list	rb.CeladonDiner.CeladonDinerMiddleAgedManText	Psst
 toh	13	alone	za.t1_i001.t1_i001_talk_12	Toh
 woosh	13	read	stad2.95.6	Woosh
 zzzzzzz	13	pattern	usum.script.652.8	Zzzzzzz
+*burble*	12	printed	sm.script.600.4	Burble burble burble
+*shriek*	12	printed	gs.CeladonMansionRoofHouse.CeladonMansionRoofHousePharmacistStoryText	SHRIEEEEK
+*snort*	12	printed		
+*whine*	12	printed	oras.script.530.11	Whiiine
+*zap*	12	printed	hgss.485.4	Zzzap
 aie	12	alone	hgss.728.1111	Aaaieeeee
 aiyeeeeh	12	pattern	rs.script.trainers.Route134_Text_1C3110	Aiyeeeeh
 bwahaha	12	pattern	rb.Route9.Route9Hiker1BattleText	Bwahaha
 bwahahaha	12	pattern	gs.RadioTower3F.ScientistMarcAfterBattleText	Bwahahaha
 ching	12	read		
+doh	12	list	rb.RockTunnel1F.RockTunnel1FHiker1EndBattleText	Doh
 eheheh	12	pattern	rs.script.LittlerootTown_MaysHouse_2F.LittlerootTown_BrendansHouse_2F_Text_1733AF	Eheheh
 fwahahahaha	12	pattern	gs.KogasRoom.KogaScript_KogaBeforeText	Fwahahahaha
 gias	12	alone	sv.s2_sub_039.s2_sub_039_legend_01	Gias
@@ -316,9 +426,14 @@ vwoon	12	alone	sm.script.206.9	Vwoon
 wawawaah	12	pattern	dp.558.79	Wawawaah
 wuff	12	alone	sm.script.445.7	Wuff
 yeek	12	alone	hgss.139.36	Yeek
+*fizzle*	11	printed		
+*ma*	11	printed	lgpe.main_event_0690.msg_main0690_karakara_01	Maaa
+*sparkle*	11	printed		
+*splish*	11	printed	dp.555.84	Splish
 aiyeeh	11	alone	colo.160.16277	Aiyeeh
 ayah	11	alone	rb.PokemonMansion3F.PokemonMansion3FSuperNerdEndBattleText	Ayah
 bleh	11	list	b2w2.script.413.74	Bleh
+danke	11	list	dp.584.3	Danke schon
 gagyagyaah	11	alone	dp.220.10	Gagyagyaah
 gugyugubah	11	alone	dp.220.9	Gugyugubah
 hohohoho	11	pattern	c.EcruteakGym.EcruteakGymClosedText	Hohohoho
@@ -334,10 +449,17 @@ ufufufufufu	11	pattern	rs.script.trainers.Route114_Text_1BC2F5	Ufufufufufu
 urara	11	alone	swsh.z_c0301.msg_c0301_poke7_01_pop	Urara
 wak	11	alone	sm.script.149.8	Wa wak
 whe	11	alone	pokopia.PokemonChat_Pair10.PokemonChat_Pair10_0124	I wanna shoot through the air and go WHEEE
+woh	11	list	dp.446.35	Wooooooh
 zut	11	alone	dp.252.2	Zut zutt
+*chime*	10	printed	la.sub_094.msg_sub094_0020_talk_01	Chiiiiiime
+*gurgle*	10	printed		
+*snicker*	10	printed		
+*womp*	10	printed	pokopia.PokemonTalk_Personality00.PokemonTalk_Personality00_0470	Womp wooomp
 aiyeee	10	pattern	stad2.88.29	Aiyeee
 aiyeeee	10	pattern	gs.GoldenrodUnderground.PokemaniacIssacBeatenText	Aiyeeee
 annyeonghaseyo	10	alone	sm.common.39.168	Annyeonghaseyo
+aue	10	list	sm.script.166.3	Aue
+bueno	10	list	e.script.apprentice.gText_ApprenticeThanksNoHeldItem9	bueno
 doo	10	list	sm.script.275.0	Dooot doo doo
 fweet	10	alone	bw.script.271.17	Fweet fweet
 fweh	10	alone	dp.558.2361	Fweh
@@ -351,6 +473,9 @@ lah	10	list	dp.555.105	lah
 piiih	10	pattern	dp.109.13	Pip piiih
 shh	10	list	hgss.728.1291	Shh
 yeaaarrrrrgh	10	pattern	sm.script.208.12	Yeaaarrrrrgh
+*gobble*	9	printed		
+*moan*	9	printed		
+*squirt*	9	printed		
 ahya	9	alone	oras.common.23.2329	Ahya
 bazzazzazzash	9	alone	bw.script.221.14	Bazzazzazzash
 brrrrrr	9	pattern	sm.common.71.449	Brrrrrr
@@ -371,7 +496,6 @@ skitter	9	read	pt.614.545	Skitter
 sploosh	9	alone	gs.Route32.FisherJustinBeatenText	Sploosh
 tadaah	9	alone	e.script.trainers.Route109_Text_ChandlerIntro	Tadaah
 urff	9	alone	rb.PokemonTower5F.PokemonTower5FChanneler5BattleText	Urff
-whir	9	read	bw.common.184.513	Whir
 whoopsie	9	list	rs.script.MtPyre_2F.MtPyre_2F_Text_196358	Whoopsie
 wobbu	9	alone	xd.380.38050	Wobbu
 wuh	9	alone	sv.pair_talk.pair_talk_078_02	Wuh
@@ -379,7 +503,13 @@ xièxie	9	alone	sm.common.39.169	Xièxie
 yaah	9	alone	stad2.61.31	Yaah
 zor	9	drawn	la.sub_071.msg_sub071_0030_talk_01	Zooor
 zzzzzz	9	pattern	lgpe.sub_event_005.msg_sub005_jevenilem_01	Zzzzzz
+*clunk*	8	printed	hgss.265.664	Clunk
+*jingle*	8	printed		
+*pop*	8	printed		
+*snap*	8	printed		
+*tinkle*	8	printed		
 aak	8	alone	rs.script.Route110_TrickHouseEnd.Route110_TrickHouseEnd_Text_19C281	Aak
+adiós	8	list	sm.common.39.167	Adiós
 ahyahya	8	alone	oras.script.168.13	Ahyahya
 aro	8	drawn	gs.BlackthornCity.BlackBeltText_VoicesInMyHead	Arooo
 awawa	8	alone	dp.555.487	Awawa
@@ -407,6 +537,7 @@ mrawp	8	read	xy.script.140.47	Mrawp
 mrrrawwwr	8	pattern	xy.script.138.93	Mrrrawwwr
 nnn	8	pattern	c.Route37.TwinsAnnandanne1BeatenText	Nnn
 ohohohoho	8	pattern	pt.311.66	Ohohohoho
+okeydokey	8	list	rs.script.trainers.Route134_Text_1C31D7	Okeydokey
 ooo	8	list	pt.614.611	Fwee ooo fwee ooo fwee ooo
 oopsy	8	alone	dp.238.12	Oopsy
 owowowow	8	pattern	colo.200.20462	Owowowow
@@ -418,21 +549,25 @@ rawr	8	list	xy.script.137.83	Mrrraaawwwrrr rawr
 rrrgh	8	pattern	pbr.2.3991	Rrrgh
 sssnork	8	pattern	dp.555.861	Sssnork
 tehehe	8	pattern	dp.98.3	Tehehe
-tinkle	8	read		
 tsun	8	alone	colo.200.20848	Tsun tsun
 uagh	8	alone	sv.trmsg.TRID_E4_HAGANE_01_TRMSG_FIGHT_LOSE	Uagh
 waaaargh	8	pattern	gs.Route45.BlackbeltKenjiBeatenText	Waaaargh
 waouh	8	alone	sv.trmsg.TRID_SU2_BUKATU_SEIZI_TRMSG_FIGHT_LOSE	Waouh
 wark	8	read		
+whoof	8	list	sv.trmsg.TRID_AREA20_TRAINER_MANIA_TRMSG_FIGHT_AFTER	Whoof
 wroooar	8	pattern	gs.Route32.Text_RoarOutro	WROOOAR
+yas	8	list	bw.common.189.374	Yas
 yeehaw	8	list	gs.FastShipCabins_NNW_NNE_NE.BurglarCoreySeenText	Yeehaw
+yodelayhihoo	8	list	rs.script.trainers.Route114_Text_1BC05B	Yodelayhihoo
 zutt	8	alone	dp.252.2	Zut zutt
 zzzz	8	pattern	gs.Route31.Text_Route31SleepyMan	Zzzz
 zzzzzzrt	8	pattern	usum.common.89.569	Zzzzzzrt
+*buzz*	7	printed	bw.script.20.24	Buzzzzz
 bax	7	alone	za.sub_175.msg_Ev_sub_175_001_talk_05	Bax
 bel	7	read		
 bwa	7	alone	hgss.701.7	Bwa ha ha ha
 cah	7	alone	za.sub_174.msg_Ev_sub_174_001_wait_01	Cah
+ehh	7	list	xy.common.32.353	Ehh
 gahahaaa	7	pattern	swsh.rigel2_gst_wr.gst_wr_pioni_01	Gahahaaa
 gaw	7	alone	xd.380.38019	Gaw
 giyaaaah	7	pattern	dp.368.11	Giyaaaah
@@ -452,6 +587,7 @@ kwaa	7	alone	gs.IlexForest.Text_Kwaaaa	Kwaa
 kyahahahah	7	pattern	colo.200.20489	Kyahahahah
 maggnee	7	alone	xd.410.41106	Maggnee
 mochee	7	alone	sv.s2_side01_0165.s2_side01_0165_two_01	Mochee MOCHEE
+mufufu	7	list	dp.555.136	Mufufu
 mwahahaha	7	pattern	dp.281.11	Mwahahaha
 nngh	7	pattern	pokopia.PokemonTalk_Personality02.PokemonTalk_Personality02_0122	Nngh
 ooch	7	alone	rs.script.MtPyre_2F.MtPyre_2F_Text_196600	Ooch
@@ -464,9 +600,14 @@ sssh	7	pattern	rb.SilphCo4F.SilphCo4FSilphWorkerMImHidingText	Sssh
 tarnation	7	list	stad2.112.18	Tarnation
 uhhn	7	alone	oras.common.23.859	Uhhn ugh
 wahh	7	alone	b2w2.common.243.49	Wahh
+whoopee	7	list	oras.script.446.14	Whoopee
 whosawhatsit	7	alone	sv.trmsg.TRID_AREA04_DLC2_TRAINER_B_ADULT_M_3_TRMSG_FIGHT_LOSE	Whosawhatsit
 wrooooar	7	pattern	gs.Route32.Text_RoarIntro	WROOOOAR
 yeehah	7	alone	rb.BillsHouse.BillsHouseBillThankYouText	Yeehah
+*bubble*	6	printed		
+*clack*	6	printed		
+*crack*	6	printed	b2w2.common.207.71	C craaack
+*toot*	6	printed		
 aargh	6	list	gs.common_3.BallAlmostHadItText	Aargh
 agiaaas	6	pattern	sv.s2_sub_039.s2_sub_039_legend_03	Agiaaas
 ahahahah	6	pattern	colo.160.16374	Ahahahah
@@ -500,6 +641,7 @@ gahoo	6	alone	bw.script.445.11	Gahoo
 gaseyo	6	alone	sm.common.39.168	Annyeonghi gaseyo
 gomawo	6	alone	sm.common.39.168	Gomawo
 graa	6	alone	rb.PokemonTower3F.PokemonTower3FChanneler1BattleText	graa
+grah	6	list	rs.script.RusturfTunnel.RusturfTunnel_Text_19419B	Grah
 gree	6	alone	b2w2.common.237.28	Gree
 grroah	6	alone	b2w2.common.237.19	Grroah
 gustle	6	alone	bw.script.122.16	Gustle
@@ -551,12 +693,14 @@ sylvia	6	read
 ter	6	read		
 tetweet	6	alone	rb.ViridianNicknameHouse.ViridianNicknameHouseSpearowText	Tetweet
 thhhh	6	pattern	sm.script.98.1	Thhhh
+thud	6	read		
 towaaaa	6	pattern	stad2.86.6	Towaaaa
 truq	6	alone	b2w2.script.260.7	TruQ
 tschüss	6	alone	sm.common.39.166	Tschüss
 urggh	6	alone	gs.CianwoodGym.ChuckIntroText2	Urggh
 urm	6	alone	stad2.268.20	Urrrrrmmm
 wagh	6	alone	dp.98.5	Waaaagh
+waugh	6	list	xd.234.23405	Waaaaugh
 whaat	6	alone	xd.400.40389	Whaat
 wotcher	6	alone	xy.script.136.11	Wotcher
 wr	6	read		
@@ -567,11 +711,20 @@ yvaaaaaar	6	pattern	xy.script.163.27	Yvaaaaaar
 zmmm	6	pattern	sm.common.84.116	Zmmm
 zzzm	6	pattern	usum.common.77.3	Zzzm
 zàijiàn	6	alone	sm.common.39.169	Zàijiàn
+*croak*	5	printed	b2w2.script.149.13	Croooak
+*hiss*	5	printed	xy.script.140.72	Hissssss
+*hoot*	5	printed	pokopia.Habitat_FirstMeet.Habitat_FirstMeet_0120	Hoooooot
+*purr*	5	printed		
+*shudder*	5	printed		
+*squeal*	5	printed	dp.555.94	Squeeeeeal
+*twinkle*	5	printed		
+*wail*	5	printed		
+ach	5	list	colo.200.22390	Ach
 achah	5	alone	rs.script.Route119.Route119_Text_171156	Achah
+aiyiyi	5	list	colo.200.20747	Aiyiyi
 arb	5	read	za.sub_151.msg_Ev_sub_151_01_talk_02	Arrrrrrb
 awoooh	5	pattern	e.script.BattleFrontier_BattleTowerMultiPartnerRoom.BattleFrontier_BattleTowerMultiPartnerRoom_Text_Apprentice1Accept	Awoooh
 badum	5	list	bw.common.189.1091	Boom boom badum
-baw	5	alone	sm.script.421.0	Baw
 beh	5	alone	colo.200.20190	Beh
 bigaaah	5	pattern	la.chap_01.msg_ev019150_talk_05	Bigaaah
 blech	5	list	b2w2.script.673.0	Blech
@@ -581,6 +734,7 @@ bwuuuh	5	pattern	sv.sub_012.sub_012_chara_12_02	BWUUUH huh huh hoi hoi
 bzzzzzz	5	pattern	b2w2.common.247.86	Bzzzzzz
 craw	5	alone	swsh.rigel2_main_0195.msg_rigel2_0195_crown_01	Craw
 cripes	5	list	sm.script.335.0	Cripes
+dokey	5	list	bw.script.64.1	Okey dokey
 eheheheh	5	pattern	rs.script.RustboroCity_House1.RustboroCity_House1_Text_184F6B	Eheheheh
 ey	5	list	xy.script.347.10	Ey
 flon	5	alone	dp.210.6	Floooooon
@@ -606,8 +760,10 @@ hrrumph	5	alone	colo.200.21918	Hrrumph
 hunwah	5	alone	dp.558.1242	Hunwah
 huzzah	5	list	sm.common.84.113	Huzzah
 hyuhn	5	alone	oras.common.23.850	Hyuhn
+indeedy	5	list	b2w2.script.295.24	Yes indeedy
 ippy	5	read	sv.s1_sub_016.s1_sub_016_poke_01	Yip ip ippy
 kapow	5	list	pt.419.8	Kapow
+kaw	5	list	usum.script.589.1	Kaw
 krow	5	alone	sm.script.598.4	Krow
 kwaah	5	alone	rb.PokemonTower6F.PokemonTower6FChanneler2BattleText	Kwaah
 kyuun	5	alone	colo.200.23169	Kyun kyuun
@@ -622,13 +778,13 @@ myaow	5	alone	xy.script.186.13	Mya myaow
 nrarrr	5	pattern	usum.script.41.8	Nrarrr
 numskullzzz	5	pattern	sm.common.84.38	A battle against those Team Skull numskullzzz in the Marina
 oo	5	list	bw.common.184.461	Ooooo
+ook	5	alone	b2w2.script.72.42	Ook
 owowow	5	pattern	colo.200.20908	Owowow
 peekaboo	5	read	sm.common.42.301	Peekaboo
 peh	5	alone	swsh.rigel1_main_0294.msg_rigel1_0294_pokec_02	Peh
 pff	5	list	b2w2.common.247.69	Pff
 puh	5	list	oras.script.499.185	Puh
 rowrrr	5	pattern	la.chap_04.msg_ev041800_talk_20	Rowrrr
-ruh	5	alone	sm.script.709.1	Ruh ruh
 scythaaa	5	pattern	za.sub_031.msg_Ev_sub_031_010_talk_05	Scythaaa
 siid	5	alone	xd.360.36216	Siid
 slo	5	read	swsh.rigel1_sub_017.msg_rigel1_sub017_rival_yadon_02	Slooo
@@ -650,12 +806,29 @@ zzrrrt	5	pattern	sm.common.121.4	Zzrrrt
 zzzrk	5	pattern	sm.common.121.179	Zzzrk
 zzzzp	5	pattern	sm.common.84.79	Zzzzp
 zzzzzzzzz	5	pattern	pokopia.PokemonTalk_Personality10.PokemonTalk_Personality10_0121	ZzzZZZzzz
+*bark*	4	printed		
+*cackle*	4	printed		
+*chirp*	4	printed	xy.script.300.2	Chiiirp
+*clatter*	4	printed		
+*clink*	4	printed		
+*crumbs*	4	printed		
+*murmur*	4	printed	xy.script.140.77	Murrrmurrr mrrrawwwr
+*nibble*	4	printed		
+*rummage*	4	printed		
+*sizzle*	4	printed		
+*squish*	4	printed	sm.script.716.1	Squish
+*tick*	4	printed		
+*tock*	4	printed		
+*yodel*	4	printed	sv.trmsg.TRID_AREA17_TRAINER_SCH_BOY_1_TRMSG_FIGHT_POPUP	YODEL AY HEE HOOO
 aabra	4	alone	gs.IndigoPlateauPokecenter1F.AbraText	Aabra
 aete	4	alone	bw.script.462.114	Shiri aete yokatta
 ahahahahaha	4	pattern	pt.614.856	Ahahahahaha
 ahyahyahyahya	4	pattern	oras.script.168.25	Ahyahyahyahya
 aiyeeeeeee	4	pattern	stad2.131.20	Aiyeeeeeee
+alack	4	list	xy.common.115.218	Alack
 alay	4	alone	xy.common.115.218	alay
+anyhoo	4	list	oras.script.580.27	Anyhoo
+arr	4	list	pbr.2.703	Arr
 atchoo	4	list	pt.614.83	Ah ah atchoo
 awaa	4	alone	rb.PokemonTower3F.PokemonTower3FChanneler1BattleText	Awaa
 awawawah	4	pattern	dp.555.188	Awawawah
@@ -666,7 +839,7 @@ bajji	4	alone	bw.script.462.122	Ikutsu bajji motteru
 bawoo	4	alone	colo.200.20956	Bawoo
 bigaah	4	alone	colo.200.20970	Bigaah
 bikkuri	4	alone	bw.script.462.117	BIKKURI
-bip	4	read	pt.614.221	Blip bip
+bip	4	read		
 bishaan	4	alone	dp.250.0	Bishaan
 blorble	4	alone	b2w2.common.237.47	Breeble blurble blorble
 blurble	4	alone	b2w2.common.237.10	Blurble
@@ -679,6 +852,7 @@ bowbow	4	alone	rb.PewterNidoranHouse.PewterNidoranHouseNidoranText	Bowbow
 busken	4	alone	xd.380.38046	Busken
 bzweeeeep	4	pattern	pt.365.36	Bzweeeeep
 bzzzzzzt	4	pattern	sm.script.290.8	Bzzzzzzt
+caw	4	list	za.sub_174.msg_Ev_sub_174_001_talk_05	Ah CAW
 charj	4	alone	sm.script.208.20	Charj
 cheah	4	alone	za.sub_111.msg_Ev_sub_111_011_talk_01	CHEEEAAAH
 cheerp	4	alone	xy.script.55.16	Cheerp cheerp
@@ -700,6 +874,7 @@ eeegh	4	pattern	b2w2.common.251.44	Eeegh
 eeyow	4	alone	dp.555.677	Eeyow
 eheh	4	pattern	colo.200.20199	Eheh
 fhuuu	4	pattern	swsh.main_event_3170.msg_main3170_queen_05	Fhuuu
+fiddlestick	4	list	swsh.rigel1_sub_006.msg_rigel1_sub006_okami_121	Fiddlesticks
 fis	4	read	za.sub_043.msg_Ev_sub_043_010_talk_01	Fiiis fis
 fuuugaaah	4	pattern	colo.200.22572	Fuuugaaah
 fwazzam	4	alone	pt.614.363	Fwazzam
@@ -730,12 +905,15 @@ gugooh	4	alone	gs.OlivineHouseBeta.OlivineHouseBetaRhydonText	Gugooh
 guoh	4	alone	rb.VermilionCity.VermilionCityMachopText	Guoh
 guwah	4	alone	za.sub_176.msg_Ev_sub_176_010_talk_24	Guwah
 gwaaaaah	4	pattern	stad2.88.20	Gwaaaaah
+gwack	4	list	lgpe.t005r0101.msg_t005r0101_poke_02	Gwack
 gweff	4	alone	dp.555.239	Gweff
 gwoooh	4	pattern	colo.200.22478	Gwoooh
 gwyn	4	drawn	za.main_05_01.msg_Ev_m05_1110_talk_04	Gwyyyyyynnnn
 gyararoooah	4	pattern	hgss.149.0	Gyararoooah
 gyoeeeh	4	pattern	dp.555.527	Gyoeeeh
 hawah	4	alone	dp.555.713	Hawah
+heyo	4	list	e.script.BattleFrontier_BattleTowerMultiPartnerRoom.BattleFrontier_BattleTowerMultiPartnerRoom_Text_PokemaniacIntro	Heyo
+hmf	4	list	bw.script.148.0	Hmf
 hmmhmm	4	pattern	pbr.2.7662	Hmmhmm
 hnurrff	4	alone	pt.614.207	Hnurrff
 hnuurg	4	alone	gs.Route31.Text_Route31SleepyMan	Hnuurg
@@ -791,6 +969,7 @@ nuhaha	4	pattern	bw.script.99.2	Nuha nuha nuhaha
 nyahaha	4	pattern	xy.script.139.68	Nyahaha
 nǐ	4	alone	swsh.wide_road.msg_wide_road_player_talk_greeting_22	Nǐ zǎo
 oléeee	4	pattern	bw.common.189.1099	oléeee
+oogh	4	list	frlg.script.PewterCity.Text_DreamEaterTeach	Oogh
 oohah	4	alone	gs.GoldenrodDeptStoreB1F.GoldenrodDeptStoreB1FBlackBelt3Text	Oohah
 oompa	4	read	pt.614.220	Oompa oompa oompapa
 oooarrgh	4	pattern	gs.CianwoodGym.ChuckIntroText2	Oooarrgh
@@ -847,7 +1026,6 @@ wahey	4	list	xy.common.32.956	Wahey
 wargh	4	alone	rb.ViridianGym.ViridianGymHiker1EndBattleText	Wargh
 weh	4	drawn	usum.script.748.6	Weeeeeeh
 woah	4	list	hgss.651.5	Woah
-wooomp	4	pattern	pokopia.PokemonTalk_Personality00.PokemonTalk_Personality00_0470	Womp wooomp
 wreek	4	alone	bw.script.402.6	Wreek
 wroaaaaaar	4	pattern	dp.555.577	Wroaaaaaar
 wroaaaar	4	pattern	dp.555.578	Wroaaaar
@@ -864,6 +1042,9 @@ zrrr	4	pattern	sm.common.84.156	Brr rrr zrrr zzzr
 zzzrreeeek	4	pattern	usum.common.89.707	Zzzrreeeek
 zzzzrrtt	4	pattern	usum.common.89.267	Zzzzrrtt
 zzzzzzrrrt	4	pattern	usum.common.126.63	Zzzzzzrrrt
+*stomp*	3	printed		
+*whimper*	3	printed		
+*whistle*	3	printed		
 aaaugh	3	pattern	b2w2.common.201.81	Aaaugh
 aahahahah	3	pattern	colo.200.22477	Aahahahah
 adamaaan	3	pattern	la.chap_05.msg_ev055010_talk_08	Adamaaan
@@ -881,6 +1062,7 @@ awooh	3	alone	rb.PokemonMansionB1F.PokemonMansionB1FBurglarEndBattleText	Awooh
 ayieeeeh	3	pattern	rs.script.MtPyre_2F.MtPyre_2F_Text_1966BE	Ayieeeeh
 ayieeeh	3	pattern	gs.Route24.Route24RocketBeatenText	Ayieeeh
 ayiyiyi	3	alone	rs.script.AquaHideout_1F.AquaHideout_1F_Text_196E01	Ayiyiyi
+ayo	3	list	pokopia.Habitat_FirstMeet.Habitat_FirstMeet_0049	Ayooo
 bearmor	3	alone	swsh.rigel1_main_0190.msg_rigel1_0190_armor_01	Bearmor
 bff	3	pattern	oras.script.582.4	you are totally my BFF
 biga	3	alone	la.chap_01.msg_ev019150_talk_08	Biga
@@ -915,6 +1097,7 @@ bzzzzzt	3	pattern	xd.245.24551	Bzzzzzt
 chaan	3	alone	rb.CopycatsHouse1F.CopycatsHouse1FChanseyText	Chaan
 chato	3	alone	pokopia.PokemonChat_Pair07.PokemonChat_Pair07_0163	Chato to tooo
 che	3	read	sv.trmsg.TRID_BOTAN_02_01_TRMSG_FIGHT_LOSE	Mee cheeeeee
+cheerio	3	list	e.script.tv.gTVSafariFanClubText10	cheerio
 chopmacho	3	alone	dp.209.4	Chopmacho
 chopo	3	alone	dp.58.27	Chopo
 cleffy	3	alone	dp.23.2	Cleffy
@@ -1013,7 +1196,7 @@ kaploosh	3	alone	dp.558.957	Kaploosh
 kekekeke	3	pattern	rs.script.AquaHideout_B1F.AquaHideout_B1F_Text_196ECC	Kekekeke
 kerplunk	3	list	b2w2.common.241.5	Kerplunk
 kiiiih	3	pattern	dp.555.215	Kiiiih
-kriii	3	pattern	pokopia.PokemonChat_Pair06.PokemonChat_Pair06_0301	Kriii tututu
+kri	3	alone	pokopia.PokemonChat_Pair06.PokemonChat_Pair06_0301	Kriii tututu
 krmph	3	alone	xy.common.115.76	Krmph
 kuufu	3	alone	dp.115.1	Kuufu fuu
 kweee	3	pattern	oras.script.504.2	Kweee
@@ -1031,6 +1214,7 @@ lionaaa	3	pattern	sm.script.326.13	La lionaaa
 lololosss	3	pattern	za.sub_179.msg_Ev_sub_179_001_talk_02	Lololosss
 lrrroooaaarrrd	3	pattern	swsh.main_event_1850.main_event_1850_queen_01	Lrrroooaaarrrd
 lunaaan	3	pattern	b2w2.script.430.1	Lunaaan
+maa	3	list	lgpe.main_event_0690.msg_main0690_karakara_02	Maa
 marimari	3	alone	rs.script.SlateportCity_PokemonFanClub.SlateportCity_PokemonFanClub_Text_17E178	Marimari
 miaow	3	alone	za.sub_128.msg_Ev_sub_128_001_wait_02	Miaow
 minci	3	alone	swsh.z_c0101.msg_c0101_poke2_01_pop	Minci minci minci
@@ -1047,6 +1231,7 @@ muwuhahaha	3	alone	oras.common.23.2332	Muwuhahaha
 myun	3	alone	dp.88.5	Myun
 mzzz	3	pattern	swsh.stopper.msg_stopper_r01_02	Mzzz
 noh	3	alone	rs.script.trainers.Route126_Text_1C1766	noooooh
+noo	3	list	xd.360.36373	Noo
 nyaaah	3	pattern	za.main_05_01.msg_Ev_m05_0300_talk_05	NYAAAH
 nyah	3	alone	pt.614.509	Nyah
 nyohoho	3	pattern	sv.gym_denki_015.gym_denki_015_denki_06	Nyohoho
@@ -1057,7 +1242,7 @@ pachipachii	3	alone	dp.37.2	Pachipachii
 paloo	3	alone	gs.OlivineLighthouse6F.AmphyPalPalooText	paloo
 patchii	3	alone	dp.23.3	Patchii
 peeuuw	3	alone	rs.script.trainers.Route113_Text_1BB9E6	Peeuuw
-phan	3	read	za.sub_098.msg_Ev_sub_098_030_talk_05	Phan ta tump
+phan	3	read	za.sub_098.msg_Ev_sub_098_030_talk_11	Phaaannn
 pigachu	3	alone	dp.558.2343	Pigachu
 piggah	3	alone	sv.class_d_05.class_d_05_poke_02	Piggah
 pihyo	3	alone	rs.script.SSTidalCorridor.SSTidalCorridor_Text_199388	Pihyo pihyohyo
@@ -1117,6 +1302,7 @@ waahahaha	3	pattern	colo.200.22616	Waahahaha
 waha	3	pattern	xd.440.44141	Waha
 warg	3	alone	rb.SilphCo9F.SilphCo9FRocket2EndBattleText	Warg
 whi	3	read		
+whir	3	read	bank.61.767	Wimpod will whir its legs at high speeds to run away if anyt
 whisht	3	alone	xy.common.32.962	Whisht
 whoooh	3	pattern	dp.558.1010	Whoooh
 whoooooooooooooooh	3	pattern	rs.script.MossdeepCity_Gym.MossdeepCity_Gym_Text_18CB77	Whoooooooooooooooh
@@ -1135,8 +1321,16 @@ youch	3	alone	dp.558.506	Youch
 yulaaah	3	pattern	dp.429.9	Yulaaah
 zeeehd	3	pattern	za.main_04_01.msg_Ev_m04_3605_talk_19	Zeeehd
 zoinks	3	list	sm.common.84.66	Zoinks
+zowie	3	list	bw.common.189.1396	Zowie e e e
 zrt	3	pattern	sm.common.84.62	Zrt
 zzzzrrrttt	3	pattern	sm.common.121.7	Zzzzrrrttt
+*burp*	2	printed	bw.script.275.2	Buuuurp
+*clank*	2	printed		
+*hiccup*	2	printed		
+*shiver*	2	printed		
+*tremble*	2	printed		
+*trickle*	2	printed		
+*whirr*	2	printed		
 aaarrgh	2	pattern	xy.script.194.20	Aaarrgh
 aaauuuggghhhhhhhhh	2	pattern	sm.common.104.359	Aaauuuggghhhhhhhhh
 aba	2	read	la.chap_07.msg_ev072100_talk_24	Abaaa
@@ -1764,7 +1958,6 @@ zam	2	read	bw.common.184.448	Zoom zam
 zeeehhhd	2	pattern	usum.script.1032.0	Zeeehhhd
 zitto	2	alone	b2w2.common.187.21	Stai zitto
 zoar	2	alone	y.CeruleanMelaniesHouse.MelanieBulbasaurText	Zoar
-zowieee	2	pattern	bw.script.159.27	Zowieee
 zozor	2	alone	la.sub_071.msg_sub071_0030_talk_02	Zozor
 zzvz	2	pattern	sm.script.690.7	Zzvz
 zzzngh	2	pattern	pokopia.Field_ShortLine.Field_ShortLine_0536	Zzzngh
@@ -1773,12 +1966,24 @@ zzzp	2	pattern	sm.common.84.76	Zzzp
 zzzr	2	pattern	sm.common.84.88	Zzzr
 zzzzzzt	2	pattern	sm.common.71.316	Zzzzzzt
 zǎo	2	alone	swsh.wide_road.msg_wide_road_player_talk_greeting_22	Nǐ zǎo
+*bawl*	1	printed	colo.200.21427	Baaaaawwwwl
+*chuckle*	1	printed		
+*chug*	1	printed		
+*drip*	1	printed	swsh.rigel1_main_0070.msg_rigel1_0070_zeni_01	Driiip
+*honk*	1	printed		
+*plop*	1	printed		
+*screech*	1	printed	pokopia.PokemonChat_Pair03.PokemonChat_Pair03_0160	SCREEEEEEEECH
+*splat*	1	printed	pokopia.PokemonTalk_Personality03.PokemonTalk_Personality03_0520	splat
+*splosh*	1	printed	xy.common.22.301	splosh
+*squawk*	1	printed	za.sub_184.msg_Ev_sub_184_10_talk_09	SQUAAAWWWK
+*swoosh*	1	printed	pokopia.Habitat_FirstMeet.Habitat_FirstMeet_0086	Swoosh
 aaa	1	pattern	pokopia.Habitat_FirstMeet.Habitat_FirstMeet_0317	aaa
 aaaahchoooo	1	pattern	hgss.419.9	Aaaahchoooo
 aaaauugh	1	pattern	usum.common.109.1125	Aaaauugh
 aaagy	1	pattern	b2w2.script.97.2	Aaagy
 aaahh	1	pattern	hgss.728.1462	Aaahh
 aaahhhnnnaaahhh	1	pattern	pokopia.PokemonChat_Pair07.PokemonChat_Pair07_0068	AAAHHHNNNAAAHHH
+aaappli	1	pattern	swsh.z_c0301_i0501.msg_c0301_i0501_poke1_01_pop	Aaappli
 aaarveeen	1	pattern	sv.pair_talk.pair_talk_069_01	Aaarveeen
 aaauuuggghhhhh	1	pattern	xy.script.137.91	AAAUUUGGGHHHHH
 aaauuuggghhhhhh	1	pattern	sv.common_1040.common_1040_all_01	Yeee aaauuuggghhhhhh
@@ -1806,6 +2011,7 @@ aiyiyiyiyi	1	alone	xd.240.24105	Aiyiyiyiyi
 alalala	1	pattern	oras.script.448.24	Alalala
 alilili	1	alone	oras.script.453.32	Alilili
 alilililili	1	alone	oras.script.449.3	Alilililili
+alo	1	drawn	usum.script.679.12	Alooo laaa
 alriii	1	pattern	oras.script.449.21	Alriii
 altari	1	alone	oras.script.455.15	Altari
 ama	1	drawn	za.sub_030.msg_Ev_sub_030_010_talk_08	Amaaa
@@ -1813,7 +2019,6 @@ amor	1	drawn	la.sub_114.msg_sub114_talk_27	Amoooooor
 anshaaa	1	pattern	za.main_d_02.msg_Ev_d02_0010_talk_27	MISS ANSHAAA
 anybooore	1	pattern	sv.champ_0260.champ_0260_dragon_01	I GAN T HOLD ID IN ANYBOOORE
 appawaaay	1	pattern	swsh.rigel1_main_0296.msg_rigel1_0296_poke_02	Appawaaay
-appli	1	alone	swsh.z_c0301_i0501.msg_c0301_i0501_poke1_01_pop	Aaappli
 arri	1	alone	bdsp.dp_scenario2.0-msg_c04_statue_02_2	arri
 arrooh	1	alone	c.trainer_text.BTWinM24Text	Arrooh
 ashaaah	1	pattern	oras.script.521.1	Ashaaah
@@ -1873,6 +2078,7 @@ bikkaju	1	alone	xd.380.38158	Bikka bikkaju
 bisha	1	alone	colo.200.20117	Bisha
 bishaa	1	alone	colo.200.20117	Bishaa
 bishan	1	alone	la.chap_10.msg_ev108020_talk_01	Bishaaan
+blaaaang	1	pattern	pokopia.PokemonChat_Pair07.PokemonChat_Pair07_0360	blaaaang twang TWANG
 blapt	1	alone	oras.script.256.5	Blapt
 bleaaah	1	pattern	xd.300.30049	Bleaaah
 blechh	1	alone	oras.common.23.2418	Blechh
@@ -1899,7 +2105,7 @@ bowoaf	1	alone	b2w2.script.123.27	Bwoaf bowoaf
 bowow	1	alone	swsh.main_event_0565.main_event_0565_poke1_03	Bowow
 braaark	1	pattern	swsh.rigel2_main_0148.msg_rigel2_0148_horse_04b	Braaark
 brawow	1	alone	la.chap_04.msg_ev041800_talk_41	Brawow
-bre	1	read	la.sub_015.msg_sub015_0040_talk_01	Bre
+bre	1	read		
 brm	1	pattern	swsh.rigel2_main_0148.msg_rigel2_0148_horse_03	Brm
 brouhaha	1	pattern	sv.trmsg.TRID_AREA19_TRAINER_SCH_YOUNG_M_TRMSG_FIGHT_AFTER	The academy had some kind of big brouhaha back when I first 
 brrm	1	pattern	swsh.rigel1_main_0280.msg_rigel1_0280_armor_01	Brrm
@@ -1918,6 +2124,7 @@ buagh	1	alone	usum.script.450.18	Buagh
 bubu	1	alone	za.sub_011.msg_Ev_sub_011_030_talk_61	Bubu
 bubui	1	alone	la.z_fukidashi.msg_area00_fukidashi_poke_save_10_f_01_01	Bubui
 budeeew	1	pattern	za.sub_011.msg_Ev_sub_011_030_talk_66	Budeeew
+buen	1	alone	sv.shop.msg_delicatessen_08	Buen provecho
 buenos	1	read		
 bugugug	1	read	swsh.z_t0401_g0101.msg_t0401_g0101_poke1_01_pop	Bugugug
 bunaaal	1	pattern	za.sub_123.msg_Ev_sub_123_010_talk_21	BUNAAAL
@@ -2336,7 +2543,6 @@ helado	1	alone	sv.popup.popup_t04_npc28	Helado
 helloyeswhat	1	alone	cmp.op_event.op_ev_009_05	Helloyeswhat
 henaaahn	1	pattern	sv.common_1170.common_1170_popup_02b	Henaaahn
 hieeeeh	1	pattern	e.script.apprentice.gText_ApprenticeWhichLevelMode8	Hieeeeh
-hiss	1	read		
 hiyyup	1	alone	oras.script.330.0	Hiyyup
 hmhmhm	1	read	b2w2.script.609.1881	Hmhmhm
 hmmeo	1	alone	xy.script.343.9	Hmmeo
@@ -2727,6 +2933,7 @@ pree	1	alone	b2w2.script.457.24	Pree
 preeeahkyuram	1	pattern	b2w2.script.294.32	Preeeahkyuram
 preoooww	1	pattern	b2w2.script.175.6	Preoooww
 primi	1	alone	sv.common_1180.common_1180_poke_03a	Primiii
+provecho	1	alone	sv.shop.msg_delicatessen_08	Buen provecho
 prrf	1	pattern	usum.script.1119.9	Prrf
 prrrm	1	pattern	za.sub_080.msg_Ev_sub_080_010_talk_08	Prrrm
 prrrrrr	1	pattern	oras.script.163.15	Prrrrrr
@@ -3032,7 +3239,6 @@ uwaahhh	1	pattern	oras.script.337.23	Uwaahhh
 uwahh	1	alone	oras.script.337.49	Uwahh
 uwahhh	1	pattern	pokopia.Habitat_FirstMeet.Habitat_FirstMeet_0030	Uwahhh
 uwaugh	1	alone	xy.script.137.84	Uwaugh
-uy	1	alone	sv.popup.popup_c02_bottom_npc006	Uy
 vate	1	alone	b2w2.common.381.1485	Vate
 vavavavooom	1	pattern	frlg.script.ThreeIsland_Port.ThreeIsland_Port_Text_WereKantoRiderFederation	Vavavavooom
 vaya	1	alone	sv.champ_0040.champ_0040_rival_01	Vaya
@@ -3094,7 +3300,6 @@ whywhywhy	1	pattern	bw.script.453.7	Whywhywhy
 wis	1	read	usum.script.909.12	Kah wisss
 woaaarrgh	1	pattern	xd.221.22242	Woaaarrgh
 wobb	1	alone	xd.380.38274	Wobb
-wommmp	1	pattern	pokopia.PokemonTalk_Personality06.PokemonTalk_Personality06_0470	Womp wommmp
 wonderbul	1	alone	sv.champ_0250.champ_0250_dragon_08	WONDERBUL
 woooosh	1	pattern	b2w2.script.129.2	Woooosh
 woop	1	alone	pokopia.Habitat_FirstMeet.Habitat_FirstMeet_0138	Woop
@@ -3143,7 +3348,6 @@ zhrrr	1	pattern	pokopia.PokemonChat_Pair10.PokemonChat_Pair10_0369	Zhrrr rndrshh
 zing	1	list	sv.sdc02_4kings_a_02.sdc02_4kings_a_02_follower05_06	It has a zing to it
 zizizi	1	pattern	swsh.rigel2_sub_008.msg_rigel2_sub008_poke_01a	Zizi zizizi
 zmm	1	pattern	sm.common.84.53	Zmm
-zowie	1	list	bw.common.189.1396	Zowie e e e
 zree	1	alone	pokopia.PokemonChat_Pair02.PokemonChat_Pair02_0203	Zree
 zrmm	1	pattern	sm.common.72.29	Zrmm
 zrmmmm	1	pattern	sm.script.236.4	Zrmmmm

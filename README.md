@@ -2,9 +2,9 @@
 
 This branch holds data only. It is the output of step 1 of the GameCordance method (`drafts/proposed-method.md` in the project: clean the text and align the languages), run once on the whole of PokéCorpus so that later steps start from these tables and do not tokenize, correct or align the game text again. It is not meant to be merged into `main`.
 
-It replaces the first build (branch `pokecorpus-base-data`, `build-2026-12-26/`), which counted many spellings and forms of one word apart. What the second build puts right is in the scripts' `README.md`, "Words written in more than one way".
+It replaces the first build (branch `pokecorpus-base-data`, `build-2026-12-26/`), which counted many spellings and forms of one word apart. What the second build puts right is in the scripts' `README.md`, "Words written in more than one way". The tables were written again on the evening of 12-27, after a last round of corrections (spellings of two words told apart by the line, abbreviations with full stops, °C, printed sounds); the earlier state is in this branch's history.
 
-- Scripts: branch `pokecorpus-base`, folder `tools/pokecorpus_base/` (commit `5cb4b82`). Its `README.md` sets out every rule and where it comes from.
+- Scripts: branch `pokecorpus-base`, folder `tools/pokecorpus_base/` (commit `b65dd36`). Its `README.md` sets out every rule and where it comes from.
 - Built 2026-12-26 to 12-27 from PokéCorpus (abcboy101/poke-corpus) commit `454bdc303e0b10f24035c36fe6b489b53b1f8513` (37 games, 1,180,628 messages) and PokeAPI commit `b5b860c21d16c158c53cf5a26bc576fac17ea1e9`.
 - To fetch this branch alone: `git clone --branch pokecorpus-base-data-2 --single-branch https://github.com/ProfPaq/GameCordance-corpus.git`.
 
@@ -41,7 +41,7 @@ Text is UTF-8, tab-separated, without quoting; a tab or line break inside a fiel
 
 **tokens_ja.tsv.gz**: `uid`, `i` (position), `surface`, `raw` (the tokenizer's form: the UniDic lemma, or a joined name such as `はかいこうせん〈move〉`), `pos`, `proper` (1 for a proper noun), `form` (the word the token counts under), `also` (a second word a split reading counts under), `fix` (what changed raw into form).
 
-**tokens_en / fr / de.tsv.gz**: `uid`, `i`, `surface`, `raw` (lower case, or a joined name), `capital` (1 for a capital), `form`, `also` (the further words of a fused form: *gonna* counts as *go* and *to*), `fix`.
+**tokens_en / fr / de.tsv.gz**: `uid`, `i`, `surface`, `raw` (lower case, or a joined name), `capital` (1 for a capital), `form`, `also` (the further words of a fused form: *gonna* counts as *go* and *to*), `fix` (among others `line`: decided by the words beside it; `stops`, `degree`, `joined`, `placeholder`, `printed`: see `signs.py`).
 
 **tokens_ko.tsv.gz**: `uid`, `i`, `surface`, `form`, `tag` (Kiwi, content words only; Korean is evidence for the kana fix, not a counted language).
 
@@ -56,7 +56,7 @@ Text is UTF-8, tab-separated, without quoting; a tab or line break inside a fiel
 - Count a word by `form`. A token whose `form` is empty is not counted: it is the second half of a joined word, a repeated copy of a line inside one message (`fix` = `repeat`; XD), a code (`code`), or a word of another language.
 - Count a language's own text by the versions whose status is `own` in `messages.tsv.gz`; the other statuses mark lines in another language or script, and placeholders.
 - A reprint counts once: keep the first message of each `group`, or the messages of the game that first wrote it.
-- Interjections, cries and noises are in the tables; `manifest/sounds_<lang>.tsv` lists the words to set aside for keywords.
+- Interjections, cries and noises are in the tables; `manifest/sounds_<lang>.tsv` lists the words to set aside for keywords. A form between asterisks (`*sigh*`, `*seufz*`) is a sound printed as it is heard, alone between two marks; the same word in a sentence has its ordinary form (`sigh`, `seufzen`).
 - The text of a message is in PokéCorpus at the pinned commit (`file`, `row`). The surfaces of its tokens give the cleaned text.
 
 ## Counts
@@ -65,13 +65,13 @@ Text is UTF-8, tab-separated, without quoting; a tab or line break inside a fiel
 |---|---|
 | messages | 1,180,628 |
 | tokens ja | 7,655,549 |
-| corrections ja | 356,289 |
+| corrections ja | 356,404 |
 | tokens en | 7,708,093 |
-| corrections en | 112,558 |
+| corrections en | 177,069 |
 | tokens fr | 7,589,348 |
-| corrections fr | 512,534 |
+| corrections fr | 738,267 |
 | tokens de | 6,997,688 |
-| corrections de | 150,228 |
+| corrections de | 167,490 |
 | aligned ja-en | 815,792 |
 | aligned ja-fr | 818,602 |
 | aligned ja-de | 818,651 |

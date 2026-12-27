@@ -20,8 +20,8 @@ item category	All machines	stat	56	1.22	2.90e-06	35	cannot tell	neither
 item category	All machines	next	17	2.929	1.04e-05	14	cannot tell	core
 item category	All machines	charge	13	4.558	1.30e-05	8	cannot tell	core
 item category	All machines	flinch	15	3.619	1.46e-05	6	cannot tell	neither
+item category	All machines	shoot	11	5.694	5.59e-05	8	cannot tell	core
 item category	All machines	hurl	10	inf	8.17e-05	11	cannot tell	common
-item category	All machines	shoot	9	5.482	1.63e-04	5	cannot tell	core
 item category	All machines	punch	10	5.557	2.90e-04	4	cannot tell	common
 item category	All machines	slash	8	inf	4.42e-04	5	cannot tell	common
 item category	All machines	hurt	9	5.179	4.70e-04	5	cannot tell	common
@@ -41,7 +41,7 @@ item category	All mail	design	8	4.583	5.88e-09	13	not spread	core
 item category	All mail	illustration	5	inf	7.72e-09	4	cannot tell	common
 item category	All mail	bridge	4	inf	1.76e-07	4	cannot tell	core
 item category	All mail	easy	5	4.584	1.68e-06	5	not spread	core
-item category	All mail	write	5	3.154	1.39e-04	5	not spread	core
+item category	All mail	write	5	2.926	2.57e-04	5	not spread	core
 item category	Apricorn balls	catch	7	5.186	9.03e-11	18	spread	core
 item category	Apricorn balls	somewhat	5	6.227	7.63e-09	5	not spread	core
 item category	Apricorn balls	different	5	4.589	4.47e-07	5	not spread	core
@@ -93,8 +93,8 @@ item category	Dex completion	piece	7	6.166	4.11e-10	7	cannot tell	core
 item category	Dex completion	part	8	4.851	6.01e-10	10	cannot tell	core
 item category	Dex completion	look	8	5.016	7.90e-10	8	cannot tell	core
 item category	Dex completion	sea	6	6.835	2.49e-09	6	cannot tell	core
-item category	Dex completion	seafloor	4	inf	1.72e-07	3	cannot tell	neither
 item category	Dex completion	dwelling	4	inf	1.72e-07	3	cannot tell	common
+item category	Dex completion	seafloor	4	inf	1.72e-07	3	cannot tell	neither
 item category	Dex completion	land	5	3.929	2.62e-05	5	cannot tell	core
 item category	Effort drop	friendly	6	inf	1.22e-10	5	spread	core
 item category	Effort drop	base	6	7.033	8.52e-10	5	spread	core
@@ -113,18 +113,18 @@ item category	Event items	board	3	7.084	9.18e-06	5	cannot tell	core
 item category	Event items	island	4	5.259	1.62e-05	9	cannot tell	core
 item category	Event items	ship	3	4.344	6.18e-04	5	cannot tell	core
 item category	Event items	ticket	3	4.264	9.52e-04	7	cannot tell	common
-item category	Evolution	certain	32	4.014	9.25e-33	28	spread	core
+item category	Evolution	certain	32	3.97	1.56e-32	28	spread	core
 item category	Evolution	peculiar	21	6.281	3.60e-27	14	spread	common
 item category	Evolution	evolve	21	6.156	9.07e-26	18	spread	common
 item category	Evolution	species	20	4.016	1.82e-18	15	spread	core
 item category	Evolution	love	11	6.571	7.00e-14	10	cannot tell	core
 item category	Evolution	make	23	2.397	5.07e-12	19	spread	core
-item category	Evolution	pokémon	32	1.196	6.63e-09	29	spread	neither
+item category	Evolution	pokémon	32	1.19	7.41e-09	29	spread	neither
 item category	Evolution	sweet	9	3.52	2.32e-07	3	cannot tell	core
+item category	Flutes	glass	3	inf	7.84e-07	12	spread	core
 item category	Flutes	blow	3	inf	7.84e-07	2	cannot tell	core
 item category	Flutes	toy	3	inf	7.84e-07	2	cannot tell	common
 item category	Flutes	melody	3	inf	7.84e-07	2	cannot tell	common
-item category	Flutes	glass	3	8.665	1.57e-06	12	spread	core
 item category	Flutes	flute	3	7.08	4.70e-06	12	spread	common
 item category	Gameplay	case	9	7.349	3.05e-10	15	cannot tell	core
 item category	Gameplay	store	10	4.897	1.13e-08	13	cannot tell	core
@@ -146,16 +146,16 @@ item category	Healing	single	13	3.399	1.82e-12	13	spread	core
 item category	Healing	consume	8	5.99	1.74e-09	9	not spread	core
 item category	Healing	one	13	2.0	5.05e-08	9	not spread	core
 item category	Healing	spray	5	8.32	8.42e-07	4	cannot tell	common
-item category	Healing	apply	5	8.32	8.42e-07	3	cannot tell	core
 item category	Healing	topical	5	8.32	8.42e-07	3	cannot tell	neither
+item category	Healing	apply	5	8.32	8.42e-07	3	cannot tell	core
 item category	Healing	use	13	1.336	1.18e-05	13	not spread	core
 item category	Healing	wound	4	inf	2.35e-05	4	cannot tell	core
 item category	Healing	type	5	4.512	2.96e-05	4	cannot tell	core
 item category	Healing	medicine	6	3.204	8.77e-05	11	spread	common
 item category	Held items	item	71	2.079	6.71e-44	129	spread	common
 item category	Held items	holder	63	2.905	4.27e-43	89	spread	common
-item category	Held items	hold	71	1.684	4.23e-36	146	spread	core
-item category	Held items	move	33	1.717	4.75e-10	54	not spread	core
+item category	Held items	hold	71	1.684	4.08e-36	146	spread	core
+item category	Held items	move	33	1.718	4.67e-10	54	not spread	core
 item category	Held items	duration	7	inf	1.01e-07	7	cannot tell	common
 item category	Held items	extend	7	7.389	3.82e-07	7	cannot tell	core
 item category	Held items	protect	7	3.924	1.23e-05	9	cannot tell	core
@@ -192,7 +192,7 @@ item category	Loot	color	7	3.866	3.08e-06	9	cannot tell	core
 item category	Loot	pretty	5	5.035	8.41e-06	10	cannot tell	common
 item category	Loot	mushroom	3	6.653	4.80e-05	12	cannot tell	common
 item category	Loot	pearl	3	inf	6.58e-05	6	cannot tell	common
-item category	Loot	leaf	4	5.544	1.12e-04	3	cannot tell	common
+item category	Loot	leaf	4	5.544	1.12e-04	3	cannot tell	core
 item category	Loot	extremely	4	4.414	1.25e-04	3	cannot tell	core
 item category	Loot	sheen	3	6.618	1.93e-04	2	cannot tell	common
 item category	Loot	coin	3	6.305	2.43e-04	3	cannot tell	common
@@ -226,7 +226,7 @@ item category	Mega Stones	mysterious	86	5.392	1.87e-79	5	cannot tell	common
 item category	Mega Stones	stone	86	4.817	1.60e-77	5	cannot tell	core
 item category	Mega Stones	one	86	3.79	2.27e-67	5	cannot tell	core
 item category	Mega Stones	battle	86	3.201	5.00e-63	5	cannot tell	core
-item category	Mega Stones	hold	86	2.734	1.11e-53	4	cannot tell	core
+item category	Mega Stones	hold	86	2.695	4.72e-53	4	cannot tell	core
 item category	Mega Stones	enable	45	3.691	1.14e-31	2	cannot tell	core
 item category	Miracle shooter	withdraw	20	8.289	9.89e-29	2	spread	core
 item category	Miracle shooter	disappear	20	7.829	3.96e-28	2	spread	core
@@ -275,8 +275,8 @@ item category	Picnic	design	13	4.313	2.05e-10	8	spread	core
 item category	Picnic	popular	14	4.608	2.89e-10	8	spread	core
 item category	Picnic	dish	13	3.905	1.13e-09	5	spread	common
 item category	Picnic	table	5	6.75	9.66e-07	5	spread	core
-item category	Picnic	plenty	6	inf	3.57e-06	3	spread	common
 item category	Picnic	mood	6	inf	3.57e-06	3	spread	common
+item category	Picnic	plenty	6	inf	3.57e-06	3	spread	common
 item category	Picnic	light	10	2.948	4.01e-06	6	spread	core
 item category	Picnic	plaid	3	inf	4.60e-06	3	spread	neither
 item category	Picnic	fabric	3	inf	4.60e-06	3	spread	common
@@ -313,15 +313,15 @@ item category	Plot advancement	legend	6	5.468	1.81e-06	4	cannot tell	common
 item category	Plot advancement	harvest	7	4.56	3.36e-06	6	cannot tell	common
 item category	Plot advancement	team	7	4.835	3.59e-06	8	cannot tell	common
 item category	Plot advancement	hoenn	3	inf	2.35e-05	2	cannot tell	absent
-item category	Plot advancement	clue	4	inf	8.46e-05	3	cannot tell	common
 item category	Plot advancement	peony	4	inf	8.46e-05	3	cannot tell	cannot tell
+item category	Plot advancement	clue	4	inf	8.46e-05	3	cannot tell	common
 item category	Plot advancement	region	7	2.787	1.20e-04	6	cannot tell	core
 item category	Plot advancement	tone	3	inf	2.04e-04	3	cannot tell	core
 item category	Plot advancement	galactic	3	inf	4.42e-04	3	cannot tell	neither
 item category	Plot advancement	unlock	3	inf	4.72e-04	2	cannot tell	common
 item category	Plot advancement	steed	4	4.847	7.15e-04	3	cannot tell	neither
-item category	Plot advancement	co	3	6.248	8.11e-04	5	cannot tell	core
 item category	Plot advancement	silph	3	6.248	8.11e-04	5	cannot tell	absent
+item category	Plot advancement	co	3	6.248	8.11e-04	5	cannot tell	core
 item category	Plot advancement	belong	4	5.106	8.51e-04	4	cannot tell	core
 item category	Plot advancement	shiny	3	3.945	8.59e-04	2	cannot tell	common
 item category	Plot advancement	devon	4	5.193	9.88e-04	6	cannot tell	common
@@ -382,7 +382,7 @@ item category	Species-specific	obtain	4	4.951	8.36e-05	4	cannot tell	core
 item category	Species-specific	hold	16	1.128	1.41e-04	36	spread	core
 item category	Species-specific	flower	4	4.176	3.02e-04	7	cannot tell	core
 item category	Spelunking	appear	8	5.815	3.37e-12	9	cannot tell	core
-item category	Spelunking	glass	5	6.576	9.41e-08	7	cannot tell	core
+item category	Spelunking	glass	5	6.799	6.30e-08	7	cannot tell	core
 item category	Spelunking	encounter	5	5.799	2.09e-07	3	cannot tell	core
 item category	Spelunking	likely	5	5.296	7.62e-07	6	cannot tell	core
 item category	Spelunking	long	5	4.792	3.25e-06	6	cannot tell	core
@@ -452,8 +452,8 @@ item category	Unused	power	23	2.263	3.03e-09	17	not spread	core
 item category	Unused	mina	7	inf	3.28e-09	2	cannot tell	neither
 item category	Unused	petal	8	5.134	5.19e-09	3	cannot tell	neither
 item category	Unused	separate	4	inf	2.79e-04	3	cannot tell	core
-item category	Unused	mt	3	7.513	5.89e-04	3	cannot tell	neither
 item category	Unused	chimney	3	7.513	5.89e-04	3	cannot tell	neither
+item category	Unused	mt	3	7.513	5.89e-04	3	cannot tell	neither
 item category	Unused	turbo	3	3.588	9.25e-04	3	cannot tell	neither
 item category	Vitamins	increase	36	5.266	2.99e-38	6	cannot tell	core
 item category	Vitamins	candy	25	9.025	1.68e-30	7	cannot tell	common
@@ -463,7 +463,8 @@ item category	Vitamins	energy	25	5.832	1.05e-25	7	cannot tell	core
 item category	Vitamins	single	21	4.098	2.33e-19	10	cannot tell	core
 item category	Vitamins	base	19	4.48	1.85e-18	10	cannot tell	core
 item category	Vitamins	stat	33	2.435	1.99e-18	8	cannot tell	neither
-item category	Vitamins	pokémon	48	1.201	2.17e-17	41	spread	neither
+item category	Vitamins	pokémon	48	1.196	2.57e-17	41	spread	neither
+item category	Vitamins	level	15	5.58	2.37e-15	7	cannot tell	core
 item category	Vitamins	consume	13	5.025	8.97e-14	5	cannot tell	core
 item category	Vitamins	knead	7	inf	6.75e-12	2	cannot tell	neither
 item category	Vitamins	mochi	7	inf	6.75e-12	2	cannot tell	absent
@@ -477,7 +478,7 @@ item category	Vitamins	drink	6	3.09	1.14e-04	5	cannot tell	core
 item category	Z-Crystals	crystallize	29	6.202	1.08e-37	4	spread	neither
 item category	Z-Crystals	form	29	5.73	3.25e-36	4	spread	core
 item category	Z-Crystals	upgrade	29	2.907	4.36e-24	4	spread	neither
-item category	Z-Crystals	move	29	2.698	4.64e-22	4	spread	core
+item category	Z-Crystals	move	29	2.714	4.92e-22	4	spread	core
 item pocket	Battle Items	withdraw	27	inf	2.50e-39	9	cannot tell	core
 item pocket	Battle Items	disappear	27	10.148	9.99e-39	6	cannot tell	core
 item pocket	Battle Items	wear	27	5.606	2.18e-31	9	cannot tell	core
@@ -492,6 +493,7 @@ item pocket	Battle Items	stat	23	2.339	1.09e-11	13	spread	neither
 item pocket	Battle Items	ally	4	5.734	6.87e-06	3	cannot tell	core
 item pocket	Battle Items	melody	3	inf	8.23e-05	2	cannot tell	common
 item pocket	Battle Items	accuracy	4	4.151	1.29e-04	3	cannot tell	common
+item pocket	Battle Items	glass	3	6.303	3.19e-04	12	spread	core
 item pocket	Battle Items	ratio	4	3.94	3.78e-04	9	cannot tell	common
 item pocket	Battle Items	toy	3	4.708	7.22e-04	2	cannot tell	common
 item pocket	Battle Items	flute	3	4.914	7.91e-04	12	spread	common
@@ -520,45 +522,44 @@ item pocket	Berries	friendly	6	7.345	1.06e-04	5	cannot tell	core
 item pocket	Berries	hate	5	inf	3.18e-04	4	cannot tell	core
 item pocket	Berries	recover	7	3.103	8.58e-04	4	cannot tell	core
 item pocket	Items	holder	145	5.457	1.29e-48	123	spread	common
-item pocket	Items	hold	286	1.485	5.44e-31	306	spread	core
-item pocket	Items	item	174	2.115	2.01e-29	247	spread	common
-item pocket	Items	variety	97	inf	3.79e-28	13	cannot tell	core
-item pocket	Items	stone	124	3.471	2.07e-24	31	cannot tell	core
-item pocket	Items	certain	86	3.378	1.29e-23	49	cannot tell	core
-item pocket	Items	species	43	3.804	1.68e-15	21	cannot tell	core
-item pocket	Items	mysterious	99	2.402	4.29e-14	19	cannot tell	common
-item pocket	Items	mega-stone	86	2.454	3.88e-13	5	cannot tell	absent
+item pocket	Items	hold	286	1.484	6.57e-31	306	spread	core
+item pocket	Items	item	174	2.115	1.92e-29	247	spread	common
+item pocket	Items	variety	97	inf	7.23e-28	13	cannot tell	core
+item pocket	Items	stone	124	3.459	3.57e-24	31	cannot tell	core
+item pocket	Items	certain	86	3.384	1.07e-23	49	cannot tell	core
+item pocket	Items	species	43	3.803	1.53e-15	21	cannot tell	core
+item pocket	Items	mysterious	99	2.395	6.20e-14	19	cannot tell	common
+item pocket	Items	mega-stone	86	2.427	7.17e-13	5	cannot tell	absent
 item pocket	Items	essence	37	inf	3.94e-11	6	cannot tell	common
-item pocket	Items	imbue	40	5.798	9.34e-11	8	cannot tell	neither
-item pocket	Items	popular	26	4.45	4.83e-09	20	cannot tell	core
-item pocket	Items	peculiar	23	4.256	4.94e-09	15	cannot tell	common
-item pocket	Items	tablecloth	19	inf	2.96e-08	12	cannot tell	neither
-item pocket	Items	evolve	24	3.404	3.31e-08	23	cannot tell	common
-item pocket	Items	condiment	21	inf	5.08e-08	21	cannot tell	neither
-item pocket	Items	salty	17	inf	6.37e-08	18	cannot tell	neither
-item pocket	Items	appear	23	3.646	2.07e-07	21	cannot tell	core
-item pocket	Items	sell	23	6.111	2.37e-07	47	cannot tell	core
-item pocket	Items	sweet	23	2.415	2.42e-07	21	cannot tell	core
-item pocket	Items	pick	20	inf	6.34e-07	14	cannot tell	core
-item pocket	Items	price	25	2.674	2.29e-06	32	cannot tell	core
-item pocket	Items	boost	109	1.018	2.56e-06	86	spread	neither
-item pocket	Items	camp	26	4.266	4.19e-06	25	cannot tell	core
-item pocket	Items	cook	28	3.802	4.35e-06	28	cannot tell	core
-item pocket	Items	dish	20	3.959	8.30e-06	12	cannot tell	common
-item pocket	Items	small	18	3.154	1.03e-05	20	cannot tell	core
+item pocket	Items	imbue	40	5.799	8.99e-11	8	cannot tell	neither
+item pocket	Items	popular	26	4.451	4.32e-09	20	cannot tell	core
+item pocket	Items	peculiar	23	4.256	4.33e-09	15	cannot tell	common
+item pocket	Items	tablecloth	19	inf	2.76e-08	12	cannot tell	neither
+item pocket	Items	evolve	24	3.403	3.00e-08	23	cannot tell	common
+item pocket	Items	condiment	21	inf	4.91e-08	21	cannot tell	neither
+item pocket	Items	appear	23	3.655	2.03e-07	21	cannot tell	core
+item pocket	Items	sweet	23	2.417	2.23e-07	21	cannot tell	core
+item pocket	Items	sell	23	6.179	2.28e-07	47	cannot tell	core
+item pocket	Items	salty	17	inf	2.33e-07	18	cannot tell	neither
+item pocket	Items	pick	20	inf	6.42e-07	14	cannot tell	core
+item pocket	Items	price	25	2.684	2.18e-06	32	cannot tell	core
+item pocket	Items	boost	109	1.019	2.52e-06	86	spread	neither
+item pocket	Items	camp	26	4.248	4.24e-06	25	cannot tell	core
+item pocket	Items	cook	28	3.79	4.40e-06	28	cannot tell	core
+item pocket	Items	dish	20	3.958	8.40e-06	12	cannot tell	common
+item pocket	Items	small	18	3.156	9.71e-06	20	cannot tell	core
 item pocket	Items	tablet	19	inf	1.66e-05	4	cannot tell	common
-item pocket	Items	tart	11	inf	3.08e-05	10	cannot tell	neither
-item pocket	Items	ancient	20	2.894	9.09e-05	18	cannot tell	core
+item pocket	Items	tart	11	inf	2.91e-05	10	cannot tell	neither
+item pocket	Items	ancient	20	2.902	8.87e-05	18	cannot tell	core
 item pocket	Items	usual	16	3.525	9.73e-05	8	cannot tell	core
-item pocket	Items	prehistoric	14	inf	1.68e-04	14	cannot tell	neither
-item pocket	Items	flavor	19	3.549	1.81e-04	21	cannot tell	common
+item pocket	Items	prehistoric	14	inf	1.71e-04	14	cannot tell	neither
 item pocket	Items	repel	8	inf	2.11e-04	7	cannot tell	common
-item pocket	Items	color	20	2.73	2.61e-04	17	cannot tell	core
+item pocket	Items	color	20	2.727	2.66e-04	17	cannot tell	core
 item pocket	Items	maniac	16	2.324	2.66e-04	7	cannot tell	neither
-item pocket	Items	fossil	13	inf	2.88e-04	20	cannot tell	common
-item pocket	Items	spicy	12	4.417	3.43e-04	14	cannot tell	neither
-item pocket	Items	picnic	19	2.82	4.87e-04	12	cannot tell	common
-item pocket	Items	veggie	6	inf	6.58e-04	6	cannot tell	neither
+item pocket	Items	fossil	13	inf	2.92e-04	20	cannot tell	common
+item pocket	Items	spicy	12	4.419	3.33e-04	14	cannot tell	neither
+item pocket	Items	flavor	19	3.48	4.07e-04	21	cannot tell	common
+item pocket	Items	picnic	19	2.819	4.92e-04	12	cannot tell	common
 item pocket	Items	silver	10	5.114	6.59e-04	12	cannot tell	core
 item pocket	Key Items	upgrade	69	inf	8.21e-21	9	cannot tell	neither
 item pocket	Key Items	record	34	inf	5.07e-18	12	cannot tell	core
@@ -578,7 +579,7 @@ item pocket	Key Items	exclusive	16	inf	5.18e-06	4	cannot tell	common
 item pocket	Key Items	city	16	4.304	5.81e-06	15	cannot tell	core
 item pocket	Key Items	island	9	inf	1.01e-05	17	cannot tell	core
 item pocket	Key Items	glow	13	3.688	1.71e-05	14	cannot tell	common
-item pocket	Key Items	machine	10	inf	2.95e-05	9	cannot tell	core
+item pocket	Key Items	machine	10	inf	1.84e-05	9	cannot tell	core
 item pocket	Key Items	attach	6	inf	4.17e-05	6	cannot tell	core
 item pocket	Key Items	gym	7	inf	5.18e-05	10	cannot tell	neither
 item pocket	Key Items	bountiful	8	inf	8.81e-05	7	cannot tell	neither
@@ -589,8 +590,8 @@ item pocket	Key Items	chance	7	2.897	3.47e-04	8	cannot tell	core
 item pocket	Key Items	require	9	5.903	4.17e-04	12	cannot tell	core
 item pocket	Key Items	steed	6	inf	4.35e-04	5	cannot tell	neither
 item pocket	Key Items	signal	3	inf	4.36e-04	6	cannot tell	core
-item pocket	Key Items	mt	4	inf	5.94e-04	5	cannot tell	neither
 item pocket	Key Items	chimney	4	inf	5.94e-04	4	cannot tell	neither
+item pocket	Key Items	mt	4	inf	5.94e-04	5	cannot tell	neither
 item pocket	Key Items	storage	4	inf	8.33e-04	4	cannot tell	common
 item pocket	Key Items	shiny	4	3.306	9.17e-04	6	cannot tell	common
 item pocket	Mail	print	28	inf	3.10e-37	13	spread	core
@@ -605,10 +606,10 @@ item pocket	Mail	design	8	4.583	5.88e-09	13	not spread	core
 item pocket	Mail	illustration	5	inf	7.72e-09	4	cannot tell	common
 item pocket	Mail	bridge	4	inf	1.76e-07	4	cannot tell	core
 item pocket	Mail	easy	5	4.584	1.68e-06	5	not spread	core
-item pocket	Mail	write	5	3.154	1.39e-04	5	not spread	core
+item pocket	Mail	write	5	2.926	2.57e-04	5	not spread	core
 item pocket	Medicine	single	49	4.63	3.43e-41	37	spread	core
 item pocket	Medicine	point	38	5.319	9.23e-38	26	not spread	core
-item pocket	Medicine	pokémon	105	1.135	2.73e-31	177	spread	neither
+item pocket	Medicine	pokémon	105	1.133	3.22e-31	177	spread	neither
 item pocket	Medicine	candy	25	8.843	2.20e-21	7	cannot tell	common
 item pocket	Medicine	medicine	21	6.536	2.80e-19	47	not spread	common
 item pocket	Medicine	stat	54	2.232	2.36e-18	12	cannot tell	neither
@@ -629,6 +630,7 @@ item pocket	Medicine	max	11	4.293	1.10e-08	10	cannot tell	neither
 item pocket	Medicine	smell	21	3.163	1.72e-08	5	cannot tell	common
 item pocket	Medicine	pp	7	8.711	9.56e-08	25	not spread	common
 item pocket	Medicine	treat	10	7.51	1.12e-07	8	cannot tell	core
+item pocket	Medicine	level	15	3.556	4.45e-07	7	cannot tell	core
 item pocket	Medicine	maximum	7	6.52	8.12e-07	11	cannot tell	common
 item pocket	Medicine	fully	7	4.956	1.95e-06	24	not spread	core
 item pocket	Medicine	topical	6	inf	2.03e-06	4	cannot tell	neither
@@ -683,8 +685,8 @@ item pocket	TMs and HMs	stat	56	1.22	2.90e-06	35	cannot tell	neither
 item pocket	TMs and HMs	next	17	2.929	1.04e-05	14	cannot tell	core
 item pocket	TMs and HMs	charge	13	4.558	1.30e-05	8	cannot tell	core
 item pocket	TMs and HMs	flinch	15	3.619	1.46e-05	6	cannot tell	neither
+item pocket	TMs and HMs	shoot	11	5.694	5.59e-05	8	cannot tell	core
 item pocket	TMs and HMs	hurl	10	inf	8.17e-05	11	cannot tell	common
-item pocket	TMs and HMs	shoot	9	5.482	1.63e-04	5	cannot tell	core
 item pocket	TMs and HMs	punch	10	5.557	2.90e-04	4	cannot tell	common
 item pocket	TMs and HMs	slash	8	inf	4.42e-04	5	cannot tell	common
 item pocket	TMs and HMs	hurt	9	5.179	4.70e-04	5	cannot tell	common
@@ -714,26 +716,26 @@ damage class	physical	drop	13	3.218	4.08e-04	21	spread	core
 damage class	physical	slash	16	2.818	4.61e-04	30	not spread	common
 damage class	physical	fang	9	inf	6.87e-04	27	not spread	neither
 damage class	physical	vine	8	inf	8.06e-04	17	cannot tell	common
-damage class	physical	spin	11	3.772	8.80e-04	22	spread	core
+damage class	physical	spin	11	3.772	8.80e-04	22	spread	common
 damage class	physical	stab	8	inf	9.80e-04	12	cannot tell	common
-damage class	special	blast	26	4.067	1.82e-12	46	not spread	common
-damage class	special	beam	17	5.635	5.44e-09	35	spread	common
+damage class	special	blast	26	4.066	2.03e-12	46	not spread	common
+damage class	special	beam	17	5.64	4.64e-09	35	spread	common
 damage class	special	wave	23	3.28	1.56e-08	39	spread	core
-damage class	special	oppose	43	1.754	2.49e-08	43	not spread	core
-damage class	special	fire	29	2.191	1.43e-07	47	spread	core
-damage class	special	leave	50	1.174	4.26e-06	65	spread	core
-damage class	special	wind	12	3.601	1.44e-05	34	spread	core
-damage class	special	ten	16	2.278	4.00e-05	9	cannot tell	core
-damage class	special	recoil	9	4.574	4.99e-05	19	cannot tell	neither
-damage class	special	shoot	17	2.18	9.00e-05	19	cannot tell	core
-damage class	special	burn	21	1.792	1.49e-04	46	spread	core
-damage class	special	light	18	1.938	2.05e-04	27	spread	core
-damage class	special	freeze	14	2.272	2.49e-04	30	spread	common
-damage class	special	water	17	1.803	5.48e-04	34	spread	core
-damage class	special	cold	8	3.484	6.91e-04	11	cannot tell	core
-damage class	special	unleash	14	2.162	8.16e-04	16	cannot tell	neither
+damage class	special	oppose	43	1.756	2.47e-08	43	not spread	core
+damage class	special	fire	29	2.245	9.50e-08	47	spread	core
+damage class	special	leave	50	1.179	3.88e-06	65	spread	core
+damage class	special	wind	12	3.597	1.55e-05	34	spread	core
+damage class	special	ten	16	2.29	3.62e-05	9	cannot tell	core
+damage class	special	shoot	19	2.123	4.06e-05	24	cannot tell	core
+damage class	special	recoil	9	4.64	4.29e-05	19	cannot tell	neither
+damage class	special	burn	21	1.835	1.24e-04	46	spread	core
+damage class	special	light	18	1.943	1.90e-04	27	spread	core
+damage class	special	freeze	14	2.271	2.55e-04	30	spread	common
+damage class	special	water	17	1.802	5.60e-04	34	spread	core
+damage class	special	cold	8	3.481	7.15e-04	11	cannot tell	core
+damage class	special	unleash	14	2.163	8.02e-04	16	cannot tell	neither
 damage class	status	raise	53	1.917	1.60e-10	98	spread	core
-damage class	status	sharply	31	2.862	7.54e-10	73	not spread	common
+damage class	status	sharply	31	2.799	9.74e-10	72	not spread	common
 damage class	status	field	20	3.55	2.69e-08	18	cannot tell	core
 damage class	status	ally	26	2.726	3.44e-08	45	not spread	core
 damage class	status	max	21	3.22	5.80e-08	36	not spread	neither
@@ -744,10 +746,11 @@ damage class	status	swap	10	inf	3.88e-06	13	cannot tell	neither
 damage class	status	heal	17	2.927	4.68e-06	29	cannot tell	common
 damage class	status	battle	34	1.461	1.59e-05	52	spread	core
 damage class	status	opponent	28	1.726	2.03e-05	26	cannot tell	common
-damage class	status	boost	58	1.003	2.12e-05	89	not spread	neither
+damage class	status	boost	58	1.003	2.12e-05	88	not spread	neither
 damage class	status	defense	38	1.36	2.66e-05	97	spread	core
 damage class	status	special	21	2.077	3.02e-05	14	cannot tell	core
 damage class	status	status	52	1.012	3.60e-05	38	not spread	common
+damage class	status	lose	13	3.172	4.67e-05	15	cannot tell	core
 damage class	status	normally	8	inf	4.98e-05	6	cannot tell	common
 damage class	status	change	18	2.297	5.20e-05	34	cannot tell	core
 damage class	status	copy	8	inf	5.54e-05	33	cannot tell	core
@@ -760,12 +763,12 @@ damage class	status	prevent	16	2.282	1.81e-04	32	cannot tell	core
 damage class	status	ability	17	1.961	3.13e-04	30	cannot tell	core
 damage class	status	unaffected	7	inf	3.22e-04	5	cannot tell	common
 damage class	status	sleep	12	2.601	3.92e-04	37	spread	core
-damage class	status	reduce	26	1.386	5.23e-04	54	spread	core
+damage class	status	reduce	26	1.359	6.13e-04	54	spread	core
 damage class	status	enable	9	3.192	6.54e-04	13	cannot tell	core
 damage class	status	party	15	2.005	6.79e-04	25	cannot tell	core
 colour	Black	ominous	3	5.682	8.39e-04	6	cannot tell	neither
 colour	Blue	water	43	1.453	2.68e-09	242	spread	core
-colour	Blue	dive	11	3.764	1.13e-06	23	cannot tell	common
+colour	Blue	dive	11	3.764	1.13e-06	24	cannot tell	common
 colour	Blue	swim	23	1.898	1.66e-06	109	spread	core
 colour	Blue	sea	25	1.535	1.42e-05	111	spread	core
 colour	Blue	fish	12	2.629	4.28e-05	21	cannot tell	core
@@ -775,26 +778,26 @@ colour	Blue	jet	10	2.385	3.77e-04	30	cannot tell	common
 colour	Blue	bottom	10	2.308	5.18e-04	17	cannot tell	core
 colour	Blue	underwater	7	2.955	6.09e-04	10	cannot tell	neither
 colour	Brown	distinguish	9	2.468	5.71e-04	10	cannot tell	common
-colour	Gray	steel	17	1.989	2.85e-06	51	spread	core
-colour	Gray	protect	22	1.45	1.51e-05	39	cannot tell	core
-colour	Gray	mineral	7	3.346	1.19e-04	9	cannot tell	common
-colour	Gray	armor	8	2.612	1.57e-04	32	cannot tell	neither
-colour	Gray	metal	10	2.219	2.50e-04	25	cannot tell	common
+colour	Gray	steel	17	1.997	2.77e-06	51	spread	core
+colour	Gray	protect	22	1.444	1.74e-05	39	cannot tell	core
+colour	Gray	armor	9	2.767	2.41e-05	36	cannot tell	common
+colour	Gray	mineral	7	3.3	1.48e-04	9	cannot tell	common
+colour	Gray	metal	10	2.222	2.46e-04	25	cannot tell	common
 colour	Gray	clad	6	2.901	2.77e-04	9	cannot tell	common
 colour	Gray	magnet	3	5.304	7.94e-04	7	cannot tell	common
-colour	Green	plant	19	2.677	3.28e-08	39	spread	core
-colour	Green	leaf	16	2.309	2.67e-06	93	spread	common
-colour	Green	flower	12	2.498	3.23e-05	93	spread	core
-colour	Green	grow	30	1.003	4.21e-05	109	spread	core
-colour	Green	vine	6	3.89	1.12e-04	23	cannot tell	common
-colour	Green	scent	13	1.885	2.18e-04	27	cannot tell	common
-colour	Green	bud	6	3.252	2.25e-04	28	cannot tell	common
-colour	Green	occasion	12	1.708	4.69e-04	16	cannot tell	core
-colour	Green	forest	16	1.529	5.33e-04	39	spread	core
-colour	Green	photosynthesis	4	7.57	5.85e-04	11	cannot tell	neither
-colour	Green	dissolve	6	3.27	5.91e-04	15	cannot tell	common
-colour	Green	aroma	9	2.186	6.06e-04	29	cannot tell	common
-colour	Green	acid	4	3.875	8.22e-04	13	cannot tell	common
+colour	Gray	rock	16	1.289	9.73e-04	37	cannot tell	core
+colour	Green	plant	19	2.64	4.63e-08	39	spread	core
+colour	Green	leaf	16	2.286	3.17e-06	93	spread	core
+colour	Green	flower	12	2.516	3.54e-05	93	spread	core
+colour	Green	vine	6	3.819	1.25e-04	23	cannot tell	common
+colour	Green	scent	13	1.868	2.59e-04	27	cannot tell	common
+colour	Green	bud	6	3.326	2.64e-04	28	cannot tell	common
+colour	Green	photosynthesis	4	7.577	4.84e-04	11	cannot tell	neither
+colour	Green	forest	16	1.545	4.90e-04	39	spread	core
+colour	Green	occasion	12	1.677	5.87e-04	16	cannot tell	core
+colour	Green	aroma	9	2.218	6.38e-04	29	cannot tell	common
+colour	Green	dissolve	6	3.265	6.46e-04	15	cannot tell	common
+colour	Green	acid	4	3.867	9.34e-04	13	cannot tell	common
 colour	Pink	pink	7	5.673	1.31e-07	14	cannot tell	core
 colour	Pink	pleasant	6	3.664	5.39e-05	8	cannot tell	common
 colour	Pink	adorable	4	3.784	8.48e-04	12	cannot tell	neither
@@ -806,13 +809,14 @@ colour	Red	flame	16	2.621	7.45e-08	127	spread	common
 colour	Red	fiery	9	3.359	6.12e-06	18	cannot tell	common
 colour	Red	burn	15	2.007	1.68e-05	60	spread	core
 colour	Red	fireball	6	4.313	5.13e-05	20	cannot tell	neither
-colour	Red	degree	13	2.09	5.89e-05	58	spread	core
-colour	Red	fahrenheit	12	2.139	8.47e-05	47	spread	neither
-colour	Red	spew	10	2.363	1.38e-04	19	cannot tell	neither
-colour	Red	hot	13	1.818	1.66e-04	40	spread	core
+colour	Red	degree	13	2.08	6.42e-05	58	spread	core
+colour	Red	fahrenheit	12	2.128	9.24e-05	47	spread	neither
+colour	Red	spew	10	2.348	1.44e-04	19	cannot tell	neither
+colour	Red	hot	13	1.81	1.67e-04	40	spread	core
 colour	Red	volcano	6	3.256	4.10e-04	24	cannot tell	common
 colour	Red	crisp	4	4.467	8.44e-04	6	cannot tell	common
 colour	White	icicle	4	6.607	2.52e-04	9	cannot tell	neither
+colour	White	blizzard	5	3.205	7.36e-04	16	cannot tell	neither
 colour	Yellow	electricity	18	1.914	1.22e-05	175	spread	common
 colour	Yellow	fully	7	3.37	8.96e-05	9	cannot tell	core
 colour	Yellow	spark	7	3.338	1.60e-04	31	cannot tell	common
@@ -828,7 +832,7 @@ shape	Armor	secrete	7	2.651	3.52e-04	15	cannot tell	neither
 shape	Armor	claw	9	2.104	4.20e-04	46	spread	common
 shape	Armor	pincer	4	4.851	5.11e-04	33	spread	cannot tell
 shape	Armor	tip	8	2.326	5.75e-04	18	cannot tell	core
-shape	Armor	molt	3	inf	7.17e-04	6	cannot tell	absent
+shape	Armor	molt	3	inf	7.17e-04	6	cannot tell	neither
 shape	Armor	silk	4	4.329	7.99e-04	10	cannot tell	common
 shape	Arms	float	8	2.078	7.60e-04	18	cannot tell	core
 shape	Ball	unknown	8	2.635	1.31e-04	11	cannot tell	core
@@ -840,11 +844,10 @@ shape	Bug wings	wing	12	3.027	7.96e-09	97	spread	core
 shape	Bug wings	flap	9	3.645	8.88e-08	22	cannot tell	common
 shape	Bug wings	nectar	5	5.477	2.52e-06	7	cannot tell	neither
 shape	Bug wings	scale	7	3.98	2.94e-06	24	cannot tell	core
-shape	Bug wings	fly	11	1.852	4.91e-05	47	spread	core
+shape	Bug wings	fly	11	1.87	4.44e-05	47	spread	core
 shape	Bug wings	flit	3	7.304	1.08e-04	5	cannot tell	neither
 shape	Bug wings	flutter	5	3.398	2.88e-04	6	cannot tell	neither
 shape	Bug wings	collect	4	3.728	4.03e-04	10	cannot tell	core
-shape	Bug wings	toxic	5	3.012	9.57e-04	14	cannot tell	neither
 shape	Fish	sea	18	2.866	8.22e-12	85	spread	core
 shape	Fish	fin	12	4.535	9.26e-11	42	spread	common
 shape	Fish	swim	14	2.55	2.17e-08	60	spread	core
@@ -855,19 +858,19 @@ shape	Heads	together	10	2.635	7.19e-07	23	cannot tell	core
 shape	Heads	twin	3	6.304	2.01e-04	7	cannot tell	common
 shape	Heads	magnetic	3	5.719	3.59e-04	16	cannot tell	common
 shape	Heads	three	5	2.835	7.66e-04	26	cannot tell	core
-shape	Humanoid	finger	8	4.189	9.37e-06	16	cannot tell	core
-shape	Humanoid	skill	17	1.905	5.91e-05	25	cannot tell	core
-shape	Humanoid	pleasant	8	2.885	2.75e-04	10	cannot tell	common
-shape	Humanoid	awesome	4	inf	4.38e-04	5	cannot tell	neither
+shape	Humanoid	finger	8	4.186	1.08e-05	16	cannot tell	core
+shape	Humanoid	skill	17	1.901	5.47e-05	25	cannot tell	core
+shape	Humanoid	pleasant	8	2.888	2.59e-04	10	cannot tell	common
+shape	Humanoid	awesome	4	inf	3.94e-04	5	cannot tell	neither
 shape	Humanoid	drowsiness	4	inf	6.18e-04	5	cannot tell	neither
-shape	Humanoid	arm	24	1.143	7.20e-04	77	spread	core
+shape	Humanoid	arm	24	1.132	7.97e-04	77	spread	core
 shape	Legs	walk	7	2.599	2.49e-04	22	cannot tell	core
 shape	Legs	breathe	5	3.919	2.57e-04	8	cannot tell	common
 shape	Legs	scientific	3	4.538	8.81e-04	6	cannot tell	core
 shape	Quadruped	fur	27	1.969	1.29e-07	111	spread	common
 shape	Quadruped	herd	12	4.39	3.56e-07	22	cannot tell	common
 shape	Quadruped	mane	7	5.615	8.51e-06	43	spread	neither
-shape	Quadruped	rub	12	2.297	1.41e-04	24	cannot tell	common
+shape	Quadruped	rub	12	2.211	1.93e-04	24	cannot tell	common
 shape	Quadruped	headlong	5	inf	2.25e-04	6	cannot tell	neither
 shape	Quadruped	hoof	5	inf	2.41e-04	10	cannot tell	neither
 shape	Quadruped	static	7	3.723	3.77e-04	22	cannot tell	neither
@@ -876,26 +879,26 @@ shape	Quadruped	smell	15	1.704	5.17e-04	30	cannot tell	common
 shape	Quadruped	cautious	8	2.881	8.48e-04	13	cannot tell	common
 shape	Squiggle	confirm	4	5.373	1.24e-04	6	cannot tell	core
 shape	Tentacles	tentacle	6	4.986	6.16e-07	50	spread	neither
-shape	Upright	perhaps	25	1.535	2.45e-05	29	cannot tell	core
+shape	Upright	perhaps	25	1.521	2.67e-05	29	cannot tell	core
 shape	Upright	throw	17	1.687	4.15e-04	33	cannot tell	core
-shape	Wings	wing	30	3.036	4.27e-18	143	spread	core
-shape	Wings	fly	35	2.091	7.17e-15	150	spread	core
-shape	Wings	feather	16	4.603	3.07e-12	51	spread	common
-shape	Wings	sky	22	2.652	7.37e-11	68	spread	core
-shape	Wings	flock	10	4.423	3.66e-08	25	cannot tell	common
-shape	Wings	talon	6	inf	6.21e-07	9	cannot tell	neither
-shape	Wings	flight	10	3.581	6.51e-07	15	cannot tell	core
-shape	Wings	flap	13	2.783	1.23e-06	41	spread	common
-shape	Wings	plumage	5	inf	2.02e-06	10	cannot tell	neither
-shape	Wings	peck	9	3.045	2.34e-05	15	cannot tell	common
-shape	Wings	swoop	5	5.608	6.21e-05	6	cannot tell	neither
-shape	Wings	pitch	7	3.195	1.30e-04	10	cannot tell	core
-shape	Wings	cry	13	1.632	4.40e-04	32	cannot tell	common
-shape	Wings	beak	6	3.024	6.62e-04	38	not spread	neither
+shape	Wings	wing	30	3.052	4.21e-18	143	spread	core
+shape	Wings	fly	35	2.077	7.91e-15	150	spread	core
+shape	Wings	feather	16	4.562	2.52e-12	51	spread	common
+shape	Wings	sky	22	2.665	6.09e-11	68	spread	core
+shape	Wings	flock	10	4.364	3.13e-08	25	cannot tell	common
+shape	Wings	talon	6	inf	3.88e-07	9	cannot tell	neither
+shape	Wings	flight	10	3.546	7.78e-07	15	cannot tell	core
+shape	Wings	flap	13	2.769	1.30e-06	41	spread	common
+shape	Wings	plumage	5	inf	3.36e-06	10	cannot tell	neither
+shape	Wings	peck	9	2.984	1.99e-05	15	cannot tell	common
+shape	Wings	swoop	5	5.614	5.52e-05	6	cannot tell	neither
+shape	Wings	pitch	7	3.049	1.76e-04	10	cannot tell	core
+shape	Wings	cry	13	1.625	4.32e-04	32	cannot tell	common
+shape	Wings	beak	6	3.045	5.04e-04	38	not spread	neither
 habitat	forest	tree	22	2.161	1.16e-08	136	spread	core
 habitat	forest	forest	13	2.86	6.65e-06	59	spread	core
 habitat	forest	powder	8	4.055	7.99e-06	14	cannot tell	common
-habitat	forest	leaf	10	2.975	4.47e-05	51	spread	common
+habitat	forest	leaf	10	2.975	4.47e-05	50	spread	core
 habitat	forest	scatter	9	2.707	5.01e-04	28	cannot tell	common
 habitat	forest	root	7	3.309	5.60e-04	19	cannot tell	core
 habitat	forest	dark	11	1.926	6.30e-04	13	cannot tell	core

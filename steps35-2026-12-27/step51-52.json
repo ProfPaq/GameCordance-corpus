@@ -1,28 +1,28 @@
 {
  "en": {
-  "lines": 182283,
-  "candidates": 37192,
+  "lines": 182295,
+  "candidates": 37244,
   "routes": {
-   "seen often": 15612,
-   "confirmed": 21580
+   "seen often": 15609,
+   "confirmed": 21635
   },
   "members": {
-   "full": 9097,
-   "partial": 28095
+   "full": 9163,
+   "partial": 28081
   },
   "ja content words": {
-   "mirrored": 4598,
-   "no mirror": 16893,
-   "split": 353,
-   "cannot tell": 5031
+   "mirrored": 4610,
+   "no mirror": 16868,
+   "split": 360,
+   "cannot tell": 5034
   },
   "labels on ja content-word uses": {
-   "mirrored": 186083,
-   "lumped": 331753,
-   "other rendering": 516674,
-   "dropped": 173607
+   "mirrored": 187806,
+   "lumped": 324747,
+   "other rendering": 500705,
+   "dropped": 166919
   },
-  "added (translated content-word uses)": 223478,
+  "added (translated content-word uses)": 221610,
   "no mirror, most units": [
    "為る",
    "居る",
@@ -33,9 +33,7 @@
    "無い",
    "来る",
    "言う",
-   "そう",
    "行く",
-   "様",
    "出来る",
    "見る",
    "呉れる",
@@ -51,9 +49,11 @@
    "為",
    "今",
    "中",
-   "又",
    "もう",
-   "気"
+   "気",
+   "所",
+   "一寸",
+   "勝負"
   ],
   "split, most units": [
    [
@@ -126,9 +126,9 @@
    "let",
    "know",
    "take",
-   "think",
    "good",
    "want",
+   "think",
    "see",
    "look",
    "now",
@@ -146,29 +146,29 @@
   ]
  },
  "fr": {
-  "lines": 181954,
-  "candidates": 35075,
+  "lines": 181966,
+  "candidates": 34955,
   "routes": {
-   "confirmed": 21631,
-   "seen often": 13444
+   "confirmed": 21676,
+   "seen often": 13279
   },
   "members": {
-   "full": 8077,
-   "partial": 26998
+   "full": 8117,
+   "partial": 26838
   },
   "ja content words": {
-   "split": 322,
-   "no mirror": 17138,
-   "mirrored": 4039,
-   "cannot tell": 5344
+   "split": 325,
+   "no mirror": 17109,
+   "mirrored": 4057,
+   "cannot tell": 5349
   },
   "labels on ja content-word uses": {
-   "mirrored": 138081,
-   "other rendering": 574083,
-   "lumped": 259950,
-   "dropped": 233648
+   "mirrored": 138319,
+   "other rendering": 562726,
+   "lumped": 250418,
+   "dropped": 226422
   },
-  "added (translated content-word uses)": 240837,
+  "added (translated content-word uses)": 237546,
   "no mirror, most units": [
    "為る",
    "居る",
@@ -179,9 +179,7 @@
    "無い",
    "来る",
    "言う",
-   "そう",
    "行く",
-   "様",
    "出来る",
    "見る",
    "呉れる",
@@ -198,8 +196,10 @@
    "凄い",
    "今",
    "中",
-   "又",
-   "もう"
+   "もう",
+   "気",
+   "所",
+   "一寸"
   ],
   "split, most units": [
    [
@@ -243,6 +243,10 @@
     "empoisonner | poison"
    ],
    [
+    "料理",
+    "cuisine | cuisiner"
+   ],
+   [
     "雨",
     "pleuvoir | pluie"
    ],
@@ -257,10 +261,6 @@
    [
     "釣り",
     "pêche | pêcher"
-   ],
-   [
-    "麻痺",
-    "paralyser | paralysie"
    ]
   ],
   "added, most used": [
@@ -292,29 +292,29 @@
   ]
  },
  "de": {
-  "lines": 182005,
-  "candidates": 33823,
+  "lines": 182017,
+  "candidates": 33857,
   "routes": {
-   "confirmed": 21763,
-   "seen often": 12060
+   "confirmed": 21807,
+   "seen often": 12050
   },
   "members": {
-   "partial": 21592,
-   "full": 12231
+   "partial": 21591,
+   "full": 12266
   },
   "ja content words": {
-   "mirrored": 6591,
-   "no mirror": 14028,
-   "split": 952,
-   "cannot tell": 5289
+   "mirrored": 6594,
+   "no mirror": 14014,
+   "split": 955,
+   "cannot tell": 5294
   },
   "labels on ja content-word uses": {
-   "lumped": 201567,
-   "other rendering": 618658,
-   "mirrored": 170821,
-   "dropped": 215110
+   "lumped": 200251,
+   "other rendering": 599397,
+   "mirrored": 170804,
+   "dropped": 207817
   },
-  "added (translated content-word uses)": 219244,
+  "added (translated content-word uses)": 213718,
   "no mirror, most units": [
    "為る",
    "居る",
@@ -325,9 +325,7 @@
    "無い",
    "来る",
    "言う",
-   "そう",
    "行く",
-   "様",
    "出来る",
    "見る",
    "呉れる",
@@ -344,8 +342,10 @@
    "凄い",
    "今",
    "中",
-   "又",
-   "もう"
+   "もう",
+   "気",
+   "所",
+   "一寸"
   ],
   "split, most units": [
    [

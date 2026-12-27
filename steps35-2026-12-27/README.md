@@ -1,10 +1,10 @@
 # Steps 3–5 on all of PokéCorpus: the results (2026-12-27)
 
-Steps 3, 4 and 5 of the GameCordance method (`drafts/proposed-method.md` in the project), run on the tables of `build-2026-12-27/` (the second build of step 1) in Japanese, English, French and German. Scripts and rules: branch `pokecorpus-base`, folder `tools/pokecorpus_base/steps35/` (its `README.md`). Other franchises: branch `main`, `corpus/`, commit `fbc6c2a`. General corpus: branch `general-corpus`, tenth build (commit `8fbabab`).
+Steps 3, 4 and 5 of the GameCordance method (`drafts/proposed-method.md` in the project), run on the tables of `build-2026-12-27/` (the second build of step 1) in Japanese, English, French and German. Scripts and rules: branch `pokecorpus-base`, folder `tools/pokecorpus_base/steps35/` (its `README.md`). Other franchises: branch `main`, `corpus/`, commit `fbc6c2a`. General corpus: branch `general-corpus`, eleventh build (commit `9b50fce`).
 
 Text is UTF-8, tab-separated, without quoting.
 
-**These are the results on the second build.** The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
+**These are the results of the fifth run, on the second build as corrected on the evening of 12-27** (scripts: commit `b65dd36`). The fourth run (midday, tenth build of the general corpus) is in this branch's history, commit `0e700a8`. The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
 
 | File | What it holds |
 |---|---|

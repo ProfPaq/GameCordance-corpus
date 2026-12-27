@@ -1,9 +1,9 @@
 {
  "ja": {
   "counts": {
-   "words in step3 table": 26965,
+   "words in step3 table": 26962,
    "tokens counted (N)": 2746748,
-   "tokens of the table words": 1206141,
+   "tokens of the table words": 1177943,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 300,
@@ -13,9 +13,9 @@
  },
  "en": {
   "counts": {
-   "words in step3 table": 17641,
-   "tokens counted (N)": 3126684,
-   "tokens of the table words": 1299934,
+   "words in step3 table": 17551,
+   "tokens counted (N)": 3126046,
+   "tokens of the table words": 1289247,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 300,
@@ -25,7 +25,7 @@
   "K5 vs type keyness lists (old key, new key, both)": {
    "all types": [
     464,
-    456,
+    459,
     434
    ],
    "per type": {
@@ -36,8 +36,8 @@
     ],
     "dex Fire": [
      34,
-     31,
-     30
+     30,
+     29
     ],
     "dex Water": [
      38,
@@ -81,18 +81,18 @@
     ],
     "dex Psychic": [
      20,
-     17,
-     17
+     16,
+     16
     ],
     "dex Bug": [
      18,
-     19,
-     16
+     20,
+     17
     ],
     "dex Rock": [
      21,
-     22,
-     20
+     26,
+     21
     ],
     "dex Ghost": [
      24,
@@ -214,9 +214,9 @@
  },
  "fr": {
   "counts": {
-   "words in step3 table": 19583,
-   "tokens counted (N)": 3224100,
-   "tokens of the table words": 1325105,
+   "words in step3 table": 19625,
+   "tokens counted (N)": 3225919,
+   "tokens of the table words": 1309797,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 300,
@@ -226,9 +226,9 @@
  },
  "de": {
   "counts": {
-   "words in step3 table": 39667,
-   "tokens counted (N)": 3024901,
-   "tokens of the table words": 1305773,
+   "words in step3 table": 39559,
+   "tokens counted (N)": 3024438,
+   "tokens of the table words": 1281776,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 300,
@@ -238,23 +238,23 @@
   "K5 vs type keyness lists (old key, new key, both)": {
    "all types": [
     482,
-    502,
-    449
+    501,
+    446
    ],
    "per type": {
     "dex Normal": [
      11,
-     8,
-     7
+     9,
+     8
     ],
     "dex Fire": [
      45,
-     44,
-     39
+     42,
+     37
     ],
     "dex Water": [
      40,
-     42,
+     41,
      37
     ],
     "dex Grass": [
@@ -269,8 +269,8 @@
     ],
     "dex Ice": [
      30,
-     29,
-     29
+     30,
+     27
     ],
     "dex Fighting": [
      19,
@@ -299,7 +299,7 @@
     ],
     "dex Bug": [
      25,
-     26,
+     25,
      25
     ],
     "dex Rock": [
@@ -309,7 +309,7 @@
     ],
     "dex Ghost": [
      21,
-     21,
+     22,
      19
     ],
     "dex Dragon": [
@@ -349,7 +349,7 @@
     ],
     "move Grass": [
      9,
-     10,
+     11,
      9
     ],
     "move Electric": [
@@ -364,7 +364,7 @@
     ],
     "move Fighting": [
      2,
-     2,
+     3,
      1
     ],
     "move Poison": [
@@ -374,7 +374,7 @@
     ],
     "move Ground": [
      5,
-     6,
+     5,
      5
     ],
     "move Flying": [
@@ -384,7 +384,7 @@
     ],
     "move Psychic": [
      15,
-     14,
+     13,
      13
     ],
     "move Bug": [
@@ -427,88 +427,88 @@
  },
  "reprint examples (en)": [
   [
-   "bdsp.dp_pokedex_diamond.DP_pokedex_diamond_203",
-   "its tail have a separate small brain the tail bite to repel any foe try to sneak up on the pokémon from behind",
-   "dp.615.203",
-   "its tail also have a small brain it bite to repel any foe try to sneak up on it from behind",
-   0.85
+   "sv.iteminfo.ITEMINFO_2425",
+   "a set of chair that be ideal for picnic their design be inspire by the red plaid tablecloth",
+   "sv.iteminfo.ITEMINFO_2418",
+   "a set of chair that be ideal for picnic their design be inspire by the academy tablecloth〈item〉",
+   0.82
   ],
   [
-   "home.nx.SV_iteminfo.ITEMINFO_665",
-   "one of a variety of mysterious mega-stone have medicham〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
-   "xy.common.99.656",
-   "one variety of the mysterious mega-stone have gengar〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
-   0.89
-  ],
-  [
-   "home.nx.wazainfo_SWSH.WAZAINFO_SWSH_022",
-   "the target be strike with slender whiplike vine to inflict damage",
-   "dp.587.22",
-   "the foe be strike with slender whiplike vine to inflict damage",
-   0.91
-  ],
-  [
-   "sv.iteminfo.ITEMINFO_937",
-   "a press flower petal you receive from kiawe during mina s trial the goal be to collect seven different kind of petal",
-   "usum.common.39.934",
-   "a press flower petal you receive from mina during mina s trial the goal be to collect seven different kind of petal",
-   0.95
-  ],
-  [
-   "xy.script.163.60",
-   "send which pokémon back to the box",
-   "bw.script.301.103",
-   "send which pokémon back to your box",
-   0.86
-  ],
-  [
-   "sv.iteminfo.ITEMINFO_2317",
-   "a diamond pattern bottle that s small light and even come with a cup the detachable strap make it handy for walk around with",
-   "sv.iteminfo.ITEMINFO_2315",
-   "a polka dot pattern bottle that s small light and even come with a cup the detachable strap make it handy for walk around with",
-   0.91
-  ],
-  [
-   "sv.bunpu_comment_dlc2_A.BUNPU_COMMENT_DLC2_A_752_000_01",
-   "live in the coastal biome",
+   "sv.bunpu_comment_dlc2_B.BUNPU_COMMENT_DLC2_B_123_000_01",
+   "live in the savanna biome",
    "sv.bunpu_comment_dlc2_A.BUNPU_COMMENT_DLC2_A_037_001_01",
    "live in the polar biome",
    0.8
   ],
   [
-   "za.iteminfo.ITEMINFO_032",
-   "a very sweet and refresh drink it can be use to restore hp to a pokémon",
-   "lgpe.iteminfo.ITEMINFO_032",
-   "a very sweet and refresh drink it can be use to restore hp to a single pokémon",
-   0.93
+   "za.iteminfo.ITEMINFO_084",
+   "a peculiar stone that can make certain species of pokémon evolve it be the clear blue of a deep pool",
+   "xy.common.99.84",
+   "a peculiar stone that can make certain species of pokémon evolve it be the blue of a pool of clear water",
+   0.94
   ],
   [
-   "za.iteminfo.ITEMINFO_1779",
-   "a item to be hold by giratina〈pokémon〉 this large glow gem well with power and allow the pokémon to change form",
-   "sv.iteminfo.ITEMINFO_1777",
-   "a item to be hold by dialga〈pokémon〉 this large glow gem well with power and allow the pokémon to change form",
-   0.95
-  ],
-  [
-   "dp.283.32",
-   "i will direct you to your multi battle room now",
-   "rs.script.BattleTower_Lobby.BattleTower_Lobby_Text_19A0A8",
-   "i will direct you to your battle room now",
+   "za.iteminfo.ITEMINFO_2379",
+   "a simple blue tablecloth it s smooth and pleasant to the touch and dish can be place on it with hardly a sound",
+   "sv.iteminfo.ITEMINFO_2375",
+   "a light purple tablecloth it s smooth and pleasant to the touch and dish can be place on it with hardly a sound",
    0.9
   ],
   [
-   "home.nx.zukan_comment_shield.ZKN_SHIELD_711_003",
-   "a supersize pumpkaboo〈pokémon〉 evolve into a supersize gourgeist〈pokémon〉 its bodily proportion also get pass on to its descendant",
-   "swsh.zukan_comment_B.ZKN_COMMENT_B_711_001",
-   "a small size pumpkaboo〈pokémon〉 evolve into a small size gourgeist〈pokémon〉 its bodily proportion also get pass on to its descendant",
-   0.88
+   "dp.283.111",
+   "ok so what would you say if you win a battle",
+   "dp.283.110",
+   "ok so what would you say if you lose a battle",
+   0.9
   ],
   [
-   "swsh.wazainfo.WAZAINFO_008",
-   "the target be punch with a icy fist this may also leave the target freeze",
-   "sv.wazainfo.WAZAINFO_008",
-   "the target be attack with a icy punch this may also leave the target freeze",
-   0.92
+   "home.nx.zukan_comment_violet.ZKN_VIOLET_0025_006",
+   "this pikachu〈pokémon〉 wear its partner s cap proof of the strong bond pikachu〈pokémon〉 and its partner form during adventure across the alola region",
+   "sv.zukan_comment_B.ZKN_COMMENT_B_025_001",
+   "this pikachu〈pokémon〉 wear its partner s cap proof of the strong bond pikachu〈pokémon〉 and its partner form during adventure across many different region",
+   0.9
+  ],
+  [
+   "swsh.wazainfo.WAZAINFO_075",
+   "sharp edge leaf be launch to slash at oppose pokémon critical hit〈term〉 land more easily",
+   "bw.common.202.75",
+   "sharp edge leaf be launch to slash at the oppose team critical hit〈term〉 land more easily",
+   0.87
+  ],
+  [
+   "sm.common.35.171",
+   "a berry to be consume by pokémon use it on a pokémon make it more friendly but lower its base defense",
+   "xy.common.99.169",
+   "a berry to be consume by pokémon use it on a pokémon make it more friendly but lower its base hp",
+   0.94
+  ],
+  [
+   "home.nx.wazainfo_SV.WAZAINFO_SV_515",
+   "the user risk everything to attack the target the user faint but inflict damage equal to its own hp",
+   "bw.common.202.515",
+   "the user risk everything to attack its target the user faint but do damage equal to the user s hp",
+   0.87
+  ],
+  [
+   "bank.7.672",
+   "one of a variety of mysterious mega-stone have aerodactyl〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
+   "xy.common.99.656",
+   "one variety of the mysterious mega-stone have gengar〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
+   0.89
+  ],
+  [
+   "bdsp.ss_wazainfo.WAZAINFO_257",
+   "the user attack by exhale hot breath on oppose pokémon this may also leave that pokémon with a burn",
+   "bw.common.202.257",
+   "the user attack by exhale hot breath on the oppose team it may also leave target with a burn",
+   0.83
+  ],
+  [
+   "usum.common.49.290",
+   "a value set of timer ball〈item〉",
+   "sm.common.45.200",
+   "a value set of poké ball〈item〉",
+   0.8
   ]
  ]
 }

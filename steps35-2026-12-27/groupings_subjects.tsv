@@ -77,7 +77,7 @@ ja	item category	Held items	verb.cognition	5	惑わす 耐える 残す 当て�
 ja	item category	Held items	verb.contact	17	戻す 突く 締め付ける 触る 仕掛ける 付く 切り裂く 割れる 吸い取る 張る 当てる 止める 触れる 詰まる 閉じ込める 突き刺さる 起こす	21
 ja	item category	Held items	verb.stative	14	耐える 光る 残す 残る 付く 出る 因る 惑う 止める 浮く 続ける 見える 関する 突き刺さる	18
 ja	item category	Loot	adj.all	14	赤い 広がる 普通 良い 一生懸命 丸い 可成 温かい 無い 白い 細やか 結構 透明 遠い	20
-ja	item category	Loot	adv.all	8	少し 普通 一人 上 可成 唯 結構 遠い	10
+ja	item category	Loot	adv.all	7	少し 普通 一人 上 可成 結構 遠い	9
 ja	item category	Loot	noun.artifact	18	欠片 宝石 置き物 アイテム トレーナー 上 場所 模様 発条 白 石 端っこ 結構 羽根 花束 表面 道 腕輪	22
 ja	item category	Loot	noun.communication	7	アイテム チケット 手紙 説明文 足跡 道 所為	6
 ja	item category	Loot	noun.food	2	竹の子 羽根	2
@@ -114,7 +114,7 @@ ja	item category	Plot advancement	noun.object	24	喉 宇宙 山 流星 滝 パ�
 ja	item category	Plot advancement	noun.person	29	道具 娘 男の子 番 社長 シルフ センター フレア ママ 丈夫 人形 人物 人間 変化 太陽 女の子 守り 巨人 常連 店員 心 機械 神 穴 自ら	34
 ja	item category	Plot advancement	noun.possession	6	入り セキュリティー 変化 大事 用 財布	7
 ja	item category	Plot advancement	noun.shape	9	笛 フレア 丈夫 塔 外れ 木 穴 鈴 頭	11
-ja	item category	Plot advancement	noun.state	16	セキュリティー パワー 丈夫 不完全 乾き 元気 守り 感じ 熱 秘密 穴 自由 衝撃 跡 輝き 頭	16
+ja	item category	Plot advancement	noun.state	17	セキュリティー パワー 丈夫 不完全 乾き 元気 守り 感じ 熱 秘密 穴 自由 衝撃 跡 輝き 頭 願い	17
 ja	item category	Plot advancement	verb.change	24	落ちる 入れる 動かす 乾く 変わる 外す 付ける 出す 吹く 固まる 掛ける 放つ 旅立つ 来る 溶ける 潤す 現われる 秘める 空ける 組み込む 縮める 育つ 育てる 見せる	34
 ja	item category	Plot advancement	verb.creation	10	動かす 奏でる 見える 見付ける 付ける 彫る 掛ける 現われる 縫う 育てる	15
 ja	item category	Plot advancement	verb.motion	12	落ちる 動かす 外す 拾う 出す 固まる 寝る 掛ける 来る 現われる 育てる 飛び回る	19
@@ -189,10 +189,10 @@ ja	shape	Tentacles	noun.process	9	流れ 代わり 再生 反応 同化 消化 �
 ja	habitat	forest	noun.feeling	27	幸せ 自慢 不安 ショック 不幸 嫌い 容赦 気分 物事 痛み 衝撃 警戒 頭痛 冷静 反対 困難 安心 尊敬 平和 思い 感情 楽 沈着 満足 覚悟	64
 ja	habitat	forest	noun.plant	15	茸 胞子 花 草 綿 蔓 皮 傘 緑 蕾 サボテン スタイル 樹皮 若木 調子	87
 ja	habitat	urban	noun.group	29	塵 空間 女性 玉 側 元 流れ データ 固まり 富 機械 王族 連続 コレクション ストレート ファン プール 会社 内容 再現 分裂 区別 家族 市場 構造	80
-en	item category	All machines	noun.event	48	end climb roar smash thunderbolt bit crack draw exit flash song voice whirlpool win dance decrease earthquake howl movement pulse quake result shock spin spread	53
+en	item category	All machines	noun.event	47	end climb roar smash thunderbolt bit crack draw exit flash song voice whirlpool dance decrease earthquake howl movement pulse quake result shock spin spread stop	51
 en	item category	All mail	adj.all	27	red favorite blue bright colorful cool express first floral green high huge introductory light mechanical pretty set three underwater world arch chilly extravagant giant gorgeous	23
 en	item category	All mail	noun.act	12	thing blaze draw express field first look pose set suspension tension cover	12
-en	item category	All mail	noun.artifact	21	drawbridge thing blue brick draw express field first green high light set sketch space steel suspension three arch cover heart snow	19
+en	item category	All mail	noun.artifact	22	drawbridge thing blue brick draw express field first green high light mine set sketch space steel suspension three arch cover heart snow	20
 en	item category	All mail	noun.attribute	18	red invitation question thing blaze blue cool expanse green high light look note pose time vintage heart recommendation	21
 en	item category	All mail	noun.communication	13	invitation question thing express first light note recipient reply sketch space reader recommendation	14
 en	item category	All mail	noun.object	12	red sky blue coal draw expanse field green world cover giant rainbow	12
@@ -205,7 +205,6 @@ en	item category	Apricorn balls	adv.all	7	opposite heavy immediately quick wild 
 en	item category	Apricorn balls	noun.cognition	4	level heavy hook work	7
 en	item category	Apricorn balls	noun.person	3	opposite fish heavy	7
 en	item category	Apricorn balls	verb.creation	4	evolve level hook work	8
-en	item category	Apricorn balls	verb.motion	3	lower reel work	5
 en	item category	Apricorn box	adj.all	16	black aromatic blue indescribable mysterious nice red sweet white yellow grassy green light one pink pungent	27
 en	item category	Apricorn box	noun.artifact	7	black bit blue grass white green light	13
 en	item category	Apricorn box	noun.attribute	9	black blue red sweet white yellow green light pink	16
@@ -224,7 +223,7 @@ en	item category	Bad held items	noun.state	6	burn bloat cut heat smell contact	6
 en	item category	Bad held items	noun.substance	4	incense poison ground toxin	6
 en	item category	Bad held items	verb.change	14	slow speed afflict burn damage lower poison turn bloat cut give ground heat fly	23
 en	item category	Baking only	noun.attribute	17	beauty blue calm coolness high point price red sweet bitter cleverness cuteness green pink sour toughness yellow	10
-en	item category	Choice	noun.artifact	4	headband glass scarf speed	3
+en	item category	Choice	noun.artifact	4	headband glasses scarf speed	3
 en	item category	Collectibles	adj.all	25	deep salt pretty rare certain one pure good together accessory ancient blue color faraway high lovely maniac material mysterious red salty white wild green yellow	49
 en	item category	Collectibles	adv.all	10	deep pretty extremely good item together cheaply faintly high wild	26
 en	item category	Collectibles	noun.act	6	find place call head sell throw	13
@@ -283,7 +282,7 @@ en	item category	Event items	noun.animal	4	cinnabar world feather teal	6
 en	item category	Event items	noun.communication	30	key rock echo power sound bit book call card cause charge chart expression face feature handwriting letter light mark pass pattern piece reason record request	38
 en	item category	Event items	noun.event	15	occasion birth sound ball bit cause draw drop entrance last open pass piece run sparkle	19
 en	item category	Event items	noun.group	20	bundle mask city power world ball book cluster date energy expedition front garden high pool run suite tech visit year	27
-en	item category	Event items	noun.location	18	key city navel drop earth face front ground heath high light open pattern pool repair unknown way route	22
+en	item category	Event items	noun.location	18	key city navel drop earth face front ground heath high light open pattern pool repair route unknown way	23
 en	item category	Event items	noun.motive	6	occasion charge ground light reason signal	8
 en	item category	Event items	noun.object	23	key crystal rock sound world bit cover crater draw drop earth ground lake moon necessary need pass piece pool red run sea stone	32
 en	item category	Event items	noun.person	32	key rock birth echo power author ball boy card charge date dish draw face front great handy leader letter light mark model moon mystic norman	39
@@ -293,7 +292,7 @@ en	item category	Event items	verb.body	13	make bundle birth call cover draw drop
 en	item category	Event items	verb.communication	26	make convey echo put sound call cause charge color cover draw drop emit enter face find ground mark pass reason record request say show signal	33
 en	item category	Event items	verb.competition	12	charge cover draw drop enter face feather front open pool run show	12
 en	item category	Event items	verb.creation	21	make occasion put author cause charge chart color decorate draw enter find garden ground letter model pattern piece run sandwich show	27
-en	item category	Event items	verb.motion	25	make ferry rock convey sail call charge cluster cover dispel draw drop enter face find flee ground light orb pass repair run show visit route	33
+en	item category	Event items	verb.motion	25	make ferry rock convey sail call charge cluster cover dispel draw drop enter face find flee ground light orb pass repair route run show visit	34
 en	item category	Event items	verb.possession	17	key make convey put call charge cover draw drop find letter light pass pool possess repair run	25
 en	item category	Evolution	adj.all	49	transparent black color dubious orange strange thick tough beautiful blue clear crack cut dark electric fiery fluffy fragrant glassy heavy kind light malicious many material	51
 en	item category	Evolution	noun.animal	6	scale armor blue egg layer snowflake	9
@@ -328,7 +327,7 @@ en	item category	Gameplay	noun.animal	17	hide devon game egg hair head permit se
 en	item category	Gameplay	noun.body	18	area capsule egg hair head back ball bottom corporation eye foot lens pile pouch region stick system orb	24
 en	item category	Gameplay	noun.cognition	52	view area plant double game know light sound unseen check core head mark movement nature object place presence program recall search selection truth call camp	85
 en	item category	Gameplay	noun.communication	83	signal view advice light pass present sound access book capsule catalog check collect core encounter head jump list mark medal movement musical notebook object permit	126
-en	item category	Gameplay	noun.event	32	run contest pass sound time clip encounter head hop jump movement return ring travel ball beat bit combine contact draw function glimmer jar noise play	52
+en	item category	Gameplay	noun.event	31	run contest pass sound time clip encounter head hop jump movement return ring travel ball beat bit combine contact draw function glimmer jar noise play	51
 en	item category	Gameplay	noun.group	39	run town battery book cell city core far head home movement pair people ring selection ball camp cast combine corp corporation few foot function host	54
 en	item category	Gameplay	noun.location	34	view area devon light town city core desert head home place presence preserve soil back beat bottom corner darkness eye foot jungle line lot path	53
 en	item category	Gameplay	noun.process	6	movement search selection storage action release	10
@@ -406,8 +405,8 @@ en	item category	Plot advancement	noun.substance	20	gem blue color mt bone cinna
 en	item category	Plot advancement	verb.contact	64	egg feather fall flute mask rocket attach bell drop gentle get operate package poké ride scale see seed serve shine take touch affix bear bottle	91
 en	item category	Plot advancement	verb.emotion	16	gentle get shine soothe touch bear care charm cling eat long radiate rage rouse venerate wake	20
 en	item category	Revival	adj.all	7	bitter half medicinal honey rare single smooth	16
-en	item category	Sandwich ingredients	adj.all	73	color easy good indispensable kind light most much offer oily potent prize straightforward avocado beloved bottom close convenient cut different distinctive extra faint few fine	86
-en	item category	Sandwich ingredients	adv.all	40	easy especially good light most much particularly really close deeply delightfully dramatically easily exceptionally extra fine first fresh full high highly immediately likewise long mellow	48
+en	item category	Sandwich ingredients	adj.all	74	color easy good indispensable kind light most much offer oily potent prize straightforward avocado beloved bottom close convenient cut different distinctive extra faint few fine	87
+en	item category	Sandwich ingredients	adv.all	41	easy especially good light most much particularly really close deeply delightfully dramatically easily exceptionally extra fine first fresh full half high highly immediately likewise long	49
 en	item category	Sandwich ingredients	noun.artifact	48	cure good light prize sausage balance block body bolster book bottom counterpart cut defense dish element extra eye favor fence first gather gear grape green	53
 en	item category	Sandwich ingredients	noun.cognition	36	aroma color fragrance kick kind light love ability block care concentrate counterpart cut delight element eye favor find freshness heart know match pleasure process product	43
 en	item category	Sandwich ingredients	noun.communication	31	bite kick light offer signature accent body book cancel close counterpoint cut defense difference extra first folk footprint fun hint leave legend mouth number process	36
@@ -431,7 +430,6 @@ en	item category	Special balls	noun.object	8	water cave sea commemorative deep f
 en	item category	Special balls	noun.state	14	event night dark low occasion place power success action level nowhere spot thing order	23
 en	item category	Special balls	noun.time	8	turn rate night dark occasion start deep first	22
 en	item category	Special balls	verb.cognition	10	take rate sort commemorate cave eliminate live place design order	25
-en	item category	Special balls	verb.contact	11	turn take cave place bag capture floor forest level lower spot	23
 en	item category	Special balls	verb.creation	12	turn grow occasion place start action appear attempt capture craft design level	22
 en	item category	Special balls	verb.possession	10	turn take water encounter gain place restore bag capture provide	27
 en	item category	Special balls	verb.stative	11	turn take rate eliminate encounter grow live place start bag provide	30
@@ -461,12 +459,10 @@ en	item category	Standard balls	noun.animal	4	bug grade hand style	6
 en	item category	Standard balls	noun.artifact	21	throw bug park standard camouflage capsule device original pattern target craft gather hand item level material poké style system temple tool	36
 en	item category	Standard balls	noun.attribute	8	camouflage finish grade level order quality style system	9
 en	item category	Standard balls	noun.body	7	region zone capsule hand system temple tool	12
-en	item category	Standard balls	noun.cognition	15	region standard original pattern target craft finish grade hand item level quality rage style system	22
 en	item category	Standard balls	noun.event	4	throw contest improvement finish	10
 en	item category	Standard balls	noun.plant	3	capsule poké style	4
 en	item category	Standard balls	noun.quantity	4	region standard grade hand	8
 en	item category	Standard balls	noun.state	10	throw bug improvement finish frenzy grade level order quality rage	16
-en	item category	Standard balls	verb.change	8	fail zone capsule encapsulate finish gather level order	13
 en	item category	Standard balls	verb.cognition	4	throw offer grade order	8
 en	item category	Standard balls	verb.communication	7	throw contest offer gather level order style	13
 en	item category	Standard balls	verb.contact	10	throw park capsule decorate encapsulate finish gather grade level poké	16
@@ -505,8 +501,8 @@ en	item category	Training	verb.consumption	5	help keep receive take fill	11
 en	item category	Training	verb.emotion	6	get repel calm comfort long bring	10
 en	item category	Type enhancement	adv.all	8	sharp slightly hard long loose powerful simultaneously small	10
 en	item category	Type enhancement	noun.animal	4	coat barb beak fang	5
-en	item category	Type enhancement	noun.artifact	18	metallic belt coat glass heat ice piece sharp spoon stone tag barb film gem magnet powder scarf silver	30
-en	item category	Type enhancement	verb.contact	20	imbue belt coat glass ice pair piece repel spoon stone tag barb beak loose love sand scarf seed silver force	31
+en	item category	Type enhancement	noun.artifact	18	metallic belt coat glasses heat ice piece sharp spoon stone tag barb film gem magnet powder scarf silver	30
+en	item category	Type enhancement	verb.contact	19	imbue belt coat ice pair piece repel spoon stone tag barb beak loose love sand scarf seed silver force	29
 en	item category	Unused	adv.all	18	fast high fully back brilliantly far good half incredibly last likely little most new slightly somewhere warm perfectly	22
 en	item category	Unused	noun.animal	6	bag steed tail trunk egg seal	11
 en	item pocket	Battle Items	noun.food	3	snap mushroom side	8
@@ -514,7 +510,7 @@ en	item pocket	Key Items	noun.animal	29	hide cinnabar game world mane permit sca
 en	item pocket	Key Items	noun.plant	26	ash box grass mahogany rocket cap honesty hop scale seed sticker trunk carrot elder flag goldenrod heath lens mallow meat pink stick sycamore tea vegetable	42
 en	item pocket	Mail	adj.all	27	red favorite blue bright colorful cool express first floral green high huge introductory light mechanical pretty set three underwater world arch chilly extravagant giant gorgeous	23
 en	item pocket	Mail	noun.act	12	thing blaze draw express field first look pose set suspension tension cover	12
-en	item pocket	Mail	noun.artifact	21	drawbridge thing blue brick draw express field first green high light set sketch space steel suspension three arch cover heart snow	19
+en	item pocket	Mail	noun.artifact	22	drawbridge thing blue brick draw express field first green high light mine set sketch space steel suspension three arch cover heart snow	20
 en	item pocket	Mail	noun.attribute	18	red invitation question thing blaze blue cool expanse green high light look note pose time vintage heart recommendation	21
 en	item pocket	Mail	noun.communication	13	invitation question thing express first light note recipient reply sketch space reader recommendation	14
 en	item pocket	Mail	noun.object	12	red sky blue coal draw expanse field green world cover giant rainbow	12
@@ -536,28 +532,27 @@ en	item pocket	Poké Balls	verb.contact	22	turn take lower throw park capsule ca
 en	item pocket	Poké Balls	verb.emotion	6	throw bug fail capture floor rage	13
 en	item pocket	Poké Balls	verb.perception	7	take bug camouflage offer appear poké spot	15
 en	item pocket	Poké Balls	verb.social	17	turn take sort fail zone offer pal place restore start action appear attempt celebrate decorate gather order	39
-en	item pocket	TMs and HMs	noun.event	48	end climb roar smash thunderbolt bit crack draw exit flash song voice whirlpool win dance decrease earthquake howl movement pulse quake result shock spin spread	53
+en	item pocket	TMs and HMs	noun.event	47	end climb roar smash thunderbolt bit crack draw exit flash song voice whirlpool dance decrease earthquake howl movement pulse quake result shock spin spread stop	51
 en	colour	Red	adj.pert	36	planetary parasitic solar allergenic aromatic bodily circulatory essential future herbal pectoral poetic specific vertical academic anatomical cellular chaotic comic dimensional electronic ethereal extraterrestrial functional guttural	54
 en	shape	Blob	adj.pert	21	magnetic fahrenheit green hypnotic digestive fossil aromatic ideal radio spectral earthen geometric herbal local volcanic bodily carnivorous essential pectoral regional cellular	65
 en	shape	Bug wings	adj.pert	12	nocturnal digestive floral territorial volcanic critical fahrenheit human melodic mural ritual tropical	20
-en	habitat	rare	noun.quantity	20	sea seven hundred million sight first atmosphere exposure foot gain pack drop hair meter number point run second ton way	47
+en	habitat	rare	noun.quantity	21	sea seven hundred million sight first atmosphere exposure foot gain pack drop hair half meter number point run second ton way	48
 en	habitat	water's edge	adj.pert	25	fossil mystical nocturnal pacific prehistoric tidal athletic chemical marine microscopic mucous pectoral poetic structural agricultural ancestral caudal digestive dynamic hydraulic japanese professional proficient specific zero	52
-fr	item category	All machines	noun.event	41	fuir rotation tremblement fond hasard ouvrir rassembler torrent voyager balayer concentration côté danse durée déplacement feu foudre idée mouvement part piétiner répéter souffle séisme tourbillon	38
+fr	item category	All machines	noun.event	40	fuir rotation tremblement décharge fond hasard ouvrir rassembler torrent voyager balayer concentration côté danse durée déplacement feu foudre idée mouvement piétiner répéter souffle séisme tourbillon	39
 fr	item category	All mail	adj.all	21	monde aimer bleu froid luxuriant mécanique peu recouvrir rouge solide sous-marin trois vide colorer floral gigantesque magnifique mobile multicolore ravissant voûte	14
 fr	item category	All mail	noun.act	15	dessin aimer air champ froid geler herbe mine mécanique parler question remerciement répondre ligne voûte	15
-fr	item category	All mail	noun.artifact	19	dessin bleu brique champ charbon courrier herbe mine neige peu sous-marin trois vide acier arche cœur ligne mobile voûte	15
-fr	item category	All mail	noun.attribute	14	air bleu champ froid invitation mine peu question rouge bâtir colorer cœur donner ligne	9
+fr	item category	All mail	noun.artifact	19	dessin arche bleu brique champ charbon courrier herbe mine neige peu sous-marin trois vide acier cœur ligne mobile voûte	16
+fr	item category	All mail	noun.attribute	14	air bleu bâtir champ froid invitation mine peu question rouge colorer cœur donner ligne	10
 fr	item category	All mail	noun.cognition	12	dessin monde aimer champ ciel froid mécanique question remerciement colorer cœur ligne	12
 fr	item category	All mail	noun.communication	13	dessin air courrier invitation parler peu poser question remerciement répondre conseil ligne mobile	12
 fr	item category	All mail	noun.person	7	bleu brique herbe mine neige rouge conseil	6
 fr	item category	All mail	noun.state	5	froid remerciement solide vide ligne	4
 fr	item category	All mail	noun.substance	6	air bleu charbon neige solide acier	5
-fr	item category	All mail	verb.change	11	air bleu geler herbe poser présenter vide bâtir colorer donner suspendre	7
+fr	item category	All mail	verb.change	11	air bleu bâtir geler herbe poser présenter vide colorer donner suspendre	8
 fr	item category	All mail	verb.communication	14	air champ courrier flamme herbe neige parler poser présenter question répondre éclairer colorer donner	12
 fr	item category	All mail	verb.competition	8	champ herbe parler poser présenter sous-marin donner suspendre	6
-fr	item category	All mail	verb.contact	14	aimer charbon ciel courrier herbe poser présenter recouvrir sous-marin vide acier bâtir donner suspendre	10
+fr	item category	All mail	verb.contact	14	aimer bâtir charbon ciel courrier herbe poser présenter recouvrir sous-marin vide acier donner suspendre	11
 fr	item category	All mail	verb.motion	8	geler poser présenter sous-marin traverser vide donner voûte	6
-fr	item category	All mail	verb.perception	5	air parler poser présenter traverser	5
 fr	item category	Apricorn balls	adj.all	8	mieux amical inférieur lourd niveau rapide rapidement sauvage	9
 fr	item category	Apricorn balls	adv.all	5	mieux lourd rapide rapidement sauvage	6
 fr	item category	Apricorn balls	noun.attribute	4	sexe espèce niveau tendance	7
@@ -568,7 +563,6 @@ fr	item category	Apricorn box	adv.all	3	peu puissant étonnamment	3
 fr	item category	Apricorn box	noun.artifact	7	blanc bleu noir peu rose sucré vert	7
 fr	item category	Apricorn box	noun.attribute	9	aigre blanc bleu jaune noir peu rose rouge vert	9
 fr	item category	Apricorn box	noun.food	6	aigre bleu jaune rose sucré vert	6
-fr	item category	Apricorn box	noun.object	4	bleu peu rouge vert	4
 fr	item category	Apricorn box	noun.person	4	blanc bleu rouge vert	4
 fr	item category	Apricorn box	verb.change	6	aigre blanc bleu jaune noir vert	6
 fr	item category	Bad held items	adj.all	8	bizarre sensible curieux direct empoisonnant exotique lourd brûlant	9
@@ -579,9 +573,9 @@ fr	item category	Bad held items	noun.time	4	combat tour vitesse queue	6
 fr	item category	Bad held items	verb.body	7	blesser parfum rendre attaque attaquer empoisonner brûler	9
 fr	item category	Bad held items	verb.change	10	blesser pouvoir rendre réduire vitesse attaque empoisonner gonfler ralentir brûler	14
 fr	item category	Bad held items	verb.contact	5	accrocher rendre réduire empoisonner queue	7
-fr	item category	Bad held items	verb.emotion	3	blesser réduire brûler	4
-fr	item category	Collectibles	adj.all	20	sel pur rare certain fin surprise accessoire amateur blanc bleu branche grand lointain mystérieux particulier personne rouge saler jaune vert	31
+fr	item category	Collectibles	adj.all	19	sel pur rare fin surprise accessoire amateur blanc bleu branche grand lointain mystérieux particulier personne rouge saler jaune vert	29
 fr	item category	Collectibles	noun.act	10	pur endroit fin surprise fabriquer lancer partir personne porter pousser	16
+fr	item category	Collectibles	noun.animal	4	coquillage écaille bleu jaune	8
 fr	item category	Collectibles	noun.artifact	17	écaille antre cœur fond forme accessoire arbre blanc bleu bracelet branche lancer pousser éclat île couronne vert	21
 fr	item category	Collectibles	noun.attribute	11	profondeur cœur fin forme blanc bleu pousser rayure rouge jaune vert	17
 fr	item category	Collectibles	noun.body	5	antre cœur forme personne porter	8
@@ -598,34 +592,32 @@ fr	item category	Collectibles	noun.quantity	2	minerai couronne	2
 fr	item category	Collectibles	noun.substance	4	sel fond minerai bleu	11
 fr	item category	Collectibles	verb.change	16	sel écaille forme apparaître blanc bleu branche lancer obtenir partir porter pousser saler éclat jaune vert	22
 fr	item category	Collectibles	verb.cognition	7	grotte endroit forme surprise obtenir partir porter	19
-fr	item category	Collectibles	verb.contact	12	grotte sel pur écaille lancer obtenir partir porter pousser ravir saler servir	31
 fr	item category	Collectibles	verb.creation	9	écaille apparaître fabriquer lancer obtenir orner partir porter pousser	11
+fr	item category	Collectibles	verb.emotion	4	adorer briller convoiter ravir	4
 fr	item category	Collectibles	verb.perception	5	sel apparaître briller partir saler	10
 fr	item category	Collectibles	verb.social	12	endroit forme surprise apparaître lancer obtenir partir porter pousser ravir servir éclat	15
-fr	item category	Curry ingredients	adj.all	30	bien doux piquant simple épice banal bouche brillant corriger couleur divers exquis goût grand incomparable marie marier moment mystérieux os parfait subtil sélectionner sûr tropical	34
-fr	item category	Curry ingredients	noun.artifact	19	bien parfum simple ajout assiette bob bouche crème dose forme fruit huile mélange peau queue somme suite taille variété	22
-fr	item category	Curry ingredients	noun.attribute	24	bien douceur piquant épice bouillir commencer couleur démesuré erreur forme influence mijoter moment os pomme pouvoir suite taille texture tomber toucher utiliser valeur variété	28
+fr	item category	Curry ingredients	adj.all	30	bien doux marier piquant simple épice banal bouche brillant corriger couleur divers exquis goût grand incomparable moment mystérieux os parfait subtil sélectionner sûr touche tropical	35
+fr	item category	Curry ingredients	noun.artifact	20	bien parfum simple ajout assiette bob bouche crème dose forme fruit huile mélange peau queue somme suite taille touche variété	23
 fr	item category	Curry ingredients	noun.body	8	assiette bouche forme os peau racine taille œuf	8
-fr	item category	Curry ingredients	noun.communication	15	préparation bouche commencer erreur forme mélange pourquoi pouvoir prestige pâte queue racine suite toucher valeur	16
 fr	item category	Curry ingredients	noun.food	22	parfum épice assiette blé boisson champignon coco crème farine fruit fève goût huile légume mélange noix parfait peau pomme pâte steak œuf	24
-fr	item category	Curry ingredients	noun.plant	12	simple blé champignon coco fruit fève légume noix peau pomme racine œuf	13
+fr	item category	Curry ingredients	noun.plant	13	simple blé champignon coco fruit fève légume noix peau pomme racine touche œuf	14
 fr	item category	Curry ingredients	noun.substance	9	préparation épice couleur huile mélange os peau pâte variété	11
 fr	item category	Curry ingredients	noun.time	9	tant farine finir fois moment queue sûr tomber valeur	10
 fr	item category	Curry ingredients	verb.body	7	parfum agir corriger dose fabriquer huile rendre	8
-fr	item category	Curry ingredients	verb.change	27	apporter épice bouillir champignon commencer corriger couleur crème dose extraire farine finir fondre forme mijoter os pouvoir préparer racine rendre sortir sûr tomber toucher utiliser	29
-fr	item category	Curry ingredients	verb.cognition	15	savoir boisson connaître erreur extraire finir forme goût os préparer rendre repousser sélectionner toucher valeur	16
-fr	item category	Curry ingredients	verb.communication	12	apporter atténuer bouche commencer corriger couleur propager rendre repousser sortir toucher vendre	13
-fr	item category	Curry ingredients	verb.contact	24	apporter bien savoir assiette bouche champignon connaître crème extraire farine fouetter hacher huile peau propager queue racine rendre repousser sortir tomber toucher écraser œuf	27
+fr	item category	Curry ingredients	verb.change	27	apporter épice bouillir champignon commencer corriger couleur crème dose extraire farine finir fondre forme mijoter os pouvoir préparer racine rendre sortir sûr tomber touche utiliser	29
+fr	item category	Curry ingredients	verb.cognition	15	savoir boisson connaître erreur extraire finir forme goût influencer os préparer rendre repousser sélectionner valeur	16
+fr	item category	Curry ingredients	verb.communication	12	apporter atténuer bouche commencer corriger couleur influencer propager rendre repousser sortir vendre	13
+fr	item category	Curry ingredients	verb.contact	24	apporter bien savoir assiette bouche champignon connaître crème extraire farine fouetter hacher huile peau propager queue racine rendre repousser sortir tomber touche écraser œuf	27
 fr	item category	Curry ingredients	verb.creation	10	apporter agir commencer couler couleur extraire fabriquer fruit préparer rendre	11
-fr	item category	Curry ingredients	verb.emotion	6	apporter bien bouillir repousser toucher écraser	8
+fr	item category	Curry ingredients	verb.emotion	5	apporter bien bouillir repousser écraser	7
 fr	item category	Curry ingredients	verb.motion	12	apporter atténuer bouillir commencer couler finir peau propager rendre repousser sortir tomber	13
-fr	item category	Curry ingredients	verb.stative	15	apporter agir commencer finir forme propager racine rendre repousser somme sortir tomber toucher vendre équilibrer	16
-fr	item category	Data cards	noun.act	18	course jouer point relais toucher balle bataille but capture casser cercle changer combat erreur roc saut sprint épreuve	5
+fr	item category	Curry ingredients	verb.possession	8	apporter fondre rendre repousser tomber touche vendre équilibrer	9
+fr	item category	Curry ingredients	verb.stative	14	apporter agir commencer finir forme propager racine rendre repousser somme sortir tomber vendre équilibrer	15
+fr	item category	Data cards	noun.act	17	course jouer point relais toucher balle bataille but capture cercle changer combat erreur roc saut sprint épreuve	5
 fr	item category	Data cards	noun.cognition	9	course point relais toucher but charge erreur réseau épreuve	4
-fr	item category	Data cards	noun.event	13	course gagner jouer point relais temps toucher balle casser erreur saut tomber épreuve	7
-fr	item category	Data cards	verb.communication	9	passer point relais toucher casser charge drapeau neige réseau	4
-fr	item category	Data cards	verb.contact	12	jouer passer point relais toucher balle casser cercle perdre prix réseau tomber	5
-fr	item category	Data cards	verb.motion	12	gagner jouer passer point temps casser cercle changer drapeau roc saut tomber	5
+fr	item category	Data cards	noun.event	12	course gagner jouer point relais temps toucher balle erreur saut tomber épreuve	7
+fr	item category	Data cards	verb.communication	8	passer point relais toucher charge drapeau neige réseau	4
+fr	item category	Data cards	verb.contact	11	jouer passer point relais toucher balle cercle perdre prix réseau tomber	5
 fr	item category	Dex completion	adj.all	22	ambre pierre aile couleur miel riche bas clair dos important jaune mystérieux osseux rouge sauvage sous-marin spécial temps vieux violette étrange haut	29
 fr	item category	Dex completion	noun.artifact	22	pierre aile parfum rassembler volant arbre bas collier coquille dos fragment herbe magasin mâchoire objet oiseau prix sous-marin teinte tour haut nageoire	26
 fr	item category	Dex completion	noun.body	5	pierre crâne dos mâchoire racine	7
@@ -644,97 +636,95 @@ fr	item category	Event items	noun.attribute	17	clé lumière porte bien billet b
 fr	item category	Event items	noun.body	4	cristallin orbe serrure visage	6
 fr	item category	Event items	noun.cognition	26	clé carte lumière beau billet cauchemar chasser chose complexe cristallisation dire exploration idéal ingrédient monde morceau mystique ouvrir pratique reconnaissance sorte sujet terre trouver viande	30
 fr	item category	Event items	noun.communication	28	clé carte dernier lumière permettre roc an application billet charger chose dire entrée lettre montrer morceau offrir reconnaissance roche récit signal spécial suite sujet terre	36
-fr	item category	Event items	noun.event	13	dernier chose destinée dire entrée fête génération morceau occasion ouvrir pratique suite tomber	14
+fr	item category	Event items	noun.event	13	dernier chose dire entrée fête génération morceau occasion ouvrir pratique suite tomber destinée	13
 fr	item category	Event items	noun.group	9	masque chasser fête génération monde suite terre tranche énergie	10
 fr	item category	Event items	noun.location	12	clé arène lumière route sud bien bord domicile fête ouvrir principal terre	20
-fr	item category	Event items	noun.motive	2	lumière signal	3
 fr	item category	Event items	noun.object	16	clé requérir lac roc route cratère cristal cristallisation lune monde morceau nécessaire roche rouge terre tranche	25
-fr	item category	Event items	noun.person	30	clé arène aurore lumière roc an beau cauchemar champion chose date destinée fête garçon idéal indispensable lettre lune légume monstre mystique principal roche rouge sorte	37
-fr	item category	Event items	noun.phenomenon	9	lumière cristallisation destinée fleur lune pratique signal suite énergie	10
+fr	item category	Event items	noun.person	29	clé arène aurore lumière roc an beau cauchemar champion chose fête garçon idéal indispensable lettre lune légume monstre mystique principal roche rouge sorte sujet terre	35
+fr	item category	Event items	noun.phenomenon	9	lumière cristallisation fleur lune pratique signal suite énergie destinée	9
 fr	item category	Event items	noun.plant	5	clé cristallin fleur légume viande	9
 fr	item category	Event items	noun.quantity	4	clé dernier dire produire	8
 fr	item category	Event items	noun.relation	5	dernier lumière sud chose suite	8
-fr	item category	Event items	noun.state	16	requérir lumière billet cauchemar chose destinée dire domicile fleur liberté luxe occasion reconnaissance sujet terre énergie	20
+fr	item category	Event items	noun.state	16	requérir lumière billet cauchemar chose dire domicile fleur liberté luxe occasion reconnaissance sujet terre énergie destinée	19
 fr	item category	Event items	noun.substance	10	arène carte lac roc complexe cristal roche tampon terre turquoise	15
-fr	item category	Event items	noun.time	15	aller aurore dernier an anniversaire date fleur fête génération liberté lune occasion pique-nique tomber vieux	20
+fr	item category	Event items	noun.time	14	aller aurore dernier an anniversaire fleur fête génération liberté lune occasion pique-nique tomber vieux	19
 fr	item category	Event items	verb.body	7	rendre fabriquer offrir plume prendre produire transmettre	8
-fr	item category	Event items	verb.change	21	aller clé carte permettre porte provenir rendre composer dire disparaître encore entrer fleur inscrire laisser ouvrir prendre serrure terre tomber trouver	32
-fr	item category	Event items	verb.cognition	18	aller requérir carte permettre rendre savoir composer date dire entrer inscrire laisser montrer morceau offrir prendre trouver élire	28
-fr	item category	Event items	verb.communication	23	aller requérir permettre rendre charger chose confier demander dire inscrire laisser lune montrer offrir ouvrir prendre produire signal signer sujet transmettre trouver visage	31
+fr	item category	Event items	verb.change	22	aller clé carte permettre porte provenir rendre composer dater dire disparaître encore entrer fleur inscrire laisser ouvrir prendre serrure terre tomber trouver	33
+fr	item category	Event items	verb.cognition	19	aller requérir carte permettre rendre savoir composer dater destiner dire entrer inscrire laisser montrer morceau offrir prendre trouver élire	29
+fr	item category	Event items	verb.communication	24	aller requérir permettre rendre charger chose confier demander destiner dire inscrire laisser lune montrer offrir ouvrir prendre produire signal signer sujet transmettre trouver visage	32
 fr	item category	Event items	verb.competition	14	aller champion chasser entrer montrer ouvrir plume prendre renfermer servir sujet transmettre trouver visage	17
 fr	item category	Event items	verb.contact	33	aller clé requérir masque porte rendre savoir bateau bien bord charger chasser décorer déterrer entrer flûte inscrire morceau ouvrir pain plume prendre produire ramasser serrure	46
-fr	item category	Event items	verb.creation	16	aller carte rendre composer décorer entrer fabriquer inscrire lettre montrer offrir ouvrir prendre produire serrure trouver	21
+fr	item category	Event items	verb.creation	17	aller carte rendre composer destiner décorer entrer fabriquer inscrire lettre montrer offrir ouvrir prendre produire serrure trouver	22
 fr	item category	Event items	verb.motion	20	aller ferry lumière rendre roc bateau chasser confier dire disparaître entrer prendre près roche serrure terre tomber transmettre trouver visage	27
 fr	item category	Event items	verb.perception	15	masque disparaître déterrer entrer inscrire lune montrer offrir ouvrir prendre produire sujet terre trouver visage	16
 fr	item category	Event items	verb.social	23	aller permettre rendre bateau charger chasser décorer entrer fête inscrire laisser lune offrir ouvrir prendre ramasser renfermer servir signer sujet tomber trouver élire	28
-fr	item category	Evolution	adj.all	37	transparent rare couleur divers douteux jaune lumière orange sombre épais beaucoup bleu bouche capable combustible couche coupant drôle dur grand lourd lune léger métal plein	47
-fr	item category	Evolution	noun.artifact	40	écaille dispositif tenue dragon fraise lumière objet abriter appareil armure bleu bloc bouche couche coupant crème fil fond herbe lien lune léger morceau neige nouer	46
-fr	item category	Evolution	noun.location	9	lumière orange sombre abriter bloc couche fond léger œil	11
-fr	item category	Evolution	noun.object	20	écaille dragon orange arc-en-ciel bleu bloc bouche fil fond herbe lune morceau nuage rouge soleil éclat baie feuille ruban étoile	23
-fr	item category	Evolution	noun.person	20	sylphe dragon lumière nuit appareil bleu bouche drôle fabricant herbe lourd lune léger neige rouge soleil sécher type baie étoile	23
+fr	item category	Evolution	adj.all	37	transparent dur rare couleur divers douteux jaune lumière orange sombre épais beaucoup bleu bouche capable combustible couche coupant drôle grand lourd lune léger métal plein	49
+fr	item category	Evolution	noun.location	8	lumière orange sombre abriter bloc couche léger œil	10
+fr	item category	Evolution	noun.object	19	écaille dragon orange arc-en-ciel bleu bloc bouche fil herbe lune morceau nuage rouge soleil éclat baie feuille ruban étoile	22
 fr	item category	Evolution	noun.phenomenon	8	lumière éclair flocon lune neige nuage soleil fleur	9
 fr	item category	Evolution	noun.plant	10	écaille fraise orange herbe verre œuf baie feuille fleur trèfle	13
-fr	item category	Evolution	noun.substance	14	couleur orange bleu bloc boue combustible fond métal neige tissu tourbe verre épice acide	15
-fr	item category	Evolution	verb.contact	21	écaille attraper bloc bouche boue connaître crème enfermer fil herbe marquer morceau métal nouer nuage obtenir plein verre œuf baie feuille	24
-fr	item category	Evolution	verb.motion	9	écaille lumière sembler abriter enfermer léger nuage obtenir feuille	15
+fr	item category	Evolution	noun.substance	13	couleur orange bleu bloc boue combustible métal neige tissu tourbe verre épice acide	14
 fr	item category	Evolution	verb.perception	10	sembler abriter lune parfum soleil verre épice acide feuille œil	8
-fr	item category	Evolution	verb.possession	12	écaille lumière sembler abriter armure attraper briser combustible léger marquer obtenir verre	19
 fr	item category	Evolution	verb.weather	4	lumière neige nuage feuille	4
 fr	item category	Flutes	adj.all	4	bleu fin jaune rouge	10
 fr	item category	Flutes	verb.body	3	réveiller mettre soigner	6
+fr	item category	Flutes	verb.change	6	bleu jaune mettre sortir annuler soigner	12
 fr	item category	Gameplay	adj.all	61	invisible pierre rapidement vite accessoire aller cendre important moment rare rond sonore souterrain volcanique actuel adéquat capable centre choix chromatique compatible critique devoir désert fort	80
-fr	item category	Gameplay	noun.animal	14	cours lunette poudre sceau œuf jeu localisation passer perche pied terre tête épreuve cheveu	18
-fr	item category	Gameplay	noun.body	20	pierre capsule cœur poche salle œil œuf cas centre coiffure lentille lèvre origine partie personne pied porter tête cheveu coupe	26
-fr	item category	Gameplay	noun.communication	83	concours conseil capsule lire partir position programme rond sceau vouloir abonnement appeler article bâtiment cadeau cas catalogue charger choix code commencer contact critique détailler fait	92
-fr	item category	Gameplay	noun.event	27	aventure concours pierre expérience fois rassembler actuel anneau cas contact croissance dessiner déplacement freestyle jeu mesure origine partie peu rencontre rencontrer rouleau saut série tête	38
-fr	item category	Gameplay	noun.group	42	conseil batterie cellule gens poche rassembler salle actuel anneau arrière bâtiment centre choix croissance donnée détailler espèce force foule journal jungle ligne machine mesure neuf	48
+fr	item category	Gameplay	noun.animal	13	cours lunette poudre sceau œuf jeu localisation perche pied terre tête épreuve cheveu	17
+fr	item category	Gameplay	noun.body	20	pierre capsule cœur poche porter salle œil œuf cas centre coiffure lentille lèvre origine partie personne pied tête cheveu coupe	27
+fr	item category	Gameplay	noun.communication	83	concours conseil capsule lire partir porter position programme rond sceau vouloir abonnement appeler article bâtiment cadeau cas catalogue charger choix code commencer contact critique détailler	93
+fr	item category	Gameplay	noun.event	27	aventure concours pierre croissance expérience fois rassembler actuel anneau cas contact dessiner déplacement freestyle jeu mesure origine partie peu rencontre rencontrer rouleau saut série tête	39
+fr	item category	Gameplay	noun.group	42	conseil batterie cellule croissance gens poche rassembler salle actuel anneau arrière bâtiment centre choix donnée détailler espèce force foule journal jungle ligne machine mesure neuf	49
 fr	item category	Gameplay	noun.location	35	pierre cours position rond zone œil arrière atmosphère bord camping centre commencer désert figure jungle ligne localisation nom origine partie perche pied place présence rencontre	39
-fr	item category	Gameplay	noun.object	30	pierre cendre cours cristal requérir rond vouloir anneau atmosphère centre croissance dessiner devoir herbe ligne moteur mécanisme nécessaire paire partie peu placer rocher rouge ruban	37
-fr	item category	Gameplay	noun.person	54	ami conseil pierre ball gens sceau aide assistance bonbon capitaine cas centre contact critique dessiner devoir débutant force garde grâce herbe image importer indispensable jeu	62
-fr	item category	Gameplay	noun.possession	19	cours moment poche abonnement aide cadeau choix devoir espèce journal ligne pension porte prêt rouge réserve terre volume élément	22
+fr	item category	Gameplay	noun.person	52	ami conseil pierre ball gens sceau aide assistance bonbon capitaine cas centre contact critique dessiner devoir débutant force grâce herbe image importer indispensable jeu lecteur	60
+fr	item category	Gameplay	noun.possession	18	cours moment poche abonnement aide cadeau choix devoir espèce journal ligne pension prêt rouge réserve terre volume élément	21
+fr	item category	Gameplay	noun.process	6	croissance stocker transporter déplacement mécanisme émission	9
 fr	item category	Gameplay	noun.shape	12	cœur poche rond anneau bord figure ligne partie roulette terre élément sphère	14
-fr	item category	Gameplay	verb.cognition	44	recevoir aller destiner expérience lire mettre noter partir plante remplir requérir réaliser sceau vouloir appeler apprendre apprécier capturer catalogue connaître contrôler dessiner donner désert détailler	59
-fr	item category	Gameplay	verb.competition	27	battre protéger servir aller mettre participer partir sceau commencer contrôler dessiner donner déposer garder herbe jeu meilleur placer porter prendre présenter rencontrer renfermer sujet tempête	38
-fr	item category	Gameplay	verb.consumption	22	arroser rapidement recevoir servir aller destiner mettre partir remplir requérir aide charger dessiner donner force herbe jeu passer pique-nique porter prendre tenter	37
-fr	item category	Gameplay	verb.creation	38	recevoir aller destiner lire mettre partir remplir réaliser cadeau catalogue commencer constituer créer cuisiner cultiver dessiner devoir donner fabriquer faciliter favoriser force inscrire jeu journal	47
-fr	item category	Gameplay	verb.perception	25	protéger recevoir signaler cacher mettre partir œil anneau bonbon cas clignoter contrôler créer entendre favoriser garder inscrire prendre présenter refléter rencontrer sujet terre voir soigner	34
-fr	item category	Gameplay	verb.social	59	battre protéger recevoir servir aller expérience mettre participer partir ramasser rassembler remplir rouler réaliser transporter aide appeler cadeau capitaine charger commencer constituer contrôler créer cultiver	75
-fr	item category	Gameplay	verb.stative	43	conserver protéger recevoir servir aller lire mettre participer partir rassembler remplir requérir réaliser salle vouloir aide appeler centre commencer constituer contrôler dessiner devoir donner entendre	62
+fr	item category	Gameplay	verb.body	21	recevoir cacher chaussure mettre porter poudre rond émettre aider appeler costume créer devoir donner fabriquer habiller jeu prendre présenter user soigner	29
+fr	item category	Gameplay	verb.cognition	45	recevoir aller destiner expérience garder lire mettre noter partir plante porter remplir requérir réaliser sceau vouloir aider appeler apprendre apprécier capturer catalogue connaître contrôler dessiner	62
+fr	item category	Gameplay	verb.competition	27	battre protéger servir aller garder mettre participer partir porter sceau commencer contrôler dessiner donner déposer herbe jeu meilleur placer prendre présenter rencontrer renfermer sujet tempête	40
+fr	item category	Gameplay	verb.consumption	21	arroser rapidement recevoir servir aller destiner mettre partir porter remplir requérir aide aider charger dessiner donner force herbe jeu pique-nique prendre	37
+fr	item category	Gameplay	verb.contact	62	planter pierre recevoir servir aller cacher capsule mettre partir plante porter ramasser rassembler remplir requérir réaliser sceau transporter vouloir émettre œuf appeler bord capturer charger	88
+fr	item category	Gameplay	verb.creation	36	recevoir aller destiner lire mettre partir porter remplir réaliser cadeau catalogue commencer constituer créer cuisiner cultiver dessiner devoir donner fabriquer faciliter favoriser force inscrire jeu	46
+fr	item category	Gameplay	verb.perception	25	protéger recevoir signaler cacher garder mettre partir œil anneau bonbon cas clignoter contrôler créer entendre favoriser inscrire prendre présenter refléter rencontrer sujet terre voir soigner	35
+fr	item category	Gameplay	verb.social	57	battre protéger recevoir servir aller expérience garder mettre participer partir porter ramasser rassembler remplir rouler réaliser transporter aide aider appeler cadeau capitaine charger commencer constituer	75
+fr	item category	Gameplay	verb.stative	43	conserver protéger recevoir servir aller lire mettre participer partir porter rassembler remplir requérir réaliser salle vouloir aide aider appeler centre commencer constituer contrôler dessiner devoir	63
 fr	item category	Healing	adj.all	6	amer minéral pur baie riche sucré	10
 fr	item category	Healing	adv.all	3	amer pur extrêmement	6
+fr	item category	Healing	noun.artifact	5	eau poudre baie médicament sucré	7
 fr	item category	Healing	noun.attribute	2	amer chocolat	4
 fr	item category	Healing	noun.body	4	amer jus lait racine	8
 fr	item category	Healing	noun.food	7	amer eau jus lait baie chocolat sucré	12
 fr	item category	Healing	verb.change	4	eau lait poudre racine	7
 fr	item category	Healing	verb.perception	2	amer sucré	4
+fr	item category	Held items	noun.state	21	sauvage lichen léger chance lumière place raison sphère baisse cas contact dé loupe manque potentiel statut tempête utilisation énergie endroit priorité	31
 fr	item category	In a pinch	noun.time	4	fois taux premier vitesse	10
-fr	item category	Loot	adj.all	35	rouge pur fin agréable bien colorer cuivre ordinaire os personne protecteur ravissant alors blanc blanchâtre boucle brillant droit encore immémorial important intérieur lettre mille motif	58
+fr	item category	Loot	adj.all	34	rouge pur fin agréable bien colorer cuivre ordinaire os personne protecteur ravissant alors blanc blanchâtre boucle brillant droit encore immémorial important intérieur lettre mille motif	57
 fr	item category	Loot	adv.all	14	pur fin autour bien magnifiquement personne alors complètement droit encore intérieur légèrement peut-être vraiment	26
-fr	item category	Loot	noun.act	17	pur fin bien personne répandre amour chose complètement droit effet plume porter pousser ressort route réduction trouver	28
+fr	item category	Loot	noun.act	16	pur fin bien personne répandre amour chose complètement droit effet plume porter ressort route réduction trouver	27
 fr	item category	Loot	noun.animal	6	autour cuivre morceau coquillage patte plume	9
-fr	item category	Loot	noun.artifact	30	fragment bien capsule gemme image morceau ordinaire ornement parfum sol verre bille blanc bord bouquet chose droit encore feu joyau motif pierre plume pousser ressort	42
-fr	item category	Loot	noun.attribute	31	rouge fin sable atmosphère bien colorer cuivre image morceau ordinaire os répandre tomber vague blanc bord bouquet chose divinité droit effet encore feu pierre pousser	55
-fr	item category	Loot	noun.body	9	capsule os personne région droit oreille patte pierre porter	13
+fr	item category	Loot	noun.artifact	29	fragment bien capsule gemme image morceau ordinaire ornement parfum sol verre bille blanc bord bouquet chose droit encore feu joyau motif pierre plume ressort route	41
+fr	item category	Loot	noun.attribute	30	rouge fin sable atmosphère bien colorer cuivre image morceau ordinaire os répandre tomber vague blanc bord bouquet chose divinité droit effet encore feu pierre ressort	54
 fr	item category	Loot	noun.cognition	21	fin archéologie colorer grain image morceau parfum protecteur région amour chose divinité droit effet motif oreille particulier ressort texture trouver valeur	32
 fr	item category	Loot	noun.communication	23	fragment fin capsule image morceau personne sol blanc boue chose droit effet feu lettre motif particulier patte porter réduction temps ticket valeur couronne	34
 fr	item category	Loot	noun.event	11	fragment fin morceau tomber vague chose feu mille pierre réduction temps	21
-fr	item category	Loot	noun.food	11	grain morceau parfum verre boulette bouquet coquillage divinité grappe joyau bijou	14
+fr	item category	Loot	noun.food	12	grain morceau parfum verre boulette bouquet coquillage divinité grappe joyau pousse bijou	15
 fr	item category	Loot	noun.person	26	rouge pur sable cuivre fan grain image ordinaire personne protecteur vague amour bille blanc chose divinité dresseur joyau lettre oreille particulier patte pierre valeur bijou	46
-fr	item category	Loot	noun.plant	9	pur capsule grain verre bambou grappe oreille pierre couronne	16
+fr	item category	Loot	noun.plant	10	pur capsule grain verre bambou grappe oreille pierre pousse couronne	17
 fr	item category	Loot	noun.possession	7	rouge bien cuivre chose droit réduction valeur	15
 fr	item category	Loot	noun.quantity	11	fragment atmosphère grain région verre amour mille patte pierre valeur couronne	19
 fr	item category	Loot	noun.state	7	fin atmosphère ordinaire région chose effet vase	14
 fr	item category	Loot	noun.time	8	fin personne tomber vague alors blanc temps valeur	14
 fr	item category	Loot	verb.body	8	parfum recevoir arranger plume porter rédiger temps vêtement	10
-fr	item category	Loot	verb.change	18	capsule colorer grain os recevoir tomber verre arrondir blanc encore feu perdre pierre porter pousser rédiger temps trouver	25
+fr	item category	Loot	verb.change	18	capsule colorer grain os recevoir tomber verre arrondir blanc encore feu perdre pierre porter pousse rédiger temps trouver	25
 fr	item category	Loot	verb.cognition	14	morceau os recevoir appartenir connaître considérer patte porter rédiger savoir temps trouver valeur écrire	17
-fr	item category	Loot	verb.communication	11	colorer recevoir répandre arranger chose considérer porter pousser rédiger trouver écrire	14
-fr	item category	Loot	verb.contact	26	pur sable bien capsule cuivre grain morceau recevoir répandre tomber verre bord boucle boue connaître détacher grappe patte perdre pierre plume porter pousser savoir servir	43
-fr	item category	Loot	verb.creation	15	traverser colorer recevoir répandre arranger bille dorer joyau lettre porter pousser rédiger trouver écrire bijou	19
-fr	item category	Loot	verb.motion	10	traverser répandre tomber droit feu patte porter pousser temps trouver	14
+fr	item category	Loot	verb.communication	10	colorer recevoir répandre arranger chose considérer porter rédiger trouver écrire	13
+fr	item category	Loot	verb.contact	25	pur sable bien capsule cuivre grain morceau recevoir répandre tomber verre bord boucle boue connaître détacher grappe patte perdre pierre plume porter savoir servir trouver	42
+fr	item category	Loot	verb.creation	13	traverser colorer recevoir répandre arranger bille joyau lettre porter rédiger trouver écrire bijou	17
+fr	item category	Loot	verb.motion	9	traverser répandre tomber droit feu patte porter temps trouver	13
 fr	item category	Loot	verb.perception	7	traverser parfum recevoir verre considérer perdre trouver	12
-fr	item category	Loot	verb.possession	13	recevoir répandre tomber verre appartenir bord feu lettre perdre porter pousser ticket trouver	17
-fr	item category	Loot	verb.social	10	colorer recevoir tomber détacher porter pousser rédiger servir ticket trouver	13
+fr	item category	Loot	verb.possession	12	recevoir répandre tomber verre appartenir bord feu lettre perdre porter ticket trouver	16
+fr	item category	Loot	verb.social	9	colorer recevoir tomber détacher porter rédiger servir ticket trouver	12
 fr	item category	Loot	verb.stative	13	pur traverser ornement recevoir tomber appartenir chose porter rédiger servir temps trouver éloigner	23
 fr	item category	Mulch	adj.all	7	amateur beaucoup bon moins mûre nouveau soudain	7
 fr	item category	Mulch	adv.all	7	beaucoup bon cependant moins nouveau soudain lentement	6
@@ -745,63 +735,73 @@ fr	item category	Mulch	verb.change	9	adapter arroser assécher combiner donner e
 fr	item category	Mulch	verb.cognition	5	plante adapter donner occuper prix	6
 fr	item category	Mulch	verb.contact	8	plante récolter combiner donner mûre planter prix tomber	10
 fr	item category	Mulch	verb.creation	6	récolter adapter combiner donner occuper provoquer	7
-fr	item category	Mulch	verb.motion	4	assécher donner provoquer tomber	4
 fr	item category	Mulch	verb.possession	8	plante arroser combiner donner eau occuper prix tomber	9
 fr	item category	Mulch	verb.social	5	combiner donner occuper provoquer tomber	5
 fr	item category	Mulch	verb.stative	6	adapter combiner donner fonction occuper tomber	6
 fr	item category	Other	adj.all	4	physique efficace spécial super	11
-fr	item category	Other	verb.contact	2	atteindre planter	4
+fr	item category	Other	noun.substance	2	but défense	3
 fr	item category	Picky healing	verb.perception	4	épicer acide amer sucré	2
-fr	item category	Picnic	noun.act	39	boisson froid laine prêt soin aimer air appeler art attention aventure balle camping chaise chose dernier dessin devoir droit exercice fatigue glisser herbe montrer moyen	42
-fr	item category	Picnic	noun.artifact	61	blason forme laine pc acier armure baguette balle bouteille chaise chose contenu côté cœur dernier dessin devoir doigt drapeau droit eau fanion fil flotter fond	60
-fr	item category	Picnic	noun.attribute	35	forme froid température vrai air attention chose cool côté cœur devoir droit fatigue fortune gros haut image lumière luxe mauve moyen rayure respecter spectre structure	34
-fr	item category	Picnic	noun.cognition	41	forme froid soin température vrai aimer art attention chose ciel contenu côté cœur dessin dire droit exercice fil fond héros idéal image impossible lumière moyen	43
-fr	item category	Picnic	noun.communication	37	forme prêt air an appeler armure art baguette balle chose contenu côté dernier dessin dire drapeau droit fanion fond fragment gros image liquide livre lumière	38
-fr	item category	Picnic	noun.food	22	boisson baguette conserver côté cœur devoir eau flotter fête herbe héros pain parfum pois repas sel vert végétal losange menthe orange rose	19
-fr	item category	Picnic	noun.group	18	forme élève année armure bataillon contenu côté drapeau droit fond fête gens haut livre papier public structure végétal	20
-fr	item category	Picnic	noun.location	14	air camping ciel côté droit fond fête gros haut lumière penser vert vide orange	13
-fr	item category	Picnic	noun.object	14	boisson ciel côté devoir eau fil fond fragment herbe nécessaire pois vert étincelle orange	14
-fr	item category	Picnic	noun.person	36	boisson élève ami an balle chose commandant destinée devoir fortune fête gens glisser herbe héros idéal image indispensable intrus joueur large livre lumière légende nuit	33
-fr	item category	Picnic	noun.plant	11	balle drapeau herbe joueur mauve pois pur végétal menthe orange rose	8
-fr	item category	Picnic	noun.state	26	forme froid prêt température chose contenu destinée devoir dire fatigue fond fortune goutte haut liquide lumière luxe nuit regard respecter sentir taille transporter vide crépuscule	28
-fr	item category	Picnic	verb.cognition	27	boisson finir forme isoler appeler arriver concevoir confondre contenir dire dégager exercice flotter garder illuminer montrer penser porter prendre préparer rappeler remplir respecter savoir sentir	31
-fr	item category	Picnic	verb.communication	31	fournir air appeler arriver attirer chaise chose dire doigt drapeau entreprendre herbe illustrer montrer penser plaindre porter prendre rappeler remarquer remplir respecter ressembler résister salir	32
-fr	item category	Picnic	verb.creation	23	créer concevoir confondre contenir côté devoir dorer drapeau entreprendre illuminer illustrer montrer penser porter prendre préparer remplir schéma tourner tricoter étincelle évoluer modèle	23
-fr	item category	Picnic	verb.emotion	9	soin acier aimer attirer confondre contenu sentir transporter tromper	10
-fr	item category	Picnic	verb.motion	23	finir appeler arriver bondir dire distribuer doigt drapeau droit dégager enfermer flotter fréquent glisser lumière porter prendre rebondir temps tourner transporter vide voler	24
-fr	item category	Picnic	verb.perception	17	créer air cacher couvrir garder montrer parfum penser prendre préparer remarquer respecter sel sentir voler modèle rose	16
-fr	item category	Picnic	verb.possession	22	fournir aimer appeler armure attirer bouteille concevoir conserver couvrir devoir distribuer eau garder glisser lumière porter posséder prendre rappeler stocker voler évoluer	23
-fr	item category	Picnic	verb.social	30	créer forme fournir soin appeler arriver attirer chaise contenir couvrir devoir distribuer entreprendre exercice flotter fréquent fête garder livre plaindre porter prendre préparer remplir respecter	34
+fr	item category	Picnic	adj.all	62	chaud froid magique prêt vrai élève adorable aimer amusant autrement beaucoup contenu cool côté dehors dernier devoir difficile doigt drapeau droit gros haut humain idéal	62
+fr	item category	Picnic	noun.act	39	boisson froid laine prêt soin aimer air appeler art attention aventure balle camping chaise chose dernier dessin devoir droit exercice glisser herbe modèle montrer moyen	43
+fr	item category	Picnic	noun.artifact	63	blason forme laine pc acier armure baguette balle bouteille chaise chose contenu côté cœur dernier dessin devoir doigt drapeau droit eau fanion fil flotter fond	62
+fr	item category	Picnic	noun.attribute	35	forme froid température vrai air attention chose cool côté cœur devoir droit fortune gros haut image lumière luxe mauve moyen orange rayure respecter spectre structure	35
+fr	item category	Picnic	noun.cognition	43	forme froid soin température vrai aimer art attention chose ciel contenu côté cœur dessin dire droit exercice fil fond héros idéal image impossible lumière modèle	46
+fr	item category	Picnic	noun.communication	38	forme prêt air an appeler armure art baguette balle chose contenu côté dernier dessin dire drapeau droit fanion fond fragment gros image liquide livre lumière	39
+fr	item category	Picnic	noun.food	22	boisson baguette conserver côté cœur devoir eau flotter fête herbe héros orange pain parfum pois repas sel vert végétal losange menthe rose	20
+fr	item category	Picnic	noun.group	19	forme élève année armure bataillon contenu côté drapeau droit fond fête gens haut livre papier public structure végétal école	21
+fr	item category	Picnic	noun.location	15	air camping ciel côté dehors droit fond fête gros haut lumière orange penser vert vide	15
+fr	item category	Picnic	noun.object	15	boisson ciel côté devoir eau fil fond fragment herbe nécessaire orange pois touche vert étincelle	16
+fr	item category	Picnic	noun.person	36	boisson élève ami an balle chose commandant devoir fortune fête gens glisser herbe héros idéal image indispensable intrus joueur large livre lumière légende modèle nuit	34
+fr	item category	Picnic	noun.plant	12	balle drapeau herbe joueur mauve orange pois pur touche végétal menthe rose	10
+fr	item category	Picnic	noun.state	24	forme froid prêt température chose contenu devoir dire fond fortune goutte haut liquide lumière luxe nuit regard respecter sentir taille transporter vide crépuscule rose	26
+fr	item category	Picnic	verb.change	42	chaud finir forme fournir isoler vrai air appeler arriver attirer cacher conserver cool devoir dire distribuer drapeau eau entreprendre flotter gens herbe illuminer penser porter	47
+fr	item category	Picnic	verb.cognition	29	boisson finir forme isoler appeler arriver concevoir confondre contenir destiner dire dégager exercice flotter garder illuminer montrer penser porter pratiquer prendre préparer rappeler remplir respecter	33
+fr	item category	Picnic	verb.communication	32	fournir air appeler arriver attirer chaise chose destiner dire doigt drapeau entreprendre herbe illustrer montrer penser plaindre porter prendre rappeler remarquer remplir respecter ressembler résister	33
+fr	item category	Picnic	verb.creation	25	créer concevoir confondre contenir côté destiner devoir dorer drapeau entreprendre illuminer illustrer modèle montrer penser porter pratiquer prendre préparer remplir schéma tourner tricoter étincelle évoluer	26
+fr	item category	Picnic	verb.emotion	10	soin acier aimer attirer confondre contenu fatiguer sentir transporter tromper	11
+fr	item category	Picnic	verb.motion	24	finir appeler arriver bondir dire distribuer doigt drapeau droit dégager enfermer flotter glisser lumière porter pratiquer prendre rebondir temps tourner transporter vide voler école	25
+fr	item category	Picnic	verb.perception	18	créer air cacher couvrir fréquenter garder modèle montrer parfum penser prendre préparer remarquer respecter sel sentir voler rose	18
+fr	item category	Picnic	verb.possession	23	fournir aimer appeler armure attirer bouteille concevoir conserver couvrir devoir distribuer eau garder glisser lumière porter posséder prendre rappeler stocker touche voler évoluer	24
+fr	item category	Picnic	verb.social	32	créer forme fournir soin appeler arriver attirer chaise contenir couvrir devoir distribuer entreprendre exercice flotter fréquenter fête garder livre plaindre porter pratiquer prendre préparer remplir	36
 fr	item category	Picnic	verb.stative	29	finir forme fournir appeler arriver attirer chose conserver contenir couvrir côté devoir dire distribuer montrer penser porter posséder prendre pur rappeler remarquer remplir respecter ressembler	31
-fr	item category	Plot advancement	adj.pert	11	ancestral aromatique essentiel humain mécanique professionnel radio royal scientifique spatial symbolique	11
-fr	item category	Plot advancement	noun.act	48	ferry ascenseur dessiner médicament échanger boutique dent dessin devoir manière masque porter route safari toucher utiliser vendre apparition bois carotte centre chose colère combinaison dernier	73
-fr	item category	Plot advancement	noun.body	24	petit dent porter société amer antre centre chambre corps crâne graine main maman os part plasma poignet poupée région salle système tissu trou œuf	29
+fr	item category	Plot advancement	adj.all	65	bleu bon petit vieux devoir garçon grand génial invisible lumineux lumière manière or rapidement rare amer ancestral aromatique autrefois baie brillant capable centre champion dernier	81
+fr	item category	Plot advancement	adj.pert	12	ancestral aromatique essentiel humain mécanique professionnel radio royal scientifique spatial symbolique éolien	11
+fr	item category	Plot advancement	noun.act	48	ferry ascenseur dessiner médicament échanger boutique dent dessin devoir manière masque route safari toucher utiliser vendre apparition bois carotte centre chose colère combinaison dernier découverte	72
+fr	item category	Plot advancement	noun.body	23	petit dent société amer antre centre chambre corps crâne graine main maman os part plasma poignet poupée région salle système tissu trou œuf	27
 fr	item category	Plot advancement	noun.location	19	site abriter lumière route antre centre fond gare laboratoire main marché peindre porto proximité périphérie région siège source trou	24
-fr	item category	Plot advancement	noun.person	60	importer bleu bon dessiner gardien petit pharmacie vieux beauté copieur devoir femme garçon lumière légume ami attraction baie catcheur centre champion chose cloche colosse destinataire	82
+fr	item category	Plot advancement	noun.person	62	importer bleu bon dessiner gardien petit pharmacie vieux beauté copieur devoir femme garçon lumière or ami attraction baie catcheur centre champion chose cloche colosse destinataire	84
 fr	item category	Plot advancement	noun.shape	11	globe cloche lueur marque part portefeuille périphérie tasse tour trou étoile	12
-fr	item category	Plot advancement	noun.substance	17	bleu bois cacher eau feu fond lac mouchoir neige os oxygène plasma reste roche sceau sol tissu	19
-fr	item category	Plot advancement	verb.competition	26	dessiner agir donner porter prendre remettre servir champion entourer entraîner entrer feu former gare montrer obtenir oiseau participer plume présenter résister sceau sembler sous-marin sujet	34
-fr	item category	Plot advancement	verb.contact	61	ascenseur bateau dessiner cultiver devoir donner masque planter porter prendre remettre requérir servir situer toucher écraser égarer activer baie bois cacher cloche coudre courrier déchaîner	82
-fr	item category	Plot advancement	verb.creation	36	dessiner préparer agir cultiver devoir donner porter prendre situer apparaître coudre créer décorer dérouler entraîner entrer fonctionner force former graine manquer modèle montrer obtenir ouvrage	45
-fr	item category	Plot advancement	verb.perception	29	préparer abriter agir masque prendre soif toucher amer apparaître aromatiser cacher créer détecter entrer exprimer lueur manquer modèle montrer oublier parfum présenter scintiller sembler sentir	36
-fr	item category	Revival	adj.all	6	amer moitié crémeux goût miel total	10
-fr	item category	Revival	adv.all	3	amer moitié également	7
-fr	item category	Revival	noun.artifact	5	herbe médicament max produit total	10
-fr	item category	Revival	noun.cognition	6	amer médicament effet goût produit total	11
-fr	item category	Revival	verb.body	2	médicament soupe	4
-fr	item category	Sandwich ingredients	adj.all	63	aimer aller fin frais idéal incontournable moins nature nombreux petit qualité seul alléchant beaucoup blanc bon capable complet cubique différent distinct divers doux entier fatigue	75
+fr	item category	Plot advancement	noun.substance	18	bleu or bois cacher eau feu fond lac mouchoir neige os oxygène plasma reste roche sceau sol tissu	21
+fr	item category	Plot advancement	verb.body	27	ascenseur médicament réveiller agir devoir prendre cacher costume créer eau former obtenir ouvrage parfum passer plume publier retrouver sembler sentir soigner soleil sourire tasse train	37
+fr	item category	Plot advancement	verb.competition	23	dessiner agir prendre remettre servir champion entourer entraîner entrer feu former gare montrer obtenir oiseau participer plume résister sceau sembler sous-marin sujet train	29
+fr	item category	Plot advancement	verb.contact	59	ascenseur bateau dessiner devoir masque planter prendre remettre requérir servir situer toucher écraser égarer activer baie bois cacher cloche coudre courrier cultiver déchaîner décorer dégager	77
+fr	item category	Plot advancement	verb.creation	35	dessiner préparer agir devoir prendre situer apparaître coudre créer cultiver décorer dérouler entraîner entrer fonctionner force former graine manquer modèle montrer obtenir ouvrage passer peindre	41
+fr	item category	Plot advancement	verb.perception	29	préparer abriter agir masque prendre soif toucher amer apparaître aromatiser cacher créer détecter entrer exprimer lueur manquer modèle montrer oublier parfum présent scintiller sembler sentir	36
+fr	item category	Plot advancement	verb.possession	36	ascenseur importer dessiner échanger abriter devoir lumière prendre remettre situer vendre apprécier contribuer costume détenir eau entrer feu graine livrer main marché obtenir part participer	52
+fr	item category	Plot advancement	verb.social	44	embarquer bateau dessiner préparer échanger agir devoir prendre servir situer toucher utiliser vendre apparaître contribuer créer cultiver décorer détacher détenir entrer fonctionner former livrer main	63
+fr	item category	Revival	adj.all	6	amer moitié crémeux goût miel total	8
+fr	item category	Revival	adv.all	3	amer moitié également	5
+fr	item category	Revival	noun.artifact	4	médicament herbe max total	7
+fr	item category	Revival	noun.cognition	5	médicament amer effet goût total	8
+fr	item category	Revival	verb.body	3	médicament produire soupe	5
+fr	item category	Sandwich ingredients	adj.all	63	aimer aller fin frais idéal incontournable moins nature nombreux petit qualité seul alléchant beaucoup blanc bon capable cubique différent distinct divers doux entier fatigue fort	75
 fr	item category	Sandwich ingredients	adj.pert	6	idéal industriel intérieur tropical vert vif	7
 fr	item category	Sandwich ingredients	adv.all	30	fin légèrement moins petit seul vraiment beaucoup bon contrairement déjà entier facilement façon fort intérieur léger meilleur merveilleusement naturellement notamment plutôt pourtant principalement proche profond	36
-fr	item category	Sandwich ingredients	noun.food	33	parfum poivron saucisse tomate beurre blé conserver corps fromage herbe huile jambon ketchup maintenir morceau mélange oignon parfait plat pomme raisin riz salade sandwich sauce	36
-fr	item category	Sandwich ingredients	noun.plant	11	frais poivron tomate blé fromage herbe oignon pomme riz salade simple	14
-fr	item category	Sandwich ingredients	noun.state	25	fin nature préparation qualité risquer abord caractère effet entier existence faim fatigue façon léger manière note santé sens terre toucher trancher vouloir élément équilibre bouillir	29
-fr	item category	Sandwich ingredients	verb.perception	26	croire masquer mettre parfum partir relever sembler soigner stimuler agir considérer créer faim manquer nez note odeur préparer présenter sens sucre terre toucher trancher épice	35
-fr	item category	Special balls	adj.all	21	rare sauvage sous-marin faible long occasion sombre amical aquatique confortable difficile début grand lourd milieu particulier plutôt pratique rapidement vivre somnolent	30
+fr	item category	Sandwich ingredients	noun.communication	39	fin moins nature offrir partir préparation version abord avantage base blanc bon caractère défense effet empreinte fable façon grimoire importer léger manière morceau mot mélange	46
+fr	item category	Sandwich ingredients	noun.event	9	combiner fin merveille abord faim fonctionner morceau mélange sauce	12
+fr	item category	Sandwich ingredients	noun.food	32	parfum poivron saucisse tomate beurre blé conserver corps fromage herbe huile jambon ketchup maintenir morceau mélange nouille oignon parfait plat pomme raisin riz salade sandwich	36
+fr	item category	Sandwich ingredients	noun.plant	12	frais poivron tomate blé fromage herbe oignon pomme riz salade simple touche	15
+fr	item category	Sandwich ingredients	noun.quantity	18	aimer petit produire seul avantage base beaucoup blé entier mot nez nombre proche sucre touche trace trop âcre	22
+fr	item category	Sandwich ingredients	noun.state	25	fin nature préparation qualité abord bouillir caractère effet entier existence faim fatigue façon léger manière manque note risque risquer santé sens terre vouloir élément équilibre	29
+fr	item category	Sandwich ingredients	noun.substance	13	préparation base défense huile mélange saumure substance sucre terre trace vinaigre élément épice	14
+fr	item category	Sandwich ingredients	verb.perception	25	croire masquer mettre offrir parfum partir produire relever sembler soigner stimuler agir considérer créer faim nez note odeur préparer présenter sens sucre terre épice œil	36
+fr	item category	Special balls	adj.all	21	rare sauvage sombre sous-marin faible long occasion amical aquatique confortable difficile début grand lourd milieu particulier plutôt pratique rapidement vivre somnolent	31
 fr	item category	Special balls	adv.all	11	facilement sauvage assez déjà long autant grand lourd plutôt rapidement vivre	19
 fr	item category	Special balls	noun.event	6	mesure occasion événement début gagner pratique	9
-fr	item category	Special balls	noun.state	13	nuit sauvage endroit insecte mesure occasion événement action amitié milieu pouvoir rêve sac	22
-fr	item category	Special balls	verb.contact	5	sous-marin grotte rendre forêt sac	9
-fr	item category	Special balls	verb.stative	5	endroit rendre apparaître sac vivre	7
+fr	item category	Special balls	noun.state	13	nuit endroit sauvage insecte mesure occasion événement action amitié milieu pouvoir rêve sac	24
+fr	item category	Special balls	noun.time	6	combat nuit sombre occasion début milieu	15
+fr	item category	Special balls	verb.contact	5	grotte sous-marin rendre forêt sac	10
+fr	item category	Special balls	verb.stative	5	endroit rendre apparaître sac vivre	8
 fr	item category	Species-specific	adj.all	23	critique os brillant luisant argent bas cher dur long mystérieux peu solide fin gros jadis jaune normal présent rouge royal énigmatique étrange mauve	42
 fr	item category	Species-specific	noun.animal	6	défense dent écaille jaune poudre royal	11
 fr	item category	Species-specific	noun.artifact	20	défense acier eau argent bas dent gant peu prix écaille booster dôme poudre royal rue résistant épée bouclier montant vitesse	31
@@ -818,78 +818,73 @@ fr	item category	Species-specific	verb.stative	6	vendre porter écaille partir p
 fr	item category	Spelunking	adv.all	7	rapidement court longtemps fort bon là puissant	10
 fr	item category	Spelunking	noun.location	3	sortir sûr là	5
 fr	item category	Spelunking	noun.substance	3	verre solide là	6
+fr	item category	Spelunking	noun.time	5	combat moment longtemps blanc sûr	10
+fr	item category	Spelunking	verb.perception	5	verre note souffler rencontrer sûr	10
 fr	item category	Standard balls	adj.all	13	supérieur grand sûr divers meilleur motif pareil singulier unique étonnant juste semblable ultime	17
 fr	item category	Standard balls	noun.location	3	parc sûr lieu	8
 fr	item category	Standard balls	noun.time	3	supérieur sûr partir	8
 fr	item category	Standard balls	verb.contact	6	parc capsule décorer jeter partir prendre	10
+fr	item category	Stat boosts	adj.all	5	critique cinq défensif seul utilisable	8
 fr	item category	Stat boosts	noun.possession	3	taux perte réduction	6
 fr	item category	Stat boosts	verb.communication	4	critique empêcher point modifier	10
-fr	item category	Status cures	noun.act	8	geler brûlure statut brûler château fin mettre trouver	12
-fr	item category	Status cures	noun.artifact	4	poudre château local pommade	6
-fr	item category	Status cures	noun.attribute	5	amer brûlure empoisonner brûler fin	9
+fr	item category	Status cures	noun.act	8	geler brûlure changement statut brûler château fin trouver	13
+fr	item category	Status cures	noun.artifact	5	poudre changement château local pommade	8
+fr	item category	Status cures	noun.attribute	6	amer brûlure changement empoisonner brûler fin	11
 fr	item category	Status cures	noun.communication	3	statut fin local	4
 fr	item category	Status cures	noun.state	6	brûlure statut brûler fin paralysie somnolence	6
-fr	item category	Status cures	verb.body	9	geler poudre brûlure empoisonner réveiller brûler guérir mettre pommade	16
-fr	item category	Status cures	verb.change	12	geler poudre brûlure empoisonner brûler décongeler dégeler guérir mettre paralyser réchauffer trouver	18
-fr	item category	Training	adv.all	6	sauvage double calme partie premier lointain	8
-fr	item category	Training	noun.artifact	9	pierre point argent double carillon nombre partie premier tenue	18
-fr	item category	Training	noun.attribute	8	pierre point amitié argent aide calme esprit nombre	17
-fr	item category	Training	noun.body	3	pierre partie œuf	7
-fr	item category	Training	noun.cognition	9	évolution point double esprit expérience joie nombre partie endroit	18
-fr	item category	Training	noun.person	7	pierre sauvage amitié double aide esprit partie	15
+fr	item category	Status cures	verb.body	8	geler poudre brûlure empoisonner réveiller brûler guérir pommade	15
+fr	item category	Status cures	verb.change	11	geler poudre brûlure empoisonner brûler décongeler dégeler guérir paralyser réchauffer trouver	17
+fr	item category	Training	noun.artifact	8	pierre point argent carillon nombre partie premier tenue	16
+fr	item category	Training	noun.attribute	7	pierre point amitié argent aide esprit nombre	16
+fr	item category	Training	noun.cognition	8	évolution point esprit expérience joie nombre partie endroit	16
+fr	item category	Training	noun.person	6	pierre sauvage amitié aide esprit partie	13
 fr	item category	Training	noun.possession	3	évolution argent aide	10
-fr	item category	Training	noun.quantity	4	pierre point nombre premier	11
-fr	item category	Training	noun.state	9	sauvage amitié arrêter calme esprit joie partager tenue endroit	11
+fr	item category	Training	noun.state	8	sauvage amitié arrêter esprit joie partager tenue endroit	10
 fr	item category	Training	verb.competition	10	empêcher point repousser sauvage équipe arrêter battre combattre participer endroit	23
 fr	item category	Training	verb.consumption	4	empêcher aide recevoir remplir	9
-fr	item category	Training	verb.contact	14	pierre point repousser activer argent double favoriser arrêter joindre partager recevoir remplir œuf doubler	26
-fr	item category	Training	verb.creation	5	double favoriser joindre recevoir remplir	7
-fr	item category	Training	verb.emotion	6	empêcher repousser activer calme calmer joie	14
-fr	item category	Training	verb.social	13	empêcher favoriser permettre aide arrêter battre expérience partager participer recevoir remplir doubler endroit	18
-fr	item category	Type enhancement	adj.all	27	fin glace pointu sinistre soyeux étrange aimant argent brillant certain combustible dur incassable long louche marier martial métal métallique normal particulier petit peu pierre puissant	33
-fr	item category	Type enhancement	noun.animal	9	insecte bec croc lunette morceau petit pic poudre dragon	9
-fr	item category	Type enhancement	noun.artifact	27	capacité ceinture cuillère glace insecte pellicule acier aimant argent bec croc feu forme gemme goutte louche lunette morceau mouchoir peu pierre plaque poudre roche sol	45
-fr	item category	Type enhancement	noun.body	7	ceinture bec forme graine petit pierre plaque	8
-fr	item category	Type enhancement	noun.substance	14	glace sable acier argent combustible feu gemme mouchoir métal pierre poison poudre roche sol	16
-fr	item category	Type enhancement	verb.communication	3	renforcer glace remplir	18
-fr	item category	Type enhancement	verb.contact	16	ceinture cuillère sable acier argent bec empoisonner graine louche morceau métal paire pierre plante poison remplir	19
-fr	item category	Type enhancement	verb.possession	6	apprécier chaleur combustible feu graine plante	6
+fr	item category	Training	verb.contact	13	pierre point repousser activer argent doubler favoriser arrêter joindre partager recevoir remplir œuf	26
+fr	item category	Training	verb.creation	4	favoriser joindre recevoir remplir	5
+fr	item category	Training	verb.emotion	5	empêcher repousser activer calmer joie	14
+fr	item category	Training	verb.social	13	empêcher doubler favoriser permettre aide arrêter battre expérience partager participer recevoir remplir endroit	20
+fr	item category	Type enhancement	adj.all	26	pointu aimant combustible dur fin glace long petit puissant sinistre somptueux soyeux étrange argent brillant incassable louche marier martial métal métallique normal particulier peu pierre	41
+fr	item category	Type enhancement	noun.artifact	27	capacité aimant bec ceinture croc cuillère glace insecte mouchoir pellicule plaque acier argent feu forme gemme goutte louche lunette morceau peu pierre poudre roche sol	49
+fr	item category	Type enhancement	noun.substance	14	combustible glace mouchoir sable acier argent feu gemme métal pierre poison poudre roche sol	18
+fr	item category	Type enhancement	verb.contact	16	bec ceinture cuillère empoisonner sable acier argent graine louche morceau métal paire pierre plante poison remplir	21
+fr	item category	Type enhancement	verb.possession	6	combustible apprécier chaleur feu graine plante	7
 fr	item category	Unused	adj.pert	4	humain autographe mystique promotionnel	5
-fr	item category	Unused	noun.person	42	arène chaîne destrier dresseur grâce inconnu indispensable queue roi sac symbole amitié capitaine champion cher complet groupe ici influence major membre mine moitié mystique outil	45
 fr	item category	Unused	noun.process	5	fleur fusion période stocker transporter	5
-fr	item pocket	Items	noun.plant	36	poireau amertume blé frais fraise grain lichen orange plant poivron tomate balle bambou branche coco coquille drapeau fromage fève grappe joueur lentille mauve mûre noix	45
+fr	item pocket	Items	noun.plant	37	lichen orange poireau amertume blé frais fraise grain plant poivron tomate balle bambou branche coco coquille drapeau fromage fève grappe joueur lentille mauve mûre noix	48
 fr	item pocket	Mail	adj.all	21	monde aimer bleu froid luxuriant mécanique peu recouvrir rouge solide sous-marin trois vide colorer floral gigantesque magnifique mobile multicolore ravissant voûte	14
 fr	item pocket	Mail	noun.act	15	dessin aimer air champ froid geler herbe mine mécanique parler question remerciement répondre ligne voûte	15
-fr	item pocket	Mail	noun.artifact	19	dessin bleu brique champ charbon courrier herbe mine neige peu sous-marin trois vide acier arche cœur ligne mobile voûte	15
-fr	item pocket	Mail	noun.attribute	14	air bleu champ froid invitation mine peu question rouge bâtir colorer cœur donner ligne	9
+fr	item pocket	Mail	noun.artifact	19	dessin arche bleu brique champ charbon courrier herbe mine neige peu sous-marin trois vide acier cœur ligne mobile voûte	16
+fr	item pocket	Mail	noun.attribute	14	air bleu bâtir champ froid invitation mine peu question rouge colorer cœur donner ligne	10
 fr	item pocket	Mail	noun.cognition	12	dessin monde aimer champ ciel froid mécanique question remerciement colorer cœur ligne	12
 fr	item pocket	Mail	noun.communication	13	dessin air courrier invitation parler peu poser question remerciement répondre conseil ligne mobile	12
 fr	item pocket	Mail	noun.person	7	bleu brique herbe mine neige rouge conseil	6
 fr	item pocket	Mail	noun.state	5	froid remerciement solide vide ligne	4
 fr	item pocket	Mail	noun.substance	6	air bleu charbon neige solide acier	5
-fr	item pocket	Mail	verb.change	11	air bleu geler herbe poser présenter vide bâtir colorer donner suspendre	7
+fr	item pocket	Mail	verb.change	11	air bleu bâtir geler herbe poser présenter vide colorer donner suspendre	8
 fr	item pocket	Mail	verb.communication	14	air champ courrier flamme herbe neige parler poser présenter question répondre éclairer colorer donner	12
 fr	item pocket	Mail	verb.competition	8	champ herbe parler poser présenter sous-marin donner suspendre	6
-fr	item pocket	Mail	verb.contact	14	aimer charbon ciel courrier herbe poser présenter recouvrir sous-marin vide acier bâtir donner suspendre	10
+fr	item pocket	Mail	verb.contact	14	aimer bâtir charbon ciel courrier herbe poser présenter recouvrir sous-marin vide acier donner suspendre	11
 fr	item pocket	Mail	verb.motion	8	geler poser présenter sous-marin traverser vide donner voûte	6
-fr	item pocket	Mail	verb.perception	5	air parler poser présenter traverser	5
-fr	item pocket	Poké Balls	adj.all	33	supérieur grand rare sous-marin amical faible long occasion rapidement sombre sûr aquatique confortable difficile divers début inférieur meilleur milieu motif niveau pareil particulier plutôt pratique	47
+fr	item pocket	Poké Balls	adj.all	33	supérieur grand rare sombre sous-marin amical faible long occasion rapidement sûr aquatique confortable difficile divers début inférieur meilleur milieu motif niveau pareil particulier plutôt pratique	48
 fr	item pocket	Poké Balls	adv.all	13	grand anciennement assez déjà long rapidement assurément autant meilleur plutôt uniquement vivre juste	21
 fr	item pocket	Poké Balls	noun.body	4	sexe action capsule milieu	7
 fr	item pocket	Poké Balls	noun.event	10	concours coup mesure occasion événement début fuir gagner jeter pratique	15
-fr	item pocket	Poké Balls	noun.location	8	parc endroit sombre sûr début lieu milieu tendance	15
+fr	item pocket	Poké Balls	noun.location	8	parc endroit sombre sûr début lieu milieu tendance	17
 fr	item pocket	Poké Balls	noun.possession	5	espèce action gagner ressource réserver	6
-fr	item pocket	Poké Balls	verb.contact	10	parc sous-marin grotte capsule décorer forêt jeter partir prendre sac	17
-fr	item pocket	TMs and HMs	noun.event	41	fuir rotation tremblement fond hasard ouvrir rassembler torrent voyager balayer concentration côté danse durée déplacement feu foudre idée mouvement part piétiner répéter souffle séisme tourbillon	38
-de	item category	All machines	adj.all	130	bezwingbar bekannt empor energiegeladen stählern allerdings außerdem brutal einsetzbar extrem folgend gewaltig kalt leicht mindestens nah platt unbarmherzig unbeliebt unmöglich verheerend vielleicht virtuell vollkommen allmählich	106
+fr	item pocket	Poké Balls	verb.contact	10	parc grotte sous-marin capsule décorer forêt jeter partir prendre sac	18
+fr	item pocket	TMs and HMs	noun.event	40	fuir rotation tremblement décharge fond hasard ouvrir rassembler torrent voyager balayer concentration côté danse durée déplacement feu foudre idée mouvement piétiner répéter souffle séisme tourbillon	39
+fr	shape	Legs	noun.plant	27	liane peau branche arbre pétale spore bourgeon graine racine baie oreille balle barbe fleur gland noix noyau voile amertume caoutchouc corne grappe paume pollen protubérance	121
+de	item category	All machines	adj.all	127	bezwingbar bekannt empor energiegeladen stählern allerdings außerdem brutal einsetzbar extrem folgend gewaltig kalt leicht mindestens nah platt unbarmherzig unbeliebt unmöglich verheerend vielleicht virtuell vollkommen allmählich	104
 de	item category	All machines	noun.cognition	25	fähigkeit kralle art verwirrung feld laden ablenkung aura baum bewegung einfluss hindernis raumzeit richtung stechen vertrauen zufall fall gehirn kopie lockvogel plage rücksicht teil weise	29
-de	item category	All machines	noun.event	23	beben umfeld anzahl bein brand erscheinen geheimnis schwall strudel wiederholung zeitraum fest höhe lichtblitz misserfolg rennen schrei schwung spitze stoß strom verlust vibration	17
 de	item category	All machines	noun.phenomenon	16	folge auswirkung bewegung blut einfluss nebel schwall spannung windstoß wucht elektrizität luftwiderstand schwung strom wasserhose wetter	11
 de	item category	All machines	noun.state	27	verwirrung feld schatten schutz status umfeld ablenkung bewegung brand einfluss erfolg lage rauheit spannung sturm vertrauen widerstand abhängen aufruhr fall fokus plage selbsthypnose spitze stoß	24
 de	item category	All machines	verb.body	18	beben verzerren beeinflussen brechen handeln hypnotisieren strahlen verfallen abhängen agieren atmen betören erneuern erzittern speien täuschen weinen übertragen	15
 de	item category	All machines	verb.contact	60	reizen blockieren surfen verzerren besiegen entführen fressen graben kämpfen laden polieren walzen auslösen auswählen bezwingen brechen dienen eingraben einrichten enden enthalten fegen handeln heimsuchen klappen	58
 de	item category	All machines	verb.emotion	12	reizen hervorrufen aufladen beruhigen bewegen auslösen gefallen irritieren entspannen erzürnen stimulieren weinen	20
-de	item category	All machines	verb.motion	49	beben beenden errichten verringern entführen gehen kommen fegen heimsuchen heizen irritieren klappen kreuzen leisten schließen schwingen spannen stechen stemmen stoppen straucheln stören verfallen verjagen verschwinden	46
+de	item category	All machines	verb.motion	50	beben beenden errichten verringern entführen gehen kommen fegen heimsuchen heizen irritieren klappen kreuzen leisten schließen schwingen spannen stechen stemmen stoppen straucheln stören verfallen verjagen verschwinden	46
 de	item category	All mail	adj.all	15	bezaubernd edel extravagant grün heiß niedlich possierlich rot weit bunt dunkel hübsch massiv riesig stählern	9
 de	item category	All mail	noun.act	3	abbildung farbe streifen	3
 de	item category	All mail	noun.artifact	3	abbildung ziegelstein streifen	3
@@ -901,11 +896,12 @@ de	item category	Apricorn box	adj.all	16	blau unreif appetitanregend frisch gelb
 de	item category	Apricorn box	adv.all	2	frisch irgendwie	4
 de	item category	Bad held items	adj.all	8	langsam schwer anfällig bizarr exotisch immens benommen gewöhnlich	16
 de	item category	Bad held items	noun.cognition	3	schwer fähigkeit initiative	4
-de	item category	Bad held items	verb.change	3	berühren machen senken	9
-de	item category	Bad held items	verb.social	2	berühren machen	6
-de	item category	Bad held items	verb.stative	3	berühren machen bleiben	8
+de	item category	Bad held items	verb.change	3	machen berühren senken	10
+de	item category	Bad held items	verb.creation	2	machen agieren	5
+de	item category	Bad held items	verb.social	2	machen berühren	7
+de	item category	Bad held items	verb.stative	3	machen berühren bleiben	9
 de	item category	Choice	verb.communication	2	stärken erlauben	4
-de	item category	Collectibles	adj.all	22	hübsch selten rein gut schön tief bestimmt blau dafür extrem fremd gering letzter mysteriös rot salzig schmuck seltsam weiß wert gelb grün	33
+de	item category	Collectibles	adj.all	21	hübsch selten rein gut schön tief bestimmt blau extrem fremd gering letzter mysteriös rot salzig schmuck seltsam weiß wert gelb grün	32
 de	item category	Collectibles	noun.act	5	anlegen farbe herstellung schmuck werfen	5
 de	item category	Collectibles	noun.artifact	8	schuppe gut armreif hemd insel relikt schmuck teil	12
 de	item category	Collectibles	noun.object	2	gestein schale	2
@@ -946,7 +942,6 @@ de	item category	Event items	noun.group	6	gericht grund reich stück teil welt	6
 de	item category	Event items	noun.location	6	süden ort city reich route weg	9
 de	item category	Event items	noun.object	5	erde gestein mond stück welt	5
 de	item category	Event items	noun.person	7	bouquet erschaffer junge prof schönheit verfasser professor	6
-de	item category	Event items	verb.cognition	5	aufheben befinden benötigen erhalten kennen	5
 de	item category	Event items	verb.communication	9	aufheben ausdrücken bergen bestehen bitten erhalten ermöglichen platzieren zeigen	9
 de	item category	Event items	verb.contact	7	öffnen aufheben ausdrücken bergen scheinen verlieren verzieren	8
 de	item category	Event items	verb.possession	7	aufdrucken ermöglichen platzieren teilnehmen verlieren vertreiben zeigen	7
@@ -960,14 +955,15 @@ de	item category	Evolution	noun.object	8	drache klumpen menge riss schicht sonne
 de	item category	Evolution	noun.quantity	4	beutel schachtel box kanne	6
 de	item category	Evolution	noun.state	5	gerät haut dunkel schicht loch	9
 de	item category	Flutes	adj.all	3	blau gelb rot	9
-de	item category	Gameplay	adj.all	57	unsichtbar recht schick toll voll automatisch doppelt gerade gewiss hilfreich lang schillernd speziell stilvoll unbekannt wichtig wundervoll absolut aktuell alt bisher bunt dank dazu dort	80
+de	item category	Gameplay	adj.all	55	unsichtbar recht schick toll voll automatisch doppelt gerade gewiss hilfreich lang schillernd speziell stilvoll unbekannt wichtig wundervoll absolut aktuell alt bisher bunt dank dort egal	78
 de	item category	Gameplay	noun.Tops	2	pflanze set	4
 de	item category	Gameplay	noun.artifact	43	gegenstand koffer stein brille etui gerade gießkanne glas kern laden rad set zelle accessoire anzug armreif auswahl band flöte heft hochgeschwindigkeitszug kontaktlinse kunst menge motor	57
 de	item category	Gameplay	noun.attribute	18	belang recht info nutzen spezialität band daten genehmigung heft hoch körper lautstärke macht menge miteinander punkt spektakel zugang	25
 de	item category	Gameplay	noun.body	7	auge kern laden ei gefäß körper sohle	10
-de	item category	Gameplay	noun.cognition	21	gegenstand recht thema doppelt kern laden nutzen ort art auswahl gedächtnis kunst kunststück menge musik prüfung punkt seite selbst zugang zugriff	32
+de	item category	Gameplay	noun.cognition	20	gegenstand recht thema doppelt kern laden nutzen ort art auswahl gedächtnis kunst kunststück menge musik prüfung punkt seite zugang zugriff	31
 de	item category	Gameplay	noun.communication	33	thema aufbewahrung ausweis buch info notizbuch ort sprung tipp art auswahl band dank fahrkarte heft kunst medaille menge musical notiz passwort prüfung punkt schlüsselwort seite	43
 de	item category	Gameplay	noun.group	15	boden kern sprung standort untergrund auswahl band daten dschungel land seite team utensil verlauf hort	19
+de	item category	Gameplay	noun.person	6	person gras kern art fußgänger fuß	9
 de	item category	Gameplay	noun.possession	4	münze nutzen pension tasche	6
 de	item category	Gameplay	noun.quantity	8	sack tüte gefäß keil korb macht sorte tasche	10
 de	item category	Gameplay	noun.relation	2	gegenstand person	6
@@ -977,8 +973,8 @@ de	item category	Gameplay	verb.perception	10	scannen aufnehmen fangen blinken gl
 de	item category	Healing	adj.all	10	vollständig bitter rein still süß gesamt hoch hundertprozentig nährstoffreich medizinisch	19
 de	item category	Healing	adv.all	2	bitter äußerst	4
 de	item category	Healing	noun.food	7	fruchtsaft bitter milch getränk mineralwasser wasser wurzel	18
-de	item category	Held items	noun.act	18	k.o. bleiben flucht fliehen sorgen berührung chance design erzeugung falle hieb hilfe kontakt senkung typ wechselwirkung wirken zahn	34
-de	item category	Held items	noun.artifact	20	brille schrecken lieblingsstück panzer puder band barriere falle feder feld kapsel objekt pulver schild schnee senkung stein vergrößerungsglas würfel zahn	27
+de	item category	Held items	noun.act	18	bleiben flucht fliehen sorgen berührung chance design erzeugung falle hieb hilfe kontakt runde senkung typ wechselwirkung wirken zahn	27
+de	item category	Held items	noun.artifact	21	brille schrecken lieblingsstück panzer puder band barriere falle feder feld kapsel objekt pulver runde schild schnee senkung stein vergrößerungsglas würfel zahn	28
 de	item category	Held items	verb.contact	19	heben verhindern stehen fügen platzen schweben abhalten auslösen berühren dienen durchbohren enthalten entwickeln liegen schlagen stellen verbergen vernebeln verweisen	33
 de	item category	Loot	adj.all	31	rot pur angenehm relativ golden rötlich wunderschön bedeutsam bisher durchsichtig einzeln farbig gar gemein günstig lang leuchtend niedrig normal rau rein rund rätselhaft sorgfältig ursprünglich	50
 de	item category	Loot	noun.act	4	farbe muster mühe schreiben	6
@@ -998,10 +994,10 @@ de	item category	Loot	verb.perception	5	ansehen entdecken erkennen fühlen glän
 de	item category	Loot	verb.possession	8	verbreiten finden einkaufen entdecken entfernen stecken verlieren zahlen	12
 de	item category	Miracle shooter	adj.all	4	effektiv mehrfach sofort wirksam	6
 de	item category	Miracle shooter	adv.all	2	effektiv sofort	3
-de	item category	Mulch	noun.act	4	bleiben anordnung einsatz zutun	5
+de	item category	Mulch	noun.act	5	bleiben anordnung einsatz wucher zutun	6
 de	item category	Mulch	noun.artifact	5	ausbeute anordnung einsatz feld hemd	6
 de	item category	Mulch	noun.communication	3	region anordnung rate	4
-de	item category	Mulch	noun.possession	3	ausbeute einsatz zutun	4
+de	item category	Mulch	noun.possession	4	ausbeute einsatz wucher zutun	5
 de	item category	Mulch	noun.state	4	anordnung fallen feld unverträglichkeit	4
 de	item category	Other	adj.all	2	physisch effektiv	5
 de	item category	PP recovery	adj.all	3	vollständig schwerfällig wild	8
@@ -1010,25 +1006,26 @@ de	item category	PP recovery	noun.attribute	2	punkt angriffspunkt	4
 de	item category	PP recovery	noun.cognition	3	punkt mittel reaktion	6
 de	item category	PP recovery	noun.communication	2	punkt mittel	5
 de	item category	PP recovery	noun.location	2	punkt wild	4
-de	item category	Picnic	noun.artifact	22	essen akademie ding duft finger form garn gerade gericht geschäft klinge linie masche original papier rand rolle schüler stecken wappen zauberstab rüstung	23
+de	item category	Picnic	adj.all	59	gewiss salzhaltig allemal alt anders angenehm automatisch außerdem bestens charakteristisch divers dunkelblau durchweg ebenso echt eigenwillig einmal einzig engmaschig federführend fein festlich gerade gespannt golden	56
+de	item category	Picnic	noun.artifact	23	essen wolle akademie ding duft finger form garn gerade gericht geschäft klinge linie masche original papier rand rolle schüler stecken wappen zauberstab rüstung	25
 de	item category	Picnic	noun.attribute	23	abenteuerlust anlass aussehen charme duft eindruck eleganz fassungsvermögen form gefühl geschäft gesicht hauch hingabe hoch leuchten luxus magie platz ruhe tatendrang beige türkis	21
 de	item category	Picnic	noun.communication	14	abzeichen angebot anklang anlass aufbewahrung bruchstück eindruck gesicht gesichtsausdruck hingucker papier platz spaß kichern	13
 de	item category	Picnic	noun.feeling	6	appetit hingabe lebensfreude ruhe spaß glück	5
 de	item category	Picnic	noun.object	3	portion titan schinden	5
-de	item category	Picnic	noun.substance	6	bruchstück edelstahl hauch regen weiß zubereitung	6
+de	item category	Picnic	noun.substance	7	wolle bruchstück edelstahl hauch regen weiß zubereitung	8
 de	item category	Picnic	verb.body	4	anführen sprudeln versehen kichern	3
 de	item category	Picnic	verb.change	15	mitnehmen abbrennen abnutzen eingießen entstehen füllen kultivieren lösen rosten stören treten veredeln verlangsamen verschmelzen ziehen	16
 de	item category	Picnic	verb.communication	9	führen stapeln abbilden anführen empfehlen fliegen glauben schicken verheißen	10
 de	item category	Picnic	verb.consumption	4	essen benötigen brauchen verstauen	6
 de	item category	Picnic	verb.motion	10	mitnehmen werfen anführen schicken stecken stören transportieren treten wehen ziehen	12
-de	item category	Plot advancement	adj.all	75	drei neu sichtbar zwei altehrwürdig aromatisch blau darauf fantastisch goldig leicht leuchtend licht logo schön selbst seltsam unsichtbar wichtig antik ausreichend beliebig beruhigend biegsam bitter	99
+de	item category	Plot advancement	adj.all	73	drei neu sichtbar zwei altehrwürdig aromatisch blau fantastisch goldig leicht leuchtend licht logo schön seltsam unsichtbar wichtig antik ausreichend beliebig beruhigend biegsam bitter buchstäblich dank	95
 de	item category	Plot advancement	noun.act	27	aufzug fahrt foto zutritt abhandlung bedienung bleiben einsatz entstehen erfüllung erkenntnis fliegen gang hilfe illustration kleben markt mr reise schreiben schädel strafe ton tor versehen	32
 de	item category	Plot advancement	noun.artifact	57	eiland gerät juwel aufzug bord feder form gebiss linse maske medizin päckchen rand supermarkt zeichnung anzug arena bauteil bedienung café ding einsatz fahrstuhl gang geldbörse	79
-de	item category	Plot advancement	noun.cognition	29	klang form gutschein medizin rand schön selbst ding erkenntnis geschmack grund held kern kupon laden melodie name prototyp raum rechnen stoff teil ton vorlage welt	35
+de	item category	Plot advancement	noun.cognition	28	klang form gutschein medizin rand schön ding erkenntnis geschmack grund held kern kupon laden melodie name prototyp raum rechnen stoff teil ton vorlage welt wert	33
 de	item category	Plot advancement	noun.communication	26	klang emblem gutschein logo abhandlung abzeichen briefpost buch dank dunkel eingabe eintrittskarte empfehlungsschreiben erkenntnis fahrkarte grund illustration karte melodie passwort raum schreiben teil ton ursprung	31
 de	item category	Plot advancement	noun.event	13	glocke ankunft aufschlagen aussehen ding erscheinen erschütterung feuer geheimnis seegang ursprung zeichen gestalt	13
 de	item category	Plot advancement	noun.location	8	rand route versteck grün kern markt nähe vergnügungspark	11
-de	item category	Plot advancement	noun.person	22	juwel präsident dame junge selbst wärter bedienung betrachter direktor freund gigant held kern kraft mensch mutter mädchen person personal rüpel schutzpatron schädel	31
+de	item category	Plot advancement	noun.person	21	juwel präsident dame junge wärter bedienung betrachter direktor freund gigant held kern kraft mensch mutter mädchen person personal rüpel schutzpatron schädel	29
 de	item category	Plot advancement	noun.process	6	gebiss entstehen grün härten ursprung zerfall	7
 de	item category	Plot advancement	noun.state	15	gerät durst ehrlichkeit licht aussehen dunkel erfüllung erschütterung kern loch name raum tief zeichen schatten	20
 de	item category	Plot advancement	verb.competition	6	abbrechen aufhalten ausgehen handeln teilnehmen überziehen	6
@@ -1037,22 +1034,21 @@ de	item category	Plot advancement	verb.perception	12	abbilden hören berühren f
 de	item category	Revival	adj.all	4	bitter maximal gesamt medizinisch	7
 de	item category	Revival	noun.cognition	2	medizin geschmack	4
 de	item category	Revival	verb.change	4	erfrischen abrunden stellen wiederherstellen	5
-de	item category	Sandwich ingredients	adj.all	69	anders angeblich charakteristisch groß herrlich klar mild perfekt schlicht alt alternative aromatisch außergewöhnlich außerordentlich bekannt bestimmt cremig dafür davor drastisch dünn eher eigentümlich feurig gewiss	78
+de	item category	Sandwich ingredients	adj.all	67	anders angeblich charakteristisch groß herrlich klar mild perfekt schlicht alt alternative aromatisch außergewöhnlich außerordentlich bekannt bestimmt cremig drastisch dünn eher eigentümlich feurig gewiss gewöhnlich großzügig	76
 de	item category	Sandwich ingredients	noun.act	12	kommen kurs bestehen bissen farbe gericht höhe rolle schmecken stechen wirken zubereitung	14
 de	item category	Sandwich ingredients	noun.artifact	12	komponente konsistenz kurs duft gericht höhe normal rolle speise stück szene zunge	15
 de	item category	Sandwich ingredients	noun.attribute	19	kommen konsistenz duft erschöpfung farbe handeln hauch höhe konzentrat körper popularität recht schlichtheit stück textur vergleich vielzahl vorsicht wissen	21
-de	item category	Sandwich ingredients	noun.cognition	14	komponente kurs variante beweis duft favorit geist kombination recht rolle schön stechen vorsicht wissen	17
-de	item category	Sandwich ingredients	noun.communication	11	bieten ausgleich beweis fußabdruck gerücht hingucker salzgehalt stück szene text zunge	12
+de	item category	Sandwich ingredients	noun.cognition	13	komponente kurs variante duft favorit geist kombination recht rolle schön stechen vorsicht wissen	16
+de	item category	Sandwich ingredients	noun.communication	10	bieten ausgleich fußabdruck gerücht hingucker salzgehalt stück szene text zunge	11
 de	item category	Sandwich ingredients	noun.food	8	gewürz paprika tomate ketchup lake lebensmittel tofu reis	10
 de	item category	Sandwich ingredients	noun.relation	4	komponente perfekt rolle vergleich	6
 de	item category	Sandwich ingredients	noun.state	6	abhängen appetitlosigkeit balance bitterkeit erschöpfung salat	6
 de	item category	Sandwich ingredients	verb.change	23	anregen kommen sättigen vereinen abhängen anbraten ausfallen auslösen einlegen entfalten ergänzen gewinnen kurieren mildern spielen steigen stärken verarbeiten veredeln versetzen verwandeln überzeugen kochen	26
 de	item category	Sandwich ingredients	verb.cognition	13	abhängen abwerfen belegen bilden ergänzen erwarten heben streichen unterscheiden veredeln versetzen wissen überzeugen	13
-de	item category	Sandwich ingredients	verb.communication	15	anregen bieten erfreuen belegen bestehen garantieren nachsagen scheiden streichen stärken unterstreichen verwandeln verzichten zusagen überzeugen	18
+de	item category	Sandwich ingredients	verb.communication	16	anregen bieten erfreuen belegen bestehen beweisen garantieren nachsagen scheiden streichen stärken unterstreichen verwandeln verzichten zusagen überzeugen	19
 de	item category	Sandwich ingredients	verb.consumption	6	erfreuen sättigen abhängen reichen schmecken verspeisen	8
-de	item category	Sandwich ingredients	verb.creation	13	anregen herstellen kommen auslösen einlegen erwarten handeln setzen spielen verursachen wirken zeichnen kochen	15
+de	item category	Sandwich ingredients	verb.creation	14	anregen herstellen kommen auslösen beweisen einlegen erwarten handeln setzen spielen verursachen wirken zeichnen kochen	16
 de	item category	Sandwich ingredients	verb.emotion	6	anregen erfreuen anbraten auslösen lieben verursachen	8
-de	item category	Sandwich ingredients	verb.perception	9	kommen ausfallen duften durchlaufen genießen prickeln verarbeiten wirken würzen	10
 de	item category	Sandwich ingredients	verb.possession	8	bieten abwerfen genügen handeln verdanken versetzen verzichten zusagen	9
 de	item category	Sandwich ingredients	verb.stative	18	gelten kommen abhängen anmuten bestehen bilden ergänzen erwarten existieren genügen hüten mischen reichen verarbeiten wirken zusagen ähneln überlagern	20
 de	item category	Scarves	noun.attribute	4	coolness schönheit anmut stärke	3
@@ -1065,7 +1061,7 @@ de	item category	Species-specific	noun.artifact	10	wasser stahl avenue kugel pul
 de	item category	Species-specific	noun.shape	3	kugel schwert spur	3
 de	item category	Species-specific	noun.substance	3	knochen wasser pulver	10
 de	item category	Spelunking	noun.attribute	2	schutz wahrscheinlichkeit	3
-de	item category	Standard balls	adj.all	6	einzigartig extrem normal nötig selbst überlegen	6
+de	item category	Standard balls	adj.all	5	einzigartig extrem normal nötig überlegen	5
 de	item category	Standard balls	verb.stative	3	ähneln bestechen verbessern	5
 de	item category	Stat boosts	verb.contact	2	verhindern enden	4
 de	item category	Stat boosts	verb.stative	2	verhindern enden	4
@@ -1076,7 +1072,6 @@ de	item category	Status cures	noun.state	3	paralyse vergiftung verbrennung	9
 de	item category	Status cures	verb.change	4	beseitigen einfrieren auftauen machen	7
 de	item category	Status cures	verb.communication	3	wecken aufheben aufwecken	6
 de	item category	Status cures	verb.contact	3	aufheben auftragen verstecken	4
-de	item category	Status cures	verb.creation	4	beseitigen wecken aufwecken machen	8
 de	item category	Training	adj.all	10	wild doppelt erst zutraulich behaglich exotisch schnell spitze wundersam zusätzlich	17
 de	item category	Training	noun.act	7	teilen begegnung stelle entwicklung schutz sorgen spitze	11
 de	item category	Training	noun.artifact	4	punkt stein schutz spitze	8
@@ -1091,10 +1086,10 @@ de	item category	Type enhancement	adj.all	19	scharf voll ausgefallen bestimmt du
 de	item category	Unused	noun.act	15	bestehen beute bündnis fest fusion fähre nachbildung nummer reise sorgen trennung verbindung verständnis werfen zugang	15
 de	item category	Unused	noun.artifact	25	stein accessoire kette koffer ross rute turbo zügel album arena band form gerät kappe kapsel kleidungsstück nachbildung orden sockel verbindung zugang amulett anhänger brille schloss	30
 de	item category	Unused	noun.cognition	12	wesen anerkennung binden form nachbildung nummer regel symbol trennung verbindung verständnis zugang	13
-de	item category	Unused	noun.group	8	ross team volk band blüte bündnis orden verbindung	11
+de	item category	Unused	noun.group	9	ross team volk band blüte bündnis orden reich verbindung	12
 de	item category	Unused	verb.contact	15	enthalten fahren berühren binden handeln legen liegen scheinen stehen tauchen transportieren vereinigen verlieren werfen öffnen	17
 de	item category	Unused	verb.social	12	fahren gehen verfügen anfreunden annehmen benutzen berühren bestehen gewinnen handeln unterschreiben verwenden	15
-de	item category	Unused	verb.stative	11	erscheinen fahren annehmen aussehen berühren bestehen reichen stammen stehen unterschreiben passen	12
+de	item category	Unused	verb.stative	10	erscheinen fahren annehmen aussehen berühren bestehen stammen stehen unterschreiben passen	11
 de	item category	Vitamins	noun.Tops	2	anzahl fähigkeit	9
 de	item category	Vitamins	noun.attribute	4	anzahl fähigkeit anwendung stufe	11
 de	item pocket	Battle Items	adj.all	9	blau gelb effektiv mehrfach rot einmalig möglich sofort wirksam	17
@@ -1102,7 +1097,7 @@ de	item pocket	Battle Items	verb.social	5	heilen verhindern fallen verfügen wir
 de	item pocket	Key Items	noun.communication	60	klang thema aufbewahrung ausweis band eingabe eintrittskarte emblem grund gutschein info logo passwort punkt signal sprung sticker teil tipp ton zeichen zugang abhandlung abzeichen album	84
 de	item pocket	Key Items	noun.person	32	juwel kern prof präsident dame gras rute wärter bedienung betrachter bouquet direktor erschaffer fußgänger gigant held mensch mitglied mutter mädchen personal preis rüpel schnitzer schutzpatron	42
 de	item pocket	Key Items	noun.state	26	kern umgebung aussehen durst ehrlichkeit tag teilnahme zeichen abenteuer auswahl dschungel dunkel erfüllung erschütterung fallen ideal land loch mal raum schuh tief trennung verbindung wahrheit	35
-de	item pocket	Key Items	verb.stative	31	symbolisieren schlafen abbilden aufnehmen aussehen festhalten integrieren reagieren zubereiten anhaben annehmen aufheben bleiben empfangen entstehen erreichen gelten glänzen kritzeln leisten nähen passen stammen unterschreiben verbringen	43
+de	item pocket	Key Items	verb.stative	30	symbolisieren schlafen abbilden aufnehmen aussehen festhalten integrieren reagieren zubereiten anhaben annehmen aufheben bleiben empfangen entstehen erreichen gelten glänzen kritzeln leisten nähen stammen unterschreiben verbringen vergessen	42
 de	item pocket	Mail	adj.all	15	bezaubernd edel extravagant grün heiß niedlich possierlich rot weit bunt dunkel hübsch massiv riesig stählern	9
 de	item pocket	Mail	noun.act	3	abbildung farbe streifen	3
 de	item pocket	Mail	noun.artifact	3	abbildung ziegelstein streifen	3
@@ -1110,24 +1105,23 @@ de	item pocket	Mail	noun.communication	4	abbildung frage tipp dunkel	4
 de	item pocket	Mail	verb.stative	3	beantworten schwingen vorstellen	3
 de	item pocket	Medicine	noun.communication	4	status mittel wurzel anwendung	8
 de	item pocket	Medicine	noun.food	12	fruchtsaft milch wecken essen mineralwasser wasser wurzel eis gebäck keks kräcker wild	23
-de	item pocket	Poké Balls	adj.all	26	behaglich niedrig dunkel effektiv freundlich geeignet lang mysteriös schwach selten wohltuend dann eigen einzigartig extrem normal nötig plötzlich selbst sofort wirkungsvoll zunehmend zutraulich überlegen eher	38
+de	item pocket	Poké Balls	adj.all	25	behaglich niedrig dunkel effektiv freundlich geeignet lang mysteriös schwach selten wohltuend dann eigen einzigartig extrem normal nötig plötzlich sofort wirkungsvoll zunehmend zutraulich überlegen eher schläfrig	37
 de	item pocket	Poké Balls	noun.attribute	8	level dunkel geschlecht sympathie einsatz extrem punkt vergleich	13
 de	item pocket	Poké Balls	noun.communication	7	fang art dunkel ort sympathie handlung punkt	13
 de	item pocket	Poké Balls	noun.state	2	dunkel ereignis	4
 de	item pocket	Poké Balls	verb.communication	8	garantieren veranlassen dauern ausführen bemerken einsatz herumwüten weglaufen	13
 de	item pocket	Poké Balls	verb.motion	4	werfen dauern hängen weglaufen	7
-de	item pocket	TMs and HMs	adj.all	130	bezwingbar bekannt empor energiegeladen stählern allerdings außerdem brutal einsetzbar extrem folgend gewaltig kalt leicht mindestens nah platt unbarmherzig unbeliebt unmöglich verheerend vielleicht virtuell vollkommen allmählich	106
+de	item pocket	TMs and HMs	adj.all	127	bezwingbar bekannt empor energiegeladen stählern allerdings außerdem brutal einsetzbar extrem folgend gewaltig kalt leicht mindestens nah platt unbarmherzig unbeliebt unmöglich verheerend vielleicht virtuell vollkommen allmählich	104
 de	item pocket	TMs and HMs	noun.cognition	25	fähigkeit kralle art verwirrung feld laden ablenkung aura baum bewegung einfluss hindernis raumzeit richtung stechen vertrauen zufall fall gehirn kopie lockvogel plage rücksicht teil weise	29
-de	item pocket	TMs and HMs	noun.event	23	beben umfeld anzahl bein brand erscheinen geheimnis schwall strudel wiederholung zeitraum fest höhe lichtblitz misserfolg rennen schrei schwung spitze stoß strom verlust vibration	17
 de	item pocket	TMs and HMs	noun.phenomenon	16	folge auswirkung bewegung blut einfluss nebel schwall spannung windstoß wucht elektrizität luftwiderstand schwung strom wasserhose wetter	11
 de	item pocket	TMs and HMs	noun.state	27	verwirrung feld schatten schutz status umfeld ablenkung bewegung brand einfluss erfolg lage rauheit spannung sturm vertrauen widerstand abhängen aufruhr fall fokus plage selbsthypnose spitze stoß	24
 de	item pocket	TMs and HMs	verb.body	18	beben verzerren beeinflussen brechen handeln hypnotisieren strahlen verfallen abhängen agieren atmen betören erneuern erzittern speien täuschen weinen übertragen	15
 de	item pocket	TMs and HMs	verb.contact	60	reizen blockieren surfen verzerren besiegen entführen fressen graben kämpfen laden polieren walzen auslösen auswählen bezwingen brechen dienen eingraben einrichten enden enthalten fegen handeln heimsuchen klappen	58
 de	item pocket	TMs and HMs	verb.emotion	12	reizen hervorrufen aufladen beruhigen bewegen auslösen gefallen irritieren entspannen erzürnen stimulieren weinen	20
-de	item pocket	TMs and HMs	verb.motion	49	beben beenden errichten verringern entführen gehen kommen fegen heimsuchen heizen irritieren klappen kreuzen leisten schließen schwingen spannen stechen stemmen stoppen straucheln stören verfallen verjagen verschwinden	46
+de	item pocket	TMs and HMs	verb.motion	50	beben beenden errichten verringern entführen gehen kommen fegen heimsuchen heizen irritieren klappen kreuzen leisten schließen schwingen spannen stechen stemmen stoppen straucheln stören verfallen verjagen verschwinden	46
 de	damage class	physical	noun.body	14	ei extremität hammer bein maul wange zapfen brustkorb busch gliedmaße hinterteil unterarm vorderarm wurzel	24
 de	damage class	status	verb.body	25	übertragen atmen betören fallen handeln täuschen weinen abhängen bedecken brüllen heulen lachen ruhen agieren ausstrecken gähnen herabsetzen mitmachen quälen reagieren schlummern starren verfallen zerbrechen hypnotisieren	46
-de	damage class	status	verb.communication	55	beenden locken wunsch übertragen singen besitzen bündeln entspannen gewährleisten täuschen weinen wählen annehmen brüllen fliegen fordern heulen rufen schießen schmeicheln spinnen zurücksetzen anspornen aufwecken befehlen	99
+de	damage class	status	verb.communication	55	beenden locken wunsch übertragen singen besitzen bündeln entspannen täuschen weinen wählen annehmen brüllen fliegen fordern gewährleisten heulen rufen schießen schmeicheln spinnen zurücksetzen anspornen aufwecken befehlen	98
 de	damage class	status	verb.emotion	14	stimulieren entspannen erschrecken weinen brüllen einschüchtern erzürnen aktivieren anspornen beruhigen hervorrufen irritieren quälen ängstigen	27
 de	damage class	status	verb.perception	22	ansehen funktionieren spannen verbergen annullieren besuchen blinken brennen fassen läuten zurückwerfen anstarren auftauchen entdecken erkennen erwischen fangen fühlen hervorrufen kratzen manipulieren reflektieren	37
 de	colour	Pink	noun.feeling	28	schmerz angst liebe scheu durst erschrecken gedanke idee ruhe appetit fröhlichkeit furcht leiden nachdenken schrecken spaß spitze empfindsamkeit gemüt glücksgefühl hang heimweh hingabe inspiration problem	63
