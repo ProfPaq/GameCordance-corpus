@@ -86,7 +86,7 @@ def apply(lang, text, toks, forms, fixes, also, lem):
             pos = pos or SP.positions(text, toks)
             if pos[i] and text[:pos[i][0]].rstrip().endswith('°'): _set(i, 'celsius', 'degree', forms, fixes, also)
         elif t[1] in ENDING[lang] and t[0] == t[1] and forms[i] and i not in fixes: _set(i, '', 'placeholder', forms, fixes, also)
-    hit = [None if t[2] or fixes.get(i) not in (None, 'drawn-out', 'plural') else _sound(lang, t[1]) for i, t in enumerate(toks)]
+    hit = [None if t[2] or fixes.get(i) not in (None, 'drawn-out', 'plural', 'line') else _sound(lang, t[1]) for i, t in enumerate(toks)]
     if not any(hit): return
     pos = pos or SP.positions(text, toks)
     segs, cur = [], []

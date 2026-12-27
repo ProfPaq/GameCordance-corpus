@@ -21,7 +21,7 @@ import os, re, csv, gzip, sys
 def _s(x): return frozenset(x.split())
 DET_M = _s('un du au ce cet quel aucun nul certain'); DET_F = _s('une cette sa ma ta quelle aucune nulle certaine')
 DET_P = _s('des aux ces ses mes tes nos vos leurs quels quelles quelques plusieurs certains certaines divers diverses deux trois quatre cinq six sept huit neuf dix vingt cent cents mille tous toutes')
-DET_S = _s('son mon ton notre votre chaque quelque tout toute')
+DET_S = _s('son mon ton notre votre not vot chaque quelque tout toute')
 DET = DET_M | DET_F | DET_P | DET_S
 CLIT = _s('le la l les leur')
 SUBJ = _s('je j tu t il elle on ils elles ça cela ceci qui ne n me m te se s y nous vous lui i')
@@ -42,10 +42,23 @@ ADV = _s('pas plus bien jamais déjà enfin toujours vraiment encore rien trop b
 ETRE = _s('suis es est sommes êtes sont étais était étions étiez étaient serai seras sera serons serez seront serais serait seraient sois soit soient soyez être été fut semble semblent paraît parait reste devient deviens devenir devenu devenue rend rends rendre')
 AUX = _s('ai as a avons avez ont avais avait avions aviez avaient aurai auras aura aurons aurez auront aurais aurait auraient aie aies ait ayons ayez aient avoir ayant')
 VERBS = _s('fait dit font faites faut veut peut doit va vont met mis prend pris')
-OBJD = _s('le la l les un une des son sa ses mon ma mes ton ta tes notre nos votre vos leur leurs ce cet cette ces ça cela moi toi chaque quelques plusieurs tout tous toute toutes deux trois quatre')
+OBJD = _s('le la l les un une des son sa ses mon ma mes ton ta tes notre nos votre vos leur leurs ce cet cette ces ça cela moi toi chaque quelques plusieurs tout tous toute toutes deux trois quatre celui celle ceux celles')
 PREPV = _s('à au aux en sur avec par dans vers contre pour sans comme')
 OBJV = OBJD - {'des'} | PREPV | _s('y jusqu bien pas donc plus vite toujours encore que qu si nous vous ici là droit quand lorsqu lorsque dessus dessous autour rapidement')
-APPOSED = {('temps', 'limite'), ('date', 'limite'), ('dates', 'limite'), ('heure', 'limite'), ('âge', 'limite'), ('vitesse', 'limite'), ('cas', 'limite'), ('question', 'piège'), ('capacité', 'piège'), ('capacités', 'piège'), ('questions', 'piège'), ('écran', 'titre'), ('poids', 'plume'), ('fin', 'fond'), ('m', 'dame')}
+APPOSED = {('temps', 'limite'), ('date', 'limite'), ('dates', 'limite'), ('heure', 'limite'), ('âge', 'limite'), ('vitesse', 'limite'), ('cas', 'limite'), ('question', 'piège'), ('capacité', 'piège'), ('capacités', 'piège'), ('questions', 'piège'), ('écran', 'titre'), ('poids', 'plume'), ('fin', 'fond'), ('m', 'dame'), ('invité', 'surprise'), ('invités', 'surprise'), ('invités', 'surprises'), ('forfait', 'coupe'),
+           ('menu', 'entrée'), ('mode', 'combat'), ('blanc', 'neige'), ('blanche', 'neige')}
+# nouns in a fixed phrase, by the word before them: tenir compte, tirer parti, prendre part, porter atteinte, laisser libre cours, en bonne et due forme
+_TENIR = _s('tenir tiens tient tenons tenez tiennent tenais tenait tenaient tenu tenue tenus tenant tienne tiennes tiendrai tiendra tiendrez tiendrons tiendront tiendrait '
+            'rendre rends rend rendons rendez rendent rendais rendait rendaient rendu rendue rendus rendues rendant rende rendes rendra rendrai rendras rendrez rendront rendrait')
+FIXED = {'compte': _TENIR, 'parti': _s('tirer tire tires tirent tirez tirons tirait tirant tiré tirera tireras tirerait meilleur'), 'atteinte': _s('porter porte portent portez portait portant porté'),
+         'part': _s('prendre prenant prends prend prennent prenez prenons prenait prenne prennes pris prise'), 'cours': _s('libre'), 'figure': _s('pâle'), 'forme': _s('due'), 'envie': _s('donné'), 'méprise': _s('eu')}
+# adjectives that stand before their noun (un chouette combat, de futurs combats); they are nouns as well, or rare
+QUAL = _s('''chouette chouettes faible faibles fidèle fidèles précédent précédente précédents précédentes futur future futurs futures élégant élégante élégants élégantes fol folle folles heureux heureuse heureuses
+généreux généreuse ardent ardente ardents ardentes dur durs rude rudes cruel cruelle cruels cruelles amère lumineuse périlleuse périlleuses difficiles formidables brûlants brûlantes admirable admirables extra
+libre éventuel éventuelle éventuels éventuelles exceptionnel exceptionnelle multiples innombrables''')
+LASTS = _s('dernier dernière derniers dernières premier première premiers premières autre autres même mêmes seul seule vieux vieille jeune jeunes plat')          # ce dernier attaque: a subject of its own
+NAMED = _s('appelé appelée appelés appelées nommé nommée baptisé baptisée intitulé intitulée')
+LINKV = _s('au aux avec sans sur par en pendant avant lors dans contre désormais beaucoup quiconque si à vers jusqu parfois souvent toujours longtemps rapidement frénétiquement')
 HERE = os.path.dirname(os.path.abspath(__file__))
 _NONE = {'n': frozenset(), 'a': frozenset(), 'v': frozenset(), 'k': False, 'W': False}
 _IC = {}
@@ -59,8 +72,10 @@ def _load():
     with open(os.path.join(HERE, 'inputs', 'readings_fr.tsv'), encoding='utf-8') as f:
         for r in csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE):
             if r['usual']: DFLT[r['form']] = r['usual']; SHARE[r['form']] = float(r['verb_share'])
-            if r['applied'] == 'yes': FORMS[r['form']] = {'n': r['noun'], 'a': r['adjective'], 'v': r['verb']}
-DFLT, SHARE, FORMS = {}, {}, {}      # the usual reading; the verb's share in the contexts that decide; form -> dictionary form per reading
+            (FORMS if r['applied'] == 'yes' else RARE)[r['form']] = {'n': r['noun'], 'a': r['adjective'], 'v': r['verb']}
+    for w in NOT_RARE: RARE.pop(w, None)
+DFLT, SHARE, FORMS, RARE = {}, {}, {}, {}      # the usual reading; the verb's share in the contexts that decide; form -> dictionary form per reading; the same for rare()
+NOT_RARE = _s('cuite cuites peigne peignes sus estes transit')      # cuite is a form of cuire, peigne of peindre as well; sus aux voleurs; sic transit
 def info(w): return _IC.get(w, _NONE)
 def prev(toks, mark, i): return toks[i - 1][1] if i > 0 and not mark[i] else ''
 def fits(G, d):
@@ -71,6 +86,18 @@ def fits(G, d):
     if d == 'les' or d in DET_P: return any('p' in g or 's' not in g for g in G)
     if d in ('l', 'leur') or d in DET_S: return any('p' not in g for g in G)
     return True
+def before_noun(p, p2):
+    """an adjective that stands before its noun: grand, septième; chouette, faible only after a determiner or de, or at the start"""
+    return p in ADJ or len(p) > 5 and p.endswith(('ième', 'ièmes')) or p in QUAL and (p2 in DET or p2 in PREP or p2 in ('', 'le', 'la', 'les', 'l', 'et', 'ô'))
+def said(toks, mark, i):
+    """does the clause before i hold a verb of its own (Il recule et attaque avec ...)?"""
+    j = i - 1
+    while j >= 0:
+        w = toks[j][1]; e = info(w)
+        if w in ETRE or w in AUX or w in VERBS or third(e['v']) and not e['n'] and not e['a']: return True
+        if mark[j] >= 2: return False
+        j -= 1
+    return False
 def third(V): return any('3' in t or t.startswith('Y') and '1' not in t for t in V)
 def second_only(V): return bool(V) and not any('1' in t or '3' in t or t.startswith('Y') for t in V)
 def first_only(V): return bool(V) and all('1' in t and 'p' in t for t in V)
@@ -90,7 +117,8 @@ def cls(toks, mark, j, depth):
     if K: return 'part'
     if A: return 'adj'
     return 'noun' if N else 'other'
-_ORDINAL = re.compile(r'[ivxlc]+(?:e|è?me|er|re)$')               # la iiie partie
+_ORDINAL = re.compile(r'(?!(?:Le|Ce)$)[IVXLC]+(?:e|è?me|er|re)$')        # la IIIe partie; on the spelling as written (le, ce, ville, livre are no numerals)
+def ordinal(toks, mark, i): return i > 0 and not mark[i] and bool(_ORDINAL.match(toks[i - 1][0]))
 BARE = _s('partie prise vue portée surprise tenue entrée marché mise couvert')      # faire partie, avoir vue sur, à portée: nouns without an article
 STAY = _s('mort morte morts mortes passé marié mariée mariés écrits chéris')               # l'an passé, feuilles mortes: the adjective, not the verb
 FAIRE = _s('faire fais fait faisons faites font faisais faisait faisaient faisions fit firent fera feras ferai ferez feront ferait feraient fasse fasses fassent faisant')
@@ -99,12 +127,13 @@ def participle(raw, toks, i, mark, e, d, depth):
     p = prev(toks, mark, i); p2 = prev(toks, mark, i - 1) if p else ''; n = len(toks)
     nx = toks[i + 1][1] if i + 1 < n and not mark[i + 1] else ''
     G = e['n'] or e['a']
-    if mark[i] == 3 or _ORDINAL.match(p): return 'n'
+    if mark[i] == 3 or ordinal(toks, mark, i): return 'n'
     if raw in ('partie', 'parties') and p not in DET and any(toks[j][1] in FAIRE and not any(mark[j + 1:i + 1]) for j in range(max(0, i - 4), i)): return 'n'      # fait aussi partie
     j, k = i - 1, 0
     while j >= 0 and k < 3 and not mark[j + 1] and toks[j][1] in ADV and toks[j][1] not in AUX | ETRE: j -= 1; k += 1
     if j >= 0 and p and not any(mark[j + 1:i + 1]) and toks[j][1] in AUX | ETRE: return 'v'
     if p == 'comme' and raw in ('promis', 'dit', 'convenu', 'prévu'): return 'v'
+    if raw == 'couvert' and nx in ('de', 'd', 'par') and p not in DET and p not in ('le', 'à'): return 'v'
     if p in ('d', 'de') and (p2 in ('a', 'avait', 'quelque', 'chose', 'rien') or p2 == 'plus' and nx == ''): return 'v'
     if p == 'en' and p2 in SUBJ: return 'v'
     if p in PREP or p == 'en': return 'n'
@@ -113,7 +142,9 @@ def participle(raw, toks, i, mark, e, d, depth):
         if p in CLIT and q in SUBJ - {'nous', 'vous', 'elle', 'elles', 'lui'}: return 'v'
         return 'n' if fits(G, p) else 'v'
     if p in ADJ:
-        q = prev(toks, mark, i - 1)
+        j = i - 1
+        while j > 0 and not mark[j] and toks[j - 1][1] in ADJ | DEGREE: j -= 1
+        q = prev(toks, mark, j)
         if q in DET or q in CLIT or q in PREP or not q: return 'n'
         return 'v' if nx == 'par' else 'n' if d != 'v' else 'v'
     if p in SUBJ: return 'v'
@@ -125,7 +156,7 @@ def participle(raw, toks, i, mark, e, d, depth):
     while j > 0 and not mark[j] and cls(toks, mark, j, 3) == 'adv': j -= 1
     c = cls(toks, mark, j, depth)
     if c in ('adj', 'nadj') and j == i - 1 and (p2 in DET or p2 in CLIT or p2 in PREP) and fits(G, p2): return 'n'      # une écrasante défaite
-    if c in ('noun', 'name', 'adj', 'part', 'nadj', 'adv'): return 'n' if raw in STAY else 'v'
+    if c in ('noun', 'name', 'adj', 'part', 'nadj', 'adv'): return 'n' if raw in STAY and not (raw in ('passé', 'écrits') and (nx in PREP or nx in ('en', 'au', 'aux', 'du', 'ensemble', 'loin'))) else 'v'
     if c == 'verb': return 'n' if raw in BARE or raw in STAY else 'v' if d == 'v' else d
     return d
 def reading(raw, toks, i, mark, depth=0):
@@ -136,16 +167,27 @@ def reading(raw, toks, i, mark, depth=0):
     noun = 'n' if G else 'a'
     verb_ok = third(V)
     if mark[i] == 3 and G: return 'n'                                             # after a number: 5 minutes
-    if (p, raw) in APPOSED: return 'n'
+    if (p, raw) in APPOSED or p in FIXED.get(raw, ()) or p in NAMED and G and not mark[i]: return 'n'
     if p == raw: return reading(raw, toks, i - 1, mark, depth + 1) if depth < 4 else d
     if e['k']: return participle(raw, toks, i, mark, e, d, depth)
     if first_only(V):                                                             # rayons, savons, avions: the verb with nous only
         return 'v' if p in ('nous', 'ne', 'n', 'moi') or not p and nx in OBJD and d == 'v' or any(toks[j][1] == 'nous' for j in range(max(0, i - 6), i)) and p not in DET and p not in PREP and p not in ADJ and p not in ('les', 'leurs') else noun
     if second_only(V) and p not in SUBJ and p not in CLIT and p != 'en':          # portes, places: the verb with tu only
         return 'v' if any(toks[j][1] in ('tu', 't') for j in range(max(0, i - 8), i)) and not (p in DET or p in PREP or p in ADJ) and (p in ('et', 'ou') or nx in OBJD) else noun
+    if raw in ('envie', 'limite') and p in DEGREE | {'grave', 'super'}: return 'n'              # j'ai très envie, un peu limite
+    if raw in ('dure', 'durent', 'dura') and i + 1 < n and mark[i + 1] == 3: return 'v'         # dure 5 minutes
+    if raw == 'dure' and nx in ('au', 'comme') and p not in SUBJ: return 'a'
+    if raw == 'cloche' and p == 'chose': return 'v'
+    if p == 'un' and p2 == 'quelqu' and verb_ok: return 'v'                       # quelqu'un porte
+    if p == 'te' and p2 == 'c': p, p2 = 'cette', ''                               # c'te porte
+    if raw == 'continue' and nx in ('de', 'd', 'à') and i + 2 < n and (info(toks[i + 2][1])['W'] or toks[i + 2][1] in ('me', 'm', 'te', 't', 'se', 's', 'nous', 'vous', 'y', 'le', 'la', 'les')): return 'v'
+    if raw in ('prête', 'prêtes') and nx in ('à', 'pour') and p not in SUBJ and p not in CLIT: return 'a'
+    if raw in ('présente', 'présentes') and p and nx in ('dans', 'en', 'sur', 'parmi', 'chez', 'à', 'au', 'aux') and p not in SUBJ and p not in CLIT and not toks[i - 1][0][:1].isupper(): return 'a'      # l'eau présente dans l'air
+    if raw == 'aide' and p == 'l' and p2 != 'de' and nx == 'à' and i + 2 < n and info(toks[i + 2][1])['W']: return 'v'      # sa queue l'aide à nager
+    if p == 'fort' and A and nx not in OBJD: return 'a'
     if raw == 'apparente': return 'v' if p in ('s', 'se', 'm', 'me', 't', 'te') else 'a'
     if A and nx and nx not in OBJD and p not in SUBJ and p not in CLIT and raw in ('court', 'courts', 'double', 'doubles', 'célèbre', 'célèbres', 'brave', 'braves') and info(nx)['n'] and not info(nx)['v'] | info(nx)['a'] and nx not in PREP: return 'a'
-    if _ORDINAL.match(p) and G: return 'n'
+    if G and ordinal(toks, mark, i): return 'n'
     if A and p in ETRE | DEGREE and not (p in DEGREE and nx in OBJD and p2 not in ETRE): return 'a'
     if d != 'a' and (not p or p in ('et', 'ou', 'mais', 'puis') or p in THEN) and nx in ('de', 'd') and verb_ok and i + 2 < n and not mark[i + 2]:
         q = toks[i + 2][1]; eq = info(q)
@@ -160,36 +202,44 @@ def reading(raw, toks, i, mark, depth=0):
         j = i - 1
         while j > 0 and not mark[j] and toks[j - 1][1] in CLIT: j -= 1
         q = prev(toks, mark, j)
-        if q in ('ça', 'cela', 'ceci') and d == 'n' and fits(G, p): return 'n'
+        if q in ('ça', 'cela', 'ceci') and fits(G, p) and prev(toks, mark, j - 1) in ('est', 'c', 'était', 'sera', 'serait', 'appelle', 'appeler', 'appelles', 'appelait'): return 'n'      # c'est ça le sens de la vie
         if q in ('nous', 'vous', 'elle', 'elles', 'lui') and j > 0 and prev(toks, mark, j - 1) in PREP and d != 'v': q = ''
         if q in SUBJ2 or j < i - 1: return 'v'
         if q in ('et', 'puis') and sh >= .9 and nx: return 'v'
         if not G: return 'a' if d == 'a' and fits(A, p) or raw == 'tienne' else 'v'
-        if not fits(G, p): return 'a' if A and fits(A, p) and nx else 'v'
+        if not fits(G, p) and s.isupper() and len(s) > 1 and j == i - 1 and mark[j] == 2: return noun      # LE MARCHE AUX CT: an article, and capitals without accents
+        if not fits(G, p): return 'a' if A and fits(A, p) and nx and raw != 'classe' else 'v'
+        if p == 'leur' and p2 == 'tout': return 'n'
         if p == 'leur' and nx in OBJD and d == 'v': return 'v'
         return 'n'
     if p == 'en': return 'v' if (p2 in SUBJ or p2 in CLIT) and not (d == 'n' and p2 in ('ça', 'cela', 'ceci')) else noun
     if p in SUBJ:
-        if p in ('nous', 'vous', 'elle', 'elles', 'lui') and p2 in PREP: return d
+        if p in ('nous', 'vous', 'elle', 'elles', 'lui') and p2 in PREP and p2 != 'comme': return 'v' if p2 in ('d', 'entre', 'parmi') and verb_ok and nx and p == 'elles' else d
         return 'v'
     if p in ('tout', 'toute', 'tous', 'toutes') and (nx in OBJD or d == 'v' and p == 'tout'): return 'v'
     if p in DET or p in PREP:
         if p in DET and not fits(G, p): return 'a' if A and fits(A, p) else 'v' if verb_ok else noun
         return noun
-    if p in ADJ:
+    if before_noun(p, p2):
         j = i - 1
         while j > 0 and not mark[j] and toks[j - 1][1] in ADJ | DEGREE: j -= 1
         q = prev(toks, mark, j)
-        if d == 'v' and nx in OBJD: return 'v'
+        if d == 'v' and nx in OBJD and (p in LASTS or raw == 'reste' or not (q in DET or q in ('le', 'la', 'les', 'l')) or not fits(G, q)): return 'v'
         if q in DET | {'le', 'la', 'les'} and not fits(G, q) and not fits(A, q): return 'v'
         if p not in BEFORE_ONLY and q and q not in DET and q not in CLIT and q not in PREP and q not in AUX and q not in ETRE and q not in ('en', 'et', 'ou') and verb_ok and (cls(toks, mark, j - 1, depth) in ('noun', 'name') or cls(toks, mark, j - 1, depth) in ('part', 'adj', 'nadj') and j > 1 and not mark[j - 1] and cls(toks, mark, j - 2, depth) in ('noun', 'name')): return 'v'
         return noun
     if p == 'moi': return 'v' if verb_ok and d == 'v' else noun
     if p == 'ni': return noun if nx not in OBJD else 'v'
+    if p in ('et', 'mais', 'puis') and G and d == 'n' and verb_ok and nx and p2 not in ('lieu', 'ciel') and not (s[:1].isupper() and not s.isupper()):
+        y = toks[i + 2][1] if i + 2 < n and not mark[i + 2] else ''
+        if (nx in LINKV or nx == 'de' and y in ('ses', 'son', 'sa', 'tout', 'toute', 'toutes', 'temps') or info(nx)['W'] and not info(nx)['n'] or nx in ('t', 'm', 's') and info(y)['W']
+            or raw in ('demeure', 'reste')) and said(toks, mark, i - 1): return 'v'
+    if p in ('et', 'mais', 'puis') and raw == 'court' and nx in ('partout', 'vite', 'très', 'vers', 'dans', 'sans', 'après', 'à', 'sur', 'autour'): return 'v'
     if p in ('et', 'ou', 'mais', 'puis'):
         if A and nx not in OBJD and p in ('et', 'ou', 'mais') and p2 and (p2 in ADJ or info(p2)['a'] and not info(p2)['v']): return 'a'
         if nx in OBJD: return 'v' if verb_ok else noun
         return 'v' if verb_ok and (d == 'v' or sh >= .2 and nx) else noun if not A else d or 'a'
+    if p == 'que' and G and (p2 == 'tant' or p2 in ETRE): return 'n'                 # en tant que forme évoluée; n'est que ruine de l'âme
     if p in ('que', 'qu', 'où', 'dont'): return 'v' if verb_ok and (nx or d == 'v') else noun
     if p in ('quand', 'si', 'lorsque', 'comme', 'car', 'puisque'): return noun if d != 'v' else 'v'
     if p in THEN: return 'v' if verb_ok else noun
@@ -197,6 +247,10 @@ def reading(raw, toks, i, mark, depth=0):
     while j > 0 and cls(toks, mark, j, 3) == 'adv' and not mark[j]: j -= 1
     c = cls(toks, mark, j, depth)
     if c == 'adv': return d if p not in DEGREE else noun
+    if c in ('noun', 'name', 'nadj', 'part') and p not in DEGREE:
+        if raw == 'continue' and p2 not in ('de', 'd', 'en') or raw == 'présente' and c == 'name': return 'v'                    # la vie continue; de façon continue
+        if raw == 'court' and (nx in PREPV or nx in ('très', 'souvent', 'tellement', 'toujours', 'sans', 'après', 'vite', 'partout', 'jusqu')): return 'v'
+        if raw in ('dure', 'durent') and nx in ('minutes', 'heures', 'secondes', 'jours', 'tours', 'longtemps', 'leur', 'pour', 'jusqu', 'tant', 'toute', 'toujours', 'environ', 'plus', 'moins', 'depuis'): return 'v'
     if j < i - 1 and toks[j][1] in SUBJ: return 'v'
     einf = info(nx) if nx else None
     if c == 'verb':
@@ -227,6 +281,26 @@ def marks(text, toks):
         g = text[pos:k]; pos = k + len(t[0])
         out.append(3 if j and _NUMBER.search(g) else 2 if not j or _STOP.search(g) else 1 if _COMMA.search(g) else 0)
     return out
+_SV = _s('je j tu il on ils elle elles qui ne n me m te t se s y')
+_NV = _s('faire fait fais faites donner donne prendre prends sent cherche cherches être')      # faire la plonge, donner le change
+def rare(toks, i, mark=None):
+    """A spelling whose second reading is rare in the games (frappes, bouche, plonge): that reading only where the word before leaves no doubt
+    (tu frappes, qui bouche la vue; une accroche, faire la plonge). One that is nothing but the verb after such words (amènes, consulte) is the verb
+    in every line that does not say otherwise. None: the dictionary form of its word form."""
+    if not mark: mark = [2] + [0] * (len(toks) - 1)
+    s, raw = toks[i][0], toks[i][1]; f = RARE.get(raw)
+    p = prev(toks, mark, i); p2 = prev(toks, mark, i - 1) if p else ''; nx = toks[i + 1][1] if i + 1 < len(toks) and not mark[i + 1] else ''
+    if not f or p and s[:1].isupper() and not s.isupper() and len(s) > 1: return None
+    e = info(raw); usual = DFLT.get(raw)
+    if p in ('le', 'la', 'les', 'l') and p2 in ('me', 'te', 'se', 'nous', 'vous') and f['v']: return f['v']            # tu me le présentes
+    if p in _SV and not (p == 'te' and p2 == 'c'): return f['v'] if f['v'] and reading(raw, toks, i, mark) == 'v' else None
+    if usual != 'v': return None                                      # secrète, moyenne: the noun or adjective, as its word form says
+    if e['a'] and f['a'] and not e['k'] and (p in ETRE | DEGREE or p == 'et' and p2 in ('sain', 'saine', 'sains', 'saines')): return f['a']
+    art = p in ('le', 'la', 'les', 'l') and (p2 in PREP or p2 in _NV or not p2 and nx not in ADV and nx not in OBJD)
+    if (art or p in DET and not (p == 'un' and p2 == 'quelqu')) and fits(e['n'] or e['a'], p) or p in PREP and p != 'comme' and e['n']:
+        return (f['n'] or f['a']) if reading(raw, toks, i, mark) != 'v' else None
+    if SHARE.get(raw, 0) >= .9 and f['v'] and not f['a'] and mark[i] != 3 and p != 'en' and not before_noun(p, p2) and p not in ('tits', 'tites') and p not in DET and p not in CLIT and p not in PREP and p not in ETRE and p not in DEGREE: return f['v']
+    return None
 def decide(toks, i, mark=None):
     """the dictionary form of the spelling at i, or None (not one of the list, or nothing decides). toks: (surface, lower case, ...)"""
     f = FORMS.get(toks[i][1])

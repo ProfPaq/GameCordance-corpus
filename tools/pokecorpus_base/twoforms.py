@@ -23,7 +23,7 @@ here since is put right in its counts by steps35/general_rates.py.
 marks() gives decide() the ends of sentences; no neighbour is looked for across one.
 The forms: inputs/two_forms.tsv (word_forms/two_forms.py says how they were found) and inputs/readings_fr.tsv (word_forms/readings_fr.py)."""
 import os, csv, re, collections
-import french_readings as FR
+import french_readings as FR, german_readings as GR
 def _s(x): return frozenset(x.split())
 # ---- English
 POSS = _s('my your his her its our their')
@@ -44,10 +44,10 @@ OBJ = _s('le la les l un une des son sa ses mon ma mes ton ta tes notre nos votr
 
 # ---- German
 INF_BEFORE = _s('das dem zum beim vom am im ins ans aufs übers fürs dieses jedes gemeinsames gemeinsame ständiges ewiges ums durchs lautes leises helles')
-PLURAL_BEFORE = _s('die den der zwei drei vier fünf viele vielen keine keinen meine meinen deine deinen seine seinen ihre ihren unsere unseren eure euren diese diesen jene alle allen einige einigen mehrere mehreren manche beide beiden welche solche paar')
-VERB_AFTER = _s('ich du er sie es wir ihr man mich dich sich uns euch mir dir ihm ihn ihnen doch mal bitte nicht nur jetzt nun den dem das ein eine einen einem einer mein meine meinen meinem meiner dein deine deinen deinem deiner sein seine seinen seinem seiner ihre ihren ihrem ihrer unser unsere unseren euer eure euren gegen so hier da schon einfach auch noch immer weiter lieber gut dort dorthin mit dabei daran danach darauf diese dieses diesen diesem nichts etwas alle alles viel viele weitere ruhig erst zuerst schnell besser niemals nie ja lass nich daher gefälligst unbedingt möglichst erneut außerdem später hin her sicher dafür zuvor zunächst bloß')
+PLURAL_BEFORE = _s('schusters die den der zwei drei vier fünf viele vielen keine keinen meine meinen deine deinen seine seinen ihre ihren unsere unseren eure euren diese diesen jene alle allen einige einigen mehrere mehreren manche beide beiden welche solche paar')
+VERB_AFTER = _s('s einmal bald ich du er sie es wir ihr man mich dich sich uns euch mir dir ihm ihn ihnen doch mal bitte nicht nur jetzt nun den dem das ein eine einen einem einer mein meine meinen meinem meiner dein deine deinen deinem deiner sein seine seinen seinem seiner ihre ihren ihrem ihrer unser unsere unseren euer eure euren gegen so hier da schon einfach auch noch immer weiter lieber gut dort dorthin mit dabei daran danach darauf diese dieses diesen diesem nichts etwas alle alles viel viele weitere ruhig erst zuerst schnell besser niemals nie ja lass nich daher gefälligst unbedingt möglichst erneut außerdem später hin her sicher dafür zuvor zunächst bloß')
 # commands that open a sentence (Pass auf! Schau genau hin): the verb, but not before a verb or a genitive (Kämpfe sind toll) nor alone without a "!"
-START_VERB = _s('kämpfe suche bleibe schau spiele sorge stelle reise versuche pass gewinne tritt fang verstecke feier rate besuche rufe ruf schreie laufe grüße beweise baue fliege leiste pflege verlass schneide leuchte dreh macht würde waren glaube teile')
+START_VERB = _s('kämpfe suche bleibe schau spiele sorge stelle reise versuche pass gewinne tritt fang verstecke feier rate besuche rufe ruf schreie laufe grüße beweise baue fliege leiste pflege verlass schneide leuchte dreh macht würde waren glaube teile folge fülle lauf')
 NOUN_AFTER = _s('sind ist war waren wurden sollten lassen zwischen hat haben hatte hatten kann können konnte muss müssen musste wird werden wurde soll sollen sollte darf dürfen macht machen bedeutet bedeuten gehört gehören lauern fehlen fehlt geht gehen kommt kommen steht stehen verbessern verbessert des von und oder sowie statt')
 # past and third-person forms, which seldom begin a sentence: the noun there, but before a pronoun
 PAST = _s('gerät stand klang tat taten griff griffen schloss trank schwamm verband betrug zwang drang trieb riss rissen schnitt begriff verstand bedarf eintritt auftritt anstand bestand stahl rast waren gefahren angeboten angriffen begriffen sprachen gaben schienen wiesen gruben boten bauten wand strich maß floh schloß riß biss gebot vertrieb verbot unterschied aufstand austritt antritt ausstieg unterschieden betrieben aufbauten flossen spross last predigt haft wachs')
@@ -58,8 +58,7 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'inputs', 'tw
 EN = {'left': 'leave', 'means': 'mean', 'remains': 'remain', 'lives': 'live', 'leaves': 'leave'}      # as a verb
 EN_NOUN = {'left': 'left', 'means': 'means', 'remains': 'remains', 'lives': 'life', 'leaves': 'leaf'}
 EN2 = frozenset('thought building bit shot bound lay stranger wound bore dove halves glasses'.split())       # words beside: _en2
-EXTRA = {'de': {'heiße', 'heißen', 'lauten', 'reiche', 'schick', 'irre', 'weise', 'gefallen'}}
-FORMS = {'en': frozenset(EN) | EN2, 'fr': frozenset(TABLE['fr']) | frozenset(FR.FORMS) | {'est', 'été'}, 'de': frozenset(TABLE['de']) | EXTRA['de']}
+FORMS = {'en': frozenset(EN) | EN2, 'fr': frozenset(TABLE['fr']) | frozenset(FR.FORMS) | frozenset(FR.RARE) | {'est', 'été'}, 'de': frozenset(TABLE['de']) | GR.FORMS}
 SHOWS = {'left': (r'\bgauches?\b', r'\b[Ll]ink(?:s|e|en|er|es)?\b|\b[Ll]inkshänd', r'左|ひだり'),
          'lives': (r'\bvies?\b', r'\bLebens?\b', r'命|人生|いのち|じんせい'),
          'leaves': (r'\bfeuill', r'\bBl[aä]tt|\bLaub|[a-zß]bl[aä]tt', r'葉|はっぱ|はを|リーフ')}
@@ -102,7 +101,7 @@ def _en2(raw, p2, p, n, n2):
         return 'bite' if n in _s('me him her them us you my his their your its into off down through') and not (n == 'you' and n2 in ('are', 're')) or n in ('it', 'the', 'on', 'and') and p in PRONS else 'bit'
     if raw == 'shot':
         if p in EN_DET - {'that', 'one'} or _ADJ.search(p) or p in _s('best good great nice big long last first perfect cheap single final close head jump free'): return 'shot'
-        return 'shoot' if p in PRONS or p in _s('footage film films scene scenes video videos movie movies episode episodes photographs pictures photos series season sequences') or p in BE | HAVE or p == 't' and p2 in _s('haven hasn hadn wasn weren isn aren') or n in SHOT_VERB_AFTER and p not in ('and', '') and n != 'at' or p in SHOT_VERB_BEFORE and n in SHOT_VERB_AFTER | EN_DET or n in ('dead', 'himself', 'herself', 'themselves') else 'shot'
+        return 'shoot' if p in PRONS or p == 'just' and p2 in PRONS or p in _s('footage film films scene scenes video videos movie movies episode episodes photographs pictures photos series season sequences') or p in BE | HAVE or p == 't' and p2 in _s('haven hasn hadn wasn weren isn aren') or n in SHOT_VERB_AFTER and p not in ('and', '') and n != 'at' or p in SHOT_VERB_BEFORE and n in SHOT_VERB_AFTER | EN_DET or n in ('dead', 'himself', 'herself', 'themselves') else 'shot'
     if raw == 'bound':
         if n in ('by', 'together', 'with', 'tightly', 'within', 'hand', 'books', 'and', 'up', 'in') or p in ('been', 'being') and n != 'to': return 'bind'
         return 'bind' if n == 'to' and p in BE | HAVE | {'and'} and n2 in EN_DET | {'him', 'her', 'them', 'one'} or p in HAVE or p in ('they', 'he', 'she', 'which', 'that') and n in EN_DET else 'bound'
@@ -153,6 +152,7 @@ def _en(raw, toks, i, lines, start=None):
     return v >= 2 or v == 1 and g or g and (p in POSS or p in ('the', 'fallen', 'dead', 'dry', 'fresh', 'green', 'fine', 'shredded', 'windblown', 'eat', 'eats', 'eating', 'of', 'some', 'many', 'two', 'four', 'shiny'))
 def _fr(raw, toks, i, mark=None):
     if raw in FR.FORMS: return FR.decide(toks, i, mark)
+    if raw in FR.RARE: return FR.rare(toks, i, mark)
     if raw in ('est', 'été'):                                          # vers l'est, en été
         r = lambda j: toks[j][1] if 0 <= j < len(toks) and not (mark and any(mark[j + 1:i + 1])) else ''
         p, p2 = r(i - 1), r(i - 2)
@@ -173,25 +173,6 @@ def _de(raw, toks, i, start, nstart, lines):
     r = lambda j: toks[j][1] if 0 <= j < len(toks) else ''
     p = '' if start else r(i - 1); n = '' if nstart else r(i + 1)
     nxt = i + 1 < len(toks) and toks[i + 1][0][:1].isupper() and not nstart
-    if raw == 'heiße': return 'heißen' if 'ich' in (r(i - 1), r(i + 1)) else 'heiß'
-    if raw == 'heißen':                                              # die heißen Quellen, Heißen Dank; wie soll es heißen, wir heißen Max
-        if n in ('sie', 'wir', 'ihr') and (start or low): return 'heißen'
-        if not low and not caps: return 'heiß' if nxt or not start else 'heißen'
-        return 'heiß' if nxt and p not in ('sie', 'wir', 'ihr', 'willkommen', 'so', 'sollen', 'können') or n and not nxt and _DE_ENDING.search(n) and p in ('einen', 'der', 'die', 'den', 'dem', 'im', 'mit', 'am') else 'heißen'
-    if raw == 'lauten':                                              # einen lauten Schrei; wie lauten eure Antworten
-        return 'laut' if not low or nxt and p not in ('wie', 'so', 'sie', 'folgendermaßen', 'nun', 'hier') and p else 'lauten'
-    if raw == 'reiche':                                              # eine reiche Ernte; ich reiche dir
-        return 'reichen' if low and (p == 'ich' or n in ('ich', 'dir', 'mir', 'ihr', 'ihm', 'ihnen', 'euch', 'uns', 'meine', 'mein', 'meinen', 'die', 'das', 'den') and not nxt) else 'reich'
-    if raw == 'schick':                                              # ich schick dir, Schick ein Pokémon; sehr schick
-        return 'schicken' if p == 'ich' or n == 'ich' or n in ('mir', 'mich', 'dir', 'dich', 'ihn', 'ein', 'eine', 'einen', 'uns', 'euch', 'dein', 'deine', 'deinen') or start and n in ('es', 'sie', 'das', 'die', 'den') else 'schick'
-    if raw == 'irre':                                                # wenn ich mich nicht irre; irre gut, in die Irre
-        return 'irren' if low and ('ich' in (r(i - 1), r(i - 2), r(i - 3), r(i - 4)) and 'mich' in (r(i - 1), r(i - 2), r(i - 3)) or n in ('ich', 'mich') or p == 'ich') else 'irre'
-    if raw == 'gefallen':                                            # sind gefallen, in Ungnade gefallen; das hat mir gefallen
-        before = {r(j) for j in range(max(0, i - 7), i)}
-        if low and (not lines or not lines.get('en')): return 'fallen' if n in SEIN or p in ('ungnade', 'ohnmacht', 'tief', 'schwer', 'opfer') or before & SEIN and not before & HAB else 'gefallen'
-        if low and before & SEIN and not before & HAB and p in ('himmel', 'boden', 'kopf', 'ungnade', 'ohnmacht'): return 'fallen'
-        return 'fallen' if low and lines and re.search(r'\b(?:fell|fall(?:s|en|ing)?|dropp?(?:ed|s)?|collapsed)\b', (lines.get('en') or '').lower()) else 'gefallen'
-    if raw == 'weise' : return ('weisen' if r(i - 1) == 'ich' or r(i + 1) in ('dich', 'sie', 'ihn', 'euch', 'darauf') else 'weise') if low else 'weise'
     lo, up, rule = TABLE['de'][raw]
     if rule.startswith('english:'):                                  # hier gewohnt (lived here); das bin ich gewohnt (used to it)
         return up if lines and re.search(rule[8:], (lines.get('en') or '').lower()) else lo
@@ -199,19 +180,22 @@ def _de(raw, toks, i, start, nstart, lines):
         return up if not low and (re.search(rule[5:], lines.get('en') or '', re.I) if lines and lines.get('en') else not start) else lo
     if low: return lo
     if caps: return None
+    if rule == 'low-only': return up                                 # platz nicht (burst); Platz da!
     if rule == 'adjective': return lo if nxt else up          # Weite Wüste; das Weite suchen
     if start == 2 and not rule.startswith('infinitive'): return up         # Tipp: …
     if rule == 'start-low': return lo if start else up        # wegen, all, haut: words that begin sentences; der Weg, das All, die Haut do not alone
-    if rule == 'start-adjective': return lo if start and nxt else up
+    if rule == 'start-adjective': return lo if start and nxt and n != 'junge' else up       # Junge Leute; Junge, Junge!
     if rule.startswith('infinitive'):                                # beim Fliegen, vom langen Sitzen; zwei Fliegen, von den Sitzen
         q = r(i - 2) if i > 1 and toks[i - 1][0][:1].islower() and _DE_ENDING.search(p) else ''       # an adjective between
         if start or p in INF_BEFORE or q in INF_BEFORE and p not in PLURAL_BEFORE: return lo
         if rule == 'infinitive': return up
         return up if p in PLURAL_BEFORE or q in PLURAL_BEFORE else lo
-    if start == 3 and raw in ('kämpfe', 'schau', 'fang', 'suche', 'pass', 'versuche', 'tritt', 'bleibe', 'fliege', 'laufe', 'dreh', 'spiele'): return lo         # Kämpfe! Schau!
-    if start and raw in START_VERB: return up if not n or n in NOUN_AFTER or n == 'der' and raw not in ('tritt', 'würde', 'waren', 'glaube', 'schau') else lo
+    if start == 3 and raw in ('kämpfe', 'schau', 'fang', 'suche', 'pass', 'versuche', 'tritt', 'bleibe', 'fliege', 'laufe', 'lauf', 'dreh', 'spiele'): return lo         # Kämpfe! Schau!
+    if raw == 'folge' and n == 'von' and r(i + 2) == 'dort': return lo
+    if start and raw in START_VERB: return up if not n or n in NOUN_AFTER or n == 'der' and raw not in ('tritt', 'würde', 'waren', 'glaube', 'schau', 'folge') else lo
     if start and raw == 'ziele': return lo if n in ('auf', 'nach', 'gut', 'genau') else up
-    if start: return lo if r(i + 1) in (PRON if raw in PAST else VERB_AFTER) else up
+    if raw == 'spiel' and n == 'mit' and r(i + 2) not in ('mir', 'uns', 'ihm', 'ihr', 'ihnen', 'deinen', 'meinem', 'deinem'): return up       # Spiel mit Kampfdaten
+    if start: return lo if n in (PRON if raw in PAST else VERB_AFTER) else up
     return up
 def decide(lang, toks, i, start=None, lines=None):
     """The dictionary form the words beside token i show, or None (the form's usual one). toks: (surface, raw, part of speech or kind, flag);
@@ -222,5 +206,8 @@ def decide(lang, toks, i, start=None, lines=None):
         if raw in EN2: return _en2(raw, *_near(toks, i, start))
         return (EN_NOUN if _en(raw, toks, i, lines, start) else EN)[raw]
     if lang == 'fr': return _fr(raw, toks, i, start)
+    if raw in GR.FORMS:
+        by = GR.decide(toks, i, start, lines)
+        if by is not None or raw not in TABLE['de']: return by
     st = start[i] if start else False; ns = start[i + 1] if start and i + 1 < len(toks) else True
     return _de(raw, toks, i, st, ns, lines)

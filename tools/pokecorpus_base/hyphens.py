@@ -11,7 +11,7 @@ Verb + pronoun forms (est-elle) are left to spellings.py; KEEP holds the other f
 lemmatize.py applies it; general_rates.py and others.py (steps35) file their words by the same table (reps)."""
 import collections
 KEEP = {'fr': {'de-là', 't-on', 'la-s', 'la-n', 't-être', 't-êt', 'est-elle', 'a-t'}, 'de': set(), 'en': set()}
-KEEP_PL = {'les', 'des', 'dés', 'quelques', 'galles', 'galle', 'thanks', 'états', 'sous', 'plus', 'très', 'plusieurs', 'dans', 'sans', 'pays', 'vis'}      # no plurals, or names (Nouvelle-Galles-du-Sud, États-Unis)
+KEEP_PL = {'beaux', 'les', 'des', 'dés', 'quelques', 'galles', 'galle', 'thanks', 'états', 'sous', 'plus', 'très', 'plusieurs', 'dans', 'sans', 'pays', 'vis'}      # no plurals, or names (Nouvelle-Galles-du-Sud, États-Unis); les beaux-arts
 class Hyphens:
     def __init__(self, lang, vocab, lem, split=lambda w: None):
         """vocab: uses of every word form; lem: its dictionary form; split: the parts of a verb + pronoun form, or None"""

@@ -64,10 +64,8 @@ def byline(raw, flag, t, toks, i):
             if en: return 'weiß' if _WHITE.search(en) and not _KNOW.search(en) else 'wissen' if not _WHITE.search(en) else ('weiß' if flag & 1 else 'wissen')
             return 'weiß' if flag & 1 and i else 'wissen'
         if raw == 'geschickt': return 'geschickt' if en and _SKILL.search(en) else 'schicken'
-        # (new, 12-27) Krieg (war) and krieg (get); Liebe (love), ich liebe (I love) and liebe Trainer (dear)
+        # (new, 12-27) Krieg (war) and krieg (get)
         if raw == 'krieg': return 'krieg' if re.search(r'\bwars?\b', en) or not en and flag & 1 and i else 'kriegen'
-        if raw == 'liebe' and re.search(r'\bdear', en): return 'lieb'
-        if raw == 'liebe' and flag & 1 and i: return 'liebe'
     if LANG == 'en' and raw == 'rose' and not flag & 1:
         prv = toks[i - 1][1] if i else ''; nxt = toks[i + 1][1] if i + 1 < len(toks) else ''
         return 'rose' if prv in _ROSE_BEFORE or nxt in _ROSE_AFTER else 'rise'
@@ -95,7 +93,7 @@ def after_digit(text, toks):
 import spellings as SP, hyphens, twoforms as TF, notwords as NW, signs as SG
 REPEATS = {}
 SPLIT = collections.defaultdict(lambda: {'low': collections.Counter(), 'cap': collections.Counter()})
-BYLINE = {'de': {'weiß', 'weiss', 'geschickt', 'krieg', 'liebe'}, 'en': {'rose'}, 'fr': {'nouvelles', 'copieuse', 'donna', 'aura', 'auras', 'blanche', 'blanches', 'élevé', 'élevée', 'élevés', 'élevées'}}[LANG] | TF.FORMS[LANG]
+BYLINE = {'de': {'weiß', 'weiss', 'geschickt', 'krieg'}, 'en': {'rose'}, 'fr': {'nouvelles', 'copieuse', 'donna', 'aura', 'auras', 'blanche', 'blanches', 'élevé', 'élevée', 'élevés', 'élevées'}}[LANG] | TF.FORMS[LANG]
 REF = SP.reference(LANG, vocab)
 HY = hyphens.Hyphens(LANG, vocab, lem, (lambda w: SP.verb_pronoun(w, lem, REF)) if LANG == 'fr' else (lambda w: None))
 CAPS_PL = re.compile(r'[A-ZÄÖÜ]{2,}s')

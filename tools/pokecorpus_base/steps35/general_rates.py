@@ -6,7 +6,7 @@ verb, German nouns with a capital) is filed again here, from form_counts_<lang>.
 per source.
 - A word form that the general corpus has under one dictionary form goes to the base's (build/forms/<lang>/_map.pkl), per source and exactly.
 - A word form that both divide by the sentence stays as the general corpus divided it.
-- A word form that only the base divides so far (OWN: the lists of twoforms.py and french_readings.py that are not yet in the general corpus's
+- A word form that only the base divides so far (OWN: the lists of twoforms.py, french_readings.py and german_readings.py that are not yet in the general corpus's
   tools/keyness/) is divided as the base divides it (_split.pkl): in German by the general corpus's own counts of capitals, in French and
   English in the same shares as in the games. That is an estimate; it ends when the general corpus is counted with the same lists.
 - The rate is made as there: the highest and the lowest of the four sources dropped, the other two averaged.
@@ -26,7 +26,7 @@ def theirs(L):
     """spellings that the general corpus divides by the sentence"""
     out = {r['form'] for r in rd(os.path.join(TOOLS, 'two_forms.tsv')) if r['language'] == L}
     if L == 'fr' and os.path.exists(os.path.join(TOOLS, 'readings_fr.tsv')): out |= {r['form'] for r in rd(os.path.join(TOOLS, 'readings_fr.tsv')) if r['applied'] == 'yes'} | {'est', 'été'}
-    if L == 'de' and 'warte' in out: out |= set(TF.EXTRA['de'])
+    if L == 'de': out |= set('heiße heißen lauten reiche schick irre weise gefallen'.split())          # the rules it had before german_readings.py
     if L == 'en': out |= set(TF.EN) | (set(TF.EN2) if '_en2' in open(os.path.join(TOOLS, 'twoforms.py'), encoding='utf-8').read() else set())
     return out
 if __name__ == '__main__':
