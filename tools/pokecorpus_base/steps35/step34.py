@@ -78,6 +78,16 @@ for L in LANGS:
             rows.append([g, ws[i], int(a[i]), int(b[i]), int(u[i]), round(float(gg[i]), 2), round(float(ll[i]), 3)])
         S41[g] = {'tokens': n1, 'words tested': len(ws), 'key': len(keys), 'cannot tell': len(rescue['4.1'][g]),
                   'top': [ws[i] for i in sorted(keys, key=lambda i: -gg[i])[:12]]}
+    # (user, 12-27: "Yes to all.") a word whose uses are all in one installment (a game with its remakes and sister versions) and that is
+    # key in none of its games is too rare for K3 to judge, however K3 marked it: "cannot tell" in each of its games
+    k3key = {r[1] for r in rows}; fam = lambda g: frozenset({g} | set(R.FAMILY.get(g, ()))); one = collections.Counter()
+    for w, p in PILE.items():
+        if p not in ('franchise keyword', 'ordinary') or w in k3key: continue
+        gs = [g for g in X.G if X.G[g][w]]
+        if gs and all(h in fam(gs[0]) for h in gs):
+            for g in gs:
+                if g in rescue['4.1'] and w not in rescue['4.1'][g]: rescue['4.1'][g].add(w); S41[g]['cannot tell'] += 1; one[w] += 1
+    S['one installment only, too few to be key'] = len(one)
     tsv(f'step41_{L}.tsv', ['game', 'word', 'count_in_game', 'count_in_reference', 'users_in_game', 'G2', 'LR'], rows)
     S['step4.1'] = S41
     print(L, 'step 4.1', sum(v['key'] for v in S41.values()), flush=True)

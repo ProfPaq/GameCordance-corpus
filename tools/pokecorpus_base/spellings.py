@@ -67,6 +67,10 @@ _VERB = {r['form']: r['verb'] for r in csv.DictReader(open(os.path.join(C.HERE, 
 # verbs Lefff does not have
 _PRON_AS = (re.compile(r'^(?:moii+|moué|moâ+|môa|moa|me)$'), 'moi'), (re.compile(r'^(?:toii+|toué|toâ+|tôa)$'), 'toi')
 _VERB_MORE = {'règlerez': 'régler', 'trompé': 'tromper', 'prévieeens': 'prévenir', 'esbigne': 'esbigner', 'néantisez': 'néantiser', 'indiffère': 'indifférer', 'risqué': 'risquer', 'possèderais': 'posséder'}
+# French noun + -ci or -là (jour-là, that day; fois-ci, this time) counts under the noun (rulebook 5.9a; user, 12-27: "Yes to all."). Left whole:
+# pronouns (celui-ci), number words (deux-là), adverbs (jusque-là, par-ci), interjections (halte-là), a verb (viens-là) and cries (agrou-ci).
+_CILA = re.compile(r'^([^-]+)-(?:ci|là)$')
+_CILA_WHOLE = {'celui', 'celle', 'ceux', 'celles', 'deux', 'trois', 'quatre', 'cinq', 'six', 'jusque', 'de', 'par', 'là', 'halte', 'hop', 'tope', 'viens', 'agrou', 'groua', 'voi', 'zelui', 'moti'}
 def verb_pronoun(raw, lem, ref):
     """[verb, pronoun, ...] of a French verb with its pronouns, or None. The verbs of the first parts: inputs/fr_verb_forms.tsv (Lefff 3.4)."""
     if raw in _WHOLE_FR: return None
@@ -175,6 +179,10 @@ def apply(lang, text, toks, forms, fixes, also, lem, ref):
             parts = raw.split('-'); last = parts[-1]
             if last and all(x and last.startswith(x) and (len(x) < len(last) or len(x) == 1) for x in parts[:-1]):
                 forms[i] = lem(last) or last; fixes[i] = 'stutter'; continue
+        if lang == 'fr' and '-' in raw:
+            m = _CILA.match(raw)
+            if m and m.group(1) not in _CILA_WHOLE and len(m.group(1)) > 1:
+                forms[i] = lem(m.group(1)) or m.group(1); fixes[i] = 'noun+ci/là'; continue
         if lang in ('fr', 'de') and '-' in raw and raw not in VAR.get(lang, {}):
             j = raw.replace('-', ''); parts = raw.split('-')
             vp = verb_pronoun(raw, lem, ref) if lang == 'fr' else None
