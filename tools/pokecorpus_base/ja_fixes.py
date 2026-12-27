@@ -33,6 +33,9 @@ order rebuild5.py applies them (step 1.3–1.6 of drafts/proposed-method.md):
    (inputs/word_forms_ja.tsv, made by word_forms/ja_kana.py): オヤブン under 親分, ジャマモノ under 邪魔者, ストーップ under ストップ; and one word
    spelled two ways in kanji (reason "spelling"): 子守唄 under 子守歌
 6h. (new, 12-27) names in katakana that the tokenizer files under an ordinary word count as they are written (NAMEWORD)
+6i. (new, 12-27) misreadings of kana found by reading every word with kanji that the text has only in kana and whose English line holds none of
+   its dictionary meanings: rare words line by line (inputs/ja_misread.tsv, made by word_forms/ja_misread.py: わしの まごは, my grandson, had been
+   read as 語派, a branch of languages), others by the word (inputs/ja_misread_words.tsv: こーゆー, such: 公有, publicly owned)
 6e. (new, 12-27) words in Latin letters count as one word whatever their case and width (Trade, TRADE)
 7. split readings counted under both words (both_map of compound_join.py, 12-22)
 Output build/forms/ja/<Game>.pkl.gz: {uid: (forms, fixes, also)}: forms[i] = the form token i counts under ('' = counted
@@ -108,6 +111,11 @@ def check26(km, sf, raw, forms, fixes, en):
                   or ((a, b) == ('自身', '自信') and prv in JISHIN_P                         # じぶんじしん, oneself
                       and (nxt in ('の', 'だ') or (nxt in ('を', 'が') and not aft.startswith(JISHIN_V))))
                   or ((a, b) == ('様', '用') and prv not in ('ご', 'ほう'))                   # ように, ような: 様 yō
+                  # (new, 12-27) from the check on the second build
+                  or ((a, b) == ('機械', '機会') and re.search(r'\btrack', en))              # ついせきする きかい, a machine
+                  or ((a, b) == ('長居', '長い') and nxt == 'を')                            # ながいを する, to stay too long
+                  or ((a, b) == ('付く', '着く') and re.search(r'\bbutton', en))             # ボタンが ついている, it has buttons
+                  or ((a, b) == ('攻める', '責める') and prv == 'じわじわ')
                   or (b == '野山' and prv in ('とり', 'すな')))                             # ひのとりの やま, すなの やま
         if revert:
             for j in range(i, e + 1): put(j, raw[j], 'kana:reverted-check26')
@@ -222,6 +230,13 @@ LATIN = re.compile(r'[A-Za-zＡ-Ｚａ-ｚÀ-ÿ]'); NOTLATIN = re.compile(r'[〈
 # (new, 12-27) step 6h: names of people, places and groups in katakana that the tokenizer (or 6g) files under an ordinary word: カツラ (Blaine)
 # under 鬘 (wig), シオン (Lavender Town) under 子音 (consonant). They count as they are written (rulebook 5.9a: names are not merged). Found by
 # comparing the games' own lists of names and the speakers' names with the English line. The English the line must hold; None: always.
+MISREAD = {(r['written'], r['read_as'], r['before'], r['after']): '' if r['counts_as'] == '-' else r['counts_as']
+           for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'ja_misread.tsv'), encoding='utf-8'), delimiter='\t')}   # step 6i
+MISREAD2 = {k[:2] for k in MISREAD}
+MISWORD = {r['read_as']: (re.compile(r['before']), re.compile(r['after']), '' if r['counts_as'] == '-' else r['counts_as'])
+           for r in csv.DictReader(open(os.path.join(C.HERE, 'inputs', 'ja_misread_words.tsv'), encoding='utf-8'), delimiter='\t')}
+import joinnames as _JN
+IWA = next(_JN._canon('move', e, 'ja') for (k, e), v in _JN.NAMES.items() if k == 'move' and 'いわくだき' in v.get('ja', ()))      # Rock Smash
 NAMEWORD = {k: re.compile(v, re.I) if v else None for k, v in (x.split('=') for x in """カツラ= ヤマブキ= シオン= キハダ= ギンガ= コンゴウ= グアイ= ミアレ= ノゾミ=nadia
 ミキ=miki|\\bjo\\b|zoe|andrea テン=elan\\b タカ=\\bjon\\b|\\bdar\\b カコ=\\bkay\\b|lila シシ=deertrack ナツ=\\bkira\\b ウミ=\\beda\\b カイ=irida コブシ=magnus クロ=\\bbitt\\b ヒカリ=\\bdawn\\b ホシ=jael トリ=\\bjude\\b
 イマ=\\brory\\b トシ=toshi ジン=\\bjed\\b ナベ=darryl バラ=bryony ツツジ=roxanne カスミ=misty ヤロー=milo フジ=pond トウトウ=caf[eé] ハナ=rosebud トコ=\\bkay\\b|\\btia\\b ヨロイ=\\bisle\\b
@@ -357,6 +372,16 @@ for g in games:
                     for k in range(i + 1, j + 1): forms[k] = ''; fixes[k] = 'cry'
         for i, w in enumerate(forms):
             if not w or '〈' in w: continue
+            m = MISREAD.get((sf[i], w, sf[i - 1] if i else '^', sf[i + 1] if i + 1 < len(sf) else '$')) if (sf[i], w) in MISREAD2 else None
+            if m is not None: forms[i] = m; fixes[i] = 'misread'; stats['misread'] += 1; also.pop(i, None); continue
+            if w in MISWORD and not KAN.search(sf[i]):
+                b, f, m = MISWORD[w]
+                if b.search(sf[i - 1] if i else '') and f.search(sf[i + 1] if i + 1 < len(sf) else ''):
+                    if w == '楮' and i + 1 < len(sf) and sf[i + 1] == 'びん': forms[i + 1] = ''; fixes[i + 1] = 'misread'
+                    if m.startswith('〈'): m = IWA; forms[i + 1] = ''; fixes[i + 1] = 'misread'
+                    forms[i], *more = m.split(' '); fixes[i] = 'misread'; stats['misread'] += 1; also.pop(i, None)
+                    if more: also[i] = ' '.join(more)
+                    continue
             if sf[i] in NAMEWORD and w != sf[i] and (NAMEWORD[sf[i]] is None or NAMEWORD[sf[i]].search(t.get('en') or '')):
                 forms[i] = sf[i]; fixes[i] = 'name as written'; stats['name as written'] += 1; also.pop(i, None); continue
             if sf[i] == 'オモテ' and w == '表' and MASK.search(t.get('en') or ''): w = forms[i] = '面'; fixes[i] = 'word form'
