@@ -1,0 +1,404 @@
+kind	type	word	units_of_type	log2_MH_ratio	chance	count_in_type_text	L1	everyday_level
+dex	Normal	見張り	4	inf	2.78e-04	6	cannot tell	neither
+dex	Normal	懐く	9	2.309	2.94e-04	14	cannot tell	neither
+dex	Normal	体毛	16	1.683	3.02e-04	38	spread	neither
+dex	Normal	優れる	11	2.024	7.18e-04	15	cannot tell	core
+dex	Fire	炎	37	4.712	3.48e-35	264	spread	common
+dex	Fire	燃える	19	5.818	3.71e-19	48	spread	common
+dex	Fire	燃やす	18	5.493	2.50e-17	33	spread	common
+dex	Fire	火	11	6.528	9.94e-12	18	cannot tell	core
+dex	Fire	吹き出す	18	2.934	2.61e-10	40	spread	neither
+dex	Fire	熱い	12	4.629	3.42e-10	14	cannot tell	common
+dex	Fire	摂氏	10	5.652	5.08e-10	18	cannot tell	neither
+dex	Fire	燃え盛る	9	7.812	8.19e-10	16	cannot tell	neither
+dex	Fire	焼く	13	3.895	1.51e-09	20	cannot tell	common
+dex	Fire	燃え上がる	9	4.547	5.43e-09	22	cannot tell	neither
+dex	Fire	火の粉	7	inf	1.46e-08	18	cannot tell	neither
+dex	Fire	度	21	2.023	1.93e-08	68	spread	core
+dex	Fire	火山	9	4.467	1.67e-07	40	spread	common
+dex	Fire	灼熱	8	4.65	3.18e-07	18	cannot tell	neither
+dex	Fire	吹く	11	3.111	3.76e-07	15	cannot tell	common
+dex	Fire	火力	6	4.966	1.24e-06	7	cannot tell	neither
+dex	Fire	高温	8	5.134	1.78e-06	10	cannot tell	neither
+dex	Fire	火の玉	6	7.211	2.08e-06	13	cannot tell	neither
+dex	Fire	温度	9	3.151	7.72e-06	11	cannot tell	common
+dex	Fire	吹き上げる	6	4.651	1.28e-05	10	cannot tell	neither
+dex	Fire	体内	16	1.883	1.45e-05	33	spread	common
+dex	Fire	体温	9	2.643	7.28e-05	25	cannot tell	neither
+dex	Fire	熱する	4	inf	8.70e-05	4	cannot tell	neither
+dex	Fire	煙	4	6.114	8.82e-05	8	cannot tell	common
+dex	Fire	焦がす	4	inf	8.85e-05	4	cannot tell	neither
+dex	Fire	高熱	5	4.397	1.29e-04	6	cannot tell	neither
+dex	Fire	火口	4	5.652	1.78e-04	12	cannot tell	neither
+dex	Fire	マグマ	7	3.078	1.80e-04	34	spread	neither
+dex	Fire	鬣	4	3.792	7.15e-04	17	cannot tell	neither
+dex	Fire	強敵	6	2.721	8.89e-04	8	cannot tell	neither
+dex	Water	泳ぐ	42	4.658	1.16e-29	125	spread	common
+dex	Water	水	49	2.551	3.89e-22	169	spread	core
+dex	Water	海	38	2.852	6.15e-17	154	spread	core
+dex	Water	水中	20	4.762	1.64e-13	45	not spread	common
+dex	Water	海底	16	4.427	5.39e-10	34	not spread	neither
+dex	Water	川	17	3.387	2.91e-09	38	spread	core
+dex	Water	深海	9	inf	2.54e-08	32	cannot tell	neither
+dex	Water	流れ	15	3.549	4.22e-08	27	cannot tell	core
+dex	Water	水面	14	3.389	1.01e-07	23	cannot tell	common
+dex	Water	海水	10	5.832	1.59e-07	25	cannot tell	common
+dex	Water	海面	10	5.38	1.88e-07	14	cannot tell	neither
+dex	Water	泳ぎ回る	10	5.825	2.27e-07	14	cannot tell	absent
+dex	Water	魚	11	4.168	4.41e-07	14	cannot tell	common
+dex	Water	鰭	10	4.327	1.45e-06	31	cannot tell	neither
+dex	Water	川底	8	inf	2.07e-06	18	cannot tell	cannot tell
+dex	Water	粘液	9	3.906	5.34e-06	14	cannot tell	neither
+dex	Water	陸上	6	inf	2.08e-05	6	cannot tell	common
+dex	Water	砂浜	8	4.592	2.43e-05	13	cannot tell	common
+dex	Water	池	10	3.048	5.96e-05	18	cannot tell	common
+dex	Water	底	9	3.222	9.11e-05	21	cannot tell	common
+dex	Water	水辺	10	2.536	1.44e-04	14	cannot tell	neither
+dex	Water	陸地	7	3.507	2.02e-04	11	cannot tell	neither
+dex	Water	漁師	6	3.971	2.50e-04	6	cannot tell	common
+dex	Water	尾鰭	5	4.854	5.56e-04	14	cannot tell	neither
+dex	Water	船	7	3.113	5.93e-04	13	cannot tell	common
+dex	Water	膨らむ	12	1.906	7.22e-04	20	cannot tell	common
+dex	Water	陸	8	2.722	8.05e-04	18	cannot tell	common
+dex	Water	ノット	5	4.822	8.65e-04	12	cannot tell	neither
+dex	Water	波	7	3.156	8.94e-04	11	cannot tell	common
+dex	Water	呼吸	7	2.971	9.25e-04	7	cannot tell	common
+dex	Water	潮	5	4.82	9.26e-04	7	cannot tell	common
+dex	Water	噴射	8	2.499	9.42e-04	15	cannot tell	neither
+dex	Grass	葉っぱ	19	3.94	3.75e-13	74	spread	neither
+dex	Grass	草木	13	4.097	3.69e-09	17	cannot tell	neither
+dex	Grass	香り	16	3.162	6.72e-09	65	spread	common
+dex	Grass	花	15	3.206	1.95e-08	72	spread	core
+dex	Grass	日差し	9	4.346	7.94e-08	17	cannot tell	neither
+dex	Grass	栄養	13	2.991	4.56e-07	28	cannot tell	common
+dex	Grass	蕾	8	4.688	5.76e-07	28	cannot tell	neither
+dex	Grass	花弁	9	3.832	1.57e-06	31	cannot tell	common
+dex	Grass	甘い	14	2.464	2.10e-06	47	spread	common
+dex	Grass	光合成	6	inf	3.42e-06	15	cannot tell	absent
+dex	Grass	誘う	11	2.713	4.16e-06	19	cannot tell	core
+dex	Grass	蔓	6	5.861	9.23e-06	37	spread	neither
+dex	Grass	浴びる	17	1.835	1.47e-05	38	spread	common
+dex	Grass	森	16	1.992	1.74e-05	69	spread	common
+dex	Grass	胞子	5	inf	1.85e-05	37	spread	neither
+dex	Grass	咲く	8	3.738	1.97e-05	19	cannot tell	common
+dex	Grass	昼間	9	2.817	2.15e-05	17	cannot tell	common
+dex	Grass	嗅ぐ	7	3.819	2.74e-05	14	cannot tell	neither
+dex	Grass	ばら蒔く	8	3.049	6.32e-05	21	cannot tell	common
+dex	Grass	植物	8	3.217	7.09e-05	16	cannot tell	common
+dex	Grass	振り回す	11	2.322	7.30e-05	13	cannot tell	common
+dex	Grass	太陽	10	2.008	4.81e-04	33	spread	core
+dex	Grass	光	14	1.537	5.59e-04	40	spread	core
+dex	Grass	枯れる	6	3.211	6.43e-04	9	cannot tell	common
+dex	Grass	匂い	12	1.634	9.33e-04	32	not spread	common
+dex	Grass	傘	4	4.25	9.36e-04	10	cannot tell	common
+dex	Electric	電気	35	4.813	4.23e-33	277	spread	core
+dex	Electric	電撃	17	5.012	7.06e-16	35	spread	neither
+dex	Electric	雷	16	5.213	4.50e-15	51	spread	common
+dex	Electric	放電	13	6.331	9.00e-14	35	spread	neither
+dex	Electric	発電	12	6.212	2.23e-12	30	not spread	common
+dex	Electric	感電	10	6.626	2.15e-10	12	cannot tell	cannot tell
+dex	Electric	電力	8	8.658	1.84e-09	11	cannot tell	common
+dex	Electric	発電所	6	inf	1.94e-09	14	cannot tell	absent
+dex	Electric	電流	6	inf	4.36e-09	11	cannot tell	common
+dex	Electric	痺れる	11	3.862	7.90e-09	30	spread	neither
+dex	Electric	雷雲	8	inf	1.28e-08	15	cannot tell	absent
+dex	Electric	落雷	6	inf	3.92e-08	7	cannot tell	neither
+dex	Electric	充電	6	inf	5.23e-08	9	cannot tell	neither
+dex	Electric	発生	12	2.947	1.19e-07	17	cannot tell	common
+dex	Electric	ボルト	5	inf	4.62e-07	15	cannot tell	neither
+dex	Electric	帯電	6	inf	7.92e-07	6	cannot tell	cannot tell
+dex	Electric	静電気	6	5.063	3.83e-06	18	cannot tell	absent
+dex	Electric	流す	9	2.935	4.63e-06	17	cannot tell	core
+dex	Electric	稲妻	7	4.811	4.67e-06	9	cannot tell	neither
+dex	Electric	火花	5	6.348	9.54e-06	21	cannot tell	neither
+dex	Electric	溜め込む	9	2.972	1.35e-05	14	cannot tell	neither
+dex	Electric	迸る	5	6.954	1.77e-05	7	cannot tell	neither
+dex	Electric	打つ	12	2.292	3.24e-05	12	cannot tell	core
+dex	Electric	停電	3	inf	3.81e-05	8	cannot tell	neither
+dex	Electric	袋	9	2.842	5.81e-05	32	spread	common
+dex	Electric	溜める	12	1.991	6.49e-05	35	spread	common
+dex	Electric	放つ	15	1.615	7.02e-05	29	cannot tell	common
+dex	Electric	雷鳴	4	inf	8.55e-05	5	cannot tell	neither
+dex	Electric	蓄える	10	2.304	8.90e-05	12	cannot tell	common
+dex	Electric	コンセント	3	inf	1.47e-04	6	cannot tell	neither
+dex	Electric	触る	8	2.362	1.71e-04	15	cannot tell	common
+dex	Electric	器官	8	2.573	2.62e-04	12	cannot tell	neither
+dex	Electric	刺激	8	2.417	2.70e-04	14	cannot tell	core
+dex	Electric	浮遊	3	inf	3.05e-04	3	cannot tell	neither
+dex	Electric	落ちる	10	1.979	3.13e-04	21	cannot tell	core
+dex	Ice	氷	25	5.204	6.21e-27	108	spread	common
+dex	Ice	冷気	20	8.416	6.98e-26	50	not spread	neither
+dex	Ice	凍る	16	5.7	1.73e-17	58	spread	common
+dex	Ice	マイナス	12	7.25	6.93e-14	28	cannot tell	common
+dex	Ice	雪	12	5.119	7.33e-13	44	spread	common
+dex	Ice	寒い	16	3.376	5.26e-12	32	cannot tell	common
+dex	Ice	雪山	8	6.106	1.66e-09	22	cannot tell	neither
+dex	Ice	吹雪	7	7.501	5.40e-09	9	cannot tell	neither
+dex	Ice	凍り付く	7	5.029	3.34e-07	8	cannot tell	neither
+dex	Ice	冷やす	6	5.956	7.42e-07	9	cannot tell	neither
+dex	Ice	氷柱	5	inf	8.28e-07	10	cannot tell	neither
+dex	Ice	氷山	6	4.834	1.68e-06	7	cannot tell	neither
+dex	Ice	積もる	5	6.438	1.99e-06	7	cannot tell	neither
+dex	Ice	冷たい	8	3.55	4.20e-06	13	cannot tell	common
+dex	Ice	氷河期	3	inf	6.01e-05	10	cannot tell	absent
+dex	Ice	万年雪	3	inf	7.35e-05	7	cannot tell	absent
+dex	Ice	凍傷	3	inf	1.08e-04	3	cannot tell	absent
+dex	Ice	猛吹雪	3	inf	1.42e-04	6	cannot tell	absent
+dex	Ice	粒	4	4.88	1.56e-04	8	cannot tell	common
+dex	Ice	降る	7	2.811	2.07e-04	15	cannot tell	common
+dex	Ice	暑い	6	3.259	2.12e-04	10	cannot tell	common
+dex	Ice	度	13	1.569	2.65e-04	30	cannot tell	core
+dex	Ice	アローラ	8	1.987	5.84e-04	10	cannot tell	absent
+dex	Ice	吐く	6	2.481	8.62e-04	20	cannot tell	common
+dex	Ice	極寒	3	4.496	9.61e-04	4	cannot tell	neither
+dex	Fighting	拳	13	4.344	1.34e-11	18	cannot tell	common
+dex	Fighting	鍛える	13	3.168	2.05e-08	28	cannot tell	common
+dex	Fighting	パンチ	11	3.796	6.30e-08	37	spread	neither
+dex	Fighting	繰り出す	11	3.258	2.36e-07	21	cannot tell	common
+dex	Fighting	格闘	6	inf	4.60e-07	7	cannot tell	common
+dex	Fighting	戦う	22	1.526	2.76e-06	35	spread	core
+dex	Fighting	熟す	7	4.104	3.00e-06	7	cannot tell	common
+dex	Fighting	筋肉	12	2.591	5.30e-06	34	spread	common
+dex	Fighting	鍛え上げる	4	inf	1.24e-05	5	cannot tell	neither
+dex	Fighting	一撃	10	2.755	1.52e-05	11	cannot tell	common
+dex	Fighting	格闘技	5	4.715	2.12e-05	12	cannot tell	absent
+dex	Fighting	強靭	7	3.367	3.10e-05	10	cannot tell	common
+dex	Fighting	修行	5	5.404	4.76e-05	14	cannot tell	common
+dex	Fighting	気合い	4	inf	4.90e-05	4	cannot tell	neither
+dex	Fighting	技	11	2.08	8.39e-05	22	cannot tell	common
+dex	Fighting	トレーニング	4	6.109	8.54e-05	7	cannot tell	neither
+dex	Fighting	得意	12	1.875	1.35e-04	17	cannot tell	core
+dex	Fighting	励む	4	6.075	1.41e-04	4	cannot tell	common
+dex	Fighting	自慢	10	2.291	1.61e-04	19	cannot tell	common
+dex	Fighting	兼ね備える	3	inf	2.39e-04	3	cannot tell	neither
+dex	Fighting	投げ飛ばす	3	5.0	7.21e-04	14	cannot tell	cannot tell
+dex	Fighting	挑む	7	2.415	8.10e-04	8	cannot tell	common
+dex	Fighting	チョップ	3	inf	8.22e-04	7	cannot tell	absent
+dex	Fighting	力自慢	3	6.276	9.01e-04	3	cannot tell	absent
+dex	Poison	毒	30	4.124	8.15e-26	158	spread	common
+dex	Poison	猛毒	20	5.367	1.88e-19	52	spread	cannot tell
+dex	Poison	毒素	11	3.533	2.66e-07	27	cannot tell	neither
+dex	Poison	さす	5	inf	3.92e-06	5	cannot tell	neither
+dex	Poison	毒液	7	4.622	3.95e-06	16	cannot tell	absent
+dex	Poison	毒針	6	6.198	8.23e-06	32	not spread	absent
+dex	Poison	刺す	10	2.417	5.77e-05	23	cannot tell	absent
+dex	Poison	侵す	4	inf	7.47e-05	4	cannot tell	absent
+dex	Poison	悪臭	3	6.285	1.87e-04	3	cannot tell	neither
+dex	Poison	ばら蒔く	6	3.306	2.90e-04	13	cannot tell	common
+dex	Poison	街灯	3	inf	3.67e-04	4	cannot tell	neither
+dex	Poison	馳走	3	inf	3.74e-04	4	cannot tell	common
+dex	Poison	弱る	9	2.115	4.37e-04	13	cannot tell	neither
+dex	Poison	犯す	4	5.001	5.10e-04	5	cannot tell	common
+dex	Poison	分泌	5	3.556	5.73e-04	6	cannot tell	neither
+dex	Poison	証拠	7	2.451	9.28e-04	8	cannot tell	core
+dex	Poison	寝込む	3	inf	9.35e-04	3	cannot tell	neither
+dex	Ground	地中	8	4.09	8.96e-07	27	cannot tell	common
+dex	Ground	掘る	12	2.787	1.29e-06	25	cannot tell	common
+dex	Ground	泥	7	4.325	2.04e-06	32	spread	common
+dex	Ground	掘り進む	5	6.408	1.45e-05	26	cannot tell	absent
+dex	Ground	砂嵐	4	inf	5.69e-05	12	cannot tell	absent
+dex	Ground	砂	7	3.299	6.74e-05	53	spread	common
+dex	Ground	泥遊び	3	inf	1.04e-04	6	cannot tell	absent
+dex	Ground	土	9	2.341	1.81e-04	30	spread	core
+dex	Ground	力持ち	6	3.348	2.26e-04	10	cannot tell	neither
+dex	Ground	トンネル	5	3.983	2.44e-04	6	cannot tell	common
+dex	Ground	岩盤	5	3.814	2.93e-04	9	cannot tell	neither
+dex	Ground	覆う	13	1.558	4.50e-04	31	spread	common
+dex	Ground	待ち構える	4	5.031	5.31e-04	6	cannot tell	neither
+dex	Ground	巻き上げる	3	inf	9.02e-04	3	cannot tell	neither
+dex	Ground	大岩	6	2.804	9.40e-04	6	cannot tell	neither
+dex	Flying	飛ぶ	47	3.102	5.86e-27	161	spread	core
+dex	Flying	羽根	33	3.366	5.52e-19	102	spread	common
+dex	Flying	空	31	2.952	1.75e-15	56	spread	core
+dex	Flying	大空	15	7.144	4.78e-13	35	spread	neither
+dex	Flying	飛び回る	26	3.004	1.01e-12	52	spread	neither
+dex	Flying	翼	20	3.777	8.95e-12	63	spread	common
+dex	Flying	羽ばたく	17	3.865	1.51e-10	40	spread	common
+dex	Flying	巣	18	2.003	9.85e-06	35	spread	common
+dex	Flying	滑空	6	inf	2.32e-05	12	cannot tell	neither
+dex	Flying	尾羽	4	inf	1.15e-04	4	cannot tell	absent
+dex	Flying	飛翔	5	4.761	1.17e-04	6	cannot tell	neither
+dex	Flying	飛行	9	2.831	1.33e-04	13	cannot tell	common
+dex	Flying	掴む	9	2.575	1.79e-04	10	cannot tell	common
+dex	Flying	嘴	7	2.778	5.69e-04	41	spread	neither
+dex	Flying	切り立つ	4	inf	6.91e-04	4	cannot tell	neither
+dex	Flying	羽毛	7	2.816	8.24e-04	10	cannot tell	neither
+dex	Psychic	サイコパワー	26	4.906	9.01e-21	100	spread	absent
+dex	Psychic	念力	8	6.236	4.98e-07	11	cannot tell	absent
+dex	Psychic	祭る	6	inf	1.85e-06	7	cannot tell	common
+dex	Psychic	超能力	6	inf	3.07e-06	22	cannot tell	absent
+dex	Psychic	出来事	6	4.766	1.49e-05	7	cannot tell	core
+dex	Psychic	未来	7	3.531	3.20e-05	27	cannot tell	core
+dex	Psychic	予知	5	5.371	4.13e-05	10	cannot tell	neither
+dex	Psychic	心	17	1.757	7.35e-05	22	cannot tell	core
+dex	Psychic	映る	5	4.956	7.87e-05	5	cannot tell	common
+dex	Psychic	テレパシー	6	4.099	9.74e-05	14	cannot tell	cannot tell
+dex	Psychic	消す	9	2.838	1.17e-04	12	cannot tell	core
+dex	Psychic	操る	19	1.482	1.33e-04	42	spread	common
+dex	Psychic	脳味噌	7	3.267	2.00e-04	18	cannot tell	absent
+dex	Psychic	放出	7	2.879	2.00e-04	8	cannot tell	neither
+dex	Psychic	放つ	19	1.379	2.29e-04	29	cannot tell	common
+dex	Psychic	催眠術	3	inf	2.70e-04	6	cannot tell	absent
+dex	Psychic	知能	10	2.315	2.89e-04	16	cannot tell	common
+dex	Psychic	空中	7	3.21	3.46e-04	10	cannot tell	common
+dex	Psychic	読み取る	5	4.114	4.19e-04	9	cannot tell	common
+dex	Psychic	浮かぶ	8	2.421	8.12e-04	11	cannot tell	common
+dex	Psychic	宇宙	7	2.681	8.14e-04	16	cannot tell	common
+dex	Psychic	呼ぶ	17	1.25	8.52e-04	33	not spread	core
+dex	Bug	糸	11	6.071	1.59e-10	48	spread	common
+dex	Bug	鱗粉	7	5.436	5.47e-07	23	cannot tell	absent
+dex	Bug	蜜	7	4.527	1.74e-06	36	spread	neither
+dex	Bug	触角	8	4.133	2.73e-06	18	cannot tell	neither
+dex	Bug	飛び回る	12	2.033	5.32e-05	18	cannot tell	neither
+dex	Bug	好物	10	2.443	5.57e-05	11	cannot tell	common
+dex	Bug	巣	13	1.999	6.12e-05	24	cannot tell	common
+dex	Bug	飛ぶ	16	1.46	1.74e-04	27	cannot tell	core
+dex	Bug	尻	7	3.067	2.25e-04	19	cannot tell	common
+dex	Bug	触覚	4	6.0	2.35e-04	5	cannot tell	neither
+dex	Bug	木	13	1.652	2.56e-04	30	spread	core
+dex	Bug	殻	10	2.049	2.71e-04	40	spread	common
+dex	Bug	花畑	4	4.474	2.91e-04	7	cannot tell	neither
+dex	Bug	樹液	4	5.271	3.12e-04	11	cannot tell	absent
+dex	Bug	液体	7	2.826	3.37e-04	12	cannot tell	common
+dex	Bug	大木	8	2.524	3.39e-04	11	cannot tell	neither
+dex	Bug	大きな	18	1.155	4.60e-04	35	spread	core
+dex	Bug	羽根	12	1.717	5.06e-04	44	spread	common
+dex	Bug	進化	14	1.406	5.44e-04	50	spread	common
+dex	Rock	化石	11	6.293	7.03e-12	42	spread	common
+dex	Rock	復元	10	6.156	7.37e-11	19	cannot tell	neither
+dex	Rock	復活	10	4.313	1.95e-08	20	cannot tell	common
+dex	Rock	岩	18	2.354	3.46e-08	66	spread	common
+dex	Rock	億	9	3.641	1.55e-06	31	cannot tell	common
+dex	Rock	凡そ	8	3.134	4.80e-05	12	cannot tell	core
+dex	Rock	古代	10	2.271	1.18e-04	39	spread	common
+dex	Rock	岩盤	5	3.819	1.52e-04	8	cannot tell	neither
+dex	Rock	地層	4	5.658	1.60e-04	5	cannot tell	neither
+dex	Rock	岩石	7	3.017	1.90e-04	14	cannot tell	neither
+dex	Rock	石	8	2.465	2.89e-04	19	cannot tell	common
+dex	Rock	掘り出す	5	3.65	4.41e-04	7	cannot tell	neither
+dex	Rock	前	14	1.455	6.14e-04	31	cannot tell	core
+dex	Rock	絶滅	7	2.548	6.28e-04	20	cannot tell	common
+dex	Rock	欠ける	4	3.972	7.96e-04	4	cannot tell	common
+dex	Ghost	魂	22	6.3	4.17e-22	84	spread	common
+dex	Ghost	呪い	8	6.087	1.22e-08	22	cannot tell	common
+dex	Ghost	彼の世	5	inf	8.87e-08	15	cannot tell	neither
+dex	Ghost	吸い取る	14	2.735	3.77e-07	25	cannot tell	neither
+dex	Ghost	死者	6	inf	4.44e-07	8	cannot tell	common
+dex	Ghost	さ迷う	8	3.853	5.79e-07	19	cannot tell	common
+dex	Ghost	怨念	6	5.087	3.06e-06	14	cannot tell	absent
+dex	Ghost	生気	8	4.087	8.34e-06	12	cannot tell	neither
+dex	Ghost	死	6	4.668	1.07e-05	9	cannot tell	core
+dex	Ghost	呪う	4	inf	1.46e-05	4	cannot tell	neither
+dex	Ghost	奪う	10	2.881	1.47e-05	17	cannot tell	core
+dex	Ghost	宿る	7	3.522	2.25e-05	16	cannot tell	common
+dex	Ghost	言い伝え	5	4.237	3.08e-05	6	cannot tell	neither
+dex	Ghost	潜む	6	4.009	4.93e-05	10	cannot tell	common
+dex	Ghost	恐ろしい	7	3.04	8.88e-05	10	cannot tell	common
+dex	Ghost	此の世	4	6.665	1.08e-04	5	cannot tell	common
+dex	Ghost	影	4	6.651	1.13e-04	17	cannot tell	common
+dex	Ghost	行い	3	inf	1.37e-04	3	cannot tell	common
+dex	Ghost	暗がり	3	inf	1.39e-04	4	cannot tell	neither
+dex	Ghost	死ぬ	8	2.711	1.43e-04	14	cannot tell	core
+dex	Ghost	子供	9	2.264	1.87e-04	32	cannot tell	core
+dex	Ghost	人魂	3	6.285	3.15e-04	5	cannot tell	absent
+dex	Ghost	恨み	3	5.719	4.46e-04	12	cannot tell	neither
+dex	Ghost	真夜中	5	3.186	4.47e-04	8	cannot tell	absent
+dex	Ghost	城	4	4.665	5.43e-04	6	cannot tell	common
+dex	Ghost	行き場	3	inf	6.15e-04	3	cannot tell	neither
+dex	Ghost	驚かす	4	3.979	8.85e-04	7	cannot tell	common
+dex	Ghost	ゴーストポケモン	3	inf	9.22e-04	3	cannot tell	absent
+dex	Dragon	洞窟	10	2.982	3.78e-06	17	cannot tell	neither
+dex	Dragon	無敵	4	5.935	4.86e-04	6	cannot tell	neither
+dex	Dragon	尽くす	9	2.33	5.14e-04	15	cannot tell	common
+dex	Dragon	巨大	9	2.144	5.96e-04	10	cannot tell	core
+dex	Dark	忌み嫌う	4	inf	2.20e-05	6	cannot tell	cannot tell
+dex	Dark	追い詰める	6	3.469	9.08e-05	10	cannot tell	common
+dex	Dark	恐れる	9	2.002	8.14e-04	11	cannot tell	common
+dex	Dark	止め	6	2.531	8.96e-04	7	cannot tell	common
+dex	Dark	刺す	7	2.315	9.11e-04	8	cannot tell	absent
+dex	Steel	鋼	19	4.276	2.05e-14	57	spread	neither
+dex	Steel	鉄分	7	5.466	1.15e-06	7	cannot tell	neither
+dex	Steel	金属	10	3.069	7.58e-06	31	spread	common
+dex	Steel	鉄	7	3.949	1.13e-05	13	cannot tell	common
+dex	Steel	錆びる	4	inf	7.32e-05	4	cannot tell	neither
+dex	Steel	磁力	4	4.525	2.83e-04	46	spread	neither
+dex	Steel	鋼鉄	6	2.862	5.17e-04	14	cannot tell	neither
+dex	Steel	硬度	3	inf	6.27e-04	4	cannot tell	neither
+dex	Steel	頑丈	9	2.11	9.17e-04	13	cannot tell	common
+dex	Steel	高速	8	2.147	9.69e-04	13	cannot tell	neither
+dex	Fairy	表わす	9	2.448	1.51e-04	8	cannot tell	core
+dex	Fairy	大事	7	2.325	7.46e-04	8	cannot tell	common
+dex	Fairy	守り神	4	4.585	8.94e-04	12	cannot tell	cannot tell
+dex	Fairy	降り注ぐ	3	4.502	9.59e-04	3	cannot tell	common
+move	Normal	タイプ	14	2.407	1.13e-04	42	cannot tell	common
+move	Normal	覚える	14	2.657	1.18e-04	19	cannot tell	core
+move	Fire	炎	29	6.422	4.06e-36	35	spread	common
+move	Fire	火傷	20	4.824	2.35e-19	32	spread	common
+move	Fire	焼く	4	inf	1.48e-06	5	cannot tell	common
+move	Fire	尽くす	4	inf	1.48e-06	5	cannot tell	common
+move	Fire	燃え滾る	4	inf	7.16e-06	4	cannot tell	absent
+move	Fire	状態	25	1.022	4.99e-05	26	spread	core
+move	Fire	纏う	7	2.939	7.99e-05	6	cannot tell	common
+move	Fire	燃やす	3	inf	4.56e-04	2	cannot tell	common
+move	Fire	爆発	4	4.322	4.77e-04	6	cannot tell	common
+move	Fire	激しい	7	2.497	4.95e-04	8	cannot tell	core
+move	Water	水	23	6.179	6.59e-27	31	spread	core
+move	Water	水中	3	inf	9.99e-05	2	cannot tell	common
+move	Water	泡	3	inf	2.06e-04	7	cannot tell	common
+move	Water	発射	8	2.253	5.26e-04	11	cannot tell	common
+move	Grass	葉っぱ	6	inf	2.75e-08	13	cannot tell	neither
+move	Grass	種	5	5.719	5.46e-06	9	cannot tell	core
+move	Grass	回復	12	2.331	1.08e-05	17	spread	common
+move	Grass	養分	4	inf	1.46e-05	3	cannot tell	neither
+move	Grass	吸い取る	6	3.996	2.08e-05	7	cannot tell	neither
+move	Electric	電気	22	6.672	2.25e-24	27	spread	core
+move	Electric	電撃	14	6.996	3.62e-15	10	cannot tell	neither
+move	Electric	麻痺	16	4.691	1.92e-14	23	spread	common
+move	Electric	纏う	7	3.081	8.64e-05	8	cannot tell	common
+move	Electric	浴びせる	8	2.87	1.07e-04	6	cannot tell	neither
+move	Electric	溜める	5	3.837	2.41e-04	6	cannot tell	common
+move	Ice	凍る	9	7.269	2.62e-12	10	cannot tell	common
+move	Ice	氷	11	5.072	8.61e-12	14	cannot tell	common
+move	Ice	冷気	6	7.02	1.42e-08	9	cannot tell	neither
+move	Ice	雪	6	7.0	6.65e-08	7	cannot tell	common
+move	Ice	冷たい	6	6.022	9.77e-08	5	cannot tell	common
+move	Ice	吹き付ける	5	3.553	1.50e-04	6	cannot tell	neither
+move	Ice	降らす	3	inf	1.86e-04	2	cannot tell	neither
+move	Fighting	ダメージ	26	1.122	3.71e-05	43	spread	neither
+move	Fighting	繰り出す	10	2.45	4.27e-05	14	cannot tell	common
+move	Fighting	拳	5	4.024	1.15e-04	7	cannot tell	common
+move	Fighting	防御	13	1.589	6.04e-04	20	spread	common
+move	Fighting	キック	4	3.946	7.49e-04	9	cannot tell	neither
+move	Poison	毒	24	5.679	1.64e-30	54	spread	common
+move	Poison	猛毒	5	6.752	4.47e-07	6	cannot tell	cannot tell
+move	Poison	状態	24	1.278	4.58e-07	28	spread	core
+move	Poison	溶かす	4	inf	7.60e-06	7	cannot tell	common
+move	Poison	有る	18	1.43	2.62e-05	26	spread	core
+move	Poison	侵す	4	5.803	5.64e-05	2	cannot tell	absent
+move	Poison	ガス	3	inf	3.42e-04	7	cannot tell	common
+move	Ground	地面	7	4.342	1.67e-07	13	cannot tell	common
+move	Ground	泥	4	8.451	4.00e-06	10	cannot tell	common
+move	Ground	砂	3	6.449	1.07e-04	7	cannot tell	common
+move	Ground	大地	3	6.028	1.67e-04	3	cannot tell	common
+move	Ground	骨	3	5.44	3.69e-04	10	cannot tell	common
+move	Flying	空	4	5.865	1.54e-05	9	cannot tell	core
+move	Flying	嘴	4	5.28	2.25e-05	7	cannot tell	neither
+move	Flying	風	5	3.99	7.37e-05	11	cannot tell	core
+move	Flying	空中	3	4.563	7.26e-04	2	cannot tell	common
+move	Psychic	超能力	11	7.21	3.15e-11	8	cannot tell	absent
+move	Psychic	不思議	14	3.867	1.83e-09	16	cannot tell	common
+move	Psychic	特殊	13	2.492	1.93e-06	16	cannot tell	core
+move	Psychic	念力	5	inf	5.88e-06	6	cannot tell	absent
+move	Psychic	入れ替える	7	3.847	1.60e-05	12	cannot tell	common
+move	Psychic	サイコパワー	4	inf	1.42e-04	4	cannot tell	absent
+move	Psychic	壁	4	4.283	6.88e-04	9	cannot tell	core
+move	Psychic	送る	4	4.538	9.31e-04	5	cannot tell	core
+move	Bug	糸	4	5.637	1.38e-05	10	cannot tell	common
+move	Bug	呼び出す	3	6.416	3.72e-04	3	cannot tell	common
+move	Rock	岩	10	6.445	1.16e-15	17	spread	common
+move	Ghost	影	6	inf	7.07e-09	9	cannot tell	common
+move	Ghost	怨念	3	inf	1.34e-04	4	cannot tell	absent
+move	Ghost	見せる	3	5.204	5.74e-04	7	cannot tell	core
+move	Steel	盾	4	6.086	6.36e-05	2	cannot tell	common
+move	Steel	固い	7	3.018	7.49e-05	14	cannot tell	core
+move	Steel	鋼	3	7.027	1.38e-04	5	cannot tell	neither

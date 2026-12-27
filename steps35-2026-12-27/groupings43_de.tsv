@@ -1,0 +1,849 @@
+characteristic	group	word	units_of_group	log2_MH_ratio	chance	count_in_group_text	L1	everyday_level
+item category	All machines	anwender	130	6.27	1.66e-87	89	spread	neither
+item category	All machines	ziel	118	4.74	1.12e-64	57	cannot tell	core
+item category	All machines	gegner	99	4.783	5.00e-48	106	not spread	core
+item category	All machines	greifen	57	8.114	6.43e-33	30	cannot tell	core
+item category	All machines	runde	51	6.848	4.35e-19	61	not spread	core
+item category	All machines	attacke	70	2.147	1.05e-12	62	spread	neither
+item category	All machines	treffen	53	2.527	1.03e-11	35	cannot tell	core
+item category	All machines	schaden	43	2.722	6.20e-10	35	cannot tell	core
+item category	All machines	senken	34	3.299	8.27e-10	31	cannot tell	common
+item category	All machines	stark	34	2.529	5.30e-09	21	cannot tell	core
+item category	All machines	angreifen	18	inf	1.65e-08	11	cannot tell	core
+item category	All machines	angriff	43	2.356	5.71e-08	33	cannot tell	core
+item category	All machines	vergiften	12	7.036	8.05e-07	10	cannot tell	common
+item category	All machines	attackieren	10	inf	1.56e-06	14	cannot tell	neither
+item category	All machines	gegnerisch	29	2.735	1.13e-05	18	cannot tell	neither
+item category	All machines	verbrennung	13	3.338	1.94e-05	7	cannot tell	neither
+item category	All machines	kraft	30	2.394	2.67e-05	14	cannot tell	core
+item category	All machines	erfolgen	6	inf	7.16e-05	7	cannot tell	common
+item category	All machines	tauschen	10	inf	7.91e-05	5	cannot tell	core
+item category	All machines	paralysieren	11	inf	1.40e-04	3	cannot tell	absent
+item category	All machines	verbrennen	7	inf	1.81e-04	3	cannot tell	common
+item category	All machines	angreifer	27	2.188	9.72e-04	27	cannot tell	common
+item category	All mail	briefpapier	24	inf	3.19e-39	15	not spread	cannot tell
+item category	All mail	geben	24	4.088	1.32e-25	16	not spread	core
+item category	All mail	hintergrund	16	inf	7.22e-24	6	cannot tell	core
+item category	All mail	pokémon	34	1.582	2.59e-15	19	spread	neither
+item category	All mail	brief	12	6.606	3.72e-15	16	not spread	core
+item category	All mail	tragen	22	2.061	5.34e-12	24	not spread	core
+item category	All mail	brücke	3	inf	1.39e-05	3	cannot tell	core
+item category	All mail	aufdruck	3	inf	6.90e-05	4	cannot tell	neither
+item category	Apricorn balls	fangen	7	4.842	7.40e-11	12	spread	common
+item category	Apricorn balls	ball	7	4.46	3.14e-10	12	spread	core
+item category	Apricorn balls	ungewöhnlich	5	5.399	3.76e-08	2	cannot tell	core
+item category	Apricorn balls	eignen	5	5.597	7.75e-08	6	not spread	common
+item category	Apricorn balls	gut	5	4.158	2.19e-06	6	not spread	core
+item category	Apricorn balls	lassen	5	2.876	1.02e-04	6	spread	core
+item category	Apricorn balls	leicht	4	3.586	1.65e-04	4	cannot tell	core
+item category	Apricorn box	aprikoko	7	inf	5.38e-14	18	spread	absent
+item category	Apricorn box	verströmen	6	inf	7.26e-12	7	not spread	neither
+item category	Apricorn box	geruch	6	inf	7.26e-12	9	not spread	common
+item category	Apricorn box	riechen	4	inf	6.81e-08	6	spread	neither
+item category	Bad held items	träger	5	3.98	2.31e-06	10	spread	common
+item category	Bad held items	item	6	2.403	6.64e-06	10	spread	neither
+item category	Bad held items	tragen	6	1.638	7.06e-04	10	spread	core
+item category	Baking only	pflanzen	14	inf	7.47e-23	2	cannot tell	common
+item category	Baking only	lehmboden	14	4.846	8.55e-19	2	cannot tell	absent
+item category	Baking only	wachsen	14	4.466	3.81e-17	3	cannot tell	core
+item category	Baking only	knursp-zutat	14	3.44	2.10e-15	2	cannot tell	absent
+item category	Baking only	pokériegel	9	inf	2.79e-14	2	cannot tell	absent
+item category	Baking only	beerensorte	9	inf	2.79e-14	3	cannot tell	absent
+item category	Baking only	zutat	9	4.263	1.26e-08	3	cannot tell	neither
+item category	Baking only	erhöhen	9	2.324	2.37e-05	4	cannot tell	core
+item category	Baking only	selten	5	4.322	3.71e-05	3	cannot tell	core
+item category	Baking only	drittel	3	inf	2.00e-04	2	cannot tell	common
+item category	Choice	einsetzbar	3	8.672	7.78e-07	5	cannot tell	neither
+item category	Choice	attacke	3	3.672	4.62e-04	5	cannot tell	neither
+item category	Collectibles	scherbe	4	inf	5.11e-08	2	cannot tell	common
+item category	Collectibles	sammler	5	5.401	6.07e-08	4	cannot tell	common
+item category	Collectibles	antik	4	6.26	3.35e-06	2	cannot tell	common
+item category	Collectibles	finden	4	4.127	7.13e-05	7	cannot tell	core
+item category	Curry ingredients	pokécamping-mahlzeit	25	inf	6.90e-45	24	spread	absent
+item category	Curry ingredients	zutat	25	4.544	7.61e-32	28	spread	neither
+item category	Curry ingredients	curry	4	inf	7.83e-08	4	spread	neither
+item category	Curry ingredients	speise	4	8.06	1.78e-06	4	spread	common
+item category	Curry ingredients	überraschend	4	6.044	1.14e-05	3	spread	core
+item category	Curry ingredients	verleihen	4	5.716	4.48e-05	4	spread	core
+item category	Curry ingredients	aroma	4	4.477	9.03e-05	4	spread	neither
+item category	Curry ingredients	kochen	3	6.045	2.39e-04	3	spread	common
+item category	Data cards	pokéathlon-rekord	27	inf	1.18e-43	15	spread	absent
+item category	Data cards	speichern	27	8.188	3.30e-42	15	spread	neither
+item category	Data cards	zeigen	27	7.525	1.65e-41	14	spread	core
+item category	Data cards	karte	27	6.044	5.54e-39	15	spread	common
+item category	Data cards	belegen	12	7.986	3.60e-15	2	spread	common
+item category	Dex completion	fossil	13	inf	3.13e-24	15	cannot tell	neither
+item category	Dex completion	urzeitlich	13	inf	3.13e-24	3	cannot tell	absent
+item category	Dex completion	uralt	11	9.52	8.81e-20	6	cannot tell	common
+item category	Dex completion	leben	10	8.799	2.84e-17	9	cannot tell	core
+item category	Dex completion	sehen	10	7.384	6.73e-16	6	cannot tell	core
+item category	Dex completion	teil	10	7.214	1.11e-15	6	cannot tell	core
+item category	Dex completion	tiefsee	5	inf	7.51e-09	5	cannot tell	neither
+item category	Dex completion	antik	5	7.07	1.40e-08	4	cannot tell	common
+item category	Dex completion	pokémon	15	1.197	1.04e-05	20	spread	neither
+item category	Effort drop	freundlich	6	inf	1.22e-10	4	cannot tell	common
+item category	Effort drop	verringern	6	7.033	8.52e-10	2	cannot tell	common
+item category	Effort drop	stärken	6	6.033	3.41e-09	2	cannot tell	common
+item category	Effort drop	sinken	6	3.333	3.30e-06	4	cannot tell	core
+item category	Effort drop	essen	6	2.946	1.23e-05	3	cannot tell	core
+item category	Effort drop	beere	6	2.51	5.78e-05	3	cannot tell	neither
+item category	Effort drop	wert	5	2.863	2.25e-04	2	cannot tell	core
+item category	Effort training	initiative	7	4.804	1.87e-09	5	cannot tell	neither
+item category	Effort training	senken	7	4.422	1.94e-09	7	cannot tell	common
+item category	Effort training	dafür	7	4.491	4.92e-09	3	cannot tell	core
+item category	Effort training	kampf	7	3.894	3.20e-08	5	cannot tell	core
+item category	Effort training	item	7	2.545	8.68e-06	8	spread	neither
+item category	Effort training	tragen	7	2.373	1.90e-05	8	spread	core
+item category	Effort training	erhöhen	6	2.798	5.14e-05	2	cannot tell	core
+item category	Event items	insel	3	7.066	6.88e-05	6	cannot tell	core
+item category	Evolution	bestimmt	32	4.107	8.76e-34	32	spread	core
+item category	Evolution	entwicklung	21	5.594	4.01e-25	19	spread	common
+item category	Evolution	lösen	21	5.099	2.38e-23	18	not spread	core
+item category	Evolution	lieblingsstück	11	6.192	1.29e-16	11	cannot tell	neither
+item category	Evolution	besonderer	12	5.338	5.36e-12	7	cannot tell	core
+item category	Evolution	stein	12	4.409	3.70e-11	11	cannot tell	core
+item category	Evolution	speziell	9	5.95	7.06e-11	5	cannot tell	common
+item category	Evolution	pokémon	33	1.144	7.44e-09	35	spread	neither
+item category	Evolution	sonderbar	9	4.308	7.88e-09	3	cannot tell	common
+item category	Evolution	seltsam	4	4.58	1.20e-04	5	cannot tell	common
+item category	Flutes	glas	3	inf	2.39e-06	5	spread	common
+item category	Flutes	spielzeugflöte	3	inf	2.39e-06	5	spread	absent
+item category	Flutes	gläsern	3	inf	2.39e-06	7	not spread	neither
+item category	Flutes	flöte	3	7.066	9.54e-06	7	not spread	common
+item category	Gameplay	gerät	10	5.292	2.34e-10	15	cannot tell	common
+item category	Gameplay	aufbewahren	8	6.078	2.19e-08	11	cannot tell	common
+item category	Gameplay	glücksbringer	6	6.588	5.28e-07	7	cannot tell	absent
+item category	Gameplay	angeln	5	inf	7.60e-07	5	cannot tell	common
+item category	Gameplay	box	5	6.515	4.96e-06	7	cannot tell	neither
+item category	Gameplay	beutel	5	5.849	1.60e-05	5	cannot tell	common
+item category	Gameplay	jederzeit	4	inf	2.28e-05	4	cannot tell	common
+item category	Gameplay	information	3	inf	4.32e-05	5	cannot tell	common
+item category	Gameplay	form	8	2.667	6.98e-05	7	cannot tell	core
+item category	Gameplay	gewässer	3	inf	2.15e-04	4	cannot tell	common
+item category	Gameplay	wahrscheinlichkeit	4	5.191	2.22e-04	4	cannot tell	common
+item category	Gameplay	ermöglichen	10	2.008	3.42e-04	9	cannot tell	common
+item category	Gameplay	nützlich	3	5.8	3.85e-04	5	cannot tell	common
+item category	Gameplay	klapprad	3	inf	5.06e-04	6	cannot tell	absent
+item category	Gameplay	trainer	5	2.974	9.83e-04	8	cannot tell	neither
+item category	Healing	kp	13	6.309	2.69e-21	32	spread	neither
+item category	Healing	punkt	11	6.941	7.20e-18	19	cannot tell	core
+item category	Healing	auffüllen	9	9.229	1.59e-15	16	cannot tell	neither
+item category	Healing	füllen	7	4.39	2.89e-08	10	cannot tell	core
+item category	Healing	wunde	4	inf	2.01e-07	3	cannot tell	common
+item category	Healing	helfen	4	8.061	8.61e-07	3	cannot tell	core
+item category	Healing	pokémon	13	1.402	3.93e-06	21	cannot tell	neither
+item category	Held items	träger	42	5.58	1.26e-45	54	spread	common
+item category	Held items	item	47	2.034	2.18e-21	84	not spread	neither
+item category	Held items	tragen	51	1.744	5.78e-19	94	spread	core
+item category	Held items	verlängern	7	inf	4.93e-09	10	cannot tell	common
+item category	Held items	dauer	7	inf	4.93e-09	10	cannot tell	common
+item category	Held items	attacke	25	1.812	4.19e-08	30	not spread	neither
+item category	Held items	schaden	13	2.767	2.23e-07	16	cannot tell	core
+item category	Held items	geben	20	1.743	8.62e-06	20	cannot tell	core
+item category	Held items	einsetzen	8	3.329	1.15e-05	6	cannot tell	common
+item category	Held items	effekt	5	4.35	8.47e-05	5	cannot tell	common
+item category	Held items	genauigkeit	5	3.837	1.01e-04	10	cannot tell	common
+item category	Held items	stetig	3	inf	1.17e-04	3	cannot tell	common
+item category	Held items	verursachen	6	3.223	2.34e-04	6	cannot tell	core
+item category	Held items	einmalig	7	3.144	2.34e-04	9	cannot tell	common
+item category	Held items	erhöhen	19	1.33	3.26e-04	25	spread	core
+item category	Held items	schützen	4	4.174	6.80e-04	6	cannot tell	core
+item category	In a pinch	notlage	9	10.222	9.46e-17	14	spread	neither
+item category	In a pinch	knursp-zutat	9	4.698	2.68e-14	5	cannot tell	absent
+item category	In a pinch	beere	9	4.494	1.73e-13	10	not spread	neither
+item category	In a pinch	stecken	8	7.24	2.65e-13	4	cannot tell	common
+item category	In a pinch	halten	9	4.864	2.84e-13	4	cannot tell	core
+item category	In a pinch	heben	8	5.14	5.42e-11	8	cannot tell	core
+item category	In a pinch	item	9	2.177	1.35e-06	13	spread	neither
+item category	In a pinch	erhöhen	8	2.725	1.70e-06	5	cannot tell	core
+item category	In a pinch	tragen	9	1.964	5.14e-06	11	spread	core
+item category	In a pinch	pokémon	9	1.327	2.49e-04	10	spread	neither
+item category	Jewels	juwel	18	inf	7.12e-23	2	spread	common
+item category	Jewels	einmalig	18	inf	7.12e-23	2	spread	common
+item category	Loot	geld	10	7.031	8.22e-14	9	cannot tell	core
+item category	Loot	verkaufen	10	5.224	1.56e-12	11	not spread	core
+item category	Loot	sammler	12	4.99	2.16e-12	6	cannot tell	common
+item category	Loot	hemd	10	4.975	4.49e-10	5	cannot tell	common
+item category	Loot	kultur	7	inf	7.14e-10	5	cannot tell	common
+item category	Loot	letzter	10	4.29	6.27e-09	5	cannot tell	core
+item category	Loot	dafür	11	3.677	1.20e-08	6	cannot tell	core
+item category	Loot	groß	11	3.405	2.84e-08	16	spread	core
+item category	Loot	wert	12	2.904	5.18e-08	19	spread	core
+item category	Loot	blatt	4	8.061	1.72e-06	3	cannot tell	core
+item category	Loot	erfreuen	5	5.894	2.31e-06	4	cannot tell	common
+item category	Loot	färbung	3	inf	4.67e-06	2	cannot tell	common
+item category	Loot	alt	7	3.954	5.49e-06	7	cannot tell	core
+item category	Loot	selten	6	4.225	7.10e-06	11	spread	core
+item category	Loot	preis	4	7.448	9.54e-06	6	cannot tell	core
+item category	Loot	hübsch	4	5.138	4.55e-05	5	cannot tell	common
+item category	Loot	klein	5	4.043	4.58e-05	7	cannot tell	core
+item category	Loot	glanz	3	inf	4.94e-05	4	cannot tell	common
+item category	Loot	silber	3	inf	4.94e-05	5	cannot tell	core
+item category	Loot	perle	3	inf	4.94e-05	6	cannot tell	common
+item category	Loot	schön	5	3.867	7.17e-05	12	not spread	core
+item category	Loot	pilz	3	6.637	8.98e-05	11	spread	common
+item category	Loot	anfertigen	4	5.315	1.20e-04	3	cannot tell	common
+item category	Loot	hoch	7	2.693	1.73e-04	14	not spread	core
+item category	Loot	währung	3	inf	2.80e-04	2	cannot tell	neither
+item category	Loot	silbern	3	4.75	3.56e-04	2	cannot tell	common
+item category	Loot	beliebtheit	4	3.638	8.88e-04	2	cannot tell	neither
+item category	Medicine	erregen	9	inf	2.79e-14	2	cannot tell	common
+item category	Medicine	selbstheilung	8	inf	1.71e-12	11	cannot tell	absent
+item category	Medicine	essen	10	3.342	3.33e-10	7	cannot tell	core
+item category	Medicine	kampf	10	3.448	6.59e-10	5	cannot tell	core
+item category	Medicine	geben	10	2.896	1.34e-08	10	cannot tell	core
+item category	Medicine	knursp-zutat	10	2.823	2.01e-08	7	cannot tell	absent
+item category	Medicine	heilen	7	4.65	4.12e-08	4	cannot tell	common
+item category	Medicine	beere	10	2.687	4.29e-08	21	spread	neither
+item category	Medicine	tragen	10	2.377	1.41e-07	36	spread	core
+item category	Medicine	item	10	2.176	5.50e-07	17	cannot tell	neither
+item category	Medicine	bewirken	6	4.015	4.10e-06	4	cannot tell	common
+item category	Medicine	punkt	3	7.585	3.61e-04	6	cannot tell	core
+item category	Mega Stones	mega-stein	86	inf	9.21e-63	4	cannot tell	absent
+item category	Mega Stones	durchführen	86	inf	9.21e-63	4	cannot tell	common
+item category	Mega Stones	mysteriös	86	8.594	1.16e-60	4	cannot tell	neither
+item category	Mega Stones	kampf	86	5.659	4.34e-56	4	cannot tell	core
+item category	Mega Stones	tragen	86	3.668	1.50e-48	3	cannot tell	core
+item category	Miracle shooter	austausch	18	inf	2.49e-26	2	spread	common
+item category	Miracle shooter	enden	18	inf	2.49e-26	2	spread	core
+item category	Miracle shooter	wirkung	18	7.992	4.50e-24	2	spread	core
+item category	Miracle shooter	heben	19	5.49	5.51e-22	3	spread	core
+item category	Miracle shooter	kampf	18	2.982	1.65e-15	2	spread	core
+item category	Miracle shooter	gebrauch	5	inf	3.19e-09	5	not spread	core
+item category	Miracle shooter	mitstreiter	4	7.495	1.35e-07	4	not spread	neither
+item category	Miracle shooter	pokémon	20	1.161	1.14e-05	6	spread	neither
+item category	Mulch	mulch	5	inf	8.29e-11	5	not spread	absent
+item category	Mulch	beerenfeld	5	inf	8.29e-11	5	not spread	absent
+item category	Mulch	nutzung	5	8.403	2.49e-10	5	not spread	neither
+item category	Mulch	dünger	4	inf	1.12e-08	4	not spread	neither
+item category	Mulch	boden	4	5.622	7.81e-07	6	not spread	core
+item category	Mulch	weich	4	4.91	6.97e-06	6	spread	common
+item category	Mulch	beere	4	3.326	2.15e-04	6	spread	neither
+item category	Nature mints	minze	21	inf	3.46e-25	2	spread	neither
+item category	Nature mints	schnuppern	21	inf	3.46e-25	2	spread	neither
+item category	Nature mints	steigen	21	5.858	8.75e-23	2	spread	core
+item category	Nature mints	pokémon	21	1.858	1.10e-10	2	spread	neither
+item category	Nature mints	verteidigung	9	inf	8.21e-09	2	spread	common
+item category	Nature mints	angriff	9	4.636	3.78e-07	2	spread	core
+item category	Other	beere	5	2.812	2.74e-05	9	spread	neither
+item category	Other	träger	4	4.17	3.07e-05	3	cannot tell	common
+item category	Other	treffen	5	2.408	4.88e-05	8	spread	core
+item category	Other	tragen	5	2.187	5.06e-04	7	spread	core
+item category	Other	item	5	2.217	5.54e-04	9	spread	neither
+item category	PP recovery	ap	5	6.822	1.23e-09	12	spread	neither
+item category	PP recovery	füllen	5	4.763	4.07e-08	11	spread	core
+item category	PP recovery	attacke	4	3.351	2.57e-04	7	cannot tell	neither
+item category	Picky healing	aroma	5	inf	2.68e-09	2	cannot tell	neither
+item category	Picky healing	verwirren	5	5.459	1.50e-07	3	cannot tell	common
+item category	Picky healing	füllen	5	3.459	1.66e-05	7	spread	core
+item category	Picky healing	kp	5	2.585	2.16e-04	7	spread	neither
+item category	Picky healing	beere	5	2.459	3.18e-04	3	cannot tell	neither
+item category	Picky healing	tragen	5	2.459	3.18e-04	6	spread	core
+item category	Picky healing	item	5	2.237	6.35e-04	6	spread	neither
+item category	Picnic	tischtuch	18	inf	2.39e-18	11	spread	neither
+item category	Picnic	pikser	15	inf	6.98e-13	8	spread	absent
+item category	Picnic	tasse	12	inf	1.77e-10	6	spread	neither
+item category	Picnic	dank	10	4.825	4.70e-07	5	spread	core
+item category	Picnic	beliebt	11	4.149	5.17e-07	8	spread	core
+item category	Picnic	design	10	4.547	5.59e-07	5	spread	neither
+item category	Picnic	material	8	4.243	3.39e-06	3	spread	common
+item category	Picnic	laune	6	inf	1.23e-05	4	spread	common
+item category	Picnic	picknickteller	6	inf	1.23e-05	4	spread	absent
+item category	Picnic	teller	6	inf	1.23e-05	4	spread	common
+item category	Picnic	variieren	6	inf	1.23e-05	4	spread	neither
+item category	Picnic	speise	6	8.418	1.91e-05	4	spread	common
+item category	Picnic	robust	6	4.907	9.08e-05	6	spread	common
+item category	Picnic	flasche	5	inf	1.01e-04	3	spread	common
+item category	Picnic	esstisch	5	inf	1.21e-04	5	spread	neither
+item category	Picnic	stoff	5	4.659	3.96e-04	5	spread	core
+item category	Picnic	farbe	7	3.132	4.53e-04	5	spread	core
+item category	Picnic	dick	5	4.634	5.94e-04	4	spread	core
+item category	Picnic	blau	5	4.457	6.96e-04	3	spread	core
+item category	Plates	inne	19	inf	2.53e-26	2	spread	common
+item category	Plates	wohnen	19	inf	2.53e-26	2	spread	core
+item category	Plates	erlangen	19	inf	2.53e-26	2	spread	core
+item category	Plates	steintafel	19	inf	2.53e-26	3	spread	absent
+item category	Plates	energie	19	9.59	1.52e-25	2	spread	common
+item category	Plates	anwenden	19	5.503	2.88e-23	2	spread	core
+item category	Plates	kraft	19	5.046	6.05e-22	2	spread	core
+item category	Plates	bestimmt	19	4.28	2.25e-19	2	spread	core
+item category	Plot advancement	schlüssel	10	4.911	5.72e-09	14	cannot tell	common
+item category	Plot advancement	legende	7	inf	3.16e-08	4	cannot tell	common
+item category	Plot advancement	schiffswrack	6	inf	2.68e-07	5	cannot tell	cannot tell
+item category	Plot advancement	pass	5	inf	3.80e-07	6	cannot tell	common
+item category	Plot advancement	team	8	4.309	8.20e-07	9	cannot tell	neither
+item category	Plot advancement	city	9	3.601	1.44e-06	10	cannot tell	common
+item category	Plot advancement	ernte	7	5.017	1.47e-06	6	cannot tell	common
+item category	Plot advancement	könig	7	5.017	1.53e-06	6	cannot tell	core
+item category	Plot advancement	reichen	7	4.866	1.62e-06	6	cannot tell	core
+item category	Plot advancement	zerbrechlich	5	inf	4.55e-06	2	cannot tell	common
+item category	Plot advancement	peony	4	inf	2.02e-05	3	cannot tell	absent
+item category	Plot advancement	notiz	4	5.825	9.71e-05	3	cannot tell	common
+item category	Plot advancement	verlieren	5	4.071	1.21e-04	8	cannot tell	core
+item category	Plot advancement	galaktik	3	inf	2.54e-04	3	cannot tell	absent
+item category	Plot advancement	devon	4	5.793	2.67e-04	7	cannot tell	neither
+item category	Plot advancement	professor	3	6.281	5.20e-04	3	cannot tell	common
+item category	Plot advancement	ross	4	4.764	8.28e-04	3	cannot tell	common
+item category	Plot advancement	treu	4	4.764	8.28e-04	3	cannot tell	common
+item category	Revival	kampfunfähig	4	inf	1.72e-08	4	cannot tell	absent
+item category	Revival	wiederbeleben	4	inf	1.72e-08	4	cannot tell	neither
+item category	Revival	beleben	4	inf	1.72e-08	9	spread	common
+item category	Revival	auffüllen	4	6.492	2.40e-07	4	cannot tell	neither
+item category	Revival	kp	4	4.684	6.68e-06	10	spread	neither
+item category	Revival	vollständig	3	6.665	1.16e-05	5	cannot tell	core
+item category	Revival	füllen	3	5.073	8.19e-05	4	cannot tell	core
+item category	Sandwich ingredients	zutat	41	5.216	9.78e-42	43	spread	neither
+item category	Sandwich ingredients	würzmittel	23	inf	4.43e-28	23	spread	absent
+item category	Sandwich ingredients	salzig	17	9.046	1.34e-19	16	spread	neither
+item category	Sandwich ingredients	sauer	12	8.545	1.05e-13	12	spread	common
+item category	Sandwich ingredients	bitter	12	6.75	1.32e-12	12	spread	common
+item category	Sandwich ingredients	süß	11	6.192	9.68e-12	12	spread	common
+item category	Sandwich ingredients	harmonieren	8	inf	4.80e-11	8	spread	neither
+item category	Sandwich ingredients	geschmack	11	5.55	2.04e-10	11	spread	common
+item category	Sandwich ingredients	aroma	8	4.708	4.81e-07	8	spread	neither
+item category	Sandwich ingredients	scharf	7	3.844	3.55e-06	7	spread	core
+item category	Sandwich ingredients	gut	11	2.629	5.17e-06	11	spread	core
+item category	Sandwich ingredients	säuerlich	4	inf	8.11e-06	4	spread	neither
+item category	Sandwich ingredients	hervorragend	4	inf	1.16e-05	4	spread	common
+item category	Sandwich ingredients	passen	4	6.429	2.52e-05	4	spread	core
+item category	Sandwich ingredients	mystisch	5	inf	3.37e-05	5	spread	common
+item category	Sandwich ingredients	belag	4	4.932	3.77e-05	4	spread	neither
+item category	Sandwich ingredients	fettig	4	4.766	5.32e-05	4	spread	neither
+item category	Sandwich ingredients	paldea	5	4.216	5.78e-05	5	spread	absent
+item category	Sandwich ingredients	besitzen	4	5.983	6.98e-05	4	spread	core
+item category	Sandwich ingredients	süßlich	5	6.041	1.23e-04	4	spread	neither
+item category	Sandwich ingredients	schärfegrad	3	inf	1.25e-04	3	spread	absent
+item category	Sandwich ingredients	sandwichbelag	4	inf	1.35e-04	2	spread	absent
+item category	Sandwich ingredients	schneiden	3	5.837	1.56e-04	3	spread	common
+item category	Sandwich ingredients	dominant	3	inf	4.23e-04	3	spread	neither
+item category	Sandwich ingredients	geschmacksnote	3	inf	4.26e-04	3	spread	absent
+item category	Sandwich ingredients	brot	4	4.846	4.88e-04	4	spread	neither
+item category	Sandwich ingredients	vielseitig	3	inf	5.02e-04	3	spread	common
+item category	Sandwich ingredients	sorte	4	4.618	5.57e-04	4	spread	common
+item category	Sandwich ingredients	note	3	6.965	8.15e-04	3	spread	common
+item category	Sandwich ingredients	kombinieren	3	inf	8.52e-04	3	spread	common
+item category	Scarves	wettbewerb	5	inf	2.68e-09	5	cannot tell	neither
+item category	Scarves	trainer	5	7.044	1.61e-08	2	cannot tell	neither
+item category	Scarves	heben	5	4.722	6.75e-07	2	cannot tell	core
+item category	Scarves	erhöhen	5	3.722	8.04e-06	3	cannot tell	core
+item category	Special balls	ball	13	4.532	1.35e-17	38	spread	core
+item category	Special balls	ungewöhnlich	9	6.054	8.00e-14	6	cannot tell	core
+item category	Special balls	fangen	10	4.358	1.20e-11	29	spread	common
+item category	Special balls	leicht	8	3.664	8.72e-08	11	not spread	core
+item category	Special balls	lassen	9	2.976	1.61e-07	15	spread	core
+item category	Species-specific	blütennektar	4	inf	1.70e-08	4	cannot tell	absent
+item category	Species-specific	item	16	1.757	2.44e-07	28	not spread	neither
+item category	Species-specific	tragen	16	1.595	1.04e-06	35	spread	core
+item category	Species-specific	ändern	4	4.487	1.89e-05	4	cannot tell	core
+item category	Species-specific	wandeln	4	inf	2.35e-05	2	cannot tell	common
+item category	Species-specific	form	4	3.548	3.49e-04	4	cannot tell	core
+item category	Species-specific	orb	3	5.798	5.89e-04	6	cannot tell	neither
+item category	Spelunking	begegnen	5	inf	2.52e-10	3	cannot tell	core
+item category	Spelunking	lang	6	3.856	2.65e-07	7	cannot tell	core
+item category	Spelunking	schwach	4	6.269	7.12e-07	5	cannot tell	core
+item category	Spelunking	vermehren	3	inf	7.78e-07	2	cannot tell	core
+item category	Spelunking	wild	6	3.301	9.06e-07	15	spread	core
+item category	Spelunking	parfüm	3	8.665	3.09e-06	2	cannot tell	neither
+item category	Spelunking	fern	3	8.662	4.67e-06	2	cannot tell	core
+item category	Spelunking	wirken	4	4.826	1.83e-05	3	cannot tell	core
+item category	Spelunking	kurz	4	4.082	3.50e-05	4	cannot tell	core
+item category	Spelunking	zeit	4	3.797	1.27e-04	4	cannot tell	core
+item category	Standard balls	ball	17	4.781	3.07e-24	22	spread	core
+item category	Standard balls	fangen	11	4.19	1.42e-12	14	spread	common
+item category	Standard balls	fliegen	6	7.304	8.06e-09	5	cannot tell	core
+item category	Standard balls	erfolgsquote	5	6.349	3.26e-07	4	cannot tell	cannot tell
+item category	Standard balls	wild	5	4.722	5.59e-06	8	cannot tell	core
+item category	Standard balls	leistungsfähig	3	inf	2.19e-05	2	cannot tell	neither
+item category	Standard balls	pokémon	14	1.171	1.76e-04	15	spread	neither
+item category	Standard balls	flink	3	5.622	1.96e-04	2	cannot tell	neither
+item category	Standard balls	rätselhaft	3	5.644	2.24e-04	2	cannot tell	common
+item category	Stat boosts	beenden	7	inf	2.03e-14	4	cannot tell	common
+item category	Stat boosts	tausch	7	inf	2.03e-14	2	cannot tell	common
+item category	Stat boosts	austausch	7	9.883	4.06e-14	3	cannot tell	common
+item category	Stat boosts	wirkung	7	7.883	1.63e-13	5	cannot tell	core
+item category	Stat boosts	heben	8	4.752	2.75e-11	11	spread	core
+item category	Stat boosts	kampf	9	3.515	2.70e-10	13	spread	core
+item category	Stat boosts	wert	4	3.786	1.55e-04	4	cannot tell	core
+item category	Stat boosts	pokémon	9	1.382	1.72e-04	13	spread	neither
+item category	Status cures	beheben	9	8.663	8.41e-18	13	cannot tell	neither
+item category	Status cures	spezialität	7	inf	4.42e-15	13	cannot tell	common
+item category	Status cures	heilen	6	inf	2.15e-11	13	cannot tell	common
+item category	Status cures	spray	6	inf	2.19e-11	6	cannot tell	neither
+item category	Status cures	pokémon	14	1.575	2.83e-07	33	spread	neither
+item category	Status cures	city	4	4.692	1.87e-05	6	cannot tell	common
+item category	Type enhancement	verstärken	21	4.319	1.74e-28	71	spread	common
+item category	Type enhancement	geben	18	3.656	1.95e-18	17	not spread	core
+item category	Type enhancement	item	21	2.657	2.58e-18	56	not spread	neither
+item category	Type enhancement	tragen	21	2.002	6.77e-14	72	spread	core
+item category	Type enhancement	exotisch	4	6.487	1.09e-06	2	cannot tell	common
+item category	Type enhancement	pokémon	18	1.253	4.09e-06	18	not spread	neither
+item category	Type protection	schwächen	18	11.087	6.93e-24	8	spread	common
+item category	Type protection	effektiv	18	7.0	6.24e-23	6	spread	neither
+item category	Type protection	gegnerisch	18	6.766	2.49e-22	4	cannot tell	neither
+item category	Type protection	angreifer	18	5.0	2.07e-20	3	cannot tell	common
+item category	Type protection	beere	18	4.859	1.66e-19	7	spread	neither
+item category	Type protection	attacke	17	3.805	8.44e-15	2	cannot tell	neither
+item category	Type protection	tragen	18	1.269	4.13e-07	7	spread	core
+item category	Type protection	item	18	1.229	7.64e-07	8	spread	neither
+item category	Unused	bedarf	34	inf	2.12e-34	5	cannot tell	common
+item category	Unused	vervielfachen	34	inf	2.12e-34	5	cannot tell	neither
+item category	Unused	aufstufen	34	inf	2.12e-34	5	cannot tell	absent
+item category	Unused	kristallisieren	35	7.815	2.57e-34	6	cannot tell	neither
+item category	Unused	automatisch	34	7.249	8.93e-33	5	cannot tell	common
+item category	Unused	z-attacke	40	2.771	2.96e-20	5	cannot tell	absent
+item category	Unused	rotom-kraft	11	inf	6.94e-13	10	cannot tell	absent
+item category	Unused	bewirken	12	4.925	1.50e-10	11	cannot tell	common
+item category	Unused	blütenblatt	8	6.972	5.94e-09	3	cannot tell	neither
+item category	Unused	erhalten	14	2.545	6.10e-07	8	cannot tell	core
+item category	Unused	attacke	21	1.724	1.18e-05	4	cannot tell	neither
+item category	Unused	schlotberg	3	inf	3.21e-04	3	cannot tell	absent
+item category	Unused	licht	6	3.692	3.27e-04	4	cannot tell	core
+item category	Vitamins	dauerhaft	37	9.617	2.04e-50	11	cannot tell	common
+item category	Vitamins	erhöhen	39	3.99	8.82e-35	16	spread	core
+item category	Vitamins	bonbon	25	9.054	1.78e-33	6	cannot tell	neither
+item category	Vitamins	energie	24	5.82	2.33e-26	4	cannot tell	common
+item category	Vitamins	voll	24	5.67	3.39e-26	4	cannot tell	core
+item category	Vitamins	stecken	24	5.64	1.27e-25	4	cannot tell	common
+item category	Vitamins	pokémon	48	1.529	9.47e-22	26	spread	neither
+item category	Vitamins	level	13	9.077	3.50e-16	5	cannot tell	neither
+item category	Vitamins	basispunkt	7	inf	2.94e-10	2	cannot tell	absent
+item category	Vitamins	verzehr	6	7.073	4.47e-10	2	cannot tell	common
+item category	Vitamins	mochi	7	inf	5.27e-09	2	cannot tell	absent
+item category	Vitamins	gehaltvoll	6	inf	9.23e-09	6	cannot tell	neither
+item category	Vitamins	getränk	6	4.704	2.05e-06	6	cannot tell	common
+item category	Vitamins	beere	7	2.452	8.49e-04	2	cannot tell	neither
+item category	Vitamins	wert	5	2.958	9.44e-04	3	cannot tell	core
+item category	Z-Crystals	innewohnen	29	6.042	9.34e-36	5	spread	neither
+item category	Z-Crystals	stufen	29	6.042	9.34e-36	5	spread	neither
+item category	Z-Crystals	kristall	29	5.82	2.14e-35	5	spread	common
+item category	Z-Crystals	z-attacke	29	3.117	2.48e-24	5	spread	absent
+item category	Z-Crystals	attacke	10	3.171	6.02e-08	3	spread	neither
+item pocket	Battle Items	austausch	25	11.651	2.02e-39	5	cannot tell	common
+item pocket	Battle Items	wirkung	25	7.958	2.15e-36	7	cannot tell	core
+item pocket	Battle Items	heben	27	5.043	2.41e-30	14	cannot tell	core
+item pocket	Battle Items	enden	20	inf	3.97e-30	3	cannot tell	core
+item pocket	Battle Items	kampf	27	3.026	5.06e-22	15	cannot tell	core
+item pocket	Battle Items	stark	14	4.769	3.13e-14	4	cannot tell	core
+item pocket	Battle Items	beenden	7	inf	4.06e-14	4	cannot tell	common
+item pocket	Battle Items	tausch	7	inf	4.06e-14	2	cannot tell	common
+item pocket	Battle Items	pokémon	32	1.262	4.54e-10	27	spread	neither
+item pocket	Battle Items	wert	10	3.686	9.14e-09	5	cannot tell	core
+item pocket	Battle Items	gebrauch	5	9.369	1.44e-08	5	cannot tell	core
+item pocket	Battle Items	mitstreiter	4	6.489	9.32e-07	4	cannot tell	neither
+item pocket	Battle Items	spielzeugflöte	3	8.618	8.19e-05	5	cannot tell	absent
+item pocket	Battle Items	gläsern	3	8.618	8.19e-05	7	cannot tell	neither
+item pocket	Berries	knursp-zutat	60	inf	1.13e-67	20	cannot tell	absent
+item pocket	Berries	beere	62	5.45	1.99e-61	58	not spread	neither
+item pocket	Berries	essen	30	6.942	2.65e-27	19	cannot tell	core
+item pocket	Berries	halten	34	3.886	5.05e-24	8	cannot tell	core
+item pocket	Berries	pokériegel-zutat	21	inf	2.22e-19	2	cannot tell	absent
+item pocket	Berries	säen	21	inf	2.22e-19	2	cannot tell	neither
+item pocket	Berries	lehmboden	21	inf	2.22e-19	3	cannot tell	absent
+item pocket	Berries	effektiv	19	6.431	4.02e-19	7	cannot tell	neither
+item pocket	Berries	item	50	1.628	1.30e-15	54	spread	neither
+item pocket	Berries	schwächen	18	4.376	2.33e-15	8	cannot tell	common
+item pocket	Berries	wachsen	21	5.199	4.73e-15	4	cannot tell	core
+item pocket	Berries	notlage	10	inf	4.89e-14	14	cannot tell	neither
+item pocket	Berries	tragen	47	1.397	1.14e-11	67	spread	core
+item pocket	Berries	fangversuch	6	inf	3.86e-09	2	cannot tell	absent
+item pocket	Berries	stecken	8	5.337	2.28e-08	4	cannot tell	common
+item pocket	Berries	maximalwert	9	inf	1.08e-06	3	cannot tell	absent
+item pocket	Berries	beerensorte	9	inf	1.08e-06	3	cannot tell	absent
+item pocket	Berries	pokériegel	9	8.881	1.66e-06	2	cannot tell	absent
+item pocket	Berries	selbstheilung	8	inf	3.85e-06	11	cannot tell	absent
+item pocket	Berries	wild	17	2.03	4.15e-05	5	cannot tell	core
+item pocket	Berries	angreifer	20	1.44	4.66e-05	4	cannot tell	common
+item pocket	Berries	geben	24	1.406	6.68e-05	17	cannot tell	core
+item pocket	Berries	gegnerisch	18	1.385	1.75e-04	4	cannot tell	neither
+item pocket	Berries	freundlich	6	6.7	2.66e-04	4	cannot tell	common
+item pocket	Berries	füllen	12	2.303	3.45e-04	19	cannot tell	core
+item pocket	Berries	heben	9	2.114	5.68e-04	10	cannot tell	core
+item pocket	Berries	erhöhen	21	1.129	7.64e-04	11	cannot tell	core
+item pocket	Items	bestimmt	80	3.867	7.14e-26	46	cannot tell	core
+item pocket	Items	tragen	246	1.56	2.09e-24	262	spread	core
+item pocket	Items	verstärken	72	5.025	6.35e-19	90	not spread	common
+item pocket	Items	zutat	68	4.286	2.47e-18	72	not spread	neither
+item pocket	Items	mysteriös	92	3.256	3.53e-17	10	cannot tell	neither
+item pocket	Items	mega-stein	86	3.159	3.37e-15	4	cannot tell	absent
+item pocket	Items	träger	53	2.913	1.44e-14	73	spread	common
+item pocket	Items	lösen	40	3.795	8.76e-14	20	cannot tell	core
+item pocket	Items	pokécamping-mahlzeit	25	inf	2.74e-12	24	cannot tell	absent
+item pocket	Items	item	157	1.177	5.89e-12	229	spread	neither
+item pocket	Items	lieblingsstück	14	inf	5.03e-08	14	cannot tell	neither
+item pocket	Items	kampf	110	1.334	1.03e-07	35	cannot tell	core
+item pocket	Items	würzmittel	23	inf	2.57e-07	23	cannot tell	absent
+item pocket	Items	geben	85	1.426	4.60e-07	70	not spread	core
+item pocket	Items	sammler	20	2.79	4.95e-07	11	cannot tell	common
+item pocket	Items	exotisch	8	inf	2.11e-05	6	cannot tell	common
+item pocket	Items	räucherwerk	8	inf	2.11e-05	3	cannot tell	absent
+item pocket	Items	tischtuch	18	inf	2.32e-05	11	cannot tell	neither
+item pocket	Items	salzig	18	inf	5.31e-05	17	cannot tell	neither
+item pocket	Items	dafür	27	1.92	7.95e-05	15	cannot tell	core
+item pocket	Items	steintafel	19	inf	9.20e-05	3	cannot tell	absent
+item pocket	Items	entwicklung	23	3.278	1.05e-04	20	cannot tell	common
+item pocket	Items	antik	9	5.633	1.46e-04	6	cannot tell	common
+item pocket	Items	fossil	13	inf	1.73e-04	15	cannot tell	neither
+item pocket	Items	urzeitlich	13	inf	1.73e-04	3	cannot tell	absent
+item pocket	Items	beliebtheit	14	3.455	2.45e-04	8	cannot tell	neither
+item pocket	Items	duftkraut	6	inf	2.66e-04	3	cannot tell	absent
+item pocket	Items	farbe	14	5.806	3.56e-04	14	cannot tell	core
+item pocket	Items	süß	15	3.854	3.72e-04	17	cannot tell	common
+item pocket	Items	einmalig	25	2.487	4.31e-04	11	cannot tell	common
+item pocket	Items	anfertigen	8	5.487	5.00e-04	4	cannot tell	common
+item pocket	Items	hemd	15	2.197	5.16e-04	7	cannot tell	common
+item pocket	Items	verkaufen	15	3.36	5.25e-04	14	cannot tell	core
+item pocket	Items	pikser	15	inf	5.33e-04	8	cannot tell	absent
+item pocket	Items	schön	12	4.662	8.57e-04	17	cannot tell	core
+item pocket	Items	hübsch	8	4.747	8.81e-04	12	cannot tell	common
+item pocket	Items	verleihen	9	3.147	9.14e-04	9	cannot tell	core
+item pocket	Key Items	z-attacke	69	inf	3.53e-31	10	cannot tell	absent
+item pocket	Key Items	zeigen	32	inf	1.49e-18	18	cannot tell	core
+item pocket	Key Items	karte	33	5.836	7.50e-17	23	cannot tell	common
+item pocket	Key Items	automatisch	36	7.941	1.66e-16	7	cannot tell	common
+item pocket	Key Items	speichern	29	inf	5.46e-16	17	cannot tell	neither
+item pocket	Key Items	bedarf	34	inf	2.11e-15	5	cannot tell	common
+item pocket	Key Items	vervielfachen	34	inf	2.11e-15	5	cannot tell	neither
+item pocket	Key Items	aufstufen	34	inf	2.11e-15	5	cannot tell	absent
+item pocket	Key Items	innewohnen	36	inf	3.69e-15	6	cannot tell	neither
+item pocket	Key Items	kristall	39	5.038	5.60e-15	8	cannot tell	common
+item pocket	Key Items	pokéathlon-rekord	27	inf	6.95e-15	15	cannot tell	absent
+item pocket	Key Items	kristallisieren	35	5.951	1.04e-14	6	cannot tell	neither
+item pocket	Key Items	stufen	35	inf	1.58e-14	5	cannot tell	neither
+item pocket	Key Items	sammeln	15	5.042	2.75e-09	8	cannot tell	core
+item pocket	Key Items	schlüssel	15	inf	4.59e-09	21	cannot tell	common
+item pocket	Key Items	erhalten	27	2.57	2.09e-08	21	cannot tell	core
+item pocket	Key Items	gerät	13	4.369	3.73e-08	20	cannot tell	common
+item pocket	Key Items	geheimnisvoll	14	4.263	1.26e-06	5	cannot tell	common
+item pocket	Key Items	blütenblatt	9	inf	1.82e-06	4	cannot tell	neither
+item pocket	Key Items	rotom-kraft	11	inf	5.85e-06	10	cannot tell	absent
+item pocket	Key Items	aufbewahren	10	inf	5.94e-06	13	cannot tell	common
+item pocket	Key Items	könig	9	5.115	1.12e-05	8	cannot tell	core
+item pocket	Key Items	city	15	3.095	1.19e-05	17	cannot tell	common
+item pocket	Key Items	team	11	4.167	1.35e-05	13	cannot tell	neither
+item pocket	Key Items	öffnen	7	inf	1.93e-05	9	cannot tell	core
+item pocket	Key Items	ermöglichen	24	1.978	2.54e-05	14	cannot tell	common
+item pocket	Key Items	legende	7	inf	9.58e-05	4	cannot tell	common
+item pocket	Key Items	verbergen	6	4.366	1.34e-04	5	cannot tell	common
+item pocket	Key Items	ernte	8	3.944	1.71e-04	7	cannot tell	common
+item pocket	Key Items	ross	6	inf	2.55e-04	5	cannot tell	common
+item pocket	Key Items	treu	6	inf	2.55e-04	5	cannot tell	common
+item pocket	Key Items	aprikoko	8	inf	3.09e-04	19	cannot tell	absent
+item pocket	Key Items	reichen	8	3.246	3.54e-04	7	cannot tell	core
+item pocket	Key Items	unsichtbar	3	inf	4.29e-04	7	cannot tell	common
+item pocket	Key Items	verlieren	7	3.827	5.24e-04	10	cannot tell	core
+item pocket	Key Items	glücksbringer	7	inf	5.57e-04	8	cannot tell	absent
+item pocket	Key Items	benötigen	10	3.697	5.61e-04	8	cannot tell	common
+item pocket	Key Items	notiz	5	inf	8.56e-04	4	cannot tell	common
+item pocket	Mail	briefpapier	24	inf	3.19e-39	15	not spread	cannot tell
+item pocket	Mail	geben	24	4.088	1.32e-25	16	not spread	core
+item pocket	Mail	hintergrund	16	inf	7.22e-24	6	cannot tell	core
+item pocket	Mail	pokémon	34	1.582	2.59e-15	19	spread	neither
+item pocket	Mail	brief	12	6.606	3.72e-15	16	not spread	core
+item pocket	Mail	tragen	22	2.061	5.34e-12	24	not spread	core
+item pocket	Mail	brücke	3	inf	1.39e-05	3	cannot tell	core
+item pocket	Mail	aufdruck	3	inf	6.90e-05	4	cannot tell	neither
+item pocket	Medicine	pokémon	105	1.786	2.94e-50	101	spread	neither
+item pocket	Medicine	dauerhaft	37	8.539	9.69e-38	11	cannot tell	common
+item pocket	Medicine	bonbon	25	7.981	8.40e-26	6	cannot tell	neither
+item pocket	Medicine	minze	21	inf	8.75e-23	2	cannot tell	neither
+item pocket	Medicine	schnuppern	21	inf	8.75e-23	2	cannot tell	neither
+item pocket	Medicine	füllen	22	5.648	1.92e-19	27	cannot tell	core
+item pocket	Medicine	stecken	24	4.566	3.76e-18	4	cannot tell	common
+item pocket	Medicine	kp	22	4.709	8.31e-18	47	spread	neither
+item pocket	Medicine	energie	24	4.15	3.62e-17	4	cannot tell	common
+item pocket	Medicine	erhöhen	39	2.496	5.82e-16	16	cannot tell	core
+item pocket	Medicine	level	13	7.269	2.40e-12	5	cannot tell	neither
+item pocket	Medicine	auffüllen	13	5.496	6.55e-12	20	cannot tell	neither
+item pocket	Medicine	punkt	13	5.376	2.20e-10	22	cannot tell	core
+item pocket	Medicine	beheben	10	5.53	3.27e-10	15	cannot tell	neither
+item pocket	Medicine	verzehr	6	6.048	3.74e-08	2	cannot tell	common
+item pocket	Medicine	basispunkt	7	inf	4.22e-08	2	cannot tell	absent
+item pocket	Medicine	spezialität	7	7.755	9.08e-08	13	cannot tell	common
+item pocket	Medicine	gehaltvoll	6	inf	1.34e-07	6	cannot tell	neither
+item pocket	Medicine	angriff	13	3.411	3.78e-07	4	cannot tell	core
+item pocket	Medicine	mochi	7	inf	7.66e-07	2	cannot tell	absent
+item pocket	Medicine	vollständig	7	4.98	9.45e-07	17	cannot tell	core
+item pocket	Medicine	ap	7	7.096	2.29e-06	17	cannot tell	neither
+item pocket	Medicine	spray	6	inf	5.13e-06	6	cannot tell	neither
+item pocket	Medicine	getränk	7	4.09	8.07e-06	8	cannot tell	common
+item pocket	Medicine	kampfunfähig	4	inf	9.06e-06	4	cannot tell	absent
+item pocket	Medicine	wiederbeleben	4	inf	9.06e-06	4	cannot tell	neither
+item pocket	Medicine	beleben	4	inf	9.06e-06	9	cannot tell	common
+item pocket	Medicine	heilen	6	5.471	3.41e-05	13	cannot tell	common
+item pocket	Medicine	stellen	3	6.066	9.23e-05	6	cannot tell	core
+item pocket	Medicine	wunde	4	inf	1.26e-04	3	cannot tell	common
+item pocket	Medicine	her	3	5.055	1.88e-04	6	cannot tell	core
+item pocket	Medicine	medizin	3	6.582	5.42e-04	4	cannot tell	common
+item pocket	Poké Balls	ball	37	7.312	1.75e-57	72	spread	core
+item pocket	Poké Balls	fangen	28	6.424	3.15e-37	55	spread	common
+item pocket	Poké Balls	ungewöhnlich	14	9.81	8.51e-19	8	cannot tell	core
+item pocket	Poké Balls	leicht	16	3.806	6.01e-13	17	not spread	core
+item pocket	Poké Balls	eignen	10	5.162	6.26e-11	9	cannot tell	common
+item pocket	Poké Balls	lassen	18	2.647	1.79e-10	24	not spread	core
+item pocket	Poké Balls	pokémon	32	1.161	4.45e-09	57	spread	neither
+item pocket	Poké Balls	gut	11	3.477	2.15e-08	20	not spread	core
+item pocket	Poké Balls	erfolgsquote	6	inf	1.17e-07	7	cannot tell	cannot tell
+item pocket	Poké Balls	fliegen	6	5.661	1.55e-06	5	cannot tell	core
+item pocket	Poké Balls	flink	4	inf	1.58e-05	3	cannot tell	neither
+item pocket	Poké Balls	leistungsfähig	3	inf	8.23e-05	2	cannot tell	neither
+item pocket	Poké Balls	hoch	8	2.675	1.11e-04	8	cannot tell	core
+item pocket	Poké Balls	wild	6	3.256	1.95e-04	8	cannot tell	core
+item pocket	Poké Balls	besonderer	5	2.981	9.49e-04	5	cannot tell	core
+item pocket	TMs and HMs	anwender	130	6.27	1.66e-87	89	spread	neither
+item pocket	TMs and HMs	ziel	118	4.74	1.12e-64	57	cannot tell	core
+item pocket	TMs and HMs	gegner	99	4.783	5.00e-48	106	not spread	core
+item pocket	TMs and HMs	greifen	57	8.114	6.43e-33	30	cannot tell	core
+item pocket	TMs and HMs	runde	51	6.848	4.35e-19	61	not spread	core
+item pocket	TMs and HMs	attacke	70	2.147	1.05e-12	62	spread	neither
+item pocket	TMs and HMs	treffen	53	2.527	1.03e-11	35	cannot tell	core
+item pocket	TMs and HMs	schaden	43	2.722	6.20e-10	35	cannot tell	core
+item pocket	TMs and HMs	senken	34	3.299	8.27e-10	31	cannot tell	common
+item pocket	TMs and HMs	stark	34	2.529	5.30e-09	21	cannot tell	core
+item pocket	TMs and HMs	angreifen	18	inf	1.65e-08	11	cannot tell	core
+item pocket	TMs and HMs	angriff	43	2.356	5.71e-08	33	cannot tell	core
+item pocket	TMs and HMs	vergiften	12	7.036	8.05e-07	10	cannot tell	common
+item pocket	TMs and HMs	attackieren	10	inf	1.56e-06	14	cannot tell	neither
+item pocket	TMs and HMs	gegnerisch	29	2.735	1.13e-05	18	cannot tell	neither
+item pocket	TMs and HMs	verbrennung	13	3.338	1.94e-05	7	cannot tell	neither
+item pocket	TMs and HMs	kraft	30	2.394	2.67e-05	14	cannot tell	core
+item pocket	TMs and HMs	erfolgen	6	inf	7.16e-05	7	cannot tell	common
+item pocket	TMs and HMs	tauschen	10	inf	7.91e-05	5	cannot tell	core
+item pocket	TMs and HMs	paralysieren	11	inf	1.40e-04	3	cannot tell	absent
+item pocket	TMs and HMs	verbrennen	7	inf	1.81e-04	3	cannot tell	common
+item pocket	TMs and HMs	angreifer	27	2.188	9.72e-04	27	cannot tell	common
+damage class	physical	dynamax-pokémon	18	inf	9.05e-09	11	cannot tell	absent
+damage class	physical	stürzen	21	5.412	6.41e-08	23	cannot tell	core
+damage class	physical	schrecken	30	2.767	4.70e-07	50	spread	common
+damage class	physical	rammen	17	inf	1.20e-06	20	cannot tell	neither
+damage class	physical	zugrunde	18	inf	1.23e-06	18	cannot tell	core
+damage class	physical	zurück	37	2.006	2.46e-06	61	spread	core
+damage class	physical	hieb	17	4.243	3.89e-06	32	cannot tell	neither
+damage class	physical	stärke	61	1.289	7.59e-06	74	not spread	common
+damage class	physical	variieren	18	5.033	8.71e-06	18	cannot tell	neither
+damage class	physical	schlag	18	3.541	1.29e-05	35	cannot tell	core
+damage class	physical	hoch	53	1.379	1.46e-05	79	spread	core
+damage class	physical	treffer	16	3.667	4.07e-05	26	cannot tell	neither
+damage class	physical	beißen	12	inf	4.58e-05	21	cannot tell	common
+damage class	physical	klaue	13	4.292	5.47e-05	28	cannot tell	cannot tell
+damage class	physical	mal	31	1.692	1.09e-04	53	not spread	core
+damage class	physical	schnell	23	2.252	1.86e-04	49	spread	core
+damage class	physical	fünfmal	13	3.874	1.87e-04	11	cannot tell	common
+damage class	physical	tritt	10	inf	2.29e-04	21	cannot tell	cannot tell
+damage class	physical	scharf	15	2.786	2.35e-04	27	cannot tell	core
+damage class	physical	hart	15	2.88	3.38e-04	25	cannot tell	core
+damage class	physical	hintereinander	17	2.422	4.05e-04	22	cannot tell	core
+damage class	physical	reißzahn	9	inf	6.31e-04	13	cannot tell	absent
+damage class	physical	schlagen	27	1.437	7.66e-04	38	cannot tell	core
+damage class	physical	extrem	9	inf	8.90e-04	21	cannot tell	common
+damage class	special	greifen	137	1.119	4.08e-17	153	spread	core
+damage class	special	wahrscheinlichkeit	51	1.604	5.52e-09	24	not spread	common
+damage class	special	feuern	19	2.65	2.41e-06	25	not spread	common
+damage class	special	rückstoß	8	4.663	4.89e-05	11	cannot tell	absent
+damage class	special	anrichten	12	3.003	5.92e-05	14	cannot tell	common
+damage class	special	lichtstrahl	8	inf	7.85e-05	10	cannot tell	neither
+damage class	special	strahl	10	3.76	1.34e-04	21	spread	common
+damage class	special	mächtig	9	3.927	2.24e-04	11	cannot tell	core
+damage class	special	abfeuern	7	4.887	2.74e-04	6	cannot tell	neither
+damage class	special	verbrennung	19	1.729	3.20e-04	32	spread	neither
+damage class	special	gegnerisch	39	1.03	4.80e-04	22	not spread	neither
+damage class	status	anhalten	18	inf	1.09e-09	6	cannot tell	common
+damage class	status	erhöhen	70	1.4	1.57e-09	151	not spread	core
+damage class	status	mitstreiter	19	3.779	2.63e-08	28	cannot tell	neither
+damage class	status	schützen	20	3.772	9.67e-08	36	cannot tell	core
+damage class	status	ersetzen	11	inf	1.37e-06	12	cannot tell	core
+damage class	status	verhindern	13	5.248	2.21e-06	24	cannot tell	core
+damage class	status	kampf	30	1.827	5.45e-06	40	spread	core
+damage class	status	tauschen	15	3.258	8.26e-06	37	cannot tell	core
+damage class	status	heben	18	2.994	8.84e-06	19	cannot tell	core
+damage class	status	wert	30	1.759	1.11e-05	45	not spread	core
+damage class	status	maximalwert	12	4.505	1.37e-05	9	cannot tell	absent
+damage class	status	erzeugen	39	1.412	2.62e-05	53	spread	core
+damage class	status	verteidigung	37	1.316	4.83e-05	78	spread	common
+damage class	status	auffüllen	20	1.973	1.17e-04	42	not spread	neither
+damage class	status	beteiligen	9	4.583	1.26e-04	8	cannot tell	common
+damage class	status	maximal	17	2.177	1.62e-04	24	cannot tell	neither
+damage class	status	team	15	2.473	1.96e-04	20	cannot tell	neither
+damage class	status	effekt	17	2.095	2.99e-04	21	cannot tell	common
+damage class	status	berühren	9	4.22	3.50e-04	14	cannot tell	common
+damage class	status	wiederholung	7	inf	3.54e-04	7	cannot tell	common
+damage class	status	tausch	7	inf	3.57e-04	9	cannot tell	common
+damage class	status	füllen	11	3.252	3.83e-04	14	cannot tell	core
+damage class	status	heilen	16	1.983	4.14e-04	23	cannot tell	common
+damage class	status	fluchtwert	7	inf	4.96e-04	22	cannot tell	absent
+damage class	status	deutlich	10	3.203	5.73e-04	17	cannot tell	core
+damage class	status	dritteln	7	inf	5.78e-04	6	cannot tell	absent
+damage class	status	erfolgschance	7	inf	5.78e-04	6	cannot tell	cannot tell
+damage class	status	kopieren	6	inf	5.86e-04	20	cannot tell	common
+damage class	status	ausweichwert	7	inf	6.41e-04	8	cannot tell	absent
+damage class	status	steigern	10	2.966	6.42e-04	18	cannot tell	core
+damage class	status	blick	6	inf	8.35e-04	15	cannot tell	core
+damage class	status	kampffeld	10	3.009	8.50e-04	3	cannot tell	absent
+damage class	status	schlaf	10	2.968	8.92e-04	25	cannot tell	common
+damage class	status	speziell	11	2.652	9.06e-04	10	cannot tell	common
+colour	Black	sprichwort	3	5.7	5.99e-04	3	cannot tell	common
+colour	Black	ruf	5	3.063	6.90e-04	10	cannot tell	core
+colour	Blue	schwimmen	24	2.139	1.33e-07	101	spread	common
+colour	Blue	wasser	37	1.298	6.32e-07	184	spread	core
+colour	Blue	meer	25	1.538	1.46e-05	97	spread	core
+colour	Blue	flosse	10	3.063	9.42e-05	42	spread	core
+colour	Blue	welle	11	2.285	2.60e-04	22	cannot tell	common
+colour	Blue	land	21	1.376	2.70e-04	60	spread	core
+colour	Blue	wasseroberfläche	7	3.306	5.09e-04	9	cannot tell	neither
+colour	Blue	verringern	4	inf	6.93e-04	7	cannot tell	common
+colour	Blue	massig	4	inf	9.55e-04	7	cannot tell	common
+colour	Brown	alter	8	2.384	9.67e-04	14	cannot tell	core
+colour	Gray	stahl	10	1.993	6.46e-04	21	cannot tell	common
+colour	Gray	tunnel	4	4.336	6.80e-04	10	cannot tell	common
+colour	Gray	rüstung	5	3.354	6.90e-04	5	cannot tell	common
+colour	Gray	magnetismus	3	4.982	8.84e-04	7	cannot tell	neither
+colour	Gray	magnet	3	4.982	8.84e-04	11	cannot tell	common
+colour	Green	pflanze	14	3.378	5.17e-08	23	cannot tell	core
+colour	Green	blatt	16	2.275	3.50e-06	86	spread	core
+colour	Green	ranke	8	4.134	6.61e-06	26	cannot tell	cannot tell
+colour	Green	blüte	10	3.399	1.18e-05	32	cannot tell	common
+colour	Green	riechen	10	2.794	5.90e-05	17	cannot tell	neither
+colour	Green	blume	10	2.813	1.12e-04	56	spread	common
+colour	Green	betreiben	6	4.802	1.54e-04	12	cannot tell	common
+colour	Green	knospe	6	3.367	1.97e-04	37	spread	neither
+colour	Green	wachsen	18	1.289	4.16e-04	58	spread	core
+colour	Green	aroma	5	3.644	4.92e-04	16	cannot tell	neither
+colour	Green	fotosynthese	5	4.864	5.12e-04	16	cannot tell	cannot tell
+colour	Green	säure	3	inf	5.58e-04	8	cannot tell	common
+colour	Green	duft	11	1.927	8.20e-04	53	spread	common
+colour	Pink	niedlich	6	3.602	2.66e-04	8	cannot tell	neither
+colour	Pink	ding	8	2.362	5.44e-04	16	cannot tell	core
+colour	Pink	sonderbar	4	3.889	6.94e-04	4	cannot tell	common
+colour	Purple	giftig	12	2.152	6.37e-05	43	spread	common
+colour	Purple	gift	11	1.984	2.91e-04	45	spread	common
+colour	Purple	vergiften	5	3.729	4.82e-04	8	cannot tell	common
+colour	Purple	zahn	8	2.333	7.62e-04	24	cannot tell	common
+colour	Red	heiß	17	2.651	2.17e-08	60	spread	core
+colour	Red	speien	12	3.339	1.39e-07	22	cannot tell	common
+colour	Red	feuer	15	2.637	2.04e-07	49	spread	core
+colour	Red	flamme	14	2.412	1.64e-06	106	spread	common
+colour	Red	feurig	8	3.765	4.59e-06	11	cannot tell	neither
+colour	Red	flammensack	5	inf	1.33e-05	16	cannot tell	absent
+colour	Red	lodern	9	2.751	2.25e-05	28	cannot tell	neither
+colour	Red	feuerball	6	4.524	3.30e-05	24	cannot tell	cannot tell
+colour	Red	verkohlen	5	5.398	3.84e-05	8	cannot tell	neither
+colour	Red	oc	11	2.332	4.13e-05	14	cannot tell	neither
+colour	Red	glühend	7	3.195	4.96e-05	19	cannot tell	common
+colour	Red	körpertemperatur	8	2.71	1.43e-04	36	spread	neither
+colour	Red	erkälten	3	inf	3.48e-04	4	cannot tell	neither
+colour	Red	grad	8	2.545	4.60e-04	33	cannot tell	core
+colour	Red	rösten	5	3.568	6.27e-04	8	cannot tell	neither
+colour	Red	spucken	8	2.284	9.45e-04	12	cannot tell	neither
+colour	White	eiszapfen	4	6.6	3.70e-04	9	cannot tell	absent
+colour	Yellow	elektrizität	15	2.442	3.81e-06	123	spread	neither
+colour	Yellow	zucken	5	5.674	1.39e-05	5	cannot tell	neither
+colour	Yellow	elektrisch	11	2.198	2.18e-04	41	spread	common
+colour	Yellow	funke	7	3.147	3.92e-04	30	cannot tell	core
+colour	Yellow	blitz	9	2.29	4.84e-04	45	spread	common
+colour	Yellow	kugeln	3	inf	5.59e-04	3	cannot tell	absent
+colour	Yellow	entladen	9	2.257	6.83e-04	49	spread	common
+colour	Yellow	überwältigen	6	3.172	7.68e-04	7	cannot tell	common
+shape	Armor	schere	7	3.775	1.11e-05	52	spread	neither
+shape	Armor	faden	7	3.492	2.24e-05	26	cannot tell	common
+shape	Armor	häuten	3	inf	4.56e-04	3	cannot tell	absent
+shape	Arms	seele	8	2.603	1.01e-04	38	not spread	common
+shape	Arms	dimension	4	4.714	1.75e-04	5	cannot tell	common
+shape	Arms	schutzpatron	4	inf	5.72e-04	12	cannot tell	neither
+shape	Ball	rätsel	5	3.977	2.67e-04	5	cannot tell	common
+shape	Ball	bestehen	13	1.627	3.97e-04	23	cannot tell	core
+shape	Blob	meeresgrund	5	3.396	3.42e-04	9	cannot tell	neither
+shape	Blob	verankern	3	4.995	8.21e-04	6	cannot tell	common
+shape	Blob	nachts	7	2.131	8.96e-04	17	cannot tell	common
+shape	Blob	seetang	3	5.282	9.72e-04	11	cannot tell	absent
+shape	Bug wings	flügel	12	3.366	7.82e-10	89	spread	common
+shape	Bug wings	verstreuen	7	3.345	1.21e-05	16	cannot tell	common
+shape	Bug wings	flügelschlag	5	4.594	1.32e-05	9	cannot tell	neither
+shape	Bug wings	flügelstaub	4	6.707	2.10e-05	14	cannot tell	absent
+shape	Bug wings	honig	5	3.89	4.15e-05	15	cannot tell	common
+shape	Bug wings	fliegen	9	1.803	4.08e-04	39	spread	core
+shape	Bug wings	schlagen	8	1.954	4.18e-04	23	cannot tell	core
+shape	Bug wings	umherfliegen	3	5.701	4.23e-04	3	cannot tell	absent
+shape	Bug wings	staub	4	3.997	7.23e-04	7	cannot tell	common
+shape	Bug wings	puder	3	4.719	9.67e-04	11	cannot tell	neither
+shape	Fish	meer	15	2.547	2.61e-08	64	spread	core
+shape	Fish	flosse	8	4.326	2.32e-07	22	cannot tell	core
+shape	Fish	schwimmen	12	2.432	1.36e-06	62	spread	common
+shape	Fish	wasser	17	1.731	1.59e-06	60	spread	core
+shape	Fish	beute	19	1.235	3.19e-05	75	spread	common
+shape	Fish	schwarm	7	2.654	2.71e-04	31	cannot tell	common
+shape	Fish	welle	6	2.823	4.21e-04	7	cannot tell	common
+shape	Fish	nennen	10	1.802	5.66e-04	21	cannot tell	core
+shape	Fish	rückenflosse	4	4.487	6.56e-04	7	cannot tell	neither
+shape	Fish	schwanzflosse	4	3.936	8.03e-04	12	cannot tell	cannot tell
+shape	Heads	bilden	7	2.554	1.31e-04	16	cannot tell	core
+shape	Heads	magnetismus	3	5.7	5.21e-04	6	cannot tell	neither
+shape	Humanoid	durchtrainieren	5	inf	1.72e-04	4	cannot tell	absent
+shape	Legs	bewegen	12	1.655	1.62e-04	20	cannot tell	core
+shape	Quadruped	herde	12	3.723	5.93e-07	20	cannot tell	common
+shape	Quadruped	fell	25	1.877	8.78e-07	129	spread	common
+shape	Quadruped	mähne	7	4.92	3.28e-05	34	cannot tell	neither
+shape	Quadruped	kämpfen	25	1.264	2.31e-04	35	cannot tell	core
+shape	Quadruped	statisch	7	4.047	3.21e-04	18	cannot tell	neither
+shape	Quadruped	rudel	9	2.485	4.79e-04	32	cannot tell	neither
+shape	Quadruped	huf	4	inf	7.63e-04	6	cannot tell	neither
+shape	Quadruped	reinigen	5	inf	8.37e-04	9	cannot tell	common
+shape	Squiggle	kriechen	5	4.132	3.76e-05	5	cannot tell	neither
+shape	Tentacles	tentakel	6	4.487	1.41e-06	47	spread	neither
+shape	Tentacles	meeresgrund	4	3.637	4.75e-04	4	cannot tell	neither
+shape	Upright	schweif	29	1.157	4.24e-04	128	spread	neither
+shape	Wings	fliegen	33	2.425	7.16e-16	126	spread	core
+shape	Wings	flügel	26	2.986	7.38e-15	121	spread	common
+shape	Wings	feder	10	3.973	3.23e-07	37	not spread	common
+shape	Wings	flug	9	3.402	2.24e-06	16	cannot tell	common
+shape	Wings	flügelschlag	8	4.214	3.09e-06	14	cannot tell	neither
+shape	Wings	himmel	11	2.959	5.34e-06	25	cannot tell	core
+shape	Wings	schwinge	7	4.411	9.35e-06	11	cannot tell	neither
+shape	Wings	dafür	15	1.847	3.61e-05	21	cannot tell	core
+shape	Wings	gefieder	6	3.945	8.66e-05	15	cannot tell	neither
+shape	Wings	schnabel	8	2.855	1.16e-04	52	spread	common
+shape	Wings	picken	6	3.378	1.60e-04	9	cannot tell	common
+shape	Wings	schwanzfeder	4	inf	1.92e-04	5	cannot tell	absent
+shape	Wings	nest	14	1.671	3.34e-04	43	spread	common
+shape	Wings	flattern	6	3.113	3.52e-04	9	cannot tell	neither
+shape	Wings	gleiten	8	2.591	4.16e-04	16	cannot tell	common
+shape	Wings	flugfertigkeit	4	5.032	5.65e-04	6	cannot tell	absent
+shape	Wings	frequenz	3	4.954	8.32e-04	5	cannot tell	neither
+habitat	cave	höhle	6	3.095	1.66e-04	27	cannot tell	common
+habitat	cave	dunkel	7	2.609	1.80e-04	24	cannot tell	core
+habitat	cave	dunkelheit	6	2.402	6.34e-04	19	cannot tell	common
+habitat	cave	frieren	4	4.569	7.49e-04	10	cannot tell	neither
+habitat	forest	baum	21	2.762	2.98e-10	92	not spread	core
+habitat	forest	wald	12	3.431	3.58e-07	57	spread	core
+habitat	forest	blatt	10	3.037	1.73e-05	54	spread	core
+habitat	forest	puder	6	5.644	2.44e-05	16	cannot tell	neither
+habitat	forest	ast	9	3.033	1.87e-04	55	not spread	common
+habitat	forest	verjagen	6	5.524	2.51e-04	6	cannot tell	neither
+habitat	forest	verstreuen	8	2.804	4.04e-04	14	cannot tell	common
+habitat	forest	rinde	5	inf	4.39e-04	9	cannot tell	neither
+habitat	forest	verteilen	8	2.703	4.48e-04	15	cannot tell	common
+habitat	forest	wiese	5	3.622	7.82e-04	8	cannot tell	core
+habitat	grassland	verströmen	6	3.849	2.91e-04	11	cannot tell	neither
+habitat	mountain	vulkankrater	4	inf	2.25e-04	12	cannot tell	absent
+habitat	mountain	berg	11	1.744	4.32e-04	97	spread	core
+habitat	mountain	training	3	inf	7.50e-04	10	cannot tell	neither
+habitat	rough terrain	zerstören	5	3.492	3.55e-04	17	cannot tell	core
+habitat	sea	meer	20	3.818	1.23e-15	107	spread	core
+habitat	sea	schwimmen	14	3.14	4.55e-09	83	spread	common
+habitat	sea	meeresgrund	9	5.672	4.16e-08	18	cannot tell	neither
+habitat	sea	strand	7	4.919	3.61e-06	16	cannot tell	common
+habitat	sea	welle	8	4.248	1.03e-05	20	cannot tell	common
+habitat	sea	wasser	16	1.575	2.03e-05	79	spread	core
+habitat	sea	meerwasser	6	5.645	5.34e-05	19	cannot tell	neither
+habitat	sea	schwimmer	6	3.7	1.10e-04	9	cannot tell	common
+habitat	sea	meeresboden	5	inf	1.18e-04	15	cannot tell	neither
+habitat	sea	ozean	5	4.86	1.62e-04	9	cannot tell	common
+habitat	sea	seicht	4	inf	3.38e-04	9	cannot tell	common
+habitat	sea	rückenflosse	4	inf	3.75e-04	10	cannot tell	neither
+habitat	sea	fangen	11	1.65	9.25e-04	29	cannot tell	common
+habitat	urban	ding	7	3.087	2.07e-04	15	cannot tell	core
+habitat	water's edge	teich	7	6.845	2.63e-06	20	cannot tell	common
+habitat	water's edge	wasser	16	1.626	1.34e-05	117	spread	core
+habitat	water's edge	schwimmen	10	2.228	2.02e-04	69	spread	common
+habitat	water's edge	fluss	9	2.312	2.95e-04	38	spread	common
+habitat	water's edge	ufer	7	3.0	4.35e-04	14	cannot tell	common
+habitat	water's edge	see	8	2.569	5.47e-04	31	spread	core
+habitat	water's edge	wasserpflanze	4	inf	7.89e-04	8	cannot tell	neither

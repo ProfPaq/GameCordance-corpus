@@ -1,0 +1,630 @@
+level	context	language	subject	words	words_most_used	uses	result
+3		ja	adj.all	271	フランク おしゃま スタック ダイト 耐性 アンバランス ダーティー 極度 深奥 潔白 異 真っ黒い 陰々滅々 魅惑的 あくどい ごった せこい せせこましい どぎつい なまじっか べこべこ ぺた アブストラクト アンフェア インプレッシヴ エキセントリック エッチ クレージー グロ サイケデリック	291	ordinary (K1 not, K2 not, L3 not)
+3		ja	adj.pert	18	トリ あくどい シーク ノース メタフィジカル リリック 倫理的 全国的 家庭的 文化的 普遍 母性 現実的 社会的 統計的 美的 視覚的 風流	19	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	adv.all	79	ラルゴ 極度 しこたま そそくさ だだ つらつら どの道 ひょい ぺいぺい またぞろ めっきり 一向 下劣 不敬 不注意 不確か 丑 任意 個々 倫理的 偶 元来 全国的 冷え冷え 大っぴら 大至急 始終 実に 客観的 家庭的	88	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.Tops	9	アクト 四つ足 心持ち 所有物 栄養素 様相 歳月 気色 過程	10	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	noun.act	448	教授 軍 ゼミ オフサイド ハツ 塗装 タップダンス 不戦敗 サード タック ハンク メソッド ライディング ラム ルンパ 分け 同盟 感染 脱獄 腕比べ 親代わり がぶ飲み たんま シュード ジグ パント フェイト ペナルティー ムース リプレー	555	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.animal	58	ヒバリ タガ 兵士 肘 蛍 アトリ アルカ エクス タック ツグミ ラム カーディガン クロウ グマ ジェル 虫螻 アイアイ アルバトロス カナリア カメレオン ダークホース デン トーキング パイ ピピ 一飲み 哺乳 四つ足 土竜 変温動物	91	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.artifact	397	バーブ エル 塗装 砲丸 CPU アダプター グライダー ストッキング タービン フロート レイ 砲弾 筏 肘 アース グロス ケード コルク サード スタック タク タック ダム トール ハンク バーベル マグ 同盟 アイロン ウィス	504	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.attribute	246	塗装 エチケット ゲイン 大部分 耐性 サイレンス シアン ジャッジメント レット 動揺 平然 掠り傷 極度 無価値 焦点 焦点距離 粉飾 遣り口 険 VOL いざこざ ずれ ぽろ アドバンテージ アビリティー アルト エコー エントロピー オーディオ クレー	272	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.body	42	肘 半球 ヒップ 水晶体 面皰 おみ足 べそ アーム ウエスト ジーン セメント ネック ヒール ミイラ 中指 丹田 人体 体制 唾 因子 大脳 歯牙 死骸 残骸 皮膜 盲点 眉間 肋骨 胃腸 胸倉	50	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.cognition	221	節電 要石 通訳 メソッド 内観 熟知 ジャッジメント リーダーシップ 問い合わせ 焦点 種目 等級 証 論理 遣り口 黙考 アビリティー インテリジェンス ウイット オブジェクト オリジナリティ オリジナリティー グレイト スキーム セオリー セクション ディスカバリー デフォルト デリカシー ハイブリッド	246	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.communication	303	ラルゴ ブログ 一筆 透視 オーパス ドキュメンタリー フランク ヤマ 接待 エチケット タク タック ハンク ルンパ 同盟 韻 ウェブサイト クロウ シュード ジグ ジャッジメント ハッチ ヒサ ピクチャー ヘッダー ホイッスル ルーク 世迷言 仲裁 伝達	376	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.event	117	ヤマ ハンク 分け 同盟 感染 腕比べ 動揺 失速 崩落 磁気嵐 終盤戦 脈拍 難破 SOS いざこざ どん詰まり エクスプロージョン カタストロフィー コンペ シーク ピーク リピート レボリューション ロス 一飲み 下がり 不都合 中庸 中道 予選	137	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.feeling	54	ボープ 動揺 アンニュイ センチメント ヒステリー フライド 不快 不服 中立 仁心 傷心 内気 初恋 動 卑下 四苦八苦 失意 失望 嫉み 孤立 安穏 平静 幸福感 心労 快楽 怨嗟 怨讐 恐 悔 愉悦	56	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.food	82	ハツ バーブ ギムレット フロート ペリー マフィン メルロー エンペラー ラム 分け 黄な粉 アイスキャンディー カフ カフェオレ ガム タフィー ヒサ ムース モルト リーキ アペリティフ カカオ カップケーキ ガブ キッシュ クラッカー クリームソーダ クルトン ココア ココナッツ	124	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.group	90	軍 バップ 乗員 ハンク 同盟 SS ガオ 先鋒 出席 王朝 種目 等級 覇権 アベック アライアンス アンサンブル イレブン インディー キャスト クリニック グレイト コマンド ゴルフクラブ シス セクション ダンススクール チャート デュエット デュオ トレーダー	119	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.location	83	ハルナ パリオ スーザ カナタ ギザ ゴールライン ヒロ 半球 イタリア シアン スペイン ヒサ ヘラート 亜熱帯 焦点 アップダウン アリーナ イオニア キャンパス ギアナ コール スカイ スパ パーキング ビューポイント フロント ミドル メッカ リゾートホテル リース	124	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.motive	3	所以 義務感 触発	4	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	noun.object	45	ローヌ アース ハンク クロウ フォルト ムース 水脈 エベレスト カメレオン クレバス コスモ スカイ ナゲット バリヤ ピーク マントル 丘陵 光量子 切 地殻 大洋 天上 岩屋 平地 底辺 成層圏 断層 毒舌 気泡 水の泡	56	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.person	286	教授 スーラ ピアン コーディ ティーンエージャー ケイ フランク ペリー 乗員 兵士 着用者 通訳 アルピニスト エンペラー カストロ コメディアン サッチャー サード ジュリー トビー ハンク ヘルツ ボニー ラム ヴィトー 人攫い 将軍 御客様 木偶の坊 解説者	427	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.phenomenon	31	黒点 天日 放射線 焦点 エレキテル サンシャイン スペクトル ホワイトアウト 伝導 体積 力場 原動力 寒波 小雨 日射 求心力 油圧 濃縮 照り返し 熱線 磁界 薄明 虚像 血圧 鉱脈 陽光 霜 霹靂 靄 預金	36	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	noun.plant	44	バーブ ルッコラ アザミ オーク メルロー カフ キャシー タバコ マツモ リーキ びた カカオ ガブ キク コーラ サンバ ジンジャー ストロベリー テンサイ トーチ ハンノキ バラ フラワー ブロッサム ホホー ボビー ムクゲ レイジ 一位 団栗	67	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.possession	42	ゲイン ペナルティー 家宝 日当 インカム キャッシュ ケイン スカラシップ デフォルト ペイ ロス 交通費 付け 使用料 供物 値引き 儲け 全財産 公共物 切手 割り増し 名簿 寄与 対価 年金 弁償 心付け 所有物 手形 担保	47	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	noun.process	25	咲き 放射線 養蚕 エボリューション ドリフト 下がり 具体化 冷却 増 増大 変質 成熟 抑制 抑圧 拡散 漂流 生育 発火 縮小 老化 解凍 酸化 需要 風流 養成	34	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	noun.quantity	54	バーブ CC タガ 巨万 カイリ セブン ダイン ビット ランキン 伝達 厩舎 極度 MM アウトプット イレブン ウォン オーム ガル キロカロリー セクション タンク デン バインド パイ パーキング フォト ヘンリー ボギー マッチポイント メガトン	75	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.relation	28	サード ウエスト セカンド ノース マッピング 不一致 事項 制止 前兆 北方 合意 基 基盤 委細 年表 後者 抑制 東南 標準 母性 比 氏名 発祥 相互 系統 能率 葛藤 風下	30	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	noun.shape	32	半球 卵型 びた エッジ シリンダー タンジェント ダンジェント 下界 二重螺旋 交差点 併設 八角形 半円 半周 台形 四角形 多角形 多面体 平行 底辺 弧 拍車 支柱 枝分かれ 楕円 疣 疫病神 直角 膨らみ 赤道	35	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	noun.state	166	アレルギー メンバーシップ 同盟 感染 耐性 エクスタシー サイレンス リーダーシップ 動揺 掠り傷 敬慕 汚染 潔白 等級 覇権 面皰 鼻血 いざこざ イルミネーション カタストロフィー グレイト コンセンサス シャトー スターダム ニート バイオレンス バグ ヒアリング ヒステリー ブリー	189	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.substance	68	残滓 アミン エクス コルク エチル シアン シュード ジェル ソル 反物質 毒物 汚染 流体 液晶 湯煙 芥 AU CA ぽろ アルカリ エンドルフィン カルシウム ガソリン クレー コレステロール コールタール スチール ステンレス セメント ダスト	89	ordinary (K1 not, K2 not, L3 not)
+3		ja	noun.time	58	バーブ フロート GC ヘルツ リアルタイム 出席 昨今 静養 BPM クリスマス サドンデス スパン セカンド ピーク フェーズ フリータイム ホリデー ミッドナイト ルネサンス 中世 任 位相 余命 候 先々 出出し 前日 千歳 只中 夜勤	74	ordinary (K1 not, K2 not, L3 not)
+3		ja	verb.body	13	熱る にやつく ひくつく 吐き散らす 噎せ返る 息巻く 憩う 戯ける 損ずる 綻びる 羽織る 障る 顰める	14	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	verb.change	53	上向く 熱る 貫き通す もぎる ハモる 乾びる 事切れる 付け加える 冷やかす 出っ張る 剥ぎ取る 取り下げる 取り去る 取り計らう 叩き割る 変ずる 大人びる 差し挟む 差し替える 年取る 張り出す 急かす 急く 抜き去る 押し広げる 持ち直す 掃く 揺り動かす 損ずる 沸かす	56	ordinary (K1 not, K2 not, L3 not)
+3		ja	verb.cognition	30	仕分ける 仕組む 働き掛ける 包める 吹き込む 好き好む 存じ上げる 存する 思い直す 抜き去る 排する 掛け合わせる 推す 掴み取る 撥ね付ける 有り付く 比する 汲み取る 牛耳る 考え付く 考え込む 見越す 見限る 覚え込む 言い負かす 評する 軽んずる 迷わす 選び出す 鑑みる	30	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	verb.communication	52	免れる 送り付ける がなる くぐもる さざめく ひけらかす 介する 仕向ける 付け加える 冷やかす 勘繰る 取り計らう 口説く 口走る 吹き込む 呼び立てる 唆す 嘯く 変ずる 媚びる 屈める 差し挟む 張り出す 息巻く 憩う 排する 掠める 推す 撥ね付ける 書き連ねる	54	ordinary (K1 not, K2 not, L3 not)
+3		ja	verb.competition	7	出し抜く 出で立つ 押し留める 攻め込む 競り合う 諍う 賭する	7	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	verb.consumption	2	しゃぶる 喫する	2	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	verb.contact	60	掬い取る 洗い落とす 貫き通す 隣り合う ど突く ふんだくる ふん捕まえる もぎる 凭れ掛かる 凹ます 出っ張る 分捕る 切り崩す 刺し貫く 剥ぎ取る 劈く 包める 口説く 叩き切る 召し捕る 尖らす 屈める 差し挟む 座り込む 張り出す 息巻く 打ち叩く 打ち当てる 抓る 抜き去る	65	ordinary (K1 not, K2 not, L3 not)
+3		ja	verb.creation	9	仕向ける 仕組む 取り壊す 留める 築き上げる 組み上げる 綴る 考え付く 見越す	9	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	verb.emotion	20	取り憑く いとおしむ ひくつく びくつく 冷やかす 凹ます 取り下げる 唆す 好き好む 思い悩む 息巻く 悶える 招き寄せる 揺り動かす 損ずる 浮かす 牛耳る 蔑む 責め立てる 賞する	21	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	verb.motion	45	植え替える 免れる 揺る 突き出る たじろぐ ひくつく へし合う ほっつき歩く まごつく 仕向ける 出っ張る 出で立つ 屈める 引き払う 張り出す 急く 悶える 手掛ける 抜き去る 押し広げる 掃く 排する 揺り動かす 揺れ動く 攀じ登る 泡立つ 流れ出す 漂わす 潰える 犇めき合う	50	ordinary (K1 not, K2 not, L3 not)
+3		ja	verb.perception	7	忍ばせる ひけらかす 喫する 掴み取る 目する 聞き漏らす 賞する	19	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	verb.possession	24	ふんだくる 付け加える 値切る 分捕る 剥ぎ取る 取り去る 吹き込む 存する 差し替える 引き渡す 投げ打つ 持ち直す 掠める 掻き集める 掻っ払う 申し出る 盗み取る 絞り上げる 聞き入れる 見限る 買い入れる 賜わる 賞する 遣わす	24	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	verb.social	31	免れる 処する 取り止める 言い寄る デモる 仕向ける 働き掛ける 出し抜く 取り仕切る 取り計らう 嫁入る 寄り集まる 引き渡す 押し留める 捏ち上げる 掠める 推す 生い立つ 申し出る 突き落とす 締め切る 締め括る 罷る 虐げる 見限る 諍う 賞する 賭する 選び出す 長ずる	35	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	verb.stative	25	取り止める 揺る 突き出る ひけらかす ダフる 出っ張る 取り去る 変ずる 存する 差し当たる 張り出す 思い止まる 払い落とす 擦り寄せる 渋る 湛える 牛耳る 猛り狂う 留める 突き当たる 窄める 組み上げる 逆巻く 長ずる 隔てる	28	ordinary (K1 not, K2 not, L3 cannot)
+4.1	DreamRadar	ja	noun.act	52	後 姿 手 道具 感じ 旅 動く 楽しみ 回復 完成 関係 調子 発見 代わり 名 興味 移動 終わり 冒険 散歩 方法 解決 癖 装置 趣味 影響 連続 タッチ 後ろ 驚き	96	K3 key
+4.1	DreamRadar	ja	noun.artifact	33	物 トレーナー 所 前 目 後 手 道具 頭 レベル 調子 穴 研究所 機械 玉 勝手 装置 後ろ バランス 社 追加 正面 アイス インスピレーション 大学 アクセス 部品 サイクル 戸棚 メーター	86	K3 key
+4.1	DreamRadar	ja	noun.attribute	54	人 気 所 中 力 元気 気持ち 姿 一杯 手 感じ 実 楽しみ 色 レベル 雨 種類 度 意味 形 調子 安心 問題 穴 用 分 空気 多く 相性 空間	126	K3 key
+4.1	DreamRadar	ja	noun.cognition	65	力 目 全て 姿 手 感じ 御陰 仲間 頭 実 楽しみ 回復 最後 全部 レベル 種類 意味 調子 心配 発見 代わり 問題 存在 興味 移動 終わり データ 用 最初 方法	122	K3 key
+4.1	DreamRadar	ja	noun.communication	40	気 本当 目 手 感じ 名前 実 最後 関係 意味 調子 幸せ 問題 名 終わり 方法 ヒント 歴史 真 解決 真実 キロ 信頼 マーク 大体 楽 フォーム 手掛かり 切っ掛け 扱い	87	K3 key
+4.1	DreamRadar	ja	noun.event	27	少し 楽しみ 回復 最後 雨 度 心配 幸せ 代わり 安心 問題 移動 終わり 最初 アップ 発生 タッチ 驚き 帰り 眠り 例 調整 サイクル 動作 閃き ノイズ 凝縮	43	K3 key
+4.1	DreamRadar	ja	noun.object	13	必要 発見 下 存在 穴 分 宇宙 太陽 残り 水辺 狭間 ブラックホール 軌道	41	K3 key
+4.1	DreamRadar	ja	noun.possession	7	大事 状態 用 方法 残り バランス 信頼	14	K3 key
+4.1	DreamRadar	ja	noun.shape	6	頭 関係 穴 玉 空間 バランス	29	K3 key
+4.1	DreamRadar	ja	noun.state	46	物 所 元気 気持ち 感じ 必要 旅 頭 色 最後 レベル 関係 頃 度 調子 普通 心配 幸せ 疲れ 安心 問題 名 存在 穴 終わり 状態 空気 発生 影響 環境	88	K3 key
+4.1	DreamRadar	ja	verb.emotion	8	願う 落ち着く 動かす 勧める 掴む 沸く 引き寄せる 乱す	22	K3 key
+4.1	Ranch	ja	noun.act	114	バトル 感じ 挑戦 旅 仕事 楽しみ 修行 化石 大切 調子 発見 能力 登録 感謝 釣り 危険 興味 動き 練習 確認 ゲーム 協力 開発 散歩 達成 探検 セット ダンス 音楽 格闘	169	K3 key
+4.1	Ranch	ja	noun.artifact	74	島 タイプ 仕事 部屋 ポイント 調子 階 エリア 塔 材料 機械 ゲーム 広場 側 セット 絵 二 荷物 一部 クラブ 隙 入り 看板 発電所 巣 イメージ ガス システム 糸 箇所	111	K3 key
+4.1	Ranch	ja	noun.body	25	回 身 骨 胸 涙 血 喉 顎 指 舌 脳 空洞 ゲン 肩 目玉 べろ 掌 墨 心臓 指先 血液 粘膜 チョップ 谷間 頭蓋	27	K3 key
+4.1	Ranch	ja	noun.event	32	声 楽しみ 回 元 効果 動き 最初 ゲーム 達成 発生 面倒 成功 歌う 入り 回転 出現 サイン 一回 機会 ショック 災い 呪い 引き分け 揺れ 上昇 停止 統一 ファイア 調節 戻り	46	K3 key
+4.1	Ranch	ja	noun.food	14	一杯 氷 材料 茸 栄養 カード 粉 舌 脳 肩 汁 果物 心臓 チョップ	32	K3 key
+4.1	Ranch	ja	noun.object	34	島 化石 発見 氷 湖 存在 残り 隙 滝 海底 巣 糸 泥 温泉 砂浜 鱗 喉 固まり 雪山 足跡 空洞 カバー 岩石 流れ星 氷山 電子 上昇 流氷 石ころ 谷間	55	K3 key
+4.1	Ranch	ja	noun.shape	15	塔 隙 正体 涙 丈夫 柱 鈴 空洞 ライン 輪っか 空っぽ 安定 明き 半径 間合い	17	K3 key
+4.1	Ranch	ja	noun.substance	19	氷 材料 砂 残り ガス 泥 カード 鉄 粉 甲羅 鋼鉄 毒素 岩石 汁 石ころ 銀 フェロモン 雨水 エメラルド	32	K3 key
+4.1	Ranch	ja	verb.contact	60	渡す 当たる 起きる 分ける 追い掛ける 返す 釣る 描く 届ける 飾る 当てる 打つ 掴む 囲む 吸う 追い払う 切れる ぶつける 迎える 振る 掘り出す 叩く 吊り上げる 鳴らす 飲み込む 貫く 分かれる 刺す 撒く 抱える	73	K3 key
+4.1	Ranch	ja	verb.motion	56	目指す 進む 走る 与える 越える 送る 起きる 分ける 追い掛ける 落ち着く 広がる 溢れる 届く 飛び出す 潜る 吸う 漂う 揺れる 避ける 追い払う 滑る 振る 逃げ出す 叩く 震える 膨らむ さ迷う 浮く 転がる 発する	60	K3 key
+4.1	Ranch	ja	verb.perception	32	受ける 聞こえる 食う 気付く 当てる 飛び出す 打つ 歌う 食らう 眺める 焼く 掘り出す 叩く 響く 見張る 襲い掛かる 鳴らす 嗅ぐ 発する 刺す 感じ取る きらめく 光り輝く 帯びる 夢見る 滲み出る 見分ける 疼く 見せびらかす ぼやける	38	K3 key
+4.1	RubySapphire	ja	noun.body	29	髪 ゲン 肩 背 頭脳 胃袋 根 右手 膝 左手 粘膜 唇 斑 液 懐 染み 脂肪 節 手首 消化液 毛穴 付け根 ベット 乳 肺 下顎 声帯 太腿 関節	39	K3 key
+4.1	Sleep	ja	noun.act	112	挑戦 道 写真 プレゼント 完成 匂い 情報 大切 登録 感謝 興味 冒険 自由 協力 達成 音楽 勢い 行動 癖 装置 面倒 息 成功 流れ 活動 防御 首 仕様 苦労 ジャンプ	147	K3 key
+4.1	Sleep	ja	noun.body	32	人間 爪 筋肉 骨 胸 首 鼻 カット 血 拳 髭 脳 頬っぺ ハンマー 体液 額 掌 涎 胃袋 髪の毛 頬 神経 頬っぺた 肉 分泌 突起 粘膜 液 チョップ 手首	42	K3 key
+4.1	Sleep	ja	noun.event	41	最後 心配 結果 達成 アップ 面倒 成功 輝き 流れ 結晶 交代 祝い サイン 原因 解放 偶然 始め 例 呪い ビート 噴火 遭遇 再現 打撃 対抗 振動 調整 改良 ハム 変形	52	K3 key
+4.1	Sleep	ja	noun.food	30	草 茸 パン 首 レシピ タフ 馳走 脳 ビート ハーブ 湧き水 果物 一品 鍋 ケーキ 生地 肉 液 ジャム チョップ ハム ソーダ アボカド オムレツ 調理法 ヨーグルト エクレア 朝食 プディング タルト	34	K3 key
+4.1	Sleep	ja	noun.phenomenon	17	結果 命 天気 息 輝き 霧 機能 電波 磁力 煙 生命力 生 電磁波 変形 咄嗟 容量 屈折	27	K3 key
+4.1	Sleep	ja	noun.process	13	写真 流れ 活動 解放 吸収 煙 振動 拡張 分泌 溶解 伸び 熟成 順応	22	K3 key
+4.1	Sleep	ja	noun.substance	18	空気 息 鋼 結晶 金属 鋼鉄 毒素 体液 丸太 湯 磁石 樹液 液 鉄鉱石 擂り鉢 分子 ソーダ ぱり	27	K3 key
+4.1	TCGPocket	ja	noun.act	40	バトル 手 間 攻撃 調査 空 研究 楽しみ 完成 口 終わり 足 動き 達成 嘘 出会い メガ 首 ガス 到着 眠り 飛行 出発 登場 怒り 発電 解放 コレクション 止め 表面	42	K3 key
+4.1	TCGPocket	ja	noun.artifact	38	手 間 島 頭 本 光 口 虫 地下 腕 足 側 絆 爪 メガ 首 翼 アイテム ガス プレート カード メートル 高速 止め 表 表面 根っ子 マント ボルト 宝箱	41	K3 key
+4.1	TCGPocket	ja	noun.attribute	37	人 気 中 気持ち 時間 手 間 年 エネルギー 楽しみ 毒 光 数 度 口 腕 注意 側 アップ 時代 勇気 緑 最大 赤 量 聖 速度 表 表面 働き	37	K3 key
+4.1	TCGPocket	ja	noun.body	20	人 中 手 人間 頭 口 身 腕 足 爪 胸 首 翼 遺伝子 額 根っ子 粘液 突起 液 胸元	20	K3 key
+4.1	TCGPocket	ja	noun.cognition	27	訳 手 夢 調査 頭 研究 楽しみ 全部 積り 数 腕 倍 終わり 注意 自信 側 胸 想像 アイテム 時空 赤 量 表面 額 末 大発見 物事	29	K3 key
+4.1	TCGPocket	ja	noun.communication	35	気 訳 手 間 攻撃 調査 伝説 研究 本 光 未来 積り 数 口 終わり 足 注意 自信 側 嘘 想像 アイテム カード 赤 表 別名 根っ子 マント 偽 ダイヤ	37	K3 key
+4.1	TCGPocket	ja	noun.event	18	時間 楽しみ 度 ダメージ 終わり 動き 達成 アップ 出会い ピンチ 眠り 解放 放電 止め 末 放出 衝撃波 増量	18	K3 key
+4.1	TCGPocket	ja	noun.feeling	10	好き 気持ち 夢 楽しみ 得意 勇気 怒り 頭痛 物事 慈悲	12	K3 key
+4.1	TCGPocket	ja	noun.food	6	足 首 翼 カード 聖 液	6	K3 key
+4.1	TCGPocket	ja	noun.group	13	人 手 宝 側 翼 赤 コレクション 表 初心者 周 パック パレード デッキ	13	K3 key
+4.1	TCGPocket	ja	noun.location	13	中 方 日 空 頭 本 側 出発 表 表面 末 天空 ブレイズ	14	K3 key
+4.1	TCGPocket	ja	noun.object	17	海 間 日 島 空 口 月 太陽 火山 メガ 隕石 海辺 根っ子 流れ星 地球 天空 虚	19	K3 key
+4.1	TCGPocket	ja	noun.person	15	人 もっと 人間 頭 得意 太陽 下っ端 赤 聖 科学者 初心者 生気 パック 支配者 剣士	15	K3 key
+4.1	TCGPocket	ja	noun.phenomenon	9	エネルギー 光 月 雪 飛行 磁力 嵐 放電 流れ星	11	K3 key
+4.1	TCGPocket	ja	noun.possession	5	足 宝 コイン 額 ダイヤ	5	K3 key
+4.1	TCGPocket	ja	noun.process	6	攻撃 炎 解放 働き 放出 溶解	6	K3 key
+4.1	TCGPocket	ja	noun.quantity	9	本 数 度 最大 メートル 量 根っ子 ボルト カラット	9	K3 key
+4.1	TCGPocket	ja	noun.shape	8	間 空 頭 木 表面 瘤 突起 虚	8	K3 key
+4.1	TCGPocket	ja	noun.state	20	気持ち 攻撃 空 頭 エネルギー 度 終わり 動き 嘘 胸 ガス ピンチ 眠り 頭痛 働き 物事 瘤 液 偽 虚	20	K3 key
+4.1	TCGPocket	ja	noun.substance	10	毒 マグマ 雪 ガス カード 粘液 地球 液 天空 ダイヤ	10	K3 key
+4.1	TCGPocket	ja	noun.time	13	一寸 時間 間 日 年 未来 終わり 月 時代 速度 表 末 周年	13	K3 key
+4.1	TCGPocket	ja	verb.contact	28	持つ 遊ぶ 飛ぶ 倒す 落ちる 伝える 開く 襲う 起きる 組む 抜く 運ぶ 放つ 起こす 打つ 突く 触れる 盗む 追う ぶつける 吸い取る 吊り上げる 刺す 切り裂く 齧る 丸める 掘り進む 張り付く	28	K3 key
+4.1	TCGPocket	ja	verb.creation	10	乗る 組む 起こす 生み出す 打つ 表わす 巻き起こす 図る 考え出す 掻き鳴らす	10	K3 key
+4.1	Yellow	ja	adj.all	81	本当 沢山 嬉しい 悪い 一杯 不思議 美しい 別 無理 甘い 幸せ 特別 素早い 明るい 簡単 痛い 寂しい 意外 巨大 温かい 静か 厳しい 有名 突然 重い 嫌い 上手 古い 平気 特殊	83	K3 key
+4.1	Yellow	ja	noun.act	74	勝負 バトル 手 間 戦い 挑戦 山 ボール 格好 写真 敵 修行 完成 様子 能力 動き 練習 失敗 開発 嘘 世話 音楽 装置 面倒 成功 終了 流れ 仕様 煩い 刺激	87	K3 key
+4.1	Yellow	ja	noun.artifact	69	手 家 間 心 山 ボール 写真 マシン ジム 通り 光 謎 レベル 地下 ロケット ボックス 機械 建物 模様 種 耳 装置 マスター 荷物 隙 発電所 巣 翼 目標 裏	83	K3 key
+4.1	Yellow	ja	noun.attribute	64	一杯 手 間 心 年 顔 格好 声 エネルギー 光 レベル 気分 雨 種類 能力 特性 問題 結果 願い 人気 注意 模様 失敗 巨大 世話 上手 愛 可能性 平気 仕様	69	K3 key
+4.1	Yellow	ja	noun.cognition	73	技 訳 手 心 夢 不思議 仲間 最後 全部 レベル 気分 種類 積り 母 能力 特性 問題 存在 データ 練習 注意 期待 生活 理解 種 音楽 嫌い ルール 可能性 耳	79	K3 key
+4.1	Yellow	ja	noun.object	27	間 山 岩 洞窟 地面 氷 湖 存在 宇宙 太陽 火山 流れ 隙 滝 海底 巣 池 部分 巣穴 鱗 尻 山道 草原 根っ子 水溜まり 通り道 噴火口	30	K3 key
+4.1	Yellow	ja	noun.plant	12	花 葉っぱ 種 茸 棘 枝 花弁 蕾 花粉 茎 根っ子 黴	14	K3 key
+4.1	Yellow	ja	noun.process	11	写真 敵 開発 流れ 刺激 優雅 脱皮 溶解 分裂 退化 黴	15	K3 key
+4.1	Yellow	ja	noun.state	43	エネルギー 野生 最後 レベル 気分 様子 幸せ 問題 結果 存在 願い 動き 期待 失敗 嘘 有名 生活 可能性 発生 面倒 成功 流れ 隙 幻 煩い 爆発 麻痺 ラッキー 非常 暮らし	47	K3 key
+4.1	Yellow	ja	noun.substance	23	ボール 岩 雨 地面 氷 マグマ 砂 蜜 鋼 塵 宝石 鋼鉄 へどろ 体液 珊瑚 茎 埃 エキス コンクリート ボード 琥珀 液 分子	23	K3 key
+4.1	Yellow	ja	verb.change	46	戻る 終わる 増える 変える 受ける 集まる 受け取る 切る 現われる 無くなる 合わせる 上る 起きる 消える 回る 壊す 直す 流す 急ぐ 起こす 死ぬ 壊れる 下がる 焼く 起こる 被る 生かす 弱る 外す 減らす	46	K3 key
+4.1	Yellow	ja	verb.contact	54	遊ぶ 集める 倒す 終わる 渡す 切る 当たる 合わせる 起きる 回る 壊す 掘る 追い掛ける 抜く 返す 流す 起こす 取れる 下りる 乗せる 張る 壊れる 下がる 囲む 繋ぐ 外す 振る 叩く 吊り上げる 折れる	60	K3 key
+4.1	Yellow	ja	verb.motion	62	為さる 遊ぶ 戻る 出会う 乗る 倒す 増える 切る 現われる 参る 越える 上る 起きる 回る 壊す 近付く 掘る 過ごす 追い掛ける 抜く 踊る 流す 降る 急ぐ 取れる 譲る 下りる 乗せる 張る 浮かぶ	67	K3 key
+4.1	Yellow	ja	verb.perception	23	調べる 受ける 切る 現われる 無くなる 消える 見掛ける 気付く 見詰める 食らう 焼く 起こる 被る 叩く 嗅ぐ 刺す 探る 取り出す 感じ取る 引っ掻く 滲み出る 和らげる 剥き出す	25	K3 key
+4.2	description	ja	noun.food	54	餌 羽根 詰まり カフェ 翼 マスカット タフ 聖 切れ オリーブ ビート デザート ケーキ 肉 チョップ 盛り ソーダ ピース チョコレート 衣 ピザ オムレツ キャンデー パンケーキ 調理法 パフェ 胡瓜 エクレア シロップ ビンテージ	54	K4 key (no types)
+4.2	description	ja	noun.substance	33	角 マチエール 殻 息 鋼鉄 ダイヤモンド 溶岩 火口 我楽多 地球 木材 スプレー ネオン 油 粘土 シルバー ソーダ 銅 ダイヤ シンク 新聞 メタル 鉛筆 スポンジ 洗剤 エッセンス サファイア 飛沫 セピア 建材	33	K4 key (no types)
+4.2	item	ja	noun.food	51	首 コーヒー ブルーベリー ペパー 馳走 オレンジ クレーン 舌 聖 カプ 皮 飲み物 一口 果物 塩 タラゴン 肉 液 ジャム ハイ ハム レバー 養分 ピース 果実 ミックス 薬草 滋養 豆腐 パンケーキ	55	K4 key (no types)
+4.2	item	ja	noun.plant	28	棘 ブルーベリー ペパー オレンジ 蕾 スイレン 胞子 カプ 皮 傘 根 ブライア 芽 小枝 タラゴン 肉 ヘザー 椰子 臍 果実 綿毛 玉葱 苺 ゴーン サボテン パプリカ ピーマン 羊歯	30	K4 key (no types)
+4.2	item	ja	noun.substance	29	土地 息 大地 ガス 毛 オレンジ 皮 石炭 塩 小枝 タイヤ 炭 琥珀 磁石 液 蒸気 酸素 肥料 破片 綿毛 ミックス 新聞 風情 原料 鉛筆 スポンジ 洗剤 ステンレス 化学	34	K4 key (no types)
+4.3	dex Bug	ja	noun.animal	18	人類 嘴 裏側 魚 皮 蓋 後ろ足 繭 雛 前足 大砲 女王 吸盤 蛹 餌食 微生物 幼虫 腹部	36	K5 key (17 units), general key
+4.3	dex Dragon	ja	noun.feeling	34	苦手 疲れ 安心 思い 無事 覚悟 平気 理想 好み 煩い 影 喜び ショック 衝撃 警戒 頭痛 孤独 恨み 厄介 誇り 怨念 怖じ気 欲 妬み 敵意 制圧 邪悪 慈悲 嫉妬 敵対	45	K5 key (24 units), general key
+4.3	dex Grass	ja	noun.plant	23	殻 緑 林檎 綿 苔 ビート 皮 ハーブ 茎 作物 紅茶 切り株 果肉 果実 綿毛 カボチャ 水苔 茨 髄 新芽 樹皮 薄紅 若木	89	K5 key (22 units), general key
+4.3	dex Water	ja	adj.pert	4	プロフェッショナル ストイック 幾何学的 耳障り	7	K5 key (5 units), general key
+4.3	move Bug	ja	noun.artifact	26	物 トレーナー 後 本 光 口 足 羽根 角 爪 種 場 防御 守り 剣 鋏 粉 針 鎌 罠 ネット 背後 破片 斧 バレーボール 増大	38	K5 key (19 units), general key
+4.3	move Bug	ja	noun.communication	13	本 光 元 口 足 注意 種 場 大会 爆発 抵抗 舞 控え	15	K5 key (15 units), general key
+4.3	move Dark	ja	verb.change	28	行く 仕舞う 置く 付ける 戻る 変わる 終わる 増える 変える 切る 現われる 掛かる 無くなる 得る 消える 流す 落とす 回す 磨く 作り出す 入れ替える 増す 発する 満ちる 噛み砕く 弱める 引っ繰り返す 押さえ付ける	39	K5 key (23 units), general key
+4.3	move Dark	ja	verb.cognition	10	見る 考える 選ぶ 終わる 得る 狙う 落とす 当てる 数える 引っ繰り返す	19	K5 key (11 units), general key
+4.3	move Dark	ja	verb.communication	23	行く 見る 置く 付ける 考える 戻る 変える 切る 掛かる 怒る 送る 近付く 狙う 当てる 触れる 飛ばす 避ける 叩く 発する 満ちる 数える 煽てる 遣り返す	34	K5 key (19 units), general key
+4.3	move Dark	ja	verb.emotion	5	怒る 泣く 失う 吸い寄せる 煽てる	8	K5 key (5 units), general key
+4.3	move Dark	ja	verb.motion	24	行く 置く 戻る 増える 切る 現われる 掛かる 送る 近付く 流す 止まる 落とす 飛ばす 回す 避ける 倒れる 極める 叩く 怯む 発する 散らばる ばら蒔く 留まる 引っ繰り返す	35	K5 key (16 units), general key
+4.3	move Dragon	ja	adj.all	18	強い 早い 高い 固い 鋭い 少ない 巨大 強力 物凄い 力強い 凄まじい 確実 神秘的 強靭 無謀 無防備 ランダム 鯔背	21	K5 key (16 units), general key
+4.3	move Dragon	ja	noun.act	21	姿 動き 協力 失敗 行動 息 戦闘 首 交代 追加 部分 怒り 混乱 発射 衝撃 突撃 ハンマー 舞 攻め 反動 鼓舞	26	K5 key (17 units), general key
+4.3	move Dragon	ja	noun.artifact	13	タイプ 尻尾 爪 首 隙 追加 部分 鱗 コア ビーム ハンマー 引っ掻く レーザー	16	K5 key (12 units), general key
+4.3	move Dragon	ja	noun.communication	11	タイプ 元 音 特性 隙 部分 フォーム 舞 控え 威圧 鼓舞	12	K5 key (10 units), general key
+4.3	move Dragon	ja	noun.object	6	残り 隙 隕石 部分 鱗 天空	12	K5 key (7 units), general key
+4.3	move Dragon	ja	noun.phenomenon	11	エネルギー 風 音 息 衝撃 ビーム 生命力 光線 反動 竜巻 凝縮	14	K5 key (9 units), general key
+4.3	move Dragon	ja	verb.body	6	放つ 起こす 吐く 襲い掛かる 擦る 晒す	12	K5 key (8 units), general key
+4.3	move Dragon	ja	verb.change	16	変わる 続ける 終わる 変える 得る 放つ 落とす 起こす 消す 終える 減らす 切り裂く 削る 晒す 引き裂く 焼き払う	24	K5 key (15 units), general key
+4.3	move Dragon	ja	verb.communication	8	続ける 変える 放つ 打つ 消す 吐く 叩く 晒す	13	K5 key (10 units), general key
+4.3	move Dragon	ja	verb.contact	16	終わる 放つ 落とす 起こす 打つ 消す ぶつける 終える 叩く 飲み込む 切り裂く 削る 引っ掻く 擦る 引き裂く 吹き付ける	24	K5 key (16 units), general key
+4.3	move Dragon	ja	verb.creation	7	踊る 起こす 打つ 終える 叩く 巻き起こす 擦る	14	K5 key (8 units), general key
+4.3	move Dragon	ja	verb.perception	8	得る 放つ 打つ 叩く 襲い掛かる 引っ掻く 擦る 晒す	13	K5 key (11 units), general key
+4.3	move Fairy	ja	noun.act	15	後 能力 動き 変化 勢い 防御 追加 ロック 怒り 混乱 命中 足元 飾り付け キス 魅惑	23	K5 key (15 units), general key
+4.3	move Fairy	ja	noun.phenomenon	10	エネルギー 風 光 能力 月 変化 煙 ビーム 光線 竜巻	14	K5 key (10 units), general key
+4.3	move Fighting	ja	noun.attribute	21	為 エネルギー レベル 度 能力 変化 相性 空間 アップ 筋肉 悪 弱点 点 最大 タイミング 精神 狙い 魅惑 的確 引力 真空	26	K5 key (20 units), general key
+4.3	move Fighting	ja	verb.contact	28	集める 動く 終わる 開く 壊す 投げる 返す 放つ 落とす 打つ 捨てる 突く 砕く ぶつける 振る 吸い取る 振り回す 組み合わせる 振るう 投げ付ける 持ち上げる 固める 叩き付ける 蹴る 引っ掛ける 切り付ける 振り絞る 突き上げる	40	K5 key (29 units), general key
+4.3	move Fighting	ja	verb.creation	13	作る 選ぶ 鍛える 壊す 踊る 行う 打つ 振る 切り開く 巻き起こす 引き起こす 引っ掛ける 定める	16	K5 key (12 units), general key
+4.3	move Fighting	ja	verb.motion	17	来る 返る 動く 増える 逃げる 壊す 投げる 踊る 行う 落とす 突く 避ける 振る 高める 持ち上げる 蹴る 留まる	24	K5 key (19 units), general key
+4.3	move Fighting	ja	verb.possession	15	貰う 集める 守る 増える 投げる 返す 行う 落とす 捨てる 振る 吸い取る 振るう 見切る 蹴る 引っ掛ける	22	K5 key (16 units), general key
+4.3	move Flying	ja	adj.all	18	良い 無い 大きな 大きい 動く 絶対 深い 可成 激しい 立派 冷たい 煩い 大量 細かい 強烈 ノーマル 軽やか 急速	21	K5 key (16 units), general key
+4.3	move Flying	ja	verb.contact	27	持つ 出す 探す 飛ぶ 動く 落ちる 掛かる 放つ 触る 落とす 起こす 下りる 下がる 突く ぶつける 吸い取る 広げる 無くす 噛み付く 切り裂く 連れ去る 包み込む 突き刺す 振り撒く 切り付ける 折り畳む 絡み付く	39	K5 key (23 units), general key
+4.3	move Ghost	ja	noun.location	5	最後 元 ポイント 闇 背後	11	K5 key (7 units), general key
+4.3	move Ghost	ja	noun.quantity	8	仲間 元 度 ポイント 分 最大 追加 無数	13	K5 key (10 units), general key
+4.3	move Grass	ja	noun.animal	7	角 殻 棘 触手 大砲 綿毛 葉緑素	10	K5 key (8 units), general key
+4.3	move Grass	ja	noun.food	9	一杯 心 水 草 茸 林檎 粉 茶 水飴	15	K5 key (12 units), general key
+4.3	move Grass	ja	noun.object	9	森 地面 分 角 太陽 殻 大地 湿原 根っ子	11	K5 key (11 units), general key
+4.3	move Grass	ja	noun.plant	18	花 草 茸 殻 棘 枝 蔓 林檎 綿 胞子 樹木 茶 傘 根っ子 根 草花 蔦 綿毛	34	K5 key (20 units), general key
+4.3	move Grass	ja	verb.contact	31	持つ 付ける 掛ける 付く 動く 寝る 掛かる 起きる 投げる 操る 落とす 当てる 張る 下がる 突く 触れる 捕らえる 植える 吸い込む 撒く 挟む 組み合わせる 振るう 削る 包み込む 殴る 突き刺す 巻き付ける 切り付ける 掻き混ぜる	47	K5 key (30 units), general key
+4.3	move Ground	ja	noun.shape	6	穴 玉 波 裂け目 渦 地割れ	10	K5 key (5 units), general key
+4.3	move Ice	ja	verb.motion	12	出る 増える 掛かる 回る 壊す 降る 乗せる 戻す 下がる 倒れる 転がる 飛び上がる	17	K5 key (11 units), general key
+4.3	move Normal	ja	noun.artifact	44	上 道 謎 壁 ポイント 足 草 玉 模様 耳 殻 首 隙 後ろ コンビネーション プレート 追加 笛 鋏 ステップ 高速 鈴 針 箱 ベンチ 一発 罠 樹木 ドリル 刃	57	K5 key (43 units), general key
+4.3	move Psychic	ja	noun.cognition	25	場所 姿 手 夢 タイプ 頭 最後 全部 思い 注意 役 油断 計算 柱 集中 異常 精神 物理 強化 額 フィールド 神秘 数値 ヨーガ 暗示	44	K5 key (27 units), general key
+4.3	move Rock	ja	noun.object	7	石 地面 宇宙 糸 固まり 破片 頭部	8	K5 key (8 units), general key
+4.3	move Rock	ja	noun.phenomenon	8	電気 光 能力 命 嵐 砂嵐 抵抗 反動	10	K5 key (10 units), general key
+4.3	move Rock	ja	verb.communication	11	来る 戻る 掛ける 続ける 掛かる 狙う 当てる 触れる 呼び出す 持ち上げる 打ち消す	13	K5 key (10 units), general key
+4.3	move Rock	ja	verb.contact	23	集める 掛ける 飛ぶ 動く 落ちる 掛かる 投げる 落とす 起こす 当てる 触れる 磨く ぶつかる 下げる 飲み込む 吐き出す 持ち上げる 封ずる ばら蒔く 突き刺す 浮かべる 縛り付ける 巻き上げる	21	K5 key (16 units), general key
+4.3	move Steel	ja	noun.artifact	25	前 頭 尻尾 光 腕 足 変化 爪 場 翼 部分 剣 鋏 高速 ビーム 表面 ハンマー 刃 爆弾 軸 束 弾丸 閃光 ナット アンカー	36	K5 key (25 units), general key
+4.3	move Steel	ja	noun.body	11	中 頭 身 腕 足 爪 胸 翼 皮膚 ハンマー 束	16	K5 key (11 units), general key
+4.3	move Water	ja	verb.weather	3	輝く 降る 吹く	6	K5 key (4 units), general key
+3		en	adj.all	712	sissy cottony offside nonslip aberrant advisory bristly lowercase nasal nee posterior springlike unemployed advisable anesthetic audible baneful biological bloodthirsty boxy buggy conglomerate cyan downy dustlike earsplitting fifteen figurative gangly hairlike	808	ordinary (K1 not, K2 not, L3 not)
+3		en	adj.pert	106	roman sabine abdominal nasal anesthetic biological circulatory dorian german informational italian korean olfactory scholastic soapy spanish structural subtropical topographical agricultural allergic alphabetical anatomical ancestral anemic anticlimactic atmospheric avian behavioral bony	143	ordinary (K1 not, K2 not, L3 not)
+3		en	adv.all	251	offside cooperatively vigilantly enjoyably fitfully geothermally hideously languorously magnetically ordinarily pianissimo plaintively rigorously shrilly soundlessly unerringly vacantly ably abreast abstractly acutely affectionately aft agonizingly alarmingly allegedly allegro amply anxiously apace	275	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.act	293	blockade offside din ringer canter contraction gallantry housecleaning wile audible authorization bloomer hopscotch induction iv lurch merrymaking overexposure redemption skincare specification touchdown upkeep acquisition acrobatics acupuncture adherence admittance advent affirmation	333	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.animal	70	penelope hag firefly lucy moray castor dam eira kelp cardigan flea lovebird omnivore albatross beetle brill buffalo buzzard cairn calf cardinal chameleon chestnut chrysalis crab cur dipper dug earwig eel	130	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.artifact	413	zill buzzer blockade aperture cpu glider marseille prison turner visor archive cannonball castor dam flashlight funnel washroom anesthetic bangle beater bedspread bivouac buggy cardigan coif cruet excavator fess garland gel	500	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.attribute	230	longevity gallantry nimbleness relativity authorization cyan dynamism fairness felicity flatness moxie pianissimo sneakiness taupe thrift accountability adherence admittance aggressiveness amenity animation apathy aquamarine athleticism atrocity attentiveness audacity availability avarice awfulness	252	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.body	60	abdominal nasal posterior coif follicle hemisphere porta rima tum anatomy anterior bellybutton bladder bypass calf cavity cerebrum chassis contractor corpse countenance crus dewlap dimple dominant eardrum exoskeleton filament flab fuzz	72	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.cognition	144	enchantment nimbleness relativity reverie dynamism fairness flatness induction mojo overestimate standpoint absentmindedness acquisition acumen albatross analogy anatomy appraisal attentiveness autopilot awkwardness bafflement bewilderment botheration brainpower brainwave canvass categorization certitude chivalry	159	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.communication	256	roman wye blog yodel advisory contraction initialization lowercase masa nasal slop sol zee admonishment altercation authorization courtship epitaph flatness garland german grandiosity hashtag interpreter italian jude korean overestimate premiere prod	327	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.event	77	fiesta din contraction gargle induction lurch shutout splutter advent alteration anticlimax ascension athletics betterment bleat blowout blowup breakup cacophony cataclysm checkmate chink compression contingency convergence conversion degeneration detonation detriment deviation	94	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.feeling	47	enchantment chagrin peeve vengefulness wonderment agape aggressiveness ambivalence apathy bonheur contempt dander depression disdain enmity ennui foreboding gall hopelessness insecurity irritation isolation joviality languor lust malevolence maliciousness penance penchant perceptiveness	53	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.food	92	caraway thyme charlotte slop filbert purée shortbread ade almond bacon bagel blt bordeaux brine buffalo casserole chaser chestnut choc cole consommé crab crouton cupcake custard cutlet dope dowdy eel elixir	117	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.group	76	fiefdom unemployed conglomerate dorian phs subsidiary aggregate alliance backlog bastion bourgeoisie br brigade businesspeople cadre categorization choir clinic clone commerce constance convoy cumulus doc dominion dos dragnet echelon economy fanbase	84	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.location	68	lesotho lyon marseille charlotte fiefdom baku bivouac bonn garland hemisphere madison midpoint abode aden antarctic aquarius backwater berlin bordeaux borough buffalo butte chad checkpoint cork crab ct dallas desktop dominion	88	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.motive	3	compulsion mania wanderlust	3	ordinary (K1 not, K2 not, L3 cannot)
+3		en	noun.object	55	aperture glen sabine castor everest slough stalactite streambed aquarius automaton backwater belay brook butte callisto cavity chad chameleon chink cirque coma constance cumulonimbus cumulus dander depression dipper divot dune envelope	70	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.person	390	penelope roman howard whisperer sissy granddaddy hag headmaster meredith beatrice ringer sabine turner aberrant alpinist berra collaborator fiancé kruger lyricist millionaire quint ross smith sol sportscaster vendor vesey viscountess walter	572	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.phenomenon	26	sunspot induction aerosol amperage brainwave byproduct cataclysm conduction firelight firestorm gale headwind impetus inversion lamplight languor levitation northerly overstrain propagation rejection reluctance southerly torque waterspout whiteout	29	ordinary (K1 not, K2 not, L3 cannot)
+3		en	noun.plant	53	caraway beanstalk sepal thyme pistil bloomer filbert snowdrop thrift acumen allium almond balsam bryony calyx carnation chestnut chive cole coma composite dodder fig filament fuzz gall grapevine laurel leafage lotus	86	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.possession	31	redemption acquisition allocation backlog cache convertible divvy dollar earnings floater freight homestead hospitalization intangible kite pension pittance postage proprietary provision quid reimbursement reparation repayment retainer sparkler surety swag treasury tuition	32	ordinary (K1 not, K2 not, L3 cannot)
+3		en	noun.process	32	distillation carbonation cavity childbirth conversion decoction degeneration denial deterioration dilapidation dissolution erosion excretion execution fermentation hydration icing ignition incubation indentation infection infiltration inversion isolation meltdown pigmentation rapacity refinement renewal reproduction	33	ordinary (K1 not, K2 not, L3 cannot)
+3		en	noun.quantity	52	bushel dam quint fifteen iv thousandth trillion bogey cardinal cl cutoff denominator dollar dollop dosage eighty foursome ft gy headcount headspace henry iota jug kettle kilocalorie kilometer megaton millimeter mole	65	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.relation	20	ene thousandth alliance contradiction contradictory depression el eleventh exponential implication inclusion involvement modality northward operator relevance sine synchronicity thirteenth twentieth	23	ordinary (K1 not, K2 not, L3 cannot)
+3		en	noun.shape	23	funnel hemisphere pucker cavity crinkle cylinder depression dewdrop dimple envelope equator flank furrow indentation intersection keel octagon polyhedron prick slit symmetry wart wedge	27	ordinary (K1 not, K2 not, L3 cannot)
+3		en	noun.state	148	allergy amour prison enchantment inaction tizzy felicity flu nosebleed slough sprain actuality adolescence adulthood alliance animation backache backseat bankruptcy betterment boisterousness botheration canvass captivity completeness complicity confinement consistency constraint contentedness	168	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.substance	90	amine ru slop sol antimatter buna conglomerate distillation fe freshwater gargle gel parchment soot topsoil absorbent acrylic aggregate ammunition aquamarine atom backlog balsam bilge biotite birdlime br brine calcium calf	112	ordinary (K1 not, K2 not, L3 not)
+3		en	noun.time	29	adolescence adulthood advent airspeed allegro ascension bpm checkout continuum deceleration depression gait gravé hereafter hospitalization incubation maturity midsummer minority octave paleozoic senility sunup suspension tet turnaround utc vacay wintertime	29	ordinary (K1 not, K2 not, L3 cannot)
+3		en	verb.body	43	coif gargle gel lamé quicken slough splutter sprain alleviate bonnet catnap coiffed conceive crick detox devolve dimple disgorge dope dung fertilize fester foal fracture grimace hemorrhage inflame languish lather maim	51	ordinary (K1 not, K2 not, L3 not)
+3		en	verb.change	106	bushel conglomerate constrain gel quicken reconstitute seethe abbreviate abridge acclimate accrue addle alleviate amend augment backlog beautify befoul bilge brine callous chink chrome coalesce conform congeal consolidate cork craze crinkle	117	ordinary (K1 not, K2 not, L3 not)
+3		en	verb.cognition	43	din unlearn misremember overestimate sift abode addle bedevil brook canvass choreograph conceive connive correlate decree deify demoralize diagnose differentiate disapprove disbelieve discombobulate dug elicit elucidate empathize extrapolate ferret fuddle infer	52	ordinary (K1 not, K2 not, L3 not)
+3		en	verb.communication	101	blog yodel disallow actualize bumble gargle incriminate razz splutter tut acclaim admonish affront alibi amend badmouth bandy besmirch bleat blither bypass chastise christen coax confab consent convolute couch countenance crab	117	ordinary (K1 not, K2 not, L3 not)
+3		en	verb.competition	26	blockade disarm lurch surmount bandy blindside blitz brigade caddie checkmate counterstrike crab ferret fistfight misfire misplay officiate outflank outstrip overreach punt rabbit safeguard shrimp sic torpedo	34	ordinary (K1 not, K2 not, L3 cannot)
+3		en	verb.consumption	14	slop allay binge cloy desist dope fuddle lust nosh overstrain regurgitate replete repose swig	16	ordinary (K1 not, K2 not, L3 cannot)
+3		en	verb.contact	123	blockade nock archive dam funnel slop coif constrain enwrap maul prod pucker purée sift soot tether winch abut aggregate annex beetle belay besmirch blindfold bogey chink chrome coalesce coiffed conjoin	150	ordinary (K1 not, K2 not, L3 not)
+3		en	verb.creation	48	actualize extort garland premiere beautify choir choreograph clone computerize conceive counterfeit counterpoint crayon elicit embellish fantasize feint festoon formulate fracture fresco gild gloss handcraft incite induct inlay japan jive laminate	52	ordinary (K1 not, K2 not, L3 not)
+3		en	verb.emotion	35	chagrin disarm peeve seethe abhor allay bedevil beguile buffalo craze degrade demoralize despise discombobulate disconcert disdain disillusion dither elicit embitter embolden enliven enthuse gall grizzle harry inflame irk lacerate languish	39	ordinary (K1 not, K2 not, L3 cannot)
+3		en	verb.motion	78	canter slop bumble lurch sift surmount yacht abscond amble beetle birdlime boogie bunk capsize convoy corkscrew crab crisscross crock detrain deviate disco diverge dodder dug ferret flitter flounce freight galumph	87	ordinary (K1 not, K2 not, L3 not)
+3		en	verb.perception	31	din quicken beholden binge chink dug gall gong groak hark harken leer muzzle ogle orient prick prickle prépare rediscover reorient rewatch slush splat splurge spoke stargaze sugarcoat tink whitewash whizz	35	ordinary (K1 not, K2 not, L3 cannot)
+3		en	verb.possession	41	allot extort pilfer accrue allocate annex apportion bankrupt beggar bereave bunk cache caption cloy computerize confiscate crib decommission devolve disembody export furnish glom haggle hijack huckster jettison kite mooch motorize	44	ordinary (K1 not, K2 not, L3 not)
+3		en	verb.social	65	blockade bumble cashier constrain intern quash abdicate beguile blindside bugger bunk canvass carpenter conjoin connive counteract crib defect demoralize dethrone devolve divorce dug embargo enforce entrap entrench finagle grapple hoax	75	ordinary (K1 not, K2 not, L3 not)
+3		en	verb.stative	32	bivouac incriminate lurch seethe surmount abode aggregate beautify beetle beggar conform correlate counterpoint defer deviate diverge embellish flank forbear gravitate hulk jibe lié orient outrank outstay repose slew stagnate transplant	37	ordinary (K1 not, K2 not, L3 cannot)
+3		en	verb.weather	4	inflame liquefy rekindle spatter	4	ordinary (K1 not, K2 not, L3 cannot)
+4.1	Crystal	en	noun.animal	34	claw cross baby bear adult coat belly female mane pincer antenna drill brush pika web throat layer lip rail feeler insect fisher antler hoof offspring wrack chicken ounce bull critter	45	K3 key
+4.1	DreamRadar	en	noun.communication	70	thing call first guess leave head start item play name turn stop end check close special welcome spot matter hand form fire return rest stuff space idea collect air touch	166	K3 key
+4.1	DreamRadar	en	noun.object	18	need head run break white ice sun drink ring hole surface row upgrade flat lick shore sample rapid	44	K3 key
+4.1	DreamRadar	en	noun.phenomenon	14	work head change luck air front sun charge current blast pressure influence magnetism serendipity	42	K3 key
+4.1	DreamRadar	en	noun.shape	12	turn space lead ring hole balance cup orb bend angle cone vortex	55	K3 key
+4.1	Ranch	en	adj.pert	5	fossil galactic green national evolutionary	19	K3 key
+4.1	Ranch	en	noun.animal	6	fish chat female coronet pet mane	14	K3 key
+4.1	Ranch	en	noun.communication	63	thing guess challenge fun talk name attack face type welcome sound spot person form question job collect miss dig deal news congratulations act register button smile card tv advice charm	130	K3 key
+4.1	Ranch	en	noun.object	18	run sound island fall sky mountain stone cave red draw fossil green tongue slot waterfall channel valley deposit	54	K3 key
+4.1	Ranch	en	noun.process	7	attack set ruin increase defense deposit period	26	K3 key
+4.1	Ranch	en	noun.substance	10	stone fill deal mt card size board iron emerald fl	28	K3 key
+4.1	Ranch	en	noun.time	16	run full set last sleep watch year fall tomorrow half nap slot era period friday calendar	44	K3 key
+4.1	Ranch	en	verb.motion	40	work run face set fall walk ride send carry miss dig draw stick remain arrive correct lower chase spin trip quit blast introduce board left shy lift square stroll dive	78	K3 key
+4.1	RedBlue	en	adj.pert	22	ideal physical local self volcanic specific coastal japanese mystical solar floral territorial aquatic tragic muscular graphic vocal lunar carnivorous pectoral maternal traumatic	22	K3 key
+4.1	RubySapphire	en	noun.phenomenon	23	issue fog puff chop flood blizzard magnetism fireball sunshine rainstorm thaw gravity hailstorm daylight fume hazard raindrop snowfall friction haze radiation windstorm propulsion	60	K3 key
+4.1	Sleep	en	noun.animal	27	human dragon cross baby fang pad worker mane rod tusk pincer whisker web layer bay sole feeler paw wool flicker knee vent bass perch forepaw sleeper shaft	38	K3 key
+4.1	Sleep	en	noun.food	44	grass round delicious shake green mushroom plate sake bread whip chew tongue puff sour herb chop gem roast sage pulse tuck sole dip meat batter breakfast kiss smoothie soda bun	44	K3 key
+4.1	Sleep	en	noun.plant	33	stone grass rocket key ear hop mushroom branch harvest pink rush pad crown herb cap poke bark pollen spore sage needle bay pod palm meat pulp savory foliage avocado climber	40	K3 key
+4.1	Sleep	en	noun.substance	39	base stone lead bond steel snow shake crystal bone glass breath dust active pad paper log preparation ore gem tusk liquid scrap slack string mineral sap dna particle amber wool	57	K3 key
+4.1	Stadium	en	adj.all	158	right sure little different old real set far special sound super game cute master level whole side sweet clear black collect cold free strange forward red round five cut short	159	K3 key
+4.1	Stadium	en	adj.pert	9	local electrical solar industrial thermal elemental jittery proficient temperamental	9	K3 key
+4.1	Stadium	en	noun.animal	21	man game test hair giant host baby adult mount seaweed cannon web lip hind insect angler bristle dinosaur hoof talon spawn	23	K3 key
+4.1	Stadium	en	noun.food	25	special game rock side sweet round stick cut ice delicious punch host feed honey mushroom board wrap scratch whip split chop flip orange nutrition portion	28	K3 key
+4.1	Stadium	en	noun.object	48	part sound point rock break sky side cave land red nature wall floor round drop ice boulder beach hole giant moon volcano core mount stretch crack split pool belt slot	49	K3 key
+4.1	Stadium	en	noun.phenomenon	29	work trade sound air wave line blow weather wind pull charge exchange flare moon mushroom sweat race storm drag beam chop flight grip voltage thaw gravity whirlwind radiation thermal	32	K3 key
+4.1	Stadium	en	noun.plant	16	stick bud leaf hair shoot mushroom fruit vine petal orange poke spore stalk lip bulb succulent	21	K3 key
+4.1	Stadium	en	noun.shape	23	tower point space wave line drop link hole flare score balance scratch solid twist hook crack curl globe spiral bulb verge bulge blob	23	K3 key
+4.1	Stadium	en	noun.substance	24	rock air ice waste sand mother board solid dust fluid refuse dirt powder orange stalk sludge lava extract concrete ink substance fat venom foam	30	K3 key
+4.1	Stadium	en	verb.contact	113	work hold put stop set part point stay level break receive return rest sky enter collect cave free touch wave line control floor stick lie drop blow cut ice wind	119	K3 key
+4.1	TCGPocket	en	adj.all	85	go good well back little long two meet first big hard enough set sound human light easy open top level base star chance deep favorite beautiful mysterious future certain ancient	88	K3 key
+4.1	TCGPocket	en	noun.animal	18	human tail prey blue wing bug shell float fur giant grunt royal belly humanity throat feeler puppy talon	18	K3 key
+4.1	TCGPocket	en	noun.artifact	78	go good well back thing keep catch two first lot item body change face check set point light island stand top level base space tail wear building ball plant future	83	K3 key
+4.1	TCGPocket	en	noun.attribute	50	good look thing catch start fun body change life face fight check sound point light fall top level chance order control poison shine blue piece bond size sparkle hour justice	51	K3 key
+4.1	TCGPocket	en	noun.body	20	back body face tail ball wave quick mouth arm plate belly clay root curl throat stiff forehead physique mucus fissure	21	K3 key
+4.1	TCGPocket	en	noun.cognition	38	know find thing love guess item life check set sound dream point light open research stand level base star trouble favorite plant report control sight art fact heavy total movement	39	K3 key
+4.1	TCGPocket	en	noun.communication	47	well thing catch first guess start item fun body life attack face fight check sound point light base star space order future story deal wave result report control sight piece	49	K3 key
+4.1	TCGPocket	en	noun.event	36	win thing meet start change defeat set sound open fall stand trouble ball deal wave damage result report blow shock piece jump spin progress sparkle hop burst grunt movement streak	36	K3 key
+4.1	TCGPocket	en	noun.food	11	wing piece float feed plate whip flip sprout cling slice pulse	12	K3 key
+4.1	TCGPocket	en	noun.group	29	let lot body set stand base order land building ball deal blue wing few shock underground arm giant cloud justice movement streak branch circle expedition root deck parade secondary	30	K3 key
+4.1	TCGPocket	en	noun.object	34	want need catch body sound point sea island fall base star deep land blue piece sun shell mouth beach giant cloud moon volcano plate branch rainbow slice cape meteoroid globe	38	K3 key
+4.1	TCGPocket	en	noun.person	49	back catch day love lot life face set light teach partner night star tail prey favorite land ball plant ancient wave control wing sun psychic mouth heavy bond giant moon	50	K3 key
+4.1	TCGPocket	en	noun.phenomenon	19	change life sound sea light chance wave result blow sun bond cloud moon movement branch storm magnetism fireball flake	22	K3 key
+4.1	TCGPocket	en	noun.plant	8	shell shoot hop branch pink root spike sprout	8	K3 key
+4.1	TCGPocket	en	noun.shape	17	point base star space tail ball wave diamond branch circle belly bound curl globe hump protrusion fissure	17	K3 key
+4.1	TCGPocket	en	noun.state	40	want look need thing day lot life attack check sleep dream point light top level night chance trouble order wear land control scare shock bug fact cloud size aura rage	43	K3 key
+4.1	TCGPocket	en	noun.substance	20	base fill deal poison blue shell bond fur size diamond gas clay gold silver spill lava concrete strand acid bronze	21	K3 key
+4.1	TCGPocket	en	verb.change	75	go let take find back try keep catch become start change attack appear check set sound point light teach open fall top level star order wear land fill follow damage	77	K3 key
+4.1	TCGPocket	en	verb.contact	70	go see know want take keep catch love meet face set point open fall stand top level send tail wear favorite ball plant wave control poison shine blow clean shock	74	K3 key
+4.1	TCGPocket	en	verb.weather	12	catch light fall shine blow flame shoot cloud sparkle storm blaze erupt	14	K3 key
+4.1	Yellow	en	adj.all	171	sure next meet able real bad far last champion young super open less dear late level perfect four whole weak complete sweet clear boss ahead awesome rare deep color wonderful	175	K3 key
+4.1	Yellow	en	adj.pert	11	radio electric self electrical positive mystical genetic electromagnetic graphic putrid brassy	11	K3 key
+4.1	Yellow	en	noun.act	125	work call start talk name end last watch save stay house pick shop trouble job surprise wear path share dance land building finish wrong study single line gift draw round	142	K3 key
+4.1	Yellow	en	noun.animal	28	young blue hair fur skin armor coat male swallow hobby stock monitor pet beak drill ray web queen coral lip sole insect rat germ hoof talon dog bloodsucker	30	K3 key
+4.1	Yellow	en	noun.artifact	149	work face end last watch match stay level four house machine pick haven shop space boss job wear path share building fan photo study story line draw floor blue round	164	K3 key
+4.1	Yellow	en	noun.attribute	79	start life face bad strength level sort sweet color moment build finish wrong nature rain floor blue effect shape hurry waste age ring charm sand ultimate attention desert muscle quiet	80	K3 key
+4.1	Yellow	en	noun.body	35	face build shape arm hair muscle skull ear bone skin nose blood stomach root chamber tongue twist hip frame chop nerve tube beak structure pouch lip bush groove ink limb	38	K3 key
+4.1	Yellow	en	noun.communication	90	call start talk name life face end wish stay space job dance study story past line floor round roll effect promise art sign leaf legend charm rumor pattern mistake radio	100	K3 key
+4.1	Yellow	en	noun.food	28	sweet round roll drink shake honey mushroom board skin coffee date swallow table chew stock tongue chop flip gem coral section sole loaf nutrition relish burger dog morsel	33	K3 key
+4.1	Yellow	en	noun.group	61	name town far young match house machine pick dance land building free line data floor blue few shape club underground arm ring hunt species defense poor ninja score nest company	69	K3 key
+4.1	Yellow	en	noun.object	34	deep cave path land nature draw floor blue round corner sun drink ring boulder tunnel track moon nest volcano branch core table mass stretch tongue stream belt trail existence web	36	K3 key
+4.1	Yellow	en	noun.plant	24	box leaf hair escape bloom ear mushroom branch coffee root stock spike hip petal bark pollen beak stamina ray lip bush limb thorn bulb	27	K3 key
+4.1	Yellow	en	noun.process	11	sort defense bloom movement expression development spiral decrease nutrition slump variation	12	K3 key
+4.1	Yellow	en	noun.shape	20	space line box roll corner ring score balance branch tongue twist hip tube pouch bend ray groove spiral bulb variation	25	K3 key
+4.1	Yellow	en	noun.substance	33	color fill rain blue group mt waste sand mother fur snow shake bone board dust spray fluid refuse garbage powder gem sludge lava concrete coral sap ink amber acid dew	33	K3 key
+4.1	Yellow	en	verb.change	103	work bring start end match open save stay level perfect pick complete clear enter color wear land fill fan free build finish excite line warm draw heal continue blue round	116	K3 key
+4.1	Yellow	en	verb.contact	113	work meet bring face worry match open stay level pick boss enter cave wear fan free finish single manage line draw floor box roll seek sign club waste ring sand	127	K3 key
+4.2	description	en	adj.pert	28	zero polish official coastal mineral prehistoric romance mural epic mystic mechanical aromatic historical ritual abyssal functional immune infernal spatial nutritional skeletal angular monochromatic parental pompous economical gothic rotational	30	K4 key (no types)
+4.2	description	en	noun.food	55	wing hero rose saffron puff split sprout blade preserve tuck brew entree heel meat batter breakfast kiss portion soda bun bass mash eater syrup plug slug topping macaron mint fiber	57	K4 key (no types)
+4.2	item	en	adj.pert	30	radio musical specific commemorative coastal static artistic marine norman critical aquatic digital futuristic academic functional digestive phenomenal hexagonal industrial evolutionary flaky realistic technological ethereal classical astronomical iconic mosaic textile metropolitan	33	K4 key (no types)
+4.3	dex Fairy	en	adj.pert	21	future electric physical local royal self polish electrical magnetic specific positive coastal mineral regional mental aquatic aromatic medical vocal heavenly perceptive	46	K5 key (20 units), general key
+4.3	dex Fire	en	adj.pert	25	future physical specific mineral essential mental mystical mural territorial mystic aromatic ritual bodily functional vocal heavenly hypnotic locomotive chinese thermal indicative circulatory guttural igneous olfactory	30	K5 key (18 units), general key
+4.3	dex Ice	en	adj.pert	16	future fossil ideal physical volcanic specific regional prehistoric solar tidal cellular heavenly perceptive thermal bladed carnivorous	21	K5 key (14 units), general key
+4.3	dex Rock	en	adj.pert	28	electric green ideal physical royal electrical magnetic professional specific genetic solar territorial dynamic digestive phenomenal hexagonal heavenly microscopic lunar skeletal carnivorous elemental pectoral facial frontal physiological temperamental ancestral	69	K5 key (23 units), general key
+4.3	move Bug	en	noun.animal	13	wing foot shell claw horn cross scale shield ray web foreleg stinger ram	35	K5 key (10 units), general key
+4.3	move Dark	en	noun.animal	10	world head style shell hair claw fang throat vent sucker	23	K5 key (9 units), general key
+4.3	move Dragon	en	noun.body	8	head part form tail wave mouth tear hammer	22	K5 key (10 units), general key
+4.3	move Dragon	en	noun.object	13	head part base sky mouth tear dragon scale core slice range slash comet	33	K5 key (13 units), general key
+4.3	move Electric	en	adj.pert	4	electrical magnetic futuristic residual	4	K5 key (5 units), general key
+4.3	move Fairy	en	verb.body	16	give play break carry cry cover draw heal cut faint scent stare toy emit reduce beam	32	K5 key (16 units), general key
+4.3	move Fairy	en	verb.competition	17	go battle play stop break fire hit carry protect grass cover draw steal field strike charm overpower	32	K5 key (16 units), general key
+4.3	move Fairy	en	verb.contact	30	go give keep love play stop break hit carry grass miss cover draw cut wind strike punch toy absorb lock wrap flash reduce unleash decorate steam stir mist kiss recoil	56	K5 key (22 units), general key
+4.3	move Fairy	en	verb.stative	18	go keep play stop form break carry miss cover draw cut wind obtain strike depend decorate vary brim	27	K5 key (16 units), general key
+4.3	move Fighting	en	noun.animal	12	world fly hide foot toy horn cross shield swift knee ram slug	22	K5 key (13 units), general key
+4.3	move Fighting	en	noun.body	15	come back side wave foot arm muscle lock orb chop palm heel lash knee forearm	42	K5 key (16 units), general key
+4.3	move Fighting	en	noun.plant	3	escape leek palm	7	K5 key (5 units), general key
+4.3	move Fire	en	noun.animal	10	world head tail blue wing foot fur giant armor fang	15	K5 key (11 units), general key
+4.3	move Flying	en	noun.animal	7	fly hide float horn drill hack swift	22	K5 key (8 units), general key
+4.3	move Ghost	en	noun.animal	6	hide claw skin spine ray sleeper	13	K5 key (8 units), general key
+4.3	move Ghost	en	noun.body	8	small quick bone skin trap seat tongue spine	13	K5 key (7 units), general key
+4.3	move Ghost	en	noun.feeling	9	defeat dream shock kick chill rage affect confusion resentment	12	K5 key (8 units), general key
+4.3	move Ghost	en	noun.shape	5	bound tongue spine ray blob	15	K5 key (6 units), general key
+4.3	move Grass	en	noun.plant	16	tree flower shell shoot mushroom branch vine tea apple petal blade poke spore stalk cotton ivy	46	K5 key (18 units), general key
+4.3	move Grass	en	noun.shape	12	point tree drop roll edge branch bound whirl drum column crescent funnel	17	K5 key (12 units), general key
+4.3	move Grass	en	noun.substance	13	fill poison ice shell horn dust active powder liquid stalk cotton extract pelt	28	K5 key (15 units), general key
+4.3	move Ground	en	noun.body	11	come face area hand side wave foot trap blade ink fissure	33	K5 key (11 units), general key
+4.3	move Ground	en	noun.location	18	way face area open hand stand side air dig drop front focus foot surround surface surroundings bound battlefield	33	K5 key (15 units), general key
+4.3	move Poison	en	verb.weather	6	shoot pour spit swamp drench liquefy	14	K5 key (9 units), general key
+4.3	move Psychic	en	noun.shape	10	space ball hole block warp prism pillar bend ray crescent	20	K5 key (10 units), general key
+4.3	move Rock	en	adv.all	18	next first hard last light small collect powerful large quick easily smash wide terribly slowly sharply strongly continually	34	K5 key (18 units), general key
+4.3	move Rock	en	noun.location	11	head stop light space ground air drop front aim range battlefield	21	K5 key (13 units), general key
+4.3	move Rock	en	noun.shape	6	space drop roll diamond ray whirl	13	K5 key (6 units), general key
+4.3	move Rock	en	noun.state	18	head name life stop energy light rest throw touch front cut hurt effect rage swing storm stream polish	28	K5 key (15 units), general key
+4.3	move Steel	en	noun.animal	6	head tail wing horn skin ram	16	K5 key (7 units), general key
+4.3	move Steel	en	noun.body	15	head part form center tail stick leg arm skin chest blade hammer nut stiff axis	33	K5 key (13 units), general key
+4.3	move Steel	en	noun.food	11	rock center stick wing cut leg punch skin spread blade concentrate	22	K5 key (12 units), general key
+4.3	move Steel	en	noun.object	12	head part sound rock ground field surface mass blade meteor chain particle	23	K5 key (11 units), general key
+4.3	move Steel	en	verb.communication	23	let sound gather ground throw stick blow cut field shot release blast spread emit contact compare summon ignore direct engage hex screech minimize	39	K5 key (19 units), general key
+4.3	move Steel	en	verb.competition	18	go battle fire protect field shot arm blast destroy crush swing tackle direct rotate bomb strain retaliate outweigh	33	K5 key (18 units), general key
+4.3	move Steel	en	verb.contact	47	go head full part gather tail ground collect throw stick blow cut double shot release blast punch destroy crush horn surface skin spread contact swing metal reduce launch loose summon	82	K5 key (32 units), general key
+4.3	move Water	en	noun.animal	14	hide tail style fish blue float giant entire toy cross swallow pincer cannon gill	25	K5 key (11 units), general key
+4.3	move Water	en	noun.object	19	body fall pass star deep draw white blue ocean climb mouth ring giant rainbow waterfall blade range swamp lump	36	K5 key (17 units), general key
+3		fr	adj.all	300	damas glabre onzième sableux affectif aqueux bleuâtre chimérique délétère facultatif fugitif hydrophile journalier majuscule manchot miséreux nasal naufragé polémique psychédélique sensé stationnaire treizième aberrant abscons abstrus abusif accidentel acerbe activiste	327	ordinary (K1 not, K2 not, L3 not)
+3		fr	adj.pert	80	romain sableux aqueux automobile chimérique comparatif nasal thématique adjectif adolescent allergisant analytique angulaire artériel asiatique bactérien biologique burlesque bénéficiaire canine cardiovasculaire carnassier caroline cartésien chirurgical contractuel corse crânien cutané céphalique	91	ordinary (K1 not, K2 not, L3 not)
+3		fr	adv.all	79	laborieusement miraculeusement journalier lascivement latéralement maladroitement positivement alternativement approximativement artistement astucieusement avantageusement aveuglement avidement chimiquement chèrement confusément consciencieusement couramment derechef diligemment distinctement distraitement esthétiquement exponentiellement expres farouchement faussement figurativement formidablement	88	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.act	218	nomenclature radiation géomètre censure dépendance elisa intox diète entreposage forage immunité induction infraction licence moudre ordalie parfumerie pugilat rainure rapt électrochoc épuration abattement absentéisme acceptation accrochage accumulation acupuncture adhésion adoration	254	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.animal	88	barracuda luciole amérique araignée aspic caméléon manchot mollusque progéniture ramure albatros amazone anguille arctique baleine barge berger blaireau bogue boxer brebis butor canard canine chapiteau charogne chenille cloporte coq corbeau	106	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.artifact	276	posemètre box claquette coupole damas diode dépendance maraca microprocesseur veston araignée automobile bouilloire bêcher chaudron kris mémorial naufragé número parfumerie portfolio potiche psychédélique rainure sanatorium slip téléobjectif abat-jour accoudoir accumulateur	319	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.attribute	118	millésime immunité inutilité magnitude número sensé stigmate abattement acceptation adhésion adéquation age ambiguïté analogue ancienneté apesanteur ascèse atténuation auréole avarice bagou balafre barbarie baroque blancheur camaraderie carence carrosse chevalerie circonspection	126	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.body	38	radiation auriculaire hémisphère nasal partition semence stigmate abajoue annexe bifurcation canine centrer colon cornu cul diaphragme fiel follicule gardon gosier impérial intestin jeûne ligament lynx momie muqueuse natte plexus queue-de-cheval	48	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.cognition	101	conspiration induction réminiscence semence abattement acceptation activiste albatros alchimie ascèse assassin astrophysique biométrie caraméliser cer chevalerie circonspection coma comptabilité confidentialité constituant contour conversion corollaire corrélation cryogénisation diagnostic dissuasif documentation débrouillardise	105	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.communication	186	bill nomenclature blog jonas sutra romain codex araignée comparatif conspiration joel journalier judith licence majuscule nasal número partition polémique portfolio pé stigmate abracadabra absurdité accidentel adjectif agenda ambiguïté annexe ardoise	231	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.event	54	radiation vaguelette croassement induction naufragé tribulation électrochoc annihilation anéantissement atténuation bit brosse concertation concomitant conjonction conversion corbeau corneille corollaire décès enterrement escalade extermination fluctuation freestyle heurt implosion infection ingérence inéluctable	68	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.feeling	21	censure dépendance ruth abattement adoration anxiété dédain exaspération hilarité irascibilité ire isolation jouissance lassitude mécontentement offense poignarder propension ressac stupéfaction volupté	26	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	noun.food	63	brioche charlotte damas guimauve malbouffe millésime veston aki aspic cake diète élixir abat anguille avoine broc brunch canard centrer chapelure charogne chaux coloriage confiserie crevette cric criquet croisillon fast-food frappeur	82	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.group	60	om conspiration diète número portfolio académicien avant-poste berbère bourgeoisie brigade bûcher camping-car cavalcade cavalerie collage colloque conjonction convocation convoi cortège dictateur dispersion dynastie ec exaltation expo firme forum féminité garde-côte	66	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.location	48	charlotte damas amérique burg hémisphère north perm râ régine tapa texas apex arctique avant-poste baku balance berlin bohème bonn butte centrer colon contour corse exaltation extrême-orient faubourg faîte fes frise	61	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.motive	2	hédonisme éthique	2	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	noun.object	45	stalagmite tourbière amérique automobile bouilloire bourbe caméléon everest granule hercule péninsule râ amazone antarctique astéroïde balance baleine bled bolide bourbier butte cataracte cocher coma corbeau cumulonimbus cygne déchirure fermion geyser	59	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.person	328	demi-finaliste jonas legat abraham basile boone géomètre havel kidd romain romeo edouard gabriel gendarme grégoire hugo kruger mathias rapatrier thérèse étienne araignée cake caméléon chambellan claude doris footballeur fugitif geisha	420	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.phenomenon	20	radiation induction age auréole aérosol bolide cerne conductivité conjonction crachin gangrène grésil grêle grêlon propagation racé réchauffement réfraction simoun électromagnétisme	25	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	noun.plant	44	pistil émilie eugenia guimauve aqueux semence stigmate sépale avoine branchage chaux chiendent coma corolle criquet cube cuscute dentaire fiel fleuron ivraie lotte lotus mandragore mangrove marguerite mille-feuille mélissa nénuphar orge	59	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.possession	29	louis accumulation balance chéquier compensation comptabilité corolle corruption coutumier cumul denier dénier dépense gagne-pain gnognote impôt maintien mandat médaillon pénalité rendement rente rémission sinécure spiritualité subvention taxe temporalité trésorerie	30	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	noun.process	29	radiation entreposage accumulation appariement autorégulation carie chauffage compensation conversion corruption diminution distillation désuétude fermentation gonflement infection neurogenèse oscillation pipi revendication réchauffement réfrigération spécialisation traduction translation vieillissement échappement éclatement électrolyse	34	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	noun.quantity	35	bill bouilloire cuvette henri octet ampère bit boisseau canard colon corolle cos cric cube denier dix-neuf dénier dénominateur déversement hao henry kilocalorie lapider ml ng quatuor rand rendement som taupe	46	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.relation	23	onzième magnitude parasitisme treizième alchimie causalité conjonction corrélation cosinus douzième gestionnaire plus-que-parfait positivité précurseur quarantième rendement sinus sê tangente traduction translation vingtième élévation	28	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	noun.shape	19	hémisphère rainure azimut contorsion cube escalade hyperbole inclinaison niche ovale ovoïde parabole perversion polyèdre rectangle symétrie tangente équateur étranglement	21	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	noun.state	93	radiation dépendance allergie délabrement hoquet immunité licence abattement acouphène acrophobie ancienneté anxiété apnée asphyxie autohypnose balafre blancheur bégayer capharnaüm carence cataracte chahut choléra chômage claustrophobie confidentialité conjonction conjonctivite consensus contamination	104	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.substance	67	antimatière béryl cl endorphine flint guano râ solvant élixir abattement améthyste aquarelle ardoise baleine be biotite bloc-note bè chaille chaux chitine citrine constructeur contamination dioxyde distillation déblai déversement feldspath formulation	76	ordinary (K1 not, K2 not, L3 not)
+3		fr	noun.time	18	couvaison nicolas abattement age av baroque bpm décès exactitude jeûne nanoseconde orgue picoseconde règne sabbat sursis tour-opérateur éphéméride	22	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	verb.body	25	veston désinfecter hoquet accoucher badiner bailler détériorer entorse estropier excréter fumier gangrène généraliser haleter hémorragie mouille ours overdose pieuter pére pétrole revendiquer tendré vomir éructer	29	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	verb.change	58	rapatrier assourdir détoner moudre número pocher réfrigérer semence actualiser age aimanter amender amidonner bifurcation brevet brosse caraméliser centrer coder coloriser converger crescendo démettre déroger détériorer enjoliver exterminer faîte ferler fragiliser	67	ordinary (K1 not, K2 not, L3 not)
+3		fr	verb.cognition	24	semence accréditer ardoise briguer bûcher centrer chorégraphier cocher crible cube diagnostiquer disséquer dédaigner défavoriser excepter homologuer parenthèse redéfinir reviser surclasser surfaire tendré édifier étrier	25	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	verb.communication	69	número ronchonner actualiser agréer aimanter amender annoter assiéger auditionner badiner blaireau burlesque bégayer canard coder confesser corbeau corneille crypter dialoguer discourir disserter dramatiser déclamer dédaigner déprécier déroger excréter exhorter exulter	71	ordinary (K1 not, K2 not, L3 not)
+3		fr	verb.competition	12	pocher assiéger baleine bifurcation billard crevette cric poivre prescrire racé remorquer tendré	13	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	verb.consumption	8	diète actualiser brunch corbeau impôt jeûner mastiquer taxe	9	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	verb.contact	65	veston bourbe concilier moudre naufragé sectionner semence ajourner ardoise balafre biberon bifurcation brosse buriner chaux commutateur coq corbeau crachin crevette crible cric cube disjoncter disséquer déboutonner entrelacer exterminer flageller frappeur	73	ordinary (K1 not, K2 not, L3 not)
+3		fr	verb.creation	23	semence accoucher agréer annoter aquarelle chorégraphier contour contrefaire diagramme dilapider dramatiser entrelacer informatiser paragraphe photocopie promulguer quignon radeau saindoux vocaliser édicter édifier éditer	24	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	verb.emotion	9	assiéger blaireau chagriner dédaigner exulter grésillement saliver tendré vomir	9	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	verb.motion	35	automobile bourbe moudre amender ballotter barguigner brosse canard centrer chaland chaux converger convoi coq cygne décanter fumier geyser luge manivelle pagaie parachute quignon racé radeau ramer randonner rebond roquette samba	38	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	verb.perception	9	assourdir mouchard naufragé klaxonner ortie poivre poivrer repêcher tambouriner	12	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	verb.possession	26	affranchir défrayer semence téléverser accoutrer affilier agréer bailler biberon brevet colporter commutateur dilapider facturer gueux hospitaliser impôt informatiser liquider marchander mendiant ours rémunérer subventionner séquestrer taxe	30	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	verb.social	42	rapatrier affranchir licence naufragé accréditer agréer ajourner ardoise balafre berger billard boutonnière brevet caissier charte concorder courtiser crible divorce dédaigner défavoriser embargo escroquer excréter exil foirer gouverner hors-la-loi implémenter ministre	47	ordinary (K1 not, K2 not, L3 not)
+3		fr	verb.stative	28	bourbe actualiser ajourner bailler barguigner bourdonner clôturer concorder confiner converger discorde embourber excréter gouverner grêle gueux généraliser linceul lubrifier mendiant ours redéfinir résilier sous-entendre souscrire suaire tendré totaliser	29	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	verb.weather	2	crachin grêle	2	ordinary (K1 not, K2 not, L3 cannot)
+4.1	Ranch	fr	adj.pert	7	technique fossile énorme actuel préhistorique national génétique	21	K3 key
+4.1	Ranch	fr	noun.feeling	18	espérer plaisir peur feu soin peine abandonner joie surprise surprendre pêche faim émotion humeur compagnie fierté attente envier	41	K3 key
+4.1	Ranch	fr	noun.group	37	équipe tête côté ensemble genre main trésor travailler membre numéro choix service élève club donnée visiter défense étage rassembler bureau compagnie gauche timide solution fierté quotidien actuel chaîne chanson cadre	71	K3 key
+4.1	Ranch	fr	noun.possession	19	aide accord retourner trésor cours dommage choix peine affaire moyen habitude parier pension chanson maintenir manoir option possibilité émeraude	45	K3 key
+4.1	Ranch	fr	noun.relation	6	accord membre pêche règle particulier agrandissement	24	K3 key
+4.1	Ranch	fr	noun.shape	9	côté accord arbre sac langue rôle angle colonne hameçon	25	K3 key
+4.1	Sleep	fr	adj.pert	19	maison technique objectif vert magnétique volcanique préhistorique local corporel minéral génétique climatique cellulaire rusé électromagnétique moléculaire sphérique aromatique géologique	30	K3 key
+4.1	Sleep	fr	noun.animal	26	fou bleu bois cheveu griffe côte géant jaune accès morceau croc antenne écaille crinière jouet prédateur genou terrier laine poule flanc museau touffe paresseux chrysalide sépia	34	K3 key
+4.1	Sleep	fr	noun.food	47	centre herbe bleu cuisine vert langue rose côte avaler pain jaune morceau champignon cerveau fève sage verre orange tasse joyau gratter beignet patate steak purée filet pâte mûre poule végétal	51	K3 key
+4.1	Sleep	fr	noun.phenomenon	21	pratique potentiel branche champignon changement foudre pression front laver brume conséquence orage blizzard sève prévision gel flocon impulsion çà flux frottement	22	K3 key
+4.1	Sleep	fr	noun.substance	42	pierre couleur bleu poison acier magma bois fer dedans matière os verre pays préparation portée orange joyau minerai lave minéral composition adn pâte soie ambre extrait ferraille laine brèche particule	55	K3 key
+4.1	Stadium	fr	adj.pert	9	muscle acide corporel solaire génétique industriel parasite carnivore profane	10	K3 key
+4.1	Stadium	fr	noun.animal	22	tour pied autour mère rapide oiseau fruit ventre carapace poil pêcheur dent écaille canon algue terrier parasite flanc sabot toison dinosaure carnivore	23	K3 key
+4.1	Stadium	fr	noun.body	41	personne cas cœur part gros pied élève bouton taille visage rapide passage bouche origine muscle poing humeur trou ventre nez onde arme jambe poil prise dent joue canon crâne organe	43	K3 key
+4.1	Stadium	fr	noun.event	63	chose tour cas dernier arrêter heure fond rencontrer part ensemble toucher bout expérience courant apparence vue briser fonctionner passage sacré sauter déranger origine revanche boule danser chaleur fonction fruit crier	64	K3 key
+4.1	Stadium	fr	noun.food	20	cœur spécial glace nourriture oiseau fruit jambe éclair champignon rond miel pomme nutriment acide croissant dieu flanc détritus hargneux latte	22	K3 key
+4.1	Stadium	fr	noun.group	43	gens type puissance nom fond groupe ensemble travailler pied machine nombre élève année courant fonctionner origine boule danser ligne chasse libre fonction public sécurité compagnie activité combinaison chasser mort série	43	K3 key
+4.1	Stadium	fr	noun.object	30	fond mer monter ciel glace courant règle source rapide bouche ligne océan trou profond volcan caverne rond trace écaille masse saut paroi aire écume formation ceinture unité trajet terrier glacier	30	K3 key
+4.1	Stadium	fr	noun.plant	17	bouton fruit joueur pur poil champignon pomme écaille liane pétale pollen spore aube casque tige bulbe lamelle	20	K3 key
+4.1	Stadium	fr	noun.process	15	ensemble flamme sorte source transporter naissance activité équilibre explosion transformation formation muer période extinction substitution	15	K3 key
+4.1	Stadium	fr	noun.quantity	32	cas dernier place mer toucher pied nombre minute proche origine ligne produire fonction océan nez six poil différence moitié trace sept masse centimètre mètre pollen tonne kilomètre carton unité volume	32	K3 key
+4.1	Stadium	fr	noun.state	82	chose cas place arrêter puissance nom fond peur rêve ensemble sentir dormir toucher noir lumière travailler effet froid risquer joie courant bouton brûler regard vue taille calme règle rapide passage	84	K3 key
+4.1	Stadium	fr	noun.substance	24	arène fond groupe couleur glace sable mère poil trace poussière déchet acide fluide masse substance jet écume carton encre tache adn venin toison résine	25	K3 key
+4.1	TCGPocket	fr	adj.all	90	aller devoir alors ici peu monde maintenant vrai mieux beau seul vivre mal dernier moins humain niveau côté rencontrer voler terre loin gros incroyable près jeu étrange lumière couleur vieux	94	K3 key
+4.1	TCGPocket	fr	adj.pert	13	humain énorme futur objectif physique scientifique acide critique nocturne céleste génétique astronomique onirique	13	K3 key
+4.1	TCGPocket	fr	noun.animal	23	monde tour seul tête attaque humain côté voler terre main jeu proie pied aile bleu fruit griffe géant plume antenne humanité chiot lapin	23	K3 key
+4.1	TCGPocket	fr	noun.artifact	81	aller devoir peu tour objet point changer cas tête dernier œil niveau côté cœur voler porte terre île lancer main feu pousser jeu lumière face pied carte aile argent jeter	89	K3 key
+4.1	TCGPocket	fr	noun.attribute	68	devoir peu utiliser vrai point mal changer tomber attention niveau heure côté cœur énergie question porte toucher gros feu problème pousser jeu lumière couleur face peine courage esprit doute hâte	70	K3 key
+4.1	TCGPocket	fr	noun.body	25	cas tête œil côté cœur gros porter main face pied bras visage bouche origine oreille onde plaque physique cou lame front racine poitrine torse mucus	27	K3 key
+4.1	TCGPocket	fr	noun.cognition	67	vouloir trouver là monde penser vrai beau objet endroit point cas tête œil attention niveau côté cœur question terre histoire toucher main ciel problème jeu proie lumière couleur peine courage	72	K3 key
+4.1	TCGPocket	fr	noun.communication	70	vouloir là peu jour coup objet endroit montrer appeler point cas tête dernier moins attaque niveau côté question terre histoire toucher lancer gros porter main feu problème jeu an lumière	74	K3 key
+4.1	TCGPocket	fr	noun.event	40	peu fois gagner coup tour point mal chercher cas tête dernier tomber attaque heure côté rencontrer toucher feu problème jeu face voyage peine expérience jeter avancer dégât surprise apparence hasard	42	K3 key
+4.1	TCGPocket	fr	noun.group	25	peu monde point tête niveau côté énergie terre main pied aile bleu rendez-vous origine nuage vol justice branche géant collection expédition racine éruption parade essaim	25	K3 key
+4.1	TCGPocket	fr	noun.location	31	voir ici là penser endroit point tête œil côté terre île gros main ciel lumière là-bas face pied aile rendez-vous évolution bas danger origine contrôle objectif environnement limite plaque front	38	K3 key
+4.1	TCGPocket	fr	noun.person	53	devoir ici jour coup beau cas tête terre main jeu an proie lumière vieux soleil pied esprit aile doux enquête bleu visage hasard étoile bas bouche lune plage neige contrôle	53	K3 key
+4.1	TCGPocket	fr	noun.phenomenon	20	coup changer tête énergie mer pousser lumière soleil hasard lune neige nuage souffle mouvement onde vol branche tempête front magnétisme	21	K3 key
+4.1	TCGPocket	fr	noun.plant	10	tête oreille fruit rose pur branche pensée épine racine rameau	10	K3 key
+4.1	TCGPocket	fr	noun.quantity	26	peu seul point cas tête dernier mer toucher main pied entier origine produire réalité océan dix limite poids fragment mètre racine volt multitude volume poignée carat	27	K3 key
+4.1	TCGPocket	fr	noun.state	45	vouloir devoir fois endroit mal cas tête attaque niveau énergie terre toucher problème jeu lumière peine esprit hâte jeter entier dégât lien honneur bas sommeil bouche danger colère rêver contrôle	47	K3 key
+4.1	TCGPocket	fr	noun.substance	20	là terre feu couleur face carte argent bleu neige contrôle souffle diamant toxique gaz acide liquide lave argile bronze lapin	21	K3 key
+4.1	TCGPocket	fr	verb.perception	33	voir trouver penser croire montrer chercher cas œil rencontrer voler créer terre suivre toucher agir poser face soleil apparaître tirer visage odeur apercevoir lune rêver produire contrôler rose révéler causer	37	K3 key
+4.1	TCGPocket	fr	verb.possession	40	devoir trouver croire gagner devenir rester rendre endroit appeler chercher changer tomber rencontrer voler porte terre suivre augmenter porter main feu pousser lumière poser pied tirer jeter bras reprendre honneur	46	K3 key
+4.1	UltraSunUltraMoon	fr	noun.process	29	opération fumée fonctionnement transformation activation culture formation civilisation transport survie mécanisme récupération congeler rouille intrusion rénovation reprise diffusion renouveau succession traitement approvisionnement fonte régénération synthèse sécrétion conservation polluant pulsion	58	K3 key
+4.1	Yellow	fr	adj.all	151	monde nouveau mieux beau champion dernier moment meilleur humain prêt niveau plutôt trois loin parfait pierre rare impossible seulement instant propre faible classe quatre mystérieux grave doux argent mur technique	157	K3 key
+4.1	Yellow	fr	noun.act	110	tour compter chercher cas truc dernier prêt envie sortir accord part chemin idée suite porter cadeau cours garde acheter impression effet propre classe service tirer jeter technique cause répondre courant	119	K3 key
+4.1	Yellow	fr	noun.artifact	119	nouveau tour objet cas truc dernier type niveau cœur part trois chemin photo pierre suite genre train coin cours impression forêt mont garder pied classe machine service argent jeter mur	132	K3 key
+4.1	Yellow	fr	noun.attribute	84	truc moment tomber meilleur niveau nom cœur accord part chemin pierre suite genre garde impression effet courage propre faible classe argent tirer abandonner cause courir brûler beauté espace bleu honneur	91	K3 key
+4.1	Yellow	fr	noun.body	36	cas cœur part région pierre porter œuf membre pied mur bras élève rapide origine oreille poing sang humeur action os dent bec crâne estomac structure racine ceinture encre buisson appendice	38	K3 key
+4.1	Yellow	fr	noun.food	27	cœur parfait œuf glace bleu concentrer entrée mordre flotter avaler jaune éclair champignon rond commun table miel fragile hôte vapeur corail iceberg blé pognon radis hargneux kawa	29	K3 key
+4.1	Yellow	fr	noun.location	32	nom sortir région chemin pierre coin cours bout pied espace partager sombre origine hauteur champ nid rond habitat gare sauvegarde mâle couche manoir développement réunion racine ceinture trajet buisson sillage	36	K3 key
+4.1	Yellow	fr	noun.object	42	monde niveau chemin pierre coin cours impression forêt mont mur glace courant courir espace bleu placer rapide plage champ nuage océan volcan tunnel caverne nid rond table os voisin cascade	46	K3 key
+4.1	Yellow	fr	noun.person	84	beau champion cas meilleur type nom groupe pierre genre coin garde membre fille pied grave machine service doux sorte mur cause élève légende beauté sœur bleu ball voyager chéri vague	93	K3 key
+4.1	Yellow	fr	noun.phenomenon	28	moment suite fleur acheter effet cause courant âge pluie vague champ nuage souffle événement éclair champignon foudre pression signal ultrason âgé impact trajet averse charge gel gravité sillage	30	K3 key
+4.1	Yellow	fr	noun.plant	13	pierre fleur œuf oreille champignon pollen racine buisson casque blé radis bulbe roseau	15	K3 key
+4.1	Yellow	fr	noun.process	23	fleur sorte grandir défense ruine geler souffle transporter action activité stocker équilibre sauvegarde expression développement loi fusion photographie vapeur variation extinction incendie gel	26	K3 key
+4.1	Yellow	fr	noun.state	59	cas prêt niveau nom accord rêve région chemin coin fleur effet jeter mur cause courant lien courir brûler espace honneur placer partager calme ruine rapide sommeil hauteur qualité mordre nuage	62	K3 key
+4.1	Yellow	fr	noun.substance	26	accord groupe pierre argent glace no bleu défense pluie concentrer souffle fourrure os solution fluide poudre actif lave encre béton vapeur corail ambre rosée bouchon gel	26	K3 key
+4.1	Yellow	fr	verb.body	31	recevoir porter train tirer abandonner libérer brûler grandir blesser geler couvrir tendre rond échouer sieste chaussure concevoir émaner poudre baigner relâcher hurler surgir hypnotiser grossir revivre raser injecter pleur enduire	32	K3 key
+4.1	Yellow	fr	verb.contact	76	perdre connaître chercher tomber sortir recevoir pierre porter train envoyer œuf entrer forêt remplir remettre propre argent tirer abandonner jeter libérer courir élever placer partager frapper ruine déranger détruire mordre	84	K3 key
+4.3	move Dark	fr	noun.feeling	8	soin surprise surprendre colère choc douleur rancune poignarder	9	K5 key (7 units), general key
+4.3	move Dark	fr	noun.plant	2	cheveu pensée	6	K5 key (3 units), general key
+4.3	move Dragon	fr	noun.animal	8	seul tête cours queue autour griffe écaille carboniser	13	K5 key (10 units), general key
+4.3	move Dragon	fr	noun.artifact	36	devoir tenir fort nouveau corps changer tête dernier type trois ensemble lancer partie cours queue sol jeter espace bas bouche fonction max rayon double écaille trancher original déplacement balayer camp	46	K5 key (24 units), general key
+4.3	move Dragon	fr	noun.attribute	22	devoir temps tenir air grâce force corps changer énergie fin nature effet tirer espace bas rythme fonction rayon élégance aura balayer adresse	28	K5 key (20 units), general key
+4.3	move Dragon	fr	noun.cognition	24	tenir tête type ouvrir ensemble fin partie talent nature membre effet espace concentrer double frotter trancher original mystique adresse camp confusion noyau vacarme inconscient	26	K5 key (18 units), general key
+4.3	move Dragon	fr	noun.location	12	air tête ouvrir sauvage fin partie cours nature espace bas rayon adresse	13	K5 key (11 units), general key
+4.3	move Dragon	fr	noun.object	13	devoir corps tête partie cours sol nature espace bouche écaille noyau gueule comète	22	K5 key (15 units), general key
+4.3	move Fairy	fr	adj.all	38	temps grand sûr seul prochain dernier premier certain puissant nature présent cinq formidable efficace lune second suivant psychique violent supérieur lumineux magique dimension égal vital éternel actif confus original câlin	60	K5 key (23 units), general key
+4.3	move Fairy	fr	noun.person	18	coup nature amour pied voix lune second psychique supérieur chaîne égal éternel allié actif dévastateur équivalent enchanteur typhon	32	K5 key (13 units), general key
+4.3	move Fire	fr	noun.animal	15	petit monde seul tête baie côté queue pied bleu carapace géant armure canon croix carboniser	25	K5 key (15 units), general key
+4.3	move Flying	fr	noun.location	15	air ville point premier place côté ouvrir montagne hauteur champ corne maximum vide atmosphère couche	24	K5 key (13 units), general key
+4.3	move Flying	fr	verb.perception	18	air mettre chercher recevoir préparer ouvrir disparaître soleil soigner reposer briller brûler piquer subir abattre souffler saisir disperser	25	K5 key (15 units), general key
+4.3	move Ghost	fr	noun.artifact	32	tenir objet point dernier type niveau fond voler trois porte protéger feu pousser lumière pied nombre technique cause transformer court deuxième boule second langue rayon action double abri original protection	56	K5 key (23 units), general key
+4.3	move Ghost	fr	noun.cognition	28	tenir objet point type niveau fond talent lumière effet esprit nombre technique cause normal cri concentrer zéro langue double spectre précis position cauchemar original mirage confusion équivalent défensif	55	K5 key (23 units), general key
+4.3	move Ghost	fr	noun.communication	26	objet point dernier type niveau fond spécial porter feu lumière effet pied esprit nombre cause cri ordre âme deuxième second langue action précis position flèche tache	53	K5 key (22 units), general key
+4.3	move Ghost	fr	noun.event	14	point dernier tomber fond feu cause avancer fonctionner boule fuir éclair victime actuel augmentation	26	K5 key (14 units), general key
+4.3	move Ghost	fr	noun.feeling	8	objet feu âme colère confusion rancune rancœur ressentiment	13	K5 key (8 units), general key
+4.3	move Ghost	fr	noun.quantity	14	petit seul point dernier trois pied nombre deuxième zéro second maximum déluge multitude augmentation	22	K5 key (13 units), general key
+4.3	move Ghost	fr	verb.contact	34	passer perdre tenir devenir rendre point tomber voler porte porter pousser élever fonctionner émettre réduire ajouter boule nuage griffe langue retirer exprimer étendre activer déchaîner double abattre surgir manipuler précipiter	61	K5 key (23 units), general key
+4.3	move Grass	fr	noun.plant	14	fleur herbe corne charme branche champignon pomme balle pétale spore coque coton nœud végétal	27	K5 key (16 units), general key
+4.3	move Ice	fr	noun.body	12	côté gros porter face pied taille passage poing rayon action jambe physique	18	K5 key (13 units), general key
+4.3	move Ice	fr	noun.object	10	peu côté champ nuage cracher cristal éclat saut arc-en-ciel iceberg	16	K5 key (10 units), general key
+4.3	move Normal	fr	noun.plant	18	arbre œuf herbe oreille charme branche coquille pomme thé pétale tasse racine fuite buisson vrille stellaire écrou angélique	23	K5 key (19 units), general key
+4.3	move Poison	fr	noun.cognition	23	trouver tenir objet point côté part talent membre effet technique concentrer sombre fil mesure physique piège croc prise acide précédent original structure défensif	37	K5 key (20 units), general key
+4.3	move Psychic	fr	noun.state	28	devoir chose endroit tête forme rêve sauvage dormir ordre sommeil mordre fonction solide mouvement faille action vide aura position sphère réussite diviser brume flot priorité confusion bien-être entaille	54	K5 key (26 units), general key
+4.3	move Rock	fr	noun.cognition	16	point tête type côté ciel lumière sorte glace normal défense concentrer fil champ sel original défensif	20	K5 key (15 units), general key
+4.3	move Rock	fr	noun.object	17	devoir eau corps point tête côté monter ciel sol glace courant fil champ cracher bloc caillou cendre	15	K5 key (15 units), general key
+4.3	move Rock	fr	noun.person	18	devoir passer grâce tête type lumière sorte sable boule second moitié contact caillou balle élevé allié primitif goudron	22	K5 key (17 units), general key
+4.3	move Rock	fr	noun.plant	3	tête balle cendre	5	K5 key (4 units), general key
+4.3	move Rock	fr	noun.substance	20	eau feu sol glace sable défense concentrer acier souffle diamant bloc balle cendre liquide sel gemme soie débris polir goudron	22	K5 key (15 units), general key
+4.3	move Rock	fr	verb.perception	14	prendre mettre voler continuer protéger manquer entrer reposer provoquer couvrir subir bloquer sel scintiller	14	K5 key (12 units), general key
+4.3	move Steel	fr	noun.object	9	tête monter partie mur rapide champ météorite météore particule	18	K5 key (12 units), general key
+4.3	move Steel	fr	noun.person	28	tête partie facile lumière queue pareil aile mur patte bas lourd court supérieur moitié contact double balle élevé sphère réussite allié précédent actif ancre équivalent assaillant écrou lilliputien	41	K5 key (25 units), general key
+4.3	move Steel	fr	noun.plant	5	tête peau corne balle écrou	10	K5 key (7 units), general key
+4.3	move Steel	fr	noun.substance	7	argent peau corne solide balle actif particule	12	K5 key (8 units), general key
+4.3	move Water	fr	noun.animal	16	petit seul côté queue autour bleu rapide carapace géant pince coquille aquatique vapeur coquillage branchie plongeon	30	K5 key (17 units), general key
+4.3	move Water	fr	noun.plant	3	coquille voile branchie	6	K5 key (3 units), general key
+4.3	move Water	fr	noun.substance	12	fond feu bleu pluie solide coquille fluide liquide masse encre vapeur gel	29	K5 key (14 units), general key
+3		de	adj.all	576	allumfassend einsehbar geläufig hörig light lösbar ritterlich darauffolgend deplatziert diffizil dusselig einheimisch elysisch entflammbar freigebig fürderhin hasserfüllt hubbelig irreparabel lichtscheu mausetot missmutig motorisch mörderisch perdu prekär rechtwinklig schwerreich spitzbübisch trefflich	623	ordinary (K1 not, K2 not, L3 not)
+3		de	adj.pert	39	kugelig abenteuerreich administrativ arbeitswillig arglistig athletisch chronologisch diabolisch diplomatisch eindrücklich fachkundig feinschmeckerisch floral gedanklich gemeinschaftlich gesetzlos infam kegelförmig kommunal konisch kundig langfristig leistungsorientiert längerfristig mitteilsam neural nihilistisch normativ olfaktorisch orbital	40	ordinary (K1 not, K2 not, L3 cannot)
+3		de	adv.all	11	anschaulich anstandslos bisserl faktisch fassbar hinlänglich offenherzig signifikant unproblematisch verständlicherweise ökonomisch	11	ordinary (K1 not, K2 not, L3 cannot)
+3		de	noun.Tops	10	organismus drehort gestalter know-how lehrstoff lernstoff sachkunde unterrichtsstoff urheber wissensstand	11	ordinary (K1 not, K2 not, L3 cannot)
+3		de	noun.act	291	urteilsspruch denkapparat fortbestand aufrüstung berufsleben inanspruchnahme konnex prospekt röntgenstrahlung abschlag assistenz auflistung begrenzung blutkreislauf demo disqualifikation durchsuchung fuhre güterverkehr klagelied nachlass pensum pfand restaurierung schiffbau schlingern spannweite stepptanz verwandlungskünstler zuständigkeit	341	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.animal	36	sander falschmeldung schill schnepfe aal ameise ausguss blutsauger dackel flanke gerippe geschreibsel gourmand hai hengst hornisse krankheitserreger krankheitskeim krawallmacher küchlein küken löwe mikrobe milchlieferant mischling mücke pflanzenfresser pinguin quappe raubvogel	41	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.artifact	347	schlägel prozessor segelflugzeug textilie aufrüstung bedienfeld laken prospekt ski taschenlampe abziehbild armbanduhr ballkleid bilderrahmen bohrmaschine drahtseil dreigespann duftstoff einkaufswagen eisbahn fischerboot flunder fön geländewagen generalüberholung gokart hubschrauber lasso lieferwagen mulde	407	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.attribute	220	fluidum langlebigkeit spurbreite monotonie cleverness magnitude schattendasein trübsinn zuckerschnecke aufguss heimlichtuerei nützlichkeit spannweite strahlung überzug abscheulichkeit abweichung achillesferse achtlosigkeit allgemeinheit altruismus andacht andersartigkeit andeutung anhänglichkeit anpassungsvermögen anspielung arglist aristokratie arroganz	253	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.body	34	ellbogen eichel elle prozessor nasenschleim blutkreislauf abdomen bergkette botenstoff bullauge bügelfalte drehscheibe exklusivbericht fingerkuppe gebein gerippe großhirn hupen lenkrad matrix muskelfaser pappen plastik popel popo schenkel schmalzlocke schnauzbart schultergelenk sehorgan	52	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.cognition	133	denkapparat legat z-achse flashback freizeitbeschäftigung geisteskraft genetik gutschein nachlass organismus quersumme reminiszenz spannweite thematik x-achse abdruck abruf ahnungslosigkeit aktionsradius albatros allgemeinheit anatomie andacht anmerkung anschauung auffassungsgabe aufnahmefähigkeit augenlicht auslese bauart	156	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.communication	257	blog knobelspiel buhruf intensivkurs rebellion feuersbrunst pseudonym tatschen totenkopf alias betriebssystem bewerbungsgespräch demo direktive endung fön gutschein history klagelied komödie lokalität order pakt ratgeber saatkorn sicherung verzicht vorstellungsgespräch wehklagen weltkarte	308	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.event	79	naturereignis brut finalspiel frist migration paukenschlag rückspiel schicksalsschlag abwandlung aderlass amüsement anhäufung ausschaltung beerdigung belustigung bestürzung bewahrung beängstigung cup dichotomie diskrepanz eigentor eingriff einweihung erdstoß erhaltung festigung finish flugzeugabsturz fluktuation	88	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.feeling	35	leckermäulchen ergriffenheit amüsement anziehung ausgelassenheit begeisterungsfähigkeit belustigung bestürzung bewegungsdrang bewusstlosigkeit dampfer danksagung einfühlsamkeit ergebenheit ernüchterung feindschaft fracksausen frohsinn herzensangelegenheit hysterie konfusion lustlosigkeit plackerei reuegefühl rührseligkeit schufterei seelenverwandtschaft seitenhieb sensibilität trefferquote	40	ordinary (K1 not, K2 not, L3 cannot)
+3		de	noun.food	60	lunch marshmallow streuselkuchen gemurmel zwischenmahlzeit aal abendbrot apfelkompott banane bulette burger cola durstlöscher eiskrem fütterung gelee gemisch genick gesöff gewürzgurke hamburger hustenbonbon hähnchen ingrediens kartoffelbrei konfekt konfitüre kräcker käffchen lake	68	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.group	83	who arbeiterklasse brut dreigespann gesellschaftsschicht liebespaar pakt varia altersgruppe anhäufung ansiedlung arbeitszimmer ausschnitt ballungsgebiet begehung begutachtung beschau bildhauerei burger clique dreigestirn ehepaar ensemble erbgut erbinformation familienbetrieb familienfirma fraktion frauenzimmer fußvolk	93	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.location	46	abschlag begrenzung japan schlupfwinkel absonderung absperrung abstellplatz antarktis baku blickrichtung brutstätte campus china drehort engpass freizeitpark grünanlage hochburg landesgrenze luv müllberg ode parkplatz polizeirevier programmierung projektion rasenfläche rastplatz reiseplan schussweite	50	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.motive	3	führer motivator schamgefühl	3	ordinary (K1 not, K2 not, L3 cannot)
+3		de	noun.object	41	erdung himmelssphäre mulde stalaktit alteisen badestrand bächlein clique dachboden dackel dumpfbacke festigung findelkind flitzpiepe fruchtmark galaxis gebirgsmassiv gefüge himmelsgewölbe hochgebirge kartenhaus klumpatsch kuhle matrix meeresbucht menschenauflauf menschenmasse menschentraube möchtegern-star nut	47	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.person	276	berichterstatter forschungsreisender amor aspirant führungskraft legat pirat draufgänger königstochter schwindler agitator bergarbeiter fußballer informant investor jüngelchen kassierer komödiant lokführer maat magierin närrin oberkellner olympiasieger primadonna privatlehrer ratgeber rechner redakteur regenmacher	331	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.phenomenon	22	luna odem reminiszenz anziehung aurora bo brechung durchmischung feststellung halbdunkel infrarotstrahlung konzentrat od platzregen quintessenz schubkraft sonnenenergie spektrum sprühregen unglücksfall wärmeenergie zugkraft	27	ordinary (K1 not, K2 not, L3 cannot)
+3		de	noun.plant	26	blütenpollen alibi blumenzwiebel brombeere buchsbaum dornbusch farn feldsalat fruchtknoten fussel halm kelch lausbub linde lümmel mandragora manschette mimose napf pflanzentrieb rankengewächs sonnenblume süßkartoffel torso urwald wasabi	27	ordinary (K1 not, K2 not, L3 cannot)
+3		de	noun.possession	33	prozentzahl verleihung anbindung anschaffung ausfall auswahlmöglichkeit banknote beteiligung buchung cash entlohnung ertrag erwerb fahrpreis frachtgut fundus kapitalanlage kredit privatbesitz quittung quote referenz rückgabe rücklage rückzahlung schenkung schlot schmiergeld tagessatz testament	35	ordinary (K1 not, K2 not, L3 cannot)
+3		de	noun.process	34	blütenkelch gosse abheften absonderung alterungsprozess anhäufung aufstapeln auslöschung botanik einbuße ermäßigung erosion erwärmung gebaren genesung hochkultur konglomerat manipulation minderung mülldeponie niedergang pflanzenwelt replik reproduktion rinne rückkopplung schwund speichelfluss sättigung vergrößerung	38	ordinary (K1 not, K2 not, L3 cannot)
+3		de	noun.quantity	22	elle unsumme fön fünfzehn spannweite abdruck auslese bottich diebesgut exoskelett expansion fon getreide hüftgold kreiszahl magnesium maßeinheit quote riesenmenge rücklage sore verstärker	30	ordinary (K1 not, K2 not, L3 cannot)
+3		de	noun.relation	12	anbindung dichotomie eignung einschaltquote expansion gebrauchsgut grundfeste monatsende passiv prüfstein quote widerhall	12	ordinary (K1 not, K2 not, L3 cannot)
+3		de	noun.shape	15	begrenzung mulde umland abdruck abweichung flanke gabelung kronjuwel lümmel oktagon polyeder schmankerl sechseck spange zylinder	18	ordinary (K1 not, K2 not, L3 cannot)
+3		de	noun.state	124	allergie odem kammerdiener lichtscheu nasenbluten schicksalsschlag schluckauf waise abnormität abnutzung absonderung abstufung abweichung anonymität anteilnahme anziehung apathie aufbereitung aufgeregtheit aufhänger aufnahmefähigkeit aufwertung ausgangszustand auslöschung ausnahmezustand aussichtslosigkeit bauchgrimmen befriedigung bequemlichkeit besessenheit	135	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.substance	39	odem brennstoff lipid patte allergen altpapier aluminium apfelessig brandrückstand brutstätte cobalt düngemittel edelstahl erbinformation frostschutzmittel fussel färbemittel gelee kalzium klebstoff klopapier kohlendioxid kraftstoff kühlwasser lake natrium ol rohmaterial rohöl rubel	44	ordinary (K1 not, K2 not, L3 not)
+3		de	noun.time	39	tempus bürzel hochzeitsreise futur pensum spätsommer überzug abfahrtszeit ablaufdatum absenz anno beseitigung dezember ehrentag erwachsenenalter feiertag gangart herzfrequenz häufigkeit lebensabschnitt mittelalter mäi mündigkeit neujahr paläozoikum quartal restauration saison schlusspunkt schutzschicht	51	ordinary (K1 not, K2 not, L3 not)
+3		de	verb.body	34	verwesen abtreiben anöden aufarbeiten aufhübschen aufklaren bekleiden bezirzen branden dressieren durchleiden einseifen einüben entlasten entleeren erblassen erdenken festmachen foppen fortnehmen gebaren japsen kampieren kollabieren kränkeln niedermachen nächtigen prusten rotzen schmökern	35	ordinary (K1 not, K2 not, L3 cannot)
+3		de	verb.change	124	stagnieren abfressen aufflackern aushebeln hinknallen keltern stocken unterjochen unterjubeln verwesen weichkochen abfüllen abgelten abgleichen abhandenkommen abrechnen abringen abschmieren abspalten abspecken absplittern abtrocknen abwandeln adoptieren angleichen aufarbeiten aufkeimen aufklaren aufschießen aufwerten	136	ordinary (K1 not, K2 not, L3 not)
+3		de	verb.cognition	39	entgegnen formatieren abklopfen abkönnen abspalten abstufen anerziehen antizipieren anwehen aufklaren aufwerten auskundschaften beglaubigen diagnostizieren differenzieren diktieren durchsehen entgegensehen enträtseln favorisieren festmachen fortschicken frappieren gliedern isolieren katalogisieren konstatieren kontrastieren kränken revolutionieren	41	ordinary (K1 not, K2 not, L3 not)
+3		de	verb.communication	122	nuscheln bekräftigen einweisen gurgeln herumgeistern nölen pfand rüberbringen stocken vorausberechnen wehklagen zusammenzählen aberkennen abfedern abklopfen abschmettern abwandeln anfahren anlabern anleiten anraunzen ansagen anspielen aufbauschen aufgabeln aufklaren aufmucken aufwerten ausfliegen ausrollen	135	ordinary (K1 not, K2 not, L3 not)
+3		de	verb.competition	18	herumgeistern abladen aufhorchen ausborgen genesen hemmen herumirren herumschwirren hinunterwürgen kabbeln kicken liegenbleiben nachstreben rumgehen torpedieren vorpreschen zirkulieren übereilen	19	ordinary (K1 not, K2 not, L3 cannot)
+3		de	verb.consumption	7	verpflegen aufzehren durchfüttern eintippen protokollieren vernaschen überrunden	8	ordinary (K1 not, K2 not, L3 cannot)
+3		de	verb.contact	109	zusenden herumhantieren abschöpfen aufwickeln aushebeln auspumpen herunterhängen hieven abgleichen abkoppeln abmähen absahnen abschmieren absplittern abstützen abtrocknen abwaschen anbellen anblaffen anfahren ankleben anpicken anraunzen ansaugen anspritzen aufgabeln aufschichten ausbüxen auseinanderbrechen auseinanderbringen	120	ordinary (K1 not, K2 not, L3 not)
+3		de	verb.creation	40	aushorchen tünchen einkerben abkratzen abkupfern anrücken anspielen aufbauschen aufplatzen aufscheuchen ausfressen ausschmücken beglaubigen bemalen daddeln einflechten evozieren fixen folgern gaukeln heucheln hochkochen kalibrieren korrodieren reformieren reorganisieren skizzieren splittern traktieren tröten	49	ordinary (K1 not, K2 not, L3 not)
+3		de	verb.emotion	20	räuchern stocken anbaggern bangen bekleiden betrauern demotivieren ereifern fuchsen herumbrüllen irreführen kollabieren liken niedermachen powern rotsehen traktieren umschwärmen verfremden zürnen	22	ordinary (K1 not, K2 not, L3 cannot)
+3		de	verb.motion	53	aufrücken fuchteln kutschieren abkupfern abschmieren absinken abspecken anschieben auszählen bergwandern daherkommen dahinziehen davonrennen einströmen entthronen erwirken erwirtschaften flutschen heranrücken heraufziehen herausbrechen herumschlendern herumstreichen herunterstürzen hervorquellen hervortreten humpeln hupfen kanalisieren klicken	57	ordinary (K1 not, K2 not, L3 not)
+3		de	verb.perception	19	aushorchen inszenieren ausforschen ausklingen auskundschaften bimmeln durchsehen haschen herausbringen heraushören kaschieren narkotisieren spionieren spuren umblättern verhüllen wachrufen zudecken zürnen	26	ordinary (K1 not, K2 not, L3 cannot)
+3		de	verb.possession	52	einweisen formieren überragen abführen abgelten abrechnen abringen absahnen abstrafen adoptieren anbetteln ankarren ankaufen anschwindeln ausborgen beimessen cheaten dolmetschen einmotten entlasten entsagen erkaufen herbeiholen hochschrecken hängenlassen korrodieren lokalisieren losschlagen nebeneinanderstellen offerieren	55	ordinary (K1 not, K2 not, L3 not)
+3		de	verb.social	59	entschlafen abgelten abkassieren ableben aburteilen anfahren anlachen anmieten aufarbeiten ausloggen bescheißen bespaßen bewirtschaften bugsieren dagegenhalten dahinraffen drosseln eingliedern einschnitzen einüben entgelten erpressung etablieren evaluieren favorisieren festtreten fixen floppen fortschicken freistellen	60	ordinary (K1 not, K2 not, L3 not)
+3		de	verb.stative	50	residieren vervielfältigen bekräftigen bestäuben formieren herausgucken langen zusammenzählen überragen abführen abgelten abspalten abwandeln abwaschen ankarren assimilieren aufklaren aussparen beharren beisetzen bejubeln bestärken charakterisieren dagegenhalten einbetten einfordern eingliedern einkalkulieren heranrücken heraufziehen	70	ordinary (K1 not, K2 not, L3 not)
+3		de	verb.weather	4	aufflackern bezirzen emporflammen lohen	5	franchise keyword (K1 key, K2 not, L3 cannot)
+4.1	BattleRevolution	de	noun.object	19	see drehen erde lage lauf vulkan gestein drache wasserfall sprung universum bedingung massiv zubehör zwilling speicher klumpen struktur komet	48	K3 key
+4.1	BattleRevolution	de	verb.body	30	lachen gebären weinen strahlen täuschen mitmachen fließen heulen aufwachen zittern aufbauen ausweichen schluchzen atmen fortsetzen verfallen beben einatmen kichern ausstatten benehmen schmerzen befallen zischen auffrischen verzerren trösten beleidigen beschmutzen brizzeln	41	K3 key
+4.1	BlackWhite	de	noun.possession	24	ausgabe treffer kurs revanche option auszeichnung taschengeld triumph instrument urkunde kleingeld sonderangebot einsendung silber besorgung eigentum anteil aufschlag fracht knete währung heimstätte umtausch broterwerb	68	K3 key
+4.1	BlackWhite	de	noun.quantity	20	ausgabe sandwich fassung duo löffel korb kanne kilometer sack reserve karton dutzend limit schachtel ballast skelett groschen batzen überzahl spreu	69	K3 key
+4.1	Colosseum	de	noun.process	10	flamme schwitzen posten lieferung untergang ausführung eröffnung austreiben nachfrage müllkippe	33	K3 key
+4.1	Crystal	de	noun.animal	8	lippe platte pfote männchen geweih insekt kletterer mistkerl	9	K3 key
+4.1	DreamRadar	de	noun.act	67	kommen weg treffen bleiben kopf essen arbeit gefallen hilfe bestehen ziel werfen wirken suche fehlen erfolg ruhe schlaf entstehen farbe versprechen aufgabe schritt einsatz tat begegnung gang nahrung job nachforschung	119	K3 key
+4.1	DreamRadar	de	noun.attribute	53	kommen wissen tun kraft schaffen hoch recht stärke arbeit gefallen luft platz sorge gefühl aussehen nutzen menge form handeln level erscheinen ruhe farbe macht einsatz wesen ehre daten extra pause	110	K3 key
+4.1	DreamRadar	de	noun.cognition	72	wissen schön denken welt los name recht ding frage art ziel gefühl nutzen grund teil hand menge problem form irgendwo idee talent sinn gedanke raum beispiel plan vertrauen weise aufgabe	129	K3 key
+4.1	DreamRadar	de	noun.communication	61	sehen dank treffen stimmen arbeit frage platz art grund teil menge wünschen wort problem laut erfolg preis raum beispiel plan weise aufgabe kennenlernen ergebnis thema regel meinung wahrheit schlüssel interesse	111	K3 key
+4.1	DreamRadar	de	noun.event	19	ding kopf glück aussehen menge erscheinen geheimnis schritt wunder weile erfahrung erleben regel rätsel lauf umfeld umwelt version eigenart	30	K3 key
+4.1	DreamRadar	de	verb.communication	51	geben sagen zeigen suchen fragen versuchen sprechen laufen stimmen führen bestehen erzählen passen nutzen ändern bitten drücken klingen verraten speichern bedeuten schicken herausfinden versprechen erledigen einsatz zählen schätzen behalten beweisen	107	K3 key
+4.1	Ranch	de	noun.event	23	ding kopf glück menge fest feuer erscheinen schritt weile erfahrung erleben regel entscheidung rennen anfang vergnügen höhe schwarm start feier ursprung erhalt umkehr	37	K3 key
+4.1	Ranch	de	noun.object	7	menge drehen fossil erde wasserfall kanal hang	15	K3 key
+4.1	Ranch	de	verb.change	42	helfen ziehen stimmen fallen wachsen verschwinden erhöhen rücken erscheinen treten vorstellen holen aufhalten füllen schnappen erleben entspannen verwandeln untersuchen entfernen aufgeben aufbrechen starten aktivieren löschen auslösen herrschen schalten versorgen aufbauen	79	K3 key
+4.1	RedBlue	de	noun.object	21	loch schale spur drache mond kern brocken meeresgrund vorkommen zubehör umwelt stückchen abfall plateau abfahrt schälen betten gefälle steigung gletscher inselgruppe	28	K3 key
+4.1	RedBlue	de	noun.possession	19	eingang vorteil mittel vermögen kurs revanche gold vorrat pension rache auszeichnung verdienst triumph schein sonderangebot bestätigung saat übernahme umtausch	20	K3 key
+4.1	Sleep	de	noun.body	19	zeug laden ohr loch knochen hammer flüssigkeit knie betrieb mähne speichel pfote barthaar pranke geschmacksknospe mondsichel schinken zapfen immunsystem	25	K3 key
+4.1	Sleep	de	noun.food	14	extra donut trinken soße mahlzeit bonbon hacken bohne zugabe schokolade joghurt schinken mineralwasser schnitzel	18	K3 key
+4.1	Sleep	de	noun.phenomenon	15	leistung fluss blut nebel mond einfluss lebenskraft brise klima auswirkung bindung dampf schauer dunst pep	18	K3 key
+4.1	Sleep	de	noun.substance	17	stück gift schnee knochen flüssigkeit lösung reif metall decke dampf dreck eisenerz stamm säure zusammensetzung wurst schnitzel	21	K3 key
+4.1	Sleep	de	verb.body	31	brechen untersuchen lachen verbessern gähnen strahlen leiden starren spucken heulen versehen zerbrechen abhalten beeinflussen schütteln fortsetzen verzaubern binden speien sprudeln hypnotisieren übernachten knirschen fällen trösten vibrieren sabbern betören innehaben bekleckern	33	K3 key
+4.1	Sleep	de	verb.change	76	verschwinden heilen holen aufhalten verbinden aufnehmen verändern verwandeln untersuchen verbessern landen unterstützen wechseln leiden aufbrechen bewahren messen erwischen trennen löschen schwächen einfallen zertrümmern waschen erholen einfrieren klettern motivieren zerbrechen einziehen	92	K3 key
+4.1	Sleep	de	verb.cognition	37	kennen benötigen aufnehmen verändern erlernen untersuchen registrieren verbessern heben aufpassen durchführen kontrollieren trennen beschließen akzeptieren aussuchen verwechseln erfassen darstellen empfinden vertragen verspüren feststellen belegen neigen bezweifeln erhellen verblüffen anvisieren ergänzen	54	K3 key
+4.1	Sleep	de	verb.contact	70	treffen hängen laden schicken verbinden aufnehmen brechen abschließen registrieren tauchen heben reißen unterstützen sieben aufbrechen messen anstellen erwischen trennen löschen spucken mischen glänzen abhalten einziehen kratzen putzen eindringen kombinieren streicheln	88	K3 key
+4.1	Sleep	de	verb.creation	27	aufnehmen leisten abgeben reißen wiederholen durchführen anstellen zerbrechen abhalten formen anpassen erfassen kratzen kombinieren produzieren vorführen ernten aufführen schmücken hacken erahnen vorgeben pressen arrangieren walten aufschrecken garnieren	34	K3 key
+4.1	Sleep	de	verb.motion	62	treffen verschwinden schwimmen hängen schicken reisen erschrecken verlaufen leisten meistern landen gähnen aufbrechen vertreiben schwingen einfallen feuern hüpfen erwähnen baden einziehen schütteln eindringen nerven ausstoßen entziehen schleichen weitermachen wehen transportieren	74	K3 key
+4.1	Sleep	de	verb.possession	29	leisten achten besorgen landen abgeben vertreiben anstellen sparen akzeptieren versehen einziehen aufbewahren erfassen ausstoßen belohnen wiederherstellen ausleihen herausholen aushelfen ansammeln wegwerfen zurücklassen bereithalten fällen trösten stilllegen aufschrecken beschenken einbüßen	43	K3 key
+4.1	Sleep	de	verb.stative	53	gefallen anfangen interessieren aufnehmen verändern brechen wagen abschließen leisten verbessern abgeben reißen aufpassen unterstützen durchführen bewahren kontrollieren ansprechen schwingen mischen beschließen waschen glänzen erwähnen beschreiben betragen beeinflussen formen anpassen putzen	65	K3 key
+4.1	Stadium	de	noun.act	46	spaß bleiben typ wirken suche stelle land entstehen versuch tanzen verbindung technik schlag größe singen fliehen jagen reihe nahrung wille ranke zahn entkommen schutz party aufzug profi initiative game auftritt	47	K3 key
+4.1	Stadium	de	noun.artifact	46	schaffen teil menge mutter maschine tür blatt duft verbindung acht nase zug schlag gerät maske reihe sechs stadion zahn müll schutz aufzug fort bord objekt auftritt staub club hochhaus flöte	46	K3 key
+4.1	Stadium	de	noun.attribute	49	wissen schaffen hoch stärke menge geld level dunkel übel leuchten duft verbindung pause alter nase extrem zug sicherheit größe lauf reihe vorsicht schutz objekt initiative grad rhythmus betragen rage wahrscheinlichkeit	51	K3 key
+4.1	Stadium	de	noun.body	6	samen wurzel backe knoten sekret härchen	6	K3 key
+4.1	Stadium	de	noun.event	25	menge strom wind regel schlag rennen heben blitz schweben lauf reihe vergnügen lärm dauer fluch erscheinung stromausfall anheben erdbeben unmenge nachwuchs erscheinungsbild schein wettrennen lichtstrahl	25	K3 key
+4.1	Stadium	de	noun.food	5	nahrung getränk wurzel lauch huhn	5	K3 key
+4.1	Stadium	de	noun.object	13	menge see fels natur lauf vulkan schlamm planet meeresgrund erdreich gürtel bedarf häuten	13	K3 key
+4.1	Stadium	de	noun.person	27	stärke professor art typ prof hand mutter gras gelingen person maschine spieler alter müll profi dritter gewinner schädel organ erscheinung wärter feinschmecker nachwuchs zuhörer fischer bewunderer parasit	27	K3 key
+4.1	Stadium	de	noun.state	22	hoch fallen land dunkel verbindung sicherheit schlag gerät leiden pilz vergnügen schutz verbrennung kopfschmerz vergiftung zentrum weltall bedrohung notfall anordnung einsturz zuhörer	25	K3 key
+4.1	Stadium	de	noun.substance	13	geld müll schlamm gas nass asche strecken schleim verlängern bernstein sauerstoff pelz dna	14	K3 key
+4.1	Stadium	de	verb.body	13	fallen wirken brechen weinen leiden schreien schwitzen beeinflussen atmen strecken knacken scheuen agieren	13	K3 key
+4.1	Stadium	de	verb.contact	40	nehmen bringen liegen schaffen setzen arbeiten verlassen öffnen gelingen retten dienen füllen berühren lösen brechen heben schweben jagen überwinden saugen ausschalten sprühen schleudern bestimmen schimmern knacken tarnen schleppen anheben entriegeln	40	K3 key
+4.1	TCGPocket	de	adj.all	65	hier mal gut wohl weit schön erst gerade lang los zwei hoch zusammen zurück alt hart wild süß ziemlich fertig möglich riesig licht arm legendär rein bekannt fantastisch top blau	72	K3 key
+4.1	TCGPocket	de	adj.pert	4	menschlich uralt geistig wuchtig	4	K3 key
+4.1	TCGPocket	de	noun.act	25	kommen kampf treffen spaß ende angriff stelle schlaf entstehen schreiben bewegung rollen achtung sturm rücksicht expedition maß bann blasen parade untat erstellung zunahme kollision veröffentlichung	27	K3 key
+4.1	TCGPocket	de	noun.artifact	24	gut gerade ding arena teil form arm rücken top raum insel horn anfänger strecke socke maß klinge fach bann bindung platte schwinge triumph deck	26	K3 key
+4.1	TCGPocket	de	noun.attribute	22	kommen hoch hart nutzen licht form schaden gesicht flamme lage bewegung tiefe wirklichkeit achtung grad schwarm zorn symbol leichtigkeit bindung gutmütigkeit siedepunkt	22	K3 key
+4.1	TCGPocket	de	noun.cognition	28	schön welt los name ding nutzen teil form geschichte irgendwo raum bewegung tiefe nachdenken kralle achtung experiment sammlung entdeckung symbol rücksicht motiv maß fach heraufbeschwören intellekt schall veröffentlichung	30	K3 key
+4.1	TCGPocket	de	noun.communication	24	sehen treffen spaß stimmen moment teil gesicht geschichte stelle raum schreiben karte hinweis grad sammlung entdeckung symbol motiv wurzel maß bann mitleid edition veröffentlichung	25	K3 key
+4.1	TCGPocket	de	noun.object	12	welt sonne erde lage strand mond massiv meteor feuerball spalt daune parade	12	K3 key
+4.1	TCGPocket	de	noun.person	9	mensch flamme erwachsener prinzessin rüpel forscher herrscher anfänger ritter	9	K3 key
+4.1	TCGPocket	de	noun.phenomenon	8	meer bewegung wolke mond resultat meteor bindung sternschnuppe	9	K3 key
+4.1	TCGPocket	de	noun.quantity	4	raum maß zweig edition	5	K3 key
+4.1	TCGPocket	de	noun.relation	4	lage maß bindung iq	4	K3 key
+4.1	TCGPocket	de	verb.body	5	brechen spucken entladen fortsetzen abblättern	5	K3 key
+4.1	TCGPocket	de	verb.contact	24	stehen scheinen halten treffen stellen setzen ziehen nutzen erfüllen schließen berühren fressen brechen schweben auslösen kommunizieren spucken anfertigen kratzen offenbaren schärfen einführen ausfüllen abblättern	24	K3 key
+4.1	Yellow	de	adj.all	158	richtig weg sicher voll gar toll zwei natürlich zusammen cool eigen dazu egal trotzdem ruhig perfekt früh kaum möglich schlecht verlassen anders riesig laut gemeinsam rot glücklich plötzlich super tatsächlich	162	K3 key
+4.1	Yellow	de	noun.act	56	weg foto training bescheid suche stelle land versprechen schritt einsatz spitze stehlen fuß wahl schlag stimmung größe muster verteidigung ranke kontrolle zahn ärger flug rollen überraschung geduld höhe profi flucht	62	K3 key
+4.1	Yellow	de	noun.animal	6	schnabel muschel vielfraß insekt parasit gekritzel	6	K3 key
+4.1	Yellow	de	noun.artifact	45	weg teil super laden maschine gebäude plan wand einsatz spitze fuß box feld schlag muster tisch maske sechs zahn gegenstand fort tunnel ecke höhe objekt zunge uhr futter kraftwerk pyro	48	K3 key
+4.1	Yellow	de	noun.attribute	52	platz bescheid berg stolz blume level erscheinen folge dunkel besuch einsatz spitze böse pause gelegenheit alter gestalt sicherheit tiefe größe aura lauf ärger ecke ausdruck höhe objekt wucht opfer schwarm	55	K3 key
+4.1	Yellow	de	noun.cognition	38	denken frage art fall teil idee gedanke laden plan liebe vertrauen weise exemplar wahl gebiet sicherheit feld tiefe betrachten aura muster beweis gegenstand ärger ausdruck objekt übung gedächtnis stechen charakter	41	K3 key
+4.1	Yellow	de	noun.communication	50	frage platz art fall teil laut stelle stolz folge dunkel preis region plan weise spitze exemplar karte schlag angebot muster befehl verteidigung beweis kontrolle ausdruck geduld objekt zunge sprung rhythmus	54	K3 key
+4.1	Yellow	de	noun.event	28	sieg feuer erscheinen strom schritt spitze auftauchen gestalt schlag blitz wenden lauf ärger blüte tritt überraschung höhe schrei schwarm start strahl fluch stromausfall anheben wechsel erschütterung variante kläffen	28	K3 key
+4.1	Yellow	de	noun.group	16	teil land gebäude spitze gebiet tochter blüte gesellschaft schwarm sprung polizei wurzel rudel brett kernstück unterholz	17	K3 key
+4.1	Yellow	de	noun.object	13	himmel erde strand lauf vulkan planet portion sprung küste gürtel feuerball speicher hohlkopf	14	K3 key
+4.1	Yellow	de	noun.person	32	nächster art gelingen partner preis maschine gebäude schwester fuß alter tochter aktiv profi opa opfer königin schädel ungeheuer charakter juwel macho vielfraß bedienung manager fischer surfer bewunderer zauberer programmierer schiedsrichter	36	K3 key
+4.1	Yellow	de	noun.state	30	fall land idee dunkel gedanke vertrauen spitze gebiet sicherheit feld schlag stimmung hoffnung kontrolle pilz ecke aufregung gnade start kopfschmerz boy vergiftung einheit trauer verderben weltraum durcheinander balance erschütterung bauchweh	31	K3 key
+4.1	Yellow	de	noun.substance	5	gas asche dreck bernstein tau	5	K3 key
+4.1	Yellow	de	verb.body	11	angreifen weinen spucken pflegen erleiden freisetzen verfallen strömen überziehen betören leeren	11	K3 key
+4.1	Yellow	de	verb.change	46	verlieren gewinnen erhalten erscheinen treten holen aufhalten verbinden berühren vervollständigen brennen zerstören aufgeben wenden anstrengen behandeln versetzen rollen schwächen verwirren einlegen steigern stoppen sichern strotzen erstrahlen paralysieren entziehen verfallen gleichen	49	K3 key
+4.1	Yellow	de	verb.communication	44	erhalten fragen führen bitten wählen erkennen drücken herausfordern laden versprechen einsatz behalten beobachten beenden sicherheit ermöglichen schießen besorgen weinen wiederholen widmen ausmachen prüfen locken hassen zulassen testen sichern anzeigen nachsehen	48	K3 key
+4.1	Yellow	de	verb.contact	42	verlieren bringen verlassen öffnen hängen drücken gelingen laden verbinden enthalten stoßen behalten berühren funktionieren umgeben abbrechen ausmachen kommunizieren spucken verwirren verschlingen hüllen stoppen sichern verbreiten anschließen freisetzen stechen verfallen surfen	47	K3 key
+4.1	Yellow	de	verb.motion	42	bringen vergessen schwimmen hängen drücken treten angreifen betreten funktionieren leisten beenden springen schießen aufgeben begleiten wenden verfolgen schwingen rollen zulassen stoppen erleiden wiegen wandeln stechen entziehen schleichen verfallen zögern übersteigen	43	K3 key
+4.1	Yellow	de	verb.social	27	gewinnen führen holen beobachten berühren funktionieren leisten aufgeben besorgen behandeln verfolgen versetzen pflegen schwächen stoppen testen bezahlen freisetzen faulenzen fungieren kreisen anheben einschließen bändigen kündigen erziehen demütigen	28	K3 key
+4.1	Yellow	de	verb.stative	36	vergessen führen erkennen drücken erscheinen stoßen berühren funktionieren leisten beenden stammen aufgeben begleiten ähneln existieren schwingen ausmachen prüfen verwirren zulassen stoppen wiegen ignorieren drohen gleichen anhaben fotografieren faulenzen trotzen zögern	36	K3 key
+4.2	description	de	noun.food	30	nahrung kaffee gipfel pflanzen auflauf tropfen hacken platte dose lebensmittel nachschlag sirup farbstoff erdbeere pfannkuchen gurke limonade mineralwasser sauce kürbis weizen ketchup schnitzel creme banane cola gewürzgurke konfitüre pudding süßkartoffel	30	K4 key (no types)
+4.2	description	de	noun.process	15	geburt sammlung verwendung wechselwirkung ansammlung gebiss kopie abkühlung vegetation zusammenstellung gully pflanzenreich werkstatt extrakt multiplikation	15	K4 key (no types)
+4.2	item	de	noun.plant	15	kiefer dorn stamm rinde stab baumstumpf palme buche flaum zwiebel stiel schüssel kaktus bonsai farn	15	K4 key (no types)
+4.3	dex Bug	de	noun.plant	8	strahl zweig pollen dorn stamm rumpf wasserpflanze blütenpollen	20	K5 key (11 units), general key
+4.3	dex Dark	de	noun.feeling	27	leid freude problem lust geschmack gedanke liebe erschrecken sicherheit leiden hunger schmerz bedenken stress aufregung appetit erwartung sehnen scheu wärme furcht lebenskraft unruhe trieb hang frustration hysterie	34	K5 key (22 units), general key
+4.3	dex Electric	de	noun.feeling	28	herz freude ruhe wunsch sicherheit leiden hunger vergnügen ärger schmerz stress aufregung schrecken appetit schreck erstaunen furcht faszination ohnmacht impuls hass reibung vitalität wonne frustration wutausbruch aggressivität wutanfall	50	K5 key (21 units), general key
+4.3	dex Grass	de	noun.food	14	bitter wecken gipfel pflanzen apfel snack gewürz tropfen mineral mark nahrungsmittel kürbis speiseeis zwischenmahlzeit	44	K5 key (15 units), general key
+4.3	move Bug	de	noun.event	9	sieg wind spitze turnier serie kriechen wechsel vibration zeitraum	16	K5 key (7 units), general key
+4.3	move Bug	de	verb.motion	22	kommen ziehen fallen verschwinden drücken treten betreten leisten schießen stürzen richten rollen feuern erleiden eilen entziehen erzielen kreuzen kriechen spannen anspringen umleiten	26	K5 key (19 units), general key
+4.3	move Dark	de	noun.attribute	20	tun körper hart energie nutzen handeln erscheinen dunkel gelegenheit sicherheit anzahl aura stil zorn genauigkeit rage schwachstelle unachtsamkeit boshaftigkeit immunität	30	K5 key (20 units), general key
+4.3	move Dark	de	noun.cognition	14	selbst welt seite nutzen teil gedanke laden sicherheit doppelt aura stil gehirn stechen unachtsamkeit	26	K5 key (15 units), general key
+4.3	move Dark	de	noun.state	10	fallen dunkel gedanke sicherheit schlag leiden dunkelheit status verderben umkreis	17	K5 key (12 units), general key
+4.3	move Dark	de	verb.communication	21	lassen zeigen tauschen führen nutzen rufen laden zählen verändern erlauben sicherheit ermöglichen weinen wiederholen täuschen garantieren ausführen beschwören wetzen verleiten schmeicheln	34	K5 key (20 units), general key
+4.3	move Dark	de	verb.contact	38	tun verlieren bringen halten besiegen liegen ziehen legen schlagen nutzen verlassen handeln hängen gelingen laden erfüllen berühren auswählen kehren enden erwischen verwirren verhindern verschlingen schneiden verstreuen fügen stechen einschlagen schleudern	62	K5 key (30 units), general key
+4.3	move Dark	de	verb.social	26	machen zeigen tauschen sammeln führen fallen nutzen wirken verwenden handeln drehen benutzen heilen erfüllen vorbereiten berühren täuschen erwischen anwenden verhindern bewirken ausführen scheitern erschweren vereiteln abschwächen	41	K5 key (22 units), general key
+4.3	move Dark	de	verb.stative	21	machen zeigen ziehen tauschen führen wirken erscheinen erfüllen vorbereiten verändern berühren enden täuschen verwirren verhindern waschen ausführen entsprechen ignorieren variieren prallen	41	K5 key (22 units), general key
+4.3	move Dragon	de	noun.attribute	19	kommen kraft körper energie nutzen fähigkeit menge form handeln einsatz bewegung zug aura wucht rage schwung serie extremität moral	30	K5 key (20 units), general key
+4.3	move Electric	de	verb.perception	5	hören fangen berühren manipulieren dröhnen	10	K5 key (6 units), general key
+4.3	move Fairy	de	adj.all	26	groß selbst lang voll dort hoch eigen licht jedoch danach mächtig weiterhin rund folgend heftig gewaltig gesamt aktiv enorm zusätzlich maximal gelegentlich nahezu zauberhaft mental wohlriechend	40	K5 key (20 units), general key
+4.3	move Fairy	de	adv.all	5	voll mächtig enorm gelegentlich nahezu	11	K5 key (7 units), general key
+4.3	move Fairy	de	noun.cognition	11	selbst nutzen form ansehen natur liebe duft ruf initiative dimension einfluss	17	K5 key (11 units), general key
+4.3	move Fairy	de	verb.change	24	machen verlieren einsetzen ändern heilen treten treiben füllen berühren verwandeln versetzen verwirren saugen erlangen erobern regenerieren anhalten ausstrahlen sperren reduzieren basieren variieren aufkommen ersticken	38	K5 key (19 units), general key
+4.3	move Fairy	de	verb.consumption	4	saugen erfassen aufkommen ersticken	4	K5 key (3 units), general key
+4.3	move Fairy	de	verb.contact	20	verlieren nehmen stehen liegen einsetzen schlagen nutzen treiben schützen füllen stoßen berühren umgeben verwirren hüllen saugen anrichten erobern sperren hindern	39	K5 key (17 units), general key
+4.3	move Fighting	de	adv.all	11	ganz gerade gleich leicht unglaublich tief frei effektiv extrem aktuell zuletzt	20	K5 key (13 units), general key
+4.3	move Fighting	de	verb.communication	17	führen bestehen schicken verstärken erlauben beenden wecken schießen wiederholen fliehen aufheben senden ausführen ausweichen erheben ertragen erdulden	22	K5 key (19 units), general key
+4.3	move Fire	de	verb.weather	5	ziehen platzen explodieren entfachen anzünden	8	K5 key (7 units), general key
+4.3	move Ghost	de	noun.cognition	8	selbst los fähigkeit tiefe alptraum illusion verwirrung spukgestalt	10	K5 key (9 units), general key
+4.3	move Ghost	de	verb.stative	16	sehen kommen nehmen tragen einsetzen führen schlafen gelten aufheben verwirren ignorieren verdoppeln blenden hausen variieren nähen	35	K5 key (17 units), general key
+4.3	move Grass	de	noun.communication	10	typ fall folge schlag melodie austausch tentakel wurzel essenz verzögerung	19	K5 key (13 units), general key
+4.3	move Grass	de	noun.food	6	fressen schale pflanzen apfel wurzel sirup	8	K5 key (8 units), general key
+4.3	move Grass	de	noun.plant	5	gras schale ast zweig flaum	9	K5 key (6 units), general key
+4.3	move Ground	de	noun.event	9	fest gesicht auftauchen schweben beben dauer serie wechsel bumerang	17	K5 key (8 units), general key
+4.3	move Ground	de	noun.substance	2	dreck lehm	5	K5 key (3 units), general key
+4.3	move Ground	de	verb.contact	31	kämpfen nehmen stehen besiegen liegen einsetzen setzen legen schlagen fliegen handeln treiben graben schließen verletzen umgeben schweben bedecken absehen verstreuen fügen anrichten schleudern rammen hindern bündeln zerren eingraben walzen festsetzen	51	K5 key (23 units), general key
+4.3	move Ground	de	verb.perception	9	kommen führen verschwinden auftauchen brennen wiederholen leiden betreffen erfassen	18	K5 key (9 units), general key
+4.3	move Ice	de	noun.cognition	7	schwer laden feld doppelt witz temperatur wirkungsbereich	10	K5 key (8 units), general key
+4.3	move Normal	de	noun.possession	8	geschenk geld kosten münze besitz vorteil aufmerksamkeit rache	22	K5 key (10 units), general key
+4.3	move Normal	de	noun.relation	4	gegenstand geschlecht modul viertel	13	K5 key (7 units), general key
+4.3	move Normal	de	verb.body	22	handeln erleben brechen lachen ruhen verbessern gähnen leiden starren mitmachen heulen übertragen entladen zerbrechen frieren schütteln atmen verfallen brüllen abhängen hypnotisieren ausstrecken	33	K5 key (25 units), general key
+4.3	move Normal	de	verb.cognition	26	fühlen wählen erkennen entdecken überlegen vertrauen verfügen zählen verändern bilden lösen entfernen üben verbessern durchführen abhängen beseitigen erhellen lenken kontern veranlassen eliminieren durchdenken addieren ausleuchten festsetzen	39	K5 key (30 units), general key
+4.3	move Poison	de	adj.all	19	schnell zusammen zurück kurz eigen arm außerdem scharf speziell gleichzeitig doppelt enorm unzählig physisch stetig schläfrig dreckig zerstörerisch potent	26	K5 key (18 units), general key
+4.3	move Psychic	de	adv.all	10	bestimmt gleich sofort tief frei direkt gewiss mächtig wundersam augenblicklich	18	K5 key (13 units), general key
+4.3	move Psychic	de	verb.cognition	21	erhalten kennen vergessen befinden zählen verändern lösen verbessern verpassen kontrollieren aufheben ausführen ignorieren verfehlen lenken befehlen reflektieren abziehen kontern addieren errechnen	32	K5 key (21 units), general key
+4.3	move Rock	de	noun.artifact	14	gut seite menge erfolg stahl falle kugel schrecken treffer faden juwel mitstreiter wurfgeschoss dummy	17	K5 key (13 units), general key
+4.3	move Rock	de	verb.communication	13	führen fliegen rufen speichern dauern ausruhen wiederholen ausweichen toben anhalten wüten bündeln beschwören	16	K5 key (12 units), general key
+4.3	move Steel	de	noun.body	5	hammer klaue rächen brustkorb extremität	7	K5 key (6 units), general key
+4.3	move Steel	de	noun.object	3	drehen massiv meteor	4	K5 key (4 units), general key
+4.3	move Steel	de	noun.state	5	licht feld schlag haut mangel	13	K5 key (7 units), general key
+4.3	move Steel	de	verb.motion	17	kommen gehen drehen angreifen schießen stürzen richten schwingen feuern schleudern rammen rotieren wirbeln erfolgen weichen abschießen ausschütten	29	K5 key (19 units), general key

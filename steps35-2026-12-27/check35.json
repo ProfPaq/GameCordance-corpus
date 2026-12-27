@@ -1,0 +1,514 @@
+{
+ "ja": {
+  "counts": {
+   "words in step3 table": 26965,
+   "tokens counted (N)": 2746748,
+   "tokens of the table words": 1206141,
+   "N equals the sum of all counted words": 1,
+   "arithmetic rows checked": 400,
+   "L3 rows checked": 300,
+   "mismatches": 0
+  },
+  "mismatches": []
+ },
+ "en": {
+  "counts": {
+   "words in step3 table": 17641,
+   "tokens counted (N)": 3126684,
+   "tokens of the table words": 1299934,
+   "N equals the sum of all counted words": 1,
+   "arithmetic rows checked": 400,
+   "L3 rows checked": 300,
+   "mismatches": 0
+  },
+  "mismatches": [],
+  "K5 vs type keyness lists (old key, new key, both)": {
+   "all types": [
+    464,
+    456,
+    434
+   ],
+   "per type": {
+    "dex Normal": [
+     4,
+     5,
+     4
+    ],
+    "dex Fire": [
+     34,
+     31,
+     30
+    ],
+    "dex Water": [
+     38,
+     37,
+     37
+    ],
+    "dex Grass": [
+     27,
+     26,
+     26
+    ],
+    "dex Electric": [
+     34,
+     33,
+     33
+    ],
+    "dex Ice": [
+     27,
+     27,
+     26
+    ],
+    "dex Fighting": [
+     14,
+     15,
+     14
+    ],
+    "dex Poison": [
+     26,
+     26,
+     26
+    ],
+    "dex Ground": [
+     17,
+     13,
+     13
+    ],
+    "dex Flying": [
+     16,
+     16,
+     16
+    ],
+    "dex Psychic": [
+     20,
+     17,
+     17
+    ],
+    "dex Bug": [
+     18,
+     19,
+     16
+    ],
+    "dex Rock": [
+     21,
+     22,
+     20
+    ],
+    "dex Ghost": [
+     24,
+     23,
+     23
+    ],
+    "dex Dragon": [
+     7,
+     7,
+     6
+    ],
+    "dex Dark": [
+     7,
+     8,
+     7
+    ],
+    "dex Steel": [
+     9,
+     9,
+     9
+    ],
+    "dex Fairy": [
+     5,
+     4,
+     4
+    ],
+    "move Normal": [
+     8,
+     6,
+     6
+    ],
+    "move Fire": [
+     11,
+     13,
+     10
+    ],
+    "move Water": [
+     6,
+     6,
+     6
+    ],
+    "move Grass": [
+     9,
+     8,
+     8
+    ],
+    "move Electric": [
+     12,
+     12,
+     12
+    ],
+    "move Ice": [
+     14,
+     11,
+     11
+    ],
+    "move Fighting": [
+     3,
+     4,
+     3
+    ],
+    "move Poison": [
+     11,
+     13,
+     11
+    ],
+    "move Ground": [
+     5,
+     4,
+     4
+    ],
+    "move Flying": [
+     5,
+     5,
+     4
+    ],
+    "move Psychic": [
+     11,
+     13,
+     11
+    ],
+    "move Bug": [
+     5,
+     5,
+     5
+    ],
+    "move Rock": [
+     4,
+     4,
+     4
+    ],
+    "move Ghost": [
+     3,
+     3,
+     3
+    ],
+    "move Dragon": [
+     1,
+     1,
+     1
+    ],
+    "move Dark": [
+     1,
+     1,
+     1
+    ],
+    "move Steel": [
+     6,
+     8,
+     6
+    ],
+    "move Fairy": [
+     1,
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "fr": {
+  "counts": {
+   "words in step3 table": 19659,
+   "tokens counted (N)": 3224083,
+   "tokens of the table words": 1325099,
+   "N equals the sum of all counted words": 1,
+   "arithmetic rows checked": 400,
+   "L3 rows checked": 300,
+   "mismatches": 0
+  },
+  "mismatches": []
+ },
+ "de": {
+  "counts": {
+   "words in step3 table": 39667,
+   "tokens counted (N)": 3024901,
+   "tokens of the table words": 1305773,
+   "N equals the sum of all counted words": 1,
+   "arithmetic rows checked": 400,
+   "L3 rows checked": 300,
+   "mismatches": 0
+  },
+  "mismatches": [],
+  "K5 vs type keyness lists (old key, new key, both)": {
+   "all types": [
+    482,
+    502,
+    449
+   ],
+   "per type": {
+    "dex Normal": [
+     11,
+     8,
+     7
+    ],
+    "dex Fire": [
+     45,
+     44,
+     39
+    ],
+    "dex Water": [
+     40,
+     42,
+     37
+    ],
+    "dex Grass": [
+     30,
+     33,
+     30
+    ],
+    "dex Electric": [
+     41,
+     44,
+     37
+    ],
+    "dex Ice": [
+     30,
+     29,
+     29
+    ],
+    "dex Fighting": [
+     19,
+     21,
+     19
+    ],
+    "dex Poison": [
+     27,
+     28,
+     26
+    ],
+    "dex Ground": [
+     19,
+     18,
+     17
+    ],
+    "dex Flying": [
+     21,
+     21,
+     21
+    ],
+    "dex Psychic": [
+     17,
+     19,
+     16
+    ],
+    "dex Bug": [
+     25,
+     26,
+     25
+    ],
+    "dex Rock": [
+     24,
+     24,
+     22
+    ],
+    "dex Ghost": [
+     21,
+     21,
+     19
+    ],
+    "dex Dragon": [
+     5,
+     4,
+     4
+    ],
+    "dex Dark": [
+     2,
+     5,
+     2
+    ],
+    "dex Steel": [
+     7,
+     11,
+     7
+    ],
+    "dex Fairy": [
+     3,
+     4,
+     3
+    ],
+    "move Normal": [
+     7,
+     8,
+     6
+    ],
+    "move Fire": [
+     8,
+     11,
+     8
+    ],
+    "move Water": [
+     4,
+     4,
+     4
+    ],
+    "move Grass": [
+     9,
+     10,
+     9
+    ],
+    "move Electric": [
+     9,
+     9,
+     8
+    ],
+    "move Ice": [
+     9,
+     9,
+     9
+    ],
+    "move Fighting": [
+     2,
+     2,
+     1
+    ],
+    "move Poison": [
+     9,
+     9,
+     9
+    ],
+    "move Ground": [
+     5,
+     6,
+     5
+    ],
+    "move Flying": [
+     5,
+     5,
+     5
+    ],
+    "move Psychic": [
+     15,
+     14,
+     13
+    ],
+    "move Bug": [
+     2,
+     3,
+     2
+    ],
+    "move Rock": [
+     4,
+     3,
+     3
+    ],
+    "move Ghost": [
+     2,
+     2,
+     2
+    ],
+    "move Dragon": [
+     1,
+     1,
+     1
+    ],
+    "move Dark": [
+     1,
+     1,
+     1
+    ],
+    "move Steel": [
+     2,
+     2,
+     2
+    ],
+    "move Fairy": [
+     1,
+     1,
+     1
+    ]
+   }
+  }
+ },
+ "reprint examples (en)": [
+  [
+   "home.nx.SWSH_iteminfo.ITEMINFO_309",
+   "a item to be hold by a pokémon this stone tablet be imbue with the essence of rock and boost the power of the holder s rock-type move〈type〉",
+   "sv.iteminfo.ITEMINFO_298",
+   "a item to be hold by a pokémon this stone tablet be imbue with the essence of fire and boost the power of the holder s fire-type move〈type〉",
+   0.91
+  ],
+  [
+   "home.nx.SV_iteminfo.ITEMINFO_648",
+   "a item to be hold by a pokémon this single use luminous moss〈item〉 boost the special defense〈term〉 stat if the holder be damage by a water-type move〈type〉",
+   "sv.iteminfo.ITEMINFO_545",
+   "a item to be hold by a pokémon this single use bulb boost the special attack〈term〉 stat if the holder be damage by a water-type move〈type〉",
+   0.89
+  ],
+  [
+   "la.iteminfo.ITEMINFO_057",
+   "a item that sharply boost the attack stat of a pokémon during a battle it wear off once the pokémon be withdraw",
+   "xy.common.99.58",
+   "a item that boost the defense stat of a pokémon during a battle it wear off once the pokémon be withdraw",
+   0.89
+  ],
+  [
+   "xy.common.15.326",
+   "the user attack with a odd unseeable power this may also make the target flinch",
+   "dp.587.326",
+   "the user attack with a odd unseeable power it may also make the foe flinch",
+   0.86
+  ],
+  [
+   "home.nx.SV_iteminfo.ITEMINFO_976",
+   "a huge candy that be pack with energy when give to a pokémon at lv or high it will increase that pokémon s special defense〈term〉 stat",
+   "lgpe.iteminfo.ITEMINFO_966",
+   "a big candy that be pack with energy when give to a pokémon at lv or high it will increase that pokémon s hp",
+   0.86
+  ],
+  [
+   "home.nx.wazainfo_BDSP.WAZAINFO_BDSP_247",
+   "the user hurl a shadowy blob at the target this may also lower the target s special defense〈term〉 stat",
+   "bw.common.53.357",
+   "the user hurl a shadowy blob at the target it may also lower the target s special defense〈term〉 stat",
+   0.93
+  ],
+  [
+   "bdsp.dp_pokedex_diamond.DP_pokedex_diamond_203",
+   "its tail have a separate small brain the tail bite to repel any foe try to sneak up on the pokémon from behind",
+   "dp.615.203",
+   "its tail also have a small brain it bite to repel any foe try to sneak up on it from behind",
+   0.85
+  ],
+  [
+   "home.nx.SV_iteminfo.ITEMINFO_665",
+   "one of a variety of mysterious mega-stone have medicham〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
+   "xy.common.99.656",
+   "one variety of the mysterious mega-stone have gengar〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
+   0.89
+  ],
+  [
+   "home.nx.wazainfo_SWSH.WAZAINFO_SWSH_022",
+   "the target be strike with slender whiplike vine to inflict damage",
+   "dp.587.22",
+   "the foe be strike with slender whiplike vine to inflict damage",
+   0.91
+  ],
+  [
+   "sv.iteminfo.ITEMINFO_937",
+   "a press flower petal you receive from kiawe during mina s trial the goal be to collect seven different kind of petal",
+   "usum.common.39.934",
+   "a press flower petal you receive from mina during mina s trial the goal be to collect seven different kind of petal",
+   0.95
+  ],
+  [
+   "xy.script.163.60",
+   "send which pokémon back to the box",
+   "bw.script.301.103",
+   "send which pokémon back to your box",
+   0.86
+  ],
+  [
+   "sv.iteminfo.ITEMINFO_2317",
+   "a diamond pattern bottle that s small light and even come with a cup the detachable strap make it handy for walk around with",
+   "sv.iteminfo.ITEMINFO_2315",
+   "a polka dot pattern bottle that s small light and even come with a cup the detachable strap make it handy for walk around with",
+   0.91
+  ]
+ ]
+}
