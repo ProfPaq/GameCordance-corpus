@@ -4,7 +4,7 @@ Steps 3, 4 and 5 of the GameCordance method (`drafts/proposed-method.md` in the 
 
 Text is UTF-8, tab-separated, without quoting.
 
-**These are the results of the eighth run (12-28)**, on the second build of step 1 and the twelfth build of the general corpus (scripts: commit `512d42f`). This branch's history holds the seventh run (commit `4290807`), the sixth (commit `dc77e39`), the fifth (commit `d412ddf`) and the fourth (commit `0e700a8`). The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
+**These are the results of the eighth run (12-28)**, on the second build of step 1 and the twelfth build of the general corpus (scripts: commit `4d9c68c`). This branch's history holds the seventh run (commit `4290807`), the sixth (commit `dc77e39`), the fifth (commit `d412ddf`) and the fourth (commit `0e700a8`). The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
 
 | File | What it holds |
 |---|---|
@@ -24,10 +24,12 @@ Text is UTF-8, tab-separated, without quoting.
 | `rare_words_<lang>.tsv.gz` | one row per rare word, whether or not a group of it passed: rare in the franchise (1) or only in some games, kinds or types; its uses, messages, units, games and kinds; where all its uses are (one unit, one installment, one kind of text, several); the games with its reprints; general rate, everyday level, uses in the other franchises; the levels where a mirror group of it passed; its common group-mates with their counts; its message IDs |
 | `fell_short_<lang>.tsv.gz` | one row per word, level and context where it fell short: the run, its uses, units and message IDs there, how many mirror groups passed, which subject groups passed, its common group-mates there |
 | `subjects.tsv` | every subject group that passes (step 5.4) |
-| `groupings43_<lang>.tsv` | the words of the groups of the other characteristics (item category, item pocket, damage class, colour, shape, habitat): characteristic, group, word, units of the group, log₂ of the rate ratio, chance, count, L1 label, everyday level |
+| `groupings43_<lang>.tsv` | the words of the groups of the other characteristics (item category, item pocket, damage class, colour, shape, habitat, egg group, gender): characteristic, group, word, units of the group, log₂ of the rate ratio, chance, count, L1 label, everyday level |
 | `groupings44_<lang>.tsv.gz` | per member of those groups: its key words and the group's words it avoids |
 | `groupings_rescued.tsv.gz`, `groupings_subjects.tsv`, `groupings_fell_short_<lang>.tsv.gz` | the mirror groups and subject groups that pass, and the words that fell short, for those groups |
 | `groupings.json` | their summary |
+| `pokedex_tags.tsv.gz` | (12-28) every Pokédex entry with its tags, each in columns of its own: types, egg groups (and where they come from), gender |
+| `type_words_<lang>`, `egg_group_words_<lang>`, `gender_words_<lang>` (`.tsv` or `.tsv.gz`) | (12-28) the key words of each tag, with the IDs of the entries they rest on. A list is counted by its own tag only; `also_key_for_…` is for comparison |
 | `steps34.json`, `step51-52.json`, `step53-54.json` | the summaries |
 | `check35.json`, `check_rare.json` | the checks (`check35.py`, `check_rare.py`) |
 | `SHA256SUMS` | checksums |
