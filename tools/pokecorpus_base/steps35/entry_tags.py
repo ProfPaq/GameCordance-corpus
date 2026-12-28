@@ -1,8 +1,8 @@
 """(new, 12-28) The tags of every Pokédex entry, and the words of each tag with the entries they rest on. The user, 12-28: "You can
 differentiate the tags by type and by egg group. They need to be distinct and individually auditable."
   pokedex_tags.tsv: one row per Pokédex entry. type_1, type_2: the types the entry counts under (load.py). egg_group_1, egg_group_2:
-    PokeAPI's egg groups of the species; egg_group_from: PokeAPI, or for a baby the species whose egg groups it takes.
-    gender: unknown or known (PokeAPI); "Legendary" and "Mythical" species are named as such and are in neither group (user, 12-28:
+    PokeAPI's egg groups of the species; egg_group_from: PokeAPI, or for a baby (and Nidorina, Nidoqueen) the species whose egg groups it takes.
+    gender: unknown or known (PokeAPI); Legendary and Mythical species, Ultra Beasts and Paradox Pokémon are named as such and are in neither group (user, 12-28:
     "Can you also add a tag for gender unknown, excluding legendaries and mythicals?").
   type_words_<lang>.tsv, egg_group_words_<lang>.tsv and gender_words_<lang>.tsv: the key words of each group of that tag in the Pokédex (steps 4.3), with
     every newly written entry of the group that has the word (a reprint where an evolution line has no other). The other tag is only named in a column of its own (also_key_for_...).
@@ -22,7 +22,9 @@ for i, r in SP.items():
     if r['is_baby'] == '1':
         kids = [q for q in SP if SP[q]['evolves_from_species_id'] == i]
         EGG[i] = sorted({g for q in kids for g in EGG[q]}); SRC[i] = 'parents: ' + ', '.join(NAME[q] for q in kids)
-GEN = {i: 'Legendary' if r['is_legendary'] == '1' else 'Mythical' if r['is_mythical'] == '1' else 'Gender unknown' if r['gender_rate'] == '-1' else 'Gender known' for i, r in SP.items()}
+ULTRA = {*range(793, 800), *range(803, 807)}; PARADOX = {*range(984, 996), 1005, 1006, 1009, 1010, *range(1020, 1024)}      # as in groupings.py
+GEN = {i: 'Legendary' if r['is_legendary'] == '1' else 'Mythical' if r['is_mythical'] == '1' else 'Ultra Beast' if int(i) in ULTRA else 'Paradox Pokémon' if int(i) in PARADOX else 'Gender unknown' if r['gender_rate'] == '-1' else 'Gender known' for i, r in SP.items()}
+for i in ('30', '31'): EGG[i] = list(EGG['29']); SRC[i] = 'line: ' + NAME['29']           # user, 12-28: "Absolutely"
 def tsv(fn, head, rows):
     with open(os.path.join(OUT, fn), 'w', encoding='utf-8', newline='') as fh:
         w = csv.writer(fh, delimiter='\t', lineterminator='\n'); w.writerow(head); w.writerows(rows)

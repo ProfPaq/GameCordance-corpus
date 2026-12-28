@@ -57,14 +57,14 @@ def book(kind,out):
     miss=sum(not e[7] for e in E)
     notes=[f'{lab} words in the Pokédex',
      f'Every Pokédex entry carries its {lab.lower()} tag separately from its other tags.'+f' This workbook uses the {lab.lower()} tag only.','',
-     'Pokémon: the tag of each Pokémon'+(' and where it comes from (PokeAPI, or for babies their parents).' if egg else '. Legendary and Mythical Pokémon are named as such and left out of the comparison (user, 28 December 2026).' if gen else ', one row per form with different types (newest types).'),
+     'Pokémon: the tag of each Pokémon'+(' and where it comes from (PokeAPI, or for babies their parents).' if egg else '. Legendary and Mythical Pokémon, Ultra Beasts and Paradox Pokémon are named as such and left out of the comparison (user, 28 December 2026).' if gen else ', one row per form with different types (newest types).'),
      f'Words: the key words of each {lab.lower()}. To audit a word, filter Evidence on the same language, group and word.',
      'Evidence: every entry a word rests on. Repeated entries are listed once per evolution line.','',
      'Evolution lines: how many lines of the group use the word. At least two are needed.',
      'Strength: base-2 logarithm of how much more often lines in the group use the word than lines outside it (1 = twice, 2 = four times); "only here" = no line outside the group uses it.',
      'The "Also a word of" columns are for comparison only and play no part in the count.',
      'Romaji: made by program, then read through and corrected by Claude against the spellings in the games.']
-    if egg: notes[7:7]=['A Pokémon with two egg groups counts in both. Babies have the egg groups of the species they evolve into (user, 28 December 2026). Ditto has no list: one evolution line is too few.']
+    if egg: notes[7:7]=['A Pokémon with two egg groups counts in both. Babies have the egg groups of the species they evolve into, and Nidorina and Nidoqueen those of Nidoran♀ (user, 28 December 2026). Ditto has no list: one evolution line is too few.']
     sheet(wb,'Read me',[notes[0]],[[n] for n in notes[1:]],[130])
     sheet(wb,'Pokémon',['No.','Pokémon',*([lab] if gen else [lab+' 1',lab+' 2'])]+(['Source'] if egg else [])+['Pokédex entries'],P,[7,20,15,15]+([24] if egg else [])+[16])
     sheet(wb,'Words',['Language',lab,'Word','Romaji','Evolution lines','Entries','Strength',*[a for a,_ in also]],W,[11,16,20,20,15,9,10,32,32])

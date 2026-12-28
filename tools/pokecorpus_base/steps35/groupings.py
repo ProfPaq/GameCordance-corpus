@@ -12,10 +12,11 @@ Characteristics, from PokeAPI (the names are PokeAPI's English names):
   Pokédex entries, (new, 12-28; asked for by the user) the species' egg groups. (new) A species with two counts in both,
     as a dual type counts under both types, and a group is set against the species that are not in it. PokeAPI has
     babies under Undiscovered; the user, 12-28: "Add babies to the egg group of their parents." So the 19 species that
-    PokeAPI marks as babies take the egg groups of the species they evolve into.
+    PokeAPI marks as babies take the egg groups of the species they evolve into. Nidorina and
+    Nidoqueen (30, 31), also Undiscovered, take Nidoran♀'s (29) (user, 12-28: "Absolutely").
   Pokédex entries, (new, 12-28) gender unknown or known. The user: "Can you also add a tag for gender unknown, excluding legendaries
-    and mythicals?" Legendary and Mythical species (PokeAPI's marks) are in neither group. PokeAPI does not mark Ultra Beasts or
-    most Paradox Pokémon as Legendary, so they count here.
+    and mythicals?" Legendary and Mythical species (PokeAPI's marks) are in neither group. The Ultra Beasts and Paradox
+    Pokémon, which PokeAPI does not mark as Legendary, are left out of both too (user, 12-28: "Yes please").
 A group is the entries of one kind with one value (one colour, one category ...). Items are matched to PokeAPI as in
 load.py; (new) HOME's Scarlet/Violet and Legends: Z-A item descriptions also by their index (ITEMINFO_n, PokeAPI's
 Generation 9 game index). Items PokeAPI does not have (Pokopia's) have no category and are left out.
@@ -64,7 +65,9 @@ for r_ in _SP:                                                         # babies:
         up = sorted({g for q in _SP if q['evolves_from_species_id'] == r_['id'] for g in EGG[q['id']]})
         assert up and 'Undiscovered' not in up, r_['identifier']
         EGG[r_['id']] = up
-GENDER = {r_['id']: 'Gender unknown' if r_['gender_rate'] == '-1' else 'Gender known' for r_ in _SP if r_['is_legendary'] == '0' and r_['is_mythical'] == '0'}
+assert EGG['30'] == EGG['31'] == ['Undiscovered']; EGG['30'] = EGG['31'] = list(EGG['29'])
+ULTRA = {*range(793, 800), *range(803, 807)}; PARADOX = {*range(984, 996), 1005, 1006, 1009, 1010, *range(1020, 1024)}      # species numbers
+GENDER = {r_['id']: 'Gender unknown' if r_['gender_rate'] == '-1' else 'Gender known' for r_ in _SP if r_['is_legendary'] == '0' and r_['is_mythical'] == '0' and int(r_['id']) not in ULTRA | PARADOX}
 GROUPINGS = {   # name: (kind, function(uid, user, subject) -> (unit, label) or None)
     'item category': ('item', lambda uid, u, s: (lambda i: ('item-' + i, CATN.get(ICAT.get(i))) if i and ICAT.get(i) in CATN else None)(item_id(uid, u))),
     'item pocket': ('item', lambda uid, u, s: (lambda i: ('item-' + i, POCN.get(CATP.get(ICAT.get(i)))) if i and CATP.get(ICAT.get(i)) in POCN else None)(item_id(uid, u))),
