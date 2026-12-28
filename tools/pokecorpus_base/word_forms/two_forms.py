@@ -97,7 +97,6 @@ sinnen sinnen sinn capital
 sitze sitzen sitz capital
 gebot gebieten gebot capital
 floh fliehen floh capital
-verbündeten verbünden verbündeter capital
 platze platzen platz capital
 unterschieden unterscheiden unterschied capital
 kippe kippen kippe capital

@@ -1,5 +1,14 @@
 # These rules in the general corpus
 
+**Done (12-28):** the twelfth build (branch `general-corpus`, commit 3fb7b5e) is counted with the rules of cfba02e. The base has corrected these since; `steps35/general_rates.py` files them again, and a later build of the general corpus can take them over:
+
+- French *sucré, sucrée, sucrés, sucrées, sucree* under *sucré* (sweet; were under *sucrer*, to sugar); *rusé, rusée, rusés, rusées* under *rusé* (sly; were under *ruser*); *touchant* under *toucher*.
+- German *verdächtigen* under *verdächtig* (suspicious; was a verb of its own); *verbündeten* under *verbündeter* (ally, allied), as *verbündete* and *verbündetes* (its row in `inputs/two_forms.tsv` is gone).
+
+**The 35 forms of `cons6.py` that are not in the tables** (that chat's point 4: German *dice* under *die*, *port* under *poren*, French *usa* under *user*, English *utilise*, *spade*): no fault in the counts. All of their uses are in lines written in another language: *Si dice* is Italian in the German file, *usa* Italian and Spanish in the French one, *utilise* French in the English one. The token tables have those lines too, but steps 3-5 count a language only by the versions whose status is `own` in `messages.tsv.gz`, and there these forms have no uses. `cons6.py` skips forms that no counted line has.
+
+The rest of this file is the note as it was written for the twelfth build.
+
 (new, 12-27) What the general corpus (branch `general-corpus`, eleventh build, commit 9b50fce) needs to file its words as this base now does. Tried on its 290,000 example sentences.
 
 1. `twoforms.py`, `french_readings.py` and `german_readings.py` in place of its copy of `twoforms.py`, with `inputs/two_forms.tsv`, `readings_fr.tsv`, `participles_fr.tsv` and `word_classes_fr.tsv.gz` (the modules look for them in the folder `inputs/` beside them). Its own rule for *liebe* in `sentence_forms.py` is not reached any more; *weiß* and *krieg* stay as they are there.

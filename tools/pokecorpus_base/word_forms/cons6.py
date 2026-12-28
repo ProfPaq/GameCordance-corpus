@@ -38,7 +38,7 @@ WORDS['fr'] = _d("""spéciale>spécial certains>certain défensive>défensif off
  mentore>mentor couturière>couturier chienne>chien extrasensorielles>extrasensoriel antérieurs>antérieur boguée>bogué roulante>roulant taillante>taillant
  rotative>rotatif courante>courant gé-niale>gé-nial bienvenue>bienvenu ados>ado labs>lab tags>tag tips>tip egos>ego noobs>noob blobs>blob pouets>pouet
  court-circuite>court-circuiter court-circuité>court-circuiter zolis>zoli zolie>zoli zolies>zoli chtite>chtit""")
-FORMS['fr'] = _d("""argenta>argenta amarree>amarrée maria>maria melo>melo angeline>angeline trov>trov ondes-sur-mer>ondes-sur-mer auffrac-les-congères>auffrac-les-congères leo>léo memoria>mémoria alizee>alizée alizée>alizée
+FORMS['fr'] = _d("""sucrée>sucré sucrés>sucré sucree>sucré sucrées>sucré sucré>sucré rusés>rusé rusée>rusé rusées>rusé rusé>rusé argenta>argenta amarree>amarrée maria>maria melo>melo angeline>angeline trov>trov ondes-sur-mer>ondes-sur-mer auffrac-les-congères>auffrac-les-congères leo>léo memoria>mémoria alizee>alizée alizée>alizée
  levy>lévy serena>séréna jerome>jérôme irene>irène kevin>kévin cuiller>cuillère cuillers>cuillère baille>bâiller ailes-royales>aile-royale fesait>faire
  avant-première>avant-première avant-premières>avant-première balai-brosse>balai-brosse bien-fondé>bien-fondé caresse-joue>caresse-joue chassé-croisé>chassé-croisé
  chassés-croisés>chassé-croisé ci-jointes>ci-joint ci-joint>ci-joint code-barres>code-barres compte-rendu>compte-rendu comptes-rendus>compte-rendu contre-la-montre>contre-la-montre coordon-né>coordonné
@@ -123,7 +123,7 @@ WORDS['de'] = _d("""multiplen>multipel multiple>multipel kamerakäuze>kamerakauz
  maloch>malochen lechz>lechzen zermahl>zermahlen zerschnippel>zerschnippeln zugucke>zugucken lufthol>luftholen unterstutze>unterstützen unterstutzen>unterstützen
  spieldate>spieldaten bilddatum>bilddaten anmessen>angemessen tüt>tüte georgie>georgien bedienstete>bediensteter untergebene>untergebener
  forschungsreisende>forschungsreisender leidtragende>leidtragender bedürftige>bedürftiger springbrunn>springbrunnen medaill>medaille""")
-FORMS['de'] = _d("""fällt>fallen fällst>fallen hinunterfällst>hinunterfallen gelangen>gelangen gelangst>gelangen angelangst>angelangen bereiten>bereiten daten>daten sprachdaten>sprachdaten videodaten>videodaten selben>selbe herzens>herz
+FORMS['de'] = _d("""verdächtigen>verdächtig fällt>fallen fällst>fallen hinunterfällst>hinunterfallen gelangen>gelangen gelangst>gelangen angelangst>angelangen bereiten>bereiten daten>daten sprachdaten>sprachdaten videodaten>videodaten selben>selbe herzens>herz
  etikette>etikette nischt>nichts würdige>würdig behände>behände käpten>kapitän käpt>kapitän zurate>zurate tip>tipp fotto>foto kabus>kabu
  kalos>kalos erzelingen>erzelingen emeritae>emeritae laven>laven dome>dome salvatore>salvatore norme>norme
  aufleveln>aufleveln aufzumischen>aufmischen dazwischenzufunken>dazwischenfunken dorthingelangen>dorthingelangen draufloszumalen>drauflosmalen einflauschen>einflauschen

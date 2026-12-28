@@ -168,7 +168,13 @@ for g in games:
     with gzip.open(q + '.tmp', 'wb', compresslevel=3) as fh: pickle.dump(out, fh, protocol=5)
     os.replace(q + '.tmp', q)
 q = C.p('forms', LANG, '_map.pkl')
-with open(q + '.tmp', 'wb') as fh: pickle.dump({w: HY(HY.lemma(w)) for w in vocab}, fh, protocol=5)
+def final(w):
+    """(new, 12-28) the usual form with the corrections of latin_fixes.GENERAL, as the loop above applies them: gone -> go, not gan. The map
+    had left them out, so the other franchises' and the general corpus's gone counted apart from the games'."""
+    L = HY.lemma(w)
+    if L in GEN and GEN[L] and not lem.settled(w) and w not in LF.GENERAL_NOT_FROM.get((LANG, L), ()) and w in LF.GENERAL_ONLY_FROM.get((LANG, L), {w}): L = GEN[L]
+    return HY(L)
+with open(q + '.tmp', 'wb') as fh: pickle.dump({w: final(w) for w in vocab}, fh, protocol=5)
 os.replace(q + '.tmp', q)
 with open(C.p('forms', LANG, '_repeats.pkl'), 'wb') as fh: pickle.dump(REPEATS, fh, protocol=5)
 with open(C.p('forms', LANG, '_split.pkl'), 'wb') as fh: pickle.dump({w: {k: dict(v) for k, v in x.items()} for w, x in SPLIT.items()}, fh, protocol=5)

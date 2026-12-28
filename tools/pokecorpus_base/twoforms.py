@@ -18,8 +18,8 @@ lemma being counted separately". decide() looks at the words before and after:
 Where the line is a message of PokéCorpus, its other versions help: French, German and Japanese with left, lives and leaves (gauche, vie,
 feuille), English with gefallen and gewohnt. Everything else keeps the one dictionary form of its word form.
 The other franchises' text goes through the same rules (steps35/others.py), and so does every sentence of the general corpus from its
-eleventh build on (tools/keyness/sentence_forms.py, branch general-corpus), with the version of these rules that it had then; what has changed
-here since is put right in its counts by steps35/general_rates.py.
+eleventh build on (tools/keyness/sentence_forms.py, branch general-corpus); since its twelfth build (12-28) with these same rules. What the base has
+corrected after that is put right in its counts by steps35/general_rates.py (SINCE).
 marks() gives decide() the ends of sentences; no neighbour is looked for across one.
 The forms: inputs/two_forms.tsv (word_forms/two_forms.py says how they were found) and inputs/readings_fr.tsv (word_forms/readings_fr.py)."""
 import os, csv, re, collections

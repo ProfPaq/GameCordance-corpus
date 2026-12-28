@@ -8,7 +8,7 @@ The scripts in this folder carry out step 1 of the GameCordance method (`drafts/
 |---|---|
 | PokéCorpus (abcboy101/poke-corpus), `corpus/` | commit 454bdc303e0b10f24035c36fe6b489b53b1f8513 (22 December 2026; adds UNITE) |
 | PokeAPI, `data/v2/csv` | commit b5b860c21d16c158c53cf5a26bc576fac17ea1e9 |
-| General corpus word forms (`general_corpus/word_forms_en.tsv.gz`, `general_corpus_fr.tsv`, `general_corpus_de.tsv`) | branch `general-corpus`, eleventh build (commit 9b50fce; until 12-27 the tenth, 8fbabab) |
+| General corpus word forms (`general_corpus/word_forms_en.tsv.gz`, `general_corpus_fr.tsv`, `general_corpus_de.tsv`) | branch `general-corpus`, twelfth build (commit 3fb7b5e, from 12-28; before that the eleventh, 9b50fce, and the tenth, 8fbabab) |
 | `tools/keyness/freq.py` (cleaning, Japanese tokens), `tools/keyness/forms.py` (dictionary forms) | commit 8fbabab |
 | UniDic (unidic-lite 1.0.8 through fugashi), Kiwi (kiwipiepy 0.26), eflomal 2.0, JMdict (jamdict-data 1.5), hanja 0.15, OpenCC (python reimplementation 0.1.7) | as installed for the build |
 
