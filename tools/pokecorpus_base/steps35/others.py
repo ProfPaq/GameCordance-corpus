@@ -118,6 +118,7 @@ def ja_forms(text):
         if w in SPELLING and not (w == '吊る' and '吊' in sf[i]): w = forms[i] = SPELLING[w]
         if w and KATA.match(w) and KAN.search(sf[i]): forms[i] = AS_WRITTEN.get(sf[i], sf[i])
         elif w in WORDFORM and not KAN.search(sf[i]): forms[i] = WORDFORM[w]
+        elif w in ('的', '性') and str(toks[i][2]).startswith('名詞'): forms[i] = w + '/noun'      # as ja_fixes.py (new, 12-28)
     return [unicodedata.normalize('NFKC', x).upper() if LATIN.search(x) and not NOTLATIN.search(x) else x for w in forms if w for x in w.split(' ')]
 import forms as FM, latin_fixes as LF, spellings as SP, hyphens, twoforms as TF, signs as SG
 OUT = pickle.load(gzip.open(C.p('others', 'counts.pkl.gz'))) if len(LANGS) < 4 else {}

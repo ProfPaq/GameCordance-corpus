@@ -158,6 +158,7 @@ def load_gc(L):
     for r in csv.DictReader(open(f, encoding='utf-8'), delimiter='\t'):
         rate = float(r['rate_per_million'] or 0); w = r['word']
         w = sp.get(w, w)
+        if L == 'ja' and w in ('的', '性') and any(v == '名詞' for v in r.values()): w += '/noun'; r['function_word'] = 'no'      # (new, 12-28) mato, saga
         if L == 'ja' and LATIN.fullmatch(w): w = w.upper()          # (12-27) as ja_fixes.py files them: TRADE for Trade and trade
         tot[w] += rate
         seen[w].add(r['function_word'])

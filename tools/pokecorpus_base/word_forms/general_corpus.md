@@ -5,6 +5,8 @@
 - French *sucré, sucrée, sucrés, sucrées, sucree* under *sucré* (sweet; were under *sucrer*, to sugar); *rusé, rusée, rusés, rusées* under *rusé* (sly; were under *ruser*); *touchant* under *toucher*.
 - German *verdächtigen* under *verdächtig* (suspicious; was a verb of its own); *verbündeten* under *verbündeter* (ally, allied), as *verbündete* and *verbündetes* (its row in `inputs/two_forms.tsv` is gone).
 
+**For the next count: `content_readings.py`** (12-28). Function words that are ordinary words in some lines: *mine* (the pit), *will* (the will to fight), *might*, *being*, *can*, *like* (the verb), *own* (the verb); French *son* (sound), *pas* (step), *être* (a being), *sous* (money); German *Gene*, *Können*, *Nichts*, *mögen* (the verb). `twoforms.py` calls it from `decide()`, so taking over both files is enough. The ordinary word is written with its part of speech (*mine/noun*); the function word keeps its plain form and its mark. Until then `steps35/content_shares.py` estimates the shares from the example sentences.
+
 **The 35 forms of `cons6.py` that are not in the tables** (that chat's point 4: German *dice* under *die*, *port* under *poren*, French *usa* under *user*, English *utilise*, *spade*): no fault in the counts. All of their uses are in lines written in another language: *Si dice* is Italian in the German file, *usa* Italian and Spanish in the French one, *utilise* French in the English one. The token tables have those lines too, but steps 3-5 count a language only by the versions whose status is `own` in `messages.tsv.gz`, and there these forms have no uses. `cons6.py` skips forms that no counted line has.
 
 The rest of this file is the note as it was written for the twelfth build.

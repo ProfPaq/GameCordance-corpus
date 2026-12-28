@@ -1,0 +1,188 @@
+language	form	source	counts_as	uses
+en	being	encyclopedia		666
+en	being	encyclopedia	being/noun	12
+en	being	books		389
+en	being	books	being/noun	10
+en	beings	encyclopedia	being/noun	16
+en	beings	books	being/noun	12
+en	can	encyclopedia		794
+en	can	encyclopedia	can/noun	9
+en	can	books		370
+en	can	books	can/noun	1
+en	cans	encyclopedia	can/noun	3
+en	cans	books	can/noun	6
+en	down	encyclopedia		290
+en	down	books		396
+en	downed	encyclopedia	down/verb	4
+en	downed	books	down/verb	1
+en	downing	encyclopedia	down/verb	2
+en	downing	books	down/verb	2
+en	like	encyclopedia		504
+en	like	encyclopedia	like/verb	16
+en	like	books		591
+en	like	books	like/verb	36
+en	liked	encyclopedia	like/verb	9
+en	liked	books	like/verb	9
+en	likes	encyclopedia		3
+en	likes	encyclopedia	like/verb	1
+en	likes	books	like/verb	5
+en	liking	encyclopedia	like/verb	3
+en	liking	books	like/verb	7
+en	might	encyclopedia		87
+en	might	encyclopedia	might/noun	1
+en	might	books		228
+en	might	books	might/noun	4
+en	mine	encyclopedia		18
+en	mine	encyclopedia	mine/noun	21
+en	mine	books		27
+en	mine	books	mine/noun	19
+en	mined	encyclopedia	mine/noun	3
+en	mines	encyclopedia	mine/noun	24
+en	mines	books	mine/noun	20
+en	mining	encyclopedia	mine/noun	32
+en	mining	books	mine/noun	4
+en	neared	books	near/verb	2
+en	nearing	books	near/verb	2
+en	own	encyclopedia		309
+en	own	encyclopedia	own/verb	5
+en	own	books		240
+en	own	books	own/verb	5
+en	owned	encyclopedia	own/verb	172
+en	owned	books	own/verb	19
+en	owning	encyclopedia	own/verb	5
+en	owns	encyclopedia	own/verb	20
+en	owns	books	own/verb	3
+en	please	encyclopedia		5
+en	please	encyclopedia	please/verb	4
+en	please	books		17
+en	please	books	please/verb	6
+en	pleased	encyclopedia	please/verb	2
+en	pleased	books	please/verb	25
+en	pleases	encyclopedia	please/verb	1
+en	pleases	books	please/verb	1
+en	pleasing	encyclopedia	please/verb	1
+en	pleasing	books	please/verb	7
+en	still	encyclopedia		288
+en	still	encyclopedia	still/adjective	5
+en	still	books		255
+en	still	books	still/adjective	5
+en	tilled	books	till/verb	1
+en	tilling	encyclopedia	till/verb	1
+en	ups	encyclopedia		8
+en	will	encyclopedia		385
+en	will	encyclopedia	will/noun	23
+en	will	books		532
+en	will	books	will/noun	22
+en	willed	encyclopedia	will/noun	1
+en	wills	encyclopedia	will/noun	10
+en	wills	books	will/noun	1
+fr	fait	encyclopedia		1272
+fr	fait	encyclopedia	fait	118
+fr	fait	books		569
+fr	fait	books	fait	11
+fr	faits	encyclopedia	faire	18
+fr	faits	encyclopedia	fait	30
+fr	faits	books	faire	14
+fr	faits	books	fait	22
+fr	pas	encyclopedia		1201
+fr	pas	encyclopedia	pas/noun	15
+fr	pas	books		1549
+fr	pas	books	pas/noun	36
+fr	sauf	encyclopedia		33
+fr	sauf	encyclopedia	sauf/adjective	1
+fr	sauf	books		18
+fr	sauve	encyclopedia		6
+fr	sauve	encyclopedia	sauver	3
+fr	sauve	books		2
+fr	sauve	books	sauf/adjective	1
+fr	sauve	books	sauver	1
+fr	son	encyclopedia		4260
+fr	son	encyclopedia	son/noun	34
+fr	son	books		1848
+fr	son	books	son/noun	18
+fr	sons	encyclopedia	son/noun	17
+fr	sons	books	son/noun	10
+fr	sous	encyclopedia		1049
+fr	sous	books		535
+fr	sous	books	sou/noun	1
+fr	ton	encyclopedia		16
+fr	ton	encyclopedia	ton/noun	6
+fr	ton	books		73
+fr	ton	books	ton/noun	27
+fr	vers	encyclopedia		629
+fr	vers	encyclopedia	vers/noun	16
+fr	vers	books		264
+fr	vers	books	vers/noun	19
+fr	être	encyclopedia		968
+fr	être	encyclopedia	être/noun	12
+fr	être	books		379
+fr	être	books	être/noun	16
+fr	êtres	encyclopedia	être/noun	19
+fr	êtres	books	être/noun	17
+de	bitte	encyclopedia		4
+de	bitte	encyclopedia	bitte/noun	7
+de	bitte	books		63
+de	bitte	books	bitte/noun	8
+de	bitte	books	bitten	3
+de	etwas	encyclopedia		174
+de	etwas	books		313
+de	gegenüber	encyclopedia		162
+de	gegenüber	encyclopedia	gegenüber/noun	2
+de	gegenüber	books		72
+de	gegenübers	encyclopedia	gegenüber/noun	1
+de	gemocht	encyclopedia	mögen/verb	1
+de	gen	encyclopedia		15
+de	gen	encyclopedia	gen/noun	3
+de	gen	books		27
+de	gene	encyclopedia		1
+de	gene	encyclopedia	gen/noun	12
+de	genen	encyclopedia	gen/noun	1
+de	gens	encyclopedia		2
+de	gens	encyclopedia	gen/noun	2
+de	gens	books		2
+de	jenseits	encyclopedia		12
+de	jenseits	encyclopedia	jenseits/noun	7
+de	jenseits	books		27
+de	jenseits	books	jenseits/noun	3
+de	können	encyclopedia		493
+de	können	encyclopedia	können/noun	3
+de	können	books		222
+de	mag	encyclopedia	mögen/verb	17
+de	mag	books		8
+de	mag	books	mögen/verb	56
+de	magst	encyclopedia	mögen/verb	1
+de	magst	books	mögen/verb	5
+de	mithilfe	encyclopedia		46
+de	mithilfe	encyclopedia	mithilfe/noun	1
+de	mithilfe	books		2
+de	mochte	encyclopedia	mögen/verb	4
+de	mochte	books		2
+de	mochte	books	mögen/verb	14
+de	mochten	encyclopedia	mögen/verb	1
+de	mochten	books	mögen/verb	4
+de	mögen	encyclopedia		1
+de	mögen	encyclopedia	mögen/verb	5
+de	mögen	books		7
+de	mögen	books	mögen/verb	20
+de	mögt	books	mögen/verb	4
+de	nichts	encyclopedia		70
+de	nichts	encyclopedia	nichts/noun	2
+de	nichts	books		291
+de	nichts	books	nichts/noun	4
+de	paar	encyclopedia		26
+de	paar	encyclopedia	paar/noun	55
+de	paar	books		92
+de	paar	books	paar/noun	22
+de	paare	encyclopedia	paar/noun	8
+de	paare	books	paar/noun	2
+de	paaren	encyclopedia	paar/noun	3
+de	paares	encyclopedia	paar/noun	3
+de	samt	encyclopedia		25
+de	samt	books		21
+de	samt	books	samt/noun	4
+de	sein	encyclopedia		1406
+de	sein	books		984
+de	sein	books	sein/noun	4
+de	sondert	encyclopedia	sondern/verb	1
+de	trotz	encyclopedia		142
+de	trotz	books		58

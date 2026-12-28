@@ -436,6 +436,8 @@ for g in games:
             k = BOTH_MID.get((mid, forms[i]))
             if k and sf[i] in ('あと', 'こおり'): also[i] = k; stats['both'] += 1
         src = JT[u][1] if u in JT else ''
+        for i, w in enumerate(forms):                      # (new, 12-28) 的 (mato, target) and 性 (saga, nature), not the endings -teki and -sei (content_readings.py)
+            if w in ('的', '性') and i < len(toks) and str(toks[i][2]).startswith('名詞'): forms[i] = w + '/noun'; fixes[i] = 'noun'; stats['noun'] += 1
         rep = NW.apply('ja', C.restored(mid, 'ja', t.get(src) or t.get('ja') or t.get('ja-Hrkt') or ''), toks, forms, fixes, also)
         if rep: REPEATS[u] = rep
         out[u] = (forms, fixes, also)
