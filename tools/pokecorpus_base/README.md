@@ -28,7 +28,7 @@ The scripts in this folder carry out step 1 of the GameCordance method (`drafts/
 | `prep_ja.py`, `ja_kata.py` | 1.3, 1.7 | The Japanese text each message is counted from: kanji reprints, hand respellings, speech written in katakana. |
 | `kanatag/train.sh` | 1.3 | (new, second build) The kana tagger: reads the words of text written in kana (its own `README.md`). |
 | `tokenize_game.py` | 1.1, 1.5, 1.7 | Tokens in Japanese, English, French, German and Korean. |
-| `lemmatize.py`, `wordforms.py`, `twoforms.py`, `french_readings.py`, `german_readings.py`, `spellings.py`, `apostrophes.py`, `hyphens.py` | 1.4, 1.7 | Dictionary forms of English, French and German; spellings under the word they stand for. |
+| `lemmatize.py`, `wordforms.py`, `twoforms.py`, `french_readings.py`, `german_readings.py`, `content_readings.py` (function words that are ordinary words in some lines: *mine*, *will*), `spellings.py`, `apostrophes.py`, `hyphens.py` | 1.4, 1.7 | Dictionary forms of English, French and German; spellings under the word they stand for. |
 | `signs.py` | 1.1, 1.7, 2.2 | (new, second build, 12-27) What only the marks around a word show: abbreviations with full stops (*K.O.*), °C, *DYN4MO*, sounds printed as they are heard (*Sigh…*, *Seufz!*). |
 | `notwords.py` | 1.1 | (new, second build) Tokens that are no words of their message: copies of a line inside one message, names of pictures, place-holders. |
 | `reprints.py` | 1.1 | Reprint groups. |
