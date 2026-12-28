@@ -3,7 +3,7 @@
 set -e
 cd "$(dirname "$0")"
 rm -f "${BASE_BUILD:?}/steps35/steps34.json"
-python3 content_shares.py; python3 general_rates.py          # the general corpus under the base's dictionary forms
+python3 general_rates.py          # the general corpus under the base's dictionary forms
 python3 others.py                 # the other franchises' text, counted as the base counts
 python3 load.py                   # the counted words, users, newly written messages
 for l in ja en fr de; do python3 step34.py $l; done    # steps 3 and 4

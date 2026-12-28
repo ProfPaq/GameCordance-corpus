@@ -37,6 +37,7 @@ MINE_BEFORE = _s('the coal ore gold silver diamond salt iron copper tin lead ura
 MINE_AFTER = _s('shaft shafts cart carts worker workers entrance entrances badge field fields owner owners site clearance clearing tunnel tunnels explosion collapse disaster manager operator operators production closed closure fire foreman mines rescue')
 PRON_BEFORE = _s('of like than as is s are re was were be been isn not both unlike friend friends yours his hers or if')
 CAN_BEFORE = _s('trash garbage watering soda empty tin spray beer paint oil gas petrol fuel jerry aluminum aluminium steel soup milk coke cola tuna rubbish')
+CAN_AFTER = _s(', of in on and or with from at to into opener openers lid lids is was that which for as by collection collecting recycling').union(('',))      # (12-28, general corpus)
 FR_DET = _s('un ce au du quel aucun chaque le')
 def _en(raw, w, p2, p, n, n2, cap, first, lines):
     if raw == 'mine':
@@ -63,13 +64,14 @@ def _en(raw, w, p2, p, n, n2, cap, first, lines):
         if v is not None and v == 0: return False
         return p in ('the', 'military', 'economic', 'industrial', 'naval', 'imperial', 'political', 'full', 'terrible', 'physical') and n in ('of', 'and', '', 'to', 'that', 'in', 'is') or n == 'of' or p in ('with', 'of') and n in ('', 'and')
     if raw == 'being':
+        if cap and not first and n == 'of': return True                 # (12-28) the dreaded Being of Willpower; also in lines without versions
         if p == 'time' or p in ('for', 'from', 'of', 'by', 'without') and p2 != 'state': return False
         if p in HUMAN or p == 'well': return p != 'human' or n not in ('a', 'the') or p2 in ('a', 'the', 'every', 'no', 'any', 'another')
         v = votes(raw, lines)
         return p in ('a', 'the', 'this', 'that', 'strange', 'powerful', 'great') and (n in _s('of who that which from with whose known called named') and n2 != 'the way' or n == '' or p == 'a') and not v == 0 and not (p == 'that' and n != 'who')
     if raw == 'can':
         v = votes(raw, lines)
-        if p in CAN_BEFORE: return v is None or v >= 1 or p in ('trash', 'garbage', 'watering')
+        if p in CAN_BEFORE: return p in ('trash', 'garbage', 'watering') or (n in CAN_AFTER if v is None else v >= 1)       # without versions: a beer can in; not steel can save
         return p in ('a', 'the') and (n in ('of', 'opener', 'and', '') and v is None or bool(v)) and n not in ('t', 'not')
     if raw in ('like', 'likes'):
         if raw == 'likes': return not (p == 'the' and n == 'of' or p == 'the' and n in ('', 'which'))

@@ -14,7 +14,7 @@ for f in glob.glob(B+'messages/*.pkl.gz'):
     for m in pickle.load(gzip.open(f)):
         if m[0] in T: TX[m[0]]=m[4]
 print('entries without text',len(set(T)-set(TX)))
-kk=pykakasi.kakasi(); FIX=dict(p.split('=') for p in '燃え盛る=moesakaru 火の粉=hinoko 熱する=nessuru 鬣=tategami 水辺=mizube 優れる=sugureru 草木=kusaki 花弁=hanabira 迸る=hotobashiru 放つ=hanatsu 触る=sawaru 雪山=yukiyama 氷柱=tsurara 極寒=gokkan 熟す=konasu 羽ばたく=habataku 尾羽=oha 花畑=hanabatake 凡そ=oyoso 彼の世=anoyo 暗がり=kuragari 鋼=hagane 止め=todome 守り神=mamorigami 降り注ぐ=furisosogu 塒=negura/toguro 木の実=kinomi 誘き寄せる=obikiyoseru 弾く=hajiku 浮き袋=ukibukuro'.split())
+kk=pykakasi.kakasi(); FIX=dict(p.split('=') for p in '燃え盛る=moesakaru 火の粉=hinoko 熱する=nessuru 鬣=tategami 水辺=mizube 優れる=sugureru 草木=kusaki 花弁=hanabira 迸る=hotobashiru 放つ=hanatsu 触る=sawaru 雪山=yukiyama 氷柱=tsurara 極寒=gokkan 熟す=konasu 羽ばたく=habataku 尾羽=oha 花畑=hanabatake 凡そ=oyoso 彼の世=anoyo 暗がり=kuragari 鋼=hagane 止め=todome 守り神=mamorigami 降り注ぐ=furisosogu 塒=negura 組み替える=kumikaeru 引っ掻く=hikkaku 怯む=hirumu 古代=kodai 木の実=kinomi 誘き寄せる=obikiyoseru 弾く=hajiku 浮き袋=ukibukuro'.split())
 rom=lambda w:FIX.get(w) or ''.join(x['hepburn'] for x in kk.convert(w))
 KC=dict(NO='の ',WO='を ',WA='は ',NI='に ',GA='が ',TTE='って',TA='た',TO='と ',DE='で ',MO='も ',DA='だ',KA='か')
 def clean(t):
