@@ -1,28 +1,28 @@
 {
  "en": {
   "lines": 182294,
-  "candidates": 37241,
+  "candidates": 37236,
   "routes": {
-   "seen often": 15608,
+   "seen often": 15603,
    "confirmed": 21633
   },
   "members": {
-   "full": 9165,
-   "partial": 28076
+   "full": 9167,
+   "partial": 28069
   },
   "ja content words": {
-   "mirrored": 4611,
+   "mirrored": 4613,
    "no mirror": 16867,
    "split": 360,
    "cannot tell": 5034
   },
   "labels on ja content-word uses": {
-   "mirrored": 187809,
-   "lumped": 324744,
-   "other rendering": 500705,
-   "dropped": 166919
+   "mirrored": 187820,
+   "lumped": 324328,
+   "other rendering": 501120,
+   "dropped": 166930
   },
-  "added (translated content-word uses)": 221481,
+  "added (translated content-word uses)": 222818,
   "no mirror, most units": [
    "為る",
    "居る",
@@ -147,28 +147,28 @@
  },
  "fr": {
   "lines": 181965,
-  "candidates": 34957,
+  "candidates": 34954,
   "routes": {
    "confirmed": 21672,
-   "seen often": 13285
+   "seen often": 13282
   },
   "members": {
    "full": 8122,
-   "partial": 26835
+   "partial": 26832
   },
   "ja content words": {
    "split": 326,
-   "no mirror": 17105,
+   "no mirror": 17107,
    "mirrored": 4060,
    "cannot tell": 5349
   },
   "labels on ja content-word uses": {
    "mirrored": 138397,
-   "other rendering": 562365,
-   "lumped": 250701,
-   "dropped": 226422
+   "other rendering": 562428,
+   "lumped": 250650,
+   "dropped": 226431
   },
-  "added (translated content-word uses)": 237444,
+  "added (translated content-word uses)": 237930,
   "no mirror, most units": [
    "為る",
    "居る",
@@ -293,28 +293,28 @@
  },
  "de": {
   "lines": 182016,
-  "candidates": 33859,
+  "candidates": 33857,
   "routes": {
    "confirmed": 21801,
-   "seen often": 12058
+   "seen often": 12056
   },
   "members": {
-   "partial": 21590,
-   "full": 12269
+   "partial": 21586,
+   "full": 12271
   },
   "ja content words": {
-   "mirrored": 6593,
+   "mirrored": 6595,
    "no mirror": 14013,
    "split": 957,
    "cannot tell": 5294
   },
   "labels on ja content-word uses": {
-   "lumped": 200129,
-   "other rendering": 599125,
-   "mirrored": 171198,
-   "dropped": 207817
+   "lumped": 199950,
+   "other rendering": 599282,
+   "mirrored": 171234,
+   "dropped": 207824
   },
-  "added (translated content-word uses)": 213756,
+  "added (translated content-word uses)": 214287,
   "no mirror, most units": [
    "為る",
    "居る",

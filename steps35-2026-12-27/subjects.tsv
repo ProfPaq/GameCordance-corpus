@@ -278,7 +278,6 @@ level	context	language	subject	words	words_most_used	uses	result
 4.2	item	en	adj.pert	30	radio musical specific commemorative coastal static artistic marine norman critical aquatic digital futuristic academic functional digestive phenomenal hexagonal industrial evolutionary flaky realistic technological ethereal classical astronomical iconic mosaic textile metropolitan	33	K4 key (no types)
 4.3	dex Fairy	en	adj.pert	21	future electric physical local royal self polish electrical magnetic specific positive coastal mineral regional mental aquatic aromatic medical vocal heavenly perceptive	46	K5 key (20 units), general key
 4.3	dex Fire	en	adj.pert	25	future physical specific mineral essential mental mystical mural territorial mystic aromatic ritual bodily functional vocal heavenly hypnotic locomotive chinese thermal indicative circulatory guttural igneous olfactory	30	K5 key (18 units), general key
-4.3	dex Ice	en	adj.pert	16	future fossil ideal physical volcanic specific regional prehistoric solar tidal cellular heavenly perceptive thermal bladed carnivorous	21	K5 key (14 units), general key
 4.3	dex Rock	en	adj.pert	28	electric green ideal physical royal electrical magnetic professional specific genetic solar territorial dynamic digestive phenomenal hexagonal heavenly microscopic lunar skeletal carnivorous elemental pectoral facial frontal physiological temperamental ancestral	69	K5 key (23 units), general key
 4.3	move Bug	en	noun.animal	13	wing foot shell claw horn cross scale shield ray web foreleg stinger ram	35	K5 key (10 units), general key
 4.3	move Dark	en	noun.animal	10	world head style shell hair claw fang throat vent sucker	23	K5 key (9 units), general key
@@ -309,7 +308,6 @@ level	context	language	subject	words	words_most_used	uses	result
 4.3	move Rock	en	noun.location	11	head stop light space ground air drop front aim range battlefield	21	K5 key (13 units), general key
 4.3	move Rock	en	noun.shape	6	space drop roll diamond ray whirl	13	K5 key (6 units), general key
 4.3	move Rock	en	noun.state	18	head life name stop energy light rest throw touch front cut hurt effect rage swing storm stream polish	28	K5 key (15 units), general key
-4.3	move Steel	en	noun.animal	6	head tail wing horn skin ram	16	K5 key (7 units), general key
 4.3	move Steel	en	noun.body	15	head part form center tail stick leg arm skin chest blade hammer nut stiff axis	33	K5 key (13 units), general key
 4.3	move Steel	en	noun.food	11	rock center stick wing cut leg punch skin spread blade concentrate	22	K5 key (12 units), general key
 4.3	move Steel	en	noun.object	12	head part sound rock ground field surface mass blade meteor chain particle	23	K5 key (11 units), general key
@@ -418,7 +416,7 @@ level	context	language	subject	words	words_most_used	uses	result
 4.1	Yellow	fr	noun.substance	25	accord groupe pierre argent no bleu défense pluie concentrer souffle fourrure os solution fluide poudre actif encre lave béton vapeur corail ambre rosée bouchon gel	25	K3 key
 4.1	Yellow	fr	verb.body	30	recevoir train tirer abandonner libérer brûler grandir couvrir blesser geler tendre rond échouer sieste chaussure concevoir relâcher émaner poudre baigner surgir hurler hypnotiser grossir raser revivre injecter pleur enduire atrophier	31	K3 key
 4.1	Yellow	fr	verb.contact	75	perdre connaître chercher tomber recevoir sortir pierre train envoyer œuf entrer forêt remettre remplir courir propre argent tirer jeter abandonner libérer placer partager ruine frapper couvrir déranger détruire mordre plage	84	K3 key
-4.1	Yellow	fr	verb.motion	70	arriver gagner chercher finir tomber sortir suivre augmenter envoyer coin disparaître entrer remettre courir pied tirer jeter abandonner placer courant voyager traverser espace partager concentrer frapper danser dépasser sauter plage	81	K3 key
+4.1	Yellow	fr	verb.motion	70	arriver gagner chercher finir tomber sortir suivre augmenter envoyer coin disparaître entrer remettre courir pied tirer jeter abandonner placer courant voyager espace traverser partager concentrer frapper danser dépasser sauter plage	81	K3 key
 4.3	move Dark	fr	noun.feeling	8	soin surprendre surprise colère choc douleur rancune poignarder	9	K5 key (7 units), general key
 4.3	move Dark	fr	noun.plant	2	cheveu pensée	6	K5 key (3 units), general key
 4.3	move Dragon	fr	noun.animal	9	seul tête queue cours autour griffe écaille charge carboniser	15	K5 key (11 units), general key
@@ -446,7 +444,7 @@ level	context	language	subject	words	words_most_used	uses	result
 4.3	move Poison	fr	noun.cognition	23	trouver tenir objet point côté part talent membre effet technique concentrer sombre fil physique piège mesure croc prise acide précédent original structure défensif	37	K5 key (20 units), general key
 4.3	move Poison	fr	noun.substance	7	concentrer boue acide fluide poudre liquide jet	20	K5 key (7 units), general key
 4.3	move Psychic	fr	noun.shape	8	partie solide vide sphère lueur pilier tordre prisme	11	K5 key (9 units), general key
-4.3	move Psychic	fr	noun.state	26	devoir chose endroit tête dormir sauvage rêve ordre sommeil mordre fonction solide mouvement faille action vide aura position sphère réussite diviser brume flot priorité confusion bien-être	49	K5 key (25 units), general key
+4.3	move Psychic	fr	noun.state	26	devoir chose endroit tête dormir sauvage rêve ordre sommeil mordre fonction mouvement solide faille action vide aura position sphère réussite diviser brume flot priorité confusion bien-être	49	K5 key (25 units), general key
 4.3	move Rock	fr	noun.cognition	16	point tête type côté ciel lumière sorte glace normal défense concentrer fil champ sel original défensif	20	K5 key (15 units), general key
 4.3	move Rock	fr	noun.object	17	devoir eau corps point tête côté monter ciel sol glace courant fil champ cracher bloc caillou cendre	15	K5 key (15 units), general key
 4.3	move Rock	fr	noun.person	18	devoir passer grâce tête type lumière sorte sable boule moitié contact caillou balle élevé second allié primitif goudron	22	K5 key (17 units), general key

@@ -103,14 +103,14 @@ item category	Event items	île	4	5.903	4.45e-06	6	cannot tell	core
 item category	Event items	ticket	4	5.61	9.23e-06	6	cannot tell	neither
 item category	Evolution	évoluer	21	7.26	1.33e-30	21	cannot tell	common
 item category	Evolution	espèce	16	7.029	3.83e-22	17	cannot tell	core
-item category	Evolution	étrange	16	5.027	1.29e-16	11	cannot tell	core
+item category	Evolution	étrange	16	5.026	1.61e-16	11	cannot tell	core
 item category	Evolution	pierre	12	4.369	2.94e-11	7	cannot tell	core
-item category	Evolution	apprécier	11	4.422	7.88e-11	10	cannot tell	core
-item category	Evolution	pokémon	33	1.233	1.51e-09	32	spread	neither
+item category	Evolution	apprécier	11	4.42	9.41e-11	10	cannot tell	core
+item category	Evolution	pokémon	33	1.232	1.55e-09	32	spread	neither
 item category	Evolution	thé	4	inf	8.71e-06	3	cannot tell	common
 item category	Evolution	mystérieux	8	2.573	5.64e-05	5	cannot tell	common
 item category	Evolution	remplir	4	4.645	1.29e-04	5	cannot tell	core
-item category	Evolution	bonbon	7	2.789	1.71e-04	2	cannot tell	common
+item category	Evolution	bonbon	7	2.792	1.55e-04	2	cannot tell	common
 item category	Evolution	dessiner	3	5.811	3.19e-04	3	cannot tell	core
 item category	Flutes	note	3	inf	7.84e-07	3	cannot tell	core
 item category	Flutes	souffler	3	inf	7.84e-07	3	cannot tell	common
@@ -212,9 +212,9 @@ item category	Mulch	meuble	4	5.912	8.45e-08	6	spread	common
 item category	Mulch	sol	4	4.498	2.75e-06	7	spread	core
 item category	Mulch	servir	4	5.613	5.03e-06	4	not spread	core
 item category	Mulch	vite	3	4.972	8.95e-05	3	cannot tell	core
-item category	Nature mints	développer	21	inf	3.46e-25	2	spread	core
 item category	Nature mints	aromate	21	inf	3.46e-25	2	spread	neither
 item category	Nature mints	humer	21	inf	3.46e-25	2	spread	neither
+item category	Nature mints	développer	21	inf	3.46e-25	2	spread	core
 item category	Nature mints	pokémon	21	1.103	7.27e-07	2	spread	neither
 item category	Nature mints	défense	9	3.314	1.05e-05	2	spread	core
 item category	Nature mints	attaque	9	2.314	3.06e-04	2	spread	core
@@ -228,8 +228,8 @@ item category	PP recovery	restaurer	5	5.319	2.76e-08	11	spread	common
 item category	PP recovery	sélectionner	3	6.669	1.60e-05	5	cannot tell	neither
 item category	PP recovery	attaque	4	3.906	4.82e-05	5	cannot tell	core
 item category	Picky healing	aimer	5	7.044	1.61e-08	3	cannot tell	core
-item category	Picky healing	besoin	5	7.044	1.61e-08	3	cannot tell	core
 item category	Picky healing	cas	5	7.044	1.61e-08	3	cannot tell	core
+item category	Picky healing	besoin	5	7.044	1.61e-08	3	cannot tell	core
 item category	Picky healing	confus	5	5.459	1.50e-07	4	cannot tell	common
 item category	Picky healing	rendre	5	5.044	3.37e-07	4	cannot tell	core
 item category	Picky healing	goût	5	5.044	3.37e-07	2	cannot tell	core
@@ -279,8 +279,8 @@ item category	Plot advancement	destrier	4	4.986	2.79e-04	3	cannot tell	cannot te
 item category	Plot advancement	sarl	4	5.774	3.02e-04	4	cannot tell	neither
 item category	Plot advancement	magma	3	inf	5.86e-04	3	cannot tell	neither
 item category	Plot advancement	ticket	5	2.978	9.39e-04	8	cannot tell	neither
-item category	Revival	ranimer	4	inf	1.69e-08	4	cannot tell	neither
 item category	Revival	réanimer	4	inf	1.69e-08	5	not spread	neither
+item category	Revival	ranimer	4	inf	1.69e-08	4	cannot tell	neither
 item category	Revival	ko	4	7.497	6.76e-08	9	spread	neither
 item category	Revival	restaurer	4	4.833	8.08e-06	8	spread	common
 item category	Revival	pv	4	4.222	3.81e-05	8	spread	neither
@@ -547,8 +547,8 @@ item pocket	Medicine	attaque	21	2.138	6.04e-07	12	cannot tell	core
 item pocket	Medicine	pp	7	6.262	9.47e-07	18	cannot tell	common
 item pocket	Medicine	pommade	6	inf	3.68e-06	3	cannot tell	neither
 item pocket	Medicine	nutritif	6	6.874	1.67e-05	3	cannot tell	neither
-item pocket	Medicine	ranimer	4	inf	5.30e-05	4	cannot tell	neither
 item pocket	Medicine	réanimer	4	inf	5.30e-05	5	cannot tell	neither
+item pocket	Medicine	ranimer	4	inf	5.30e-05	4	cannot tell	neither
 item pocket	Medicine	sélectionner	5	6.616	1.05e-04	9	cannot tell	neither
 item pocket	Medicine	ko	4	5.506	2.22e-04	9	cannot tell	neither
 item pocket	Medicine	forme	7	2.713	9.78e-04	5	cannot tell	core
@@ -675,37 +675,37 @@ damage class	status	assaillant	7	inf	7.08e-04	6	cannot tell	common
 damage class	status	forcer	9	3.121	7.34e-04	9	cannot tell	core
 damage class	status	soigner	15	1.935	9.04e-04	29	cannot tell	core
 colour	Black	rancune	4	7.679	3.43e-05	15	cannot tell	neither
-colour	Blue	eau	45	1.164	9.48e-08	283	spread	core
-colour	Blue	nager	23	2.028	6.28e-07	88	spread	common
-colour	Blue	mer	25	1.476	2.42e-05	87	spread	core
-colour	Blue	balle	9	3.197	8.15e-05	15	cannot tell	core
-colour	Blue	océan	15	1.854	1.84e-04	42	spread	core
+colour	Blue	eau	45	1.164	1.04e-07	283	spread	core
+colour	Blue	nager	23	2.029	6.16e-07	88	spread	common
+colour	Blue	mer	25	1.483	2.13e-05	87	spread	core
+colour	Blue	balle	9	3.193	8.76e-05	15	cannot tell	core
+colour	Blue	océan	15	1.871	1.65e-04	42	spread	core
 colour	Blue	aileron	5	inf	2.71e-04	6	cannot tell	neither
-colour	Blue	jet	8	2.878	6.40e-04	24	cannot tell	common
-colour	Brown	ossement	4	inf	4.95e-04	9	cannot tell	neither
-colour	Gray	acier	15	1.835	3.67e-05	54	spread	common
-colour	Gray	armure	8	2.416	3.36e-04	22	cannot tell	common
-colour	Gray	recouvrir	15	1.41	7.97e-04	26	cannot tell	core
+colour	Blue	jet	8	2.903	6.42e-04	24	cannot tell	common
+colour	Brown	ossement	4	inf	3.71e-04	9	cannot tell	neither
+colour	Gray	acier	15	1.877	2.90e-05	54	spread	common
+colour	Gray	armure	8	2.474	2.81e-04	22	cannot tell	common
+colour	Gray	recouvrir	15	1.438	6.24e-04	26	cannot tell	core
+colour	Gray	pression	7	2.852	9.01e-04	22	cannot tell	common
 colour	Green	plante	16	2.696	3.53e-07	33	spread	core
 colour	Green	feuille	17	2.299	7.88e-07	91	spread	core
 colour	Green	liane	7	4.256	1.50e-05	26	cannot tell	neither
 colour	Green	dégager	16	1.947	2.49e-05	31	cannot tell	common
-colour	Green	bourgeon	7	3.582	4.23e-05	28	cannot tell	neither
-colour	Green	fleur	11	2.489	8.30e-05	84	spread	core
-colour	Green	soleil	17	1.404	5.41e-04	62	spread	core
+colour	Green	bourgeon	7	3.573	4.49e-05	28	cannot tell	neither
+colour	Green	fleur	11	2.487	8.21e-05	84	spread	core
 colour	Green	photosynthèse	5	4.007	5.98e-04	12	cannot tell	neither
-colour	Green	odeur	13	1.707	6.41e-04	27	cannot tell	common
+colour	Green	soleil	17	1.381	6.38e-04	62	spread	core
+colour	Green	odeur	13	1.677	7.67e-04	27	cannot tell	common
 colour	Green	parfum	11	1.827	8.88e-04	53	spread	common
-colour	Pink	rose	8	5.048	2.20e-07	15	cannot tell	core
-colour	Pink	sentiment	6	3.524	1.87e-04	8	cannot tell	core
-colour	Pink	doux	11	1.91	3.18e-04	30	cannot tell	core
-colour	Pink	serrer	5	3.318	4.13e-04	8	cannot tell	core
-colour	Pink	beauté	6	2.751	7.21e-04	11	cannot tell	core
-colour	Purple	nocturne	10	2.423	1.53e-04	17	cannot tell	core
-colour	Purple	victime	12	2.03	1.75e-04	26	cannot tell	core
+colour	Pink	rose	8	5.179	1.26e-07	15	cannot tell	core
+colour	Pink	doux	11	1.923	2.90e-04	30	cannot tell	core
+colour	Pink	sentiment	6	3.316	3.21e-04	8	cannot tell	core
+colour	Pink	serrer	5	3.221	4.13e-04	8	cannot tell	core
+colour	Pink	beauté	6	2.756	6.49e-04	11	cannot tell	core
+colour	Purple	nocturne	10	2.42	1.61e-04	17	cannot tell	core
+colour	Purple	victime	12	1.968	2.02e-04	26	cannot tell	core
 colour	Purple	germe	3	inf	6.96e-04	4	cannot tell	common
-colour	Purple	poison	11	1.813	7.81e-04	43	spread	common
-colour	Purple	dent	7	2.455	9.94e-04	11	cannot tell	common
+colour	Purple	poison	11	1.767	9.28e-04	43	spread	common
 colour	Red	feu	16	2.259	9.26e-07	73	spread	core
 colour	Red	flamme	14	2.469	1.32e-06	135	spread	common
 colour	Red	chaleur	14	2.137	2.14e-05	34	spread	common
@@ -721,84 +721,87 @@ colour	White	glacial	6	3.088	9.73e-04	9	cannot tell	common
 colour	Yellow	électricité	17	2.087	7.70e-06	147	spread	common
 colour	Yellow	électrique	14	1.977	9.14e-05	58	spread	common
 colour	Yellow	étincelle	6	3.52	2.31e-04	29	cannot tell	common
-colour	Yellow	stocker	10	2.055	5.62e-04	30	cannot tell	neither
+colour	Yellow	stocker	10	2.117	4.40e-04	30	cannot tell	neither
 colour	Yellow	foudre	8	2.561	6.05e-04	38	spread	common
-shape	Armor	pince	7	4.091	3.97e-06	71	spread	neither
-shape	Armor	repousser	11	2.595	8.42e-06	25	cannot tell	core
-shape	Armor	sécréter	10	2.648	9.13e-06	22	cannot tell	neither
-shape	Armor	fil	8	3.043	2.27e-05	36	spread	core
-shape	Armor	creuser	9	2.469	6.59e-05	25	cannot tell	core
-shape	Armor	servir	17	1.194	4.36e-04	25	cannot tell	core
-shape	Armor	mandibule	4	4.503	4.39e-04	13	cannot tell	neither
+colour	Yellow	produire	20	1.153	9.71e-04	33	cannot tell	core
+shape	Armor	pince	7	4.17	2.75e-06	71	spread	neither
+shape	Armor	sécréter	10	2.71	6.59e-06	22	cannot tell	neither
+shape	Armor	repousser	11	2.549	8.32e-06	25	cannot tell	core
+shape	Armor	fil	8	3.112	1.40e-05	36	spread	core
+shape	Armor	creuser	9	2.472	6.51e-05	25	cannot tell	core
+shape	Armor	servir	17	1.187	4.45e-04	25	cannot tell	core
+shape	Armor	mandibule	4	4.35	5.62e-04	13	cannot tell	neither
 shape	Armor	prospérer	3	inf	6.96e-04	4	cannot tell	common
-shape	Armor	dos	10	1.725	7.39e-04	35	spread	core
+shape	Armor	dos	10	1.698	8.75e-04	35	spread	core
 shape	Arms	trépasser	3	inf	9.11e-05	4	cannot tell	neither
+shape	Arms	âme	8	2.491	1.46e-04	38	not spread	core
 shape	Arms	au-delà	4	4.914	1.49e-04	10	cannot tell	common
 shape	Arms	dimension	4	4.728	1.54e-04	10	cannot tell	common
-shape	Arms	âme	8	2.468	1.65e-04	38	not spread	core
+shape	Arms	raconter	15	1.222	8.66e-04	20	cannot tell	core
 shape	Ball	soudainement	5	4.288	1.43e-04	7	cannot tell	common
 shape	Blob	ancrer	3	inf	8.70e-05	7	cannot tell	common
-shape	Bug wings	aile	13	3.001	8.29e-10	110	spread	core
+shape	Bug wings	aile	13	3.001	8.08e-10	110	spread	core
 shape	Bug wings	écaille	6	4.408	2.68e-06	22	cannot tell	neither
 shape	Bug wings	nectar	5	4.755	5.25e-06	18	cannot tell	neither
 shape	Bug wings	battre	12	1.932	5.92e-06	33	spread	core
 shape	Bug wings	récolter	4	4.17	1.01e-04	8	cannot tell	common
-shape	Bug wings	voler	10	1.739	2.63e-04	53	spread	core
+shape	Bug wings	voler	10	1.739	2.65e-04	53	spread	core
 shape	Bug wings	nuée	3	5.011	4.13e-04	5	cannot tell	neither
 shape	Bug wings	empoisonner	5	2.913	8.05e-04	15	cannot tell	common
-shape	Fish	océan	14	4.489	1.38e-12	25	cannot tell	core
 shape	Fish	banc	10	6.173	1.65e-12	25	cannot tell	common
+shape	Fish	océan	14	4.444	1.80e-12	25	cannot tell	core
 shape	Fish	nageoire	10	5.162	2.01e-10	43	spread	neither
-shape	Fish	nager	15	2.764	2.95e-09	46	spread	common
-shape	Fish	mer	16	2.328	6.66e-08	69	spread	core
-shape	Fish	eau	21	1.571	7.70e-08	115	spread	core
-shape	Fish	prédateur	9	2.842	1.00e-05	12	cannot tell	neither
-shape	Fish	proie	19	1.248	3.05e-05	68	spread	common
-shape	Fish	rivière	7	2.761	1.33e-04	27	cannot tell	core
+shape	Fish	nager	15	2.845	1.66e-09	46	spread	common
+shape	Fish	mer	16	2.346	5.74e-08	69	spread	core
+shape	Fish	eau	21	1.589	6.56e-08	115	spread	core
+shape	Fish	prédateur	9	2.82	1.06e-05	12	cannot tell	neither
+shape	Fish	proie	19	1.25	2.91e-05	68	spread	common
+shape	Fish	rivière	7	2.908	8.28e-05	27	cannot tell	core
 shape	Fish	caudal	3	5.286	3.63e-04	12	cannot tell	cannot tell
-shape	Fish	dévorer	7	2.516	3.77e-04	7	cannot tell	common
+shape	Fish	dévorer	7	2.516	3.79e-04	7	cannot tell	common
 shape	Fish	fleuve	4	3.984	4.24e-04	7	cannot tell	common
 shape	Heads	combiner	3	inf	1.22e-05	4	cannot tell	common
 shape	Heads	magnétique	3	5.719	3.59e-04	17	cannot tell	common
 shape	Heads	trois	5	2.829	7.91e-04	25	cannot tell	core
 shape	Heads	former	6	2.308	9.26e-04	12	cannot tell	core
-shape	Humanoid	doigt	11	2.99	3.30e-05	25	cannot tell	common
-shape	Humanoid	entraîner	17	1.75	7.36e-05	40	spread	core
-shape	Humanoid	bras	23	1.346	1.39e-04	80	spread	core
-shape	Humanoid	main	17	1.527	2.93e-04	34	spread	core
+shape	Humanoid	doigt	11	2.974	3.28e-05	25	cannot tell	common
+shape	Humanoid	entraîner	17	1.75	7.46e-05	40	spread	core
+shape	Humanoid	bras	23	1.344	1.46e-04	80	spread	core
+shape	Humanoid	main	17	1.538	2.73e-04	34	spread	core
 shape	Legs	immobile	6	3.259	1.27e-04	9	cannot tell	common
-shape	Quadruped	troupeau	10	inf	8.86e-08	18	cannot tell	common
-shape	Quadruped	charge	12	3.419	1.84e-06	20	cannot tell	core
-shape	Quadruped	apprivoiser	9	3.797	4.54e-06	12	cannot tell	neither
-shape	Quadruped	crinière	7	5.524	5.02e-05	42	spread	neither
+shape	Quadruped	troupeau	10	inf	9.41e-08	18	cannot tell	common
+shape	Quadruped	charge	12	3.416	1.93e-06	20	cannot tell	core
+shape	Quadruped	apprivoiser	9	3.845	4.35e-06	12	cannot tell	neither
 shape	Quadruped	meute	8	3.348	5.26e-05	29	cannot tell	common
-shape	Quadruped	frotter	14	2.19	7.25e-05	21	cannot tell	common
+shape	Quadruped	crinière	7	5.519	5.31e-05	42	spread	neither
+shape	Quadruped	frotter	14	2.177	6.78e-05	21	cannot tell	common
 shape	Quadruped	adorable	7	4.022	1.09e-04	13	cannot tell	neither
 shape	Quadruped	sabot	6	inf	1.40e-04	13	cannot tell	common
-shape	Quadruped	prudent	7	4.326	1.46e-04	11	cannot tell	common
-shape	Quadruped	fourrure	16	1.818	1.53e-04	61	spread	common
-shape	Quadruped	pelage	15	1.937	1.69e-04	32	cannot tell	neither
-shape	Quadruped	dresser	12	2.148	2.40e-04	25	cannot tell	core
-shape	Quadruped	poil	16	1.707	4.98e-04	56	spread	common
-shape	Quadruped	mordre	13	1.804	5.26e-04	37	spread	common
-shape	Quadruped	statique	7	3.931	5.88e-04	24	cannot tell	neither
+shape	Quadruped	prudent	7	4.322	1.53e-04	11	cannot tell	common
+shape	Quadruped	fourrure	16	1.813	1.53e-04	61	spread	common
+shape	Quadruped	pelage	15	1.936	1.86e-04	32	cannot tell	neither
+shape	Quadruped	dresser	12	2.146	2.48e-04	25	cannot tell	core
+shape	Quadruped	poil	16	1.726	4.43e-04	56	spread	common
+shape	Quadruped	statique	7	3.95	4.94e-04	24	cannot tell	neither
+shape	Quadruped	mordre	13	1.812	5.12e-04	37	spread	common
 shape	Tentacles	tentacule	7	5.923	2.14e-08	55	spread	neither
 shape	Tentacles	enserrer	5	4.13	2.57e-05	8	cannot tell	neither
 shape	Tentacles	marin	6	3.047	9.76e-05	8	cannot tell	core
 shape	Tentacles	rocheux	4	3.547	7.01e-04	4	cannot tell	common
-shape	Wings	aile	28	2.92	1.17e-15	160	spread	core
-shape	Wings	plume	16	4.623	2.87e-13	52	spread	core
-shape	Wings	voler	31	2.054	2.20e-12	125	spread	core
-shape	Wings	vol	14	3.716	1.06e-09	18	cannot tell	core
-shape	Wings	serre	7	6.098	1.33e-07	19	cannot tell	common
-shape	Wings	bec	11	3.244	3.99e-07	60	spread	common
-shape	Wings	ciel	17	2.2	8.40e-07	51	spread	core
-shape	Wings	planer	9	3.929	2.68e-06	27	cannot tell	common
-shape	Wings	plumage	5	4.281	8.39e-05	10	cannot tell	neither
-shape	Wings	volée	6	4.014	9.77e-05	15	cannot tell	common
-shape	Wings	survoler	6	3.72	1.68e-04	11	cannot tell	neither
-shape	Wings	battre	20	1.074	7.23e-04	40	spread	core
-shape	Wings	cri	11	1.707	8.72e-04	15	cannot tell	common
+shape	Upright	son/noun	17	1.634	2.85e-04	31	cannot tell	cannot tell
+shape	Upright	assommer	8	2.968	6.04e-04	13	cannot tell	common
+shape	Wings	aile	28	2.921	8.83e-16	160	spread	core
+shape	Wings	plume	16	4.624	2.44e-13	52	spread	core
+shape	Wings	voler	31	2.044	2.51e-12	125	spread	core
+shape	Wings	vol	14	3.746	8.06e-10	18	cannot tell	core
+shape	Wings	serre	7	6.11	8.08e-08	19	cannot tell	common
+shape	Wings	bec	11	3.204	5.55e-07	60	spread	common
+shape	Wings	ciel	17	2.218	6.95e-07	51	spread	core
+shape	Wings	planer	9	3.917	3.39e-06	27	cannot tell	common
+shape	Wings	plumage	5	4.397	7.43e-05	10	cannot tell	neither
+shape	Wings	volée	6	4.018	8.82e-05	15	cannot tell	common
+shape	Wings	survoler	6	3.644	2.07e-04	11	cannot tell	neither
+shape	Wings	cri	11	1.712	8.39e-04	15	cannot tell	common
 habitat	cave	caverne	5	5.539	6.78e-06	11	cannot tell	neither
 habitat	cave	ténèbres	4	inf	7.89e-05	7	cannot tell	common
 habitat	cave	obscurité	5	3.524	2.07e-04	10	cannot tell	common
@@ -830,12 +833,12 @@ habitat	sea	tentacule	4	inf	1.58e-04	53	spread	neither
 habitat	sea	plage	7	3.361	1.74e-04	12	cannot tell	common
 habitat	sea	pêcheur	6	4.615	1.84e-04	11	cannot tell	common
 habitat	sea	poisson	6	3.307	6.08e-04	13	cannot tell	core
+habitat	sea	avaler	10	1.953	7.78e-04	28	cannot tell	common
 habitat	sea	aspirer	7	2.9	7.81e-04	13	cannot tell	common
 habitat	sea	nageoire	6	3.157	9.05e-04	25	cannot tell	neither
-habitat	sea	avaler	10	1.92	9.61e-04	28	cannot tell	common
-habitat	urban	décharge	7	2.895	2.47e-04	17	cannot tell	common
-habitat	urban	apparence	9	2.149	2.69e-04	20	cannot tell	core
-habitat	urban	humeur	6	3.116	3.58e-04	12	cannot tell	common
+habitat	urban	apparence	9	2.172	3.22e-04	20	cannot tell	core
+habitat	urban	décharge	7	2.795	3.91e-04	17	cannot tell	common
+habitat	urban	humeur	6	2.88	6.99e-04	12	cannot tell	common
 habitat	water's edge	rivière	12	3.837	1.50e-08	42	spread	core
 habitat	water's edge	nager	12	2.609	2.49e-06	67	spread	common
 habitat	water's edge	étang	8	4.758	2.52e-06	22	cannot tell	common

@@ -1,9 +1,9 @@
 {
  "ja": {
   "counts": {
-   "words in step3 table": 26962,
+   "words in step3 table": 26964,
    "tokens counted (N)": 2746747,
-   "tokens of the table words": 1177943,
+   "tokens of the table words": 1177964,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 300,
@@ -13,9 +13,9 @@
  },
  "en": {
   "counts": {
-   "words in step3 table": 17550,
-   "tokens counted (N)": 3126045,
-   "tokens of the table words": 1288553,
+   "words in step3 table": 17564,
+   "tokens counted (N)": 3126189,
+   "tokens of the table words": 1294102,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 300,
@@ -25,8 +25,8 @@
   "K5 vs type keyness lists (old key, new key, both)": {
    "all types": [
     464,
-    459,
-    434
+    458,
+    435
    ],
    "per type": {
     "dex Normal": [
@@ -56,7 +56,7 @@
     ],
     "dex Ice": [
      27,
-     27,
+     26,
      26
     ],
     "dex Fighting": [
@@ -86,8 +86,8 @@
     ],
     "dex Bug": [
      18,
-     20,
-     17
+     19,
+     16
     ],
     "dex Rock": [
      21,
@@ -121,8 +121,8 @@
     ],
     "move Normal": [
      8,
-     6,
-     6
+     7,
+     7
     ],
     "move Fire": [
      11,
@@ -167,7 +167,7 @@
     "move Flying": [
      5,
      5,
-     4
+     5
     ],
     "move Psychic": [
      11,
@@ -214,9 +214,9 @@
  },
  "fr": {
   "counts": {
-   "words in step3 table": 19603,
-   "tokens counted (N)": 3225936,
-   "tokens of the table words": 1309259,
+   "words in step3 table": 19610,
+   "tokens counted (N)": 3226098,
+   "tokens of the table words": 1310858,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 300,
@@ -226,9 +226,9 @@
  },
  "de": {
   "counts": {
-   "words in step3 table": 39575,
-   "tokens counted (N)": 3024379,
-   "tokens of the table words": 1281865,
+   "words in step3 table": 39587,
+   "tokens counted (N)": 3024400,
+   "tokens of the table words": 1284244,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 300,
@@ -238,8 +238,8 @@
   "K5 vs type keyness lists (old key, new key, both)": {
    "all types": [
     482,
-    502,
-    446
+    503,
+    445
    ],
    "per type": {
     "dex Normal": [
@@ -279,7 +279,7 @@
     ],
     "dex Poison": [
      27,
-     28,
+     29,
      26
     ],
     "dex Ground": [
@@ -310,7 +310,7 @@
     "dex Ghost": [
      21,
      22,
-     19
+     18
     ],
     "dex Dragon": [
      5,
@@ -427,88 +427,88 @@
  },
  "reprint examples (en)": [
   [
-   "sv.bunpu_comment_dlc2_B.BUNPU_COMMENT_DLC2_B_123_000_01",
+   "sv.iteminfo.ITEMINFO_2429",
+   "a set of chair that be ideal for picnic their design be inspire by the striped tablecloth〈item〉",
+   "sv.iteminfo.ITEMINFO_2418",
+   "a set of chair that be ideal for picnic their design be inspire by the academy tablecloth〈item〉",
+   0.93
+  ],
+  [
+   "sv.bunpu_comment_dlc2_B.BUNPU_COMMENT_DLC2_B_128_000_01",
    "live in the savanna biome",
    "sv.bunpu_comment_dlc2_A.BUNPU_COMMENT_DLC2_A_037_001_01",
    "live in the polar biome",
    0.8
   ],
   [
-   "za.iteminfo.ITEMINFO_084",
-   "a peculiar stone that can make certain species of pokémon evolve it be the clear blue of a deep pool",
-   "xy.common.99.84",
-   "a peculiar stone that can make certain species of pokémon evolve it be the blue of a pool of clear water",
-   0.94
+   "za.iteminfo.ITEMINFO_088",
+   "a rather small pearl that have a nice silvery sheen to it it can be sell at a low price to shop",
+   "xy.common.99.88",
+   "a rather small pearl that have a very nice silvery sheen to it it can be sell cheaply to shop",
+   0.83
   ],
   [
-   "za.iteminfo.ITEMINFO_2379",
-   "a simple blue tablecloth it s smooth and pleasant to the touch and dish can be place on it with hardly a sound",
-   "sv.iteminfo.ITEMINFO_2375",
-   "a light purple tablecloth it s smooth and pleasant to the touch and dish can be place on it with hardly a sound",
-   0.9
+   "za.iteminfo.ITEMINFO_2393",
+   "a flower pick design to evoke a blaze sunset it s part of a line of sky flower pick use a few be guarantee to boost that special picnic spirit",
+   "sv.iteminfo.ITEMINFO_2392",
+   "a flower pick design to evoke a blue sky it s part of a line of sky flower pick use a few be guarantee to boost that special picnic spirit",
+   0.91
   ],
   [
-   "dp.283.111",
-   "ok so what would you say if you win a battle",
-   "dp.283.110",
-   "ok so what would you say if you lose a battle",
-   0.9
+   "dp.286.0",
+   "please find a partner from the trainer that be gather here",
+   "e.script.BattleFrontier_BattleTowerMultiPartnerRoom.BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner",
+   "please find a partner from out of the trainer gather here",
+   0.82
   ],
   [
-   "home.nx.zukan_comment_violet.ZKN_VIOLET_0025_006",
-   "this pikachu〈pokémon〉 wear its partner s cap proof of the strong bond pikachu〈pokémon〉 and its partner form during adventure across the alola region",
-   "sv.zukan_comment_B.ZKN_COMMENT_B_025_001",
-   "this pikachu〈pokémon〉 wear its partner s cap proof of the strong bond pikachu〈pokémon〉 and its partner form during adventure across many different region",
-   0.9
+   "home.nx.zukan_comment_violet.ZKN_VIOLET_0053_000",
+   "it have a vicious temperament beware if it raise its tail straight up this be a signal that it be about to pounce and bite",
+   "frlg.common.pokedex_text_fr.gPersianPokedexText",
+   "have a vicious temperament beware if it raise its tail straight up it be a signal that it be about to pounce and bite",
+   0.95
   ],
   [
-   "swsh.wazainfo.WAZAINFO_075",
-   "sharp edge leaf be launch to slash at oppose pokémon critical hit〈term〉 land more easily",
-   "bw.common.202.75",
-   "sharp edge leaf be launch to slash at the oppose team critical hit〈term〉 land more easily",
-   0.87
+   "swsh.wazainfo.WAZAINFO_079",
+   "the user scatter a big cloud of sleep induce dust around the target",
+   "dp.587.79",
+   "the user scatter a big cloud of sleep induce dust around the foe",
+   0.92
   ],
   [
-   "sm.common.35.171",
-   "a berry to be consume by pokémon use it on a pokémon make it more friendly but lower its base defense",
+   "sm.common.35.174",
+   "a berry to be consume by pokémon use it on a pokémon make it more friendly but lower its base speed",
    "xy.common.99.169",
    "a berry to be consume by pokémon use it on a pokémon make it more friendly but lower its base hp",
    0.94
   ],
   [
-   "home.nx.wazainfo_SV.WAZAINFO_SV_515",
-   "the user risk everything to attack the target the user faint but inflict damage equal to its own hp",
-   "bw.common.202.515",
-   "the user risk everything to attack its target the user faint but do damage equal to the user s hp",
-   0.87
+   "home.nx.wazainfo_SV.WAZAINFO_SV_538",
+   "the user protect itself by wrap its body in soft cotton drastically boost its defense stat",
+   "bw.common.202.538",
+   "the user protect itself by wrap its body in soft cotton drastically raise the user s defense stat",
+   0.88
   ],
   [
-   "bank.7.672",
-   "one of a variety of mysterious mega-stone have aerodactyl〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
+   "bank.7.680",
+   "one of a variety of mysterious mega-stone have heracross〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
    "xy.common.99.656",
    "one variety of the mysterious mega-stone have gengar〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
    0.89
   ],
   [
-   "bdsp.ss_wazainfo.WAZAINFO_257",
-   "the user attack by exhale hot breath on oppose pokémon this may also leave that pokémon with a burn",
-   "bw.common.202.257",
-   "the user attack by exhale hot breath on the oppose team it may also leave target with a burn",
-   0.83
+   "bdsp.ss_wazainfo.WAZAINFO_260",
+   "flattery be use to confuse the target however this also raise the target s special attack〈term〉 stat",
+   "dp.587.260",
+   "flattery be use to confuse the foe however it also raise the target s special attack〈term〉 stat",
+   0.87
   ],
   [
-   "usum.common.49.290",
-   "a value set of timer ball〈item〉",
+   "usum.common.49.293",
+   "a value set of quick ball〈item〉",
    "sm.common.45.200",
    "a value set of poké ball〈item〉",
    0.8
-  ],
-  [
-   "dp.587.53",
-   "the foe be scorch with a intense blast of fire the target may also be leave with a burn",
-   "xy.common.15.53",
-   "the target be scorch with a intense blast of fire this may also leave the target with a burn",
-   0.93
   ]
  ]
 }

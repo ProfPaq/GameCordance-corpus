@@ -2,9 +2,9 @@
 
 This branch holds data only. It is the output of step 1 of the GameCordance method (`drafts/proposed-method.md` in the project: clean the text and align the languages), run once on the whole of PokéCorpus so that later steps start from these tables and do not tokenize, correct or align the game text again. It is not meant to be merged into `main`.
 
-It replaces the first build (branch `pokecorpus-base-data`, `build-2026-12-26/`), which counted many spellings and forms of one word apart. What the second build puts right is in the scripts' `README.md`, "Words written in more than one way". The tables were written again on the evening of 12-27, after a last round of corrections (spellings of two words told apart by the line, abbreviations with full stops, °C, printed sounds); the earlier state is in this branch's history. On 12-28 a few word forms were corrected (French *sucrée, sucrés* under *sucré* and *rusés* under *rusé*; German *verdächtigen* under *verdächtig*, *verbündeten* under *verbündeter*).
+It replaces the first build (branch `pokecorpus-base-data`, `build-2026-12-26/`), which counted many spellings and forms of one word apart. What the second build puts right is in the scripts' `README.md`, "Words written in more than one way". The tables were written again on the evening of 12-27, after a last round of corrections (spellings of two words told apart by the line, abbreviations with full stops, °C, printed sounds); the earlier state is in this branch's history. On 12-28 a few word forms were corrected (French *sucrée, sucrés* under *sucré* and *rusés* under *rusé*; German *verdächtigen* under *verdächtig*, *verbündeten* under *verbündeter*), and function words that are ordinary words in some lines got a form of their own there (*mine/noun*, *will/noun*, *like/verb*, French *son/noun*, German *gen/noun*).
 
-- Scripts: branch `pokecorpus-base`, folder `tools/pokecorpus_base/` (commit `94d1612`). Its `README.md` sets out every rule and where it comes from.
+- Scripts: branch `pokecorpus-base`, folder `tools/pokecorpus_base/` (commit `512d42f`). Its `README.md` sets out every rule and where it comes from.
 - Built 2026-12-26 to 12-27 from PokéCorpus (abcboy101/poke-corpus) commit `454bdc303e0b10f24035c36fe6b489b53b1f8513` (37 games, 1,180,628 messages) and PokeAPI commit `b5b860c21d16c158c53cf5a26bc576fac17ea1e9`.
 - To fetch this branch alone: `git clone --branch pokecorpus-base-data-2 --single-branch https://github.com/ProfPaq/GameCordance-corpus.git`.
 
@@ -65,13 +65,13 @@ Text is UTF-8, tab-separated, without quoting; a tab or line break inside a fiel
 |---|---|
 | messages | 1,180,628 |
 | tokens ja | 7,655,549 |
-| corrections ja | 356,403 |
+| corrections ja | 356,564 |
 | tokens en | 7,708,093 |
-| corrections en | 176,986 |
+| corrections en | 188,929 |
 | tokens fr | 7,589,348 |
-| corrections fr | 755,089 |
+| corrections fr | 757,670 |
 | tokens de | 6,997,688 |
-| corrections de | 200,282 |
+| corrections de | 204,830 |
 | aligned ja-en | 815,792 |
 | aligned ja-fr | 818,602 |
 | aligned ja-de | 818,651 |

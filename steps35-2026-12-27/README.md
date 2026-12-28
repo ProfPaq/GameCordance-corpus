@@ -4,7 +4,7 @@ Steps 3, 4 and 5 of the GameCordance method (`drafts/proposed-method.md` in the 
 
 Text is UTF-8, tab-separated, without quoting.
 
-**These are the results of the seventh run (12-28)**, on the second build of step 1 and the twelfth build of the general corpus (scripts: commit `94d1612`). This branch's history holds the sixth run (commit `dc77e39`), the fifth (commit `d412ddf`) and the fourth (commit `0e700a8`). The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
+**These are the results of the eighth run (12-28)**, on the second build of step 1 and the twelfth build of the general corpus (scripts: commit `512d42f`). This branch's history holds the seventh run (commit `4290807`), the sixth (commit `dc77e39`), the fifth (commit `d412ddf`) and the fourth (commit `0e700a8`). The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
 
 | File | What it holds |
 |---|---|
@@ -31,3 +31,5 @@ Text is UTF-8, tab-separated, without quoting.
 | `steps34.json`, `step51-52.json`, `step53-54.json` | the summaries |
 | `check35.json`, `check_rare.json` | the checks (`check35.py`, `check_rare.py`) |
 | `SHA256SUMS` | checksums |
+
+A word written with its part of speech (*mine/noun*, *like/verb*) is the ordinary word where the spelling is also a function word; the plain form is the function word.

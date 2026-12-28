@@ -221,6 +221,7 @@ dex	Poison	tödlich	6	3.665	1.52e-04	5	cannot tell	common
 dex	Poison	giftgas	4	6.642	1.52e-04	21	cannot tell	cannot tell
 dex	Poison	chemisch	5	4.234	2.30e-04	8	cannot tell	common
 dex	Poison	scheiden	5	4.095	3.82e-04	9	cannot tell	common
+dex	Poison	sondern/verb	9	2.199	4.39e-04	16	cannot tell	absent
 dex	Poison	giftsack	3	inf	4.41e-04	5	cannot tell	absent
 dex	Poison	stinken	4	4.631	5.04e-04	19	cannot tell	neither
 dex	Poison	verstreuen	8	2.39	5.62e-04	14	cannot tell	common
@@ -331,6 +332,7 @@ dex	Ghost	versterben	12	7.646	4.72e-13	16	cannot tell	core
 dex	Ghost	fluch	9	8.858	4.87e-11	23	cannot tell	common
 dex	Ghost	verfluchen	8	inf	6.95e-10	10	cannot tell	neither
 dex	Ghost	lebensenergie	12	4.294	1.05e-09	23	cannot tell	neither
+dex	Ghost	jenseits/noun	6	inf	1.90e-08	24	cannot tell	cannot tell
 dex	Ghost	groll	8	4.084	1.40e-06	15	cannot tell	neither
 dex	Ghost	entführen	5	5.678	1.89e-05	9	cannot tell	common
 dex	Ghost	irren	4	6.122	6.31e-05	8	cannot tell	common

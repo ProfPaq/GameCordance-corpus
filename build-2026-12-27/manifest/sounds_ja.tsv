@@ -154,7 +154,6 @@ word	uses	why	message	example
 ふん	802	part of speech	rb.SSAnne2F.SSAnne2FRivalDefeatedText	ふん
 うむ	779	part of speech	rb.PokemonTower6F.PokemonTower6FChanneler1EndBattleText	ううーむ
 おー	771	part of speech	rb.SSAnneB1FRooms.SSAnneB1FRoomsMachokeText	おー
-的	767	part of speech	gs.common_1.PnP_SoSoText	てき
 其方	753	part of speech	rb.SaffronGates.SaffronGateGuardGeeImThirstyText	そっち
 お主	736	part of speech	rb.PokemonTower2F.PokemonTower2FChannelerText	おぬし
 り	731	part of speech	rb.PokemonTower1F.PokemonTower1FChannelerText	る
@@ -169,6 +168,7 @@ word	uses	why	message	example
 じっと	672	mimetic	rb.Route8.Route8Gambler1AfterBattleText	じっと
 ええ	671	part of speech	rb.Route9.Route9Youngster1EndBattleText	えーッ
 べし	668	part of speech	rb.Route20.Route20Swimmer5AfterBattleText	べき
+的	646	part of speech	gs.common_1.PnP_SoSoText	てき
 つう	634	part of speech	rb.SSAnneB1FRooms.SSAnneB1FRoomsFisherEndBattleText	ちっ
 ふう	631	part of speech	rb.SSAnneCaptainsRoom.SSAnneCaptainsRoomCaptainIFeelMuchBetterText	ふう
 け	630	part of speech	rb.SSAnne2F.SSAnne2FRivalText	っけ
@@ -379,7 +379,6 @@ word	uses	why	message	example
 つるつる	96	mimetic	gs.MahoganyGym.BoarderBradSeenText	つるつる
 今晩は	96	list	gs.trainers.PhoneMaleAnswerNiteText	こんばんは
 化	95	part of speech	rb.dex_text^RG.MarowakDexEntry	か
-性	95	part of speech	rb.PewterGym.PewterGymBrockPreBattleText	さが
 ぴんぽーん	94	mimetic	rb.text_1.CardKeySuccessText1	ピンポーン
 ふさふさ	94	mimetic	gs.dex_entries_silver.WartortlePokedexEntry	ふさふさ
 ぶつぶつ	94	mimetic	rb.CinnabarGym.CinnabarGymSuperNerd1AfterBattleText	ブツブツ
@@ -492,6 +491,7 @@ word	uses	why	message	example
 なんぞ	55	part of speech	rs.script.LilycoveCity_ContestHall.LilycoveCity_ContestHall_Text_189463	なんぞ
 やい	55	part of speech	c.huey_caller.HueyReminderText	やい
 わいわい	55	mimetic	stad2.28.3	ワイワイ
+性	55	part of speech	pbr.1.4306	性
 装	55	part of speech	unite.99_L10n Instruction.99_Beta99_Translation.06_System.B99_Medal.Aeosmedal_System_Medalassemble_001	装
 おら	54	part of speech	gs.GoldenrodCity.GoldenrodCityRocket1Text	おら
 にゃあ	54	mimetic	rb.Route8.Route8CooltrainerF2BattleText	にゃー
