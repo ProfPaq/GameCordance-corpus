@@ -2,7 +2,7 @@ word	written_as	function_word	everyday_level	rate_per_million	encyclopedia	news	
 der		yes	core	98218.27	105883.2	102914.4	93522.2	87001.4		
 und		yes	core	29994.82	29825.9	25064.9	32584.5	30163.8		
 ein		yes	core	22294.17	20443.3	23672.2	22028.6	22559.8		
-sein		yes	core	22238.36	21970.7	22506.0	28525.3	20778.5		
+sein		yes	core	22238.13	21970.5	22505.8	28519.8	20776.7		
 in		yes	core	16978.53	26202.1	18243.0	15292.3	15714.1		
 werden		yes	core	10941.06	13436.4	11344.9	7780.2	10537.2		
 mit		yes	core	10355.93	10137.2	10574.6	8746.0	10730.1		
@@ -24,7 +24,7 @@ als		yes	core	5116.56	7254.1	4806.3	5426.9	4092.1
 auch		yes	core	5021.11	3209.8	6392.6	4148.2	5894.0		
 an		yes	core	5016.15	6091.3	4650.0	5382.3	4528.6		
 bei		yes	core	4422.12	4475.3	4514.4	2315.7	4369.0		
-können		yes	core	4400.77	1555.3	4910.0	3891.5	5910.1		
+können		yes	core	4394.85	1553.7	4900.4	3889.3	5902.2		
 wir		yes	core	4297.94	109.7	3775.1	4820.8	6007.8		
 aus		yes	core	3912.08	4131.3	4029.2	3672.3	3795.0		
 dass		yes	core	3698.88	1282.7	4002.4	5994.7	3395.4		
@@ -109,8 +109,8 @@ frau		no	core	747.25	513.4	561.3	1002.6	933.2
 kind		no	core	727.55	412.7	669.9	948.6	785.2		
 denn		yes	core	726.98	74.3	742.9	1923.5	711.0		
 welcher		yes	core	720.35	413.6	559.1	1934.5	881.6		
-etwas		yes	core	696.76	134.4	644.6	1049.5	748.9		
 damit		yes	core	695.66	415.8	1055.8	511.0	880.3		
+etwas		yes	core	694.29	134.3	643.3	1046.6	745.3		
 nehmen		no	core	693.49	755.8	608.3	1132.9	631.1		
 selbst		yes	core	684.29	275.3	704.0	1358.9	664.5		
 zwischen		yes	core	673.31	1053.8	736.2	591.6	610.4		
@@ -121,9 +121,8 @@ bleiben		no	core	634.58	395.3	734.2	1019.0	534.9
 dabei		yes	core	622.57	461.4	994.7	398.5	783.8		
 a		no	core	619.09	1027.4	393.6	511.2	727.0		
 bereits		no	core	612.9	620.7	1053.6	186.8	605.1		
-mögen		yes	core	611.55	56.5	430.3	821.1	792.8		
 führen		no	core	611.52	807.8	647.3	568.5	575.7		
-sondern		yes	core	608.24	180.2	627.6	659.4	588.8		
+sondern		yes	core	608.01	180.0	627.5	658.2	588.5		
 wissen		no	core	603.37	95.1	532.6	1570.2	674.2		
 heute		no	core	598.41	539.0	673.4	522.0	657.8		
 einige		yes	core	594.84	438.3	661.5	574.2	615.4		
@@ -182,8 +181,8 @@ früh		no	core	402.73	401.3	404.1	405.4	255.0
 bekannt		no	core	401.06	562.2	454.1	246.5	348.1		
 tun		no	core	399.7	67.8	382.5	1015.1	416.9		
 schreiben		no	core	397.21	320.1	409.9	384.6	500.0		
-nichts		yes	core	395.1	67.0	382.8	1188.1	407.4		
 gerade		no	core	392.9	77.5	379.3	468.2	406.5		
+nichts		yes	core	390.28	64.9	377.1	1177.1	403.4		
 neben		yes	core	388.56	414.5	432.2	281.3	362.6		
 platz		no	core	387.31	744.5	453.6	225.1	321.1		
 zurück		no	core	387.29	434.1	340.5	511.4	267.2		
@@ -197,6 +196,7 @@ oktober		no	common	376.55	749.4	553.0	16.2	200.1
 suchen		no	core	375.39	79.9	264.1	486.7	636.4		
 vier		no	core	374.71	580.7	508.9	198.5	240.5		
 möglich		no	core	371.55	134.8	486.1	257.0	510.2		
+mögen		yes	core	369.4	39.4	320.0	418.8	630.5		
 erscheinen		no	core	368.8	460.7	296.0	441.6	206.9		
 arbeiten		no	core	365.56	607.8	382.8	153.4	348.3		
 gemeinsam		no	core	361.24	379.3	418.9	69.6	343.2		
@@ -293,7 +293,6 @@ wegen		yes	core	249.08	266.8	435.4	206.6	231.4
 film		no	neither	249.06	577.8	249.6	24.2	248.5		
 hand		no	core	249.0	97.4	218.3	1233.8	279.7		
 einsatz		no	common	248.24	299.8	267.3	2.9	229.2		
-paar		yes	core	248.14	94.4	235.5	260.8	346.1		
 u		no	core	247.57	616.5	175.3	178.8	316.3		
 v		no	core	247.04	305.4	165.8	188.7	314.9		
 legen		no	core	246.34	187.0	259.4	429.7	233.3		
@@ -392,6 +391,7 @@ offen		no	core	191.67	121.9	266.6	174.8	208.5
 folge		no	core	191.53	379.0	219.3	108.4	163.7		
 europäisch		no	common	191.19	186.0	244.7	41.2	196.3		
 gesellschaft		no	core	190.35	217.5	148.8	202.9	177.8		
+paar		yes	core	189.23	22.9	176.2	202.3	266.9		
 c		no	common	188.92	252.6	105.5	166.9	210.9		
 breit		no	core	188.9	213.5	124.2	205.7	172.1		
 aufgrund		yes	neither	187.91	289.1	171.1	1.0	204.7		
@@ -414,7 +414,6 @@ bauen		no	core	180.59	276.6	183.1	106.4	178.0
 verstehen		no	core	179.95	45.0	146.1	362.7	213.8		
 erwarten		no	core	178.89	29.2	316.3	173.7	184.0		
 kunst		no	core	178.79	283.9	81.0	228.2	129.4		
-gegenüber		yes	core	178.28	123.2	243.9	171.2	185.4		
 werk		no	core	177.58	405.9	125.1	218.0	137.2		
 danach		yes	core	177.29	345.7	189.5	55.5	165.0		
 meter		no	common	177.01	479.8	226.6	26.9	127.4		
@@ -427,6 +426,7 @@ sowohl		yes	core	175.16	168.6	181.7	73.2	183.5
 sache		no	core	175.0	21.5	162.2	305.2	187.8		
 wirken		no	core	174.59	221.3	177.9	146.3	171.2		
 link		no	core	174.46	143.1	211.6	106.8	205.8		
+gegenüber		yes	core	174.37	122.0	233.7	169.9	178.9		
 verbinden		no	core	174.09	189.4	158.8	128.9	208.7		
 erfahren		no	core	174.05	70.3	165.4	182.7	269.9		
 ebenso		no	core	173.63	121.3	169.5	216.2	177.7		
@@ -518,13 +518,13 @@ wien		no	common	148.99	387.1	186.9	43.6	111.1
 sozial		no	common	148.59	109.1	188.1	48.4	193.1		
 eher		no	core	148.43	67.5	236.2	80.8	216.1		
 angebot		no	common	148.33	50.8	245.8	8.4	417.3		
-trotz		yes	core	148.32	87.4	232.5	157.1	139.6		
 häufig		no	core	148.03	125.2	170.9	122.9	186.3		
 mädchen		no	core	147.88	75.3	92.5	435.2	203.2		
 mancher		yes	core	147.85	37.6	154.5	306.9	141.2		
 englisch		no	core	147.77	642.7	86.8	157.5	138.0		
 enthalten		no	core	147.51	165.1	130.0	127.3	246.0		
 teilen		no	core	147.4	77.7	249.7	121.6	173.2		
+trotz		yes	core	147.36	87.3	232.3	155.4	139.3		
 tor		no	core	147.34	202.4	220.0	92.3	86.2		
 schauen		no	common	147.26	10.3	118.2	217.5	176.3		
 titel		no	core	147.19	327.0	181.2	37.9	113.2		
@@ -563,6 +563,7 @@ sonst		no	core	137.89	21.7	126.4	383.4	149.4
 endlich		no	common	137.64	20.4	129.8	415.3	145.5		
 anschließend		no	neither	137.02	390.4	143.4	3.4	130.7		
 thomas		no	common	136.52	199.0	180.3	17.6	92.7		
+mögen/verb		no	common	136.28	17.2	110.3	402.3	162.2		
 gering		no	core	135.47	78.1	139.1	197.5	131.8		
 zehn		no	core	135.35	167.8	299.1	102.9	102.5		
 schiff		no	core	135.34	210.0	49.7	217.3	60.7		
@@ -615,7 +616,6 @@ wunsch		no	core	128.36	41.7	94.3	162.5	172.5
 mitte		no	core	128.33	258.7	138.6	118.1	101.6		
 bisher		no	core	127.93	102.4	307.3	103.9	151.9		
 beispielsweise		no	common	127.65	102.9	212.0	9.6	152.4		
-bitte		yes	common	126.88	13.5	76.8	177.0	499.7		
 köln		no	common	126.47	175.6	135.6	7.0	117.3		
 körper		no	core	126.35	53.6	84.1	215.3	168.6		
 modell		no	common	126.35	95.1	157.6	15.7	169.0		
@@ -711,6 +711,7 @@ gefallen		no	common	112.18	18.3	83.6	190.8	140.7
 durchführen		no	common	112.03	125.1	98.9	18.1	140.5		
 and		no	common	111.93	462.7	95.2	39.3	128.6		
 liebe		no	core	111.8	76.5	82.2	425.7	141.4		
+bitte		yes	common	111.75	8.6	72.4	151.1	492.3		
 bezeichnen		no	core	111.42	298.0	112.1	110.7	109.2		
 medium		no	common	111.36	81.4	157.4	6.5	141.3		
 karte		no	common	111.25	100.6	121.9	50.4	143.7		
@@ -1222,6 +1223,7 @@ hervor		no	core	65.7	73.0	58.4	135.5	29.0
 verlag		no	common	65.69	348.6	51.8	8.2	79.6		
 auftreten		no	core	65.68	61.6	69.8	45.3	71.0		
 stoßen		no	core	65.58	40.0	78.8	163.5	52.4		
+paar/noun		no	core	65.4	71.5	59.3	58.5	79.2		
 flughafen		no	neither	65.29	65.0	70.9	1.4	65.5		
 ständig		no	common	65.11	47.1	83.2	14.1	98.2		
 spitze		no	core	65.05	56.0	70.6	117.8	59.5		
@@ -2503,7 +2505,6 @@ versorgung		no	neither	29.31	23.0	43.2	2.4	35.6
 unterbringen		no	common	29.29	35.7	34.3	14.0	24.3		
 unzählig		no	common	29.28	4.6	28.0	30.5	33.6		
 hinweg		no	common	29.26	12.8	33.4	55.3	25.1		
-mithilfe		yes	neither	29.24	24.3	36.5	0.4	34.1		
 täter		no	common	29.24	21.2	98.0	5.6	37.3		
 steil		no	common	29.23	33.8	15.4	48.4	24.7		
 unterrichten		no	common	29.22	88.4	16.9	33.9	24.5		
@@ -2625,6 +2626,7 @@ bern		no	neither	27.71	75.7	28.4	2.9	27.0
 entlassen		no	common	27.69	58.2	25.7	29.7	12.3		
 route		no	neither	27.68	55.4	19.0	1.3	36.4		
 dreimal		no	common	27.67	35.2	23.0	32.4	14.2		
+mithilfe		yes	neither	27.66	23.6	35.7	0.4	31.7		
 schönheit		no	common	27.66	11.6	17.6	139.3	37.7		
 werkstatt		no	common	27.66	39.5	23.0	17.9	32.3		
 ausgeben		no	common	27.65	9.9	38.6	19.4	35.8		
@@ -2701,9 +2703,7 @@ workshop		no	neither	26.54	15.2	37.9	0.0	61.4
 doktor		no	common	26.53	44.4	4.7	115.9	8.7		
 hütte		no	common	26.53	29.5	13.4	75.9	23.6		
 datum		no	common	26.52	35.4	17.6	7.7	53.0		
-samt		yes	core	26.52	17.2	39.0	27.3	25.7		
 zugriff		no	neither	26.51	7.9	45.1	1.0	60.2		
-gen		yes	common	26.5	26.9	17.1	73.3	26.0		
 virtuell		no	neither	26.49	11.7	51.8	1.9	41.2		
 tanz		no	core	26.47	25.1	23.1	43.2	27.8		
 deutschsprachig		no	neither	26.46	67.1	22.8	0.0	30.1		
@@ -3035,6 +3035,7 @@ vorherig		no	common	22.98	24.7	21.2	2.5	47.0
 rauchen		no	common	22.95	5.2	16.5	40.0	29.4		
 me		no	common	22.91	61.4	25.3	16.6	20.5		
 relevant		no	neither	22.91	10.8	35.0	0.3	49.3		
+samt		yes	core	22.91	16.7	38.4	22.3	23.5		
 wagner		no	common	22.89	42.6	29.2	16.6	12.9		
 wirklichkeit		no	common	22.88	10.8	20.3	94.5	25.4		
 inhaltlich		no	neither	22.86	15.7	30.0	3.5	31.3		
@@ -3503,7 +3504,6 @@ ensemble		no	neither	19.01	57.0	20.9	0.4	17.1
 feature		no	neither	18.99	7.9	51.5	0.0	30.0		
 belohnen		no	common	18.98	4.0	27.4	19.8	18.1		
 er-jahr		no	neither	18.98	96.7	26.0	0.0	12.0		
-jenseits		yes	core	18.98	15.0	19.2	41.2	18.7		
 rezept		no	common	18.98	8.7	29.2	4.0	82.0		
 sachsen-anhalt		no	neither	18.98	57.6	15.1	0.0	22.8		
 level		no	neither	18.97	11.8	36.6	1.6	26.1		
@@ -3794,6 +3794,7 @@ friedhof		no	common	17.15	103.4	14.6	7.8	19.7
 schonen		no	common	17.15	3.3	14.1	27.9	20.2		
 biologisch		no	common	17.13	16.0	18.3	5.5	27.8		
 erringen		no	common	17.13	57.0	10.6	23.6	7.5		
+gen		yes	common	17.13	16.0	7.4	73.3	18.2		
 wandeln		no	common	17.13	9.1	16.7	64.4	17.5		
 zone		no	common	17.13	25.0	16.5	15.3	17.7		
 übel		no	common	17.13	2.8	15.9	89.8	18.4		
@@ -3914,6 +3915,7 @@ aufbewahren		no	common	16.45	16.6	6.6	17.6	16.3
 isbn		no	neither	16.45	805.4	11.0	0.0	21.9		
 klavier		no	common	16.44	75.6	13.2	14.9	17.9		
 belgisch		no	common	16.43	67.2	24.2	4.3	8.6		
+jenseits		yes	core	16.43	13.2	17.2	35.3	15.6		
 kurt		no	neither	16.43	57.6	17.8	13.5	15.1		
 logisch		no	common	16.43	2.7	16.3	27.6	16.5		
 sultan		no	neither	16.43	29.5	1.5	35.0	3.3		
@@ -4155,6 +4157,7 @@ bemühung		no	core	15.16	11.4	17.9	20.1	12.4
 fungieren		no	neither	15.16	76.8	18.4	1.5	11.9		
 weigern		no	common	15.16	14.7	15.6	23.5	10.4		
 magisch		no	common	15.15	11.2	15.3	15.0	25.9		
+verdächtig		no	common	15.14	6.4	41.1	20.4	9.9		
 assistent		no	neither	15.13	60.4	20.5	1.9	9.7		
 busch		no	common	15.13	17.7	10.5	41.1	12.5		
 dänisch		no	common	15.13	89.4	15.1	12.0	15.2		
@@ -5278,6 +5281,7 @@ behauptung		no	common	11.15	4.7	10.8	27.5	11.5
 chart		no	neither	11.15	26.2	9.8	1.3	12.5		
 preisträger		no	neither	11.15	14.5	17.4	0.0	7.8		
 depression		no	neither	11.14	6.5	16.6	2.0	15.8		
+verbündeter		no	common	11.14	13.0	18.9	9.3	7.2		
 wolfsburg		no	neither	11.14	9.7	47.1	0.0	12.5		
 nachkommen		no	common	11.13	4.0	10.9	13.0	11.3		
 sack		no	common	11.13	9.0	11.8	36.7	10.4		
@@ -5613,7 +5617,6 @@ kleinigkeit		no	neither	10.25	0.8	9.1	19.9	11.4
 now		no	neither	10.25	12.5	13.5	1.3	8.0		
 vermarkten		no	neither	10.25	14.4	11.8	0.0	8.7		
 rutschen		no	common	10.24	4.0	18.6	9.8	10.7		
-verdächtig		no	common	10.24	2.9	17.6	15.4	5.0		
 bauernhof		no	common	10.23	16.4	8.3	2.9	12.1		
 ergehen		no	common	10.23	5.6	9.4	36.7	11.1		
 hagen		no	neither	10.23	33.3	10.7	5.6	9.8		
@@ -6157,6 +6160,7 @@ anschaulich		no	common	9.03	2.4	9.0	9.1	11.1
 ausschreibung		no	neither	9.03	6.0	16.5	0.7	12.1		
 beachtung		no	core	9.03	9.0	8.4	9.0	13.7		
 bekennen		no	common	9.03	3.6	10.2	25.2	7.9		
+gen/noun		no	neither	9.03	12.3	9.9	0.0	8.2		
 gulden		no	neither	9.03	19.5	0.7	17.3	0.7		
 kamerad		no	common	9.03	6.1	9.2	58.8	8.9		
 luftangriff		no	neither	9.03	15.5	27.0	0.0	2.5		
@@ -6246,7 +6250,6 @@ alliance		no	neither	8.82	10.8	10.9	0.6	6.8
 auflisten		no	neither	8.82	11.3	6.4	0.5	16.4		
 hinnehmen		no	common	8.82	5.4	22.1	9.0	8.6		
 schottisch		no	common	8.82	78.3	6.2	11.5	5.3		
-verdächtigen		no	common	8.82	9.3	40.5	7.2	8.3		
 enterprise		no	neither	8.81	7.4	12.2	1.1	10.2		
 rapper		no	neither	8.81	24.4	13.9	0.0	3.7		
 sparte		no	common	8.81	7.5	16.3	3.5	10.1		
@@ -6310,7 +6313,6 @@ distanzieren		no	neither	8.71	5.2	12.3	0.0	14.1
 nebeneinander		no	common	8.71	7.8	7.8	25.1	9.6		
 rasant		no	neither	8.71	3.6	23.4	0.0	13.8		
 romanisch		no	neither	8.71	35.6	1.1	11.7	5.7		
-verbündeter		no	common	8.71	10.1	17.2	7.3	6.4		
 dieb		no	common	8.7	4.9	10.1	28.5	7.3		
 einfangen		no	common	8.7	3.6	12.1	8.9	8.5		
 gesellschafter		no	common	8.7	10.4	8.6	3.5	8.8		
@@ -8058,6 +8060,7 @@ schwanger		no	common	6.19	4.4	7.8	4.6	15.2
 schwiegersohn		no	common	6.19	9.6	2.8	11.9	1.8		
 verfall		no	common	6.19	6.5	5.9	10.7	3.5		
 aufarbeitung		no	neither	6.18	5.7	7.6	0.0	6.6		
+bitte/noun		no	common	6.18	4.9	4.4	25.9	7.4		
 dürr		no	common	6.18	2.9	9.4	22.8	2.9		
 eck		no	neither	6.18	5.4	7.7	2.6	7.0		
 faszination		no	neither	6.18	3.0	9.7	0.4	9.4		
@@ -9295,6 +9298,7 @@ bizarr		no	common	5.07	2.7	6.5	3.6	8.0
 einlass		no	neither	5.07	1.3	10.7	4.1	6.0		
 erzgebirge		no	neither	5.07	8.9	2.1	6.1	4.0		
 halbwegs		no	neither	5.07	1.0	6.8	3.4	7.8		
+können/noun		no	neither	5.07	1.6	9.7	2.2	7.9		
 lawrence		no	neither	5.07	22.6	5.8	4.4	2.7		
 zusammenbruch		no	common	5.07	9.7	5.3	4.9	4.5		
 anlaufstelle		no	neither	5.06	1.5	8.6	0.0	8.8		
@@ -9653,6 +9657,7 @@ leine		no	common	4.83	4.1	4.5	5.2	7.6
 makler		no	neither	4.83	0.5	9.7	1.3	8.4		
 neuzeit		no	common	4.83	19.6	2.8	5.3	4.4		
 neuzugang		no	neither	4.83	3.4	28.9	0.0	6.3		
+nichts/noun		no	neither	4.83	2.1	5.7	11.0	3.9		
 niere		no	neither	4.83	2.7	7.0	2.4	12.6		
 rausch		no	common	4.83	4.0	5.7	23.9	3.6		
 serbisch		no	neither	4.83	22.9	5.0	2.4	4.6		
@@ -9971,6 +9976,7 @@ umsteigen		no	neither	4.63	2.3	9.6	0.9	7.0
 unbequem		no	neither	4.63	0.8	4.7	10.3	4.6		
 unverbindlich		no	neither	4.63	0.7	8.6	0.6	36.9		
 vera		no	neither	4.63	15.8	4.9	1.0	4.3		
+verdächtigen		no	neither	4.63	5.8	17.0	2.2	3.4		
 vermeidung		no	common	4.63	3.2	5.0	4.3	8.3		
 versöhnung		no	common	4.63	2.9	6.0	10.7	3.2		
 vollständigkeit		no	neither	4.63	6.4	2.7	2.9	18.3		
@@ -10315,7 +10321,6 @@ olympiasieger		no	neither	4.4	26.2	7.7	0.0	1.1
 palästinensisch		no	neither	4.4	8.1	3.6	0.0	5.2		
 planer		no	neither	4.4	2.7	6.8	0.0	6.1		
 tüv		no	neither	4.4	0.7	8.2	0.0	14.1		
-verbünden		no	common	4.4	5.7	4.7	4.1	2.2		
 volleyball		no	neither	4.4	12.8	3.7	0.0	5.1		
 weltall		no	common	4.4	2.3	5.7	11.4	3.1		
 impfung		no	neither	4.39	1.3	6.2	2.6	7.1		
@@ -11208,6 +11213,7 @@ bauart		no	common	3.91	7.9	2.0	3.5	4.3
 chefin		no	neither	3.91	3.2	10.4	0.0	4.6		
 einstürzen		no	common	3.91	4.4	4.9	3.4	3.1		
 enzym		no	neither	3.91	4.6	3.2	0.4	5.3		
+gegenüber/noun		no	neither	3.91	1.2	10.3	1.3	6.5		
 gleichgesinnt		no	neither	3.91	2.8	5.0	1.5	7.4		
 hoffenheim		no	neither	3.91	3.2	20.4	0.0	4.6		
 kranz		no	common	3.91	4.3	3.5	37.4	3.3		
@@ -15107,6 +15113,7 @@ gabi		no	neither	2.55	2.2	3.9	0.8	2.9
 heiland		no	neither	2.55	2.3	0.4	16.7	2.8		
 hinterrad		no	neither	2.55	3.6	2.8	0.7	2.3		
 insolvenzverfahren		no	neither	2.55	1.8	3.4	0.0	3.7		
+jenseits/noun		no	neither	2.55	1.8	2.0	6.0	3.1		
 kenny		no	neither	2.55	7.1	2.9	0.0	2.2		
 klamotte		no	neither	2.55	0.5	4.7	0.0	7.3		
 körpergröße		no	neither	2.55	2.2	2.9	0.0	3.4		
@@ -15359,6 +15366,7 @@ tierversuch		no	neither	2.5	1.9	4.0	0.0	3.1
 tours		no	neither	2.5	8.2	2.3	1.7	2.7		
 umfallen		no	neither	2.5	1.4	2.9	4.9	2.1		
 umstürzen		no	neither	2.5	1.4	2.9	5.6	2.1		
+verbünden		no	common	2.5	2.8	3.0	2.2	1.4		
 verengen		no	common	2.5	2.6	1.7	3.2	2.4		
 verfassungsrechtlich		no	neither	2.5	1.5	3.5	0.0	4.2		
 verkaufszahl		no	neither	2.5	2.8	10.3	0.0	2.2		
@@ -17194,6 +17202,7 @@ aufbewahrung		no	neither	2.12	2.1	1.5	2.1	13.2
 ausrücken		no	neither	2.12	0.3	4.8	2.6	1.6		
 erfragen		no	neither	2.12	0.3	1.9	2.4	6.6		
 erlanger		no	neither	2.12	4.6	3.1	1.1	0.8		
+etwas/noun		no	neither	2.12	0.0	1.4	2.9	3.6		
 gebäck		no	neither	2.12	1.0	2.4	1.9	4.6		
 geschlossenheit		no	neither	2.12	0.3	2.9	2.7	1.5		
 gin		no	neither	2.12	1.1	3.1	1.2	8.5		
@@ -22553,6 +22562,7 @@ robotik		no	neither	1.43	1.1	2.1	0.0	1.7
 rothenburg		no	neither	1.43	5.3	1.2	0.6	1.6		
 rudy		no	neither	1.43	2.2	2.4	0.0	0.6		
 sammy		no	neither	1.43	3.3	1.9	0.0	0.9		
+samt/noun		no	neither	1.43	0.5	0.7	5.0	2.2		
 sax		no	neither	1.43	3.5	1.4	0.0	1.5		
 schiedsgericht		no	neither	1.43	1.0	5.9	1.1	1.8		
 schiefgehen		no	neither	1.43	0.5	2.9	0.0	2.3		
@@ -28511,6 +28521,7 @@ schwermetall		no	neither	1.0	0.8	1.2	0.0	3.2
 schänden		no	neither	1.0	1.2	0.5	7.4	0.8		
 schätzchen		no	neither	1.0	0.0	1.0	1.9	1.0		
 scream		no	neither	1.0	2.9	1.7	0.0	0.3		
+sein/noun		no	neither	1.0	0.0	0.3	5.5	1.7		
 serra		no	neither	1.0	4.0	0.6	0.0	1.4		
 setzung		no	neither	1.0	1.5	0.5	0.5	7.2		
 sfb		no	neither	1.0	2.5	1.0	0.0	1.0		
@@ -35188,6 +35199,7 @@ ministrant		no	cannot tell	0.73	0.6	0.9	0.3	0.9
 mischen chor	gemischten chor	no	neither	0.73	8.7	0.6	0.1	0.9		
 mitbruder		no	cannot tell	0.73	1.5	0.0	1.6	0.0		
 mitfühlend		no	cannot tell	0.73	0.4	0.6	0.9	0.9		
+mithilfe/noun		no	neither	0.73	0.7	0.8	0.0	2.4		
 mitschreiben		no	cannot tell	0.73	0.6	0.9	0.0	0.9		
 mo-mo		no	neither	0.73	1.0	0.5	0.0	1.6		
 modetrend		no	neither	0.73	0.0	1.5	0.0	1.7		
@@ -41022,7 +41034,6 @@ einsendeschluss		no	neither	0.57	0.0	2.2	0.0	1.1
 forsa		no	cannot tell	0.57	0.0	1.6	0.0	1.1		
 frauenwahlrecht		no	neither	0.57	10.3	0.0	0.0	1.1		
 gemeindeordnung		no	neither	0.57	0.7	0.4	0.4	1.6		
-gens		no	neither	0.57	2.2	0.0	0.4	0.7		
 geschäftszeit		no	neither	0.57	0.0	0.7	0.4	2.4		
 glücklos		no	neither	0.57	0.4	2.0	0.4	0.7		
 gruppenraum		no	cannot tell	0.57	0.0	1.2	0.0	1.1		

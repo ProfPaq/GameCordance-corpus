@@ -1,4 +1,4 @@
-# General corpus tables (trial, twelfth build, 28 December 2026)
+# General corpus tables (trial, thirteenth build, 28 December 2026)
 
 Word counts from general text in Japanese, English, French and German, as the reference for keyness against general language. Trial build; nothing on the wiki rests on it yet. How it is built, and from which sources: `tools/general_corpus/README.md`. The source text itself is not in this repository.
 
@@ -9,7 +9,7 @@ Word counts from general text in Japanese, English, French and German, as the re
 - `examples_<language>.tsv.gz`: up to two sentences per source for each word, for checking a count by reading. The sentence is given for the encyclopedia (Wikipedia, CC BY-SA; the article title is in `credit`) and for books (Aozora Bunko works whose copyright flag is "none"; Project Gutenberg). For news and web only the file, the row or line range and the sentence number are given, not the text.
 - `pairs_<language>.tsv`: the pairs counted as one word, with the joining round that added them. They are written in the forms of the build that found them; the build puts them under today's forms.
 - `two_form_candidates.tsv`: 272 frequent spellings with two dictionary forms that the eleventh build found (English *shot*, French *presse*, German *Dichter*). `decided_in_the_sentence`: the twelfth build decides 202 of them by the words beside them; the other 70 count under one form, given in `counts_as`. `evidence` says how the share of the other form was found: lines read, the word before it (French), or its capital (German). The German rows were not read one by one. `meaning`: whether the two words mean the same (`same`: they can stay under one form), something different (`different`: they must be separated), or partly both (`both`); judged by Claude, `meaning_from` says on what.
-- `forms_differing_from_games.tsv`: the 163 word forms that count under another word here than in the game text (branch `pokecorpus-base`, commit cfba02e), with the uses on both sides. Mostly abbreviations of game terms (*att*, *lv*) and words that the game text should file as here (*usa* under *user*).
+- `forms_differing_from_games.tsv`: the 164 word forms that count under another word here than in the game text (branch `pokecorpus-base`, commit 4d73a73), with the uses on both sides. Mostly abbreviations of game terms (*att*, *lv*) and words found in the game text only in lines of another language (*usa*, *dice*), which its analysis leaves out.
 
 ## How words are counted
 
@@ -18,7 +18,8 @@ Japanese: `tokens_ja()` in `tools/keyness/freq.py` (UniDic dictionary forms, run
 English, French, German: `tools/keyness/sentence_forms.py` reads whole sentences.
 
 - One agreed dictionary form per spelling, for general text and game text alike: `tools/keyness/word_forms_<language>.tsv`, looked up by `tools/keyness/forms.py`.
-- Spellings with two dictionary forms (*left*, *parti*, *Kämpfe*) by the words beside them: `tools/keyness/twoforms.py`, `french_readings.py` and `german_readings.py` with the lists in `tools/keyness/inputs/`, the rules of branch `pokecorpus-base`, commit cfba02e (17 English spellings, 2,649 French, 625 German).
+- Spellings with two dictionary forms (*left*, *parti*, *Kämpfe*) by the words beside them: `tools/keyness/twoforms.py`, `french_readings.py` and `german_readings.py` with the lists in `tools/keyness/inputs/`, the rules of branch `pokecorpus-base`, commit 4d73a73 (52 English spellings, 2,660 French, 651 German).
+- Function words that are ordinary words in some lines (*mine*, *will*, French *son*, German *Gene*): `tools/keyness/content_readings.py`, by the words beside them. The ordinary word is a row of its own, written with its part of speech (*mine/noun*, *like/verb*), and is not a function word; the plain row (*mine*) is the function word.
 - Words cut at an apostrophe under the full word (*l'* → *le*, *won't* → *will* and *t*, *aujourd'hui* whole); French verb + pronoun under both, noun + *-ci*/*-là* under the noun.
 - Abbreviations in capitals (*US*, *AIDS*) and *United*, *Vereinigte*, *Nations unies* in names apart from the words spelled like them.
 - Abbreviations with full stops and signs as in the game text: *K.O.* as *ko*, °C as *celsius*; English *Wi-Fi* as *wifi*, *e-mail* as *email*.
@@ -26,4 +27,4 @@ English, French, German: `tools/keyness/sentence_forms.py` reads whole sentences
 
 Function words: `tools/keyness/function_words.tsv`, one list per language, read by hand; one mark per spelling. Particles, auxiliaries, conjunctions, pronouns, prepositions, articles, interjections, pieces left by an apostrophe. A Japanese prefix or suffix with a meaning of its own (炎 *honō*, 店 *mise*) is not on it.
 
-Known limits: Japanese is counted by spelling, not by reading; words of another language inside a line are still in; the news and web sources hold some advertising; the neighbour rules are wrong in 8 % of the English, 2 % of the French and 2 % of the German lines read (200 each). *mine* is on the function-word list although the noun and the verb (*coal mine*, *mining*) outnumber the pronoun in general text.
+Known limits: Japanese is counted by spelling, not by reading; words of another language inside a line are still in; the news and web sources hold some advertising; the neighbour rules are wrong in 8 % of the English, 2 % of the French and 2 % of the German lines read (200 each). German *mögen/verb* (to like) also holds the older use of *mag*, *mochte* for "may".

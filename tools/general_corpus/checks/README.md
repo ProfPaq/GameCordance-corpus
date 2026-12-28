@@ -1,6 +1,6 @@
 # Checks
 
-Scripts used to test and read the eleventh and twelfth builds. Kept as they were run.
+Scripts used to test and read the eleventh to thirteenth builds. Kept as they were run.
 
 - `sample.py`: random sentences with a spelling the neighbour rules decide, for reading.
 - `short.py`: short lines for any spelling, equal numbers from the four sources.

@@ -1,6 +1,6 @@
 word	written_as	function_word	everyday_level	rate_per_million	encyclopedia	news	books	web	neighbour_flag	rate_without_flagged_pair
 the		yes	core	62427.53	70638.8	59218.3	65636.8	49419.4		
-be		yes	core	32377.26	31495.3	31964.1	36749.8	32790.4		
+be		yes	core	32349.94	31484.0	31945.4	36720.0	32754.5		
 of		yes	core	29883.94	34515.7	24438.3	35444.2	25252.2		
 and		yes	core	29010.84	28995.2	26447.4	31794.9	29026.5		
 to		yes	core	26572.15	19450.1	27571.8	26112.4	27031.9		
@@ -26,7 +26,7 @@ they		yes	core	4453.33	2214.9	4688.4	6638.5	4218.2
 his		yes	core	4441.26	5071.0	3811.5	8846.5	2744.1		
 do		yes	core	4152.46	1014.4	3720.4	4715.1	4584.6		
 not		yes	core	3579.48	1625.3	3184.4	6028.2	3974.5		
-will		yes	core	3465.67	475.1	4290.0	2912.0	4019.4		
+will		yes	core	3406.42	451.8	4268.7	2819.8	3993.1		
 but		yes	core	3371.32	1725.2	3582.5	5591.6	3160.1		
 or		yes	core	2988.57	2306.8	2401.6	3575.5	5105.7		
 all		yes	core	2643.05	1288.3	2200.5	3896.4	3085.6		
@@ -38,7 +38,7 @@ make		no	core	2330.87	1341.2	2198.6	2463.2	2581.2
 who		yes	core	2180.29	1772.9	2811.0	2587.7	1761.4		
 t		yes	core	2169.68	449.6	2460.3	1879.1	2586.3		
 more		no	core	2085.25	947.0	2222.9	1947.6	2584.0		
-up		yes	core	2024.1	1012.4	2157.5	1949.7	2098.5		
+up		yes	core	2023.77	1012.1	2157.1	1949.7	2097.9		
 there		yes	core	2006.62	1023.8	2045.1	2961.6	1968.2		
 when		yes	core	1993.77	1363.5	2018.0	2529.6	1969.5		
 if		yes	core	1983.41	413.6	1514.3	2452.5	2719.5		
@@ -46,7 +46,7 @@ time		no	core	1971.35	1669.6	2060.0	1882.8	2283.4
 out		yes	core	1957.36	794.5	2014.1	2003.8	1910.9		
 so		yes	core	1930.22	451.0	1585.0	3104.4	2275.5		
 my		yes	core	1928.01	214.5	1181.6	3032.9	2674.5		
-can		yes	core	1910.24	905.5	2061.1	1759.4	3686.3		
+can		yes	core	1900.02	900.6	2046.0	1754.0	3676.8		
 year		no	core	1890.75	2078.1	3440.6	1054.6	1703.4		
 new		no	core	1869.62	2263.9	1948.3	769.2	1791.0		
 she		yes	core	1863.65	1546.9	2180.4	3914.6	1294.7		
@@ -69,7 +69,6 @@ some		yes	core	1463.62	828.0	1315.2	1771.3	1612.0
 first		no	core	1453.91	2451.3	1728.5	1179.4	1164.8		
 work		no	core	1434.55	1323.7	1545.5	959.6	1658.7		
 use		no	core	1405.59	1711.5	1099.7	752.9	2463.2		
-like		yes	core	1398.06	444.2	1259.6	1536.5	1759.2		
 see		no	core	1349.47	559.6	1325.2	2368.7	1373.7		
 day		no	core	1326.48	743.5	1395.8	1537.4	1257.2		
 into		yes	core	1312.84	1187.0	1385.6	1739.4	1240.0		
@@ -79,6 +78,7 @@ know		no	core	1253.21	1099.0	1073.1	1972.6	1407.4
 may		yes	core	1211.44	1088.2	695.9	1334.7	1486.7		
 your		yes	core	1179.66	105.8	936.6	1422.7	5012.6		
 over		yes	core	1156.44	950.3	1456.8	1162.5	1150.4		
+like		yes	core	1145.64	408.3	1026.6	1264.7	1337.4		
 state		no	core	1137.82	1882.2	1463.6	541.8	812.0		
 find		no	core	1122.97	630.3	935.6	1310.4	1463.7		
 people		no	core	1114.84	890.1	1814.4	704.2	1339.6		
@@ -137,16 +137,15 @@ write		no	core	680.79	799.1	389.4	562.5	804.2
 late		no	core	675.74	1346.7	757.8	459.5	593.6		
 start		no	core	659.27	549.3	942.9	239.2	769.2		
 last		no	core	656.61	430.5	1365.9	720.7	592.5		
-down		yes	core	656.6	336.0	744.7	1039.0	568.5		
 tell		no	core	656.03	186.5	831.8	1014.1	480.3		
 need		no	core	651.63	201.9	963.2	340.0	1344.9		
+down		yes	core	647.29	328.9	729.1	1035.8	565.5		
 under		yes	core	641.82	823.6	596.0	687.7	481.8		
 end		no	core	637.91	716.1	714.7	555.1	561.1		
 win		no	core	637.54	978.1	1011.1	124.9	297.0		
 area		no	common	633.91	921.1	712.2	63.3	555.6		
 live		no	core	627.35	648.5	619.6	597.8	635.1		
 woman		no	core	624.83	480.8	612.2	661.8	637.4		
-own		yes	core	622.37	548.2	548.6	903.3	696.1		
 group		no	core	620.8	832.8	725.6	118.9	516.0		
 off		yes	core	611.7	369.4	867.6	623.9	599.5		
 leave		no	core	608.86	525.6	692.1	809.0	457.5		
@@ -154,8 +153,8 @@ feel		no	core	607.73	133.7	556.5	802.4	658.9
 family		no	core	605.32	657.4	752.2	302.3	553.2		
 follow		no	core	604.04	902.0	626.9	581.2	559.4		
 house		no	core	599.73	675.1	524.4	812.1	453.5		
-still		yes	core	598.1	332.7	629.6	705.4	566.6		
 name		no	core	595.49	1424.5	389.6	654.4	536.6		
+still		yes	core	595.1	330.5	627.0	682.7	563.1		
 d		yes	core	591.28	565.5	397.1	819.0	617.0		
 help		no	core	589.95	306.3	873.6	302.4	1034.1		
 open		no	core	589.12	659.8	788.8	518.5	494.6		
@@ -193,6 +192,7 @@ around		yes	core	509.77	436.9	657.1	249.3	582.7
 point		no	core	505.9	484.5	703.0	477.6	527.3		
 season		no	core	502.01	944.1	765.0	92.4	239.0		
 large		no	core	499.55	640.0	391.3	488.6	510.5		
+own		yes	core	499.31	333.4	431.4	854.7	567.2		
 four		no	core	489.76	623.7	665.6	355.8	240.6		
 order		no	core	488.37	487.7	343.5	489.0	519.0		
 small		no	core	487.54	484.0	322.5	491.1	491.1		
@@ -280,11 +280,11 @@ five		no	core	357.59	406.2	541.2	309.0	205.7
 fall		no	core	356.79	295.4	418.2	547.2	262.0		
 force		no	core	356.03	553.6	423.2	288.8	237.4		
 pay		no	core	356.01	146.2	467.3	282.3	429.7		
-might		yes	core	355.27	76.1	286.6	753.1	424.0		
 train		no	core	355.27	440.6	374.1	171.8	336.4		
 present		no	core	355.1	362.7	262.8	452.2	347.5		
 age		no	core	353.93	438.8	337.4	299.3	370.5		
 general		no	core	353.59	523.5	302.4	404.8	262.9		
+might		yes	core	353.44	75.0	284.6	742.6	422.3		
 full		no	core	352.6	263.2	331.5	373.7	441.4		
 big		no	core	350.2	219.4	645.2	211.5	481.0		
 feature		no	core	349.67	572.9	276.3	83.1	423.1		
@@ -300,7 +300,6 @@ south		no	core	342.04	937.7	454.9	193.3	229.2
 street		no	core	341.7	397.1	435.2	286.3	183.3		
 believe		no	core	340.68	155.4	376.3	400.5	305.0		
 october		no	core	340.45	509.5	399.0	72.0	281.9		
-near		yes	core	340.16	378.0	302.3	452.8	193.5		
 allow		no	core	339.73	299.4	380.0	203.5	400.0		
 design		no	core	339.48	474.5	204.4	88.0	721.5		
 art		no	core	338.69	531.7	326.1	286.6	351.3		
@@ -309,6 +308,7 @@ let		no	core	337.64	81.8	244.3	584.5	430.9
 north		no	core	337.42	849.1	467.0	207.9	192.1		
 course		no	core	335.53	171.3	286.4	477.1	384.7		
 question		no	core	334.73	92.9	327.3	342.1	436.1		
+near		yes	core	334.0	374.4	293.6	442.6	189.4		
 remain		no	core	332.99	385.5	360.0	305.9	195.6		
 half		no	core	332.73	203.1	462.4	488.5	185.6		
 release		no	core	332.15	872.0	391.4	35.6	272.9		
@@ -432,6 +432,7 @@ education		no	core	254.51	286.5	270.2	78.7	238.9
 director		no	common	254.41	355.1	368.8	15.9	153.7		
 de		no	core	253.47	761.8	119.6	331.4	175.6		
 minute		no	core	253.42	136.8	461.0	234.7	272.2		
+like/verb		no	core	252.42	36.0	233.0	271.8	421.7		
 stop		no	core	251.42	143.2	324.6	231.7	271.2		
 accord		no	core	251.25	289.5	566.4	170.9	213.0		
 share		no	core	251.07	173.8	328.3	97.1	455.0		
@@ -610,7 +611,6 @@ review		no	common	179.84	201.8	157.9	26.1	413.6
 daughter		no	core	179.71	237.6	149.7	209.7	93.3		
 teach		no	core	179.47	181.5	137.9	177.5	215.3		
 rather		yes	core	179.3	132.5	139.1	373.1	219.5		
-please		yes	common	178.96	17.9	150.0	208.0	541.7		
 photo		no	common	178.69	53.6	408.8	8.4	303.8		
 sale		no	core	177.57	114.1	241.0	45.4	362.7		
 rise		no	core	177.54	144.5	210.6	346.6	128.1		
@@ -835,7 +835,6 @@ suffer		no	core	137.25	108.3	166.2	173.8	97.6
 captain		no	core	137.2	182.2	92.2	238.3	40.3		
 demand		no	core	137.17	74.9	173.6	141.2	133.1		
 establish		no	core	136.19	379.7	125.2	110.3	147.2		
-mine		yes	core	135.91	126.2	80.4	175.8	145.6		
 sister		no	core	135.48	169.5	101.4	175.6	81.8		
 notice		no	core	135.34	38.5	102.3	183.0	168.4		
 labor		no	core	135.31	124.5	168.3	146.1	98.1		
@@ -899,9 +898,9 @@ additional		no	core	124.97	131.0	118.9	23.4	158.8
 oh		yes	core	124.95	23.2	51.2	411.5	198.7		
 executive		no	common	124.52	153.8	192.6	10.8	95.2		
 european		no	core	124.25	232.4	135.5	43.0	113.0		
-inside		yes	core	124.15	86.9	161.4	74.4	182.9		
 division		no	core	123.92	492.2	174.9	63.0	73.0		
 dance		no	core	123.78	160.6	133.9	113.2	113.7		
+inside		yes	core	123.7	86.6	160.8	73.2	181.6		
 theater		no	core	123.69	251.0	165.4	54.6	82.0		
 bar		no	core	123.68	114.5	164.2	87.9	132.9		
 h		no	core	123.64	222.0	64.6	134.3	112.9		
@@ -915,6 +914,7 @@ movement		no	core	123.26	184.7	109.6	132.1	114.4
 hotel		no	core	123.25	126.6	119.9	70.8	150.7		
 prove		no	core	123.15	85.4	134.7	194.1	111.6		
 previous		no	core	123.12	135.4	148.4	58.4	110.9		
+own/verb		no	core	123.05	214.8	117.2	48.5	128.9		
 nature		no	core	122.83	105.4	81.9	362.7	140.3		
 command		no	core	122.81	178.4	44.7	192.6	67.3		
 comment		no	core	122.57	43.8	201.3	32.2	253.2		
@@ -1366,6 +1366,7 @@ episode		no	common	78.43	270.5	42.0	13.0	114.9
 plus		yes	common	78.43	50.6	106.3	7.7	159.4		
 scale		no	core	78.43	99.2	64.1	62.3	92.8		
 jones		no	common	78.29	102.7	118.8	53.8	36.5		
+please		yes	common	78.23	9.1	86.7	69.8	486.9		
 hide		no	core	78.18	59.5	60.9	139.6	95.5		
 specific		no	common	77.98	90.7	65.3	21.4	184.0		
 inc		no	neither	77.78	95.3	60.3	7.2	105.0		
@@ -1448,6 +1449,7 @@ lawyer		no	common	72.42	67.2	84.0	40.6	77.6
 assume		no	core	72.4	64.4	37.1	80.4	83.7		
 gift		no	core	72.4	40.3	60.5	84.3	144.8		
 wine		no	core	72.27	56.3	72.0	77.8	72.5		
+mine/noun		no	core	72.22	109.3	59.0	51.1	85.4		
 path		no	core	71.95	53.5	60.7	94.1	83.2		
 tie		no	core	71.88	74.4	148.3	69.3	66.5		
 kilometer		no	neither	71.84	214.1	91.0	1.5	52.7		
@@ -1701,6 +1703,7 @@ latin		no	common	59.27	110.9	18.6	61.2	57.3
 investigation		no	core	59.19	60.0	204.4	30.7	58.4		
 observe		no	core	59.09	55.7	46.6	165.5	62.5		
 concert		no	common	59.08	112.0	73.6	15.8	44.5		
+please/verb		no	common	59.04	8.8	63.3	138.2	54.8		
 y		no	common	58.95	84.0	30.4	50.7	67.2		
 amaze		no	common	58.86	13.9	88.7	29.0	169.7		
 appoint		no	core	58.83	237.5	57.6	60.1	37.5		
@@ -2213,6 +2216,7 @@ injure		no	core	41.36	50.3	122.1	32.4	27.9
 revolution		no	core	41.34	73.4	19.1	41.9	40.7		
 honest		no	common	41.3	7.6	34.1	64.4	48.5		
 initiative		no	common	41.3	34.9	101.3	5.7	47.7		
+being/noun		no	core	41.28	20.7	26.3	63.6	56.2		
 independence		no	core	41.28	71.1	43.4	39.2	26.3		
 provision		no	core	41.23	31.5	36.3	46.2	47.4		
 upgrade		no	neither	41.17	41.0	41.3	0.0	62.7		
@@ -2230,6 +2234,7 @@ iv		no	common	40.85	59.9	7.9	91.1	21.8
 lunch		no	common	40.82	10.7	51.0	30.9	50.7		
 sam		no	common	40.82	59.0	77.2	22.3	22.7		
 aside		no	core	40.78	20.7	42.5	67.1	39.0		
+mine		yes	common	40.78	16.9	21.4	124.7	60.2		
 shirt		no	common	40.78	20.4	53.9	27.7	54.4		
 construct		no	core	40.77	115.3	31.1	34.7	46.8		
 illustrate		no	common	40.75	39.1	13.9	61.8	42.4		
@@ -2562,7 +2567,6 @@ consent		no	common	34.0	17.0	23.4	46.1	44.6
 specialist		no	common	33.99	28.7	39.3	2.7	63.1		
 exact		no	core	33.97	23.0	20.0	46.0	45.0		
 ruin		no	core	33.97	38.6	17.2	96.5	29.4		
-till		yes	core	33.97	27.4	24.3	290.6	40.5		
 brilliant		no	common	33.95	11.7	33.2	56.6	34.7		
 collaboration		no	neither	33.95	43.1	31.5	1.0	36.4		
 fence		no	common	33.95	18.9	33.2	34.7	40.9		
@@ -2588,6 +2592,7 @@ wealth		no	core	33.5	22.2	27.7	64.8	39.3
 wildlife		no	neither	33.44	45.1	41.7	1.1	25.2		
 pen		no	core	33.42	29.3	25.2	46.2	37.5		
 strategic		no	neither	33.41	30.3	36.6	2.6	39.1		
+till		yes	core	33.4	26.8	23.9	288.8	40.0		
 recognition		no	core	33.35	45.0	32.5	23.1	34.2		
 significantly		no	common	33.34	31.6	35.1	3.8	44.8		
 hip		no	common	33.32	51.4	31.2	8.0	35.5		
@@ -3197,6 +3202,7 @@ costume		no	common	24.83	24.6	21.6	25.1	65.3
 https		no	neither	24.83	23.0	26.7	1.6	102.6		
 transaction		no	common	24.81	20.4	29.2	17.0	71.6		
 equivalent		no	common	24.79	48.6	19.7	13.5	29.9		
+will/noun		no	core	24.77	23.3	21.3	92.2	26.3		
 anger		no	common	24.74	14.1	27.3	39.9	22.2		
 pile		no	common	24.74	14.9	23.5	44.0	26.0		
 beam		no	common	24.72	24.4	12.9	41.0	25.0		
@@ -4510,7 +4516,6 @@ brewery		no	neither	14.88	23.2	36.7	2.2	6.6
 cheat		no	common	14.88	7.2	16.0	13.7	26.3		
 legally		no	common	14.88	13.7	16.1	4.2	17.9		
 whoever		yes	common	14.88	3.0	13.4	16.4	17.9		
-being		no	common	14.86	9.4	7.6	33.8	20.4		
 deed		no	common	14.86	12.0	6.1	58.2	17.8		
 favorable		no	common	14.86	15.4	9.3	32.6	14.4		
 furnish		no	common	14.86	5.8	4.9	74.9	24.0		
@@ -5854,7 +5859,7 @@ abundance		no	common	9.86	6.6	7.0	19.3	12.7
 cough		no	common	9.86	3.1	9.8	13.8	10.0		
 inheritance		no	neither	9.86	11.5	2.3	13.7	8.3		
 petroleum		no	neither	9.86	11.1	15.1	2.6	8.6		
-wholly		no	common	9.86	10.2	5.1	59.1	9.6		
+wholly		no	common	9.86	10.2	5.1	59.1	9.6	encyclopedia: 102 of 203 uses stand before own/verb	7.33
 elliott		no	neither	9.85	19.3	16.3	2.1	3.5		
 paragraph		no	common	9.85	5.0	5.0	14.7	28.9		
 portable		no	common	9.85	14.2	5.5	3.0	24.9		
@@ -6900,6 +6905,7 @@ synthetic		no	neither	7.45	10.3	4.6	0.8	14.9
 td		no	neither	7.45	7.0	22.6	0.0	8.0		
 victorious		no	common	7.45	9.2	5.8	9.7	3.0		
 antibiotic		no	neither	7.43	4.1	10.8	0.0	13.8		
+can/noun		no	common	7.43	4.9	15.1	5.3	9.5		
 daddy		no	common	7.43	7.1	7.8	3.0	17.5		
 harassment		no	neither	7.43	5.9	20.2	0.0	9.0		
 ivy		no	common	7.43	8.8	7.1	7.7	4.9		
@@ -7561,6 +7567,7 @@ evangelical		no	common	6.38	14.2	2.7	4.9	7.9
 flap		no	common	6.38	5.6	2.7	8.6	7.2		
 fragile		no	common	6.38	3.0	8.2	4.6	9.1		
 loch		no	neither	6.38	9.4	3.4	10.1	2.7		
+near/verb		no	common	6.38	3.6	8.7	10.2	4.1		
 oracle		no	common	6.38	6.5	3.6	6.3	18.8		
 ping		no	neither	6.38	6.3	6.5	1.1	8.4		
 preschool		no	neither	6.38	5.6	7.2	0.0	8.7		
@@ -8688,6 +8695,7 @@ ashamed		no	neither	5.05	1.3	5.6	32.5	4.6
 booklet		no	neither	5.05	8.1	2.1	1.2	9.1		
 cupboard		no	neither	5.05	0.9	4.2	7.3	5.9		
 degradation		no	neither	5.05	5.9	1.8	7.2	4.3		
+down/verb		no	neither	5.05	7.1	15.6	3.0	3.0		
 epa		no	neither	5.05	2.4	14.2	0.0	7.8		
 footstep		no	common	5.05	3.8	5.3	20.4	4.8		
 headquarter		no	neither	5.05	19.7	4.2	0.0	5.9		
@@ -11772,6 +11780,7 @@ secretion		no	neither	3.0	3.2	0.0	2.8	4.1
 snowy		no	neither	3.0	2.8	2.2	10.3	3.3		
 spec		no	neither	3.0	3.9	2.2	0.6	13.5		
 sprain		no	neither	3.0	1.2	4.1	3.9	2.1		
+still/adjective		no	common	3.0	2.2	2.6	22.6	3.5		
 surreal		no	neither	3.0	2.6	5.9	0.0	3.5		
 tarzan		no	neither	3.0	4.7	0.0	11.6	1.3		
 theoretically		no	neither	3.0	3.0	0.8	3.0	3.9		
@@ -15599,6 +15608,7 @@ luminary		no	neither	1.83	0.7	1.2	2.5	2.5
 luster		no	neither	1.83	1.9	1.0	11.4	1.8		
 mari		no	neither	1.83	3.8	1.5	0.3	2.2		
 michelin		no	neither	1.83	1.8	3.6	0.0	1.9		
+might/noun		no	neither	1.83	1.1	2.0	10.4	1.7		
 millie		no	neither	1.83	2.7	2.5	0.0	1.2		
 minion		no	neither	1.83	2.0	1.7	1.3	2.5		
 mumble		no	neither	1.83	0.6	0.8	5.3	2.9		
@@ -22586,6 +22596,7 @@ icicle		no	neither	0.9	1.6	0.0	2.0	0.3
 ign		no	neither	0.9	3.3	0.5	0.0	1.3		
 impropriety		no	neither	0.9	0.4	1.2	2.6	0.6		
 ingersoll		no	neither	0.9	1.4	0.4	4.1	0.0		
+inside/noun		no	neither	0.9	0.3	0.6	1.2	1.4		
 integrative		no	neither	0.9	1.0	0.8	0.0	2.9		
 intercede		no	neither	0.9	0.8	0.5	2.1	1.0		
 interpolate		no	neither	0.9	1.3	0.0	1.7	0.6		
@@ -28365,6 +28376,7 @@ tew		no	cannot tell	0.58	0.6	0.6	1.1	0.0
 thame		no	neither	0.58	0.6	0.6	2.9	0.0		
 thirtieth		no	neither	0.58	0.8	0.0	2.4	0.4		
 thurman		no	cannot tell	0.58	1.2	0.9	0.0	0.3		
+till/verb		no	neither	0.58	0.7	0.4	1.8	0.5		
 tillage		no	cannot tell	0.58	0.3	0.0	1.0	0.9		
 topographic		no	neither	0.58	4.2	0.3	0.0	0.9		
 tosh		no	neither	0.58	1.7	0.8	0.3	0.3		

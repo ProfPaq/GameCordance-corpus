@@ -1,4 +1,4 @@
-"""English, French, German general corpus, twelfth build (2026-12-28): python3 build12_efd.py <en|fr|de> <encyclopedia|news|books|web>
+"""English, French, German general corpus, thirteenth build (2026-12-28, evening): python3 build13_efd.py <en|fr|de> <encyclopedia|news|books|web>
 Reads the cleaned text of clean_efd.py. Every sentence goes through tools/keyness/sentence_forms.py: one agreed dictionary form per spelling
 (word_forms_<lang>.tsv), spellings with two forms by the words beside them (twoforms.py), French verb + pronoun and noun + -ci/-là, words cut at
 an apostrophe. Flagged pairs count as one word. Then in one pass: uses per 20 and 200 chunks, neighbour pairs, example sentences, and the uses
@@ -6,7 +6,7 @@ of every word form under every dictionary form."""
 import gzip,json,collections,pickle,sys,os,re,unicodedata
 sys.path.insert(0,'/home/claude/gamecordance-corpus/tools/keyness')
 import sentence_forms as SF
-G='/home/claude/gen/'; TARGET=int(os.environ.get('TARGET',20_000_000)); NEX=2; OUT=os.environ.get('OUT','v14')
+G='/home/claude/gen/'; TARGET=int(os.environ.get('TARGET',20_000_000)); NEX=2; OUT=os.environ.get('OUT','v15')
 lang,part=sys.argv[1],sys.argv[2]
 R=SF.Reader(lang); form=R.form; read=R.read; APOS=set(SF.APOS)|{'-'}
 INV=re.compile('[\u00ad\u200b-\u200f\u2060\ufeff\u202a-\u202e\u2066-\u2069]'); COMB=re.compile('[\u0300-\u036f]'); TWOW=re.compile('(?<=[^\\W\\d_]{3})[\u200b-\u200f\u2060\ufeff]+(?=[A-ZÄÖÜ][a-zäöüß])')

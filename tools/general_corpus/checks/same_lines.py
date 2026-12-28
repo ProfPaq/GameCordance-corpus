@@ -2,7 +2,7 @@
 import sys,gzip,glob,collections,re,os
 sys.path.insert(0,'/home/claude/gamecordance-corpus/tools/keyness')
 import sentence_forms as SF, twoforms as TF
-T='/home/claude/pbdata2/build-2026-12-27/tables/'
+T='/home/claude/pbdata3/build-2026-12-27/tables/'
 CODE=re.compile(r'\[[^\]]*\]|\{[^}]*\}|\\[a-z]?')
 for l in sys.argv[1:]:
     R=SF.Reader(l); two=TF.FORMS[l]; ok=bad=t2=b2=0; X=collections.Counter(); X2=collections.Counter(); n=0; ex={}

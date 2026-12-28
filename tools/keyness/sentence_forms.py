@@ -6,7 +6,9 @@ English, French and German. Made 2026-12-27.
 
 forms.py gives every spelling its usual form. This module decides what a single spelling cannot tell:
 - spellings with two dictionary forms (left, parti, Kämpfe), by the words beside them: twoforms.py, french_readings.py and german_readings.py,
-  the rules of the PokéCorpus base (branch pokecorpus-base, commit cfba02e), with their lists in inputs/;
+  the rules of the PokéCorpus base (branch pokecorpus-base, commit 4d73a73), with their lists in inputs/;
+- function words that are ordinary words in some lines (the coal mine, the will to fight, le son d'une flûte): content_readings.py, called by
+  twoforms.py. The ordinary word is written with its part of speech (mine/noun) and is not on the function-word list;
 - the few that the base decides by the English line (lemmatize.py, byline()), here by the neighbours alone: rose; weiß, Krieg, liebe;
   aura, blanche, donna;
 - words cut at an apostrophe. French elided words count under the full word (l' le, d' de, j' je, qu' que, s'il si il); aujourd'hui,
@@ -180,7 +182,8 @@ class Reader:
                 if nxt and nxt[1] == 't':
                     out.append((NT[raw], a, b, raw, up, 'cut'))
                 else:
-                    out.append((NT_ONLY.get(raw) or form(raw), a, b, raw, up, ''))
+                    w = TF.decide('en', T, i, start) if raw in TF.FORMS['en'] else None          # a trash can
+                    out.append((w or NT_ONLY.get(raw) or form(raw), a, b, raw, up, 'two' if w else ''))
             elif raw in CLITIC:
                 cut = a > 1 and s[a - 1] in APOS and s[a - 2].isalpha()
                 out.append((CLITIC[raw] if cut else raw, a, b, raw, up, 'cut' if cut else ''))

@@ -18,12 +18,12 @@ lemma being counted separately". decide() looks at the words before and after:
 Where the line is a message of PokéCorpus, its other versions help: French, German and Japanese with left, lives and leaves (gauche, vie,
 feuille), English with gefallen and gewohnt. Everything else keeps the one dictionary form of its word form.
 The other franchises' text goes through the same rules (steps35/others.py), and so does every sentence of the general corpus from its
-eleventh build on (tools/keyness/sentence_forms.py, branch general-corpus), with the version of these rules that it had then; what has changed
-here since is put right in its counts by steps35/general_rates.py.
+eleventh build on (tools/keyness/sentence_forms.py, branch general-corpus); since its twelfth build (12-28) with these same rules. What the base has
+corrected after that is put right in its counts by steps35/general_rates.py (SINCE).
 marks() gives decide() the ends of sentences; no neighbour is looked for across one.
 The forms: inputs/two_forms.tsv (word_forms/two_forms.py says how they were found) and inputs/readings_fr.tsv (word_forms/readings_fr.py)."""
 import os, csv, re, collections
-import french_readings as FR, german_readings as GR
+import french_readings as FR, german_readings as GR, content_readings as CR
 def _s(x): return frozenset(x.split())
 # ---- English
 POSS = _s('my your his her its our their')
@@ -58,7 +58,7 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'inputs', 'tw
 EN = {'left': 'leave', 'means': 'mean', 'remains': 'remain', 'lives': 'live', 'leaves': 'leave'}      # as a verb
 EN_NOUN = {'left': 'left', 'means': 'means', 'remains': 'remains', 'lives': 'life', 'leaves': 'leaf'}
 EN2 = frozenset('thought building bit shot bound lay stranger wound bore dove halves glasses'.split())       # words beside: _en2
-FORMS = {'en': frozenset(EN) | EN2, 'fr': frozenset(TABLE['fr']) | frozenset(FR.FORMS) | frozenset(FR.RARE) | {'est', 'été'}, 'de': frozenset(TABLE['de']) | GR.FORMS}
+FORMS = {'en': frozenset(EN) | EN2 | CR.FORMS['en'], 'fr': frozenset(TABLE['fr']) | frozenset(FR.FORMS) | frozenset(FR.RARE) | {'est', 'été'} | CR.FORMS['fr'], 'de': frozenset(TABLE['de']) | GR.FORMS | CR.FORMS['de']}
 SHOWS = {'left': (r'\bgauches?\b', r'\b[Ll]ink(?:s|e|en|er|es)?\b|\b[Ll]inkshänd', r'左|ひだり'),
          'lives': (r'\bvies?\b', r'\bLebens?\b', r'命|人生|いのち|じんせい'),
          'leaves': (r'\bfeuill', r'\bBl[aä]tt|\bLaub|[a-zß]bl[aä]tt', r'葉|はっぱ|はを|リーフ')}
@@ -202,6 +202,13 @@ def decide(lang, toks, i, start=None, lines=None):
     start: the list of starts() (English, German) or of french_readings.marks() (French); lines: the message in the other languages, if there is one."""
     raw = toks[i][1]
     if raw not in FORMS.get(lang, ()): return None
+    if raw in CR.FORMS[lang]:                                          # a function word, or an ordinary one: mine, will, son, Gene
+        if lang == 'fr':
+            r = lambda j, a, b: toks[j][1] if 0 <= j < len(toks) and not (start and any(start[a:b])) else ''
+            near = (r(i - 2, i - 1, i + 1), r(i - 1, i, i + 1), r(i + 1, i + 1, i + 2), r(i + 2, i + 1, i + 3)); st = bool(start and start[i])
+        else: near = _near(toks, i, start); st = start[i] if start else i == 0
+        by = CR.decide(lang, toks, i, near, st, lines)
+        if by is not None or raw not in {'en': frozenset(EN) | EN2, 'fr': frozenset(TABLE['fr']) | frozenset(FR.FORMS) | frozenset(FR.RARE), 'de': frozenset(TABLE['de']) | GR.FORMS}[lang]: return by
     if lang == 'en':
         if raw in EN2: return _en2(raw, *_near(toks, i, start))
         return (EN_NOUN if _en(raw, toks, i, lines, start) else EN)[raw]

@@ -1,11 +1,11 @@
-"""Tables of the general corpus (twelfth build): python3 tables.py [ja en fr de]
+"""Tables of the general corpus (thirteenth build): python3 tables.py [ja en fr de]
 Per word: function word or not (tools/keyness/function_words.tsv, one mark per spelling), everyday level, general rate (highest and lowest source
 dropped, the other two averaged), rate per source, neighbour flag. A joined word with 98 % or more of its uses in one source is deleted from every
 table. English, French, German also: the uses of every word form, and of every word form under every dictionary form.
 Counts: build_efd.py (English, French, German), build_ja.py (Japanese: unchanged since the tenth build, but for the marks)."""
 import pickle,math,collections,gzip,os,csv,sys
-G=os.environ.get('GC_WORK','/home/claude/gen/'); OUT=os.environ.get('GC_OUT',G+'out14/'); NAT=['encyclopedia','news','books','web']
-BUILD={'ja':'v10','en':'v14','fr':'v14','de':'v14'}; KEY='/home/claude/gamecordance-corpus/tools/keyness/'
+G=os.environ.get('GC_WORK','/home/claude/gen/'); OUT=os.environ.get('GC_OUT',G+'out15/'); NAT=['encyclopedia','news','books','web']
+BUILD={'ja':'v10','en':'v15','fr':'v15','de':'v15'}; KEY='/home/claude/gamecordance-corpus/tools/keyness/'
 os.makedirs(OUT,exist_ok=True)
 FUNC=collections.defaultdict(set)
 for r in csv.DictReader(open(KEY+'function_words.tsv',encoding='utf8'),delimiter='\t',quoting=csv.QUOTE_NONE): FUNC[r['language']].add(r['word'])
@@ -32,7 +32,7 @@ for lang in sys.argv[1:] or ('ja','en','fr','de'):
     N={p:D[p]['n'] for p in NAT}; NN=sum(N.values())
     print(lang,'joined words',len(fz),'deleted as found in one source only',len(dele),'| uses deleted',{p:N0[p]-N[p] for p in NAT})
     old={}
-    for r in csv.DictReader(open(f'{G}out13/general_corpus_{lang}.tsv',encoding='utf8'),delimiter='\t',quoting=csv.QUOTE_NONE): old[(r['word'],r['part_of_speech']) if lang=='ja' else r['word']]=r
+    for r in csv.DictReader(open(f'{G}out14/general_corpus_{lang}.tsv',encoding='utf8'),delimiter='\t',quoting=csv.QUOTE_NONE): old[(r['word'],r['part_of_speech']) if lang=='ja' else r['word']]=r
     F=FUNC[lang]; isf=(lambda w:w[0] in F) if lang=='ja' else (lambda w:w in F)
     words=[w for w in set().union(*[set(D[p]['T20']) for p in NAT]) if sum(D[p]['U'].get(w,0) for p in NAT)>=40]
     spell=collections.Counter()

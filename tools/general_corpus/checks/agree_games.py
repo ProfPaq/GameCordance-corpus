@@ -1,4 +1,4 @@
-"""Spellings with one dictionary form that count under another word here than in the corrected game text (branch pokecorpus-base-data-2, dc77e39)"""
+"""Spellings with one dictionary form that count under another word here than in the corrected game text (branch pokecorpus-base-data-2, 8a0b59c)"""
 import pickle,collections,gzip,sys,csv
 sys.path.insert(0,'/home/claude/gamecordance-corpus/tools/keyness'); import twoforms as TF, sentence_forms as SF
 G='/home/claude/gen/'; OUT=sys.argv[1] if len(sys.argv)>1 else 'out13'
@@ -6,7 +6,7 @@ FN=collections.defaultdict(set)
 for r in csv.DictReader(open('/home/claude/gamecordance-corpus/tools/keyness/function_words.tsv'),delimiter='\t',quoting=csv.QUOTE_NONE): FN[r['language']].add(r['word'])
 rows=[]
 for l in('en','fr','de'):
-    C,_,_=pickle.load(open(f'{G}base2/{l}.pkl','rb')); B={}
+    C,_,_=pickle.load(open(f'{G}base3/{l}.pkl','rb')); B={}
     for w,d in C.items():
         if '〈' in w: continue
         for kinds in (('','elided'),('line',),('misspelling','drawn-out','hyphen','whole')):
@@ -14,7 +14,7 @@ for l in('en','fr','de'):
             for (f,x),n in d.items():
                 if f and '〈' not in f and x in kinds: m[f]+=n
             if m: B[w]=max(m,key=lambda k:(m[k],k)); break
-    pickle.dump(B,open(f'{G}base2/B_{l}.pkl','wb'))
+    pickle.dump(B,open(f'{G}base3/B_{l}.pkl','wb'))
     M=pickle.load(open(f'{G}base/M_{l}.pkl','rb')); W={}
     with gzip.open(f'{G}{OUT}/word_forms_{l}.tsv.gz','rt') as f:
         next(f)

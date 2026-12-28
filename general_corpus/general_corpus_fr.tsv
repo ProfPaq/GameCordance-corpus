@@ -2,7 +2,7 @@ word	written_as	function_word	everyday_level	rate_per_million	encyclopedia	news	
 le		yes	core	87277.6	91948.0	94382.8	82607.2	80669.5		
 de		yes	core	67911.34	78281.1	70067.7	58029.6	65755.0		
 et		yes	core	23746.65	23399.8	20463.6	25101.3	24093.5		
-être		yes	core	23453.56	23893.3	23013.9	24112.5	22863.0		
+être		yes	core	23427.66	23874.5	22980.8	23988.9	22792.8		
 un		yes	core	22432.82	20583.2	22791.4	22074.3	23076.3		
 à		yes	core	19863.09	21536.3	20704.8	19021.3	18772.1		
 avoir		yes	core	16217.78	8922.2	21476.2	17834.1	14601.5		
@@ -12,7 +12,7 @@ ce		yes	core	12523.37	5257.7	12698.8	16260.7	12347.9
 que		yes	core	11784.73	5160.8	11786.4	21154.9	11783.1		
 du		yes	core	10805.66	15804.4	11661.3	7622.6	9950.0		
 il		yes	core	10464.39	11676.7	9252.1	17597.0	8252.5		
-son		yes	core	8676.38	8953.9	8398.8	12739.7	6270.6		
+son		yes	core	8624.56	8909.7	8339.4	12665.2	6198.0		
 dans		yes	core	8138.48	8930.3	8387.1	7889.9	7734.5		
 pour		yes	core	8047.56	6452.1	9563.8	6531.3	10792.4		
 qui		yes	core	7173.05	4421.4	7751.6	9390.0	6594.5		
@@ -21,12 +21,12 @@ se		yes	core	6517.96	5189.7	7152.0	11108.7	5884.0
 au		yes	core	6332.78	7973.1	6881.4	5245.3	5784.2		
 par		yes	core	5571.34	7231.8	5886.2	4937.2	5256.5		
 sur		yes	core	5442.62	4897.2	5988.0	4475.0	6753.2		
-pas		yes	core	5423.95	1238.9	5108.4	6511.4	5739.5		
+pas		yes	core	5358.03	1224.0	5045.4	6309.9	5670.7		
 je		yes	core	5108.03	147.4	2874.1	10949.1	7342.0		
 plus		yes	core	4672.81	2551.5	4650.0	5340.2	4695.6		
 tout		yes	core	4425.39	1241.2	3735.6	6509.5	5115.2		
-faire		yes	core	4347.28	2139.8	4086.1	5979.4	4608.5		
 avec		yes	core	4306.13	4499.1	4113.2	3809.1	5005.5		
+faire		yes	core	4195.13	2039.6	3927.2	5940.0	4463.1		
 vous		yes	core	3610.03	53.3	1583.0	5637.1	6404.8		
 elle		yes	core	3363.7	4086.6	2557.5	6473.5	2640.8		
 mais		yes	core	2952.03	1264.4	2868.0	4058.2	3036.1		
@@ -76,7 +76,7 @@ depuis		yes	core	891.99	923.4	1310.6	614.4	860.6
 temps		no	core	876.79	466.5	781.4	1045.5	972.1		
 ainsi		no	core	864.48	881.4	911.1	847.6	827.4		
 alors		no	core	856.1	875.7	900.2	811.2	836.5		
-sous		yes	core	855.98	1052.7	637.3	1068.3	659.3		
+sous		yes	core	853.9	1052.3	633.5	1066.3	655.5		
 vouloir		no	core	849.44	141.7	788.0	1740.3	910.8		
 peu		no	core	843.16	328.3	759.5	1318.7	926.8		
 france		no	core	835.39	1093.2	860.7	470.8	810.0		
@@ -109,11 +109,11 @@ quand		yes	core	646.52	177.2	562.3	1208.6	730.8
 puis		yes	core	646.09	1007.4	319.6	823.7	468.4		
 enfant		no	core	633.56	377.8	611.5	724.4	655.6		
 jeune		no	core	622.72	431.8	695.0	967.1	550.4		
-vers		yes	core	618.95	764.7	463.8	749.9	488.0		
 état		no	core	618.93	723.9	954.5	395.1	513.9		
 m		yes	core	616.67	427.0	696.7	1541.9	536.6		
 plusieurs		yes	core	594.39	728.2	692.5	325.9	496.3		
 lors		no	core	592.76	1220.7	751.0	102.1	434.5		
+vers		yes	core	587.05	750.4	461.3	691.2	482.9		
 point		no	core	584.12	443.3	616.0	1096.0	552.2		
 rester		no	core	577.28	310.8	661.7	638.9	515.7		
 tu		yes	core	574.48	33.1	197.8	1447.2	951.1		
@@ -232,7 +232,6 @@ début		no	core	338.93	528.9	422.8	50.9	255.1
 te		yes	core	338.9	37.8	100.0	839.8	577.8		
 cas		no	core	338.23	176.2	500.3	174.3	579.7		
 fort		no	core	337.28	228.0	355.8	702.8	318.7		
-ton		yes	core	336.21	40.0	113.6	850.0	558.8		
 afin		yes	core	335.94	259.8	412.1	166.6	477.7		
 livre		no	core	334.95	335.0	184.9	334.9	348.9		
 coup		no	core	334.26	103.4	351.8	594.6	316.7		
@@ -249,6 +248,7 @@ nombre		no	core	319.11	291.3	347.0	249.0	352.0
 mieux		no	core	317.89	57.8	281.3	437.3	354.4		
 raison		no	core	317.08	224.7	346.9	367.4	287.2		
 saison		no	core	316.56	913.4	426.1	53.9	207.0		
+ton		yes	core	312.82	33.3	85.7	740.4	539.9		
 système		no	core	310.18	288.9	331.5	97.3	398.2		
 force		no	core	307.32	268.3	346.4	386.4	215.5		
 agir		no	core	306.34	272.6	429.6	207.4	340.0		
@@ -530,6 +530,7 @@ naître		no	core	174.38	1778.9	157.7	185.2	163.5
 lettre		no	core	174.23	192.7	99.3	465.4	155.7		
 b		no	common	173.96	262.6	120.2	71.8	227.7		
 succès		no	core	173.57	196.3	198.4	150.9	115.7		
+toucher		no	core	173.14	56.5	203.3	222.9	143.0		
 nord		no	core	172.74	633.4	195.6	107.7	149.8		
 vraiment		no	common	172.71	15.5	214.9	130.5	354.9		
 objectif		no	common	172.65	106.9	281.2	6.5	238.3		
@@ -588,6 +589,7 @@ personnel		no	core	156.84	120.8	192.9	76.3	311.7
 dix		no	core	156.76	152.1	161.5	192.0	78.0		
 indiquer		no	core	156.76	118.8	417.4	112.6	194.7		
 parfois		no	core	156.65	141.1	172.2	126.7	230.6		
+fait		no	core	156.46	125.9	257.4	110.8	187.0		
 élément		no	core	156.23	154.1	158.4	61.1	178.1		
 science		no	core	156.08	262.9	119.4	162.7	149.5		
 feu		no	core	155.83	90.8	182.2	293.7	129.4		
@@ -609,7 +611,6 @@ euro		no	neither	152.75	74.7	520.8	0.8	230.8
 aider		no	core	152.28	99.1	205.5	93.1	308.7		
 préparer		no	core	151.36	67.2	159.7	144.6	158.1		
 table		no	core	150.9	50.1	91.3	211.4	210.5		
-toucher		no	core	150.53	50.3	184.0	173.7	127.4		
 signer		no	core	150.51	213.2	198.5	58.9	102.5		
 secteur		no	neither	150.48	113.2	316.2	3.0	187.7		
 difficile		no	core	150.46	67.9	210.7	130.9	170.0		
@@ -1413,8 +1414,10 @@ billet		no	common	66.22	17.7	71.0	61.4	79.2
 ferme		no	core	66.2	57.2	67.8	79.1	64.6		
 émotion		no	common	66.19	13.9	59.9	102.4	72.5		
 conscience		no	core	66.04	28.6	57.2	93.9	74.8		
+son/noun		no	core	66.02	44.2	59.4	74.5	72.6		
 tradition		no	core	66.0	71.7	67.9	43.2	64.0		
 entièrement		no	core	65.99	63.1	40.3	68.8	77.3		
+pas/noun		no	common	65.92	15.0	63.0	201.6	68.8		
 surprendre		no	common	65.92	17.9	75.3	124.9	56.5		
 annuel		no	common	65.84	61.0	86.1	12.3	70.6		
 évidemment		no	common	65.84	3.6	96.1	54.9	76.7		
@@ -1565,7 +1568,6 @@ utile		no	core	59.58	22.2	44.7	74.4	91.5
 peintre		no	common	59.49	281.6	17.9	85.3	33.6		
 foi		no	core	59.42	24.9	56.7	162.9	62.1		
 pape		no	common	59.31	88.6	42.1	76.5	22.4		
-sauf		yes	core	59.28	40.9	77.6	38.4	115.7		
 navire		no	common	59.27	181.0	23.5	90.9	27.6		
 geste		no	common	59.25	15.3	66.0	112.4	52.4		
 pilote		no	common	59.25	96.9	72.5	15.9	45.9		
@@ -1618,6 +1620,7 @@ chute		no	core	57.14	63.6	67.3	50.7	47.6
 dangereux		no	core	57.07	22.0	69.9	64.8	49.3		
 circuit		no	common	57.04	83.8	49.4	5.0	64.7		
 combien		yes	common	56.97	3.4	51.1	144.4	62.8		
+sauf		yes	core	56.95	39.7	74.2	34.8	114.7		
 unir		no	core	56.92	46.8	60.9	68.3	52.9		
 quart		no	core	56.86	54.3	59.4	65.8	28.2		
 manifestation		no	common	56.85	40.7	88.9	17.6	73.0		
@@ -1637,7 +1640,6 @@ renseignement		no	core	56.54	31.4	73.7	39.4	79.3
 coûter		no	common	56.49	13.8	74.1	64.9	48.0		
 mériter		no	common	56.49	8.0	57.4	100.6	55.6		
 vote		no	common	56.49	57.0	130.9	18.8	55.9		
-fait		no	core	56.47	25.7	98.5	71.3	41.6		
 électronique		no	neither	56.43	52.3	60.5	10.7	102.9		
 millier		no	core	56.35	30.0	106.3	36.6	76.0		
 assurance		no	common	56.3	21.1	82.8	29.8	133.2		
@@ -1779,6 +1781,7 @@ dizaine		no	common	51.8	41.8	119.7	13.0	61.8
 batterie		no	common	51.79	70.4	38.2	24.0	65.4		
 massif		no	core	51.77	67.9	49.9	25.8	53.6		
 fleuve		no	common	51.74	91.5	19.9	83.2	20.3		
+être/noun		no	common	51.63	18.8	33.0	123.6	70.2		
 financement		no	neither	51.6	34.0	113.0	0.0	69.1		
 potentiel		no	neither	51.58	38.6	87.2	2.2	64.5		
 doigt		no	common	51.56	12.0	46.2	125.0	56.9		
@@ -3152,6 +3155,7 @@ sud-ouest		no	common	23.39	133.3	32.3	6.8	14.4
 effacer		no	common	23.38	7.3	21.0	49.1	25.8		
 fusion		no	common	23.38	71.3	24.5	5.7	22.3		
 roy		no	common	23.38	38.5	17.1	29.7	11.8		
+ton/noun		no	common	23.38	6.7	27.9	109.6	18.9		
 abonner		no	common	23.37	8.9	37.8	4.9	51.3		
 diversité		no	common	23.37	18.0	28.7	8.4	39.5		
 pc		no	neither	23.37	25.3	21.4	0.4	64.7		
@@ -3849,7 +3853,6 @@ domination		no	core	17.44	17.9	14.1	21.4	17.0
 piscine		no	neither	17.44	13.9	21.0	2.0	93.5		
 bagage		no	common	17.43	5.0	15.2	19.7	21.5		
 munir		no	core	17.43	14.0	15.2	19.8	19.7		
-touchant		no	common	17.43	6.2	19.3	49.2	15.6		
 dignité		no	common	17.41	8.7	21.6	50.5	13.2		
 gars		no	common	17.41	3.1	23.9	10.9	30.8		
 segment		no	neither	17.41	44.3	19.6	0.7	15.2		
@@ -5676,6 +5679,7 @@ assiéger		no	common	9.63	10.0	9.3	19.4	4.9
 diocèse		no	common	9.63	110.8	11.3	5.3	7.9		
 martine		no	neither	9.63	11.5	13.6	0.0	7.7		
 occurrence		no	common	9.63	7.9	20.5	3.8	11.4		
+vers/noun		no	common	9.63	14.2	2.5	58.7	5.0		
 vraisemblablement		no	common	9.63	13.0	12.6	6.7	5.3		
 auvergne		no	common	9.62	15.3	2.8	6.9	12.3		
 halle		no	common	9.62	19.8	8.0	11.0	8.2		
@@ -6104,7 +6108,6 @@ tenant		no	common	8.63	15.4	11.5	5.8	5.1
 bombardier		no	neither	8.61	14.0	14.6	0.5	3.2		
 divinité		no	common	8.61	9.8	2.5	23.4	7.4		
 pharmacien		no	common	8.61	8.2	9.1	6.7	13.4		
-sucrer		no	common	8.61	7.5	9.7	5.2	23.3		
 athlétisme		no	neither	8.6	28.7	11.3	0.0	5.9		
 aval		no	common	8.6	19.8	9.9	2.5	7.3		
 bienveillant		no	common	8.6	2.2	6.8	17.3	10.4		
@@ -6309,6 +6312,7 @@ country		no	neither	8.23	22.3	8.3	0.5	8.2
 delta		no	neither	8.23	12.0	10.5	2.6	5.9		
 harmonieux		no	common	8.23	2.5	5.3	16.4	11.1		
 network		no	neither	8.23	18.6	7.4	0.5	9.1		
+sucré		no	common	8.23	7.4	9.1	4.2	22.6		
 séduisant		no	common	8.23	2.0	7.8	17.3	8.6		
 grange		no	common	8.22	10.6	3.3	9.9	6.5		
 cfa		no	neither	8.21	8.7	34.9	0.0	7.7		
@@ -11944,6 +11948,7 @@ celtique		no	neither	2.87	6.3	0.6	2.8	2.9
 lunéville		no	neither	2.87	7.0	1.0	4.7	0.5		
 plaignant		no	neither	2.87	1.7	7.1	3.2	2.5		
 rouage		no	neither	2.87	0.7	4.3	2.5	3.2		
+sou/noun		no	neither	2.87	0.4	3.8	2.0	3.7		
 sèvres		no	neither	2.87	4.0	1.0	2.5	3.2		
 anodin		no	neither	2.85	0.9	7.6	1.0	4.7		
 appauvrir		no	common	2.85	1.3	3.2	3.3	2.5		
@@ -12039,7 +12044,6 @@ quo		no	neither	2.83	2.9	8.0	2.7	2.5
 rassasier		no	neither	2.83	0.3	1.4	5.9	4.2		
 rayonnant		no	common	2.83	2.8	2.0	9.6	2.9		
 ricard		no	neither	2.83	3.4	2.6	0.7	3.1		
-ruser		no	neither	2.83	1.4	2.3	17.1	3.3		
 sachet		no	neither	2.83	1.2	4.4	1.2	13.0		
 saint-siège		no	neither	2.83	10.6	2.5	3.2	2.2		
 stipuler		no	common	2.83	1.6	3.0	3.7	2.7		
@@ -13552,6 +13556,7 @@ quadruple		no	neither	2.33	2.4	3.7	2.2	1.0
 reed		no	neither	2.33	12.7	2.9	0.0	1.8		
 rothschild		no	neither	2.33	11.8	2.2	2.0	2.5		
 sanguinaire		no	neither	2.33	0.6	1.9	7.5	2.7		
+sauf/adjective		no	neither	2.33	1.2	3.5	3.6	0.9		
 scintillant		no	neither	2.33	0.5	1.5	3.1	3.2		
 scission		no	neither	2.33	7.5	2.6	0.9	2.0		
 sfax		no	neither	2.33	5.4	3.9	0.4	0.8		
@@ -16909,6 +16914,7 @@ rh		no	neither	1.58	1.0	2.2	0.0	15.3
 roche-sur-yon		no	neither	1.58	3.6	2.1	0.0	1.1		
 rosario		no	neither	1.58	6.3	2.0	0.3	1.2		
 rouer		no	neither	1.58	0.9	2.3	5.1	0.8		
+rusé		no	neither	1.58	1.0	1.2	8.3	2.0		
 rémission		no	neither	1.58	1.1	1.3	2.7	1.9		
 résurgence		no	neither	1.58	2.1	1.9	0.0	1.2		
 saboter		no	neither	1.58	1.4	3.1	0.0	1.8		
@@ -19250,6 +19256,7 @@ return		no	neither	1.25	7.6	1.2	0.3	1.3
 rincer		no	neither	1.25	0.0	1.9	0.6	7.7		
 rondeau		no	neither	1.25	3.5	1.3	1.2	0.7		
 roupie		no	neither	1.25	1.0	1.8	1.5	0.8		
+ruser		no	neither	1.25	0.4	1.2	8.7	1.3		
 récurrence		no	neither	1.25	1.8	1.2	0.0	1.3		
 sablé		no	neither	1.25	0.9	1.0	1.5	5.4		
 safe		no	neither	1.25	2.2	1.2	0.0	1.3		
@@ -27414,6 +27421,7 @@ strie		no	neither	0.65	1.5	0.0	0.4	0.9
 substantiellement		no	cannot tell	0.65	0.6	1.2	0.0	0.7		
 subtiliser		no	neither	0.65	0.5	1.5	0.7	0.5		
 successoral		no	neither	0.65	0.4	1.7	0.0	0.9		
+sucrer		no	cannot tell	0.65	0.0	0.6	1.0	0.7		
 sudbury		no	neither	0.65	4.8	0.5	0.0	0.8		
 suffoquer		no	neither	0.65	0.0	0.7	7.7	0.6		
 suie		no	neither	0.65	0.7	0.7	2.2	0.5		
