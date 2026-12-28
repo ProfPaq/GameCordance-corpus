@@ -8,7 +8,14 @@ Characteristics, from PokeAPI (the names are PokeAPI's English names):
   move descriptions: the move's damage class (physical, special, status); (new) every move counts under its current
     damage class, as every move counts under its newest type (rulebook 5.9a, 12-18); Shadow moves are left out;
   Pokédex entries: the species' colour, shape and habitat (habitat: the Pokémon of Generations 1-3, the only ones
-    PokeAPI gives one; the others are left out of the habitat comparison).
+    PokeAPI gives one; the others are left out of the habitat comparison);
+  Pokédex entries, (new, 12-28; asked for by the user) the species' egg groups. (new) A species with two counts in both,
+    as a dual type counts under both types, and a group is set against the species that are not in it. PokeAPI has
+    babies under Undiscovered; the user, 12-28: "Add babies to the egg group of their parents." So the 19 species that
+    PokeAPI marks as babies take the egg groups of the species they evolve into.
+  Pokédex entries, (new, 12-28) gender unknown or known. The user: "Can you also add a tag for gender unknown, excluding legendaries
+    and mythicals?" Legendary and Mythical species (PokeAPI's marks) are in neither group. PokeAPI does not mark Ultra Beasts or
+    most Paradox Pokémon as Legendary, so they count here.
 A group is the entries of one kind with one value (one colour, one category ...). Items are matched to PokeAPI as in
 load.py; (new) HOME's Scarlet/Violet and Legends: Z-A item descriptions also by their index (ITEMINFO_n, PokeAPI's
 Generation 9 game index). Items PokeAPI does not have (Pokopia's) have no category and are left out.
@@ -49,6 +56,15 @@ def item_id(uid, u):
     m = H9.search(uid)
     return G9.get(str(int(m.group(2)))) if m else None
 def species(s): return str(int(s.split('-')[1])) if s and s.startswith('dex-') else None
+EGGN = names('egg_group_prose.csv', 'egg_group_id'); EGG = collections.defaultdict(list)
+for r_ in csv.DictReader(open(f'{API}/pokemon_egg_groups.csv', encoding='utf-8')): EGG[r_['species_id']].append(EGGN[r_['egg_group_id']])
+_SP = list(csv.DictReader(open(f'{API}/pokemon_species.csv', encoding='utf-8')))
+for r_ in _SP:                                                         # babies: their parents' egg groups
+    if r_['is_baby'] == '1':
+        up = sorted({g for q in _SP if q['evolves_from_species_id'] == r_['id'] for g in EGG[q['id']]})
+        assert up and 'Undiscovered' not in up, r_['identifier']
+        EGG[r_['id']] = up
+GENDER = {r_['id']: 'Gender unknown' if r_['gender_rate'] == '-1' else 'Gender known' for r_ in _SP if r_['is_legendary'] == '0' and r_['is_mythical'] == '0'}
 GROUPINGS = {   # name: (kind, function(uid, user, subject) -> (unit, label) or None)
     'item category': ('item', lambda uid, u, s: (lambda i: ('item-' + i, CATN.get(ICAT.get(i))) if i and ICAT.get(i) in CATN else None)(item_id(uid, u))),
     'item pocket': ('item', lambda uid, u, s: (lambda i: ('item-' + i, POCN.get(CATP.get(ICAT.get(i)))) if i and CATP.get(ICAT.get(i)) in POCN else None)(item_id(uid, u))),
@@ -56,6 +72,8 @@ GROUPINGS = {   # name: (kind, function(uid, user, subject) -> (unit, label) or 
     'colour': ('dex', lambda uid, u, s: (u, COLN.get(SPEC.get(species(s), ('',))[0])) if species(s) and SPEC.get(species(s), ('',))[0] in COLN else None),
     'shape': ('dex', lambda uid, u, s: (u, SHAN.get(SPEC.get(species(s), ('', ''))[1])) if species(s) and SPEC.get(species(s), ('', ''))[1] in SHAN else None),
     'habitat': ('dex', lambda uid, u, s: (u, HABN.get(SPEC.get(species(s), ('', '', ''))[2])) if species(s) and SPEC.get(species(s), ('', '', ''))[2] in HABN else None),
+    'egg group': ('dex', lambda uid, u, s: (u, tuple(EGG[species(s)])) if species(s) and EGG.get(species(s)) else None),
+    'gender': ('dex', lambda uid, u, s: (u, GENDER[species(s)]) if species(s) in GENDER else None),
 }
 # ---------------- mirror groups (as rescue.py) ----------------
 M = pickle.load(gzip.open(os.path.join(OUT, 'mirrors.pkl.gz'))); CAND, WU = M['CAND'], M['WU']
@@ -119,18 +137,19 @@ class Groups:
             if k != kind: continue
             r = f(uid, u, s)
             if not r or not r[1]: continue
-            unit, lab = r
-            self.ent.append((unit, lab, frozenset(ws)))
+            unit, labs = r; labs = labs if isinstance(labs, tuple) else (labs,)     # an entry can be in two groups (egg groups)
+            self.ent.append((unit, labs, frozenset(ws)))
             if not kept: continue
-            self.uid_lab[uid] = (unit, lab, games[gi])
-            self.T[lab].update(ws); self.TG[lab][games[gi]].update(ws); self.MEM[lab][unit].update(ws)
-            for w in set(ws): self.MEME[lab][unit][w].add(uid)
+            self.uid_lab[uid] = (unit, labs, games[gi])
+            for lab in labs:
+                self.T[lab].update(ws); self.TG[lab][games[gi]].update(ws); self.MEM[lab][unit].update(ws)
+                for w in set(ws): self.MEME[lab][unit][w].add(uid)
         self.labels = sorted(self.T)
         self._k5 = {}
     def k5(self, lab):
         if lab not in self._k5:
             docs = {}
-            for unit, l, ws in self.ent: docs.setdefault((1 if l == lab else 0, unit), set()).update(ws)
+            for unit, l, ws in self.ent: docs.setdefault((1 if lab in l else 0, unit), set()).update(ws)
             self._k5[lab] = R.K5(docs); self._k5[lab].pos = {key: i for i, key in enumerate(self._k5[lab].keys)}
         return self._k5[lab]
 def k4_keys(X, kind):
@@ -223,9 +242,10 @@ for X in LANGS:
     AT = collections.defaultdict(lambda: collections.defaultdict(list))   # (characteristic, group) -> word -> uids
     WS = {uid: ws for uid, gi, k, u, s, ty, ws, kept in recs if kept}
     for gname, G in GR.items():
-        for uid, (unit, lab, g_) in G.uid_lab.items():
-            for w in set(WS[uid]):
-                if w in shortX.get((gname, lab), ()): AT[(gname, lab)][w].append((uid, unit))
+        for uid, (unit, labs, g_) in G.uid_lab.items():
+            for lab in labs:
+                for w in set(WS[uid]):
+                    if w in shortX.get((gname, lab), ()): AT[(gname, lab)][w].append((uid, unit))
     def mates_of(w):
         if X == 'ja': return [v for v in group_of(w) if v != w]
         out = set()
@@ -259,7 +279,7 @@ for X in LANGS:
                                 ul = G.uid_lab.get(uid)
                                 if not ul: continue
                                 us.add(ul[0])                     # K5: units of every group of this kind (both sides)
-                                if ul[1] == lab: cnt[uid] += n; per[t] += n   # the group's own text: the general-language test
+                                if lab in ul[1]: cnt[uid] += n; per[t] += n   # the group's own text: the general-language test
                     if us: variants.append(('full+partial', sorted(full), (cnt, us, per)))
             for cname, W, pc in variants:
                 if len(W) < 2 and not pc: continue

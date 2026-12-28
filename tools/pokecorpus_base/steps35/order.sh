@@ -10,4 +10,5 @@ for l in ja en fr de; do python3 step34.py $l; done    # steps 3 and 4
 python3 mirrors.py                # 5.1, 5.2
 python3 rescue.py                 # 5.3, 5.4 and the rare words
 python3 groupings.py              # the comparisons within each kind by other characteristics
+python3 entry_tags.py             # the tags of every Pokédex entry; the words of each tag with their entries
 python3 check35.py; python3 check_rare.py; python3 report35.py

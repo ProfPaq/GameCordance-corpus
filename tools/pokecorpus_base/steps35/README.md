@@ -16,7 +16,10 @@ Claude's own decisions are marked **(new)**; readings carried over from the tria
 | `step34.py` | 3, 4 | The runs K1, K2, L3, L4, K3, K4, L2, K5, L1, K6. |
 | `mirrors.py` | 5.1, 5.2 | Mirrors and the labels of every use. |
 | `rescue.py` | 5.3, 5.4 | Mirror groups and subject groups for the words that fell short; the rare words, tracked apart from their groups. |
-| `groupings.py` | 4.2–4.4, 5.3, 5.4 | (added 12-26) The same runs within each kind by other characteristics: item category and pocket, damage class, colour, shape, habitat (user, 12-26: "All of these please."). |
+| `groupings.py` | 4.2–4.4, 5.3, 5.4 | (added 12-26) The same runs within each kind by other characteristics: item category and pocket, damage class, colour, shape, habitat (user, 12-26: "All of these please."); since 12-28 also egg group and gender unknown/known. |
+| `entry_tags.py` | – | (added 12-28) The tags of every Pokédex entry (type, egg group, gender) and the words of each tag with the entries they rest on. |
+
+Egg groups (user, 12-28): a species with two counts in both; "Add babies to the egg group of their parents." Gender unknown (user, 12-28): "excluding legendaries and mythicals"; those are in neither group. Tags are kept apart: "They need to be distinct and individually auditable."
 
 `runs.py` holds the tests and the counts the scripts share. `check35.py` and `check_rare.py` check the results; `report35.py` prints the tables of the research doc.
 
