@@ -24,7 +24,7 @@ ebb03be8f818e7cf7204e0d284c44bd5048c67f1445ba4aa7800948d946d7a48  ./tables/Bank/
 355b7133f1e3f4eece851ea8cb2be791dd2a290ef55e1871e2ade814074c0c08  ./tables/Bank/tokens_de.tsv.gz
 b33a0674e5a8d781e7ceb5bc1ddf3b2788a56b2326ab0abbddcaf2e34ef91216  ./tables/Bank/tokens_en.tsv.gz
 6ef7f9ac5820876d6acb659041f5790f4c9fc6582d8e84d4def73c6ff4f2a12c  ./tables/Bank/tokens_fr.tsv.gz
-300d1a2a5cddfb32303989b8661264689c068e4e8f048440100dd44ab2184b68  ./tables/Bank/tokens_ja.tsv.gz
+5a90fa6bdb2efa76e0bcdd7b26a814ec0c4c8377fb61a03f58f7841056ee5dac  ./tables/Bank/tokens_ja.tsv.gz
 ae98f3f299ad010bc6e00ec3f13cc5ef1476cefb075f0ef9dd230906e03f15a3  ./tables/Bank/tokens_ko.tsv.gz
 bc69660cd301c5c6eb12e4f862e556c028249559f068650316850424cc468412  ./tables/BattleRevolution/align_en-de.tsv.gz
 daf27123dc25fe75959960b88595bffb987033b541a40059f7d1ff84137e85ed  ./tables/BattleRevolution/align_en-fr.tsv.gz
@@ -50,7 +50,7 @@ b0a1da0382ad6d14c8255465f7fd4673290fbe22da796f4a38778e20878163a3  ./tables/Black
 2bac56471f49107ea556235806c8d1dd8d54f92219fdd91ebb9e2370501d3b69  ./tables/Black2White2/tokens_de.tsv.gz
 76c6e74ca7548b212ce83ad307acca8e2b48dea775f34580a9498399fe185cc9  ./tables/Black2White2/tokens_en.tsv.gz
 8b22629a0d9947198555ed901253f214ca5228ee163a77ad2e5f6b4aadd1b394  ./tables/Black2White2/tokens_fr.tsv.gz
-25cd0f132a13b47d1a5e7a988ee46c6b0b2e19e570e691d7838968fd659725d6  ./tables/Black2White2/tokens_ja.tsv.gz
+86a156def0d0ee247076cc9c7a964a4d57a772454a95914e764b20ccf5cad2bb  ./tables/Black2White2/tokens_ja.tsv.gz
 5bf84a9608f203e7cd6720634acee8dfec53aa24a2b8aa8d1d81c7b3a78b76d8  ./tables/Black2White2/tokens_ko.tsv.gz
 e947fe221c309479961e88dee63687e503af8ceaa2980e6d603ace544a4c4e94  ./tables/BlackWhite/align_en-de.tsv.gz
 db2afbf1b26d0f904078c51b00e5bd4e9b39ee2d0f63acccce427aa1904a4dca  ./tables/BlackWhite/align_en-fr.tsv.gz
@@ -63,7 +63,7 @@ d2b8e4d5d376181466cc79e275f30414a47239b5ed2824465b8be81782c203f9  ./tables/Black
 2b38a594ae05a7dfe722e1ea614cb4c601c29bd55d5a6d55cceb73a081f15274  ./tables/BlackWhite/tokens_de.tsv.gz
 6f273ffbd1d3a0606e716fe1351c36553b79455bbd4dba9bdaa65613e198b76f  ./tables/BlackWhite/tokens_en.tsv.gz
 9d359c9539cf66abd6020ff8297806d3f5bb71936b3a896969cc6a494e3a27c9  ./tables/BlackWhite/tokens_fr.tsv.gz
-2b643f8a3f84527ff44fa278d3f8dc838b743e1df4d9d89d4e35afa84acd2db6  ./tables/BlackWhite/tokens_ja.tsv.gz
+4d99f68ad020c5e1d326cf0ab2369f175d222ae017c49d5c30b5c36202cc3628  ./tables/BlackWhite/tokens_ja.tsv.gz
 3553da661cbb5abb24aef20517f40371fb9b0bcff9678beca178326dfc323556  ./tables/BlackWhite/tokens_ko.tsv.gz
 d512a79ffc1584f6a7801bce544641203a7effd4b512a2acfb9c15bd7bcb98f2  ./tables/Box/align_en-de.tsv.gz
 2312bccfecf72873140b2789d8ea61f5562ab4d73463be0410353dc37b6af798  ./tables/Box/align_en-fr.tsv.gz
@@ -89,7 +89,7 @@ e092a43490c1d4415d445f16aff73039981d9f39c4be19522b07a4368fd23449  ./tables/Brill
 91714f8fbaccdeb76df1e9ada7d1e9e49c975f9bc6434b1a8fc43e7999fa0517  ./tables/BrilliantDiamondShiningPearl/tokens_de.tsv.gz
 286ebf57f8c9abf8cabfad1e2bb75f5cc668a4bf64625f783589eb36b72f6ee0  ./tables/BrilliantDiamondShiningPearl/tokens_en.tsv.gz
 fdcc10386ae5b919d03de9c414452acad75ed6672773da6b02588ae64c76db8f  ./tables/BrilliantDiamondShiningPearl/tokens_fr.tsv.gz
-541990b83a4be653429d53d5e73b1ee23619c9717ec9e6d64eb06ebdb6d55be5  ./tables/BrilliantDiamondShiningPearl/tokens_ja.tsv.gz
+b6309e1be0779a5edfa852be1c543128f3137a6d80fb17f4555e6ac2302f2df2  ./tables/BrilliantDiamondShiningPearl/tokens_ja.tsv.gz
 a51c82a807c816169a56de93a2b7e1ff7c6ad197a5d3a2c820891b5cb0263005  ./tables/BrilliantDiamondShiningPearl/tokens_ko.tsv.gz
 432e11a69368d8efb84fc27005960a06645f44d373af6f5d8a005b5d88cb167c  ./tables/Champions/align_en-de.tsv.gz
 528420a20312606596baf0c94ac00353f52d51d20096254673468d2f437c37ad  ./tables/Champions/align_en-fr.tsv.gz
@@ -204,9 +204,9 @@ e51db6fe59db9322e892a09f222919e9ec38add3afaff42467e0293cd2d284ea  ./tables/GoldS
 64bcff348373b1cbbc757d05d40f7d3e251a2c37e7c93706a744f7c17b5fbc17  ./tables/HOME/align_ja-ko.tsv.gz
 7e8e96c3160d89352fce74578ab30e88921608c9b35784bc6fedfe76079b364a  ./tables/HOME/messages.tsv.gz
 da053d41775e59790c838452be12ff44242a0cc7464201d94154775ea6e60b64  ./tables/HOME/tokens_de.tsv.gz
-6fde3e970c2906fd906eb81840e0ca6b8a46f6016cd6b5ad7e747e1be6b4a6b9  ./tables/HOME/tokens_en.tsv.gz
+20dd985d0f009398a307400388eef3467dcfa40095c8b4295ceed2bc112edee0  ./tables/HOME/tokens_en.tsv.gz
 139f7551d987bc4e878a4e285a7337f720ea6e8b5511c0befe84b5922947a6ea  ./tables/HOME/tokens_fr.tsv.gz
-25a08604bca3cc98c8fcfb8339d3332a5c08252756e05a0edbc91bd740eb03f3  ./tables/HOME/tokens_ja.tsv.gz
+137dea6f6f94e0ebb22ce207c2229c7a3a04176f887e6e7cd98b36a273b1f2e5  ./tables/HOME/tokens_ja.tsv.gz
 d92032af1fe2e1006cf58cf08cf81dbb0b2862db410af39fa8917478bac6446d  ./tables/HOME/tokens_ko.tsv.gz
 13b3f9af9ffb0333365c38cafeeb1542c1a049c8ce450524a0919bc5e8ef4be5  ./tables/HeartGoldSoulSilver/align_en-de.tsv.gz
 5c82fcdbf6c2893a3caa15b5981cb18dfb333d69a0a02c3222e855736e4b2345  ./tables/HeartGoldSoulSilver/align_en-fr.tsv.gz
@@ -217,7 +217,7 @@ e9caa9e77574a5390667616ce8cc067414ce3a0033a4220a54595f2571b9e584  ./tables/Heart
 a1b1e58621e6034359f8d9b2b1a3a93a50ffbd9be16ae243dc5fe6fcc9ece95c  ./tables/HeartGoldSoulSilver/align_ja-ko.tsv.gz
 894e1c5fc0ab33c7c5a31026a71b28f106b91e91b0c440b1ee3493a24d5b024a  ./tables/HeartGoldSoulSilver/messages.tsv.gz
 3091b9786db8a1acd1a1a708bc8b79071de3e337ab2ea1f32f956501d4a4ce75  ./tables/HeartGoldSoulSilver/tokens_de.tsv.gz
-5e277cd1bd0f9d375c60184954e5ed5869ff249a9f40454b037736ee68537231  ./tables/HeartGoldSoulSilver/tokens_en.tsv.gz
+0cc28f1c4cd5919fbe4b3a426dcc530686b2b4fab5fa3de0194d3c40e5fbe21a  ./tables/HeartGoldSoulSilver/tokens_en.tsv.gz
 b17d6007efa4fac174d0035eb94c3f81ca7466a9d95c284f1de3ef61ce3b0d00  ./tables/HeartGoldSoulSilver/tokens_fr.tsv.gz
 2d8537567d932d50c120c211efe48f305dbd0100673254d2e6f8cf209d953138  ./tables/HeartGoldSoulSilver/tokens_ja.tsv.gz
 f9186273d3cbb45cf39d2a0ce9f3130d7c52d87ab83601dfca5ba3596e418939  ./tables/HeartGoldSoulSilver/tokens_ko.tsv.gz
@@ -230,9 +230,9 @@ d646f3276c2da31ff55e194fcefc8ba9321c3b998da529a86a9815f1c64e1b23  ./tables/Legen
 e950f6159235a1c8f2afa66a935b16c39148d61a9cef7ed7139164cb69325e8c  ./tables/LegendsArceus/align_ja-ko.tsv.gz
 8b1d673629d4209faa593cafda07a1b32e2d7866e300c35764516d4bab79b946  ./tables/LegendsArceus/messages.tsv.gz
 bd6f112ee9f1ee0274983ad7c68afd9c4731b5588abb743ce6491aa1747a05f1  ./tables/LegendsArceus/tokens_de.tsv.gz
-84775a879880b99bcb38e23eab7028e60e80c2d06c40ed632db74dbd32740ead  ./tables/LegendsArceus/tokens_en.tsv.gz
+5b3b973b80438f5dd7f12c7ee7022fd9a922d9d941c2acce7b1e47981c6d876a  ./tables/LegendsArceus/tokens_en.tsv.gz
 3872713351ef17cc06f895611652bd7e8b15188265336528f5d9455131bf8bcd  ./tables/LegendsArceus/tokens_fr.tsv.gz
-e72e17387d34a09393ff73471f4259231c38533fbba782c2944aac82ee551536  ./tables/LegendsArceus/tokens_ja.tsv.gz
+205c83f9239c7491c2711a63ab392fb3fd5f5b17705450b6b19225f1009f8079  ./tables/LegendsArceus/tokens_ja.tsv.gz
 fe58635883a3cded78819c6ea83a706799d5694cf83ea9468bed496d8c0b304c  ./tables/LegendsArceus/tokens_ko.tsv.gz
 e81c46808ee849f9b0faa651e4c55c925b36bcb598ae74c6e9e6483eb3f81029  ./tables/LegendsZA/align_en-de.tsv.gz
 8686b729e4f339b13d8a42385a25d5b208dc589bc130d135d74c23dfd3c6d08e  ./tables/LegendsZA/align_en-fr.tsv.gz
@@ -258,7 +258,7 @@ a1972263fc8a4dfeaa2421cef913fa87b583c6cbc29d3c15f819bb5076a2fbb4  ./tables/LetsG
 52aeeb23eae4194c15277f080d6ecf51ef212860d27e914e9f0fc4e7e45ae8a6  ./tables/LetsGoPikachuLetsGoEevee/tokens_de.tsv.gz
 1907a8f99cb018df727c70bdeed120e4796f0baa2adf8a0dd68ed7a8526090bd  ./tables/LetsGoPikachuLetsGoEevee/tokens_en.tsv.gz
 ddbfcaa05f6fd57334e5fd0274078cecf67cff5e02427056ac9e2e86ccd90313  ./tables/LetsGoPikachuLetsGoEevee/tokens_fr.tsv.gz
-bff61489b3eebb17c86c896fe962f4fd60bedccc8ef24232f62d94e1bab5e017  ./tables/LetsGoPikachuLetsGoEevee/tokens_ja.tsv.gz
+581506b423929fd45fd32aba6694be11ff3b155d3f6265ae55b3baf035e32ade  ./tables/LetsGoPikachuLetsGoEevee/tokens_ja.tsv.gz
 9dba213d08e225c85ff3261a3b5cfaa9620f5802dad078f667b4b915a72d477a  ./tables/LetsGoPikachuLetsGoEevee/tokens_ko.tsv.gz
 74a1b7fc5ce18d6c7096a207a0dd80f09475a63cb468c080d37217b72c8f265f  ./tables/OmegaRubyAlphaSapphire/align_en-de.tsv.gz
 fc93e7e0a986ad2674c0d07e0f31ecdd348163ca995f4c75e372ef76a4ca430c  ./tables/OmegaRubyAlphaSapphire/align_en-fr.tsv.gz
@@ -271,7 +271,7 @@ ecb6e782b4bd7e57b7cde9a8f121e251a2bb79f4cf097b6342ecf04b6e645ab8  ./tables/Omega
 0419552884ae694ef8dc8d7d06edf9bb5b229c2399a9b8445e4ab7124f73a4a0  ./tables/OmegaRubyAlphaSapphire/tokens_de.tsv.gz
 8d600d179d04b588f5df718502dc3fc9854610e4560c974041770f893eab18a0  ./tables/OmegaRubyAlphaSapphire/tokens_en.tsv.gz
 178d6a94f0f83ec67f3f330103eba97d6f7330f1b55237690f4044dcadac9d20  ./tables/OmegaRubyAlphaSapphire/tokens_fr.tsv.gz
-707dff09b784bfe1f1af2a23c7c17278a4baf4042e645823969a651e49a12502  ./tables/OmegaRubyAlphaSapphire/tokens_ja.tsv.gz
+d4335a7019a9fafd7911f821e1ed9b21babf3b7f7a4d5fbaf952a8d334ea32c0  ./tables/OmegaRubyAlphaSapphire/tokens_ja.tsv.gz
 6356a3094839afc96c2306ac4c4a1b79a336ffd51ef02e4bf4f585aab6857b4d  ./tables/OmegaRubyAlphaSapphire/tokens_ko.tsv.gz
 9d20245f23f7ef71717ebeaeb3cb1a6157975e9ae46c9f215562b18ccbdea76d  ./tables/Platinum/align_en-de.tsv.gz
 4009558a132e179783ba233d61ad31f74f7f9a4652a4cafd4f4269f0a35791b1  ./tables/Platinum/align_en-fr.tsv.gz
@@ -282,7 +282,7 @@ ab7149011ac3435d4464834313f57a1bef07768bc723c060ea703d1a5c951af5  ./tables/Plati
 a6bbae1ca348ef856bd3355585afe660654ccb20382e5e61e8cd58eccad7d195  ./tables/Platinum/align_ja-ko.tsv.gz
 ed08c7d409f08b075fabdf9de50ba02fda8c5cd0f2e53773dc5be8a0d3e18e6e  ./tables/Platinum/messages.tsv.gz
 ba5395de465e567d5722a988da4586875fac380d3dd8a5daf39e86fa602f0671  ./tables/Platinum/tokens_de.tsv.gz
-932f714813b1d05f9887516bee087fe8a21a2d2f9466260607688b928c126a93  ./tables/Platinum/tokens_en.tsv.gz
+c16db04ee65813c00866f789c26bf93df4f7ac894562cf3dd2e7dbaddd05e257  ./tables/Platinum/tokens_en.tsv.gz
 f6db67149361751b857228431d2f6c0a20ce9ddc77f980783f576b89f1c878c9  ./tables/Platinum/tokens_fr.tsv.gz
 5470823b12933f0be9f057ef1eb3e154ef44c6065479ff21ec15270bfa2cb617  ./tables/Platinum/tokens_ja.tsv.gz
 1c25e8d930ebf373b3bbb1f3383ee52c66dce4e7410dd8676d1b3e1aad26a85e  ./tables/Platinum/tokens_ko.tsv.gz
@@ -349,7 +349,7 @@ f49dae5afb910330c08f6afd1534a106875aaa5b1789d521731665a4726565b6  ./tables/Scarl
 a05186dcbee1425b3d33941b631c52dbd4a332b907a402686576b5b24cf41eef  ./tables/ScarletViolet/tokens_de.tsv.gz
 8daede76a0cdf4cc7d39bebc4ea316c4391d29c991298ef688a6924fb03c3523  ./tables/ScarletViolet/tokens_en.tsv.gz
 dbafcc0a9c98f409ac2033e593ca63b39d2197696040f378052a39a0d9d2e471  ./tables/ScarletViolet/tokens_fr.tsv.gz
-c1c0d38acb7d656e822e4f5a4c7c9214f19a4adecdcbe65b3b4eedb1d14d9074  ./tables/ScarletViolet/tokens_ja.tsv.gz
+2b86dd8961104b399fd04ab733a5da0697bfef66b012048aae4a48d180c376ef  ./tables/ScarletViolet/tokens_ja.tsv.gz
 dba064742e1b68eddf8df73c1b09fb1c99c2ec3002ef437d772bcf41bb52a4bc  ./tables/ScarletViolet/tokens_ko.tsv.gz
 3f35c7cf1211c1e6f62f48811270a035f8bc51557725547e31caff1c9eac47c9  ./tables/Sleep/align_en-de.tsv.gz
 9e7864692b46ed44cf1d938186519f010ae2070a9e329e73cb7dbf9a03d0b3d2  ./tables/Sleep/align_en-fr.tsv.gz
@@ -362,7 +362,7 @@ ad6d09f2c50aea73e532ac8e94130d4fa819449d6e7913aaf5fe69c02aaaf38a  ./tables/Sleep
 477967534794aec87d4fc9020fe2388d14bd052485c2158bdfcca0c24710e7f6  ./tables/Sleep/tokens_de.tsv.gz
 db4b22931b11dcf6df4f63aec7e5f1917c7417cdf9d01e13a9faecf81b30061f  ./tables/Sleep/tokens_en.tsv.gz
 0f932730c8b2e8ce1e05a58e1395e22bd12dab8354721d6103e1a6c88e63e1d4  ./tables/Sleep/tokens_fr.tsv.gz
-ed5ff33f256e58b6d538d955b0203ade0eb24f2b1d7972092202d4eec6dad39a  ./tables/Sleep/tokens_ja.tsv.gz
+a624fd7cbbaa62835aefbe2c1b228ad7e912dbb227422ca1e89ac2543a332e9a  ./tables/Sleep/tokens_ja.tsv.gz
 6ebbc624e3a9b5215a6c9ce273174be0fe250bed535e8d93123fc8bc39ff2d91  ./tables/Sleep/tokens_ko.tsv.gz
 0b7a224e5f80cc28e6f8af0994b3416e08f3634c693000e6f88891bcf720035b  ./tables/Stadium/align_en-de.tsv.gz
 964b6b1115eedd9adcb3c7f3bab23d2804ad360cfe8ade8d877e2c0bcf6883bd  ./tables/Stadium/align_en-fr.tsv.gz
@@ -401,7 +401,7 @@ b1b81769429f91cb62a1cf4cd1d2b4e64385edcc3cc9b44433917ab748a15d90  ./tables/SunMo
 df6d5702926fabfaa7ea74207904684aad7f89cc6b040c41ccd974a86ec5ce42  ./tables/SunMoon/tokens_de.tsv.gz
 14ff3fce57a3a5b255f4950a993529283974ee8e5aff62f56d20ebf4aa1cff23  ./tables/SunMoon/tokens_en.tsv.gz
 a7bc6b62b047868dc5126021e112f01e177df04cffc44063924c4b2a79ec278b  ./tables/SunMoon/tokens_fr.tsv.gz
-eead5cd040ba2f7bfeedc46a416fdc946b5d9046ab2ac3c22406a38c4f2f415e  ./tables/SunMoon/tokens_ja.tsv.gz
+9c5106005a7eb3f08c284a431ebf18ea0c9e9e086b111a46b6def4d9637cf978  ./tables/SunMoon/tokens_ja.tsv.gz
 20021441b9fa1a46159104580013c8ede762a3f4089091c1c221f1b84271d350  ./tables/SunMoon/tokens_ko.tsv.gz
 30cfc51cb3984a044e6cfc2f8f693670c0a4feb1ee4072d53e0110f91a97102c  ./tables/SwordShield/align_en-de.tsv.gz
 e66ef651559a32c5c4e8639647bf82767775bc8f5ee64957386089487f5c0c27  ./tables/SwordShield/align_en-fr.tsv.gz
@@ -414,7 +414,7 @@ d40ff52c2c8dd27929ce56642460c24bf607891b6219c721629425ada819be63  ./tables/Sword
 bf0e2c843f0f226c5a8a9ce84a646d9d9779f720cddb811292b4bb910c187cfc  ./tables/SwordShield/tokens_de.tsv.gz
 be4ff6c89c9b5acafbd1f0610e3d0242761e57e0e7add71b8f3909a32fd63a6d  ./tables/SwordShield/tokens_en.tsv.gz
 3344a3f76eb22838aa45c79af264e3e94a4a270a79ea589b83b674c5a487e998  ./tables/SwordShield/tokens_fr.tsv.gz
-5133aa3d8707e7d2b9293e6ea489ddfb392c710e16c751b215d7af0a21a884ca  ./tables/SwordShield/tokens_ja.tsv.gz
+d411ca9ab4b0728128d8243c12ef926657390adaf841915cb354eea65be8139d  ./tables/SwordShield/tokens_ja.tsv.gz
 774aaa670ee90de4e252d2330b0bf822e658fc50f8066c022368c751962946e8  ./tables/SwordShield/tokens_ko.tsv.gz
 96776cdc790ad56fe9ec29d01b10bff736da3eca207c1040723c6ea8c3458530  ./tables/TCGPocket/align_en-de.tsv.gz
 c7a90919650a8c31a46a1f3f8f157d88d094cbc8878e3fec1433c6db17ec4ff2  ./tables/TCGPocket/align_en-fr.tsv.gz
@@ -453,7 +453,7 @@ d521e7cdade8b0b5e88f936cf1c14128b09ea976ee01df1c2fff2dedc8aa360a  ./tables/Ultra
 e230e49b4d2cbadac1c3042b3627fcf94667fda1181aef7d7acf3f75f8db124e  ./tables/UltraSunUltraMoon/tokens_de.tsv.gz
 e800b4a9a6f0b7e18aa9535bca92201bd085e9200dc814e32d13daafc1bea088  ./tables/UltraSunUltraMoon/tokens_en.tsv.gz
 ccc803d6f0ecc3b5db955d58fa76e04c48c32bb8cdfe5169f3aa2636b81e5c3c  ./tables/UltraSunUltraMoon/tokens_fr.tsv.gz
-20d2df361108acc175dd7223f4800f088c111778d53ba2b95a5ed1d90cae550f  ./tables/UltraSunUltraMoon/tokens_ja.tsv.gz
+117dc910dcb5db3de418d62332ade112e61bcf7cb0a71fe03a4d3f4da9d52681  ./tables/UltraSunUltraMoon/tokens_ja.tsv.gz
 7cd486464bff7978734f02ad1ddc1ed17416e8584ffda8f0757d08c9eebf082b  ./tables/UltraSunUltraMoon/tokens_ko.tsv.gz
 34d58821bb20d1d211d07c2181b85265a753dfbba03806bcafb7fa2d4ce3c3f3  ./tables/XD/align_en-de.tsv.gz
 06f934882347956a947008f406d4585299e4acd258826a2ff3ec0825a7ac88eb  ./tables/XD/align_en-fr.tsv.gz
@@ -479,7 +479,7 @@ d5524ccaba37fd54a2ff7b942e3f56f6f80159f00b879772e68191f1b701399a  ./tables/XY/al
 3afb13bd22df78350d89778f568d5f42fa4ad8fec5c13ee3b8d50d82c7d0e610  ./tables/XY/tokens_de.tsv.gz
 672a1c779bef32e1ae4e0500f84fa96ffe4c6a3919ce8d14ea749c1236bea0b9  ./tables/XY/tokens_en.tsv.gz
 f558a54f11a55e0ea5359386f33a163e6daf3169971889d73b06204dba4a4ae2  ./tables/XY/tokens_fr.tsv.gz
-33c2abf2dc0beaa16763b487166d74415e51cad86e7199bcdabaf108fd93cce2  ./tables/XY/tokens_ja.tsv.gz
+df7a2faf3739137227dbc1dd71565597ab52bcdd680d8d4c8bd041cecab8c602  ./tables/XY/tokens_ja.tsv.gz
 76fa4fbd757aed37b2df564faca2966456b2b1be63ef5b6fd3d17bb2e1bd7c2d  ./tables/XY/tokens_ko.tsv.gz
 32f77fcddcd47b1bf2e019f2a69bd1783f31e5017ad054faf11259caa5f43a28  ./tables/Yellow/align_en-de.tsv.gz
 b85f7737f550a4658bc26f4e1252c98f7132181b4d0457f937e6c977bb045a62  ./tables/Yellow/align_en-fr.tsv.gz
@@ -494,5 +494,5 @@ dff872bd449b2caea04c1e2d3fc1de03b062002e1d681b93f2e099f6f28e7581  ./tables/Yello
 03cdccc7ccae608fa345dfe2982aae592af90a6a675d695e49eecda4b86be8b1  ./tables/Yellow/tokens_fr.tsv.gz
 cf3c85d36d97623fcf6b0cfa72688b8237b6aa82b79ca7f6151b002102f0e0f5  ./tables/Yellow/tokens_ja.tsv.gz
 705126ad3641fa9fba7dc5a11df8bf15219dc342469163e608da629bf8e0152a  ./tables/Yellow/tokens_ko.tsv.gz
-2e31c605bbc9e11fe2349174ce0ec89a09e349997fd180b11680bab2d343204c  ./tables/corrections.tsv.gz
-77b19868b1d4c31ca7bd3a39e514782723ac071ffee61c1f47b7953d577ff98f  ./tables/counts.json
+e79b8aacb4dda133f7c738c93af3cc9e8c93224e42b582787a0af6bbd7324a2a  ./tables/corrections.tsv.gz
+f39c14474743928bd0fe6faa236cb05aa791b68092abc2ecbbb0845a186bb6bc  ./tables/counts.json

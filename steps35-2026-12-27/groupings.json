@@ -349,8 +349,8 @@
      "dropped by the general-language test": [
       "か",
       "何",
-      "らしい",
       "一部",
+      "らしい",
       "昔",
       "小さな"
      ],
@@ -417,8 +417,8 @@
      "dropped by the general-language test": [
       "た",
       "為る",
-      "て",
       "居る",
+      "て",
       "れる",
       "びり",
       "位"
@@ -517,8 +517,8 @@
       "仲良く",
       "育つ",
       "土",
-      "ポロック",
-      "埋める"
+      "埋める",
+      "ポロック"
      ],
      "words": 4,
      "L1": {
@@ -621,8 +621,8 @@
       "美味しい",
       "くるくる",
       "茶",
-      "回る",
       "細工",
+      "回る",
       "兎に角"
      ],
      "words": 8,
@@ -776,8 +776,8 @@
      "second list": 1,
      "dropped by the general-language test": [
       "って",
-      "スプレー",
-      "式"
+      "式",
+      "スプレー"
      ],
      "words": 7,
      "L1": {
@@ -815,8 +815,8 @@
      "dropped by the general-language test": [
       "影響",
       "あらゆる",
-      "木彫り",
-      "あしらう"
+      "あしらう",
+      "木彫り"
      ],
      "words": 14,
      "L1": {
@@ -1075,8 +1075,8 @@
      "second list": 0,
      "dropped by the general-language test": [
       "ポケモン",
-      "変わる",
       "た",
+      "変わる",
       "と",
       "入る",
       "持つ",
@@ -1192,8 +1192,8 @@
       "core": 1
      },
      "top": [
-      "嗅ぐ",
       "ミント",
+      "嗅ぐ",
       "香り",
       "上がる",
       "ポケモン",
@@ -1280,8 +1280,8 @@
       "仕舞う",
       "動く",
       "させる",
-      "半分",
       "最大",
+      "半分",
       "苦手",
       "暫し"
      ],
@@ -1355,8 +1355,8 @@
       "食卓",
       "皿",
       "使い分ける",
-      "厚手",
       "変身",
+      "厚手",
       "ボール"
      ],
      "cannot tell": 233,
@@ -1998,8 +1998,8 @@
       "特別",
       "戦う",
       "試練",
-      "押し花",
       "目的",
+      "押し花",
       "秘める",
       "侭",
       "未知"
@@ -2075,8 +2075,8 @@
       "ポイント",
       "ポケモン",
       "レベル",
-      "練り込む",
       "餅",
+      "練り込む",
       "与える",
       "木の実",
       "素早い"
@@ -2532,8 +2532,8 @@
      "top": [
       "ポケモン",
       "回復",
-      "嗅ぐ",
       "ミント",
+      "嗅ぐ",
       "ポイント",
       "上げる",
       "詰まる",
@@ -2549,7 +2549,7 @@
       "異常",
       "防御",
       "素早い",
-      "練り込む"
+      "餅"
      ],
      "cannot tell": 83,
      "4.4": {
@@ -3013,7 +3013,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 6102,
+     "cannot": 6103,
      "not": 1547,
      "locked": 10
     },
@@ -3753,7 +3753,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 6753,
+     "cannot": 6754,
      "not": 902,
      "locked": 4
     },
@@ -4751,7 +4751,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 6475,
+     "cannot": 6476,
      "not": 1182,
      "locked": 2
     },
@@ -5393,15 +5393,15 @@
     "Human-Like": 34,
     "Mineral": 41,
     "Monster": 36,
-    "Undiscovered": 123,
+    "Undiscovered": 122,
     "Water 1": 53,
     "Water 2": 21,
     "Water 3": 19
    },
    "4.2": {
     "L2": {
-     "cannot": 6326,
-     "not": 1333
+     "cannot": 6324,
+     "not": 1336
     },
     "style words": []
    },
@@ -5588,15 +5588,15 @@
     },
     "Dragon": {
      "units": 30,
-     "K5 key": 6,
+     "K5 key": 5,
      "second list": 19,
      "dropped by the general-language test": [],
-     "words": 6,
+     "words": 5,
      "L1": {
-      "cannot tell": 6
+      "cannot tell": 5
      },
      "everyday": {
-      "neither": 3,
+      "neither": 2,
       "common": 2,
       "core": 1
      },
@@ -5605,10 +5605,9 @@
       "無敵",
       "吐く",
       "襲い掛かる",
-      "塒",
       "巨大"
      ],
-     "cannot tell": 1484,
+     "cannot tell": 1486,
      "4.4": {
       "members": 30,
       "with a key word": 30,
@@ -5731,22 +5730,22 @@
     },
     "Field": {
      "units": 132,
-     "K5 key": 21,
-     "second list": 38,
+     "K5 key": 23,
+     "second list": 39,
      "dropped by the general-language test": [
       "上",
       "何の",
       "具合"
      ],
-     "words": 18,
+     "words": 20,
      "L1": {
       "spread": 6,
       "not spread": 2,
-      "cannot tell": 10
+      "cannot tell": 12
      },
      "everyday": {
       "common": 7,
-      "neither": 5,
+      "neither": 7,
       "core": 5,
       "absent": 1
      },
@@ -5758,19 +5757,21 @@
       "木の実",
       "気性",
       "鬣",
-      "立てる",
       "顔",
       "御陰",
+      "立てる",
       "大切",
+      "引っ掻く",
       "荒い",
+      "怯む",
       "伸びる",
-      "頭突き",
-      "増す",
       "燃やす",
+      "増す",
+      "頭突き",
       "リーダー",
       "走る"
      ],
-     "cannot tell": 2592,
+     "cannot tell": 2589,
      "4.4": {
       "members": 132,
       "with a key word": 129,
@@ -5800,10 +5801,10 @@
         "line-12",
         [
          "角",
-         "小さい",
-         "毒針",
-         "戦い",
-         "毒"
+         "鱗",
+         "守る",
+         "固い",
+         "子供"
         ]
        ],
        [
@@ -6134,30 +6135,31 @@
     },
     "Monster": {
      "units": 36,
-     "K5 key": 4,
-     "second list": 17,
+     "K5 key": 5,
+     "second list": 18,
      "dropped by the general-language test": [],
-     "words": 4,
+     "words": 5,
      "L1": {
       "spread": 2,
-      "cannot tell": 2
+      "cannot tell": 3
      },
      "everyday": {
-      "core": 1,
-      "neither": 2,
-      "common": 1
+      "common": 1,
+      "neither": 3,
+      "core": 1
      },
      "top": [
-      "山",
-      "鋼鉄",
       "背中",
+      "鋼鉄",
+      "山",
+      "リラックス",
       "兜"
      ],
-     "cannot tell": 1584,
+     "cannot tell": 1604,
      "4.4": {
       "members": 36,
       "with a key word": 36,
-      "avoided group words": 2,
+      "avoided group words": 1,
       "examples": [
        [
         "line-50",
@@ -6203,9 +6205,9 @@
      }
     },
     "Undiscovered": {
-     "units": 123,
+     "units": 122,
      "K5 key": 17,
-     "second list": 25,
+     "second list": 26,
      "dropped by the general-language test": [
       "言う",
       "此の",
@@ -6220,39 +6222,29 @@
      "everyday": {
       "core": 6,
       "common": 4,
-      "neither": 1,
-      "absent": 1
+      "absent": 1,
+      "neither": 1
      },
      "top": [
       "姿",
       "伝説",
       "世界",
+      "持つ",
       "力",
       "神話",
-      "持つ",
       "呼ぶ",
-      "大地",
       "能力",
-      "湧き上がる",
+      "大地",
       "別世界",
+      "湧き上がる",
       "伝わる"
      ],
-     "cannot tell": 1420,
+     "cannot tell": 1387,
      "4.4": {
-      "members": 123,
-      "with a key word": 88,
-      "avoided group words": 1,
+      "members": 122,
+      "with a key word": 86,
+      "avoided group words": 0,
       "examples": [
-       [
-        "line-12",
-        [
-         "鱗",
-         "子供",
-         "固い",
-         "覆う",
-         "守る"
-        ]
-       ],
        [
         "line-78",
         [
@@ -6279,6 +6271,16 @@
          "飛ぶ",
          "空気",
          "雪"
+        ]
+       ],
+       [
+        "line-74",
+        [
+         "伝説",
+         "鳥",
+         "雷",
+         "雷雲",
+         "ばちばち"
         ]
        ]
       ]
@@ -6534,17 +6536,17 @@
   },
   "gender": {
    "groups": 2,
-   "entries newly written": 7804,
-   "entries in all": 37171,
+   "entries newly written": 7729,
+   "entries in all": 36941,
    "units": {
     "Gender known": 396,
-    "Gender unknown": 58
+    "Gender unknown": 28
    },
    "4.2": {
     "L2": {
-     "not": 4714,
-     "cannot": 2935,
-     "locked": 10
+     "not": 4681,
+     "cannot": 2970,
+     "locked": 9
     },
     "style words": [
      "を"
@@ -6553,25 +6555,18 @@
    "4.3": {
     "Gender known": {
      "units": 396,
-     "K5 key": 2,
-     "second list": 5,
+     "K5 key": 0,
+     "second list": 2,
      "dropped by the general-language test": [],
-     "words": 2,
-     "L1": {
-      "spread": 2
-     },
-     "everyday": {
-      "common": 2
-     },
-     "top": [
-      "攻撃",
-      "尻尾"
-     ],
-     "cannot tell": 3931,
+     "words": 0,
+     "L1": {},
+     "everyday": {},
+     "top": [],
+     "cannot tell": 3933,
      "4.4": {
       "members": 396,
       "with a key word": 388,
-      "avoided group words": 3,
+      "avoided group words": 0,
       "examples": [
        [
         "line-50",
@@ -6617,38 +6612,35 @@
      }
     },
     "Gender unknown": {
-     "units": 58,
-     "K5 key": 10,
-     "second list": 31,
-     "dropped by the general-language test": [
-      "本来"
-     ],
+     "units": 28,
+     "K5 key": 9,
+     "second list": 20,
+     "dropped by the general-language test": [],
      "words": 8,
      "L1": {
-      "cannot tell": 7,
-      "not spread": 1
+      "cannot tell": 8
      },
      "everyday": {
-      "core": 2,
-      "common": 2,
+      "core": 1,
+      "common": 3,
       "neither": 3,
       "absent": 1
      },
      "top": [
       "謎",
       "宇宙",
-      "姿",
       "空中",
       "発信",
       "不可思議",
-      "コア",
-      "科学力"
+      "古代",
+      "科学力",
+      "組み替える"
      ],
-     "cannot tell": 1241,
+     "cannot tell": 1119,
      "4.4": {
-      "members": 58,
-      "with a key word": 36,
-      "avoided group words": 3,
+      "members": 28,
+      "with a key word": 26,
+      "avoided group words": 0,
       "examples": [
        [
         "line-56",
@@ -6733,16 +6725,16 @@
     "passed, a word passes alone": 23
    },
    "egg group full": {
-    "tested": 10258,
-    "passed": 106,
-    "passed, a word passes alone": 79,
-    "passed, no word passes alone": 27
+    "tested": 10254,
+    "passed": 109,
+    "passed, a word passes alone": 80,
+    "passed, no word passes alone": 29
    },
    "gender full": {
-    "tested": 2222,
-    "passed": 9,
-    "passed, a word passes alone": 5,
-    "passed, no word passes alone": 4
+    "tested": 2178,
+    "passed": 6,
+    "passed, no word passes alone": 1,
+    "passed, a word passes alone": 5
    }
   },
   "5.4": {
@@ -6771,7 +6763,7 @@
     "passed": 3
    },
    "egg group": {
-    "tested": 646,
+    "tested": 647,
     "passed": 3
    },
    "gender": {
@@ -6951,13 +6943,13 @@
      },
      "everyday": {
       "core": 9,
-      "neither": 2,
-      "common": 2
+      "common": 2,
+      "neither": 2
      },
      "top": [
       "print",
-      "stationery",
       "delivery",
+      "stationery",
       "feature",
       "let",
       "hold",
@@ -7331,15 +7323,15 @@
      "dropped by the general-language test": [
       "grow",
       "ingredient",
-      "consume",
       "point",
+      "consume",
       "poffin",
       "feed",
       "lose",
-      "plant",
-      "pokéblock",
+      "loamy",
       "soil",
-      "loamy"
+      "pokéblock",
+      "plant"
      ],
      "words": 6,
      "L1": {
@@ -7446,8 +7438,8 @@
       "around",
       "exceptionally",
       "happily",
-      "shape",
       "delicious",
+      "shape",
       "spin",
       "tea"
      ],
@@ -7671,10 +7663,10 @@
       "weather",
       "terrain",
       "mask",
-      "wield",
-      "adorn",
-      "wooden",
       "carve",
+      "wield",
+      "wooden",
+      "adorn",
       "persist"
      ],
      "words": 9,
@@ -8265,8 +8257,8 @@
       "flavor",
       "feed",
       "half",
-      "briefly",
-      "pause"
+      "pause",
+      "briefly"
      ],
      "words": 7,
      "L1": {
@@ -8331,8 +8323,8 @@
       "popular",
       "dish",
       "table",
-      "plenty",
       "mood",
+      "plenty",
       "light",
       "fabric",
       "plaid",
@@ -8358,8 +8350,8 @@
      "second list": 0,
      "dropped by the general-language test": [
       "with",
-      "use",
       "when",
+      "use",
       "on",
       "allow",
       "and",
@@ -9075,8 +9067,8 @@
       "will",
       "against",
       "with",
-      "power",
       "take",
+      "power",
       "from",
       "one",
       "ingredient",
@@ -9207,9 +9199,9 @@
       "pokémon",
       "level",
       "consume",
-      "mochi",
       "dough",
       "knead",
+      "mochi",
       "nutritious",
       "slightly",
       "hp",
@@ -9656,13 +9648,13 @@
      },
      "everyday": {
       "core": 9,
-      "neither": 2,
-      "common": 2
+      "common": 2,
+      "neither": 2
      },
      "top": [
       "print",
-      "stationery",
       "delivery",
+      "stationery",
       "feature",
       "let",
       "hold",
@@ -9726,8 +9718,8 @@
       "pack",
       "base",
       "mint",
-      "mochi",
       "knead",
+      "mochi",
       "injure",
       "heal",
       "nutritious",
@@ -10055,8 +10047,8 @@
      "K5 key": 19,
      "second list": 15,
      "dropped by the general-language test": [
-      "data",
-      "dummy"
+      "dummy",
+      "data"
      ],
      "words": 16,
      "L1": {
@@ -10841,8 +10833,8 @@
      "second list": 8,
      "dropped by the general-language test": [
       "white",
-      "trust",
-      "anywhere"
+      "anywhere",
+      "trust"
      ],
      "words": 2,
      "L1": {
@@ -12649,15 +12641,15 @@
     "Human-Like": 34,
     "Mineral": 41,
     "Monster": 36,
-    "Undiscovered": 123,
+    "Undiscovered": 122,
     "Water 1": 53,
     "Water 2": 21,
     "Water 3": 19
    },
    "4.2": {
     "L2": {
-     "not": 1543,
-     "cannot": 4976
+     "not": 1545,
+     "cannot": 4974
     },
     "style words": []
    },
@@ -12982,41 +12974,43 @@
     },
     "Field": {
      "units": 132,
-     "K5 key": 13,
+     "K5 key": 15,
      "second list": 29,
      "dropped by the general-language test": [
       "help",
       "leader",
       "ill"
      ],
-     "words": 10,
+     "words": 12,
      "L1": {
-      "spread": 4,
-      "cannot tell": 5,
+      "spread": 5,
+      "cannot tell": 6,
       "not spread": 1
      },
      "everyday": {
-      "common": 8,
-      "core": 1,
-      "neither": 1
+      "common": 9,
+      "neither": 2,
+      "core": 1
      },
      "top": [
       "fur",
       "tail",
       "herd",
-      "run",
       "cute",
+      "run",
       "nose",
       "berry",
       "fiery",
       "cautious",
-      "disposition"
+      "mane",
+      "disposition",
+      "roast"
      ],
-     "cannot tell": 2290,
+     "cannot tell": 2296,
      "4.4": {
       "members": 132,
       "with a key word": 130,
-      "avoided group words": 26,
+      "avoided group words": 27,
       "examples": [
        [
         "line-50",
@@ -13041,11 +13035,11 @@
        [
         "line-12",
         [
-         "small",
          "horn",
+         "small",
          "barb",
-         "female",
-         "poison"
+         "scale",
+         "female"
         ]
        ],
        [
@@ -13387,11 +13381,9 @@
     },
     "Monster": {
      "units": 36,
-     "K5 key": 4,
-     "second list": 13,
-     "dropped by the general-language test": [
-      "either"
-     ],
+     "K5 key": 3,
+     "second list": 17,
+     "dropped by the general-language test": [],
      "words": 3,
      "L1": {
       "cannot tell": 3
@@ -13402,10 +13394,10 @@
      },
      "top": [
       "crush",
-      "strength",
-      "armor"
+      "armor",
+      "strength"
      ],
-     "cannot tell": 1526,
+     "cannot tell": 1534,
      "4.4": {
       "members": 36,
       "with a key word": 36,
@@ -13455,52 +13447,44 @@
      }
     },
     "Undiscovered": {
-     "units": 123,
-     "K5 key": 14,
+     "units": 122,
+     "K5 key": 16,
      "second list": 20,
      "dropped by the general-language test": [
       "accord",
-      "seal",
       "activate"
      ],
-     "words": 10,
+     "words": 13,
      "L1": {
       "spread": 6,
-      "cannot tell": 3,
+      "cannot tell": 6,
       "not spread": 1
      },
      "everyday": {
-      "core": 7,
+      "core": 10,
       "common": 3
      },
      "top": [
       "say",
       "legend",
-      "appear",
       "world",
+      "appear",
       "form",
       "legendary",
       "power",
       "myth",
       "people",
-      "true"
+      "true",
+      "land",
+      "solid",
+      "control"
      ],
-     "cannot tell": 1330,
+     "cannot tell": 1295,
      "4.4": {
-      "members": 123,
-      "with a key word": 84,
-      "avoided group words": 4,
+      "members": 122,
+      "with a key word": 82,
+      "avoided group words": 3,
       "examples": [
-       [
-        "line-12",
-        [
-         "scale",
-         "young",
-         "hard",
-         "attack",
-         "barb"
-        ]
-       ],
        [
         "line-78",
         [
@@ -13526,9 +13510,19 @@
         [
          "legendary",
          "bird",
+         "fly",
          "air",
-         "snow",
-         "ice"
+         "snow"
+        ]
+       ],
+       [
+        "line-74",
+        [
+         "legendary",
+         "bird",
+         "lightning",
+         "electricity",
+         "thundercloud"
         ]
        ]
       ]
@@ -13777,17 +13771,17 @@
   },
   "gender": {
    "groups": 2,
-   "entries newly written": 9466,
-   "entries in all": 36336,
+   "entries newly written": 9391,
+   "entries in all": 36106,
    "units": {
     "Gender known": 396,
-    "Gender unknown": 58
+    "Gender unknown": 28
    },
    "4.2": {
     "L2": {
-     "not": 4584,
-     "cannot": 1927,
-     "locked": 8
+     "locked": 10,
+     "not": 4557,
+     "cannot": 1952
     },
     "style words": [
      "from",
@@ -13798,28 +13792,18 @@
    "4.3": {
     "Gender known": {
      "units": 396,
-     "K5 key": 4,
-     "second list": 9,
+     "K5 key": 0,
+     "second list": 11,
      "dropped by the general-language test": [],
-     "words": 4,
-     "L1": {
-      "spread": 4
-     },
-     "everyday": {
-      "core": 3,
-      "common": 1
-     },
-     "top": [
-      "enemy",
-      "nest",
-      "long",
-      "attack"
-     ],
+     "words": 0,
+     "L1": {},
+     "everyday": {},
+     "top": [],
      "cannot tell": 3118,
      "4.4": {
       "members": 396,
       "with a key word": 389,
-      "avoided group words": 7,
+      "avoided group words": 0,
       "examples": [
        [
         "line-50",
@@ -13865,41 +13849,37 @@
      }
     },
     "Gender unknown": {
-     "units": 58,
-     "K5 key": 15,
-     "second list": 18,
+     "units": 28,
+     "K5 key": 10,
+     "second list": 15,
      "dropped by the general-language test": [
       "say",
-      "come",
-      "whether",
-      "transmit"
+      "some",
+      "die"
      ],
-     "words": 10,
+     "words": 7,
      "L1": {
-      "cannot tell": 9,
+      "cannot tell": 6,
       "spread": 1
      },
      "everyday": {
-      "common": 5,
-      "core": 4,
+      "common": 3,
+      "core": 3,
       "neither": 1
      },
      "top": [
-      "mysterious",
       "link",
-      "unknown",
       "outer",
+      "unknown",
       "bizarre",
-      "float",
-      "appear",
-      "space",
       "core",
-      "civilization"
+      "float",
+      "space"
      ],
-     "cannot tell": 1202,
+     "cannot tell": 1134,
      "4.4": {
-      "members": 58,
-      "with a key word": 33,
+      "members": 28,
+      "with a key word": 25,
       "avoided group words": 4,
       "examples": [
        [
@@ -13949,7 +13929,7 @@
   },
   "5.3": {
    "item category full+partial": {
-    "tested": 1164,
+    "tested": 1165,
     "passed": 24,
     "passed, a word passes alone": 18,
     "passed, no word passes alone": 6
@@ -13983,7 +13963,7 @@
     "passed, no word passes alone": 1
    },
    "colour full+partial": {
-    "tested": 5335,
+    "tested": 5336,
     "passed": 28,
     "passed, a word passes alone": 18,
     "passed, no word passes alone": 10
@@ -14017,25 +13997,24 @@
     "passed, a word passes alone": 6
    },
    "egg group full": {
-    "tested": 1549,
+    "tested": 1545,
     "passed": 11,
     "passed, a word passes alone": 9,
     "passed, no word passes alone": 2
    },
    "egg group full+partial": {
-    "tested": 6840,
+    "tested": 6835,
     "passed": 40,
     "passed, a word passes alone": 31,
     "passed, no word passes alone": 9
    },
    "gender full+partial": {
-    "tested": 1123,
-    "passed": 4,
-    "passed, a word passes alone": 2,
-    "passed, no word passes alone": 2
+    "tested": 1105,
+    "passed": 6,
+    "passed, no word passes alone": 6
    },
    "gender full": {
-    "tested": 275
+    "tested": 274
    }
   },
   "5.4": {
@@ -14064,7 +14043,7 @@
    },
    "egg group": {
     "tested": 653,
-    "passed": 4
+    "passed": 3
    },
    "gender": {
     "tested": 88,
@@ -14517,8 +14496,8 @@
      "dropped by the general-language test": [
       "être",
       "du",
-      "sur",
       "ce",
+      "sur",
       "vous",
       "où",
       "fois",
@@ -14621,8 +14600,8 @@
       "poffin",
       "stat",
       "avoir",
-      "planter",
-      "pokébloc"
+      "pokébloc",
+      "planter"
      ],
      "words": 4,
      "L1": {
@@ -14726,8 +14705,8 @@
       "pomme",
       "lui-même",
       "tourner",
-      "réjouir",
       "bonheur",
+      "réjouir",
       "danser"
      ],
      "words": 11,
@@ -14790,8 +14769,8 @@
      "dropped by the general-language test": [
       "dont",
       "donner",
-      "bon",
       "prix",
+      "bon",
       "amateur"
      ],
      "words": 6,
@@ -15158,8 +15137,8 @@
       "si",
       "lancer",
       "manger",
-      "attention",
       "cela",
+      "attention",
       "attirer",
       "proximité"
      ],
@@ -15369,13 +15348,13 @@
       "spread": 6
      },
      "everyday": {
-      "core": 3,
-      "neither": 3
+      "neither": 3,
+      "core": 3
      },
      "top": [
-      "développer",
-      "aromate",
       "humer",
+      "aromate",
+      "développer",
       "pokémon",
       "défense",
       "attaque"
@@ -15685,8 +15664,8 @@
      "dropped by the general-language test": [],
      "words": 5,
      "L1": {
-      "cannot tell": 1,
       "not spread": 1,
+      "cannot tell": 1,
       "spread": 3
      },
      "everyday": {
@@ -15694,8 +15673,8 @@
       "common": 1
      },
      "top": [
-      "ranimer",
       "réanimer",
+      "ranimer",
       "ko",
       "restaurer",
       "pv"
@@ -15770,8 +15749,8 @@
       "sinnoh",
       "super",
       "lors",
-      "dquote",
-      "show"
+      "show",
+      "dquote"
      ],
      "words": 4,
      "L1": {
@@ -16117,8 +16096,8 @@
      "second list": 1,
      "dropped by the general-language test": [
       "attaque",
-      "exotique",
-      "curieux"
+      "curieux",
+      "exotique"
      ],
      "words": 7,
      "L1": {
@@ -16452,8 +16431,8 @@
       "arbre",
       "entrer",
       "pousser",
-      "attention",
-      "cela"
+      "cela",
+      "attention"
      ],
      "words": 24,
      "L1": {
@@ -16776,8 +16755,8 @@
       "pokémon",
       "bonbon",
       "plein",
-      "aromate",
       "humer",
+      "aromate",
       "niveau",
       "base",
       "restaurer",
@@ -18876,7 +18855,7 @@
       "cannot tell": 2
      },
      "everyday": {
-      "cannot tell": 1,
+      "core": 1,
       "common": 1
      },
      "top": [
@@ -19677,15 +19656,15 @@
     "Human-Like": 34,
     "Mineral": 41,
     "Monster": 36,
-    "Undiscovered": 123,
+    "Undiscovered": 122,
     "Water 1": 53,
     "Water 2": 21,
     "Water 3": 19
    },
    "4.2": {
     "L2": {
-     "cannot": 4983,
-     "not": 1640
+     "cannot": 4981,
+     "not": 1642
     },
     "style words": []
    },
@@ -20010,7 +19989,7 @@
     "Field": {
      "units": 132,
      "K5 key": 19,
-     "second list": 29,
+     "second list": 31,
      "dropped by the general-language test": [
       "mieux",
       "chef",
@@ -20018,9 +19997,9 @@
      ],
      "words": 16,
      "L1": {
-      "spread": 6,
+      "spread": 7,
       "not spread": 1,
-      "cannot tell": 9
+      "cannot tell": 8
      },
      "everyday": {
       "common": 8,
@@ -20032,24 +20011,24 @@
       "fourrure",
       "pelage",
       "queue",
+      "dresser",
       "apprivoiser",
       "crinière",
       "baie",
       "hérisser",
-      "dresser",
       "prudent",
       "enflammer",
       "adorable",
       "courir",
+      "troupeau",
       "meute",
-      "peur",
-      "troupeau"
+      "peur"
      ],
-     "cannot tell": 2346,
+     "cannot tell": 2345,
      "4.4": {
       "members": 132,
       "with a key word": 129,
-      "avoided group words": 27,
+      "avoided group words": 28,
       "examples": [
        [
         "line-50",
@@ -20074,11 +20053,11 @@
        [
         "line-12",
         [
-         "corne",
+         "être",
          "petit",
-         "poison",
-         "pointe",
-         "dard"
+         "corne",
+         "corps",
+         "écaille"
         ]
        ],
        [
@@ -20414,7 +20393,7 @@
     "Monster": {
      "units": 36,
      "K5 key": 1,
-     "second list": 18,
+     "second list": 19,
      "dropped by the general-language test": [],
      "words": 1,
      "L1": {
@@ -20426,7 +20405,7 @@
      "top": [
       "démolir"
      ],
-     "cannot tell": 1644,
+     "cannot tell": 1651,
      "4.4": {
       "members": 36,
       "with a key word": 36,
@@ -20476,9 +20455,9 @@
      }
     },
     "Undiscovered": {
-     "units": 123,
+     "units": 122,
      "K5 key": 17,
-     "second list": 27,
+     "second list": 31,
      "dropped by the general-language test": [
       "homme",
       "appeler",
@@ -20486,9 +20465,9 @@
      ],
      "words": 13,
      "L1": {
-      "spread": 4,
+      "spread": 5,
       "cannot tell": 7,
-      "not spread": 2
+      "not spread": 1
      },
      "everyday": {
       "common": 5,
@@ -20498,34 +20477,24 @@
      "top": [
       "légendaire",
       "raconter",
-      "légende",
-      "forme",
       "apparaître",
+      "légende",
       "monde",
-      "dire",
+      "forme",
       "contrôler",
-      "puissance",
+      "dire",
       "apparence",
+      "puissance",
+      "ténèbres",
       "avatar",
-      "mythologie",
-      "ténèbres"
+      "mythologie"
      ],
-     "cannot tell": 1324,
+     "cannot tell": 1305,
      "4.4": {
-      "members": 123,
-      "with a key word": 88,
+      "members": 122,
+      "with a key word": 86,
       "avoided group words": 0,
       "examples": [
-       [
-        "line-12",
-        [
-         "son",
-         "écaille",
-         "protéger",
-         "petit",
-         "corne"
-        ]
-       ],
        [
         "line-78",
         [
@@ -20554,6 +20523,16 @@
          "geler",
          "glace",
          "air"
+        ]
+       ],
+       [
+        "line-74",
+        [
+         "légendaire",
+         "oiseau",
+         "foudre",
+         "nuage",
+         "contrôler"
         ]
        ]
       ]
@@ -20813,17 +20792,17 @@
   },
   "gender": {
    "groups": 2,
-   "entries newly written": 10527,
-   "entries in all": 36336,
+   "entries newly written": 10452,
+   "entries in all": 36106,
    "units": {
     "Gender known": 396,
-    "Gender unknown": 58
+    "Gender unknown": 28
    },
    "4.2": {
     "L2": {
-     "not": 4709,
-     "cannot": 1898,
-     "locked": 16
+     "not": 4694,
+     "cannot": 1915,
+     "locked": 14
     },
     "style words": [
      "il",
@@ -20833,25 +20812,24 @@
    "4.3": {
     "Gender known": {
      "units": 396,
-     "K5 key": 2,
-     "second list": 8,
+     "K5 key": 1,
+     "second list": 2,
      "dropped by the general-language test": [],
-     "words": 2,
+     "words": 1,
      "L1": {
-      "spread": 2
+      "spread": 1
      },
      "everyday": {
-      "core": 2
+      "core": 1
      },
      "top": [
-      "servir",
-      "adversaire"
+      "servir"
      ],
      "cannot tell": 3136,
      "4.4": {
       "members": 396,
       "with a key word": 386,
-      "avoided group words": 3,
+      "avoided group words": 1,
       "examples": [
        [
         "line-50",
@@ -20897,11 +20875,11 @@
      }
     },
     "Gender unknown": {
-     "units": 58,
+     "units": 28,
      "K5 key": 13,
-     "second list": 25,
+     "second list": 20,
      "dropped by the general-language test": [
-      "venir",
+      "lier",
       "technologie",
       "résultat",
       "radio",
@@ -20913,24 +20891,23 @@
       "cannot tell": 7
      },
      "everyday": {
-      "common": 3,
-      "core": 3,
-      "neither": 1
+      "common": 4,
+      "core": 3
      },
      "top": [
-      "mystérieux",
-      "civilisation",
-      "espace",
-      "entité",
-      "lien",
       "flotter",
+      "mystérieux",
+      "espace",
+      "lien",
+      "civilisation",
+      "noyau",
       "apparaître"
      ],
-     "cannot tell": 1284,
+     "cannot tell": 1192,
      "4.4": {
-      "members": 58,
-      "with a key word": 37,
-      "avoided group words": 2,
+      "members": 28,
+      "with a key word": 28,
+      "avoided group words": 1,
       "examples": [
        [
         "line-44",
@@ -21015,13 +20992,13 @@
     "passed, a word passes alone": 5
    },
    "colour full+partial": {
-    "tested": 4249,
+    "tested": 4250,
     "passed": 19,
     "passed, no word passes alone": 7,
     "passed, a word passes alone": 12
    },
    "shape full+partial": {
-    "tested": 4816,
+    "tested": 4817,
     "passed": 13,
     "passed, a word passes alone": 9,
     "passed, no word passes alone": 4
@@ -21043,7 +21020,7 @@
     "passed, no word passes alone": 2
    },
    "egg group full+partial": {
-    "tested": 5527,
+    "tested": 5523,
     "passed": 40,
     "passed, no word passes alone": 6,
     "passed, a word passes alone": 34
@@ -21055,13 +21032,13 @@
     "passed, no word passes alone": 3
    },
    "gender full": {
-    "tested": 189
+    "tested": 183
    },
    "gender full+partial": {
-    "tested": 886,
-    "passed": 3,
-    "passed, no word passes alone": 2,
-    "passed, a word passes alone": 1
+    "tested": 864,
+    "passed": 4,
+    "passed, a word passes alone": 2,
+    "passed, no word passes alone": 2
    }
   },
   "5.4": {
@@ -21571,11 +21548,11 @@
       "wie",
       "land",
       "aussehen",
-      "vorzeit",
-      "lebzeit",
-      "teilstück",
       "grau",
-      "rätsel"
+      "teilstück",
+      "rätsel",
+      "vorzeit",
+      "lebzeit"
      ],
      "words": 9,
      "L1": {
@@ -21635,12 +21612,12 @@
       "verwendung",
       "reduzieren",
       "freundschaft",
+      "zutraulichkeit",
       "euer",
       "permanent",
-      "zutraulichkeit",
       "damit",
       "wachsen",
-      "lehmboden"
+      "pokériegel-zutat"
      ],
      "words": 7,
      "L1": {
@@ -21810,8 +21787,8 @@
      "dropped by the general-language test": [
       "ihr",
       "letzter",
-      "dafür",
       "hemd",
+      "dafür",
       "sammler",
       "her"
      ],
@@ -21822,13 +21799,13 @@
      },
      "everyday": {
       "common": 2,
-      "absent": 1,
-      "neither": 1
+      "neither": 1,
+      "absent": 1
      },
      "top": [
       "glas",
-      "spielzeugflöte",
       "gläsern",
+      "spielzeugflöte",
       "flöte"
      ],
      "cannot tell": 10,
@@ -21992,8 +21969,8 @@
       "träger",
       "item",
       "tragen",
-      "verlängern",
       "dauer",
+      "verlängern",
       "attacke",
       "schaden",
       "geben",
@@ -22098,8 +22075,8 @@
       "item",
       "zum",
       "vom",
-      "verstärken",
       "tragen",
+      "verstärken",
       "stärke"
      ],
      "words": 2,
@@ -22162,8 +22139,8 @@
       "hübsch",
       "klein",
       "glanz",
-      "perle",
       "silber",
+      "perle",
       "schön"
      ],
      "cannot tell": 132,
@@ -22300,8 +22277,8 @@
      "K5 key": 11,
      "second list": 0,
      "dropped by the general-language test": [
-      "mit",
       "pokémon",
+      "mit",
       "aus",
       "bestimmt",
       "bei",
@@ -22505,8 +22482,8 @@
       "nicht",
       "ihr",
       "doch",
-      "wild",
       "du",
+      "wild",
       "kein",
       "geben",
       "um",
@@ -22521,8 +22498,7 @@
      },
      "everyday": {
       "neither": 4,
-      "cannot tell": 1,
-      "common": 1,
+      "common": 2,
       "core": 2
      },
      "top": [
@@ -22579,10 +22555,10 @@
       "beliebt",
       "design",
       "material",
-      "laune",
-      "picknickteller",
       "variieren",
       "teller",
+      "laune",
+      "picknickteller",
       "speise",
       "robust",
       "flasche",
@@ -22612,8 +22588,8 @@
       "sie",
       "item",
       "zum",
-      "verstärken",
-      "tragen"
+      "tragen",
+      "verstärken"
      ],
      "words": 8,
      "L1": {
@@ -22627,8 +22603,8 @@
      "top": [
       "inne",
       "wohnen",
-      "steintafel",
       "erlangen",
+      "steintafel",
       "energie",
       "anwenden",
       "kraft",
@@ -22683,8 +22659,8 @@
       "devon",
       "galaktik",
       "professor",
-      "treu",
-      "ross"
+      "ross",
+      "treu"
      ],
      "cannot tell": 418,
      "4.4": {
@@ -22735,14 +22711,14 @@
      },
      "everyday": {
       "absent": 1,
-      "common": 1,
       "neither": 3,
+      "common": 1,
       "core": 2
      },
      "top": [
       "kampfunfähig",
-      "beleben",
       "wiederbeleben",
+      "beleben",
       "auffüllen",
       "kp",
       "vollständig",
@@ -22821,8 +22797,8 @@
       "zu",
       "um",
       "verstärken",
-      "super-wettbewerbs-show",
       "sinnoh",
+      "super-wettbewerbs-show",
       "dquote"
      ],
      "words": 4,
@@ -23203,8 +23179,8 @@
      "second list": 0,
      "dropped by the general-language test": [
       "werden",
-      "duftkraut",
       "räucherwerk",
+      "duftkraut",
       "effektivität"
      ],
      "words": 6,
@@ -23288,8 +23264,8 @@
       "prüfung",
       "rahmen",
       "pressen",
-      "matsurika",
       "sieben",
+      "matsurika",
       "geheimnisvoll",
       "kraft"
      ],
@@ -23299,14 +23275,14 @@
      },
      "everyday": {
       "common": 3,
-      "neither": 4,
       "absent": 4,
+      "neither": 4,
       "core": 2
      },
      "top": [
       "bedarf",
-      "vervielfachen",
       "aufstufen",
+      "vervielfachen",
       "kristallisieren",
       "automatisch",
       "z-attacke",
@@ -23474,8 +23450,8 @@
       "wert",
       "gebrauch",
       "mitstreiter",
-      "spielzeugflöte",
-      "gläsern"
+      "gläsern",
+      "spielzeugflöte"
      ],
      "cannot tell": 47,
      "4.4": {
@@ -23527,9 +23503,9 @@
       "beere",
       "essen",
       "halten",
+      "pokériegel-zutat",
       "lehmboden",
       "säen",
-      "pokériegel-zutat",
       "effektiv",
       "item",
       "schwächen",
@@ -23623,8 +23599,8 @@
       "würzmittel",
       "geben",
       "sammler",
-      "räucherwerk",
       "exotisch",
+      "räucherwerk",
       "tischtuch",
       "salzig",
       "steintafel"
@@ -23707,8 +23683,8 @@
       "pokéathlon-rekord",
       "innewohnen",
       "bedarf",
-      "vervielfachen",
       "aufstufen",
+      "vervielfachen",
       "kristall",
       "stufen",
       "kristallisieren",
@@ -24156,8 +24132,8 @@
      "K5 key": 15,
      "second list": 16,
      "dropped by the general-language test": [
-      "data",
-      "dummy"
+      "dummy",
+      "data"
      ],
      "words": 11,
      "L1": {
@@ -24568,8 +24544,8 @@
       "stahl",
       "tunnel",
       "rüstung",
-      "magnetismus",
-      "magnet"
+      "magnet",
+      "magnetismus"
      ],
      "cannot tell": 2062,
      "4.4": {
@@ -26727,15 +26703,15 @@
     "Human-Like": 34,
     "Mineral": 41,
     "Monster": 36,
-    "Undiscovered": 123,
+    "Undiscovered": 122,
     "Water 1": 53,
     "Water 2": 21,
     "Water 3": 19
    },
    "4.2": {
     "L2": {
-     "not": 1540,
-     "cannot": 7859
+     "not": 1542,
+     "cannot": 7857
     },
     "style words": []
    },
@@ -26755,9 +26731,8 @@
      },
      "everyday": {
       "common": 4,
-      "cannot tell": 1,
-      "core": 2,
-      "neither": 4
+      "neither": 5,
+      "core": 2
      },
      "top": [
       "fluch",
@@ -27068,7 +27043,7 @@
     "Field": {
      "units": 132,
      "K5 key": 9,
-     "second list": 41,
+     "second list": 42,
      "dropped by the general-language test": [],
      "words": 9,
      "L1": {
@@ -27090,11 +27065,11 @@
       "zuneigung",
       "niedlich"
      ],
-     "cannot tell": 3207,
+     "cannot tell": 3215,
      "4.4": {
       "members": 132,
       "with a key word": 129,
-      "avoided group words": 19,
+      "avoided group words": 20,
       "examples": [
        [
         "line-50",
@@ -27122,8 +27097,8 @@
          "klein",
          "gift",
          "horn",
-         "obwohl",
-         "giftig"
+         "stachel",
+         "schuppe"
         ]
        ],
        [
@@ -27131,9 +27106,9 @@
         [
          "bellen",
          "loyal",
+         "revier",
          "majestätisch",
-         "zurücklegen",
-         "legende"
+         "zurücklegen"
         ]
        ]
       ]
@@ -27471,7 +27446,7 @@
       "rücken",
       "gewaltig"
      ],
-     "cannot tell": 1956,
+     "cannot tell": 1969,
      "4.4": {
       "members": 36,
       "with a key word": 36,
@@ -27521,27 +27496,27 @@
      }
     },
     "Undiscovered": {
-     "units": 123,
+     "units": 122,
      "K5 key": 16,
-     "second list": 27,
+     "second list": 32,
      "dropped by the general-language test": [
-      "erscheinen",
+      "alle",
       "herrschen"
      ],
      "words": 13,
      "L1": {
-      "spread": 2,
       "not spread": 2,
+      "spread": 2,
       "cannot tell": 9
      },
      "everyday": {
-      "neither": 1,
       "core": 10,
+      "neither": 1,
       "common": 2
      },
      "top": [
-      "legendär",
       "welt",
+      "legendär",
       "legende",
       "sagen",
       "form",
@@ -27550,26 +27525,16 @@
       "macht",
       "lebewesen",
       "weisen",
+      "erscheinen",
       "geheim",
-      "fähigkeit",
-      "scheinen"
+      "fähigkeit"
      ],
-     "cannot tell": 1576,
+     "cannot tell": 1532,
      "4.4": {
-      "members": 123,
-      "with a key word": 86,
+      "members": 122,
+      "with a key word": 85,
       "avoided group words": 0,
       "examples": [
-       [
-        "line-12",
-        [
-         "schuppe",
-         "hart",
-         "stachel",
-         "junge",
-         "bedecken"
-        ]
-       ],
        [
         "line-78",
         [
@@ -27598,6 +27563,16 @@
          "luft",
          "gefrieren",
          "eis"
+        ]
+       ],
+       [
+        "line-74",
+        [
+         "legendär",
+         "vogel-pokémon",
+         "blitz",
+         "gewitterwolke",
+         "elektrizität"
         ]
        ]
       ]
@@ -27850,17 +27825,17 @@
   },
   "gender": {
    "groups": 2,
-   "entries newly written": 10506,
-   "entries in all": 36335,
+   "entries newly written": 10431,
+   "entries in all": 36105,
    "units": {
     "Gender known": 396,
-    "Gender unknown": 58
+    "Gender unknown": 28
    },
    "4.2": {
     "L2": {
-     "not": 5803,
-     "cannot": 3589,
-     "locked": 7
+     "not": 5778,
+     "cannot": 3612,
+     "locked": 9
     },
     "style words": [
      "es",
@@ -27870,21 +27845,13 @@
    "4.3": {
     "Gender known": {
      "units": 396,
-     "K5 key": 2,
-     "second list": 8,
-     "dropped by the general-language test": [
-      "wer"
-     ],
-     "words": 1,
-     "L1": {
-      "spread": 1
-     },
-     "everyday": {
-      "common": 1
-     },
-     "top": [
-      "feind"
-     ],
+     "K5 key": 1,
+     "second list": 4,
+     "dropped by the general-language test": [],
+     "words": 0,
+     "L1": {},
+     "everyday": {},
+     "top": [],
      "cannot tell": 5425,
      "4.4": {
       "members": 396,
@@ -27935,37 +27902,34 @@
      }
     },
     "Gender unknown": {
-     "units": 58,
-     "K5 key": 12,
-     "second list": 18,
+     "units": 28,
+     "K5 key": 9,
+     "second list": 17,
      "dropped by the general-language test": [
       "ergebnis",
-      "wissenschaftlich",
       "zusammenhang",
       "kultur"
      ],
-     "words": 8,
+     "words": 6,
      "L1": {
-      "cannot tell": 8
+      "cannot tell": 6
      },
      "everyday": {
-      "common": 6,
-      "core": 2
+      "common": 5,
+      "core": 1
      },
      "top": [
       "rätselhaft",
-      "weltall",
       "ursprung",
       "stammen",
+      "weltall",
       "rätsel",
-      "all",
-      "planet",
-      "scheinen"
+      "all"
      ],
-     "cannot tell": 1429,
+     "cannot tell": 1323,
      "4.4": {
-      "members": 58,
-      "with a key word": 35,
+      "members": 28,
+      "with a key word": 25,
       "avoided group words": 0,
       "examples": [
        [
@@ -28082,24 +28046,24 @@
     "passed, a word passes alone": 12
    },
    "egg group full+partial": {
-    "tested": 5547,
+    "tested": 5543,
     "passed": 37,
     "passed, no word passes alone": 11,
     "passed, a word passes alone": 26
    },
    "egg group full": {
-    "tested": 2426,
+    "tested": 2422,
     "passed": 26,
     "passed, a word passes alone": 18,
     "passed, no word passes alone": 8
    },
    "gender full": {
-    "tested": 491
+    "tested": 479
    },
    "gender full+partial": {
-    "tested": 1016,
-    "passed": 4,
-    "passed, no word passes alone": 4
+    "tested": 996,
+    "passed": 5,
+    "passed, no word passes alone": 5
    }
   },
   "5.4": {
@@ -28132,7 +28096,8 @@
     "passed": 8
    },
    "gender": {
-    "tested": 88
+    "tested": 89,
+    "passed": 1
    }
   }
  }

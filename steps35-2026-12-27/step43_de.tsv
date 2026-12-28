@@ -148,8 +148,8 @@ dex	Electric	aufladung	3	inf	1.68e-04	12	cannot tell	neither
 dex	Electric	lähmen	7	2.693	2.65e-04	17	cannot tell	common
 dex	Electric	energie	21	1.081	3.53e-04	45	spread	common
 dex	Electric	steckdose	3	inf	4.41e-04	6	cannot tell	neither
-dex	Electric	abzapfen	3	inf	4.41e-04	3	cannot tell	absent
 dex	Electric	zapfen	3	inf	4.41e-04	6	cannot tell	neither
+dex	Electric	abzapfen	3	inf	4.41e-04	3	cannot tell	absent
 dex	Electric	verursachen	9	1.908	7.65e-04	12	cannot tell	core
 dex	Electric	aneinanderreiben	4	4.066	7.91e-04	4	cannot tell	absent
 dex	Electric	überschüssig	3	4.956	8.81e-04	3	cannot tell	neither
@@ -332,7 +332,7 @@ dex	Ghost	versterben	12	7.646	4.72e-13	16	cannot tell	core
 dex	Ghost	fluch	9	8.858	4.87e-11	23	cannot tell	common
 dex	Ghost	verfluchen	8	inf	6.95e-10	10	cannot tell	neither
 dex	Ghost	lebensenergie	12	4.294	1.05e-09	23	cannot tell	neither
-dex	Ghost	jenseits/noun	6	inf	1.90e-08	24	cannot tell	cannot tell
+dex	Ghost	jenseits/noun	6	inf	1.90e-08	24	cannot tell	neither
 dex	Ghost	groll	8	4.084	1.40e-06	15	cannot tell	neither
 dex	Ghost	entführen	5	5.678	1.89e-05	9	cannot tell	common
 dex	Ghost	irren	4	6.122	6.31e-05	8	cannot tell	common

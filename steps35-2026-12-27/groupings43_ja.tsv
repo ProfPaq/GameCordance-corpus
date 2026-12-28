@@ -191,8 +191,8 @@ item category	Mulch	土	4	4.833	1.45e-06	7	spread	core
 item category	Mulch	畑	3	inf	4.63e-06	3	not spread	common
 item category	Mulch	使う	7	2.45	7.50e-06	8	spread	core
 item category	Mulch	増える	3	5.495	9.91e-05	3	spread	core
-item category	Nature mints	嗅ぐ	21	inf	5.25e-32	2	spread	neither
 item category	Nature mints	ミント	21	inf	5.25e-32	2	spread	neither
+item category	Nature mints	嗅ぐ	21	inf	5.25e-32	2	spread	neither
 item category	Nature mints	香り	21	5.989	6.45e-28	2	spread	common
 item category	Nature mints	上がる	20	3.863	5.33e-20	2	spread	core
 item category	Nature mints	ポケモン	21	1.66	1.21e-10	2	spread	neither
@@ -227,8 +227,8 @@ item category	Picnic	軽い	6	4.133	4.87e-05	4	spread	common
 item category	Picnic	食卓	4	inf	1.33e-04	3	spread	common
 item category	Picnic	皿	6	inf	3.36e-04	2	spread	common
 item category	Picnic	使い分ける	6	inf	3.36e-04	2	spread	neither
-item category	Picnic	厚手	3	inf	4.80e-04	2	spread	neither
 item category	Picnic	変身	3	inf	4.80e-04	2	spread	neither
+item category	Picnic	厚手	3	inf	4.80e-04	2	spread	neither
 item category	Picnic	ボール	8	2.743	5.87e-04	6	spread	common
 item category	Plates	得る	19	inf	2.51e-26	2	spread	core
 item category	Plates	石板	19	inf	2.51e-26	3	spread	neither
@@ -288,8 +288,8 @@ item category	Sandwich ingredients	味	3	inf	1.30e-04	3	spread	common
 item category	Sandwich ingredients	スライス	3	inf	1.78e-04	3	spread	neither
 item category	Sandwich ingredients	パン	4	4.664	3.39e-04	4	spread	common
 item category	Sandwich ingredients	欠かす	3	inf	4.25e-04	3	spread	common
-item category	Sandwich ingredients	可能性	3	inf	6.42e-04	2	spread	absent
 item category	Sandwich ingredients	未知数	3	inf	6.42e-04	2	spread	absent
+item category	Sandwich ingredients	可能性	3	inf	6.42e-04	2	spread	absent
 item category	Sandwich ingredients	扱う	3	inf	6.42e-04	3	spread	core
 item category	Scarves	参加	5	inf	2.68e-09	3	cannot tell	common
 item category	Scarves	コンテスト	5	inf	2.68e-09	3	cannot tell	neither
@@ -387,8 +387,8 @@ item category	Vitamins	基礎	19	inf	3.71e-24	7	cannot tell	common
 item category	Vitamins	ポイント	21	6.257	2.32e-23	9	cannot tell	neither
 item category	Vitamins	ポケモン	46	1.557	1.18e-19	16	spread	neither
 item category	Vitamins	レベル	14	6.763	1.11e-14	5	cannot tell	neither
-item category	Vitamins	練り込む	7	inf	1.19e-10	2	cannot tell	neither
 item category	Vitamins	餅	7	inf	1.19e-10	2	cannot tell	common
+item category	Vitamins	練り込む	7	inf	1.19e-10	2	cannot tell	neither
 item category	Vitamins	与える	7	2.84	1.24e-04	3	cannot tell	core
 item category	Vitamins	木の実	7	2.54	3.05e-04	2	cannot tell	neither
 item category	Vitamins	素早い	6	2.966	3.79e-04	2	cannot tell	common
@@ -510,8 +510,8 @@ item pocket	Mail	書く	7	3.089	3.73e-05	5	not spread	core
 item pocket	Mail	模様	4	4.713	5.51e-04	2	cannot tell	core
 item pocket	Medicine	ポケモン	103	1.668	2.71e-45	56	spread	neither
 item pocket	Medicine	回復	36	5.101	2.37e-31	42	spread	common
-item pocket	Medicine	嗅ぐ	21	inf	1.75e-24	2	cannot tell	neither
 item pocket	Medicine	ミント	21	inf	1.75e-24	2	cannot tell	neither
+item pocket	Medicine	嗅ぐ	21	inf	1.75e-24	2	cannot tell	neither
 item pocket	Medicine	ポイント	25	6.879	8.12e-24	10	cannot tell	neither
 item pocket	Medicine	上げる	40	3.121	1.45e-21	14	cannot tell	core
 item pocket	Medicine	詰まる	25	5.777	1.95e-21	6	cannot tell	common
@@ -527,8 +527,8 @@ item pocket	Medicine	スプレー	10	inf	3.36e-11	3	cannot tell	neither
 item pocket	Medicine	異常	9	9.125	5.68e-10	7	cannot tell	core
 item pocket	Medicine	防御	16	3.268	7.39e-09	2	cannot tell	common
 item pocket	Medicine	素早い	15	3.046	1.01e-08	3	cannot tell	common
-item pocket	Medicine	練り込む	7	inf	1.31e-08	2	cannot tell	neither
 item pocket	Medicine	餅	7	inf	1.31e-08	2	cannot tell	common
+item pocket	Medicine	練り込む	7	inf	1.31e-08	2	cannot tell	neither
 item pocket	Medicine	塗り	6	inf	6.51e-08	3	cannot tell	neither
 item pocket	Medicine	名物	6	8.548	6.04e-07	7	cannot tell	common
 item pocket	Medicine	傷薬	5	inf	8.11e-07	3	cannot tell	absent
@@ -847,31 +847,32 @@ egg group	Dragon	洞窟	10	3.296	1.13e-06	17	cannot tell	neither
 egg group	Dragon	無敵	3	inf	3.88e-04	5	cannot tell	neither
 egg group	Dragon	吐く	8	2.337	3.91e-04	17	cannot tell	common
 egg group	Dragon	襲い掛かる	8	2.208	6.92e-04	9	cannot tell	common
-egg group	Dragon	塒	3	inf	8.00e-04	4	cannot tell	neither
 egg group	Dragon	巨大	8	2.175	8.73e-04	9	cannot tell	core
 egg group	Fairy	大事	8	2.459	2.80e-04	12	cannot tell	common
 egg group	Fairy	漂う	8	2.418	3.25e-04	16	cannot tell	common
 egg group	Fairy	幸せ	5	3.849	3.41e-04	29	cannot tell	core
 egg group	Fairy	ショート	3	inf	6.10e-04	5	cannot tell	neither
 egg group	Fairy	元気	10	1.812	7.37e-04	14	cannot tell	core
-egg group	Field	尻尾	43	1.66	1.18e-08	226	spread	common
-egg group	Field	体毛	30	2.153	4.78e-08	108	spread	neither
-egg group	Field	毛	18	2.273	2.88e-05	46	not spread	common
-egg group	Field	鼻	20	2.079	4.02e-05	59	spread	common
-egg group	Field	木の実	21	1.846	4.08e-05	47	not spread	neither
-egg group	Field	気性	17	2.2	5.00e-05	27	cannot tell	neither
-egg group	Field	鬣	7	inf	1.37e-04	38	spread	neither
-egg group	Field	立てる	14	2.328	2.10e-04	25	cannot tell	core
-egg group	Field	顔	21	1.657	2.16e-04	45	spread	core
+egg group	Field	尻尾	43	1.631	1.80e-08	226	spread	common
+egg group	Field	体毛	30	2.156	4.36e-08	108	spread	neither
+egg group	Field	毛	18	2.261	3.11e-05	46	not spread	common
+egg group	Field	鼻	20	2.089	3.69e-05	59	spread	common
+egg group	Field	木の実	21	1.828	4.74e-05	47	not spread	neither
+egg group	Field	気性	17	2.137	6.34e-05	27	cannot tell	neither
+egg group	Field	鬣	7	inf	1.45e-04	38	spread	neither
+egg group	Field	顔	21	1.673	2.03e-04	45	spread	core
 egg group	Field	御陰	12	2.773	2.35e-04	13	cannot tell	common
-egg group	Field	大切	14	2.112	2.86e-04	17	cannot tell	core
-egg group	Field	荒い	14	2.227	3.18e-04	19	cannot tell	common
-egg group	Field	伸びる	17	1.691	4.75e-04	33	cannot tell	core
-egg group	Field	頭突き	10	2.589	6.38e-04	16	cannot tell	absent
-egg group	Field	増す	11	2.397	7.45e-04	12	cannot tell	common
-egg group	Field	燃やす	13	1.915	8.43e-04	25	cannot tell	common
-egg group	Field	リーダー	10	2.596	8.87e-04	17	cannot tell	neither
-egg group	Field	走る	17	1.554	9.21e-04	44	spread	core
+egg group	Field	立てる	14	2.303	2.54e-04	25	cannot tell	core
+egg group	Field	大切	14	2.118	2.98e-04	17	cannot tell	core
+egg group	Field	引っ掻く	6	inf	3.65e-04	8	cannot tell	neither
+egg group	Field	荒い	14	2.159	3.73e-04	19	cannot tell	common
+egg group	Field	怯む	12	2.282	5.19e-04	13	cannot tell	neither
+egg group	Field	伸びる	17	1.676	5.50e-04	33	cannot tell	core
+egg group	Field	燃やす	13	1.923	7.72e-04	25	cannot tell	common
+egg group	Field	増す	11	2.408	7.77e-04	12	cannot tell	common
+egg group	Field	頭突き	10	2.461	8.61e-04	16	cannot tell	absent
+egg group	Field	リーダー	10	2.578	8.85e-04	17	cannot tell	neither
+egg group	Field	走る	17	1.545	9.77e-04	44	spread	core
 egg group	Flying	羽根	20	3.145	7.64e-13	73	spread	common
 egg group	Flying	飛ぶ	23	2.321	3.73e-11	96	spread	core
 egg group	Flying	大空	11	5.358	4.66e-10	27	cannot tell	neither
@@ -928,22 +929,23 @@ egg group	Mineral	磁石	4	inf	2.88e-05	15	cannot tell	neither
 egg group	Mineral	移動	14	1.749	7.10e-05	31	cannot tell	common
 egg group	Mineral	成分	11	1.91	2.01e-04	16	cannot tell	neither
 egg group	Mineral	宇宙	6	2.895	9.54e-04	8	cannot tell	common
-egg group	Monster	山	11	2.006	2.11e-04	37	spread	core
-egg group	Monster	鋼鉄	7	3.057	2.13e-04	9	cannot tell	neither
-egg group	Monster	背中	13	1.592	4.17e-04	50	spread	common
+egg group	Monster	背中	14	1.734	9.92e-05	51	spread	common
+egg group	Monster	鋼鉄	7	3.017	2.48e-04	9	cannot tell	neither
+egg group	Monster	山	11	1.975	2.64e-04	37	spread	core
+egg group	Monster	リラックス	6	3.555	3.09e-04	6	cannot tell	neither
 egg group	Monster	兜	3	inf	5.44e-04	3	cannot tell	neither
-egg group	Undiscovered	姿	55	2.079	5.09e-13	108	spread	core
-egg group	Undiscovered	伝説	22	6.966	4.14e-11	55	spread	common
-egg group	Undiscovered	世界	22	3.875	1.11e-07	32	spread	core
-egg group	Undiscovered	力	39	1.501	6.84e-07	63	spread	core
-egg group	Undiscovered	神話	10	inf	3.35e-06	20	cannot tell	common
-egg group	Undiscovered	持つ	41	1.21	3.44e-06	62	spread	core
-egg group	Undiscovered	呼ぶ	21	2.6	1.17e-05	30	cannot tell	core
-egg group	Undiscovered	大地	11	5.516	5.20e-05	24	cannot tell	common
-egg group	Undiscovered	能力	14	3.058	6.39e-05	22	cannot tell	common
+egg group	Undiscovered	姿	55	2.166	7.72e-14	108	spread	core
+egg group	Undiscovered	伝説	22	6.966	4.97e-11	55	spread	common
+egg group	Undiscovered	世界	22	4.049	4.42e-08	32	spread	core
+egg group	Undiscovered	持つ	41	1.296	9.18e-07	62	spread	core
+egg group	Undiscovered	力	38	1.478	1.89e-06	62	spread	core
+egg group	Undiscovered	神話	10	inf	3.66e-06	20	cannot tell	common
+egg group	Undiscovered	呼ぶ	21	2.754	3.70e-06	30	cannot tell	core
+egg group	Undiscovered	能力	14	3.164	4.34e-05	22	cannot tell	common
+egg group	Undiscovered	大地	11	5.708	4.57e-05	24	cannot tell	common
+egg group	Undiscovered	別世界	5	inf	1.52e-04	9	cannot tell	absent
 egg group	Undiscovered	湧き上がる	3	inf	2.33e-04	3	cannot tell	neither
-egg group	Undiscovered	別世界	5	7.459	3.95e-04	9	cannot tell	absent
-egg group	Undiscovered	伝わる	7	6.943	6.84e-04	6	cannot tell	core
+egg group	Undiscovered	伝わる	7	7.948	5.21e-04	6	cannot tell	core
 egg group	Water 1	泳ぐ	24	2.733	4.84e-12	87	spread	common
 egg group	Water 1	海	26	2.379	4.60e-11	128	spread	core
 egg group	Water 1	水	30	1.959	1.10e-10	103	spread	core
@@ -991,13 +993,11 @@ egg group	Water 3	復元	5	3.334	7.10e-04	10	cannot tell	neither
 egg group	Water 3	殻	7	2.517	7.82e-04	47	not spread	common
 egg group	Water 3	隠れる	6	2.749	7.87e-04	7	cannot tell	common
 egg group	Water 3	中身	5	3.141	8.99e-04	8	cannot tell	common
-gender	Gender known	攻撃	123	2.721	8.26e-04	206	spread	common
-gender	Gender known	尻尾	74	3.549	9.20e-04	369	spread	common
-gender	Gender unknown	謎	19	3.738	3.49e-10	29	cannot tell	core
-gender	Gender unknown	宇宙	7	4.578	3.66e-06	13	cannot tell	common
-gender	Gender unknown	姿	24	1.251	1.05e-05	47	not spread	core
-gender	Gender unknown	空中	6	3.923	9.35e-05	14	cannot tell	common
-gender	Gender unknown	発信	3	inf	1.35e-04	8	cannot tell	neither
-gender	Gender unknown	不可思議	3	5.437	1.96e-04	3	cannot tell	neither
-gender	Gender unknown	コア	3	6.99	3.76e-04	28	cannot tell	neither
-gender	Gender unknown	科学力	3	6.967	5.71e-04	7	cannot tell	absent
+gender	Gender unknown	謎	10	3.37	6.05e-08	20	cannot tell	core
+gender	Gender unknown	宇宙	6	4.434	1.10e-05	12	cannot tell	common
+gender	Gender unknown	空中	6	3.782	5.43e-05	14	cannot tell	common
+gender	Gender unknown	発信	3	inf	5.53e-05	8	cannot tell	neither
+gender	Gender unknown	不可思議	3	5.919	1.87e-04	3	cannot tell	neither
+gender	Gender unknown	古代	7	2.805	2.37e-04	15	cannot tell	common
+gender	Gender unknown	科学力	3	6.884	4.61e-04	7	cannot tell	absent
+gender	Gender unknown	組み替える	3	inf	8.24e-04	8	cannot tell	neither

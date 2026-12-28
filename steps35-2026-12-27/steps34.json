@@ -24,29 +24,29 @@
   },
   "L3 games": 33,
   "step3": {
-   "words": 26964,
+   "words": 26965,
    "piles": {
     "ordinary": 9748,
-    "rare": 9329,
+    "rare": 9330,
     "franchise keyword": 7887
    },
    "K1": {
     "not": 10772,
-    "cannot": 9336,
+    "cannot": 9337,
     "key": 6856
    },
    "K2": {
     "not": 13486,
-    "cannot": 9336,
+    "cannot": 9337,
     "key": 4142
    },
    "L3": {
-    "cannot": 24038,
+    "cannot": 24039,
     "not": 2926
    },
    "L4": {
     "not": 12868,
-    "cannot": 14091,
+    "cannot": 14092,
     "locked": 5
    },
    "nominated": [],
@@ -633,7 +633,7 @@
     "tokens": 149698,
     "words tested": 6898,
     "key": 398,
-    "cannot tell": 2930,
+    "cannot tell": 2931,
     "top": [
      "ガラル",
      "ジムチャレンジ",
@@ -803,12 +803,12 @@
     "reference tokens": 2325741,
     "games": 26,
     "K4": {
-     "cannot": 3206,
+     "cannot": 3207,
      "not": 2961,
      "key": 1492
     },
     "L2": {
-     "cannot": 6318,
+     "cannot": 6319,
      "not": 1334,
      "locked": 7
     },
@@ -848,7 +848,7 @@
      "大きな",
      "迚も"
     ],
-    "cannot tell (to step 5)": 5997
+    "cannot tell (to step 5)": 5998
    },
    "item": {
     "tokens": 38534,
@@ -1478,7 +1478,7 @@
      "巻き上げる",
      "大岩"
     ],
-    "K5 cannot tell (to step 5)": 1446
+    "K5 cannot tell (to step 5)": 1447
    },
    "dex Flying": {
     "units of the type": 76,
@@ -1862,8 +1862,8 @@
     "words": [
      "炎",
      "火傷",
-     "尽くす",
      "焼く",
+     "尽くす",
      "燃え滾る",
      "状態",
      "纏う",
@@ -4652,8 +4652,8 @@
  },
  "en": {
   "load": {
-   "newly written": 196934,
-   "same sequence": 161255,
+   "newly written": 196931,
+   "same sequence": 161258,
    "not own": 74256,
    "reprint (80 %)": 15909
   },
@@ -4662,9 +4662,9 @@
    "dex": 10088,
    "move": 3125,
    "item": 3280,
-   "description": 3416
+   "description": 3413
   },
-  "tokens (story and lore)": 3126189,
+  "tokens (story and lore)": 3126131,
   "other franchises": {
    "Dark Souls": 124065,
    "Elden Ring": 185109,
@@ -4685,8 +4685,8 @@
     "rare": 5377
    },
    "K1": {
-    "not": 9221,
-    "key": 2962,
+    "not": 9220,
+    "key": 2963,
     "cannot": 5381
    },
    "K2": {
@@ -5103,9 +5103,9 @@
     ]
    },
    "Platinum": {
-    "tokens": 72839,
-    "words tested": 3645,
-    "key": 194,
+    "tokens": 72781,
+    "words tested": 3644,
+    "key": 192,
     "cannot tell": 1606,
     "top": [
      "galactic",
@@ -5473,7 +5473,7 @@
   "step4.2": {
    "dex": {
     "tokens": 211485,
-    "reference tokens": 2734786,
+    "reference tokens": 2734728,
     "games": 27,
     "K4": {
      "not": 2837,
@@ -5525,7 +5525,7 @@
    },
    "item": {
     "tokens": 52340,
-    "reference tokens": 3067534,
+    "reference tokens": 3067476,
     "games": 29,
     "K4": {
      "cannot": 1383,
@@ -5570,13 +5570,13 @@
     "cannot tell (to step 5)": 1361
    },
    "description": {
-    "tokens": 43422,
+    "tokens": 43364,
     "reference tokens": 2811531,
     "games": 27,
     "K4": {
      "key": 430,
-     "not": 1762,
-     "cannot": 1571
+     "not": 1760,
+     "cannot": 1568
     },
     "L2": "no types for this kind of text",
     "style words": 0,
@@ -5613,11 +5613,11 @@
      "sandwich",
      "eat"
     ],
-    "cannot tell (to step 5)": 1541
+    "cannot tell (to step 5)": 1538
    },
    "dialogue": {
     "tokens": 2818942,
-    "reference tokens": 345655,
+    "reference tokens": 345597,
     "games": 34,
     "K4": {
      "not": 11665,
@@ -5663,7 +5663,7 @@
    },
    "move": {
     "tokens": 46244,
-    "reference tokens": 3086878,
+    "reference tokens": 3086820,
     "games": 30,
     "K4": {
      "not": 711,
@@ -7884,8 +7884,8 @@
     "members": 69,
     "members with a key word": 60,
     "word-member results": {
-     "not": 2712,
-     "cannot": 4448,
+     "not": 2713,
+     "cannot": 4447,
      "key": 541
     },
     "examples": [
@@ -11393,9 +11393,8 @@
     },
     "everyday": {
      "core": 10,
-     "common": 12,
-     "neither": 3,
-     "cannot tell": 1
+     "common": 13,
+     "neither": 3
     },
     "words": [
      "âme",
@@ -14674,13 +14673,13 @@
    "words": 39587,
    "piles": {
     "rare": 17804,
-    "franchise keyword": 9045,
-    "ordinary": 12738
+    "franchise keyword": 9044,
+    "ordinary": 12739
    },
    "K1": {
     "cannot": 17809,
-    "key": 8126,
-    "not": 13652
+    "key": 8125,
+    "not": 13653
    },
    "K2": {
     "cannot": 17809,
@@ -15985,8 +15984,8 @@
      "lähmen",
      "energie",
      "steckdose",
-     "abzapfen",
      "zapfen",
+     "abzapfen",
      "verursachen",
      "aneinanderreiben",
      "überschüssig",
@@ -16398,8 +16397,7 @@
     "everyday": {
      "common": 8,
      "core": 4,
-     "neither": 5,
-     "cannot tell": 1
+     "neither": 6
     },
     "words": [
      "seele",

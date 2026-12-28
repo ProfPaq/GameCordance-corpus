@@ -191,7 +191,7 @@ ja	habitat	forest	noun.plant	15	茸 胞子 花 草 綿 蔓 皮 傘 緑 蕾 サ�
 ja	habitat	urban	noun.group	29	塵 空間 女性 玉 側 元 流れ データ 固まり 富 機械 王族 連続 コレクション ストレート ファン プール 会社 内容 再現 分裂 区別 家族 市場 構造	80
 ja	egg group	Grass	noun.food	26	林檎 液 果物 パンチ ビート 皮 氷 湧き水 アイスキャンディー 一口 果実 翼 アイス ジュース ハーブ ブルー 作物 切れ 清水 湧水 生地 糧 食事 食料 香辛料	74
 ja	egg group	Grass	noun.plant	16	綿 林檎 切り株 ビート 皮 綿毛 緑 果実 水苔 ハーブ 作物 果肉 殻 苔 茎 茨	71
-ja	egg group	Undiscovered	noun.feeling	43	影 怒り 覚悟 願い事 喜び 悲しみ 理想 信頼 安全 幸せ 思い 怨念 情熱 感謝 慈愛 敵対 熱 邪悪 願い 不安 冷静 制圧 困難 孤独 平和	77
+ja	egg group	Undiscovered	noun.feeling	42	影 怒り 覚悟 願い事 喜び 悲しみ 理想 信頼 安全 幸せ 得意 思い 怨念 情熱 感謝 慈愛 敵対 熱 邪悪 願い 冷静 制圧 困難 孤独 平和	77
 en	item category	All machines	noun.event	47	end climb roar smash thunderbolt bit crack draw exit flash song voice whirlpool dance decrease earthquake howl movement pulse quake result shock spin spread stop	51
 en	item category	All mail	adj.all	27	red favorite blue bright colorful cool express first floral green high huge introductory light mechanical pretty set three underwater world arch chilly extravagant giant gorgeous	23
 en	item category	All mail	noun.act	12	thing blaze draw express field first look pose set suspension tension cover	12
@@ -545,8 +545,7 @@ en	habitat	water's edge	adj.pert	25	fossil mystical nocturnal pacific prehistori
 en	egg group	Amorphous	adj.pert	26	future positive putrid volcanic cellular green aromatic circulatory essential industrial spectral bodily digestive electronic environmental gastric hypnotic incident indian nervous nocturnal perceptive prehistoric radio self	50
 en	egg group	Dragon	adj.pert	28	bladed geothermal mystical vertical mucous cellular conical digestive elemental fahrenheit herbal marine mineral solar structural topographical volcanic agricultural bodily chemical electric fossil incident melodic pectoral	54
 en	egg group	Grass	adj.pert	26	nocturnal fahrenheit aquatic green parasitic tropical chemical cryogenic herbal mineral nervous polish regional ritual scientific carnivorous environmental essential historical incident local mural self sensory skinny	50
-en	egg group	Undiscovered	adj.pert	32	genetic scientific ideal nervous specific torrential cellular electrical heavenly phenomenal tidal volcanic academic avian critical cyclopean extraterrestrial fossil green hex incident marine mental paleozoic prehistoric	56
-en	gender	Gender unknown	adj.pert	33	magnetic electromagnetic radio fahrenheit nervous planetary cellular green lunar molecular polish solar electronic future geometric local mechanical mineral physical academic chaotic critical digital dimensional genetic	117
+en	gender	Gender unknown	adj.pert	28	magnetic electromagnetic radio fahrenheit nervous planetary cellular green lunar molecular polish scientific solar electronic geometric local mechanical mineral academic chaotic digital dimensional genetic mural neural	112
 fr	item category	All machines	noun.event	40	fuir rotation tremblement fond hasard ouvrir rassembler torrent voyager balayer concentration côté danse durée déplacement feu foudre idée mouvement part piétiner répéter souffle séisme tourbillon	38
 fr	item category	All mail	adj.all	21	monde aimer bleu froid luxuriant mécanique peu recouvrir rouge solide sous-marin trois vide colorer floral gigantesque magnifique mobile multicolore ravissant voûte	14
 fr	item category	All mail	noun.act	15	dessin aimer air champ froid geler herbe mine mécanique parler question remerciement répondre ligne voûte	15
@@ -891,7 +890,7 @@ fr	item pocket	Poké Balls	noun.possession	5	espèce action gagner ressource ré
 fr	item pocket	Poké Balls	verb.contact	10	parc grotte sous-marin capsule décorer forêt jeter partir prendre sac	18
 fr	item pocket	TMs and HMs	noun.event	40	fuir rotation tremblement fond hasard ouvrir rassembler torrent voyager balayer concentration côté danse durée déplacement feu foudre idée mouvement part piétiner répéter souffle séisme tourbillon	38
 fr	shape	Legs	noun.plant	27	liane peau branche arbre pétale spore bourgeon graine racine baie oreille balle barbe fleur gland noix noyau voile amertume caoutchouc corne grappe paume pollen protubérance	121
-fr	egg group	Undiscovered	noun.process	29	fleur source souffle grandir culture réaction vapeur végétation civilisation défense déplacement stocker ébullition équilibre carbone congeler croissance explosion expression formation fusion givre guérison incendie mécanisme	65
+fr	egg group	Undiscovered	noun.process	29	fleur source souffle culture réaction vapeur végétation civilisation défense déplacement grandir stocker ébullition équilibre carbone congeler croissance explosion expression formation fusion givre guérison incendie mécanisme	63
 de	item category	All machines	adj.all	127	bezwingbar bekannt empor energiegeladen stählern allerdings außerdem brutal einsetzbar extrem folgend gewaltig kalt leicht mindestens nah platt unbarmherzig unbeliebt unmöglich verheerend vielleicht virtuell vollkommen allmählich	104
 de	item category	All machines	noun.cognition	25	fähigkeit kralle art verwirrung feld laden ablenkung aura baum bewegung einfluss hindernis raumzeit richtung stechen vertrauen zufall fall gehirn kopie lockvogel plage rücksicht teil weise	29
 de	item category	All machines	noun.event	22	beben umfeld anzahl bein brand erscheinen geheimnis schwall strudel wiederholung zeitraum fest höhe lichtblitz misserfolg rennen schrei schwung stoß strom verlust vibration	17
@@ -1158,3 +1157,4 @@ de	egg group	Grass	noun.plant	16	baumstumpf strahl rumpf stamm stiel wasserpflan
 de	egg group	Human-Like	adj.pert	25	geometrisch geistig mental rhythmisch bemerkenswert formidabel spirituell dornig elektrisch erfahren gezielt gleich identisch außerirdisch besessen eifrig eindrücklich einheitlich esoterisch grandios gütig imposant niederträchtig psychisch übersinnlich	50
 de	egg group	Undiscovered	noun.phenomenon	27	laserstrahl gewitter meteor bindung nebel resultat blut luftwiderstand naturenergie strahl wucht aufgabe aurora auswirkung bote brise effekt ergebnis fliehkraft laser luftzug mond potenzial schleier schwung	52
 de	egg group	Water 1	noun.food	20	fisch sirup dose fleisch aroma lebensmittel mahlzeit bitter becken brot brust eingeweide gewürz kleinigkeit küche nahrungsmittel platte wurzel zutat pflanzen	40
+de	gender	Gender unknown	noun.quantity	11	druck ernte raum tasse dreier einheit unmenge kanne kessel kilometer million	25
