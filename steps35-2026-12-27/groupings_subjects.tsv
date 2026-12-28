@@ -192,7 +192,7 @@ ja	habitat	urban	noun.group	29	塵 空間 女性 玉 側 元 流れ データ �
 en	item category	All machines	noun.event	47	end climb roar smash thunderbolt bit crack draw exit flash song voice whirlpool dance decrease earthquake howl movement pulse quake result shock spin spread stop	51
 en	item category	All mail	adj.all	27	red favorite blue bright colorful cool express first floral green high huge introductory light mechanical pretty set three underwater world arch chilly extravagant giant gorgeous	23
 en	item category	All mail	noun.act	12	thing blaze draw express field first look pose set suspension tension cover	12
-en	item category	All mail	noun.artifact	22	drawbridge thing blue brick draw express field first green high light mine set sketch space steel suspension three arch cover heart snow	20
+en	item category	All mail	noun.artifact	21	drawbridge thing blue brick draw express field first green high light set sketch space steel suspension three arch cover heart snow	19
 en	item category	All mail	noun.attribute	18	red invitation question thing blaze blue cool expanse green high light look note pose time vintage heart recommendation	21
 en	item category	All mail	noun.communication	13	invitation question thing express first light note recipient reply sketch space reader recommendation	14
 en	item category	All mail	noun.object	12	red sky blue coal draw expanse field green world cover giant rainbow	12
@@ -510,7 +510,7 @@ en	item pocket	Key Items	noun.animal	29	hide cinnabar game world mane permit sca
 en	item pocket	Key Items	noun.plant	26	ash box grass mahogany rocket cap honesty hop scale seed sticker trunk carrot elder flag goldenrod heath lens mallow meat pink stick sycamore tea vegetable	42
 en	item pocket	Mail	adj.all	27	red favorite blue bright colorful cool express first floral green high huge introductory light mechanical pretty set three underwater world arch chilly extravagant giant gorgeous	23
 en	item pocket	Mail	noun.act	12	thing blaze draw express field first look pose set suspension tension cover	12
-en	item pocket	Mail	noun.artifact	22	drawbridge thing blue brick draw express field first green high light mine set sketch space steel suspension three arch cover heart snow	20
+en	item pocket	Mail	noun.artifact	21	drawbridge thing blue brick draw express field first green high light set sketch space steel suspension three arch cover heart snow	19
 en	item pocket	Mail	noun.attribute	18	red invitation question thing blaze blue cool expanse green high light look note pose time vintage heart recommendation	21
 en	item pocket	Mail	noun.communication	13	invitation question thing express first light note recipient reply sketch space reader recommendation	14
 en	item pocket	Mail	noun.object	12	red sky blue coal draw expanse field green world cover giant rainbow	12
@@ -553,6 +553,7 @@ fr	item category	All mail	verb.communication	14	air champ courrier flamme herbe 
 fr	item category	All mail	verb.competition	8	champ herbe parler poser présenter sous-marin donner suspendre	6
 fr	item category	All mail	verb.contact	14	aimer bâtir charbon ciel courrier herbe poser présenter recouvrir sous-marin vide acier donner suspendre	11
 fr	item category	All mail	verb.motion	8	geler poser présenter sous-marin traverser vide donner voûte	6
+fr	item category	All mail	verb.perception	5	air parler poser présenter traverser	5
 fr	item category	Apricorn balls	adj.all	8	mieux amical inférieur lourd niveau rapide rapidement sauvage	9
 fr	item category	Apricorn balls	adv.all	5	mieux lourd rapide rapidement sauvage	6
 fr	item category	Apricorn balls	noun.attribute	4	sexe espèce niveau tendance	7
@@ -659,13 +660,13 @@ fr	item category	Event items	verb.creation	17	aller carte rendre composer destin
 fr	item category	Event items	verb.motion	20	aller ferry lumière rendre roc bateau chasser confier dire disparaître entrer prendre près roche serrure terre tomber transmettre trouver visage	27
 fr	item category	Event items	verb.perception	15	masque disparaître déterrer entrer inscrire lune montrer offrir ouvrir prendre produire sujet terre trouver visage	16
 fr	item category	Event items	verb.social	23	aller permettre rendre bateau charger chasser décorer entrer fête inscrire laisser lune offrir ouvrir prendre ramasser renfermer servir signer sujet tomber trouver élire	28
-fr	item category	Evolution	adj.all	37	transparent dur rare couleur divers douteux jaune lumière orange sombre épais beaucoup bleu bouche capable combustible couche coupant drôle grand lourd lune léger métal plein	49
-fr	item category	Evolution	noun.location	8	lumière orange sombre abriter bloc couche léger œil	10
+fr	item category	Evolution	adj.all	38	transparent dur rare couleur divers douteux jaune lumière orange sombre sucré épais beaucoup bleu bouche capable combustible couche coupant drôle grand lourd lune léger métal	51
+fr	item category	Evolution	noun.location	9	lumière orange sombre sucré abriter bloc couche léger œil	12
 fr	item category	Evolution	noun.object	19	écaille dragon orange arc-en-ciel bleu bloc bouche fil herbe lune morceau nuage rouge soleil éclat baie feuille ruban étoile	22
 fr	item category	Evolution	noun.phenomenon	8	lumière éclair flocon lune neige nuage soleil fleur	9
 fr	item category	Evolution	noun.plant	10	écaille fraise orange herbe verre œuf baie feuille fleur trèfle	13
-fr	item category	Evolution	noun.substance	13	couleur orange bleu bloc boue combustible métal neige tissu tourbe verre épice acide	14
-fr	item category	Evolution	verb.perception	10	sembler abriter lune parfum soleil verre épice acide feuille œil	8
+fr	item category	Evolution	noun.substance	14	couleur orange sucré bleu bloc boue combustible métal neige tissu tourbe verre épice acide	16
+fr	item category	Evolution	verb.perception	11	sembler sucré abriter lune parfum soleil verre épice acide feuille œil	10
 fr	item category	Evolution	verb.weather	4	lumière neige nuage feuille	4
 fr	item category	Flutes	adj.all	4	bleu fin jaune rouge	10
 fr	item category	Flutes	verb.body	3	réveiller mettre soigner	6
@@ -689,14 +690,17 @@ fr	item category	Gameplay	verb.creation	36	recevoir aller destiner lire mettre p
 fr	item category	Gameplay	verb.perception	25	protéger recevoir signaler cacher garder mettre partir œil anneau bonbon cas clignoter contrôler créer entendre favoriser inscrire prendre présenter refléter rencontrer sujet terre voir soigner	35
 fr	item category	Gameplay	verb.social	57	battre protéger recevoir servir aller expérience garder mettre participer partir porter ramasser rassembler remplir rouler réaliser transporter aide aider appeler cadeau capitaine charger commencer constituer	75
 fr	item category	Gameplay	verb.stative	43	conserver protéger recevoir servir aller lire mettre participer partir porter rassembler remplir requérir réaliser salle vouloir aide aider appeler centre commencer constituer contrôler dessiner devoir	63
-fr	item category	Healing	adj.all	6	amer minéral pur baie riche sucré	10
+fr	item category	Healing	adj.all	6	amer sucré minéral pur baie riche	12
 fr	item category	Healing	adv.all	3	amer pur extrêmement	6
-fr	item category	Healing	noun.artifact	5	eau poudre baie médicament sucré	7
+fr	item category	Healing	noun.artifact	5	sucré eau poudre baie médicament	9
 fr	item category	Healing	noun.attribute	2	amer chocolat	4
 fr	item category	Healing	noun.body	4	amer jus lait racine	8
-fr	item category	Healing	noun.food	7	amer eau jus lait baie chocolat sucré	12
+fr	item category	Healing	noun.food	7	amer sucré eau jus lait baie chocolat	14
+fr	item category	Healing	noun.location	2	sucré racine	4
+fr	item category	Healing	noun.quantity	2	sucré racine	4
+fr	item category	Healing	noun.substance	4	sucré eau minéral poudre	9
 fr	item category	Healing	verb.change	4	eau lait poudre racine	7
-fr	item category	Healing	verb.perception	2	amer sucré	4
+fr	item category	Healing	verb.perception	2	amer sucré	6
 fr	item category	Held items	noun.state	21	sauvage lichen léger chance lumière place raison sphère baisse cas contact dé loupe manque potentiel statut tempête utilisation énergie endroit priorité	31
 fr	item category	In a pinch	noun.time	4	fois taux premier vitesse	10
 fr	item category	Loot	adj.all	34	rouge pur fin agréable bien colorer cuivre ordinaire os personne protecteur ravissant alors blanc blanchâtre boucle brillant droit encore immémorial important intérieur lettre mille motif	57
@@ -868,6 +872,7 @@ fr	item pocket	Mail	verb.communication	14	air champ courrier flamme herbe neige 
 fr	item pocket	Mail	verb.competition	8	champ herbe parler poser présenter sous-marin donner suspendre	6
 fr	item pocket	Mail	verb.contact	14	aimer bâtir charbon ciel courrier herbe poser présenter recouvrir sous-marin vide acier donner suspendre	11
 fr	item pocket	Mail	verb.motion	8	geler poser présenter sous-marin traverser vide donner voûte	6
+fr	item pocket	Mail	verb.perception	5	air parler poser présenter traverser	5
 fr	item pocket	Poké Balls	adj.all	33	supérieur grand rare sombre sous-marin amical faible long occasion rapidement sûr aquatique confortable difficile divers début inférieur meilleur milieu motif niveau pareil particulier plutôt pratique	48
 fr	item pocket	Poké Balls	adv.all	13	grand anciennement assez déjà long rapidement assurément autant meilleur plutôt uniquement vivre juste	21
 fr	item pocket	Poké Balls	noun.body	4	sexe action capsule milieu	7

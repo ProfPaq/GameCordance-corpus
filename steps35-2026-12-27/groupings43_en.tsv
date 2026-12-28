@@ -17,6 +17,7 @@ item category	All machines	lower	37	2.005	6.80e-08	21	cannot tell	core
 item category	All machines	switch	15	4.342	4.65e-07	8	cannot tell	common
 item category	All machines	burn	16	3.206	2.54e-06	13	cannot tell	core
 item category	All machines	stat	56	1.22	2.90e-06	35	cannot tell	neither
+item category	All machines	leave	28	2.362	6.38e-06	11	cannot tell	core
 item category	All machines	next	17	2.929	1.04e-05	14	cannot tell	core
 item category	All machines	charge	13	4.558	1.30e-05	8	cannot tell	core
 item category	All machines	flinch	15	3.619	1.46e-05	6	cannot tell	neither
@@ -30,8 +31,8 @@ item category	All machines	psychic	9	4.423	5.14e-04	3	cannot tell	neither
 item category	All machines	hit	28	1.665	7.29e-04	17	cannot tell	core
 item category	All machines	flame	6	5.085	9.90e-04	4	cannot tell	common
 item category	All mail	print	28	inf	3.10e-37	13	spread	core
-item category	All mail	stationery	24	inf	4.69e-34	26	not spread	neither
 item category	All mail	delivery	24	inf	4.69e-34	24	not spread	common
+item category	All mail	stationery	24	inf	4.69e-34	26	not spread	neither
 item category	All mail	feature	28	6.882	2.03e-33	17	spread	core
 item category	All mail	let	24	7.243	7.50e-31	16	not spread	core
 item category	All mail	hold	35	2.454	4.53e-25	31	spread	core
@@ -313,8 +314,8 @@ item category	Plot advancement	legend	6	5.468	1.81e-06	4	cannot tell	common
 item category	Plot advancement	harvest	7	4.56	3.36e-06	6	cannot tell	common
 item category	Plot advancement	team	7	4.835	3.59e-06	8	cannot tell	common
 item category	Plot advancement	hoenn	3	inf	2.35e-05	2	cannot tell	absent
-item category	Plot advancement	peony	4	inf	8.46e-05	3	cannot tell	cannot tell
 item category	Plot advancement	clue	4	inf	8.46e-05	3	cannot tell	common
+item category	Plot advancement	peony	4	inf	8.46e-05	3	cannot tell	cannot tell
 item category	Plot advancement	region	7	2.787	1.20e-04	6	cannot tell	core
 item category	Plot advancement	tone	3	inf	2.04e-04	3	cannot tell	core
 item category	Plot advancement	galactic	3	inf	4.42e-04	3	cannot tell	neither
@@ -324,8 +325,8 @@ item category	Plot advancement	silph	3	6.248	8.11e-04	5	cannot tell	absent
 item category	Plot advancement	co	3	6.248	8.11e-04	5	cannot tell	core
 item category	Plot advancement	belong	4	5.106	8.51e-04	4	cannot tell	core
 item category	Plot advancement	shiny	3	3.945	8.59e-04	2	cannot tell	common
-item category	Plot advancement	devon	4	5.193	9.88e-04	6	cannot tell	common
 item category	Plot advancement	corporation	4	5.193	9.88e-04	4	cannot tell	common
+item category	Plot advancement	devon	4	5.193	9.88e-04	6	cannot tell	common
 item category	Revival	max	5	5.812	1.53e-08	4	cannot tell	neither
 item category	Revival	revive	4	inf	1.74e-08	17	spread	common
 item category	Revival	maximum	4	6.264	3.48e-07	4	cannot tell	common
@@ -595,8 +596,8 @@ item pocket	Key Items	chimney	4	inf	5.94e-04	4	cannot tell	neither
 item pocket	Key Items	storage	4	inf	8.33e-04	4	cannot tell	common
 item pocket	Key Items	shiny	4	3.306	9.17e-04	6	cannot tell	common
 item pocket	Mail	print	28	inf	3.10e-37	13	spread	core
-item pocket	Mail	stationery	24	inf	4.69e-34	26	not spread	neither
 item pocket	Mail	delivery	24	inf	4.69e-34	24	not spread	common
+item pocket	Mail	stationery	24	inf	4.69e-34	26	not spread	neither
 item pocket	Mail	feature	28	6.882	2.03e-33	17	spread	core
 item pocket	Mail	let	24	7.243	7.50e-31	16	not spread	core
 item pocket	Mail	hold	35	2.454	4.53e-25	31	spread	core
@@ -682,6 +683,7 @@ item pocket	TMs and HMs	lower	37	2.005	6.80e-08	21	cannot tell	core
 item pocket	TMs and HMs	switch	15	4.342	4.65e-07	8	cannot tell	common
 item pocket	TMs and HMs	burn	16	3.206	2.54e-06	13	cannot tell	core
 item pocket	TMs and HMs	stat	56	1.22	2.90e-06	35	cannot tell	neither
+item pocket	TMs and HMs	leave	28	2.362	6.38e-06	11	cannot tell	core
 item pocket	TMs and HMs	next	17	2.929	1.04e-05	14	cannot tell	core
 item pocket	TMs and HMs	charge	13	4.558	1.30e-05	8	cannot tell	core
 item pocket	TMs and HMs	flinch	15	3.619	1.46e-05	6	cannot tell	neither

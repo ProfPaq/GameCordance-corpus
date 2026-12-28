@@ -12,7 +12,7 @@ dex	Fire	feuer	27	5.418	1.64e-27	84	spread	core
 dex	Fire	lodern	19	5.117	1.27e-19	57	spread	neither
 dex	Fire	heiß	24	3.957	1.23e-18	94	spread	core
 dex	Fire	brennen	11	5.057	4.22e-11	26	cannot tell	core
-dex	Fire	celsius	17	3.38	5.82e-11	51	not spread	neither
+dex	Fire	celsius	17	3.38	5.82e-11	51	not spread	common
 dex	Fire	feurig	11	4.971	1.04e-10	21	cannot tell	neither
 dex	Fire	verbrennen	12	4.356	2.16e-10	34	cannot tell	common
 dex	Fire	glühend	10	5.396	4.56e-10	28	cannot tell	common
@@ -43,14 +43,14 @@ dex	Fire	versengen	4	6.039	3.25e-04	6	cannot tell	neither
 dex	Fire	rauch	3	inf	4.25e-04	8	cannot tell	common
 dex	Fire	heizen	4	4.513	4.60e-04	5	cannot tell	neither
 dex	Fire	schmelzen	6	2.802	6.92e-04	13	cannot tell	common
-dex	Fire	auflodern	4	4.086	7.13e-04	4	cannot tell	absent
+dex	Fire	auflodern	4	4.086	7.13e-04	4	cannot tell	cannot tell
 dex	Fire	verbrennung	5	3.566	7.40e-04	6	cannot tell	neither
 dex	Fire	vulkankrater	3	5.673	9.96e-04	15	cannot tell	absent
 dex	Water	wasser	59	2.588	1.58e-28	291	spread	core
 dex	Water	schwimmen	37	4.17	2.14e-23	174	spread	core
 dex	Water	meer	36	2.9	7.17e-16	152	spread	core
 dex	Water	strömung	11	inf	3.95e-09	18	cannot tell	common
-dex	Water	flosse	13	4.748	2.33e-08	50	spread	common
+dex	Water	flosse	13	4.748	2.33e-08	50	spread	neither
 dex	Water	meeresgrund	13	4.116	8.53e-08	20	cannot tell	neither
 dex	Water	schwimmer	11	5.05	8.73e-08	30	cannot tell	common
 dex	Water	beute	48	1.063	1.06e-07	206	spread	common
@@ -136,7 +136,7 @@ dex	Electric	ladung	6	4.799	3.14e-06	26	cannot tell	common
 dex	Electric	statisch	6	4.677	3.44e-06	21	cannot tell	neither
 dex	Electric	knistern	6	4.771	4.62e-06	13	cannot tell	neither
 dex	Electric	einschlagen	6	4.914	5.25e-06	7	cannot tell	common
-dex	Electric	donner	6	4.698	4.48e-05	11	cannot tell	common
+dex	Electric	donner	6	4.698	4.48e-05	11	cannot tell	neither
 dex	Electric	organ	9	2.675	8.16e-05	12	cannot tell	common
 dex	Electric	spannung	4	5.679	8.19e-05	6	cannot tell	common
 dex	Electric	stromausfall	3	inf	1.16e-04	12	cannot tell	neither
@@ -164,7 +164,7 @@ dex	Ice	einfrieren	9	8.848	1.73e-10	15	cannot tell	neither
 dex	Ice	eisig	11	4.674	6.36e-10	23	cannot tell	neither
 dex	Ice	kälte	13	3.661	9.72e-10	25	cannot tell	common
 dex	Ice	schneesturm	8	6.67	3.75e-09	12	cannot tell	neither
-dex	Ice	celsius	13	3.115	2.18e-08	30	cannot tell	neither
+dex	Ice	celsius	13	3.115	2.18e-08	30	cannot tell	common
 dex	Ice	eiskalt	7	5.171	1.95e-07	11	cannot tell	neither
 dex	Ice	verschneien	6	6.272	2.62e-07	15	cannot tell	common
 dex	Ice	eisberg	6	5.5	2.64e-07	8	cannot tell	neither

@@ -1,6 +1,6 @@
 kind	type	word	units_of_type	log2_MH_ratio	chance	count_in_type_text	L1	everyday_level
-dex	Normal	pelage	12	2.158	1.62e-04	27	cannot tell	neither
-dex	Normal	fourrure	13	1.957	2.32e-04	37	spread	common
+dex	Normal	pelage	12	2.124	1.89e-04	27	cannot tell	neither
+dex	Normal	fourrure	13	1.929	2.52e-04	37	spread	common
 dex	Normal	nid	18	1.361	6.44e-04	38	spread	common
 dex	Normal	territoire	16	1.431	7.46e-04	41	spread	common
 dex	Normal	cercle	6	3.16	9.11e-04	11	cannot tell	core
@@ -93,7 +93,7 @@ dex	Grass	graine	7	4.001	1.86e-05	33	spread	common
 dex	Grass	odeur	15	1.965	2.15e-05	47	spread	common
 dex	Grass	dégager	15	1.877	5.16e-05	29	cannot tell	common
 dex	Grass	éclore	10	2.679	6.08e-05	20	cannot tell	neither
-dex	Grass	sucré	10	2.441	6.69e-05	22	cannot tell	absent
+dex	Grass	sucré	10	2.441	6.69e-05	22	cannot tell	common
 dex	Grass	végétation	6	4.34	9.56e-05	7	cannot tell	common
 dex	Grass	immobile	12	2.13	9.88e-05	20	cannot tell	common
 dex	Grass	jungle	6	3.446	1.39e-04	17	cannot tell	neither
@@ -122,7 +122,7 @@ dex	Electric	envoyer	16	2.412	4.90e-08	42	spread	core
 dex	Electric	électrifier	6	inf	8.66e-08	10	cannot tell	neither
 dex	Electric	libérer	17	2.352	9.88e-08	45	not spread	common
 dex	Electric	volt	5	inf	1.51e-07	21	cannot tell	neither
-dex	Electric	quantité	10	3.375	6.31e-07	18	cannot tell	core
+dex	Electric	quantité	10	3.533	3.24e-07	18	cannot tell	core
 dex	Electric	stocker	11	3.067	1.17e-06	32	cannot tell	neither
 dex	Electric	centrale	6	5.077	1.53e-06	22	cannot tell	common
 dex	Electric	décharger	5	6.394	2.08e-06	13	cannot tell	common
@@ -130,21 +130,21 @@ dex	Electric	emmagasiner	13	2.508	2.20e-06	27	cannot tell	neither
 dex	Electric	statique	6	4.788	3.20e-06	29	cannot tell	neither
 dex	Electric	tension	6	6.199	3.83e-06	9	cannot tell	common
 dex	Electric	étincelle	6	4.633	7.70e-06	35	cannot tell	common
-dex	Electric	électrik	6	5.61	9.18e-06	5	cannot tell	absent
 dex	Electric	orageux	5	inf	1.22e-05	16	cannot tell	neither
 dex	Electric	intensité	6	3.645	1.80e-05	9	cannot tell	common
-dex	Electric	émettre	15	1.698	3.47e-05	47	spread	common
+dex	Electric	électrik	6	4.735	2.24e-05	5	cannot tell	absent
+dex	Electric	émettre	15	1.729	2.64e-05	47	spread	common
 dex	Electric	recharger	4	7.643	7.56e-05	6	cannot tell	neither
+dex	Electric	énergie	25	1.062	7.64e-05	67	spread	core
 dex	Electric	électrocution	3	inf	7.76e-05	4	cannot tell	absent
-dex	Electric	énergie	25	1.05	9.03e-05	67	spread	core
 dex	Electric	gronder	5	5.337	9.30e-05	5	cannot tell	neither
 dex	Electric	panne	3	inf	1.14e-04	8	cannot tell	common
 dex	Electric	accumuler	11	1.994	1.23e-04	31	cannot tell	common
-dex	Electric	joue	6	3.551	1.93e-04	36	cannot tell	neither
+dex	Electric	joue	6	3.551	1.93e-04	36	cannot tell	common
 dex	Electric	poche	8	2.663	2.13e-04	33	cannot tell	core
-dex	Electric	griller	5	3.645	2.25e-04	5	cannot tell	cannot tell
+dex	Electric	griller	5	3.645	2.25e-04	5	cannot tell	common
 dex	Electric	organe	9	2.214	3.59e-04	13	cannot tell	core
-dex	Electric	lancer	12	1.657	4.33e-04	19	cannot tell	core
+dex	Electric	lancer	12	1.696	3.60e-04	19	cannot tell	core
 dex	Electric	survolter	3	inf	4.41e-04	4	cannot tell	neither
 dex	Electric	choc	6	2.663	8.25e-04	13	cannot tell	common
 dex	Ice	glace	28	5.84	4.03e-31	130	spread	core
@@ -158,7 +158,7 @@ dex	Ice	blizzard	8	7.652	1.85e-09	23	cannot tell	neither
 dex	Ice	celsius	13	2.896	7.51e-08	34	spread	neither
 dex	Ice	congeler	6	inf	1.59e-07	10	cannot tell	neither
 dex	Ice	température	15	2.224	6.54e-07	27	cannot tell	common
-dex	Ice	air	20	1.599	1.19e-06	54	spread	core
+dex	Ice	air	20	1.608	1.09e-06	54	spread	core
 dex	Ice	iceberg	5	6.026	3.53e-06	8	cannot tell	neither
 dex	Ice	neigeux	4	inf	1.09e-05	4	cannot tell	neither
 dex	Ice	souffle	8	3.147	1.51e-05	26	cannot tell	common
@@ -179,23 +179,23 @@ dex	Ice	flocon	3	inf	8.50e-04	4	cannot tell	neither
 dex	Ice	mont	4	4.083	9.44e-04	7	cannot tell	common
 dex	Ice	fondre	8	2.099	9.72e-04	15	cannot tell	common
 dex	Fighting	poing	18	3.951	2.25e-14	56	spread	common
-dex	Fighting	combat	25	1.458	2.66e-07	51	spread	core
+dex	Fighting	combat	25	1.46	2.66e-07	51	spread	core
 dex	Fighting	technique	11	3.089	5.51e-07	23	cannot tell	common
 dex	Fighting	adversaire	29	1.105	3.65e-06	71	spread	core
-dex	Fighting	coup	26	1.198	3.68e-06	138	spread	core
-dex	Fighting	muscle	12	2.44	6.18e-06	37	spread	common
-dex	Fighting	entraînement	7	3.705	9.30e-06	18	cannot tell	common
-dex	Fighting	muscler	9	2.889	1.31e-05	15	cannot tell	common
-dex	Fighting	attaque	19	1.462	1.46e-05	28	cannot tell	core
+dex	Fighting	coup	26	1.192	4.18e-06	138	spread	core
+dex	Fighting	muscle	12	2.401	7.85e-06	37	spread	common
+dex	Fighting	entraînement	7	3.697	1.20e-05	18	cannot tell	common
+dex	Fighting	attaque	19	1.466	1.39e-05	28	cannot tell	core
+dex	Fighting	muscler	9	2.863	1.60e-05	15	cannot tell	neither
 dex	Fighting	frapper	16	1.718	2.63e-05	28	cannot tell	core
-dex	Fighting	combatif	5	6.365	3.83e-05	5	cannot tell	neither
+dex	Fighting	combatif	5	6.36	4.60e-05	5	cannot tell	neither
 dex	Fighting	combattre	11	2.277	5.76e-05	14	cannot tell	core
 dex	Fighting	herculéen	3	inf	9.11e-05	3	cannot tell	absent
+dex	Fighting	martial	5	4.029	1.09e-04	15	cannot tell	common
 dex	Fighting	infatigable	3	inf	1.14e-04	3	cannot tell	neither
-dex	Fighting	martial	5	4.023	1.27e-04	15	cannot tell	common
 dex	Fighting	pratiquer	4	4.095	7.42e-04	8	cannot tell	core
 dex	Fighting	valser	3	4.991	7.50e-04	3	cannot tell	neither
-dex	Fighting	défier	6	2.78	9.16e-04	7	cannot tell	common
+dex	Fighting	défier	6	2.785	8.40e-04	7	cannot tell	common
 dex	Poison	toxique	26	4.938	5.02e-25	118	spread	neither
 dex	Poison	poison	27	4.336	6.58e-23	102	spread	common
 dex	Poison	empoisonner	21	4.554	1.79e-18	83	spread	common
@@ -233,8 +233,8 @@ dex	Ground	pierre	12	1.639	5.01e-04	30	spread	core
 dex	Ground	enfouir	8	2.391	5.65e-04	15	cannot tell	common
 dex	Ground	dur	14	1.362	5.92e-04	47	spread	core
 dex	Ground	épiderme	4	4.304	9.31e-04	11	cannot tell	neither
-dex	Flying	aile	39	3.13	6.67e-21	228	spread	core
-dex	Flying	voler	45	2.332	1.86e-18	192	spread	core
+dex	Flying	aile	39	3.123	7.73e-21	228	spread	core
+dex	Flying	voler	45	2.329	2.38e-18	192	spread	core
 dex	Flying	vol	20	3.983	8.57e-13	28	cannot tell	core
 dex	Flying	ciel	28	2.722	1.90e-12	73	spread	core
 dex	Flying	survoler	10	7.904	3.75e-09	16	cannot tell	neither
@@ -243,30 +243,31 @@ dex	Flying	plume	14	3.27	1.63e-07	40	spread	core
 dex	Flying	serre	7	5.82	1.58e-06	19	cannot tell	common
 dex	Flying	envoler	9	3.917	4.82e-06	16	cannot tell	common
 dex	Flying	bec	11	2.888	1.30e-05	60	spread	common
-dex	Flying	battre	30	1.176	2.25e-05	56	spread	core
+dex	Flying	battre	30	1.174	2.25e-05	56	spread	core
 dex	Flying	oiseau	13	2.177	3.35e-05	45	spread	core
 dex	Flying	altitude	6	4.14	2.10e-04	12	cannot tell	common
 dex	Flying	volée	6	3.652	3.46e-04	15	cannot tell	common
 dex	Flying	vite	15	1.551	4.10e-04	30	cannot tell	core
 dex	Flying	piquer	8	2.511	6.75e-04	17	cannot tell	common
 dex	Flying	plumage	5	3.755	6.94e-04	10	cannot tell	neither
-dex	Psychic	psychique	27	4.329	5.32e-20	113	spread	neither
-dex	Psychic	psy	13	5.862	9.94e-13	17	cannot tell	neither
-dex	Psychic	télékinétique	7	inf	1.46e-07	13	cannot tell	absent
-dex	Psychic	prédire	9	4.397	3.19e-07	27	cannot tell	common
-dex	Psychic	télékinésique	6	inf	7.29e-07	11	cannot tell	absent
-dex	Psychic	penser	23	1.572	1.56e-06	32	cannot tell	core
-dex	Psychic	pensée	8	4.01	7.73e-06	12	cannot tell	core
-dex	Psychic	télépathie	6	5.593	8.47e-06	13	cannot tell	absent
-dex	Psychic	onde	13	2.215	1.56e-05	35	cannot tell	common
-dex	Psychic	léviter	7	3.952	2.78e-05	16	cannot tell	absent
+dex	Psychic	psychique	27	4.369	6.37e-20	113	spread	neither
+dex	Psychic	psy	13	5.856	1.28e-12	17	cannot tell	neither
+dex	Psychic	télékinétique	7	inf	1.72e-07	13	cannot tell	absent
+dex	Psychic	prédire	9	4.467	2.85e-07	27	cannot tell	common
+dex	Psychic	télékinésique	6	inf	7.90e-07	11	cannot tell	absent
+dex	Psychic	penser	23	1.546	2.07e-06	32	cannot tell	core
+dex	Psychic	télépathie	6	5.608	6.15e-06	13	cannot tell	absent
+dex	Psychic	pensée	8	4.063	8.14e-06	12	cannot tell	core
+dex	Psychic	onde	13	2.23	1.32e-05	35	cannot tell	common
+dex	Psychic	léviter	7	3.935	3.51e-05	16	cannot tell	absent
 dex	Psychic	matérialiser	4	5.65	2.99e-04	7	cannot tell	common
-dex	Psychic	puissance	20	1.222	3.70e-04	31	cannot tell	core
-dex	Psychic	langage	6	3.637	3.84e-04	14	cannot tell	core
-dex	Psychic	raconter	24	1.066	4.09e-04	60	spread	core
-dex	Psychic	cerveau	11	1.953	5.01e-04	60	spread	common
-dex	Psychic	manipuler	8	2.628	7.25e-04	13	cannot tell	neither
-dex	Psychic	mental	5	3.318	9.80e-04	7	cannot tell	common
+dex	Psychic	langage	6	3.591	3.27e-04	14	cannot tell	core
+dex	Psychic	puissance	20	1.227	3.39e-04	31	cannot tell	core
+dex	Psychic	raconter	24	1.082	3.62e-04	60	spread	core
+dex	Psychic	cerveau	11	1.974	4.59e-04	60	spread	common
+dex	Psychic	manipuler	8	2.604	7.54e-04	13	cannot tell	neither
+dex	Psychic	mental	5	3.323	9.13e-04	7	cannot tell	common
+dex	Psychic	rêve	8	2.263	9.45e-04	43	spread	core
 dex	Bug	mandibule	6	inf	2.59e-07	19	cannot tell	neither
 dex	Bug	fil	11	3.263	3.17e-07	45	spread	core
 dex	Bug	récolter	7	3.954	4.69e-06	18	cannot tell	common
@@ -324,7 +325,7 @@ dex	Ghost	enfant	10	2.262	5.48e-05	36	spread	core
 dex	Ghost	possession	5	4.432	7.70e-05	6	cannot tell	core
 dex	Ghost	esprit	11	2.087	8.91e-05	24	cannot tell	core
 dex	Ghost	malheur	6	3.437	8.96e-05	7	cannot tell	common
-dex	Ghost	énergie	25	1.038	1.41e-04	62	spread	core
+dex	Ghost	énergie	25	1.048	1.28e-04	62	spread	core
 dex	Ghost	inquiétant	4	4.551	2.13e-04	5	cannot tell	common
 dex	Ghost	pénombre	4	4.262	2.19e-04	3	cannot tell	neither
 dex	Ghost	emmener	5	3.515	2.22e-04	14	cannot tell	core
@@ -337,7 +338,7 @@ dex	Dragon	mythe	5	5.108	1.08e-04	8	cannot tell	common
 dex	Dragon	grotte	8	2.566	2.21e-04	19	cannot tell	common
 dex	Dragon	métal	9	2.075	5.21e-04	15	cannot tell	common
 dex	Dark	traquer	5	4.972	9.16e-05	8	cannot tell	common
-dex	Dark	ordre	8	2.534	2.08e-04	14	cannot tell	core
+dex	Dark	ordre	8	2.596	1.70e-04	14	cannot tell	core
 dex	Dark	meute	5	3.477	5.00e-04	23	cannot tell	common
 dex	Steel	acier	22	3.12	8.90e-13	83	spread	common
 dex	Steel	métallique	8	4.956	3.07e-07	13	cannot tell	common
@@ -378,7 +379,7 @@ move	Electric	électricité	16	7.556	9.19e-19	25	spread	common
 move	Electric	paralyser	16	4.071	1.11e-13	42	spread	common
 move	Electric	décharge	8	5.657	1.29e-08	6	cannot tell	common
 move	Electric	charger	9	2.516	8.54e-05	16	cannot tell	core
-move	Electric	charge	6	3.141	2.29e-04	9	cannot tell	cannot tell
+move	Electric	charge	6	3.141	2.29e-04	9	cannot tell	core
 move	Ice	glace	12	6.179	1.34e-15	22	spread	core
 move	Ice	geler	8	4.823	7.87e-09	20	spread	common
 move	Ice	neige	5	7.13	7.33e-07	6	cannot tell	common
