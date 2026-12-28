@@ -1,4 +1,4 @@
-"""English, French, German general corpus, eleventh build (2026-12-27): python3 build11_efd.py <en|fr|de> <encyclopedia|news|books|web>
+"""English, French, German general corpus, twelfth build (2026-12-28): python3 build12_efd.py <en|fr|de> <encyclopedia|news|books|web>
 Reads the cleaned text of clean_efd.py. Every sentence goes through tools/keyness/sentence_forms.py: one agreed dictionary form per spelling
 (word_forms_<lang>.tsv), spellings with two forms by the words beside them (twoforms.py), French verb + pronoun and noun + -ci/-là, words cut at
 an apostrophe. Flagged pairs count as one word. Then in one pass: uses per 20 and 200 chunks, neighbour pairs, example sentences, and the uses
@@ -6,7 +6,7 @@ of every word form under every dictionary form."""
 import gzip,json,collections,pickle,sys,os,re,unicodedata
 sys.path.insert(0,'/home/claude/gamecordance-corpus/tools/keyness')
 import sentence_forms as SF
-G='/home/claude/gen/'; TARGET=int(os.environ.get('TARGET',20_000_000)); NEX=2; OUT=os.environ.get('OUT','v11')
+G='/home/claude/gen/'; TARGET=int(os.environ.get('TARGET',20_000_000)); NEX=2; OUT=os.environ.get('OUT','v14')
 lang,part=sys.argv[1],sys.argv[2]
 R=SF.Reader(lang); form=R.form; read=R.read; APOS=set(SF.APOS)|{'-'}
 INV=re.compile('[\u00ad\u200b-\u200f\u2060\ufeff\u202a-\u202e\u2066-\u2069]'); COMB=re.compile('[\u0300-\u036f]'); TWOW=re.compile('(?<=[^\\W\\d_]{3})[\u200b-\u200f\u2060\ufeff]+(?=[A-ZÄÖÜ][a-zäöüß])')
@@ -22,6 +22,13 @@ F=set()
 for name in ('pairs','pairs2','pairs3'): F|={(relem(a),relem(b)) for a,b in pickle.load(open(f'{G}{name}_{lang}.pkl','rb'))}
 ALT={'en':{'unite':'united','we':'us','aid':'aids','lead':'led'},'fr':{'unir':'uni'},'de':{'vereinigen':'vereinigt','vereinen':'vereint'}}[lang]   # the same pair with a name's own form
 F|={(ALT.get(a,a),ALT.get(b,b)) for a,b in F}
+# pairs whose words the neighbour rules file in two ways (Freiwillige Feuerwehr: freiwillig, freiwilliger): one name for the pair
+SAME={'fr':{('continuer','reading'):'continu reading',('femme','marié'):'femme marié',('femme','marier'):'femme marié',('census-designated','placer'):'census-designated place',
+            ('presse','progouvernemental'):'presse progouvernemental',('presser','progouvernemental'):'presse progouvernemental',('lire','mezzanine'):'lit mezzanine',
+            ('holotype','mesurer'):'holotype mesure',('kif','traiter'):'kif traité',('damer','hansen'):'dame hansen',('rencontrer','sally'):'rencontre sally',
+            ('porter','blinder'):'porte blinder',('porter','fenêtre'):'porte fenêtre',('starstruck','rencontrer'):'starstruck rencontre'},
+      'de':{('freiwilliger','feuerwehr'):'freiwillig feuerwehr',('job','vertrieb'):'job vertrieb',('job','vertreiben'):'job vertrieb',('amazon','boxen'):'amazon box'}}.get(lang,{})
+F|=set(SAME)
 FL={a for a,b in F}
 vid={}; vl=[]; fused=set(); spell=collections.defaultdict(collections.Counter)
 c20=[collections.Counter() for _ in range(20)]; s20=[0]*20; seen=[set() for _ in range(200)]; s200=[0]*200
@@ -44,7 +51,7 @@ for line in gzip.open(f'{G}clean/{lang}_{part}.jsonl.gz','rt',encoding='utf8'):
                 ch=False; j=0; nu=[]; na=[]; ns=[]; m_=len(un)
                 while j<m_:
                     if j+1<m_ and adj[j+1] and un[j] in FL and (un[j],un[j+1]) in F:
-                        nu.append(un[j]+' '+un[j+1]); na.append(adj[j]); ns.append(sp[j]+' '+sp[j+1]); j+=2; ch=True
+                        nu.append(SAME.get((un[j],un[j+1])) or un[j]+' '+un[j+1]); na.append(adj[j]); ns.append(sp[j]+' '+sp[j+1]); j+=2; ch=True
                     else: nu.append(un[j]); na.append(adj[j]); ns.append(sp[j]); j+=1
                 un,adj,sp=nu,na,ns
         ids=[]

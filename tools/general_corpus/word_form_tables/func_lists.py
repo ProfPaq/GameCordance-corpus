@@ -26,6 +26,7 @@ DE|=s('paar')
 EN-=s('mine being us are is was were be_ mining'); FR-=s('or'); FR|=s('non quant c d j l m n s t qu jusqu lorsqu puisqu quoiqu quelqu presqu'); DE-=s('einen mir'); DE|=s('s')
 EN|=s('ll ve m please therefor')
 DE|=s('alle per bitte ausserhalb alledem unters hinters vors versus qua mancherlei einerlei etlich zuviel allzuviel unserm unsres wenns ick ebensoviel sooft beidseits behufs')
+FR|=s('mien tien'); EN|=s('mine')        # 12-28: asked for by the chat of the PokéCorpus base
 if __name__=='__main__':
     import pickle,collections
     G='/home/claude/gen/'

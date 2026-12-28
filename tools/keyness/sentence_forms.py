@@ -5,7 +5,8 @@ English, French and German. Made 2026-12-27.
     for form, start, end, raw, capital, how in r.read(sentence): ...
 
 forms.py gives every spelling its usual form. This module decides what a single spelling cannot tell:
-- spellings with two dictionary forms (left, parti, Kämpfe), by the words beside them: twoforms.py, the rules of the PokéCorpus base;
+- spellings with two dictionary forms (left, parti, Kämpfe), by the words beside them: twoforms.py, french_readings.py and german_readings.py,
+  the rules of the PokéCorpus base (branch pokecorpus-base, commit cfba02e), with their lists in inputs/;
 - the few that the base decides by the English line (lemmatize.py, byline()), here by the neighbours alone: rose; weiß, Krieg, liebe;
   aura, blanche, donna;
 - words cut at an apostrophe. French elided words count under the full word (l' le, d' de, j' je, qu' que, s'il si il); aujourd'hui,
@@ -19,7 +20,9 @@ forms.py gives every spelling its usual form. This module decides what a single 
 - participles that are part of a country's or an organisation's name: United (States), Vereinigte (Staaten), Vereinte (Nationen), Nations unies.
   They count apart from unite, vereinigen, vereinen, unir;
 - French names with a hyphen whose last part has a capital (Haute-Vienne, Saint-Honoré, France-Presse) stay as they are written.
-how: '' usual form; 'two' decided by the neighbours; 'abbr' an abbreviation; 'name' part of a name; 'cut', 'fused', 'split', 'ci' for the rest.
+- abbreviations with full stops and signs that the pattern of a word cuts into letters, as the base counts them (signs.py there): K.O. ko, O.K. ok,
+  °C celsius; English °F fahrenheit, Wi-Fi wifi, e-mail email, sci-fi scifi.
+how: '' usual form; 'two' decided by the neighbours; 'abbr' an abbreviation; 'name' part of a name; 'cut', 'fused', 'split', 'ci', 'sign' for the rest.
 """
 import csv
 import os
@@ -75,6 +78,18 @@ WHITE_NOT = {'ich', 'er', 'sie', 'es', 'man', 'wer', 'jeder', 'niemand', 'keiner
 LIEBE_AFTER = {'ich', 'dich', 'sie', 'ihn', 'es', 'euch', 'diese', 'dieses', 'diesen', 'das', 'den', 'mein', 'meine', 'meinen', 'deine', 'deinen', 'alles',
                'nur', 'auch', 'nicht', 'an', 'und'}
 
+# ---- signs and abbreviations of more than one piece (12-28; from signs.py of the PokéCorpus base; French K.-O. added)
+_H = '[-\u2010\u2011]'
+_SIGN = {'en': [(r'(?<!\w)K\.O\b', 'ko'), (r'(?<!\w)O\.K\b', 'ok'), (r'(?<!\w)A\.K\.A\b', 'aka'), (r'(?<!\w)A\.I\b', 'ai'), (r'(?<!\w)O\.T\b', 'ot'),
+                (r'(?<=°)\s?C\b', 'celsius'), (r'(?<=°)\s?F\b', 'fahrenheit'), (rf'(?i)\bwi{_H}fi\b', 'wifi'), (rf'(?i)\be{_H}mails?\b', 'email'), (rf'(?i)\bsci{_H}fi\b', 'scifi')],
+         'fr': [(r'(?<!\w)[Kk]\.[\s-]?[Oo]\b', 'ko'), (r'(?<!\w)O\.K\b', 'ok'), (r'(?<!\w)Q\.I\b', 'qi'), (r'(?<!\w)Q\.G\b', 'qg'), (r'(?<!\w)S\.O\.S\b', 'sos'),
+                (r'(?<!\w)U\.V\b', 'uv'), (r'(?<!\w)V\.I\.P\b', 'vip'), (r'(?<!\w)I\.A\b', 'ia'), (r'(?<!\w)[Ss]\.[Vv]\.[Pp]\b', 'svp'), (r'(?<=°)\s?C\b', 'celsius')],
+         'de': [(r'(?<!\w)[Kk]\.[\s-]?[Oo]\b', 'ko'), (r'(?<!\w)[Oo]\.[Kk]\b', 'ok'), (r'(?<=°)\s?C\b', 'celsius')]}
+SIGN = {}
+for _l, _v in _SIGN.items():
+    SIGN[_l] = [(re.compile(r"(?<![^\W\d_]\.)" + a + r"(?!\.?\s?[^\W\d_]\.)" if a.startswith('(?<!') else a), w) for a, w in _v]      # not J.K.O., A.I.D.
+MAYBE = re.compile(rf"°|(?<!\w)[^\W\d_]\.[\s-]?[^\W\d_]\b|(?i:\b(?:wi|e|sci){_H}(?:fi|mail))")
+
 
 class Reader:
     def __init__(self, lang, forms=None, verbs=None):
@@ -121,6 +136,18 @@ class Reader:
 
     def read(self, s):
         """[(dictionary form or None, start, end, lower-cased word, capital, how)] of a sentence"""
+        out = self._read(s)
+        if not MAYBE.search(s):
+            return out
+        for rx, w in SIGN[self.lang]:
+            for m in rx.finditer(s):
+                a, b = m.start() + (len(m.group()) - len(m.group().lstrip())), m.end()
+                k = [i for i, t in enumerate(out) if t[1] >= a and t[2] <= b and t[1] < t[2]]
+                if k:
+                    out[k[0]:k[-1] + 1] = [(w, a, b, s[a:b].lower(), s[a].isupper(), 'sign')]
+        return out
+
+    def _read(self, s):
         toks = [(m.group(), m.group().lower(), m.start(), m.end()) for m in self.wre.finditer(s)]
         sp, form = self.special, self.form
         if not any(t[1] in sp for t in toks) and not (self.lang == 'fr' and '-' in s):
@@ -138,6 +165,7 @@ class Reader:
     def _en(self, s, toks):
         out, n, form = [], len(toks), self.form
         T = [(g, raw, '', 0) for g, raw, a, b in toks]
+        start = TF.marks('en', s, T)
         skip = False
         for i, (g, raw, a, b) in enumerate(toks):
             if skip:
@@ -176,7 +204,7 @@ class Reader:
                 flower = p in ROSE_BEFORE or q in ROSE_AFTER or up or end and p in ROSE_ADJ
                 out.append(('rose' if flower else 'rise', a, b, raw, up, 'two'))
             else:
-                w = TF.decide('en', T, i)
+                w = TF.decide('en', T, i, start)
                 out.append((w or form(raw), a, b, raw, up, 'two' if w else ''))
         return out
 
@@ -220,13 +248,14 @@ class Reader:
                 continue
             T.append((g, raw, '', 0)); O.append((None, a, b, raw, up, None))
         out, two = [], TF.FORMS['fr']
+        marks = TF.marks('fr', s, T)
         for i, (f, a, b, raw, up, how) in enumerate(O):
             if how is not None:
                 out.append((f, a, b, raw, up, how))
                 continue
             w = None
             if raw in two:
-                w = TF.decide('fr', T, i)
+                w = TF.decide('fr', T, i, marks)
             elif raw in ('aura', 'auras'):
                 p, p2, q = T[i - 1][1] if i else '', T[i - 2][1] if i > 1 else '', T[i + 1][1] if i + 1 < len(T) else ''
                 w = 'aura' if up and i or p in AURA_NOUN or p == 'd' or p == 'l' and (p2 in AURA_BEFORE_L or q in AURA_AFTER) else 'avoir'

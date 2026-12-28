@@ -1,23 +1,35 @@
-"""Where the final forms and the games' own forms differ: shares, and the list for the other side (game uses, general uses)"""
-import sys,pickle,collections,gzip,csv
-sys.path.insert(0,'/home/claude/gen/src')
-from cover import basemap
-G='/home/claude/gen/'
+"""Spellings with one dictionary form that count under another word here than in the corrected game text (branch pokecorpus-base-data-2, dc77e39)"""
+import pickle,collections,gzip,sys,csv
+sys.path.insert(0,'/home/claude/gamecordance-corpus/tools/keyness'); import twoforms as TF, sentence_forms as SF
+G='/home/claude/gen/'; OUT=sys.argv[1] if len(sys.argv)>1 else 'out13'
+FN=collections.defaultdict(set)
+for r in csv.DictReader(open('/home/claude/gamecordance-corpus/tools/keyness/function_words.tsv'),delimiter='\t',quoting=csv.QUOTE_NONE): FN[r['language']].add(r['word'])
 rows=[]
-for l in ('en','fr','de'):
-    M=pickle.load(open(f'{G}base/M_{l}.pkl','rb')); B=basemap(l); C,_,_=pickle.load(open(f'{G}base/{l}.pkl','rb')); W=collections.Counter()
-    with gzip.open(f'{G}out13/word_forms_{l}.tsv.gz','rt',encoding='utf8') as f:
+for l in('en','fr','de'):
+    C,_,_=pickle.load(open(f'{G}base2/{l}.pkl','rb')); B={}
+    for w,d in C.items():
+        if '〈' in w: continue
+        for kinds in (('','elided'),('line',),('misspelling','drawn-out','hyphen','whole')):
+            m=collections.Counter()
+            for (f,x),n in d.items():
+                if f and '〈' not in f and x in kinds: m[f]+=n
+            if m: B[w]=max(m,key=lambda k:(m[k],k)); break
+    pickle.dump(B,open(f'{G}base2/B_{l}.pkl','wb'))
+    M=pickle.load(open(f'{G}base/M_{l}.pkl','rb')); W={}
+    with gzip.open(f'{G}{OUT}/word_forms_{l}.tsv.gz','rt') as f:
         next(f)
-        for line in f: w,n,c=line.rstrip('\n').split('\t'); W[w]=int(n)
-    gu={w:sum(n for (f,x),n in d.items() if f) for w,d in C.items()}; t=tg=s=sg=k=0; D=[]
+        for x in f: w,n,c=x.rstrip('\n').split('\t'); W[w]=int(n)
+    two=TF.FORMS[l]|SF.Reader(l).special|({'nt'} if 0 else set()); t=s=tc=sc=0; D=[]
     for w,b in B.items():
-        if w not in M: continue
-        t+=W[w]; tg+=gu[w]
-        if M[w][0]==b: s+=W[w]; sg+=gu[w]
-        else: k+=1; D.append((gu[w],W[w],w,b,M[w][0]))
-    D.sort(reverse=True); print(l,'forms shared',len(B),'differ',k,'| same form for %.2f %% of the general uses, %.2f %% of the game uses'%(100*s/t,100*sg/tg)); print('  ',' '.join(f'{w}({g}/{n}):{b}>{m}' for g,n,w,b,m in D[:130]))
-    rows+=[(l,w,g,n,b,m) for g,n,w,b,m in D]
-with open(G+'out13/forms_differing_from_games.tsv','w',encoding='utf8') as f:
-    f.write('language\tform\tuses_in_games\tuses_in_general_corpus\tform_in_games\tform_here\n')
-    for r in rows: f.write('\t'.join(map(str,r))+'\n')
-print(len(rows))
+        n=W.get(w,0); g=sum(v for (f,x),v in C[w].items() if f)
+        if w in two: continue
+        m=M.get(w,(w,))[0]; t+=n; s+=n*(m==b)
+        if b not in FN[l]: tc+=n; sc+=n*(m==b)
+        if m!=b: D.append((n,g,w,b,m))
+    D.sort(reverse=True); print('##',l,'shared',len(B),'by rule',sum(w in B for w in two),'differ',len(D),'all %.2f content %.2f'%(100*s/t,100*sc/tc)); print(' '.join(f'{w}({g}/{n}):{b}>{m}' for n,g,w,b,m in D[:130]))
+    rows+=[(l,w,g,n,b,m) for n,g,w,b,m in D]
+if __name__=='__main__':
+    with open(f'{G}{OUT}/forms_differing_from_games.tsv','w',encoding='utf8') as f:
+        f.write('language\tform\tuses_in_games\tuses_in_general_corpus\tform_in_games\tform_here\n')
+        for r in rows: f.write('\t'.join(map(str,r))+'\n')
+    print(len(rows),'with general uses',sum(1 for r in rows if r[3]))

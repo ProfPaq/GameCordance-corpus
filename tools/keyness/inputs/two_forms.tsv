@@ -147,7 +147,6 @@ de	bauten	bauen	bau	capital
 de	scharen	scharen	schar	capital
 de	begriff	begreifen	begriff	capital
 de	begriffen	begreifen	begriff	capital
-de	rollen	rollen	rolle	capital
 de	verdienst	verdienen	verdienst	capital
 de	strecken	strecken	strecke	capital
 de	drang	dringen	drang	capital
@@ -284,14 +283,11 @@ de	splittern	splittern	splitter	capital
 de	lotse	lotsen	lotse	capital
 de	hacke	hacken	hacke	capital
 de	werft	werfen	werft	capital
-de	runde	rund	runde	adjective
-de	runden	rund	runde	adjective
 de	alter	alt	alter	adjective
 de	jungen	jung	junge	adjective
 de	ferne	fern	ferne	adjective
 de	tiefe	tief	tiefe	adjective
 de	finale	final	finale	adjective
-de	treue	treu	treue	start-adjective
 de	reife	reif	reife	adjective
 de	stille	still	stille	adjective
 de	faden	fade	faden	adjective
@@ -311,122 +307,261 @@ de	leere	leer	leere	adjective
 de	frische	frisch	frische	adjective
 de	zentrale	zentral	zentrale	adjective
 de	antike	antik	antike	adjective
-fr	parti	partir		aux
-fr	partis	partir		aux
-fr	partie	partir		aux
-fr	parties	partir		aux
-fr	passé	passer		aux
-fr	écrit	écrire		aux
-fr	écrits	écrire		aux
-fr	aperçu	apercevoir		aux
-fr	aperçus	apercevoir		aux
-fr	revenu	revenir		aux
-fr	revenus	revenir		aux
-fr	vue	voir		aux
-fr	vues	voir		aux
-fr	couvert	couvrir		aux
-fr	couverts	couvrir		aux
-fr	couvertes	couvrir		aux
-fr	prise	prendre		aux
-fr	prises	prendre		aux
-fr	marché	marcher		aux
-fr	arrivée	arriver		aux
-fr	mise	mettre		aux
-fr	mises	mettre		aux
-fr	faits	faire		aux
-fr	donnée	donner		aux
-fr	données	donner		aux
-fr	invité	inviter		aux
-fr	invitée	inviter		aux
-fr	invités	inviter		aux
-fr	invitées	inviter		aux
-fr	surprise	surprendre		aux
-fr	surprises	surprendre		aux
-fr	exposé	exposer		aux
-fr	exposés	exposer		aux
-fr	sortie	sortir		aux
-fr	sorties	sortir		aux
-fr	produit	produire		aux
-fr	produits	produire		aux
-fr	mort	mourir		aux
-fr	morte	mourir		aux
-fr	morts	mourir		aux
-fr	mortes	mourir		aux
-fr	relevé	relever		aux
-fr	relevés	relever		aux
-fr	entrée	entrer		aux
-fr	entrées	entrer		aux
-fr	découverte	découvrir		aux
-fr	découvertes	découvrir		aux
-fr	tenue	tenir		aux
-fr	tenues	tenir		aux
-fr	montée	monter		aux
-fr	montées	monter		aux
-fr	teint	teindre		aux
-fr	plongée	plonger		aux
-fr	plongées	plonger		aux
-fr	remise	remettre		aux
-fr	remises	remettre		aux
-fr	traité	traiter		aux
-fr	traités	traiter		aux
-fr	traitée	traiter		aux
-fr	rangée	ranger		aux
-fr	rangées	ranger		aux
-fr	réfugié	réfugier		aux
-fr	réfugiés	réfugier		aux
-fr	portée	porter		aux
-fr	portées	porter		aux
-fr	volée	voler		aux
-fr	volées	voler		aux
-fr	revue	revoir		aux
-fr	gorgée	gorger		aux
-fr	gorgées	gorger		aux
-fr	marié	marier		aux
-fr	mariés	marier		aux
-fr	mariée	marier		aux
-fr	poussée	pousser		aux
-fr	poussées	pousser		aux
-fr	traversée	traverser		aux
-fr	traversées	traverser		aux
-fr	bouchée	boucher		aux
-fr	avancée	avancer		aux
-fr	avancées	avancer		aux
-fr	résumé	résumer		aux
-fr	procédé	procéder		aux
-fr	garantie	garantir		aux
-fr	garanties	garantir		aux
-fr	mêlée	mêler		aux
-fr	diplômé	diplômer		aux
-fr	ralenti	ralentir		aux
-fr	jetée	jeter		aux
-fr	retenue	retenir		aux
-fr	tournée	tourner		aux
-fr	tournées	tourner		aux
-fr	conduite	conduire		aux
-fr	saisie	saisir		aux
-fr	contenu	contenir		aux
-fr	contenue	contenir		aux
-fr	contenues	contenir		aux
-fr	allées	aller		aux
-fr	atteinte	atteindre		aux
-fr	extrait	extraire		aux
-fr	extraits	extraire		aux
-fr	employé	employer		aux
-fr	employés	employer		aux
-fr	employée	employer		aux
-fr	destinée	destiner		aux
-fr	dégradé	dégrader		aux
-fr	mandé	mander		aux
-fr	nichée	nicher		aux
-fr	étendue	étendre		aux
-fr	défaite	défaire		aux
-fr	contrainte	contraindre		aux
-fr	pensée	penser		aux
-fr	armée	armer		aux
-fr	accoutumée	accoutumer		aux
-fr	accusé	accuser		aux
-fr	polies	polir		aux
-fr	pavés	paver		aux
+de	krall	krallen	krall	capital
+de	grad	gerade	grad	start-low
+de	schwingen	schwingen	schwinge	infinitive
+de	haut	hauen	haut	start-low
+de	lob	loben	lob	capital
+de	klauen	klauen	klaue	capital
+de	puste	pusten	puste	capital
+de	klingen	klingen	klinge	capital
+de	backen	backen	backe	infinitive
+de	treue	treu	treue	start-adjective
+de	dreh	drehen	dreh	capital
+de	schwärmen	schwärmen	schwarm	capital
+de	schweifen	schweifen	schweif	capital
+de	ranken	ranken	ranke	capital
+de	putz	putzen	putz	start-low
+de	roll	rollen	roll	start-low
+de	all	alle	all	start-low
+de	spitzen	spitz	spitze	adjective
+de	gewissen	gewiss	gewissen	start-low
+de	wegen	wegen	weg	start-low
+de	ruf	rufen	ruf	capital
+de	sage	sagen	sage	capital
+de	sagen	sagen	sage	infinitive
+de	naht	nahen	naht	capital
+de	schlappe	schlapp	schlappe	start-adjective
+de	warte	warten	warte	start-low
+de	sucht	suchen	sucht	start-low
+de	grade	gerade	grad	start-low
+de	fliegen	fliegen	fliege	infinitive-low
+de	leuchten	leuchten	leuchte	infinitive-low
+de	weinen	weinen	wein	infinitive-low
+de	glauben	glauben	glaube	capital
+de	wand	winden	wand	capital
+de	unterschied	unterscheiden	unterschied	capital
+de	wende	wenden	wende	capital
+de	lese	lesen	lese	capital
+de	flossen	fließen	flosse	capital
+de	pack	packen	pack	start-low
+de	biss	beißen	biss	capital
+de	strich	streichen	strich	capital
+de	maß	messen	maß	capital
+de	maßen	messen	maß	capital
+de	weine	weinen	wein	start-low
+de	betrieben	betreiben	betrieb	capital
+de	austritt	austreten	austritt	capital
+de	antritt	antreten	antritt	capital
+de	red	reden	red	capital
+de	aufstand	aufstehen	aufstand	capital
+de	sinnen	sinnen	sinn	capital
+de	sitze	sitzen	sitz	capital
+de	gebot	gebieten	gebot	capital
+de	floh	fliehen	floh	capital
+de	verbündeten	verbünden	verbündeter	capital
+de	platze	platzen	platz	capital
+de	unterschieden	unterscheiden	unterschied	capital
+de	kippe	kippen	kippe	capital
+de	weihe	weihen	weihe	capital
+de	spross	sprießen	spross	capital
+de	schloß	schließen	schloss	capital
+de	riß	reißen	riss	capital
+de	schleppe	schleppen	schleppe	capital
+de	taufe	taufen	taufe	capital
+de	bummel	bummeln	bummel	capital
+de	vertrieb	vertreiben	vertrieb	capital
+de	unterhalt	unterhalten	unterhalt	capital
+de	bremse	bremsen	bremse	capital
+de	grase	grasen	gras	capital
+de	brecht	brechen	brecht	capital
+de	penn	pennen	penn	capital
+de	klatsche	klatschen	klatsche	capital
+de	verbot	verbieten	verbot	capital
+de	predigt	predigen	predigt	capital
+de	ausstieg	aussteigen	ausstieg	capital
+de	blast	blasen	blast	capital
+de	abgaben	abgeben	abgabe	capital
+de	ertrag	ertragen	ertrag	capital
+de	staube	stauben	staub	capital
+de	haft	haften	haft	capital
+de	wachs	wachsen	wachs	capital
+de	aufbauten	aufbauen	aufbau	capital
+de	qualm	qualmen	qualm	capital
+de	schaukel	schaukeln	schaukel	capital
+de	jagst	jagen	jagst	capital
+de	schnalle	schnallen	schnalle	capital
+de	wippe	wippen	wippe	capital
+de	schliche	schleichen	schlich	capital
+de	flick	flicken	flick	capital
+de	wucher	wuchern	wucher	capital
+de	mord	morden	mord	capital
+de	morde	morden	mord	capital
+de	drift	driften	drift	capital
+de	wedel	wedeln	wedel	capital
+de	griffe	greifen	griff	capital
+de	ahn	ahnen	ahn	capital
+de	hänsel	hänseln	hänsel	capital
+de	schützen	schützen	schütze	infinitive
+de	messen	messen	messe	infinitive
+de	hängen	hängen	hang	infinitive
+de	sitzen	sitzen	sitz	infinitive
+de	raten	raten	rate	infinitive
+de	vereinen	vereinen	verein	infinitive
+de	lüften	lüften	luft	infinitive
+de	wetten	wetten	wette	infinitive
+de	wiegen	wiegen	wiege	infinitive
+de	locken	locken	locke	infinitive
+de	lagern	lagern	lager	infinitive
+de	segeln	segeln	segel	infinitive
+de	anrufen	anrufen	anruf	infinitive
+de	irren	irren	irre	infinitive
+de	urteilen	urteilen	urteil	infinitive
+de	binden	binden	binde	infinitive
+de	tönen	tönen	ton	infinitive
+de	steuern	steuern	steuer	infinitive
+de	grüßen	grüßen	gruß	infinitive
+de	aufrufen	aufrufen	aufruf	infinitive
+de	spiegeln	spiegeln	spiegel	infinitive
+de	hacken	hacken	hacke	infinitive
+de	zusammenhängen	zusammenhängen	zusammenhang	infinitive
+de	planen	planen	plane	infinitive
+de	wehen	wehen	wehe	infinitive
+de	fesseln	fesseln	fessel	infinitive
+de	tasten	tasten	taste	infinitive
+de	spinnen	spinnen	spinne	infinitive
+de	zweifeln	zweifeln	zweifel	infinitive
+de	grillen	grillen	grille	infinitive
+de	buchen	buchen	buche	infinitive
+de	küssen	küssen	kuss	infinitive
+de	schlachten	schlachten	schlacht	infinitive
+de	streichen	streichen	streich	infinitive
+de	lasten	lasten	last	infinitive
+de	knien	knien	knie	infinitive
+de	lehnen	lehnen	lehne	infinitive
+de	mieten	mieten	miete	infinitive
+de	listen	listen	liste	infinitive
+de	weiden	weiden	weide	infinitive
+de	spritzen	spritzen	spritze	infinitive
+de	gliedern	gliedern	glied	infinitive
+de	vögeln	vögeln	vogel	infinitive
+de	sperren	sperren	sperre	infinitive
+de	brauen	brauen	braue	infinitive
+de	erwachsene	erwachsen	erwachsener	start-adjective
+de	erwachsenen	erwachsen	erwachsener	start-adjective
+de	dichter	dicht	dichter	start-adjective
+de	taube	taub	taube	start-adjective
+de	toten	tot	toter	start-adjective
+de	freiwillige	freiwillig	freiwilliger	start-adjective
+de	einheimischer	einheimisch	einheimischer	start-adjective
+de	scheuer	scheu	scheuer	start-adjective
+de	vierer	vier	vierer	start-adjective
+de	totem	tot	totem	start-adjective
+de	runde	rund	runde	capital
+de	runden	rund	runde	capital
+de	violette	violett	violette	name:jacinthe
+de	gewohnt	gewohnt	wohnen	english:\bliv(?:e|ed|es|ing)\b|\bhome\b
+de	junge	jung	junge	start-adjective
+de	tiefen	tief	tiefe	start-adjective
+de	folge	folgen	folge	capital
+de	fülle	füllen	fülle	capital
+de	nähten	nähen	naht	capital
+de	rollen	rollen	rolle	infinitive
+de	versuch	versuchen	versuch	capital
+de	verrat	verraten	verrat	capital
+de	lauf	laufen	lauf	capital
+de	spiel	spielen	spiel	capital
+de	schlaf	schlafen	schlaf	capital
+de	besuch	besuchen	besuch	capital
+de	kauf	kaufen	kauf	capital
+de	koch	kochen	koch	capital
+de	bau	bauen	bau	capital
+de	fall	fallen	fall	capital
+de	rolle	rollen	rolle	capital
+de	feuer	feuern	feuer	capital
+de	nerv	nerven	nerv	capital
+de	speicher	speichern	speicher	capital
+de	blick	blicken	blick	capital
+de	regel	regeln	regel	capital
+de	tanz	tanzen	tanz	capital
+de	neige	neigen	neige	capital
+de	futter	futtern	futter	capital
+de	sitz	sitzen	sitz	capital
+de	bild	bilden	bild	capital
+de	platz	platzen	platz	low-only
+de	zauber	zaubern	zauber	capital
+de	wunder	wundern	wunder	capital
+de	zahl	zahlen	zahl	capital
+de	preise	preisen	preis	capital
+de	grab	graben	grab	capital
+de	klaue	klauen	klaue	capital
+de	pumpe	pumpen	pumpe	capital
+de	tische	tischen	tisch	capital
+de	schärfe	schärfen	schärfe	capital
+de	summe	summen	summe	capital
+de	buddel	buddeln	buddel	capital
+de	baller	ballern	baller	capital
+de	berichte	berichten	bericht	capital
+de	abhänge	abhängen	abhang	capital
+de	lichten	lichten	licht	capital
+de	orten	orten	ort	capital
+de	haushalten	haushalten	haushalt	capital
+de	kugeln	kugeln	kugel	capital
+de	schwänzen	schwänzen	schwanz	capital
+de	tagträumen	tagträumen	tagtraum	capital
+de	flöten	flöten	flöte	capital
+de	grenzen	grenzen	grenze	capital
+de	raube	rauben	raub	capital
+de	härte	härten	härte	capital
+de	buche	buchen	buche	capital
+de	style	stylen	style	capital
+de	stocke	stocken	stock	capital
+de	spüle	spülen	spüle	capital
+de	prügel	prügeln	prügel	capital
+de	wirbel	wirbeln	wirbel	capital
+de	trommel	trommeln	trommel	capital
+de	fackel	fackeln	fackel	capital
+de	kick	kicken	kick	capital
+de	box	boxen	box	capital
+de	tau	tauen	tau	capital
+de	floß	fließen	floß	capital
+de	miss	messen	miss	capital
+de	rat	raten	rat	capital
+de	rage	ragen	rage	capital
+de	stillstand	stillstehen	stillstand	capital
+de	teilnahmen	teilnehmen	teilnahme	capital
+de	nachkomme	nachkommen	nachkomme	capital
+de	ansagen	ansagen	ansage	capital
+de	höhlen	höhlen	höhle	capital
+de	schrammen	schrammen	schramme	capital
+de	brettern	brettern	brett	capital
+de	beuteln	beuteln	beutel	capital
+de	mucken	mucken	mucke	capital
+de	rings	rings	ring	start-low
+de	teils	teils	teil	start-low
+de	mittags	mittags	mittag	start-low
+de	schaufeln	schaufeln	schaufel	infinitive
+de	filmen	filmen	film	infinitive
+de	punkten	punkten	punkt	infinitive
+de	hämmern	hämmern	hammer	infinitive
+de	designen	designen	design	infinitive
+de	streamen	streamen	stream	infinitive
+de	ticken	ticken	tick	infinitive
+de	sacken	sacken	sack	infinitive
+de	laichen	laichen	laich	infinitive
+de	coachen	coachen	coach	infinitive
+de	upgraden	upgraden	upgrade	infinitive
+de	neustarten	neustarten	neustart	infinitive
+de	sonnenbaden	sonnenbaden	sonnenbad	infinitive
+de	donnern	donnern	donner	infinitive
+de	rappen	rappen	rappe	infinitive-low
+de	windstille	windstill	windstille	start-adjective
+de	lauer	lau	lauer	start-adjective
+de	einheimische	einheimisch	einheimischer	start-adjective
+de	einheimischen	einheimisch	einheimischer	start-adjective
+de	erwachsener	erwachsen	erwachsener	start-adjective
+de	auserwählte	auserwählen	auserwählter	start-adjective
+de	auserwählten	auserwählen	auserwählter	start-adjective
 fr	abattant	abattre		ant-obj
 fr	abondant	abonder		ant-own
 fr	absorbant	absorber		ant-verb
@@ -927,29 +1062,3 @@ fr	étouffant	étouffer		ant-own
 fr	étourdissant	étourdir		ant-own
 fr	étudiant	étudier		ant-own
 fr	évacuant	évacuer		ant-verb
-de	krall	krallen	krall	capital
-de	grad	gerade	grad	start-low
-de	schwingen	schwingen	schwinge	infinitive
-de	haut	hauen	haut	start-low
-de	lob	loben	lob	capital
-de	klauen	klauen	klaue	capital
-de	puste	pusten	puste	capital
-de	klingen	klingen	klinge	capital
-de	backen	backen	backe	infinitive
-de	dreh	drehen	dreh	capital
-de	schwärmen	schwärmen	schwarm	capital
-de	schweifen	schweifen	schweif	capital
-de	ranken	ranken	ranke	capital
-de	putz	putzen	putz	start-low
-de	roll	rollen	roll	start-low
-de	all	alle	all	start-low
-de	spitzen	spitz	spitze	adjective
-de	gewissen	gewiss	gewissen	start-low
-de	wegen	wegen	weg	start-low
-de	ruf	rufen	ruf	capital
-de	sage	sagen	sage	capital
-de	sagen	sagen	sage	infinitive
-de	naht	nahen	naht	capital
-de	schlappe	schlapp	schlappe	start-adjective
-de	violette	violett	violette	name:jacinthe
-de	gewohnt	gewohnt	wohnen	english:\bliv(?:e|ed|es|ing)\b|\bhome\b
