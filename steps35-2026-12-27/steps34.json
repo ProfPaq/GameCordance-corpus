@@ -2,19 +2,19 @@
  "ja": {
   "load": {
    "not own": 70675,
-   "newly written": 184446,
+   "newly written": 184445,
    "same sequence": 172301,
-   "reprint (80 %)": 20833,
+   "reprint (80 %)": 20834,
    "no words": 99
   },
   "messages counted (newly written)": {
    "dex": 8345,
-   "dialogue": 168281,
+   "dialogue": 168280,
    "move": 1998,
    "item": 2679,
    "description": 3143
   },
-  "tokens (story and lore)": 2746747,
+  "tokens (story and lore)": 2746732,
   "other franchises": {
    "Dark Souls": 144960,
    "Elden Ring": 200765,
@@ -25,9 +25,9 @@
   "K3 games": 33,
   "L3 members": 14,
   "step3": {
-   "words": 26965,
+   "words": 26964,
    "piles": {
-    "ordinary": 9527,
+    "ordinary": 9526,
     "rare": 9337,
     "franchise keyword": 7506,
     "franchise lockword": 595
@@ -35,21 +35,21 @@
    "K1": {
     "not": 10772,
     "cannot": 9337,
-    "key": 6856
+    "key": 6855
    },
    "K2": {
-    "not": 13486,
+    "not": 13485,
     "cannot": 9337,
     "key": 4142
    },
    "L3": {
     "cannot": 26282,
-    "not": 88,
+    "not": 87,
     "locked": 595
    },
    "L4": {
-    "not": 12868,
-    "cannot": 14092,
+    "not": 12866,
+    "cannot": 14093,
     "locked": 5
    },
    "L3 steady": [
@@ -126,7 +126,7 @@
     "図鑑",
     "道具"
    ],
-   "n nominated": 381,
+   "n nominated": 380,
    "shared by all games": [],
    "n shared by all games": 0,
    "franchise keywords, most used": [
@@ -232,15 +232,15 @@
     "悪い",
     "若し",
     "海",
-    "街",
-    "見付ける"
+    "見付ける",
+    "戻る"
    ]
   },
   "one installment only, too few to be key": 765,
   "step4.1": {
    "RedBlue": {
     "tokens": 32388,
-    "words tested": 2721,
+    "words tested": 2720,
     "key": 147,
     "cannot tell": 1308,
     "top": [
@@ -280,7 +280,7 @@
    },
    "GoldSilver": {
     "tokens": 55191,
-    "words tested": 3527,
+    "words tested": 3526,
     "key": 221,
     "cannot tell": 1633,
     "top": [
@@ -340,7 +340,7 @@
    },
    "RubySapphire": {
     "tokens": 84943,
-    "words tested": 4147,
+    "words tested": 4146,
     "key": 213,
     "cannot tell": 1816,
     "top": [
@@ -367,7 +367,7 @@
    },
    "Colosseum": {
     "tokens": 58434,
-    "words tested": 2515,
+    "words tested": 2514,
     "key": 176,
     "cannot tell": 1612,
     "top": [
@@ -407,9 +407,9 @@
    },
    "Emerald": {
     "tokens": 68539,
-    "words tested": 3463,
+    "words tested": 3462,
     "key": 193,
-    "cannot tell": 1696,
+    "cannot tell": 1695,
     "top": [
      "ポケナビ",
      "タグ",
@@ -427,8 +427,8 @@
    },
    "XD": {
     "tokens": 90821,
-    "words tested": 3616,
-    "key": 267,
+    "words tested": 3615,
+    "key": 266,
     "cannot tell": 1760,
     "top": [
      "シャドー",
@@ -447,7 +447,7 @@
    },
    "DiamondPearl": {
     "tokens": 124242,
-    "words tested": 5197,
+    "words tested": 5196,
     "key": 273,
     "cannot tell": 2329,
     "top": [
@@ -527,7 +527,7 @@
    },
    "HeartGoldSoulSilver": {
     "tokens": 109188,
-    "words tested": 4846,
+    "words tested": 4845,
     "key": 292,
     "cannot tell": 2171,
     "top": [
@@ -547,7 +547,7 @@
    },
    "BlackWhite": {
     "tokens": 162080,
-    "words tested": 6026,
+    "words tested": 6025,
     "key": 335,
     "cannot tell": 2754,
     "top": [
@@ -567,7 +567,7 @@
    },
    "Black2White2": {
     "tokens": 236620,
-    "words tested": 7564,
+    "words tested": 7563,
     "key": 401,
     "cannot tell": 3115,
     "top": [
@@ -607,7 +607,7 @@
    },
    "XY": {
     "tokens": 131500,
-    "words tested": 6226,
+    "words tested": 6225,
     "key": 380,
     "cannot tell": 2970,
     "top": [
@@ -627,7 +627,7 @@
    },
    "OmegaRubyAlphaSapphire": {
     "tokens": 117628,
-    "words tested": 5645,
+    "words tested": 5644,
     "key": 293,
     "cannot tell": 2734,
     "top": [
@@ -647,7 +647,7 @@
    },
    "SunMoon": {
     "tokens": 140294,
-    "words tested": 6623,
+    "words tested": 6622,
     "key": 320,
     "cannot tell": 3045,
     "top": [
@@ -667,7 +667,7 @@
    },
    "UltraSunUltraMoon": {
     "tokens": 95758,
-    "words tested": 5190,
+    "words tested": 5189,
     "key": 276,
     "cannot tell": 2353,
     "top": [
@@ -687,7 +687,7 @@
    },
    "LetsGoPikachuLetsGoEevee": {
     "tokens": 34491,
-    "words tested": 2767,
+    "words tested": 2766,
     "key": 124,
     "cannot tell": 1501,
     "top": [
@@ -707,7 +707,7 @@
    },
    "SwordShield": {
     "tokens": 149698,
-    "words tested": 6898,
+    "words tested": 6897,
     "key": 398,
     "cannot tell": 2931,
     "top": [
@@ -734,7 +734,7 @@
    },
    "BrilliantDiamondShiningPearl": {
     "tokens": 45213,
-    "words tested": 2939,
+    "words tested": 2938,
     "key": 169,
     "cannot tell": 1625,
     "top": [
@@ -773,10 +773,10 @@
     ]
    },
    "ScarletViolet": {
-    "tokens": 208005,
-    "words tested": 8305,
-    "key": 678,
-    "cannot tell": 3319,
+    "tokens": 207990,
+    "words tested": 8304,
+    "key": 677,
+    "cannot tell": 3320,
     "top": [
      "パルデア",
      "先生",
@@ -855,7 +855,7 @@
    "Pokopia": {
     "tokens": 267257,
     "words tested": 5799,
-    "key": 458,
+    "key": 457,
     "cannot tell": 2364,
     "top": [
      "住処",
@@ -876,15 +876,15 @@
   "step4.2": {
    "dex": {
     "tokens": 169306,
-    "reference tokens": 2325741,
+    "reference tokens": 2325726,
     "games": 26,
     "K4": {
      "cannot": 3207,
-     "not": 2961,
+     "not": 2960,
      "key": 1492
     },
     "L2": {
-     "cannot": 6319,
+     "cannot": 6318,
      "not": 1334,
      "locked": 7
     },
@@ -924,11 +924,11 @@
      "大きな",
      "迚も"
     ],
-    "cannot tell (to step 5)": 5998
+    "cannot tell (to step 5)": 5997
    },
    "item": {
     "tokens": 38534,
-    "reference tokens": 2640833,
+    "reference tokens": 2640818,
     "games": 26,
     "K4": {
      "key": 539,
@@ -974,12 +974,12 @@
    },
    "description": {
     "tokens": 39564,
-    "reference tokens": 2216496,
+    "reference tokens": 2216481,
     "games": 24,
     "K4": {
      "key": 496,
      "cannot": 2164,
-     "not": 1765
+     "not": 1764
     },
     "L2": "no types for this kind of text",
     "style words": 0,
@@ -1019,11 +1019,11 @@
     "cannot tell (to step 5)": 2058
    },
    "dialogue": {
-    "tokens": 2499343,
+    "tokens": 2499328,
     "reference tokens": 276181,
     "games": 34,
     "K4": {
-     "key": 836,
+     "key": 835,
      "not": 16762,
      "cannot": 11487
     },
@@ -1066,7 +1066,7 @@
    },
    "move": {
     "tokens": 30654,
-    "reference tokens": 2693328,
+    "reference tokens": 2693313,
     "games": 30,
     "K4": {
      "key": 296,
@@ -1138,7 +1138,7 @@
      "体毛",
      "優れる"
     ],
-    "K5 cannot tell (to step 5)": 1877
+    "K5 cannot tell (to step 5)": 1876
    },
    "dex Fire": {
     "units of the type": 50,
@@ -1254,7 +1254,7 @@
      "潮",
      "噴射"
     ],
-    "K5 cannot tell (to step 5)": 1999
+    "K5 cannot tell (to step 5)": 1998
    },
    "dex Grass": {
     "units of the type": 65,
@@ -1593,7 +1593,7 @@
      "切り立つ",
      "羽毛"
     ],
-    "K5 cannot tell (to step 5)": 1751
+    "K5 cannot tell (to step 5)": 1750
    },
    "dex Psychic": {
     "units of the type": 71,
@@ -1806,7 +1806,7 @@
      "尽くす",
      "巨大"
     ],
-    "K5 cannot tell (to step 5)": 1421
+    "K5 cannot tell (to step 5)": 1420
    },
    "dex Dark": {
     "units of the type": 56,
@@ -2339,7 +2339,7 @@
     "members": 74,
     "members with a key word": 71,
     "word-member results": {
-     "cannot": 5340,
+     "cannot": 5339,
      "not": 2458,
      "key": 545
     },
@@ -2508,8 +2508,8 @@
     "members": 86,
     "members with a key word": 81,
     "word-member results": {
-     "not": 3266,
-     "cannot": 6603,
+     "not": 3267,
+     "cannot": 6601,
      "key": 703
     },
     "examples": [
@@ -3146,8 +3146,8 @@
     "members with a key word": 69,
     "word-member results": {
      "key": 501,
-     "not": 2355,
-     "cannot": 5022
+     "not": 2356,
+     "cannot": 5020
     },
     "examples": [
      [
@@ -3599,7 +3599,7 @@
     "members with a key word": 42,
     "word-member results": {
      "not": 1224,
-     "cannot": 2992,
+     "cannot": 2991,
      "key": 204
     },
     "examples": [
@@ -4728,19 +4728,19 @@
  },
  "en": {
   "load": {
-   "newly written": 196921,
-   "same sequence": 161278,
+   "newly written": 196916,
+   "same sequence": 161286,
    "not own": 74256,
-   "reprint (80 %)": 15899
+   "reprint (80 %)": 15896
   },
   "messages counted (newly written)": {
-   "dialogue": 177015,
+   "dialogue": 177010,
    "dex": 10088,
    "move": 3125,
    "item": 3280,
    "description": 3413
   },
-  "tokens (story and lore)": 3126009,
+  "tokens (story and lore)": 3125922,
   "other franchises": {
    "Dark Souls": 124065,
    "Elden Ring": 185109,
@@ -4758,23 +4758,23 @@
    "words": 17563,
    "piles": {
     "ordinary": 8081,
-    "franchise keyword": 3469,
+    "franchise keyword": 3468,
     "rare": 5381,
-    "franchise lockword": 632
+    "franchise lockword": 633
    },
    "K1": {
-    "not": 9220,
-    "key": 2962,
+    "not": 9219,
+    "key": 2963,
     "cannot": 5381
    },
    "K2": {
-    "not": 9843,
-    "key": 2339,
+    "not": 9844,
+    "key": 2338,
     "cannot": 5381
    },
    "L3": {
-    "cannot": 16821,
-    "locked": 632,
+    "cannot": 16820,
+    "locked": 633,
     "not": 110
    },
    "L4": {
@@ -4834,8 +4834,8 @@
     "gym",
     "wait",
     "catch",
-    "kind",
     "hear",
+    "kind",
     "love",
     "next",
     "lot",
@@ -4854,12 +4854,12 @@
     "item",
     "together",
     "fun",
-    "pretty",
     "ready",
     "body",
-    "different"
+    "different",
+    "bit"
    ],
-   "n nominated": 308,
+   "n nominated": 309,
    "shared by all games": [],
    "n shared by all games": 0,
    "franchise keywords, most used": [
@@ -4973,9 +4973,9 @@
   "step4.1": {
    "RedBlue": {
     "tokens": 22511,
-    "words tested": 2125,
+    "words tested": 2127,
     "key": 119,
-    "cannot tell": 1112,
+    "cannot tell": 1113,
     "top": [
      "pokémon",
      "rocket",
@@ -5033,7 +5033,7 @@
    },
    "GoldSilver": {
     "tokens": 50279,
-    "words tested": 3096,
+    "words tested": 3098,
     "key": 171,
     "cannot tell": 1330,
     "top": [
@@ -5053,9 +5053,9 @@
    },
    "Stadium2": {
     "tokens": 31560,
-    "words tested": 1844,
+    "words tested": 1846,
     "key": 121,
-    "cannot tell": 893,
+    "cannot tell": 895,
     "top": [
      "move",
      "type",
@@ -5073,8 +5073,8 @@
    },
    "Crystal": {
     "tokens": 25193,
-    "words tested": 1972,
-    "key": 83,
+    "words tested": 1973,
+    "key": 82,
     "cannot tell": 997,
     "top": [
      "phone",
@@ -5093,7 +5093,7 @@
    },
    "RubySapphire": {
     "tokens": 88341,
-    "words tested": 4213,
+    "words tested": 4214,
     "key": 210,
     "cannot tell": 1716,
     "top": [
@@ -5104,11 +5104,11 @@
      "contest",
      "slateport",
      "trainer",
-     "capt",
      "stern",
      "dewford",
      "sootopolis",
-     "petalburg"
+     "petalburg",
+     "briney"
     ]
    },
    "Box": {
@@ -5120,9 +5120,9 @@
    },
    "Colosseum": {
     "tokens": 55634,
-    "words tested": 2526,
-    "key": 140,
-    "cannot tell": 1600,
+    "words tested": 2527,
+    "key": 141,
+    "cannot tell": 1601,
     "top": [
      "miror",
      "eagun",
@@ -5140,9 +5140,9 @@
    },
    "FireRedLeafGreen": {
     "tokens": 43648,
-    "words tested": 2949,
-    "key": 166,
-    "cannot tell": 1269,
+    "words tested": 2950,
+    "key": 165,
+    "cannot tell": 1268,
     "top": [
      "celio",
      "island",
@@ -5161,8 +5161,8 @@
    "Emerald": {
     "tokens": 77306,
     "words tested": 3596,
-    "key": 176,
-    "cannot tell": 1537,
+    "key": 175,
+    "cannot tell": 1534,
     "top": [
      "pokénav",
      "frontier",
@@ -5180,7 +5180,7 @@
    },
    "XD": {
     "tokens": 92067,
-    "words tested": 3412,
+    "words tested": 3414,
     "key": 243,
     "cannot tell": 1460,
     "top": [
@@ -5200,7 +5200,7 @@
    },
    "DiamondPearl": {
     "tokens": 124596,
-    "words tested": 4714,
+    "words tested": 4716,
     "key": 244,
     "cannot tell": 1878,
     "top": [
@@ -5220,9 +5220,9 @@
    },
    "BattleRevolution": {
     "tokens": 24353,
-    "words tested": 1595,
+    "words tested": 1597,
     "key": 186,
-    "cannot tell": 874,
+    "cannot tell": 875,
     "top": [
      "foe",
      "pokétopia",
@@ -5260,8 +5260,8 @@
    },
    "Platinum": {
     "tokens": 72760,
-    "words tested": 3643,
-    "key": 191,
+    "words tested": 3645,
+    "key": 192,
     "cannot tell": 1606,
     "top": [
      "galactic",
@@ -5279,10 +5279,10 @@
     ]
    },
    "HeartGoldSoulSilver": {
-    "tokens": 105244,
-    "words tested": 3711,
+    "tokens": 105200,
+    "words tested": 3709,
     "key": 240,
-    "cannot tell": 1520,
+    "cannot tell": 1517,
     "top": [
      "pokéathlon",
      "number",
@@ -5300,7 +5300,7 @@
    },
    "BlackWhite": {
     "tokens": 160252,
-    "words tested": 4395,
+    "words tested": 4397,
     "key": 274,
     "cannot tell": 1741,
     "top": [
@@ -5320,7 +5320,7 @@
    },
    "Black2White2": {
     "tokens": 239587,
-    "words tested": 5237,
+    "words tested": 5239,
     "key": 288,
     "cannot tell": 1913,
     "top": [
@@ -5340,9 +5340,9 @@
    },
    "DreamRadar": {
     "tokens": 3810,
-    "words tested": 460,
+    "words tested": 461,
     "key": 16,
-    "cannot tell": 421,
+    "cannot tell": 422,
     "top": [
      "dream",
      "extension",
@@ -5360,7 +5360,7 @@
    },
    "XY": {
     "tokens": 160631,
-    "words tested": 4915,
+    "words tested": 4917,
     "key": 265,
     "cannot tell": 1963,
     "top": [
@@ -5379,8 +5379,8 @@
     ]
    },
    "OmegaRubyAlphaSapphire": {
-    "tokens": 153656,
-    "words tested": 5192,
+    "tokens": 153613,
+    "words tested": 5194,
     "key": 217,
     "cannot tell": 2064,
     "top": [
@@ -5392,15 +5392,15 @@
      "sootopolis",
      "base",
      "aqua",
-     "slateport",
      "archie",
+     "slateport",
      "lisia",
      "secret"
     ]
    },
    "SunMoon": {
     "tokens": 175275,
-    "words tested": 5145,
+    "words tested": 5147,
     "key": 244,
     "cannot tell": 2023,
     "top": [
@@ -5420,7 +5420,7 @@
    },
    "UltraSunUltraMoon": {
     "tokens": 116060,
-    "words tested": 4211,
+    "words tested": 4213,
     "key": 194,
     "cannot tell": 1670,
     "top": [
@@ -5440,7 +5440,7 @@
    },
    "LetsGoPikachuLetsGoEevee": {
     "tokens": 47797,
-    "words tested": 2609,
+    "words tested": 2611,
     "key": 110,
     "cannot tell": 1206,
     "top": [
@@ -5460,7 +5460,7 @@
    },
    "SwordShield": {
     "tokens": 188332,
-    "words tested": 5375,
+    "words tested": 5377,
     "key": 257,
     "cannot tell": 1953,
     "top": [
@@ -5487,9 +5487,9 @@
    },
    "BrilliantDiamondShiningPearl": {
     "tokens": 56043,
-    "words tested": 3099,
+    "words tested": 3101,
     "key": 147,
-    "cannot tell": 1587,
+    "cannot tell": 1588,
     "top": [
      "sticker",
      "galactic",
@@ -5507,7 +5507,7 @@
    },
    "LegendsArceus": {
     "tokens": 133359,
-    "words tested": 4375,
+    "words tested": 4377,
     "key": 362,
     "cannot tell": 1659,
     "top": [
@@ -5527,8 +5527,8 @@
    },
    "ScarletViolet": {
     "tokens": 277873,
-    "words tested": 6577,
-    "key": 432,
+    "words tested": 6579,
+    "key": 431,
     "cannot tell": 2239,
     "top": [
      "academy",
@@ -5587,7 +5587,7 @@
    },
    "LegendsZA": {
     "tokens": 253845,
-    "words tested": 5811,
+    "words tested": 5813,
     "key": 316,
     "cannot tell": 2161,
     "top": [
@@ -5607,8 +5607,8 @@
    },
    "Pokopia": {
     "tokens": 309723,
-    "words tested": 5037,
-    "key": 331,
+    "words tested": 5039,
+    "key": 332,
     "cannot tell": 1844,
     "top": [
      "home",
@@ -5620,26 +5620,26 @@
      "make",
      "stuff",
      "house",
-     "pretty",
      "think",
-     "place"
+     "place",
+     "comfort"
     ]
    }
   },
   "step4.2": {
    "dex": {
     "tokens": 211485,
-    "reference tokens": 2734606,
+    "reference tokens": 2734519,
     "games": 27,
     "K4": {
-     "not": 2838,
+     "not": 2840,
      "cannot": 2300,
      "key": 1381
     },
     "L2": {
      "locked": 4,
-     "cannot": 4916,
-     "not": 1599
+     "cannot": 4917,
+     "not": 1600
     },
     "style words": 1,
     "style examples": [
@@ -5677,16 +5677,16 @@
      "opponent",
      "wing"
     ],
-    "cannot tell (to step 5)": 4868
+    "cannot tell (to step 5)": 4869
    },
    "item": {
     "tokens": 52342,
-    "reference tokens": 3067352,
+    "reference tokens": 3067265,
     "games": 29,
     "K4": {
-     "cannot": 1383,
+     "cannot": 1384,
      "key": 486,
-     "not": 1587
+     "not": 1588
     },
     "L2": "no types for this kind of text",
     "style words": 0,
@@ -5723,16 +5723,16 @@
      "water",
      "wild"
     ],
-    "cannot tell (to step 5)": 1361
+    "cannot tell (to step 5)": 1362
    },
    "description": {
     "tokens": 43364,
-    "reference tokens": 2811456,
+    "reference tokens": 2811369,
     "games": 27,
     "K4": {
      "key": 430,
-     "not": 1760,
-     "cannot": 1567
+     "not": 1761,
+     "cannot": 1568
     },
     "L2": "no types for this kind of text",
     "style words": 0,
@@ -5769,16 +5769,16 @@
      "sandwich",
      "eat"
     ],
-    "cannot tell (to step 5)": 1537
+    "cannot tell (to step 5)": 1538
    },
    "dialogue": {
-    "tokens": 2818818,
+    "tokens": 2818731,
     "reference tokens": 345599,
     "games": 34,
     "K4": {
-     "not": 11665,
+     "not": 11664,
      "cannot": 7619,
-     "key": 739
+     "key": 740
     },
     "L2": "no types for this kind of text",
     "style words": 0,
@@ -5819,7 +5819,7 @@
    },
    "move": {
     "tokens": 46244,
-    "reference tokens": 3086698,
+    "reference tokens": 3086611,
     "games": 30,
     "K4": {
      "not": 711,
@@ -5892,7 +5892,7 @@
      "unfailingly",
      "groom"
     ],
-    "K5 cannot tell (to step 5)": 1873
+    "K5 cannot tell (to step 5)": 1874
    },
    "dex Fire": {
     "units of the type": 50,
@@ -5946,7 +5946,7 @@
      "intense",
      "intimidate"
     ],
-    "K5 cannot tell (to step 5)": 1270
+    "K5 cannot tell (to step 5)": 1271
    },
    "dex Water": {
     "units of the type": 88,
@@ -6055,7 +6055,7 @@
      "bask",
      "refresh"
     ],
-    "K5 cannot tell (to step 5)": 1551
+    "K5 cannot tell (to step 5)": 1553
    },
    "dex Electric": {
     "units of the type": 48,
@@ -6162,7 +6162,7 @@
      "alola",
      "breath"
     ],
-    "K5 cannot tell (to step 5)": 1076
+    "K5 cannot tell (to step 5)": 1077
    },
    "dex Fighting": {
     "units of the type": 59,
@@ -6201,7 +6201,7 @@
      "chop",
      "kick"
     ],
-    "K5 cannot tell (to step 5)": 1315
+    "K5 cannot tell (to step 5)": 1316
    },
    "dex Poison": {
     "units of the type": 45,
@@ -6251,7 +6251,7 @@
      "potency",
      "puncture"
     ],
-    "K5 cannot tell (to step 5)": 1415
+    "K5 cannot tell (to step 5)": 1416
    },
    "dex Ground": {
     "units of the type": 45,
@@ -6326,7 +6326,7 @@
      "circle",
      "swoop"
     ],
-    "K5 cannot tell (to step 5)": 1711
+    "K5 cannot tell (to step 5)": 1712
    },
    "dex Psychic": {
     "units of the type": 71,
@@ -6500,7 +6500,7 @@
      "lose",
      "terrify"
     ],
-    "K5 cannot tell (to step 5)": 1298
+    "K5 cannot tell (to step 5)": 1299
    },
    "dex Dragon": {
     "units of the type": 52,
@@ -6558,7 +6558,7 @@
      "pursuer",
      "sharply"
     ],
-    "K5 cannot tell (to step 5)": 1373
+    "K5 cannot tell (to step 5)": 1374
    },
    "dex Steel": {
     "units of the type": 56,
@@ -6614,7 +6614,7 @@
      "deity",
      "fairy"
     ],
-    "K5 cannot tell (to step 5)": 1323
+    "K5 cannot tell (to step 5)": 1324
    },
    "move Normal": {
     "units of the type": 200,
@@ -7355,9 +7355,9 @@
     "members": 63,
     "members with a key word": 56,
     "word-member results": {
-     "not": 2974,
-     "key": 473,
-     "cannot": 4715
+     "not": 2973,
+     "key": 474,
+     "cannot": 4716
     },
     "examples": [
      [
@@ -7746,8 +7746,8 @@
     "members": 43,
     "members with a key word": 38,
     "word-member results": {
-     "cannot": 3692,
-     "not": 2540,
+     "cannot": 3694,
+     "not": 2539,
      "key": 384
     },
     "examples": [
@@ -8330,9 +8330,9 @@
     "members": 47,
     "members with a key word": 37,
     "word-member results": {
-     "not": 1578,
+     "not": 1577,
      "cannot": 3228,
-     "key": 208
+     "key": 209
     },
     "examples": [
      [
@@ -9830,19 +9830,19 @@
  },
  "fr": {
   "load": {
-   "newly written": 200451,
-   "same sequence": 158118,
+   "newly written": 200448,
+   "same sequence": 158120,
    "not own": 74990,
-   "reprint (80 %)": 14795
+   "reprint (80 %)": 14796
   },
   "messages counted (newly written)": {
-   "dialogue": 179875,
+   "dialogue": 179872,
    "dex": 11186,
    "move": 2852,
    "item": 3110,
    "description": 3428
   },
-  "tokens (story and lore)": 3225908,
+  "tokens (story and lore)": 3225841,
   "other franchises": {
    "Fields of Mistria": 415882,
    "Final Fantasy XIV": 8369518,
@@ -9852,31 +9852,31 @@
   "K3 games": 34,
   "L3 members": 14,
   "step3": {
-   "words": 19608,
+   "words": 19607,
    "piles": {
     "rare": 5986,
     "ordinary": 8899,
     "franchise lockword": 668,
-    "franchise keyword": 4055
+    "franchise keyword": 4054
    },
    "K1": {
     "cannot": 5986,
     "not": 10032,
-    "key": 3590
+    "key": 3589
    },
    "K2": {
     "cannot": 5986,
     "not": 11127,
-    "key": 2495
+    "key": 2494
    },
    "L3": {
-    "cannot": 18805,
+    "cannot": 18804,
     "locked": 668,
     "not": 135
    },
    "L4": {
     "cannot": 10286,
-    "not": 9316,
+    "not": 9315,
     "locked": 6
    },
    "L3 steady": [
@@ -9936,8 +9936,8 @@
     "team",
     "vrai",
     "revenir",
-    "équipe",
     "mieux",
+    "équipe",
     "coup",
     "grâce",
     "tour",
@@ -10190,7 +10190,7 @@
    },
    "RubySapphire": {
     "tokens": 92515,
-    "words tested": 4190,
+    "words tested": 4189,
     "key": 213,
     "cannot tell": 1684,
     "top": [
@@ -10202,10 +10202,10 @@
      "mer",
      "rodolphe",
      "poupe",
-     "capt",
      "myokara",
      "atalanopolis",
-     "marco"
+     "marco",
+     "devon"
     ]
    },
    "Box": {
@@ -10257,9 +10257,9 @@
    },
    "Emerald": {
     "tokens": 77239,
-    "words tested": 3435,
-    "key": 164,
-    "cannot tell": 1468,
+    "words tested": 3434,
+    "key": 163,
+    "cannot tell": 1467,
     "top": [
      "combat",
      "pokénav",
@@ -10475,9 +10475,9 @@
     ]
    },
    "OmegaRubyAlphaSapphire": {
-    "tokens": 164694,
+    "tokens": 164627,
     "words tested": 5942,
-    "key": 219,
+    "key": 218,
     "cannot tell": 2353,
     "top": [
      "lavandia",
@@ -10537,7 +10537,7 @@
    "LetsGoPikachuLetsGoEevee": {
     "tokens": 54234,
     "words tested": 3484,
-    "key": 126,
+    "key": 125,
     "cannot tell": 1673,
     "top": [
      "rocket",
@@ -10724,7 +10724,7 @@
   "step4.2": {
    "dex": {
     "tokens": 240908,
-    "reference tokens": 2806579,
+    "reference tokens": 2806512,
     "games": 27,
     "K4": {
      "cannot": 2295,
@@ -10777,7 +10777,7 @@
    },
    "item": {
     "tokens": 47069,
-    "reference tokens": 3179143,
+    "reference tokens": 3179076,
     "games": 30,
     "K4": {
      "cannot": 1403,
@@ -10823,7 +10823,7 @@
    },
    "description": {
     "tokens": 43754,
-    "reference tokens": 2736210,
+    "reference tokens": 2736143,
     "games": 26,
     "K4": {
      "cannot": 1556,
@@ -10868,11 +10868,11 @@
     "cannot tell (to step 5)": 1539
    },
    "dialogue": {
-    "tokens": 2894177,
+    "tokens": 2894110,
     "reference tokens": 363288,
     "games": 34,
     "K4": {
-     "not": 12863,
+     "not": 12862,
      "key": 830,
      "cannot": 7721
     },
@@ -10915,7 +10915,7 @@
    },
    "move": {
     "tokens": 40132,
-    "reference tokens": 3187810,
+    "reference tokens": 3187743,
     "games": 32,
     "K4": {
      "key": 333,
@@ -14880,19 +14880,19 @@
  },
  "de": {
   "load": {
-   "newly written": 201994,
+   "newly written": 201981,
    "same sequence": 157638,
    "not own": 74697,
-   "reprint (80 %)": 14025
+   "reprint (80 %)": 14038
   },
   "messages counted (newly written)": {
-   "dialogue": 180992,
-   "dex": 11174,
+   "dialogue": 180978,
+   "dex": 11175,
    "move": 3029,
-   "item": 3257,
-   "description": 3542
+   "item": 3258,
+   "description": 3541
   },
-  "tokens (story and lore)": 3024308,
+  "tokens (story and lore)": 3025416,
   "other franchises": {
    "Final Fantasy XIV": 6951992,
    "Harvest Moon": 130837,
@@ -14902,31 +14902,31 @@
   "K3 games": 34,
   "L3 members": 14,
   "step3": {
-   "words": 39585,
+   "words": 39488,
    "piles": {
-    "rare": 17808,
-    "franchise keyword": 8712,
-    "ordinary": 12473,
-    "franchise lockword": 592
+    "rare": 17754,
+    "franchise keyword": 8673,
+    "ordinary": 12467,
+    "franchise lockword": 594
    },
    "K1": {
-    "cannot": 17808,
-    "key": 8124,
-    "not": 13653
+    "cannot": 17754,
+    "key": 8086,
+    "not": 13648
    },
    "K2": {
-    "cannot": 17808,
-    "key": 4099,
-    "not": 17678
+    "cannot": 17754,
+    "key": 4071,
+    "not": 17663
    },
    "L3": {
-    "cannot": 38862,
-    "locked": 592,
-    "not": 131
+    "cannot": 38764,
+    "locked": 594,
+    "not": 130
    },
    "L4": {
-    "cannot": 28199,
-    "not": 11381,
+    "cannot": 28113,
+    "not": 11370,
     "locked": 5
    },
    "L3 steady": [
@@ -14936,6 +14936,7 @@
     "machen",
     "kommen",
     "gehen",
+    "kampf",
     "wissen",
     "sagen",
     "groß"
@@ -15002,7 +15003,7 @@
     "spaß",
     "mögen/verb"
    ],
-   "n nominated": 331,
+   "n nominated": 332,
    "shared by all games": [
     "wissen",
     "sicher"
@@ -15015,6 +15016,7 @@
     "bestimmt",
     "klar",
     "eben",
+    "region",
     "beere",
     "herz",
     "irgendwie",
@@ -15023,12 +15025,12 @@
     "tauschen",
     "nämlich",
     "begegnen",
+    "alola",
     "gefühl",
     "illumina",
     "übrigens",
     "bleibe",
     "foto",
-    "alola",
     "prüfung",
     "kriegen",
     "boss",
@@ -15036,7 +15038,7 @@
     "ordnung",
     "schatz",
     "offenbar",
-    "nummer",
+    "sinnoh",
     "plasma",
     "deswegen",
     "orden",
@@ -15047,14 +15049,14 @@
     "jedenfalls",
     "pokémon-trainer",
     "rocket",
-    "wohnen",
-    "strom"
+    "wohnen"
    ],
    "key in K2, not in K1 (most used)": [
     "mensch",
     "verschieden",
     "entwickeln",
     "vier",
+    "nummer",
     "heiß",
     "kaufen",
     "besitzen",
@@ -15071,7 +15073,6 @@
     "wohnen",
     "unterschiedlich",
     "raum",
-    "region",
     "gebäude",
     "entstehen",
     "beliebt",
@@ -15115,7 +15116,7 @@
     "gar"
    ]
   },
-  "one installment only, too few to be key": 1099,
+  "one installment only, too few to be key": 1094,
   "step4.1": {
    "RedBlue": {
     "tokens": 22160,
@@ -15178,7 +15179,7 @@
     ]
    },
    "GoldSilver": {
-    "tokens": 47508,
+    "tokens": 47509,
     "words tested": 3871,
     "key": 239,
     "cannot tell": 1926,
@@ -15188,12 +15189,12 @@
      "johto",
      "radio",
      "dukatia",
-     "kanto",
      "pokécom",
      "rocket",
      "radioturm",
      "magnetzug",
      "kurt",
+     "kanto",
      "oliviana"
     ]
    },
@@ -15219,7 +15220,7 @@
    },
    "Crystal": {
     "tokens": 22405,
-    "words tested": 2268,
+    "words tested": 2267,
     "key": 126,
     "cannot tell": 1252,
     "top": [
@@ -15231,17 +15232,17 @@
      "bill",
      "kartenordner",
      "rufen",
-     "nummer",
      "sandra",
      "zinnturm",
+     "nummer",
      "teak"
     ]
    },
    "RubySapphire": {
-    "tokens": 83514,
-    "words tested": 5078,
-    "key": 262,
-    "cannot tell": 2405,
+    "tokens": 83534,
+    "words tested": 5075,
+    "key": 261,
+    "cannot tell": 2404,
     "top": [
      "radla",
      "pokériegel",
@@ -15266,9 +15267,9 @@
    },
    "Colosseum": {
     "tokens": 49667,
-    "words tested": 2819,
-    "key": 179,
-    "cannot tell": 1937,
+    "words tested": 2818,
+    "key": 178,
+    "cannot tell": 1935,
     "top": [
      "queen",
      "venus",
@@ -15305,10 +15306,10 @@
     ]
    },
    "Emerald": {
-    "tokens": 70399,
-    "words tested": 4139,
-    "key": 220,
-    "cannot tell": 2060,
+    "tokens": 70407,
+    "words tested": 4136,
+    "key": 219,
+    "cannot tell": 2059,
     "top": [
      "pokénav",
      "magma",
@@ -15326,7 +15327,7 @@
    },
    "XD": {
     "tokens": 83574,
-    "words tested": 4453,
+    "words tested": 4452,
     "key": 300,
     "cannot tell": 2255,
     "top": [
@@ -15345,10 +15346,10 @@
     ]
    },
    "DiamondPearl": {
-    "tokens": 115629,
-    "words tested": 5926,
-    "key": 284,
-    "cannot tell": 2839,
+    "tokens": 115645,
+    "words tested": 5923,
+    "key": 282,
+    "cannot tell": 2840,
     "top": [
      "galaktik",
      "eibe",
@@ -15405,9 +15406,9 @@
     ]
    },
    "Platinum": {
-    "tokens": 74654,
-    "words tested": 4819,
-    "key": 218,
+    "tokens": 74674,
+    "words tested": 4816,
+    "key": 216,
     "cannot tell": 2433,
     "top": [
      "galaktik",
@@ -15425,17 +15426,17 @@
     ]
    },
    "HeartGoldSoulSilver": {
-    "tokens": 133466,
-    "words tested": 6547,
+    "tokens": 133471,
+    "words tested": 6540,
     "key": 326,
-    "cannot tell": 3015,
+    "cannot tell": 3014,
     "top": [
      "city",
      "telefonnummer",
      "pokéathlon",
-     "johto",
      "lind",
      "dukatia",
+     "johto",
      "pokécom",
      "saffronia",
      "radio",
@@ -15445,9 +15446,9 @@
     ]
    },
    "BlackWhite": {
-    "tokens": 171531,
-    "words tested": 7388,
-    "key": 352,
+    "tokens": 171626,
+    "words tested": 7384,
+    "key": 350,
     "cannot tell": 3487,
     "top": [
      "plasma",
@@ -15455,24 +15456,25 @@
      "cheren",
      "esche",
      "schwarz",
+     "einall",
      "lauro",
      "hobby",
      "wald",
      "g-cis",
      "stadt",
-     "musical",
-     "trainer"
+     "musical"
     ]
    },
    "Black2White2": {
-    "tokens": 249132,
-    "words tested": 8820,
-    "key": 367,
-    "cannot tell": 3750,
+    "tokens": 249248,
+    "words tested": 8809,
+    "key": 364,
+    "cannot tell": 3744,
     "top": [
      "plasma",
      "sandro",
      "regisseur",
+     "einall",
      "girl",
      "prinzessin",
      "cyber-cop",
@@ -15480,12 +15482,11 @@
      "cursilla",
      "plüschtier",
      "film",
-     "ninja",
-     "bell"
+     "ninja"
     ]
    },
    "DreamRadar": {
-    "tokens": 3812,
+    "tokens": 3816,
     "words tested": 726,
     "key": 14,
     "cannot tell": 690,
@@ -15505,34 +15506,34 @@
     ]
    },
    "XY": {
-    "tokens": 145262,
-    "words tested": 7436,
-    "key": 385,
-    "cannot tell": 3441,
+    "tokens": 145343,
+    "words tested": 7428,
+    "key": 381,
+    "cannot tell": 3438,
     "top": [
+     "kalos",
      "flare",
      "illumina",
-     "ranger",
      "matière",
-     "kalos",
+     "ranger",
      "flauschi",
      "flordelis",
-     "kalos-region",
      "lebelle",
      "platan",
      "supertraining",
-     "griff"
+     "griff",
+     "café"
     ]
    },
    "OmegaRubyAlphaSapphire": {
-    "tokens": 169163,
-    "words tested": 8193,
-    "key": 299,
+    "tokens": 169281,
+    "words tested": 8184,
+    "key": 295,
     "cannot tell": 3691,
     "top": [
+     "hoenn",
      "malvenfroh",
      "geheimbasis",
-     "hoenn",
      "magma",
      "aqua",
      "xeneroville",
@@ -15545,10 +15546,10 @@
     ]
    },
    "SunMoon": {
-    "tokens": 158432,
-    "words tested": 7439,
+    "tokens": 158568,
+    "words tested": 7428,
     "key": 323,
-    "cannot tell": 3304,
+    "cannot tell": 3297,
     "top": [
      "alola",
      "inselwanderschaft",
@@ -15565,10 +15566,10 @@
     ]
    },
    "UltraSunUltraMoon": {
-    "tokens": 107185,
-    "words tested": 6598,
-    "key": 243,
-    "cannot tell": 3153,
+    "tokens": 107224,
+    "words tested": 6581,
+    "key": 239,
+    "cannot tell": 3139,
     "top": [
      "alola",
      "inselwanderschaft",
@@ -15585,10 +15586,10 @@
     ]
    },
    "LetsGoPikachuLetsGoEevee": {
-    "tokens": 58343,
-    "words tested": 4438,
+    "tokens": 58366,
+    "words tested": 4432,
     "key": 167,
-    "cannot tell": 2275,
+    "cannot tell": 2269,
     "top": [
      "rocket",
      "jessie",
@@ -15605,14 +15606,14 @@
     ]
    },
    "SwordShield": {
-    "tokens": 172649,
-    "words tested": 8096,
-    "key": 377,
+    "tokens": 172805,
+    "words tested": 8089,
+    "key": 375,
     "cannot tell": 3430,
     "top": [
+     "galar",
      "delion",
      "arena-challenge",
-     "galar",
      "hop",
      "arena-challenger",
      "champ",
@@ -15620,8 +15621,8 @@
      "stadion",
      "arena-mission",
      "curry",
-     "galar-region",
-     "soße"
+     "soße",
+     "sania"
     ]
    },
    "UNITE": {
@@ -15632,10 +15633,10 @@
     "top": []
    },
    "BrilliantDiamondShiningPearl": {
-    "tokens": 100808,
-    "words tested": 6225,
-    "key": 201,
-    "cannot tell": 3261,
+    "tokens": 100780,
+    "words tested": 6219,
+    "key": 199,
+    "cannot tell": 3259,
     "top": [
      "sticker",
      "galaktik",
@@ -15643,22 +15644,22 @@
      "super-wettbewerbs-show",
      "untergrundhöhle",
      "knursp",
+     "sinnoh",
      "app",
      "ballkapsel",
      "like",
      "herzhofen",
-     "jubelstadt",
-     "eibe"
+     "jubelstadt"
     ]
    },
    "LegendsArceus": {
-    "tokens": 111290,
-    "words tested": 5390,
-    "key": 407,
+    "tokens": 111353,
+    "words tested": 5385,
+    "key": 403,
     "cannot tell": 2359,
     "top": [
-     "forschungstrupp",
      "hisui",
+     "forschungstrupp",
      "ehrwürdig",
      "galaktik-expedition",
      "perl-clan",
@@ -15672,14 +15673,15 @@
     ]
    },
    "ScarletViolet": {
-    "tokens": 243010,
-    "words tested": 9401,
-    "key": 533,
-    "cannot tell": 3754,
+    "tokens": 243111,
+    "words tested": 9387,
+    "key": 529,
+    "cannot tell": 3748,
     "top": [
      "akademie",
      "paldea",
      "null",
+     "kitakami",
      "star",
      "nemila",
      "schüler",
@@ -15687,15 +15689,14 @@
      "direktor",
      "blaubeer-akademie",
      "señor",
-     "oni",
-     "hana"
+     "oni"
     ]
    },
    "Sleep": {
-    "tokens": 12841,
+    "tokens": 12842,
     "words tested": 1854,
     "key": 114,
-    "cannot tell": 1095,
+    "cannot tell": 1094,
     "top": [
      "schlaf",
      "schlafen",
@@ -15712,7 +15713,7 @@
     ]
    },
    "TCGPocket": {
-    "tokens": 1170,
+    "tokens": 1171,
     "words tested": 354,
     "key": 12,
     "cannot tell": 299,
@@ -15732,10 +15733,10 @@
     ]
    },
    "LegendsZA": {
-    "tokens": 213108,
-    "words tested": 8128,
-    "key": 496,
-    "cannot tell": 3423,
+    "tokens": 213203,
+    "words tested": 8110,
+    "key": 494,
+    "cannot tell": 3416,
     "top": [
      "illumina",
      "z-a",
@@ -15752,10 +15753,10 @@
     ]
    },
    "Pokopia": {
-    "tokens": 298755,
-    "words tested": 8532,
-    "key": 556,
-    "cannot tell": 3512,
+    "tokens": 298768,
+    "words tested": 8528,
+    "key": 563,
+    "cannot tell": 3508,
     "top": [
      "bleibe",
      "bauen",
@@ -15774,17 +15775,17 @@
   },
   "step4.2": {
    "dex": {
-    "tokens": 209740,
-    "reference tokens": 2643549,
+    "tokens": 209806,
+    "reference tokens": 2644586,
     "games": 27,
     "K4": {
      "key": 1528,
-     "not": 3525,
-     "cannot": 4346
+     "not": 3520,
+     "cannot": 4339
     },
     "L2": {
-     "not": 1528,
-     "cannot": 7866,
+     "not": 1527,
+     "cannot": 7855,
      "locked": 5
     },
     "style words": 2,
@@ -15824,16 +15825,16 @@
      "wachsen",
      "unter"
     ],
-    "cannot tell (to step 5)": 7788
+    "cannot tell (to step 5)": 7777
    },
    "item": {
-    "tokens": 41961,
-    "reference tokens": 2978698,
+    "tokens": 42003,
+    "reference tokens": 2979738,
     "games": 29,
     "K4": {
-     "not": 1691,
-     "cannot": 2515,
-     "key": 584
+     "not": 1688,
+     "cannot": 2501,
+     "key": 585
     },
     "L2": "no types for this kind of text",
     "style words": 0,
@@ -15870,16 +15871,16 @@
      "hoch",
      "bauen"
     ],
-    "cannot tell (to step 5)": 2481
+    "cannot tell (to step 5)": 2467
    },
    "description": {
-    "tokens": 38693,
-    "reference tokens": 2548560,
+    "tokens": 38727,
+    "reference tokens": 2549477,
     "games": 26,
     "K4": {
-     "not": 1782,
-     "cannot": 2625,
-     "key": 555
+     "not": 1773,
+     "cannot": 2621,
+     "key": 557
     },
     "L2": "no types for this kind of text",
     "style words": 0,
@@ -15895,7 +15896,7 @@
      "durch",
      "geschmack",
      "level",
-     "nr",
+     "nummer",
      "sticker",
      "zur",
      "curry",
@@ -15916,16 +15917,16 @@
      "scharf",
      "runde"
     ],
-    "cannot tell (to step 5)": 2587
+    "cannot tell (to step 5)": 2583
    },
    "dialogue": {
-    "tokens": 2733914,
-    "reference tokens": 319365,
+    "tokens": 2734880,
+    "reference tokens": 319486,
     "games": 34,
     "K4": {
-     "key": 918,
-     "cannot": 18203,
-     "not": 20173
+     "key": 921,
+     "cannot": 18153,
+     "not": 20129
     },
     "L2": "no types for this kind of text",
     "style words": 0,
@@ -15962,19 +15963,19 @@
      "ganz",
      "also"
     ],
-    "cannot tell (to step 5)": 16123
+    "cannot tell (to step 5)": 16073
    },
    "move": {
-    "tokens": 36406,
-    "reference tokens": 2985447,
+    "tokens": 36407,
+    "reference tokens": 2986529,
     "games": 30,
     "K4": {
-     "cannot": 1103,
+     "cannot": 1101,
      "key": 420,
-     "not": 692
+     "not": 693
     },
     "L2": {
-     "cannot": 2046,
+     "cannot": 2045,
      "not": 169
     },
     "style words": 0,
@@ -16011,7 +16012,7 @@
      "einsetzen",
      "erzeugen"
     ],
-    "cannot tell (to step 5)": 1947
+    "cannot tell (to step 5)": 1946
    }
   },
   "step4.3": {
@@ -16019,7 +16020,7 @@
     "units of the type": 74,
     "other units": 479,
     "K5 key": 8,
-    "second list (1/1000-1/100)": 19,
+    "second list (1/1000-1/100)": 20,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
@@ -16036,14 +16037,14 @@
     "words": [
      "fell",
      "zutraulich",
-     "essbar",
      "ständig",
+     "essbar",
      "revier",
      "eigen",
      "ding",
      "putzen"
     ],
-    "K5 cannot tell (to step 5)": 2324
+    "K5 cannot tell (to step 5)": 2323
    },
    "dex Fire": {
     "units of the type": 50,
@@ -16110,7 +16111,7 @@
      "verbrennung",
      "vulkankrater"
     ],
-    "K5 cannot tell (to step 5)": 1567
+    "K5 cannot tell (to step 5)": 1562
    },
    "dex Water": {
     "units of the type": 88,
@@ -16175,7 +16176,7 @@
      "abtrennen",
      "austrocknen"
     ],
-    "K5 cannot tell (to step 5)": 2598
+    "K5 cannot tell (to step 5)": 2596
    },
    "dex Grass": {
     "units of the type": 65,
@@ -16231,7 +16232,7 @@
      "tagsüber",
      "dschungel"
     ],
-    "K5 cannot tell (to step 5)": 1959
+    "K5 cannot tell (to step 5)": 1956
    },
    "dex Electric": {
     "units of the type": 48,
@@ -16267,12 +16268,12 @@
      "laden",
      "aufladen",
      "stromstoß",
-     "generieren",
      "kraftwerk",
+     "generieren",
      "gewitterwolke",
      "funke",
-     "gewitter",
      "speichern",
+     "gewitter",
      "volt",
      "ladung",
      "statisch",
@@ -16289,16 +16290,16 @@
      "aufladung",
      "lähmen",
      "energie",
-     "steckdose",
      "abzapfen",
      "zapfen",
+     "steckdose",
      "verursachen",
      "aneinanderreiben",
      "überschüssig",
      "blitzgewitter",
      "donnergrollen"
     ],
-    "K5 cannot tell (to step 5)": 1483
+    "K5 cannot tell (to step 5)": 1476
    },
    "dex Ice": {
     "units of the type": 38,
@@ -16347,12 +16348,12 @@
      "ewig",
      "eiszeit",
      "überqueren",
-     "alola",
      "luft",
+     "alola",
      "schmelzen",
      "eisscholle"
     ],
-    "K5 cannot tell (to step 5)": 1306
+    "K5 cannot tell (to step 5)": 1304
    },
    "dex Fighting": {
     "units of the type": 59,
@@ -16377,8 +16378,8 @@
     },
     "words": [
      "faust",
-     "schlag",
      "kämpfen",
+     "schlag",
      "trainieren",
      "muskel",
      "kampftechnik",
@@ -16397,7 +16398,7 @@
      "konzentration",
      "gürtel"
     ],
-    "K5 cannot tell (to step 5)": 1588
+    "K5 cannot tell (to step 5)": 1581
    },
    "dex Poison": {
     "units of the type": 45,
@@ -16452,7 +16453,7 @@
      "vorsicht",
      "knospe"
     ],
-    "K5 cannot tell (to step 5)": 1815
+    "K5 cannot tell (to step 5)": 1813
    },
    "dex Ground": {
     "units of the type": 45,
@@ -16495,7 +16496,7 @@
      "felsblock",
      "tonne"
     ],
-    "K5 cannot tell (to step 5)": 1781
+    "K5 cannot tell (to step 5)": 1778
    },
    "dex Flying": {
     "units of the type": 76,
@@ -16540,7 +16541,7 @@
      "gefieder",
      "flugfähigkeit"
     ],
-    "K5 cannot tell (to step 5)": 2095
+    "K5 cannot tell (to step 5)": 2093
    },
    "dex Psychic": {
     "units of the type": 71,
@@ -16576,25 +16577,23 @@
      "kraft",
      "telepathisch",
      "kommunizieren",
-     "glauben",
      "kontrollieren",
+     "glauben",
      "mystisch",
      "verleihen",
      "gehirn",
-     "telepathie",
      "intelligenz",
+     "telepathie",
      "erlangen"
     ],
-    "K5 cannot tell (to step 5)": 1907
+    "K5 cannot tell (to step 5)": 1905
    },
    "dex Bug": {
     "units of the type": 47,
     "other units": 496,
-    "K5 key": 24,
-    "second list (1/1000-1/100)": 27,
-    "dropped by the general-language test": [
-     "natürlich"
-    ],
+    "K5 key": 23,
+    "second list (1/1000-1/100)": 28,
+    "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
     "type's words": 23,
@@ -16610,11 +16609,11 @@
     },
     "words": [
      "faden",
-     "honig",
      "laub",
+     "honig",
      "entwicklung",
-     "verstreuen",
      "hinterleib",
+     "verstreuen",
      "klebrig",
      "puder",
      "schere",
@@ -16625,15 +16624,15 @@
      "flügel",
      "blütennektar",
      "baumsaft",
-     "dünn",
      "saft",
-     "regungslos",
      "mundwerkzeug",
-     "flügelstaub",
+     "dünn",
+     "regungslos",
      "warten",
-     "fühler"
+     "fühler",
+     "flügelstaub"
     ],
-    "K5 cannot tell (to step 5)": 1641
+    "K5 cannot tell (to step 5)": 1640
    },
    "dex Rock": {
     "units of the type": 48,
@@ -16681,7 +16680,7 @@
      "schale",
      "pokémon-spezies"
     ],
-    "K5 cannot tell (to step 5)": 1736
+    "K5 cannot tell (to step 5)": 1732
    },
    "dex Ghost": {
     "units of the type": 49,
@@ -16748,7 +16747,7 @@
      "höhle",
      "mythos"
     ],
-    "K5 cannot tell (to step 5)": 1582
+    "K5 cannot tell (to step 5)": 1578
    },
    "dex Dark": {
     "units of the type": 56,
@@ -16775,7 +16774,7 @@
      "kaltblütig",
      "gruppe"
     ],
-    "K5 cannot tell (to step 5)": 1591
+    "K5 cannot tell (to step 5)": 1585
    },
    "dex Steel": {
     "units of the type": 56,
@@ -16809,13 +16808,13 @@
      "metallen",
      "magnetisch"
     ],
-    "K5 cannot tell (to step 5)": 1555
+    "K5 cannot tell (to step 5)": 1552
    },
    "dex Fairy": {
     "units of the type": 47,
     "other units": 506,
     "K5 key": 4,
-    "second list (1/1000-1/100)": 17,
+    "second list (1/1000-1/100)": 18,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
@@ -16833,7 +16832,7 @@
      "lächeln",
      "federn"
     ],
-    "K5 cannot tell (to step 5)": 1616
+    "K5 cannot tell (to step 5)": 1615
    },
    "move Normal": {
     "units of the type": 200,
@@ -17286,9 +17285,9 @@
     "members": 74,
     "members with a key word": 71,
     "word-member results": {
-     "not": 3352,
+     "not": 3356,
      "key": 755,
-     "cannot": 5927
+     "cannot": 5926
     },
     "examples": [
      [
@@ -17360,7 +17359,7 @@
     "members with a key word": 42,
     "word-member results": {
      "not": 1966,
-     "cannot": 3345,
+     "cannot": 3347,
      "key": 311
     },
     "examples": [
@@ -17457,9 +17456,9 @@
     "members": 86,
     "members with a key word": 79,
     "word-member results": {
-     "not": 4621,
+     "not": 4623,
      "key": 981,
-     "cannot": 7303
+     "cannot": 7302
     },
     "examples": [
      [
@@ -17555,9 +17554,9 @@
     "members": 63,
     "members with a key word": 57,
     "word-member results": {
-     "not": 2832,
-     "key": 558,
-     "cannot": 4714
+     "not": 2831,
+     "key": 559,
+     "cannot": 4713
     },
     "examples": [
      [
@@ -17653,7 +17652,7 @@
     "members": 46,
     "members with a key word": 41,
     "word-member results": {
-     "not": 1786,
+     "not": 1787,
      "key": 289,
      "cannot": 2979
     },
@@ -17703,9 +17702,9 @@
       [
        "backentasche",
        "schweif",
-       "ladung",
        "tragen",
-       "kappe"
+       "kappe",
+       "ladung"
       ]
      ],
      [
@@ -17719,7 +17718,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 30,
+    "avoided type words (pairs)": 31,
     "avoided examples": [
      [
       "line-44",
@@ -17751,7 +17750,7 @@
     "members": 36,
     "members with a key word": 30,
     "word-member results": {
-     "not": 1454,
+     "not": 1455,
      "cannot": 2565,
      "key": 198
     },
@@ -17849,9 +17848,9 @@
     "members": 58,
     "members with a key word": 43,
     "word-member results": {
-     "not": 1749,
-     "cannot": 3621,
-     "key": 235
+     "not": 1750,
+     "cannot": 3625,
+     "key": 234
     },
     "examples": [
      [
@@ -17927,9 +17926,9 @@
     "members": 43,
     "members with a key word": 35,
     "word-member results": {
-     "not": 2444,
+     "not": 2448,
      "key": 439,
-     "cannot": 3729
+     "cannot": 3725
     },
     "examples": [
      [
@@ -18025,9 +18024,9 @@
     "members": 43,
     "members with a key word": 40,
     "word-member results": {
-     "not": 2406,
+     "not": 2408,
      "key": 405,
-     "cannot": 3496
+     "cannot": 3497
     },
     "examples": [
      [
@@ -18123,8 +18122,8 @@
     "members": 74,
     "members with a key word": 68,
     "word-member results": {
-     "not": 3116,
-     "cannot": 5409,
+     "not": 3117,
+     "cannot": 5408,
      "key": 738
     },
     "examples": [
@@ -18219,11 +18218,11 @@
    },
    "dex Psychic": {
     "members": 69,
-    "members with a key word": 60,
+    "members with a key word": 61,
     "word-member results": {
      "not": 2548,
-     "key": 603,
-     "cannot": 4552
+     "key": 604,
+     "cannot": 4551
     },
     "examples": [
      [
@@ -18320,7 +18319,7 @@
     "members with a key word": 42,
     "word-member results": {
      "not": 2217,
-     "cannot": 3548,
+     "cannot": 3550,
      "key": 360
     },
     "examples": [
@@ -18399,7 +18398,7 @@
     "word-member results": {
      "not": 2136,
      "key": 397,
-     "cannot": 3532
+     "cannot": 3534
     },
     "examples": [
      [
@@ -18593,9 +18592,9 @@
     "members": 50,
     "members with a key word": 39,
     "word-member results": {
-     "not": 1451,
-     "key": 242,
-     "cannot": 3327
+     "not": 1452,
+     "key": 243,
+     "cannot": 3325
     },
     "examples": [
      [
@@ -18666,9 +18665,9 @@
     "members": 54,
     "members with a key word": 45,
     "word-member results": {
-     "cannot": 3494,
-     "not": 1614,
-     "key": 299
+     "cannot": 3493,
+     "not": 1613,
+     "key": 300
     },
     "examples": [
      [
@@ -18738,9 +18737,9 @@
     "members": 54,
     "members with a key word": 43,
     "word-member results": {
-     "not": 1614,
-     "cannot": 3247,
-     "key": 240
+     "not": 1616,
+     "cannot": 3246,
+     "key": 241
     },
     "examples": [
      [
@@ -18820,7 +18819,7 @@
     "word-member results": {
      "not": 1548,
      "key": 290,
-     "cannot": 3084
+     "cannot": 3087
     },
     "examples": [
      [

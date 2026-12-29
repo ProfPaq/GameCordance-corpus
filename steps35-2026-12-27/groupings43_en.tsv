@@ -31,8 +31,8 @@ item category	All machines	psychic	9	4.423	5.14e-04	3	cannot tell	neither
 item category	All machines	hit	28	1.665	7.29e-04	17	cannot tell	core
 item category	All machines	flame	6	5.085	9.90e-04	4	cannot tell	common
 item category	All mail	print	28	inf	3.10e-37	13	spread	core
-item category	All mail	delivery	24	inf	4.69e-34	24	not spread	common
 item category	All mail	stationery	24	inf	4.69e-34	26	not spread	neither
+item category	All mail	delivery	24	inf	4.69e-34	24	not spread	common
 item category	All mail	feature	28	6.882	2.03e-33	17	spread	core
 item category	All mail	let	24	7.243	7.50e-31	16	not spread	core
 item category	All mail	hold	35	2.454	4.53e-25	31	spread	core
@@ -147,8 +147,8 @@ item category	Healing	single	13	3.399	1.82e-12	13	spread	core
 item category	Healing	consume	8	5.99	1.74e-09	9	not spread	core
 item category	Healing	one	13	2.0	5.05e-08	9	not spread	core
 item category	Healing	spray	5	8.32	8.42e-07	4	cannot tell	common
-item category	Healing	topical	5	8.32	8.42e-07	3	cannot tell	neither
 item category	Healing	apply	5	8.32	8.42e-07	3	cannot tell	core
+item category	Healing	topical	5	8.32	8.42e-07	3	cannot tell	neither
 item category	Healing	use	13	1.336	1.18e-05	13	not spread	core
 item category	Healing	wound	4	inf	2.35e-05	4	cannot tell	core
 item category	Healing	type	5	4.512	2.96e-05	4	cannot tell	core
@@ -190,11 +190,11 @@ item category	Loot	rare	7	4.06	6.25e-07	12	cannot tell	core
 item category	Loot	small	7	4.384	6.45e-07	14	cannot tell	core
 item category	Loot	ancient	7	3.99	1.34e-06	4	cannot tell	core
 item category	Loot	color	7	3.866	3.08e-06	9	cannot tell	core
-item category	Loot	pretty	5	5.035	8.41e-06	10	cannot tell	common
 item category	Loot	mushroom	3	6.653	4.80e-05	12	cannot tell	common
 item category	Loot	pearl	3	inf	6.58e-05	6	cannot tell	common
 item category	Loot	leaf	4	5.544	1.12e-04	3	cannot tell	core
 item category	Loot	extremely	4	4.414	1.25e-04	3	cannot tell	core
+item category	Loot	pretty/adjective	4	4.715	1.28e-04	8	cannot tell	cannot tell
 item category	Loot	sheen	3	6.618	1.93e-04	2	cannot tell	common
 item category	Loot	coin	3	6.305	2.43e-04	3	cannot tell	common
 item category	Loot	gleam	4	4.006	2.74e-04	6	cannot tell	neither
@@ -276,8 +276,8 @@ item category	Picnic	design	13	4.313	2.05e-10	8	spread	core
 item category	Picnic	popular	14	4.608	2.89e-10	8	spread	core
 item category	Picnic	dish	13	3.905	1.13e-09	5	spread	common
 item category	Picnic	table	5	6.75	9.66e-07	5	spread	core
-item category	Picnic	plenty	6	inf	3.57e-06	3	spread	common
 item category	Picnic	mood	6	inf	3.57e-06	3	spread	common
+item category	Picnic	plenty	6	inf	3.57e-06	3	spread	common
 item category	Picnic	light	10	2.948	4.01e-06	6	spread	core
 item category	Picnic	fabric	3	inf	4.60e-06	3	spread	common
 item category	Picnic	plaid	3	inf	4.60e-06	3	spread	neither
@@ -322,12 +322,12 @@ item category	Plot advancement	galactic	3	inf	4.42e-04	3	cannot tell	neither
 item category	Plot advancement	unlock	3	inf	4.72e-04	2	cannot tell	common
 item category	Plot advancement	professor	4	5.126	6.01e-04	5	cannot tell	core
 item category	Plot advancement	steed	4	4.847	7.15e-04	3	cannot tell	neither
-item category	Plot advancement	co	3	6.248	8.11e-04	5	cannot tell	core
 item category	Plot advancement	silph	3	6.248	8.11e-04	5	cannot tell	absent
+item category	Plot advancement	co	3	6.248	8.11e-04	5	cannot tell	core
 item category	Plot advancement	belong	4	5.106	8.51e-04	4	cannot tell	core
 item category	Plot advancement	shiny	3	3.945	8.59e-04	2	cannot tell	common
-item category	Plot advancement	devon	4	5.193	9.88e-04	6	cannot tell	common
 item category	Plot advancement	corporation	4	5.193	9.88e-04	4	cannot tell	common
+item category	Plot advancement	devon	4	5.193	9.88e-04	6	cannot tell	common
 item category	Revival	max	5	5.812	1.53e-08	4	cannot tell	neither
 item category	Revival	revive	4	inf	1.74e-08	17	spread	common
 item category	Revival	maximum	4	6.264	3.48e-07	4	cannot tell	common
@@ -454,8 +454,8 @@ item category	Unused	power	23	2.263	3.03e-09	17	not spread	core
 item category	Unused	mina	7	inf	3.28e-09	2	cannot tell	neither
 item category	Unused	petal	8	5.134	5.19e-09	3	cannot tell	neither
 item category	Unused	separate	4	inf	2.79e-04	3	cannot tell	core
-item category	Unused	chimney	3	7.513	5.89e-04	3	cannot tell	neither
 item category	Unused	mt	3	7.513	5.89e-04	3	cannot tell	neither
+item category	Unused	chimney	3	7.513	5.89e-04	3	cannot tell	neither
 item category	Unused	turbo	3	3.588	9.25e-04	3	cannot tell	neither
 item category	Vitamins	increase	36	5.266	2.99e-38	6	cannot tell	core
 item category	Vitamins	candy	25	9.025	1.68e-30	7	cannot tell	common
@@ -469,8 +469,8 @@ item category	Vitamins	pokémon	48	1.196	2.57e-17	41	spread	neither
 item category	Vitamins	level	15	5.58	2.37e-15	7	cannot tell	core
 item category	Vitamins	consume	13	5.025	8.97e-14	5	cannot tell	core
 item category	Vitamins	mochi	7	inf	6.75e-12	2	cannot tell	absent
-item category	Vitamins	knead	7	inf	6.75e-12	2	cannot tell	neither
 item category	Vitamins	dough	7	inf	6.75e-12	2	cannot tell	common
+item category	Vitamins	knead	7	inf	6.75e-12	2	cannot tell	neither
 item category	Vitamins	nutritious	6	7.037	8.81e-09	4	cannot tell	neither
 item category	Vitamins	slightly	7	3.673	1.14e-05	5	cannot tell	core
 item category	Vitamins	hp	7	2.999	6.61e-05	10	cannot tell	neither
@@ -592,13 +592,13 @@ item pocket	Key Items	chance	7	2.897	3.47e-04	8	cannot tell	core
 item pocket	Key Items	require	9	5.903	4.17e-04	12	cannot tell	core
 item pocket	Key Items	steed	6	inf	4.35e-04	5	cannot tell	neither
 item pocket	Key Items	signal	3	inf	4.36e-04	6	cannot tell	core
-item pocket	Key Items	chimney	4	inf	5.94e-04	4	cannot tell	neither
 item pocket	Key Items	mt	4	inf	5.94e-04	5	cannot tell	neither
+item pocket	Key Items	chimney	4	inf	5.94e-04	4	cannot tell	neither
 item pocket	Key Items	storage	4	inf	8.33e-04	4	cannot tell	common
 item pocket	Key Items	shiny	4	3.306	9.17e-04	6	cannot tell	common
 item pocket	Mail	print	28	inf	3.10e-37	13	spread	core
-item pocket	Mail	delivery	24	inf	4.69e-34	24	not spread	common
 item pocket	Mail	stationery	24	inf	4.69e-34	26	not spread	neither
+item pocket	Mail	delivery	24	inf	4.69e-34	24	not spread	common
 item pocket	Mail	feature	28	6.882	2.03e-33	17	spread	core
 item pocket	Mail	let	24	7.243	7.50e-31	16	not spread	core
 item pocket	Mail	hold	35	2.454	4.53e-25	31	spread	core

@@ -4,7 +4,7 @@ Steps 3, 4 and 5 of the GameCordance method (`drafts/proposed-method.md` in the 
 
 Text is UTF-8, tab-separated, without quoting.
 
-**These are the results of the tenth run (12-29)**, on the second build of step 1 and the thirteenth build of the general corpus (scripts: commit `cb0ca8f`). This branch's history holds the seventh run (commit `4290807`), the sixth (commit `dc77e39`), the fifth (commit `d412ddf`) and the fourth (commit `0e700a8`). The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
+**These are the results of the tenth run (12-29)**, on the second build of step 1 and the thirteenth build of the general corpus (scripts: commit `f4db7e9`). This branch's history holds the seventh run (commit `4290807`), the sixth (commit `dc77e39`), the fifth (commit `d412ddf`) and the fourth (commit `0e700a8`). The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
 
 | File | What it holds |
 |---|---|

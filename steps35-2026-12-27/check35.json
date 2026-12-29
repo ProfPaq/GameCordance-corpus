@@ -1,12 +1,12 @@
 {
  "ja": {
   "counts": {
-   "words in step3 table": 26965,
-   "tokens counted (N)": 2746747,
-   "tokens of the table words": 1177964,
+   "words in step3 table": 26964,
+   "tokens counted (N)": 2746732,
+   "tokens of the table words": 1177956,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
-   "L3 rows checked": 983,
+   "L3 rows checked": 982,
    "mismatches": 0
   },
   "mismatches": []
@@ -14,11 +14,11 @@
  "en": {
   "counts": {
    "words in step3 table": 17563,
-   "tokens counted (N)": 3126009,
-   "tokens of the table words": 1294025,
+   "tokens counted (N)": 3125922,
+   "tokens of the table words": 1293988,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
-   "L3 rows checked": 1042,
+   "L3 rows checked": 1043,
    "mismatches": 0
   },
   "mismatches": [],
@@ -214,9 +214,9 @@
  },
  "fr": {
   "counts": {
-   "words in step3 table": 19608,
-   "tokens counted (N)": 3225908,
-   "tokens of the table words": 1310765,
+   "words in step3 table": 19607,
+   "tokens counted (N)": 3225841,
+   "tokens of the table words": 1310740,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 1103,
@@ -226,20 +226,20 @@
  },
  "de": {
   "counts": {
-   "words in step3 table": 39585,
-   "tokens counted (N)": 3024308,
-   "tokens of the table words": 1284189,
+   "words in step3 table": 39488,
+   "tokens counted (N)": 3025416,
+   "tokens of the table words": 1285337,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
-   "L3 rows checked": 1023,
+   "L3 rows checked": 1024,
    "mismatches": 0
   },
   "mismatches": [],
   "K5 vs type keyness lists (old key, new key, both)": {
    "all types": [
     482,
-    503,
-    445
+    502,
+    444
    ],
    "per type": {
     "dex Normal": [
@@ -299,8 +299,8 @@
     ],
     "dex Bug": [
      25,
-     25,
-     25
+     24,
+     24
     ],
     "dex Rock": [
      24,
@@ -427,32 +427,11 @@
  },
  "reprint examples (en)": [
   [
-   "sv.iteminfo.ITEMINFO_2528",
-   "a snack make from ingredient favor by the legendary pokémon lugia〈pokémon〉",
-   "sv.iteminfo.ITEMINFO_2522",
-   "a snack make from ingredient favor by the legendary pokémon articuno〈pokémon〉",
-   0.91
-  ],
-  [
-   "sv.bunpu_comment_dlc2_B.BUNPU_COMMENT_DLC2_B_289_000_01",
-   "live in the coastal biome",
-   "sv.bunpu_comment_dlc2_A.BUNPU_COMMENT_DLC2_A_037_001_01",
-   "live in the polar biome",
-   0.8
-  ],
-  [
-   "za.iteminfo.ITEMINFO_119",
-   "a cassette to be hold by genesect〈pokémon〉 it change genesect〈pokémon〉 s techno blast〈move〉 move so it become ice-type〈type〉",
-   "xy.common.99.116",
-   "a cassette to be hold by genesect〈pokémon〉 it change genesect〈pokémon〉 s techno blast〈move〉 move so it become water-type〈type〉",
-   0.93
-  ],
-  [
-   "za.iteminfo.ITEMINFO_2421",
-   "a set of chair that be ideal for picnic their design be inspire by the leafy tablecloth〈item〉",
+   "za.iteminfo.ITEMINFO_2424",
+   "a set of chair that be ideal for picnic their design be inspire by the blue plaid tablecloth",
    "sv.iteminfo.ITEMINFO_2418",
    "a set of chair that be ideal for picnic their design be inspire by the academy tablecloth〈item〉",
-   0.93
+   0.82
   ],
   [
    "dp.286.0",
@@ -462,53 +441,74 @@
    0.82
   ],
   [
-   "home.nx.zukan_comment_violet.ZKN_VIOLET_0205_000",
-   "its entire body be shield by a steel hard shell what lurk inside this shell be a total mystery",
-   "gs.dex_entries_gold.ForretressPokedexEntry",
-   "its entire body be shield by a steel hard shell what lurk inside the armor be a total mystery",
-   0.88
+   "home.nx.zukan_comment_violet.ZKN_VIOLET_0235_000",
+   "the color of the mysterious fluid secrete from the tip of the tail be predetermine for each smeargle〈pokémon〉",
+   "c.dex_entries.SmearglePokedexEntry",
+   "the color of the mysterious fluid secrete from its tail be predetermine for each smeargle〈pokémon〉",
+   0.93
   ],
   [
-   "swsh.wazainfo.WAZAINFO_109",
-   "the target be expose to a sinister ray that trigger confusion",
-   "frlg.common.move_descriptions.gMoveDescription_ConfuseRay",
-   "the foe be expose to a sinister ray that trigger confusion",
-   0.91
+   "swsh.wazainfo.WAZAINFO_118",
+   "the user waggle a finger and stimulate its brain into randomly use nearly any move",
+   "dp.587.118",
+   "the user waggle a finger and stimulate the brain into randomly use nearly any move",
+   0.93
   ],
   [
-   "sm.common.35.191",
-   "if hold by a pokémon this berry will lessen the damage take from one supereffective ground-type move〈type〉",
+   "sm.common.35.194",
+   "if hold by a pokémon this berry will lessen the damage take from one supereffective bug-type move〈type〉",
    "xy.common.99.184",
    "if hold by a pokémon this berry will lessen the damage take from one supereffective fire-type move〈type〉",
    0.94
   ],
   [
-   "home.nx.wazainfo_SV.WAZAINFO_SV_583",
-   "the user attack by play rough with the target this may also lower the target s attack stat",
-   "xy.common.15.583",
-   "the user play rough with the target and attack it this may also lower the target s attack stat",
-   0.87
-  ],
-  [
-   "bank.7.721",
-   "a case that contain mechanical part of some sort make by the devon corporation",
-   "frlg.common.items.gItemDescription_ITEM_DEVON_GOODS",
-   "a package that contain mechanical part of some sort make by the devon corporation",
-   0.93
-  ],
-  [
-   "bdsp.ss_wazainfo.WAZAINFO_278",
-   "the user recycle a hold item that have be use in battle so it can be use again",
-   "dp.343.394",
-   "the user recycle a single use item that have be use in battle so it can be use again",
+   "home.nx.wazainfo_SV.WAZAINFO_SV_596",
+   "in addition to protect the user from attack this move also damage any attacker that make direct contact",
+   "xy.common.15.596",
+   "in addition to protect the user from attack this move also damage any attacker who make direct contact",
    0.94
   ],
   [
-   "usum.common.49.315",
-   "a secret menu item it make a pokémon much more friendly but it reduce the base speed stat to zero",
-   "sm.common.45.310",
-   "a secret menu item it make a pokémon much more friendly but it reduce the base hp to zero",
-   0.89
+   "bank.7.742",
+   "a suit make with the collective technological know how of team aqua it can withstand any impact",
+   "oras.common.117.741",
+   "a suit make with the collective technological know how of team magma it can withstand any impact",
+   0.94
+  ],
+  [
+   "bdsp.ss_wazainfo.WAZAINFO_285",
+   "the user employ its psychic power to exchange ability with the target",
+   "frlg.common.move_descriptions.gMoveDescription_SkillSwap",
+   "the user employ its psychic power to swap ability with the foe",
+   0.82
+  ],
+  [
+   "usum.common.62.1",
+   "thank for come to see the pokémon movie please pick up your gift from the deliveryman in any pokémon center",
+   "bw.common.80.157",
+   "thank you for come to see the pokémon movie please pick up your gift from the deliveryman in any pokémon center",
+   0.95
+  ],
+  [
+   "dp.587.92",
+   "a move that leave the target badly poison its poison damage worsen every turn",
+   "frlg.common.items.gItemDescription_ITEM_TM06",
+   "a move that leave the foe badly poison its poison damage worsen every turn",
+   0.92
+  ],
+  [
+   "home.nx.ZA_iteminfo.ITEMINFO_884",
+   "a item to be hold by a pokémon if the terrain become grassy terrain〈move〉 the holder will use this seed to boost its own defense stat",
+   "sv.iteminfo.ITEMINFO_881",
+   "a item to be hold by a pokémon if the terrain become electric terrain〈move〉 the holder will use this seed to boost its own defense stat",
+   0.95
+  ],
+  [
+   "home.nx.SV_iteminfo.ITEMINFO_310",
+   "a item to be hold by a pokémon this stone tablet be imbue with the essence of ghost and boost the power of the holder s ghost-type move〈type〉",
+   "sv.iteminfo.ITEMINFO_298",
+   "a item to be hold by a pokémon this stone tablet be imbue with the essence of fire and boost the power of the holder s fire-type move〈type〉",
+   0.91
   ]
  ]
 }

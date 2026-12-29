@@ -212,9 +212,9 @@ item category	Mulch	meuble	4	5.912	8.45e-08	6	spread	common
 item category	Mulch	sol	4	4.498	2.75e-06	7	spread	core
 item category	Mulch	servir	4	5.613	5.03e-06	4	not spread	core
 item category	Mulch	vite	3	4.972	8.95e-05	3	cannot tell	core
+item category	Nature mints	aromate	21	inf	3.46e-25	2	spread	neither
 item category	Nature mints	humer	21	inf	3.46e-25	2	spread	neither
 item category	Nature mints	développer	21	inf	3.46e-25	2	spread	core
-item category	Nature mints	aromate	21	inf	3.46e-25	2	spread	neither
 item category	Nature mints	pokémon	21	1.103	7.27e-07	2	spread	neither
 item category	Nature mints	défense	9	3.314	1.05e-05	2	spread	core
 item category	Nature mints	attaque	9	2.314	3.06e-04	2	spread	core
@@ -228,8 +228,8 @@ item category	PP recovery	restaurer	5	5.319	2.76e-08	11	spread	common
 item category	PP recovery	sélectionner	3	6.669	1.60e-05	5	cannot tell	neither
 item category	PP recovery	attaque	4	3.906	4.82e-05	5	cannot tell	core
 item category	Picky healing	aimer	5	7.044	1.61e-08	3	cannot tell	core
-item category	Picky healing	besoin	5	7.044	1.61e-08	3	cannot tell	core
 item category	Picky healing	cas	5	7.044	1.61e-08	3	cannot tell	core
+item category	Picky healing	besoin	5	7.044	1.61e-08	3	cannot tell	core
 item category	Picky healing	confus	5	5.459	1.50e-07	4	cannot tell	common
 item category	Picky healing	rendre	5	5.044	3.37e-07	4	cannot tell	core
 item category	Picky healing	goût	5	5.044	3.37e-07	2	cannot tell	core
@@ -280,8 +280,8 @@ item category	Plot advancement	sarl	4	5.774	3.02e-04	4	cannot tell	neither
 item category	Plot advancement	professeur	4	6.132	3.37e-04	4	cannot tell	core
 item category	Plot advancement	magma	3	inf	5.86e-04	3	cannot tell	neither
 item category	Plot advancement	ticket	5	2.978	9.39e-04	8	cannot tell	neither
-item category	Revival	ranimer	4	inf	1.69e-08	4	cannot tell	neither
 item category	Revival	réanimer	4	inf	1.69e-08	5	not spread	neither
+item category	Revival	ranimer	4	inf	1.69e-08	4	cannot tell	neither
 item category	Revival	ko	4	7.497	6.76e-08	9	spread	neither
 item category	Revival	restaurer	4	4.833	8.08e-06	8	spread	common
 item category	Revival	pv	4	4.222	3.81e-05	8	spread	neither
@@ -528,8 +528,8 @@ item pocket	Mail	orner	7	4.346	3.66e-07	3	not spread	common
 item pocket	Medicine	pokémon	101	1.753	3.63e-44	73	spread	neither
 item pocket	Medicine	bonbon	25	6.635	1.09e-22	6	cannot tell	common
 item pocket	Medicine	plein	25	6.294	2.43e-22	6	cannot tell	core
-item pocket	Medicine	humer	21	inf	7.00e-22	2	cannot tell	neither
 item pocket	Medicine	aromate	21	inf	7.00e-22	2	cannot tell	neither
+item pocket	Medicine	humer	21	inf	7.00e-22	2	cannot tell	neither
 item pocket	Medicine	niveau	20	6.096	6.60e-20	7	cannot tell	common
 item pocket	Medicine	base	19	6.785	1.96e-19	6	cannot tell	core
 item pocket	Medicine	restaurer	22	6.361	8.55e-19	42	not spread	common
@@ -548,8 +548,8 @@ item pocket	Medicine	attaque	21	2.138	6.04e-07	12	cannot tell	core
 item pocket	Medicine	pp	7	6.262	9.47e-07	18	cannot tell	common
 item pocket	Medicine	pommade	6	inf	3.68e-06	3	cannot tell	neither
 item pocket	Medicine	nutritif	6	6.874	1.67e-05	3	cannot tell	neither
-item pocket	Medicine	ranimer	4	inf	5.30e-05	4	cannot tell	neither
 item pocket	Medicine	réanimer	4	inf	5.30e-05	5	cannot tell	neither
+item pocket	Medicine	ranimer	4	inf	5.30e-05	4	cannot tell	neither
 item pocket	Medicine	sélectionner	5	6.616	1.05e-04	9	cannot tell	neither
 item pocket	Medicine	ko	4	5.506	2.22e-04	9	cannot tell	neither
 item pocket	Medicine	forme	7	2.713	9.78e-04	5	cannot tell	core

@@ -193,7 +193,7 @@ ja	egg group	Grass	noun.food	26	林檎 液 果物 パンチ ビート 皮 氷 �
 ja	egg group	Grass	noun.plant	16	綿 林檎 切り株 ビート 皮 綿毛 緑 果実 水苔 ハーブ 作物 果肉 殻 苔 茎 茨	71
 ja	egg group	Undiscovered	noun.feeling	42	影 怒り 覚悟 願い事 喜び 悲しみ 理想 信頼 安全 幸せ 得意 思い 怨念 情熱 感謝 慈愛 敵対 熱 邪悪 願い 冷静 制圧 困難 孤独 平和	77
 en	item category	All machines	noun.event	47	end climb roar smash thunderbolt bit crack draw exit flash song voice whirlpool dance decrease earthquake howl movement pulse quake result shock spin spread stop	51
-en	item category	All mail	adj.all	27	red favorite blue bright colorful cool express first floral green high huge introductory light mechanical pretty set three underwater world arch chilly extravagant giant gorgeous	23
+en	item category	All mail	adj.all	26	red favorite blue bright colorful cool express first floral green high huge introductory light mechanical set three underwater world arch chilly extravagant giant gorgeous tough	22
 en	item category	All mail	noun.act	12	thing blaze draw express field first look pose set suspension tension cover	12
 en	item category	All mail	noun.artifact	21	drawbridge thing blue brick draw express field first green high light set sketch space steel suspension three arch cover heart snow	19
 en	item category	All mail	noun.attribute	18	red invitation question thing blaze blue cool expanse green high light look note pose time vintage heart recommendation	21
@@ -227,8 +227,8 @@ en	item category	Bad held items	noun.substance	4	incense poison ground toxin	6
 en	item category	Bad held items	verb.change	14	slow speed afflict burn damage lower poison turn bloat cut give ground heat fly	23
 en	item category	Baking only	noun.attribute	17	beauty blue calm coolness high point price red sweet bitter cleverness cuteness green pink sour toughness yellow	10
 en	item category	Choice	noun.artifact	4	headband glasses scarf speed	3
-en	item category	Collectibles	adj.all	25	deep salt pretty rare certain one pure good together accessory ancient blue color faraway high lovely maniac material mysterious red salty white wild green yellow	49
-en	item category	Collectibles	adv.all	10	deep pretty extremely good item together cheaply faintly high wild	26
+en	item category	Collectibles	adj.all	24	deep salt rare certain one pure good together accessory ancient blue color faraway high lovely maniac material mysterious red salty white wild green yellow	44
+en	item category	Collectibles	adv.all	9	deep extremely good item together cheaply faintly high wild	21
 en	item category	Collectibles	noun.act	6	find place call head sell throw	13
 en	item category	Collectibles	noun.animal	5	seashell scale armor blue head	13
 en	item category	Collectibles	noun.artifact	21	scale heart armor good item weave accessory area blue crown cuff den head high material max stripe throw white wreath green	29
@@ -512,7 +512,7 @@ en	item category	Unused	noun.animal	6	bag steed tail trunk egg seal	11
 en	item pocket	Battle Items	noun.food	3	snap mushroom side	8
 en	item pocket	Key Items	noun.animal	29	hide cinnabar game world mane permit scale tail trunk armor bear bunny chat flag fly foot giant grunt host rail roller royal skate stunt teal	42
 en	item pocket	Key Items	noun.plant	26	ash box grass mahogany rocket cap honesty hop scale seed sticker trunk carrot elder flag goldenrod heath lens mallow meat pink stick sycamore tea vegetable	42
-en	item pocket	Mail	adj.all	27	red favorite blue bright colorful cool express first floral green high huge introductory light mechanical pretty set three underwater world arch chilly extravagant giant gorgeous	23
+en	item pocket	Mail	adj.all	26	red favorite blue bright colorful cool express first floral green high huge introductory light mechanical set three underwater world arch chilly extravagant giant gorgeous tough	22
 en	item pocket	Mail	noun.act	12	thing blaze draw express field first look pose set suspension tension cover	12
 en	item pocket	Mail	noun.artifact	21	drawbridge thing blue brick draw express field first green high light set sketch space steel suspension three arch cover heart snow	19
 en	item pocket	Mail	noun.attribute	18	red invitation question thing blaze blue cool expanse green high light look note pose time vintage heart recommendation	21
@@ -988,7 +988,6 @@ de	item category	Gameplay	verb.contact	31	auslösen aufnehmen enthalten entlarve
 de	item category	Gameplay	verb.motion	15	gießen reisen ablegen auflisten begegnen durchqueren erleben erreichen erstellen rollen schütteln stecken transportieren wackeln ziehen	19
 de	item category	Gameplay	verb.perception	10	scannen aufnehmen fangen blinken glitzern piepen registrieren spüren verstecken widerspiegeln	14
 de	item category	Healing	adj.all	10	vollständig bitter rein still süß gesamt hoch hundertprozentig nährstoffreich medizinisch	19
-de	item category	Healing	adv.all	2	bitter äußerst	4
 de	item category	Healing	noun.food	7	fruchtsaft bitter milch getränk mineralwasser wasser wurzel	18
 de	item category	Held items	noun.act	18	bleiben flucht fliehen sorgen berührung chance design erzeugung falle hieb hilfe kontakt runde senkung typ wechselwirkung wirken zahn	27
 de	item category	Held items	noun.artifact	21	brille schrecken lieblingsstück panzer puder band barriere falle feder feld kapsel objekt pulver runde schild schnee senkung stein vergrößerungsglas würfel zahn	28
@@ -999,7 +998,7 @@ de	item category	Loot	noun.artifact	18	edelstein feder form glas kugel teil häu
 de	item category	Loot	noun.attribute	9	aroma farbe form kugel leute aufheben oberfläche stück welle	17
 de	item category	Loot	noun.body	6	knochen skulptur bauch loch welle statue	8
 de	item category	Loot	noun.cognition	9	aroma ansehen form teil baum coupon mitte muster strömung	15
-de	item category	Loot	noun.communication	9	kugel region teil brief muster pfotenabdruck schreiben stück verfassen	12
+de	item category	Loot	noun.communication	9	region kugel teil brief muster pfotenabdruck schreiben stück verfassen	13
 de	item category	Loot	noun.group	5	leute teil strömung stück zahlen	7
 de	item category	Loot	noun.person	10	leute liebhaber schutzpatron baum blumenstrauß fan feinschmecker kenner könig trainer	13
 de	item category	Loot	noun.state	3	all ansehen loch	6
@@ -1074,10 +1073,11 @@ de	item category	Special balls	noun.state	3	hoch dunkel ereignis	7
 de	item category	Special balls	verb.communication	5	veranlassen dauern ausführen bemerken einsatz	8
 de	item category	Species-specific	adj.all	18	gering hell leuchtend fein gemein glühend einstmals groß jedoch lang nah niedrig pink royal schön strahlend stark violett	26
 de	item category	Species-specific	noun.artifact	10	wasser stahl avenue kugel pulver rost schwert spur zahn schild	13
-de	item category	Species-specific	noun.shape	3	kugel schwert spur	3
 de	item category	Species-specific	noun.substance	3	knochen wasser pulver	10
 de	item category	Spelunking	noun.attribute	2	schutz wahrscheinlichkeit	3
 de	item category	Standard balls	adj.all	5	einzigartig extrem normal nötig überlegen	5
+de	item category	Standard balls	noun.communication	2	region punkt	4
+de	item category	Standard balls	noun.location	3	region park punkt	5
 de	item category	Standard balls	verb.stative	3	ähneln bestechen verbessern	5
 de	item category	Stat boosts	verb.contact	2	verhindern enden	4
 de	item category	Stat boosts	verb.stative	2	verhindern enden	4
@@ -1100,11 +1100,9 @@ de	item category	Training	verb.communication	4	erhalten teilen abhalten fördern
 de	item category	Training	verb.stative	6	stehen teilen fördern machen verdoppeln verhindern	11
 de	item category	Type enhancement	adj.all	19	scharf voll ausgefallen bestimmt dunkel fies giftig hart kostbar lang magnetisch nachgiebig robust samtig schal schmal speziell stark unheimlich	21
 de	item category	Unused	noun.act	15	bestehen beute bündnis fest fusion fähre nachbildung nummer reise sorgen trennung verbindung verständnis werfen zugang	15
-de	item category	Unused	noun.artifact	25	stein accessoire kette koffer ross rute turbo zügel album arena band form gerät kappe kapsel kleidungsstück nachbildung orden sockel verbindung zugang amulett anhänger brille schloss	30
+de	item category	Unused	noun.artifact	25	stein accessoire arena kette koffer ross rute turbo zügel album band form gerät kappe kapsel kleidungsstück nachbildung orden sockel verbindung zugang amulett anhänger brille schloss	31
 de	item category	Unused	noun.cognition	12	wesen anerkennung binden form nachbildung nummer regel symbol trennung verbindung verständnis zugang	13
-de	item category	Unused	noun.group	9	ross team volk band blüte bündnis orden reich verbindung	12
 de	item category	Unused	verb.contact	15	enthalten fahren berühren binden handeln legen liegen scheinen stehen tauchen transportieren vereinigen verlieren werfen öffnen	17
-de	item category	Unused	verb.social	12	fahren gehen verfügen anfreunden annehmen benutzen berühren bestehen gewinnen handeln unterschreiben verwenden	15
 de	item category	Unused	verb.stative	10	erscheinen fahren annehmen aussehen berühren bestehen stammen stehen unterschreiben passen	11
 de	item category	Vitamins	noun.Tops	2	anzahl fähigkeit	9
 de	item category	Vitamins	noun.attribute	4	anzahl fähigkeit anwendung stufe	11
@@ -1120,11 +1118,10 @@ de	item pocket	Mail	noun.act	3	abbildung farbe streifen	3
 de	item pocket	Mail	noun.artifact	3	abbildung ziegelstein streifen	3
 de	item pocket	Mail	noun.communication	4	abbildung frage tipp dunkel	4
 de	item pocket	Mail	verb.stative	3	beantworten schwingen vorstellen	3
-de	item pocket	Medicine	noun.communication	4	status mittel wurzel anwendung	8
 de	item pocket	Medicine	noun.food	12	fruchtsaft milch wecken essen mineralwasser wasser wurzel eis gebäck keks kräcker wild	23
 de	item pocket	Poké Balls	adj.all	25	behaglich niedrig dunkel effektiv freundlich geeignet lang mysteriös schwach selten wohltuend dann eigen einzigartig extrem normal nötig plötzlich sofort wirkungsvoll zunehmend zutraulich überlegen eher schläfrig	37
 de	item pocket	Poké Balls	noun.attribute	8	level dunkel geschlecht sympathie einsatz extrem punkt vergleich	13
-de	item pocket	Poké Balls	noun.communication	7	fang art dunkel ort sympathie handlung punkt	13
+de	item pocket	Poké Balls	noun.communication	8	fang region art dunkel ort sympathie handlung punkt	16
 de	item pocket	Poké Balls	noun.state	2	dunkel ereignis	4
 de	item pocket	Poké Balls	verb.communication	8	garantieren veranlassen dauern ausführen bemerken einsatz herumwüten weglaufen	13
 de	item pocket	Poké Balls	verb.motion	4	werfen dauern hängen weglaufen	7
@@ -1145,6 +1142,7 @@ de	damage class	status	verb.perception	23	hören ansehen funktionieren spannen v
 de	colour	Pink	noun.feeling	28	schmerz angst liebe scheu durst erschrecken gedanke idee ruhe appetit fröhlichkeit furcht leiden nachdenken schrecken spaß spitze empfindsamkeit gemüt glücksgefühl hang heimweh hingabe inspiration problem	63
 de	colour	Red	noun.substance	22	dampf decke weiß öl ausstrahlung brennstoff ca dna dns knochen kot material nass sauerstoff schwefel allergen ausscheidung gas giftgas hauch pelz stamm	41
 de	colour	Yellow	verb.consumption	24	trocken anfeuern benötigen brauchen schlucken schmecken aushalten einnehmen erfreuen kosten verbrauchen abhängen auflesen beherbergen betreiben ermutigen füttern kauen konsumieren lecken stillen strapazieren verwöhnen verzehren	61
+de	shape	Armor	noun.object	28	fossil sonne strand lagern decke meeresgrund blase grube natur rest anspruch drehen erdreich steigung tümpel ufer felsen küste lage lauf meeresboden menge riss schrott spur	77
 de	shape	Blob	noun.feeling	20	impuls geschmack freude lebenskraft nähe feindseligkeit gedanke gier glück hass herz lust müdigkeit mühe qual schatten schrecken spitze temperament wunsch	32
 de	shape	Heads	noun.quantity	9	km einheit kilometer unmenge dreier haufen typ bewegungsfreiheit nase	32
 de	shape	Squiggle	noun.substance	18	schleim gas asche gift knochen schnee stein ausstrahlung dampf felsbrocken sauerstoff strecken felsgestein hauch haufen kies stamm stoff	55

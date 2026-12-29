@@ -1,7 +1,7 @@
 kind	word	count	count_other_kinds	users	K4	G2	LR	L2	style_word	set_aside
 dex	KO	4	1	4	key	16.66	5.78	cannot	0	0
 dex	あらゆる	45	102	30	key	75.37	2.599	not	0	1
-dex	が	5338	57646	536	not	264.74	0.347	locked	0	1
+dex	が	5338	57646	536	not	264.73	0.347	locked	0	1
 dex	がぶり	12	9	8	key	37.15	4.195	not	0	1
 dex	き	77	113	52	key	173.66	3.227	not	0	1
 dex	きらめく	14	30	11	key	24.5	2.68	not	0	0
@@ -22,31 +22,31 @@ dex	ずたずた	8	4	6	key	28.33	4.78	cannot	0	0
 dex	ずば抜ける	3	0	3	key	16.14	6.365	cannot	0	0
 dex	せっせと	7	2	6	key	28.41	5.587	cannot	0	1
 dex	そっくり	26	131	17	key	17.37	1.447	not	0	1
-dex	だ	5321	91138	512	not	-261.43	-0.318	locked	0	1
+dex	だ	5321	91138	512	not	-261.44	-0.318	locked	0	1
 dex	ちぎれる	22	2	10	key	104.89	7.239	not	0	0
-dex	て	7580	82052	543	not	368.87	0.344	locked	0	1
+dex	て	7580	82050	543	not	368.92	0.344	locked	0	1
 dex	どんどん	53	310	33	key	26.93	1.232	not	0	1
 dex	ながら	258	576	155	key	437.38	2.621	not	0	1
 dex	なり	134	392	72	key	179.1	2.231	not	0	1
-dex	に	6158	71201	538	not	160.43	0.249	locked	0	1
+dex	に	6158	71200	538	not	160.44	0.249	locked	0	1
 dex	にて	55	146	39	key	80.55	2.372	not	0	1
 dex	ぬめぬめ	7	9	4	key	17.0	3.417	cannot	0	0
 dex	ぬるぬる	13	6	6	key	47.09	4.895	not	0	1
 dex	ぬるり	6	0	3	key	32.28	7.365	cannot	0	0
 dex	ねばねば	17	8	10	key	61.25	4.867	not	0	0
-dex	の	10491	134553	557	not	44.97	0.099	locked	0	1
-dex	は	3619	63308	485	not	-215.1	-0.349	locked	0	1
-dex	ばら蒔く	29	13	15	key	105.9	4.938	not	0	0
+dex	の	10491	134552	557	not	44.97	0.099	locked	0	1
+dex	は	3619	63307	485	not	-215.08	-0.349	locked	0	1
+dex	ばら蒔く	29	13	15	key	105.89	4.938	not	0	0
 dex	ぱちぱち	9	17	6	key	17.27	2.862	cannot	0	1
 dex	ひっそり	7	9	5	key	17.0	3.417	cannot	0	1
 dex	ふさふさ	11	18	5	key	23.22	3.069	cannot	0	1
 dex	ふらふら	15	38	7	key	22.9	2.439	not	0	1
 dex	ぶつけ合う	17	19	8	key	44.35	3.62	not	0	0
-dex	ぶら下がる	18	16	8	key	52.09	3.95	not	0	0
+dex	ぶら下がる	18	16	8	key	52.08	3.95	not	0	0
 dex	へし折る	18	4	10	key	76.55	5.95	not	0	0
 dex	へし折れる	3	0	3	key	16.14	6.365	cannot	0	0
 dex	へっちゃら	17	33	16	key	32.01	2.823	not	0	0
-dex	べろ	28	6	9	key	119.82	6.002	not	0	0
+dex	べろ	28	6	9	key	119.81	6.002	not	0	0
 dex	ぺちゃんこ	3	0	3	key	16.14	6.365	cannot	0	1
 dex	ほど	281	833	168	key	370.7	2.212	not	0	1
 dex	ほぼ	14	17	13	key	35.03	3.5	not	0	0
@@ -54,8 +54,8 @@ dex	ほんのり	9	13	6	key	20.49	3.249	cannot	0	1
 dex	ぼさぼさ	4	1	3	key	16.66	5.78	cannot	0	1
 dex	もげる	10	1	5	key	47.25	7.102	cannot	0	0
 dex	らしい	206	1081	141	key	128.37	1.388	not	0	1
-dex	れる	1578	7909	437	key	1063.53	1.455	not	0	1
-dex	を	10261	64500	542	key	4476.15	1.128	locked	1	1
+dex	れる	1578	7909	437	key	1063.51	1.455	not	0	1
+dex	を	10261	64500	542	key	4476.08	1.128	locked	1	1
 dex	エネルギー	236	376	114	key	506.59	3.108	not	0	0
 dex	オカルト	15	20	15	key	35.72	3.365	not	0	0
 dex	オゾン	10	1	2	key	47.25	7.102	not	0	0
@@ -119,7 +119,7 @@ dex	マグマ	48	191	13	key	45.37	1.788	not	0	0
 dex	マスク	12	14	5	key	30.65	3.558	cannot	0	0
 dex	マッハ	12	5	7	key	44.67	5.043	not	0	0
 dex	メロディー	12	34	7	key	16.54	2.277	cannot	0	0
-dex	メートル	47	26	34	key	161.48	4.634	not	0	0
+dex	メートル	47	26	34	key	161.47	4.634	not	0	0
 dex	ユニット	18	20	2	key	47.09	3.628	not	0	0
 dex	リズミカル	7	9	5	key	17.0	3.417	cannot	0	0
 dex	リズム	27	46	15	key	55.55	3.011	not	0	0
@@ -137,7 +137,7 @@ dex	一気	23	72	20	key	28.71	2.134	not	0	0
 dex	一生	21	56	14	key	30.63	2.365	not	0	0
 dex	一目散	5	3	5	key	16.74	4.517	cannot	0	0
 dex	一瞬	27	118	22	key	22.47	1.652	not	0	0
-dex	一種	24	36	14	key	53.44	3.195	not	0	0
+dex	一種	24	36	14	key	53.43	3.195	not	0	0
 dex	一糸	6	2	4	key	23.57	5.365	cannot	0	0
 dex	一部	36	115	26	key	44.0	2.104	not	0	0
 dex	一面	13	29	11	key	22.05	2.622	not	0	0
@@ -161,7 +161,7 @@ dex	両耳	3	0	2	key	16.14	6.365	cannot	0	0
 dex	両腕	26	4	16	key	116.9	6.48	not	0	0
 dex	両足	9	2	5	key	38.28	5.95	cannot	0	0
 dex	並み	14	15	12	key	37.27	3.68	not	0	1
-dex	中	384	2245	195	key	195.32	1.232	not	0	0
+dex	中	384	2244	195	key	195.5	1.233	not	0	0
 dex	中国	4	0	2	key	21.52	6.78	cannot	0	0
 dex	中心	19	75	9	key	18.15	1.799	not	0	0
 dex	中身	39	105	19	key	56.39	2.351	not	0	0
@@ -195,8 +195,8 @@ dex	仄か	9	18	9	key	16.58	2.78	cannot	0	0
 dex	仕掛ける	16	60	14	key	16.3	1.873	not	0	0
 dex	仕留める	64	11	51	key	283.38	6.321	not	0	0
 dex	仕組み	11	28	10	key	16.72	2.432	cannot	0	0
-dex	仕舞う	528	1733	237	key	626.86	2.065	not	0	0
-dex	仕草	26	9	15	key	101.26	5.311	not	0	0
+dex	仕舞う	528	1733	237	key	626.85	2.065	not	0	0
+dex	仕草	26	9	15	key	101.26	5.31	not	0	0
 dex	仕込む	6	3	3	key	21.25	4.78	cannot	0	0
 dex	代わり	49	320	38	key	19.58	1.073	not	0	0
 dex	仲間	228	535	102	key	371.34	2.549	not	0	0
@@ -208,8 +208,8 @@ dex	伸びる	64	68	31	key	171.05	3.693	not	0	0
 dex	伸び縮み	18	0	11	key	96.85	8.95	not	0	0
 dex	似る	85	265	59	key	106.56	2.14	not	0	0
 dex	住み着く	18	30	15	key	37.56	3.043	not	0	0
-dex	住む	187	671	117	key	200.8	1.937	not	0	0
-dex	体	869	778	288	key	2506.98	3.94	not	0	0
+dex	住む	187	670	117	key	201.15	1.939	not	0	0
+dex	体	869	778	288	key	2506.97	3.94	not	0	0
 dex	体中	17	8	11	key	61.25	4.867	not	0	0
 dex	体内	117	30	66	key	484.99	5.743	not	0	0
 dex	体当たり	16	19	11	key	40.5	3.532	not	0	0
@@ -221,7 +221,7 @@ dex	体色	3	0	3	key	16.14	6.365	cannot	0	0
 dex	体表	4	0	4	key	21.52	6.78	cannot	0	0
 dex	体質	5	1	5	key	21.64	6.102	cannot	0	0
 dex	体重	12	17	7	key	27.62	3.277	cannot	0	0
-dex	作り出す	50	72	36	key	114.02	3.254	not	0	0
+dex	作り出す	50	72	36	key	114.01	3.254	not	0	0
 dex	作用	7	6	6	key	20.56	4.002	cannot	0	0
 dex	使い分ける	9	13	5	key	20.49	3.249	cannot	0	0
 dex	侭	111	754	78	key	40.31	1.016	not	0	0
@@ -230,7 +230,7 @@ dex	俊敏	3	0	3	key	16.14	6.365	cannot	0	0
 dex	個体	12	14	10	key	30.65	3.558	cannot	0	0
 dex	倍	44	213	30	key	31.38	1.505	not	0	0
 dex	傘	11	26	5	key	17.81	2.539	not	0	0
-dex	備える	13	36	13	key	18.31	2.311	not	0	0
+dex	備える	13	36	13	key	18.31	2.31	not	0	0
 dex	催眠	11	3	7	key	45.06	5.654	cannot	0	0
 dex	催眠術	6	1	3	key	26.68	6.365	cannot	0	0
 dex	傷	45	65	36	key	102.43	3.249	not	0	0
@@ -288,7 +288,7 @@ dex	削り取る	3	0	3	key	16.14	6.365	cannot	0	0
 dex	前後	9	3	9	key	35.35	5.365	cannot	0	0
 dex	前後左右	6	1	4	key	26.68	6.365	cannot	0	0
 dex	前歯	16	8	7	key	56.66	4.78	not	0	0
-dex	前触れ	13	7	12	key	45.04	4.673	cannot	0	0
+dex	前触れ	13	7	12	key	45.03	4.673	cannot	0	0
 dex	前足	18	0	14	key	96.85	8.95	not	0	0
 dex	剣	21	74	11	key	23.03	1.963	not	0	0
 dex	剥がれる	4	1	3	key	16.66	5.78	cannot	0	0
@@ -304,7 +304,7 @@ dex	勇猛果敢	4	0	4	key	21.52	6.78	cannot	0	0
 dex	動かす	56	153	40	key	79.88	2.33	not	0	0
 dex	動き	122	198	74	key	258.88	3.081	not	0	0
 dex	動き回る	13	20	11	key	28.51	3.158	not	0	0
-dex	動く	196	551	113	key	272.21	2.289	not	0	0
+dex	動く	196	551	113	key	272.2	2.289	not	0	0
 dex	勝る	7	8	7	key	18.06	3.587	cannot	0	0
 dex	勢い	48	149	31	key	60.44	2.146	not	0	0
 dex	匂い	112	336	45	key	146.01	2.195	not	0	0
@@ -352,7 +352,7 @@ dex	吸い上げる	4	0	3	key	21.52	6.78	cannot	0	0
 dex	吸い付く	6	4	5	key	19.39	4.365	cannot	0	0
 dex	吸い取る	63	37	35	key	212.39	4.548	not	0	0
 dex	吸い込む	44	31	19	key	139.4	4.285	not	0	0
-dex	吸う	63	63	30	key	173.17	3.78	not	0	0
+dex	吸う	63	63	30	key	173.16	3.78	not	0	0
 dex	吸収	36	35	26	key	100.21	3.821	not	0	0
 dex	吸盤	13	0	7	key	69.95	8.48	cannot	0	0
 dex	吹き上げる	12	3	8	key	49.98	5.78	cannot	0	0
@@ -384,7 +384,7 @@ dex	嗅ぎ分ける	5	0	5	key	26.9	7.102	cannot	0	0
 dex	嗅ぐ	18	47	11	key	26.75	2.395	not	0	0
 dex	嗅覚	8	3	7	key	30.58	5.195	cannot	0	0
 dex	嘗める	37	68	16	key	72.37	2.902	not	0	0
-dex	嘴	48	26	13	key	165.98	4.665	not	0	0
+dex	嘴	48	26	13	key	165.98	4.664	not	0	0
 dex	噛みちぎる	6	1	3	key	26.68	6.365	cannot	0	0
 dex	噛み付く	66	29	25	key	242.3	4.966	not	0	0
 dex	噛み切る	4	0	4	key	21.52	6.78	cannot	0	0
@@ -396,8 +396,8 @@ dex	噴射	27	3	14	key	126.2	6.95	not	0	0
 dex	噴火	12	27	7	key	20.22	2.61	not	0	0
 dex	囀る	3	0	3	key	16.14	6.365	cannot	0	0
 dex	四肢	3	0	2	key	16.14	6.365	cannot	0	0
-dex	回す	36	78	14	key	62.47	2.665	not	0	0
-dex	回転	57	65	24	key	147.23	3.591	not	0	0
+dex	回す	36	78	14	key	62.47	2.664	not	0	0
+dex	回転	57	65	24	key	147.23	3.59	not	0	0
 dex	因る	159	759	100	key	115.94	1.525	not	0	0
 dex	団扇	6	2	2	key	23.57	5.365	cannot	0	0
 dex	困り物	9	11	3	key	22.45	3.49	cannot	0	0
@@ -410,12 +410,12 @@ dex	圧倒	13	27	12	key	23.3	2.726	cannot	0	0
 dex	圧縮	14	2	9	key	63.55	6.587	not	0	0
 dex	地	22	108	20	key	15.34	1.485	not	0	0
 dex	地上	59	70	33	key	149.41	3.533	not	0	0
-dex	地中	34	10	14	key	137.19	5.546	not	0	0
+dex	地中	34	10	14	key	137.18	5.546	not	0	0
 dex	地域	24	23	18	key	67.23	3.841	not	0	0
 dex	地層	6	7	5	key	15.32	3.558	cannot	0	0
 dex	地帯	8	9	6	key	20.8	3.61	cannot	0	0
 dex	地底	8	13	7	key	16.96	3.08	cannot	0	0
-dex	地震	17	13	7	key	52.25	4.167	not	0	0
+dex	地震	17	13	7	key	52.24	4.167	not	0	0
 dex	地面	118	276	62	key	192.69	2.554	not	0	0
 dex	垂直	5	0	3	key	26.9	7.102	cannot	0	0
 dex	執念	7	6	6	key	20.56	4.002	cannot	0	0
@@ -424,7 +424,7 @@ dex	塗れ	9	18	7	key	16.58	2.78	cannot	0	1
 dex	塵	30	128	8	key	25.82	1.687	not	0	0
 dex	増す	17	58	16	key	19.34	2.009	not	0	0
 dex	増幅	19	9	15	key	68.33	4.858	not	0	0
-dex	墨	13	18	2	key	30.31	3.311	cannot	0	0
+dex	墨	13	18	2	key	30.31	3.31	cannot	0	0
 dex	声帯	3	0	2	key	16.14	6.365	cannot	0	0
 dex	変える	79	475	57	key	37.93	1.192	not	0	0
 dex	変化	90	193	56	key	157.43	2.679	not	0	0
@@ -439,7 +439,7 @@ dex	多い	167	647	105	key	163.34	1.826	not	0	0
 dex	多く	36	222	31	key	16.38	1.155	not	0	0
 dex	夜	110	388	50	key	120.49	1.961	not	0	0
 dex	夜中	13	20	11	key	28.51	3.158	cannot	0	0
-dex	夜空	29	22	13	key	89.4	4.179	not	0	0
+dex	夜空	29	22	13	key	89.39	4.179	not	0	0
 dex	夜行性	13	4	9	key	51.96	5.48	not	0	0
 dex	夢心地	4	1	2	key	16.66	5.78	cannot	0	0
 dex	大きい	151	684	87	key	119.27	1.601	not	0	0
@@ -499,7 +499,7 @@ dex	寝そべる	6	2	2	key	23.57	5.365	cannot	0	0
 dex	寝る	130	446	69	key	146.98	2.001	not	0	0
 dex	寝床	11	10	9	key	31.53	3.917	cannot	0	0
 dex	寝惚ける	12	19	11	key	25.86	3.117	cannot	0	0
-dex	察知	26	9	20	key	101.26	5.311	not	0	0
+dex	察知	26	9	20	key	101.26	5.31	not	0	0
 dex	寿命	8	10	7	key	19.72	3.458	cannot	0	0
 dex	封ずる	12	18	10	key	26.72	3.195	not	0	0
 dex	小さい	73	300	47	key	66.13	1.741	not	0	0
@@ -523,10 +523,10 @@ dex	山岳	3	0	3	key	16.14	6.365	cannot	0	0
 dex	山岳地帯	6	2	5	key	23.57	5.365	cannot	0	0
 dex	山火事	5	0	5	key	26.9	7.102	cannot	0	0
 dex	山道	20	41	8	key	36.19	2.744	not	0	0
-dex	岩	147	533	58	key	155.92	1.922	not	0	0
+dex	岩	147	533	58	key	155.91	1.922	not	0	0
 dex	岩場	10	23	8	key	16.55	2.578	cannot	0	0
 dex	岩盤	13	5	9	key	49.38	5.158	not	0	0
-dex	岩石	24	13	16	key	82.99	4.665	not	0	0
+dex	岩石	24	13	16	key	82.99	4.664	not	0	0
 dex	岩穴	5	2	2	key	18.81	5.102	cannot	0	0
 dex	崖	19	62	9	key	22.7	2.074	not	0	0
 dex	嵐	21	30	14	key	48.11	3.265	not	0	0
@@ -552,13 +552,13 @@ dex	常	44	62	40	key	101.59	3.285	not	0	0
 dex	干涸びる	10	5	4	key	35.41	4.78	cannot	0	0
 dex	平らげる	7	7	5	key	19.24	3.78	cannot	0	0
 dex	平気	39	130	31	key	45.53	2.043	not	0	0
-dex	年	118	641	56	key	69.12	1.338	not	0	0
+dex	年	118	641	56	key	69.11	1.338	not	0	0
 dex	幹	10	8	9	key	30.2	4.102	cannot	0	0
 dex	幼子	5	0	5	key	26.9	7.102	cannot	0	0
 dex	幾何学的	6	0	3	key	32.28	7.365	cannot	0	0
 dex	広げる	34	58	25	key	69.89	3.009	not	0	0
 dex	底	30	114	15	key	30.06	1.854	not	0	0
-dex	度	161	227	81	key	371.6	3.284	not	0	0
+dex	度	161	227	81	key	371.59	3.284	not	0	0
 dex	引きちぎる	4	0	4	key	21.52	6.78	cannot	0	0
 dex	引き寄せる	19	32	13	key	39.38	3.028	not	0	0
 dex	引き摺る	10	17	7	key	20.6	3.014	cannot	0	0
@@ -617,7 +617,7 @@ dex	怪力	19	8	13	key	70.54	5.028	not	0	0
 dex	怯む	20	92	18	key	15.44	1.578	not	0	0
 dex	恐れる	41	95	37	key	67.47	2.568	not	0	0
 dex	恐ろしい	31	124	22	key	29.1	1.78	not	0	0
-dex	恨み	13	26	4	key	23.96	2.78	cannot	0	0
+dex	恨み	13	26	4	key	23.95	2.78	cannot	0	0
 dex	息	41	131	19	key	50.1	2.104	not	0	0
 dex	息継ぎ	3	0	3	key	16.14	6.365	cannot	0	0
 dex	悠々	4	0	4	key	21.52	6.78	cannot	0	0
@@ -632,7 +632,7 @@ dex	感情	46	69	21	key	102.42	3.195	not	0	0
 dex	感知	9	3	8	key	35.35	5.365	cannot	0	0
 dex	感電	14	3	12	key	59.91	6.002	not	0	0
 dex	懐	7	8	7	key	18.06	3.587	cannot	0	0
-dex	懐こい	20	9	9	key	72.96	4.932	not	0	0
+dex	懐こい	20	9	9	key	72.95	4.932	not	0	0
 dex	懸命	6	0	5	key	32.28	7.365	cannot	0	0
 dex	成す	21	49	15	key	34.36	2.558	not	0	0
 dex	成分	59	27	41	key	214.23	4.908	not	0	0
@@ -642,7 +642,7 @@ dex	戦法	12	30	11	key	18.53	2.458	cannot	0	0
 dex	戯れる	8	11	6	key	18.73	3.321	cannot	0	0
 dex	房	15	11	4	key	46.83	4.227	not	0	0
 dex	手入れ	23	46	13	key	42.38	2.78	not	0	0
-dex	手足	40	9	26	key	169.76	5.932	not	0	0
+dex	手足	40	9	26	key	169.75	5.932	not	0	0
 dex	手頃	7	8	6	key	18.06	3.587	cannot	0	0
 dex	打ち付ける	8	3	7	key	30.58	5.195	cannot	0	0
 dex	打ち抜く	4	1	3	key	16.66	5.78	cannot	0	0
@@ -671,7 +671,7 @@ dex	挑み掛かる	4	0	4	key	21.52	6.78	cannot	0	0
 dex	挟み込む	5	1	4	key	21.64	6.102	cannot	0	0
 dex	挟む	22	40	9	key	43.35	2.917	not	0	0
 dex	振り上げる	4	1	2	key	16.66	5.78	cannot	0	0
-dex	振り回す	45	17	28	key	171.69	5.184	not	0	0
+dex	振り回す	45	17	28	key	171.68	5.184	not	0	0
 dex	振り子	9	4	2	key	32.94	4.95	cannot	0	0
 dex	振り撒く	18	19	14	key	48.26	3.702	not	0	0
 dex	振る	24	76	18	key	29.6	2.117	not	0	0
@@ -699,7 +699,7 @@ dex	摩訶不思議	3	0	3	key	16.14	6.365	cannot	0	0
 dex	撃退	15	3	15	key	64.91	6.102	not	0	0
 dex	撒き散らす	30	19	19	key	98.65	4.439	not	0	0
 dex	撓う	6	6	6	key	16.49	3.78	cannot	0	0
-dex	操る	145	85	75	key	489.14	4.551	not	0	0
+dex	操る	145	85	75	key	489.13	4.55	not	0	0
 dex	擦り付ける	6	5	4	key	17.83	4.043	cannot	0	0
 dex	擦り合わせる	9	0	9	key	48.43	7.95	cannot	0	0
 dex	擦り抜ける	5	2	2	key	18.81	5.102	cannot	0	0
@@ -710,12 +710,12 @@ dex	攻撃	211	1415	127	key	79.11	1.034	not	0	0
 dex	攻撃的	23	8	15	key	89.48	5.304	not	0	0
 dex	放つ	121	147	78	key	302.72	3.499	not	0	0
 dex	放出	14	18	13	key	34.0	3.417	not	0	0
-dex	放射	13	7	10	key	45.04	4.673	not	0	0
+dex	放射	13	7	10	key	45.03	4.673	not	0	0
 dex	放熱	5	0	4	key	26.9	7.102	cannot	0	0
 dex	放電	36	16	14	key	131.76	4.95	not	0	0
 dex	故	32	84	30	key	47.34	2.388	not	0	0
 dex	敏感	32	8	19	key	133.27	5.78	not	0	0
-dex	散らす	10	9	8	key	28.79	3.932	cannot	0	0
+dex	散らす	10	9	8	key	28.78	3.932	cannot	0	0
 dex	数匹	11	3	8	key	45.06	5.654	cannot	0	0
 dex	敵	370	340	205	key	1055.64	3.902	not	0	0
 dex	敵意	9	0	6	key	48.43	7.95	cannot	0	0
@@ -734,8 +734,8 @@ dex	春	17	37	10	key	29.4	2.658	not	0	0
 dex	昼間	34	32	19	key	96.01	3.867	not	0	0
 dex	時	625	3434	269	key	358.47	1.322	not	0	0
 dex	時速	54	7	25	key	248.07	6.728	not	0	0
-dex	晩	17	13	15	key	52.25	4.167	not	0	0
-dex	普段	73	76	59	key	196.98	3.722	not	0	0
+dex	晩	17	13	15	key	52.24	4.167	not	0	0
+dex	普段	73	76	59	key	196.97	3.722	not	0	0
 dex	晴れる	15	42	11	key	20.91	2.295	not	0	0
 dex	暑い	22	95	16	key	18.62	1.67	not	0	0
 dex	暗夜	11	6	8	key	37.96	4.654	not	0	0
@@ -753,13 +753,13 @@ dex	木の芽	7	0	3	key	37.66	7.587	cannot	0	0
 dex	木枯らし	4	0	2	key	21.52	6.78	cannot	0	0
 dex	木登り	8	0	5	key	43.05	7.78	cannot	0	0
 dex	木目	6	3	2	key	21.25	4.78	cannot	0	0
-dex	本	149	431	59	key	201.35	2.248	not	0	0
+dex	本	149	431	59	key	201.34	2.248	not	0	0
 dex	本体	23	29	19	key	56.44	3.446	not	0	0
 dex	本来	16	41	12	key	24.18	2.422	not	0	0
 dex	本能	10	6	8	key	33.48	4.517	cannot	0	0
 dex	杖	3	0	2	key	16.14	6.365	cannot	0	0
 dex	林檎	18	68	2	key	18.17	1.862	not	0	0
-dex	枚	40	151	17	key	40.41	1.864	not	0	1
+dex	枚	40	151	17	key	40.41	1.863	not	0	1
 dex	果物	21	8	7	key	79.96	5.172	not	0	0
 dex	枝	77	35	29	key	280.11	4.917	not	0	0
 dex	枯れる	17	52	12	key	21.73	2.167	not	0	0
@@ -850,7 +850,7 @@ dex	氷点下	6	1	4	key	26.68	6.365	cannot	0	0
 dex	汁	20	13	6	key	65.19	4.401	not	0	0
 dex	汚い	19	30	8	key	41.01	3.121	not	0	0
 dex	汚れ	15	47	11	key	18.71	2.132	not	0	0
-dex	汚れる	20	79	12	key	19.09	1.798	not	0	0
+dex	汚れる	20	79	12	key	19.08	1.798	not	0	0
 dex	池	25	73	16	key	33.47	2.234	not	0	0
 dex	沈める	7	11	5	key	15.15	3.128	cannot	0	0
 dex	沈没船	3	0	3	key	16.14	6.365	cannot	0	0
@@ -860,7 +860,7 @@ dex	沼	11	20	4	key	21.67	2.917	not	0	0
 dex	泡	14	43	5	key	17.82	2.161	cannot	0	0
 dex	波	27	145	11	key	16.15	1.355	not	0	0
 dex	波動	36	25	6	key	114.65	4.306	not	0	0
-dex	波長	13	7	3	key	45.04	4.673	cannot	0	0
+dex	波長	13	7	3	key	45.03	4.673	cannot	0	0
 dex	泣き叫ぶ	5	1	2	key	21.64	6.102	cannot	0	0
 dex	泥	37	71	10	key	70.23	2.84	not	0	0
 dex	泥遊び	6	2	3	key	23.57	5.365	cannot	0	0
@@ -881,7 +881,7 @@ dex	浮き袋	16	2	4	key	73.81	6.78	not	0	0
 dex	浴せ掛ける	10	3	7	key	40.18	5.517	cannot	0	0
 dex	浴びせる	14	31	13	key	23.89	2.633	not	0	0
 dex	浴びる	97	87	54	key	279.62	3.937	not	0	0
-dex	海	231	950	64	key	209.07	1.74	not	0	0
+dex	海	231	949	64	key	209.36	1.741	not	0	0
 dex	海底	44	91	21	key	79.1	2.732	not	0	0
 dex	海水	26	16	11	key	86.33	4.48	not	0	0
 dex	海流	5	3	4	key	16.74	4.517	cannot	0	0
@@ -904,12 +904,12 @@ dex	温厚	14	2	12	key	63.55	6.587	cannot	0	0
 dex	温度	31	21	24	key	99.6	4.342	not	0	0
 dex	湧き出す	3	0	2	key	16.14	6.365	cannot	0	0
 dex	湿る	18	12	11	key	58.16	4.365	not	0	0
-dex	湿度	13	9	8	key	41.45	4.311	cannot	0	0
+dex	湿度	13	9	8	key	41.45	4.31	cannot	0	0
 dex	湿気	9	5	8	key	30.88	4.628	cannot	0	0
 dex	満月	19	16	7	key	56.22	4.028	not	0	0
 dex	源	16	36	13	key	26.96	2.61	not	0	0
 dex	溜まる	51	155	23	key	65.62	2.176	not	0	0
-dex	溜める	93	118	56	key	227.45	3.437	not	0	0
+dex	溜める	93	118	56	key	227.45	3.436	not	0	0
 dex	溜め込む	33	17	24	key	115.85	4.737	not	0	0
 dex	溢れ出す	9	14	8	key	19.6	3.143	cannot	0	0
 dex	溶かす	41	43	18	key	110.25	3.711	not	0	0
@@ -922,7 +922,7 @@ dex	滑る	25	72	17	key	33.93	2.254	not	0	0
 dex	滑空	12	8	6	key	38.77	4.365	not	0	0
 dex	滲み出る	11	11	6	key	30.24	3.78	cannot	0	0
 dex	漁師	8	2	7	key	33.32	5.78	cannot	0	0
-dex	漂う	53	67	25	key	129.88	3.442	not	0	0
+dex	漂う	53	67	25	key	129.87	3.442	not	0	0
 dex	漏れる	14	27	11	key	26.48	2.832	cannot	0	0
 dex	漏れ出す	7	0	5	key	37.66	7.587	cannot	0	0
 dex	漬け	14	33	9	key	22.72	2.543	not	0	1
@@ -944,13 +944,13 @@ dex	火炎	6	6	4	key	16.49	3.78	cannot	0	0
 dex	火花	23	7	6	key	92.14	5.496	not	0	0
 dex	灼熱	21	12	11	key	71.42	4.587	not	0	0
 dex	災害	8	12	2	key	17.81	3.195	cannot	0	0
-dex	炎	282	421	47	key	629.63	3.202	not	0	0
+dex	炎	282	421	47	key	629.62	3.202	not	0	0
 dex	点滅	27	3	8	key	126.2	6.95	not	0	0
 dex	無表情	4	1	2	key	16.66	5.78	cannot	0	0
 dex	無邪気	7	11	6	key	15.15	3.128	cannot	0	0
 dex	無防備	6	3	6	key	21.25	4.78	cannot	0	0
 dex	焼き焦がす	3	0	3	key	16.14	6.365	cannot	0	0
-dex	焼く	42	91	23	key	72.89	2.665	not	0	0
+dex	焼く	42	91	23	key	72.89	2.664	not	0	0
 dex	煎ずる	6	2	4	key	23.57	5.365	cannot	0	0
 dex	煙	17	51	5	key	22.16	2.195	cannot	0	0
 dex	煮え滾る	4	1	2	key	16.66	5.78	cannot	0	0
@@ -973,7 +973,7 @@ dex	特殊	49	108	22	key	83.91	2.64	not	0	0
 dex	状	26	16	10	key	86.33	4.48	not	0	1
 dex	狂暴	9	4	9	key	32.94	4.95	cannot	0	0
 dex	狙い	15	19	10	key	36.72	3.439	cannot	0	0
-dex	狙う	92	188	61	key	166.88	2.749	not	0	0
+dex	狙う	92	188	61	key	166.87	2.749	not	0	0
 dex	狡賢い	13	3	7	key	54.93	5.895	not	0	0
 dex	狩り	18	26	14	key	40.97	3.249	not	0	0
 dex	独特	11	25	9	key	18.39	2.596	cannot	0	0
@@ -987,12 +987,12 @@ dex	玉	53	188	20	key	57.68	1.953	not	0	0
 dex	珊瑚	12	27	4	key	20.22	2.61	cannot	0	0
 dex	珍種	4	0	2	key	21.52	6.78	cannot	0	0
 dex	現われる	100	351	73	key	110.16	1.969	not	0	0
-dex	環境	34	129	24	key	34.14	1.856	not	0	0
+dex	環境	34	129	24	key	34.13	1.856	not	0	0
 dex	甘い	94	283	34	key	122.11	2.19	not	0	0
 dex	生える	91	127	46	key	211.25	3.299	not	0	0
 dex	生え変わる	16	6	10	key	61.15	5.195	not	0	0
 dex	生え揃う	5	0	3	key	26.9	7.102	cannot	0	0
-dex	生きる	73	436	49	key	35.55	1.202	not	0	0
+dex	生きる	73	436	49	key	35.54	1.202	not	0	0
 dex	生き物	32	111	23	key	35.73	1.986	not	0	0
 dex	生まれる	128	373	69	key	171.73	2.237	not	0	0
 dex	生まれ変わり	5	3	5	key	16.74	4.517	cannot	0	0
@@ -1002,7 +1002,7 @@ dex	生命	12	32	10	key	17.5	2.365	not	0	0
 dex	生命力	20	20	9	key	54.97	3.78	not	0	0
 dex	生息	76	99	52	key	183.28	3.399	not	0	0
 dex	生気	21	0	13	key	112.99	9.172	not	0	0
-dex	生活	49	148	36	key	63.45	2.185	not	0	0
+dex	生活	49	148	36	key	63.44	2.185	not	0	0
 dex	生物	26	66	22	key	39.62	2.436	not	0	0
 dex	産毛	4	0	3	key	21.52	6.78	cannot	0	0
 dex	甲羅	60	7	13	key	278.96	6.88	not	0	0
@@ -1025,7 +1025,7 @@ dex	発熱	6	4	4	key	19.39	4.365	cannot	0	0
 dex	発生	51	133	36	key	75.89	2.397	not	0	0
 dex	発見	58	291	44	key	39.02	1.453	not	0	0
 dex	発見者	3	0	3	key	16.14	6.365	cannot	0	0
-dex	発達	59	6	41	key	278.29	7.078	not	0	0
+dex	発達	59	6	41	key	278.28	7.078	not	0	0
 dex	発電	32	59	14	key	62.45	2.897	not	0	0
 dex	白い	30	105	16	key	33.16	1.973	not	0	0
 dex	百	7	6	4	key	20.56	4.002	cannot	0	0
@@ -1042,7 +1042,7 @@ dex	真似る	7	8	6	key	18.06	3.587	cannot	0	0
 dex	真夜中	24	8	16	key	94.27	5.365	not	0	0
 dex	真珠	15	8	4	key	52.11	4.687	cannot	0	0
 dex	眠り	26	88	20	key	29.84	2.021	not	0	0
-dex	眠る	370	440	164	key	935.86	3.53	not	0	0
+dex	眠る	370	440	164	key	935.85	3.53	not	0	0
 dex	眩む	7	6	5	key	20.56	4.002	cannot	0	0
 dex	瞑想	13	10	4	key	39.86	4.158	not	0	0
 dex	瞬時	5	3	5	key	16.74	4.517	cannot	0	0
@@ -1083,7 +1083,7 @@ dex	移動	94	214	60	key	156.9	2.593	not	0	0
 dex	稀	65	30	57	key	235.47	4.895	not	0	0
 dex	種	46	153	17	key	53.83	2.046	not	0	0
 dex	稲妻	11	23	9	key	19.61	2.716	cannot	0	0
-dex	穏やか	38	52	35	key	89.2	3.327	not	0	0
+dex	穏やか	38	52	35	key	89.19	3.327	not	0	0
 dex	穴	104	206	58	key	192.99	2.794	not	0	0
 dex	空中	25	11	15	key	91.75	4.964	not	0	0
 dex	空気	103	175	50	key	212.28	3.015	not	0	0
@@ -1141,7 +1141,7 @@ dex	群れる	18	5	15	key	73.47	5.628	not	0	0
 dex	群れ成す	3	0	3	key	16.14	6.365	cannot	0	0
 dex	羽ばたき	7	4	2	key	23.81	4.587	cannot	0	0
 dex	羽ばたく	59	33	26	key	202.01	4.618	not	0	0
-dex	羽根	167	129	50	key	511.26	4.152	not	0	0
+dex	羽根	167	129	50	key	511.25	4.152	not	0	0
 dex	羽毛	21	10	12	key	75.41	4.85	not	0	0
 dex	羽音	8	3	6	key	30.58	5.195	cannot	0	0
 dex	習性	58	14	45	key	243.11	5.831	not	0	0
@@ -1204,7 +1204,7 @@ dex	苦しむ	17	69	13	key	15.66	1.759	not	0	0
 dex	苦しめる	10	23	6	key	16.55	2.578	cannot	0	0
 dex	苦手	55	294	43	key	33.17	1.362	not	0	0
 dex	茎	19	17	2	key	54.83	3.94	not	0	0
-dex	茸	40	151	6	key	40.41	1.864	not	0	0
+dex	茸	40	151	6	key	40.41	1.863	not	0	0
 dex	草原	13	20	9	key	28.51	3.158	not	0	0
 dex	草地	4	0	2	key	21.52	6.78	cannot	0	0
 dex	草木	24	29	18	key	60.21	3.507	not	0	0
@@ -1255,14 +1255,14 @@ dex	見舞い	19	26	15	key	44.6	3.327	not	0	0
 dex	見通す	15	5	10	key	58.92	5.365	not	0	0
 dex	覚醒	12	7	6	key	40.54	4.558	cannot	0	0
 dex	親	21	99	13	key	15.61	1.543	not	0	0
-dex	観察	24	52	21	key	41.65	2.665	not	0	0
+dex	観察	24	52	21	key	41.65	2.664	not	0	0
 dex	角	183	56	44	key	732.3	5.488	not	0	0
 dex	触る	51	157	35	key	64.77	2.158	not	0	0
 dex	触れる	43	98	33	key	71.71	2.592	not	0	0
 dex	触手	65	4	12	key	319.76	7.802	not	0	0
 dex	触覚	7	2	5	key	28.41	5.587	cannot	0	0
 dex	触角	34	4	13	key	157.93	6.867	not	0	0
-dex	言い伝え	17	35	11	key	30.67	2.738	not	0	0
+dex	言い伝え	17	35	11	key	30.66	2.738	not	0	0
 dex	記	11	8	11	key	34.45	4.239	not	0	1
 dex	記す	23	36	21	key	49.91	3.134	not	0	0
 dex	証拠	21	37	19	key	42.26	2.963	not	0	0
@@ -1278,11 +1278,11 @@ dex	警戒	17	32	13	key	32.71	2.867	not	0	0
 dex	警戒心	13	6	8	key	47.09	4.895	cannot	0	0
 dex	豪快	8	15	7	key	15.43	2.873	cannot	0	0
 dex	貫く	23	39	17	key	47.46	3.018	not	0	0
-dex	賢い	26	64	17	key	40.69	2.48	not	0	0
+dex	賢い	26	64	17	key	40.68	2.48	not	0	0
 dex	赤い	49	240	20	key	34.29	1.488	not	0	0
 dex	走り回る	15	37	13	key	23.43	2.477	not	0	0
 dex	走る	72	359	34	key	48.94	1.462	not	0	0
-dex	起こす	60	163	40	key	86.04	2.338	not	0	0
+dex	起こす	60	163	40	key	86.03	2.338	not	0	0
 dex	起こる	20	90	16	key	15.95	1.61	not	0	0
 dex	超能力	22	69	6	key	27.41	2.131	not	0	0
 dex	超音波	54	6	10	key	252.39	6.95	not	0	0
@@ -1342,7 +1342,7 @@ dex	連結	12	0	3	key	64.57	8.365	not	0	0
 dex	進化	177	725	75	key	161.06	1.746	not	0	0
 dex	運ぶ	48	219	26	key	37.51	1.59	not	0	0
 dex	過剰	8	5	7	key	26.43	4.458	cannot	0	0
-dex	達する	13	9	13	key	41.45	4.311	not	0	0
+dex	達する	13	9	13	key	41.45	4.31	not	0	0
 dex	遠吠え	9	2	4	key	38.28	5.95	cannot	0	0
 dex	遠心力	3	0	3	key	16.14	6.365	cannot	0	0
 dex	適応	8	7	5	key	23.3	3.973	cannot	0	0
@@ -1360,7 +1360,7 @@ dex	量	13	38	9	key	17.39	2.232	cannot	0	0
 dex	金属	43	38	20	key	124.73	3.958	not	0	0
 dex	金属音	3	0	2	key	16.14	6.365	cannot	0	0
 dex	針	45	22	15	key	160.4	4.812	not	0	0
-dex	鈍い	24	13	18	key	82.99	4.665	not	0	0
+dex	鈍い	24	13	18	key	82.99	4.664	not	0	0
 dex	鉄	30	60	17	key	55.28	2.78	not	0	0
 dex	鉄分	8	1	7	key	36.91	6.78	cannot	0	0
 dex	鉄塔	4	0	4	key	21.52	6.78	cannot	0	0
@@ -1374,8 +1374,8 @@ dex	鋭利	6	2	6	key	23.57	5.365	cannot	0	0
 dex	鋼	68	99	30	key	154.08	3.238	not	0	0
 dex	鋼鉄	25	19	15	key	77.01	4.176	not	0	0
 dex	鎌	23	37	5	key	49.08	3.094	not	0	0
-dex	鎧	35	51	14	key	79.27	3.237	not	0	0
-dex	長い	171	446	101	key	254.43	2.397	not	0	0
+dex	鎧	35	51	14	key	79.26	3.237	not	0	0
+dex	長い	171	446	101	key	254.42	2.397	not	0	0
 dex	長寿	4	0	3	key	21.52	6.78	cannot	0	0
 dex	長生き	10	12	5	key	25.18	3.517	cannot	0	0
 dex	閉じる	23	44	14	key	43.75	2.844	not	0	0
@@ -1395,7 +1395,7 @@ dex	隙間	22	17	19	key	67.34	4.152	not	0	0
 dex	隠す	61	171	37	key	84.94	2.293	not	0	0
 dex	隠れる	40	243	31	key	18.79	1.177	not	0	0
 dex	雄	34	53	13	key	73.97	3.14	not	0	0
-dex	集まる	94	443	61	key	69.93	1.543	not	0	0
+dex	集まる	94	443	61	key	69.92	1.543	not	0	0
 dex	集団	31	26	19	key	91.88	4.034	not	0	0
 dex	雌	27	50	13	key	52.54	2.891	not	0	0
 dex	雑誌	20	35	20	key	40.43	2.973	not	0	0
@@ -1404,7 +1404,7 @@ dex	雨雲	8	8	5	key	21.99	3.78	cannot	0	0
 dex	雪	47	140	15	key	61.71	2.205	not	0	0
 dex	雪山	24	43	10	key	47.76	2.939	not	0	0
 dex	雪雲	6	0	3	key	32.28	7.365	cannot	0	0
-dex	雷	54	101	19	key	104.36	2.877	not	0	0
+dex	雷	54	101	19	key	104.35	2.877	not	0	0
 dex	雷雲	15	1	8	key	73.37	7.687	not	0	0
 dex	雷鳴	5	1	4	key	21.64	6.102	cannot	0	0
 dex	電力	12	19	9	key	25.86	3.117	cannot	0	0
@@ -1430,7 +1430,7 @@ dex	頑丈	59	46	37	key	179.98	4.139	not	0	0
 dex	頬	17	11	9	key	55.5	4.408	not	0	0
 dex	頬っぺ	13	29	5	key	22.05	2.622	cannot	0	0
 dex	頬袋	4	0	3	key	21.52	6.78	cannot	0	0
-dex	頭	357	392	140	key	939.31	3.645	not	0	0
+dex	頭	357	392	140	key	939.3	3.645	not	0	0
 dex	頭上	11	7	9	key	36.11	4.432	cannot	0	0
 dex	頭痛	33	16	11	key	117.91	4.824	not	0	0
 dex	頭突き	30	4	15	key	137.35	6.687	not	0	0
@@ -1459,10 +1459,10 @@ dex	食料	7	8	7	key	18.06	3.587	cannot	0	0
 dex	飲み込む	35	30	19	key	102.82	4.002	not	0	0
 dex	飲む	39	231	26	key	19.32	1.214	not	0	0
 dex	養分	7	7	5	key	19.24	3.78	cannot	0	0
-dex	餌	264	45	129	key	1170.33	6.333	not	0	0
-dex	首	71	79	33	key	185.62	3.626	not	0	0
+dex	餌	264	45	129	key	1170.32	6.333	not	0	0
+dex	首	71	79	33	key	185.61	3.626	not	0	0
 dex	首回り	5	1	4	key	21.64	6.102	cannot	0	0
-dex	香り	95	269	30	key	131.04	2.278	not	0	0
+dex	香り	95	269	30	key	131.03	2.278	not	0	0
 dex	馬力	5	0	2	key	26.9	7.102	cannot	0	0
 dex	駆け回る	9	15	6	key	18.78	3.043	cannot	0	0
 dex	駆け巡る	17	12	8	key	53.82	4.282	not	0	0
@@ -1485,8 +1485,8 @@ dex	魚	17	26	14	key	37.41	3.167	not	0	0
 dex	鮮やか	25	30	16	key	62.94	3.517	not	0	0
 dex	鰭	34	7	13	key	146.45	6.06	not	0	0
 dex	鱗	43	38	9	key	124.73	3.958	not	0	0
-dex	鱗粉	24	13	8	key	82.99	4.665	not	0	0
-dex	鳥	69	179	31	key	103.16	2.405	not	0	0
+dex	鱗粉	24	13	8	key	82.99	4.664	not	0	0
+dex	鳥	69	179	31	key	103.15	2.405	not	0	0
 dex	鳴き声	69	78	28	key	179.0	3.603	not	0	0
 dex	鳴く	42	19	24	key	152.99	4.924	not	0	0
 dex	麓	11	13	7	key	27.91	3.539	not	0	0
@@ -1533,7 +1533,7 @@ item	ぼろぼろ	13	77	13	key	38.19	3.532	no types	0	1
 item	ぼんぐり	21	63	14	key	85.51	4.514	no types	0	0
 item	ぼんやり	7	32	7	key	23.6	3.906	no types	0	1
 item	みたい	94	2497	91	key	61.75	1.367	no types	0	1
-item	や	138	4132	127	key	71.69	1.195	no types	0	1
+item	や	138	4131	127	key	71.73	1.195	no types	0	1
 item	ゆらゆら	7	35	7	key	22.55	3.777	no types	0	1
 item	られる	110	3769	98	key	41.71	1.0	no types	0	1
 item	アイテム	12	109	11	key	26.73	2.915	no types	0	0
@@ -1550,7 +1550,7 @@ item	カボチャ	3	2	3	key	18.78	6.684	no types	0	0
 item	カラフル	11	42	11	key	40.4	4.166	no types	0	0
 item	カンポー	3	2	2	key	18.78	6.684	no types	0	0
 item	カーテン	5	2	5	key	34.1	7.421	no types	0	0
-item	カード	14	68	13	key	45.79	3.819	no types	0	0
+item	カード	14	68	13	key	45.78	3.819	no types	0	0
 item	カーペット	3	1	3	key	20.98	7.684	no types	0	0
 item	ガラス	31	45	24	key	161.53	5.561	no types	0	0
 item	キャンプ	27	100	27	key	100.54	4.21	no types	0	0
@@ -1584,7 +1584,7 @@ item	タイル	9	2	9	key	65.98	8.269	no types	0	0
 item	タオル	3	3	3	key	17.22	6.099	no types	0	0
 item	タマゼンマイ	4	0	4	key	33.93	9.099	no types	0	0
 item	ターボ	4	0	4	key	33.93	9.099	no types	0	0
-item	ターン	71	402	37	key	213.93	3.597	no types	0	0
+item	ターン	71	402	37	key	213.92	3.597	no types	0	0
 item	ダメージ	63	575	43	key	139.85	2.909	no types	0	0
 item	ダンジョン	4	4	2	key	22.96	6.099	no types	0	0
 item	チェスト	3	1	3	key	20.98	7.684	no types	0	0
@@ -1651,9 +1651,9 @@ item	上品	9	35	9	key	32.78	4.139	no types	0	0
 item	下がる	19	165	12	key	43.72	2.98	no types	0	0
 item	下げる	32	264	18	key	76.34	3.054	no types	0	0
 item	不思議	83	849	81	key	168.89	2.744	no types	0	0
-item	与える	55	514	38	key	119.97	2.874	no types	0	0
+item	与える	55	514	38	key	119.96	2.874	no types	0	0
 item	並べる	73	65	73	key	430.34	6.266	no types	0	0
-item	中	124	2633	118	key	116.71	1.69	no types	0	0
+item	中	124	2632	118	key	116.77	1.691	no types	0	0
 item	丸い	12	104	12	key	27.65	2.983	no types	0	0
 item	丸で	16	253	16	key	21.73	2.116	no types	0	0
 item	丸まる	3	4	3	key	16.01	5.684	no types	0	0
@@ -1698,7 +1698,7 @@ item	取々	10	16	9	key	50.65	5.421	no types	0	0
 item	取っ手	3	1	3	key	20.98	7.684	no types	0	0
 item	取り付ける	15	10	15	key	93.89	6.684	no types	0	0
 item	受ける	45	616	38	key	70.91	2.324	no types	0	0
-item	古代	29	279	28	key	61.89	2.833	no types	0	0
+item	古代	29	279	28	key	61.88	2.833	no types	0	0
 item	台	13	34	13	key	55.84	4.712	no types	0	0
 item	各種	3	4	3	key	16.01	5.684	no types	0	0
 item	合う	16	226	16	key	24.44	2.279	no types	0	0
@@ -1741,7 +1741,7 @@ item	奇麗	52	693	42	key	84.08	2.362	no types	0	0
 item	好む	21	141	21	key	57.28	3.351	no types	0	0
 item	威力	94	469	80	key	303.18	3.78	no types	0	0
 item	守り	20	102	18	key	63.77	3.748	no types	0	0
-item	安い	9	76	7	key	21.13	3.021	no types	0	0
+item	安い	9	76	7	key	21.12	3.021	no types	0	0
 item	定番	4	5	4	key	21.71	5.777	no types	0	0
 item	宝石	14	86	11	key	40.27	3.48	no types	0	0
 item	寄せる	14	35	10	key	61.15	4.777	no types	0	0
@@ -1793,7 +1793,7 @@ item	抜群	14	149	14	key	27.59	2.687	no types	0	0
 item	拙い	2	0	2	key	16.97	8.099	no types	0	0
 item	持ち物	19	71	17	key	70.47	4.197	no types	0	0
 item	持ち運び	8	2	8	key	57.92	8.099	no types	0	0
-item	持つ	289	4335	220	key	415.25	2.192	no types	0	0
+item	持つ	289	4335	220	key	415.24	2.192	no types	0	0
 item	指定	5	21	5	key	17.57	4.028	no types	0	0
 item	捕まえる	54	1654	32	key	26.72	1.162	no types	0	0
 item	掛ける	37	891	36	key	28.77	1.509	no types	0	0
@@ -1840,7 +1840,7 @@ item	欠ける	7	24	7	key	26.96	4.321	no types	0	0
 item	欠片	15	87	12	key	44.59	3.563	no types	0	0
 item	毒	23	524	16	key	19.51	1.589	no types	0	0
 item	毛糸	3	2	2	key	18.78	6.684	no types	0	0
-item	気分	28	443	28	key	38.01	2.115	no types	0	0
+item	気分	28	443	28	key	38.0	2.115	no types	0	0
 item	水	69	1113	64	key	91.68	2.087	no types	0	0
 item	水晶玉	2	0	2	key	16.97	8.099	no types	0	0
 item	水筒	4	2	4	key	26.35	7.099	no types	0	0
@@ -1910,7 +1910,7 @@ item	粽	2	0	2	key	16.97	8.099	no types	0	0
 item	紐	11	18	10	key	55.34	5.388	no types	0	0
 item	純金	5	3	4	key	31.92	6.836	no types	0	0
 item	紙	6	33	5	key	18.37	3.639	no types	0	0
-item	素早い	43	400	31	key	94.12	2.881	no types	0	0
+item	素早い	43	400	31	key	94.11	2.881	no types	0	0
 item	素材	9	55	9	key	25.97	3.487	no types	0	0
 item	細い	9	55	7	key	25.97	3.487	no types	0	0
 item	細か	3	4	3	key	16.01	5.684	no types	0	0
@@ -1946,7 +1946,7 @@ item	良く	45	1512	44	key	17.93	1.028	no types	0	0
 item	色	32	564	31	key	38.4	1.959	no types	0	0
 item	色んな	34	1091	33	key	15.14	1.095	no types	0	1
 item	芝生	5	1	5	key	37.04	8.421	no types	0	0
-item	花	40	654	38	key	52.36	2.067	no types	0	0
+item	花	40	654	38	key	52.35	2.067	no types	0	0
 item	苔	7	41	6	key	20.69	3.549	no types	0	0
 item	苦い	19	79	16	key	67.08	4.043	no types	0	0
 item	苦味	16	55	14	key	61.56	4.317	no types	0	0
@@ -2049,7 +2049,7 @@ description	ぐる	7	15	6	key	29.62	4.708	no types	0	0
 description	こく	23	17	23	key	132.05	6.244	no types	0	0
 description	じり	3	1	3	key	19.8	7.393	no types	0	0
 description	そそる	5	10	5	key	21.69	4.808	no types	0	0
-description	たっぷり	19	130	19	key	44.52	3.034	no types	0	1
+description	たっぷり	19	130	19	key	44.52	3.033	no types	0	1
 description	など	47	723	46	key	51.75	1.865	no types	0	1
 description	のみ	21	170	21	key	43.51	2.791	no types	0	1
 description	ほど	47	897	46	key	38.21	1.554	no types	0	1
@@ -2142,7 +2142,7 @@ description	ハードケース	2	0	2	key	16.17	7.808	no types	0	0
 description	ハーブ	8	28	8	key	27.55	4.001	no types	0	0
 description	バジル	5	0	5	key	40.43	9.13	no types	0	0
 description	バトルサブウェイ	5	16	5	key	17.95	4.13	no types	0	0
-description	バランス	20	97	20	key	58.15	3.53	no types	0	0
+description	バランス	20	97	20	key	58.14	3.53	no types	0	0
 description	パスタ	5	3	4	key	29.96	6.545	no types	0	0
 description	パワー	108	504	108	key	320.84	3.586	no types	0	0
 description	パンツ	10	9	10	key	54.9	5.96	no types	0	0
@@ -2195,7 +2195,7 @@ description	ルー	90	4	90	key	694.88	10.3	no types	0	1
 description	レジ	4	5	4	key	20.16	5.486	no types	0	0
 description	レトルト	6	1	6	key	42.82	8.393	no types	0	0
 description	レプリカ	5	21	5	key	15.72	3.738	no types	0	0
-description	レベルアップ	16	52	15	key	57.03	4.108	no types	0	0
+description	レベルアップ	16	52	15	key	57.03	4.107	no types	0	0
 description	ロングパンツ	2	0	2	key	16.17	7.808	no types	0	0
 description	ワイルド	6	30	6	key	17.14	3.486	no types	0	0
 description	ワンピース	6	3	6	key	37.17	6.808	no types	0	0
@@ -2204,14 +2204,14 @@ description	一休み	10	70	10	key	23.06	3.001	no types	0	0
 description	一品	13	11	13	key	72.41	6.049	no types	0	0
 description	一皿	16	0	16	key	129.39	10.808	no types	0	0
 description	七分丈	2	0	2	key	16.17	7.808	no types	0	0
-description	上	67	885	63	key	88.35	2.085	no types	0	0
+description	上	67	885	63	key	88.35	2.084	no types	0	0
 description	上がる	40	557	35	key	49.68	2.008	no types	0	0
 description	上げ下げ	3	0	3	key	24.26	8.393	no types	0	0
 description	上品	6	33	6	key	16.2	3.349	no types	0	0
 description	不思議	40	728	38	key	34.96	1.622	no types	0	0
-description	与える	43	386	43	key	82.04	2.642	no types	0	0
+description	与える	43	386	43	key	82.03	2.642	no types	0	0
 description	且つ	6	10	5	key	27.71	5.071	no types	0	1
-description	中	103	2233	101	key	67.55	1.37	no types	0	0
+description	中	103	2232	101	key	67.61	1.37	no types	0	0
 description	中和	2	0	2	key	16.17	7.808	no types	0	0
 description	中毒性	2	0	2	key	16.17	7.808	no types	0	0
 description	中身	10	89	10	key	19.21	2.654	no types	0	0
@@ -2219,7 +2219,7 @@ description	丸い	11	83	11	key	24.03	2.892	no types	0	0
 description	丸み	4	5	3	key	20.16	5.486	no types	0	0
 description	交代	26	121	19	key	77.36	3.59	no types	0	0
 description	仄か	5	19	5	key	16.54	3.882	no types	0	0
-description	住む	29	692	29	key	15.82	1.231	no types	0	0
+description	住む	29	691	29	key	15.86	1.233	no types	0	0
 description	作り	10	106	10	key	16.49	2.402	no types	0	0
 description	使う	134	3594	125	key	56.38	1.063	no types	0	0
 description	例えば	26	152	26	key	67.6	3.26	no types	0	0
@@ -2356,7 +2356,7 @@ description	泡	9	39	7	key	27.83	3.692	no types	0	0
 description	浮かぶ	11	124	11	key	17.1	2.313	no types	0	0
 description	浮き島	4	9	4	key	16.62	4.638	no types	0	0
 description	海辺	9	41	9	key	27.09	3.62	no types	0	0
-description	涼しい	10	51	10	key	28.25	3.457	no types	0	0
+description	涼しい	10	51	10	key	28.24	3.457	no types	0	0
 description	深い	21	379	21	key	18.59	1.634	no types	0	0
 description	深み	6	14	6	key	24.58	4.586	no types	0	0
 description	混乱	14	80	14	key	36.93	3.293	no types	0	0
@@ -2507,7 +2507,7 @@ description	難関	6	26	6	key	18.56	3.692	no types	0	0
 description	雰囲気	20	194	20	key	35.72	2.53	no types	0	0
 description	電気	35	641	34	key	30.31	1.613	no types	0	0
 description	青	9	48	9	key	24.76	3.393	no types	0	0
-description	青い	18	117	18	key	43.68	3.108	no types	0	0
+description	青い	18	117	18	key	43.68	3.107	no types	0	0
 description	音符	4	0	4	key	32.35	8.808	no types	0	0
 description	風	22	450	22	key	15.98	1.454	no types	0	0
 description	風味	11	15	11	key	54.06	5.36	no types	0	0
@@ -2517,7 +2517,7 @@ description	食感	13	12	13	key	70.94	5.923	no types	0	0
 description	食材	17	190	16	key	26.65	2.326	no types	0	0
 description	食欲	5	18	5	key	16.99	3.96	no types	0	0
 description	飽き	5	0	5	key	40.43	9.13	no types	0	0
-description	香ばしい	9	13	9	key	43.48	5.277	no types	0	0
+description	香ばしい	9	13	9	key	43.47	5.277	no types	0	0
 description	香り	34	307	34	key	64.55	2.633	no types	0	0
 description	高い	36	679	35	key	29.81	1.571	no types	0	0
 description	高級	7	20	7	key	26.41	4.293	no types	0	0
@@ -2526,7 +2526,7 @@ description	鮮やか	17	37	17	key	71.51	4.686	no types	0	0
 description	麗らか	2	0	2	key	16.17	7.808	no types	0	0
 description	麺	6	15	6	key	23.92	4.486	no types	0	0
 description	麻痺	13	112	13	key	25.65	2.701	no types	0	0
-description	黄色	24	44	24	key	107.35	4.933	no types	0	0
+description	黄色	24	44	24	key	107.34	4.933	no types	0	0
 description	黄色い	12	35	12	key	44.88	4.264	no types	0	0
 description	黒	20	111	20	key	53.71	3.335	no types	0	0
 description	黒い	17	143	16	key	34.18	2.736	no types	0	0
@@ -2540,7 +2540,7 @@ dialogue	C	76	0	32	key	15.93	4.07	no types	0	1
 dialogue	CM	106	0	19	key	22.22	4.55	no types	0	0
 dialogue	E	117	0	12	key	24.53	4.693	no types	0	1
 dialogue	F	250	0	27	key	52.41	5.788	no types	0	1
-dialogue	N	198	1	63	key	33.54	4.451	no types	0	1
+dialogue	N	198	1	63	key	33.54	4.452	no types	0	1
 dialogue	VS	82	0	42	key	17.19	4.18	no types	0	0
 dialogue	W	96	0	12	key	20.12	4.407	no types	0	1
 dialogue	Z	310	11	103	key	19.91	1.639	no types	0	1
@@ -2549,7 +2549,7 @@ dialogue	あ	179	0	126	key	37.52	5.306	no types	0	1
 dialogue	ああ	1604	0	800	key	336.24	8.47	no types	0	1
 dialogue	ああん	88	0	66	key	18.45	4.282	no types	0	1
 dialogue	あかん	87	0	42	key	18.24	4.265	no types	0	0
-dialogue	あっ	1947	12	832	key	317.3	4.164	no types	0	1
+dialogue	あっ	1947	12	832	key	317.31	4.164	no types	0	1
 dialogue	あの	1852	1	908	key	375.79	7.677	no types	0	1
 dialogue	あはは	258	0	135	key	54.08	5.833	no types	0	1
 dialogue	あら	1595	2	648	key	312.85	6.461	no types	0	1
@@ -2561,8 +2561,8 @@ dialogue	いえ	126	0	86	key	26.41	4.799	no types	0	1
 dialogue	いや	435	0	269	key	91.19	6.587	no types	0	1
 dialogue	いらっしゃる	618	0	388	key	129.55	7.094	no types	0	0
 dialogue	いー	305	3	222	key	44.02	3.49	no types	0	1
-dialogue	うう	698	1	331	key	135.83	6.269	no types	0	1
-dialogue	ううん	739	1	424	key	144.31	6.352	no types	0	1
+dialogue	うう	698	1	331	key	135.84	6.269	no types	0	1
+dialogue	ううん	739	1	424	key	144.32	6.352	no types	0	1
 dialogue	うお	150	0	100	key	31.44	5.051	no types	0	1
 dialogue	うふふ	295	0	176	key	61.84	6.027	no types	0	1
 dialogue	うむ	432	0	237	key	90.56	6.577	no types	0	1
@@ -2574,7 +2574,7 @@ dialogue	えい	115	0	80	key	24.11	4.668	no types	0	1
 dialogue	ええ	457	0	278	key	95.8	6.658	no types	0	1
 dialogue	えっ	1092	0	497	key	228.91	7.915	no types	0	1
 dialogue	えへ	154	0	91	key	32.28	5.089	no types	0	1
-dialogue	えー	1132	1	609	key	225.84	6.967	no types	0	1
+dialogue	えー	1132	1	609	key	225.85	6.967	no types	0	1
 dialogue	えーと	501	0	309	key	105.02	6.791	no types	0	1
 dialogue	おい	497	2	254	key	87.34	4.779	no types	0	1
 dialogue	おいおい	89	0	51	key	18.66	4.298	no types	0	1
@@ -2586,69 +2586,69 @@ dialogue	おっと	371	0	273	key	77.77	6.357	no types	0	1
 dialogue	おや	428	0	273	key	89.72	6.564	no types	0	1
 dialogue	おー	296	1	202	key	53.28	5.032	no types	0	1
 dialogue	お主	524	0	196	key	109.84	6.856	no types	0	1
-dialogue	か	37600	739	5225	key	3992.2	2.491	no types	0	1
+dialogue	か	37600	739	5225	key	3992.24	2.491	no types	0	1
 dialogue	かしら	1352	5	587	key	240.47	4.901	no types	0	1
 dialogue	きゃあ	128	0	86	key	26.83	4.822	no types	0	1
-dialogue	ぎゃあ	93	0	57	key	19.49	4.361	no types	0	1
+dialogue	ぎゃあ	93	0	57	key	19.5	4.361	no types	0	1
 dialogue	くそ	158	0	95	key	33.12	5.126	no types	0	1
 dialogue	くっ	155	0	100	key	32.49	5.098	no types	0	1
 dialogue	け	411	0	270	key	86.16	6.505	no types	0	1
-dialogue	けれど	7520	119	2387	key	898.89	2.804	no types	0	1
+dialogue	けれど	7520	119	2387	key	898.9	2.804	no types	0	1
 dialogue	こう	1008	6	527	key	165.47	4.214	no types	0	0
 dialogue	こそ	811	9	498	key	112.42	3.316	no types	0	1
 dialogue	こら	115	0	79	key	24.11	4.668	no types	0	1
 dialogue	こんな	1710	1	855	key	346.18	7.562	no types	0	1
 dialogue	さあ	1238	1	623	key	247.89	7.096	no types	0	1
-dialogue	さっき	731	0	415	key	153.23	7.336	no types	0	0
+dialogue	さっき	731	0	415	key	153.24	7.336	no types	0	0
 dialogue	さっさと	166	4	129	key	15.36	2.197	no types	0	0
 dialogue	さて	75	0	68	key	15.72	4.051	no types	0	1
 dialogue	さようなら	144	0	72	key	30.19	4.992	no types	0	1
-dialogue	さん	10789	20	2373	key	2062.27	5.897	no types	0	1
+dialogue	さん	10789	20	2373	key	2062.28	5.897	no types	0	1
 dialogue	ざます	106	0	18	key	22.22	4.55	no types	0	1
 dialogue	し	2677	46	1144	key	306.8	2.685	no types	0	1
-dialogue	じゃ	3627	2	675	key	735.52	7.647	no types	0	1
+dialogue	じゃ	3627	2	675	key	735.53	7.647	no types	0	1
 dialogue	じゃん	589	0	298	key	123.47	7.024	no types	0	1
 dialogue	すっ	175	0	103	key	36.68	5.273	no types	0	1
 dialogue	すっかり	154	3	123	key	16.44	2.504	no types	0	1
 dialogue	ずっと	631	33	355	key	22.12	1.079	no types	0	0
 dialogue	ずばり	114	0	66	key	23.9	4.655	no types	0	1
-dialogue	ぜ	5206	0	1308	key	1091.3	10.168	no types	0	1
+dialogue	ぜ	5206	0	1308	key	1091.31	10.168	no types	0	1
 dialogue	そ	134	0	103	key	28.09	4.888	no types	0	1
 dialogue	そう	9958	382	2866	key	580.74	1.526	no types	0	1
 dialogue	そして	1114	10	653	key	165.32	3.622	no types	0	1
 dialogue	そろそろ	461	2	277	key	80.1	4.671	no types	0	1
 dialogue	そんな	2381	7	1114	key	435.79	5.232	no types	0	1
 dialogue	ぞい	78	0	39	key	16.35	4.108	no types	0	1
-dialogue	たい	6460	77	2155	key	872.46	3.213	no types	0	1
+dialogue	たい	6460	77	2155	key	872.47	3.213	no types	0	1
 dialogue	たって	258	0	186	key	54.08	5.833	no types	0	1
 dialogue	たら	227	0	173	key	47.58	5.649	no types	0	1
 dialogue	ちまう	665	0	315	key	139.4	7.199	no types	0	1
-dialogue	ちゃう	5833	51	1791	key	872.23	3.66	no types	0	1
+dialogue	ちゃう	5833	51	1791	key	872.24	3.66	no types	0	1
 dialogue	ちゃん	3383	3	984	key	674.83	6.961	no types	0	1
 dialogue	ちゃんと	400	7	267	key	45.4	2.659	no types	0	1
 dialogue	っこ	252	6	132	key	23.52	2.214	no types	0	1
-dialogue	って	12489	31	3045	key	2327.06	5.476	no types	0	1
+dialogue	って	12489	31	3045	key	2327.08	5.476	no types	0	1
 dialogue	つう	334	3	214	key	49.56	3.621	no types	0	1
 dialogue	つく	991	49	555	key	38.82	1.16	no types	0	0
 dialogue	てく	512	0	296	key	107.33	6.822	no types	0	1
 dialogue	てまえ	125	0	50	key	26.2	4.788	no types	0	1
 dialogue	てらっしゃる	120	0	95	key	25.15	4.729	no types	0	1
-dialogue	てる	15793	64	3544	key	2772.61	4.769	no types	0	1
+dialogue	てる	15793	64	3544	key	2772.63	4.769	no types	0	1
 dialogue	でかい	309	3	192	key	44.78	3.509	no types	0	0
-dialogue	です	24002	127	3278	key	4031.43	4.384	no types	0	1
+dialogue	です	24002	127	3278	key	4031.46	4.384	no types	0	1
 dialogue	とく	482	0	314	key	101.04	6.735	no types	0	1
 dialogue	とる	640	2	286	key	116.31	5.144	no types	0	1
-dialogue	どう	5172	21	1925	key	907.73	4.766	no types	0	0
+dialogue	どう	5172	21	1925	key	907.74	4.766	no types	0	0
 dialogue	どうせ	78	0	62	key	16.35	4.108	no types	0	0
 dialogue	どうぞ	598	1	409	key	115.18	6.046	no types	0	0
 dialogue	どきどき	222	2	155	key	32.91	3.617	no types	0	1
 dialogue	どれ	176	4	74	key	16.99	2.282	no types	0	1
-dialogue	な	20728	10	3767	key	4218.49	7.84	no types	0	1
+dialogue	な	20728	10	3767	key	4218.51	7.84	no types	0	1
 dialogue	なあ	215	0	143	key	45.07	5.57	no types	0	1
 dialogue	なんか	540	2	343	key	96.03	4.899	no types	0	1
 dialogue	なんて	2431	1	1069	key	496.62	8.069	no types	0	1
-dialogue	ね	31085	119	4512	key	5502.33	4.851	no types	0	1
-dialogue	ねえ	838	0	383	key	175.66	7.533	no types	0	1
+dialogue	ね	31085	119	4512	key	5502.36	4.851	no types	0	1
+dialogue	ねえ	838	0	383	key	175.67	7.533	no types	0	1
 dialogue	ねん	129	0	79	key	27.04	4.833	no types	0	1
 dialogue	のう	1200	0	321	key	251.55	8.051	no types	0	1
 dialogue	はあ	511	0	269	key	107.12	6.819	no types	0	1
@@ -2662,12 +2662,12 @@ dialogue	ひょっと	145	0	102	key	30.4	5.002	no types	0	1
 dialogue	びっくり	409	9	213	key	40.38	2.328	no types	0	1
 dialogue	びびる	107	1	75	key	15.69	3.564	no types	0	0
 dialogue	ふう	369	0	241	key	77.35	6.35	no types	0	1
-dialogue	ふっ	220	0	105	key	46.12	5.603	no types	0	1
+dialogue	ふっ	220	0	105	key	46.12	5.604	no types	0	1
 dialogue	ふふ	447	0	183	key	93.7	6.626	no types	0	1
 dialogue	ふふふ	280	0	168	key	58.69	5.951	no types	0	1
 dialogue	ふむ	530	0	240	key	111.1	6.872	no types	0	1
 dialogue	ふん	426	0	246	key	89.3	6.557	no types	0	1
-dialogue	へえ	518	0	261	key	108.58	6.839	no types	0	1
+dialogue	へえ	518	0	261	key	108.59	6.839	no types	0	1
 dialogue	へへへ	118	0	83	key	24.74	4.705	no types	0	1
 dialogue	へん	85	0	44	key	17.82	4.232	no types	0	1
 dialogue	べし	475	16	334	key	32.38	1.714	no types	0	1
@@ -2680,12 +2680,12 @@ dialogue	ほれ	91	0	59	key	19.08	4.33	no types	0	1
 dialogue	まあ	1108	0	650	key	232.26	7.936	no types	0	0
 dialogue	まさか	403	0	292	key	84.48	6.477	no types	0	0
 dialogue	まじ	391	0	171	key	81.96	6.433	no types	0	0
-dialogue	ます	24242	220	3189	key	3586.04	3.606	no types	0	1
+dialogue	ます	24242	220	3189	key	3586.07	3.606	no types	0	1
 dialogue	まー	424	6	290	key	53.39	2.965	no types	0	1
 dialogue	む	235	0	149	key	49.26	5.699	no types	0	1
 dialogue	むむ	263	0	144	key	55.13	5.861	no types	0	1
 dialogue	めでたい	510	4	322	key	78.55	3.816	no types	0	0
-dialogue	もう	3736	31	1515	key	566.87	3.735	no types	0	0
+dialogue	もう	3736	31	1515	key	566.88	3.735	no types	0	0
 dialogue	もこお	104	0	15	key	21.8	4.523	no types	0	0
 dialogue	もしもし	178	0	78	key	37.31	5.298	no types	0	1
 dialogue	もっと	2016	12	762	key	330.94	4.214	no types	0	0
@@ -2696,16 +2696,16 @@ dialogue	やす	80	0	36	key	16.77	4.144	no types	0	1
 dialogue	やばい	222	0	124	key	46.54	5.617	no types	0	0
 dialogue	やら	386	5	268	key	50.46	3.093	no types	0	1
 dialogue	やれ	183	0	79	key	38.36	5.338	no types	0	1
-dialogue	よ	34716	265	5062	key	5384.39	3.856	no types	0	1
+dialogue	よ	34716	265	5062	key	5384.43	3.856	no types	0	1
 dialogue	よう	128	0	85	key	26.83	4.822	no types	0	1
 dialogue	ようこそ	576	0	373	key	120.74	6.992	no types	0	1
 dialogue	よし	1090	0	644	key	228.49	7.912	no types	0	1
 dialogue	よっしゃ	107	0	76	key	22.43	4.564	no types	0	1
-dialogue	わ	7242	32	1519	key	1254.63	4.644	no types	0	1
+dialogue	わ	7242	32	1519	key	1254.64	4.644	no types	0	1
 dialogue	わあ	580	0	331	key	121.58	7.002	no types	0	1
 dialogue	わあい	143	0	82	key	29.98	4.982	no types	0	1
 dialogue	わくわく	190	4	144	key	19.32	2.392	no types	0	1
-dialogue	わし	1904	0	599	key	399.12	8.717	no types	0	1
+dialogue	わし	1904	0	599	key	399.13	8.717	no types	0	1
 dialogue	わはは	180	0	87	key	37.73	5.314	no types	0	1
 dialogue	んっ	770	10	348	key	100.56	3.089	no types	0	1
 dialogue	んー	1098	5	532	key	189.3	4.601	no types	0	1
@@ -2738,7 +2738,7 @@ dialogue	カミツレ	87	0	29	key	18.24	4.265	no types	0	0
 dialogue	カラスバ	115	1	26	key	17.22	3.668	no types	0	0
 dialogue	カントー	291	1	180	key	52.27	5.007	no types	0	0
 dialogue	ガール	193	1	26	key	32.54	4.415	no types	0	0
-dialogue	キタカミ	112	1	51	key	16.65	3.629	no types	0	0
+dialogue	キタカミ	112	1	51	key	16.65	3.63	no types	0	0
 dialogue	キッド	105	0	17	key	22.01	4.536	no types	0	0
 dialogue	キャプテン	151	2	83	key	19.56	3.061	no types	0	0
 dialogue	キング	310	2	120	key	50.03	4.098	no types	0	0
@@ -2764,8 +2764,8 @@ dialogue	ゴール	137	1	63	key	21.49	3.92	no types	0	0
 dialogue	サビ	107	1	25	key	15.69	3.564	no types	0	0
 dialogue	サファリ	104	0	21	key	21.8	4.523	no types	0	0
 dialogue	サンキュー	131	0	84	key	27.46	4.856	no types	0	0
-dialogue	サービス	165	1	106	key	26.98	4.188	no types	0	0
-dialogue	システム	110	0	68	key	23.06	4.603	no types	0	0
+dialogue	サービス	165	1	106	key	26.99	4.188	no types	0	0
+dialogue	システム	110	0	68	key	23.06	4.604	no types	0	0
 dialogue	シティー	79	0	56	key	16.56	4.126	no types	0	0
 dialogue	シャガ	98	0	28	key	20.54	4.437	no types	0	0
 dialogue	シャドー	325	5	25	key	39.38	2.845	no types	0	0
@@ -2775,7 +2775,7 @@ dialogue	シンオウ	489	14	163	key	39.23	1.948	no types	0	0
 dialogue	シンジュ	124	0	23	key	25.99	4.776	no types	0	0
 dialogue	ジム	651	2	323	key	118.55	5.169	no types	0	0
 dialogue	ジムチャレンジ	150	1	90	key	24.03	4.051	no types	0	0
-dialogue	ジムチャレンジャー	112	0	65	key	23.48	4.629	no types	0	0
+dialogue	ジムチャレンジャー	112	0	65	key	23.48	4.63	no types	0	0
 dialogue	ジムテスト	82	0	41	key	17.19	4.18	no types	0	0
 dialogue	ジムバッジ	339	1	229	key	62.02	5.227	no types	0	0
 dialogue	ジムリーダー	1203	3	528	key	224.05	5.47	no types	0	0
@@ -2810,7 +2810,7 @@ dialogue	テスト	192	0	95	key	40.25	5.407	no types	0	0
 dialogue	デンボク	78	0	15	key	16.35	4.108	no types	0	0
 dialogue	データ	299	10	110	key	20.54	1.724	no types	0	0
 dialogue	トップ	105	1	68	key	15.31	3.536	no types	0	0
-dialogue	トレーナー	4513	180	1558	key	249.82	1.47	no types	0	0
+dialogue	トレーナー	4513	180	1558	key	249.83	1.47	no types	0	0
 dialogue	トーナメント	157	1	46	key	25.41	4.117	no types	0	0
 dialogue	ドレスアップ	73	0	21	key	15.3	4.012	no types	0	0
 dialogue	ナイス	107	1	85	key	15.69	3.564	no types	0	0
@@ -2829,12 +2829,12 @@ dialogue	バトル	1458	26	194	key	163.77	2.631	no types	0	0
 dialogue	バトルコート	89	0	58	key	18.66	4.298	no types	0	0
 dialogue	バトルゾーン	78	0	32	key	16.35	4.108	no types	0	0
 dialogue	バトルタワー	206	3	83	key	25.61	2.924	no types	0	0
-dialogue	バトルフロンティア	110	0	39	key	23.06	4.603	no types	0	0
+dialogue	バトルフロンティア	110	0	39	key	23.06	4.604	no types	0	0
 dialogue	バトルポイント	119	1	48	key	17.99	3.717	no types	0	0
 dialogue	パソコン	445	9	225	key	46.42	2.45	no types	0	0
 dialogue	パパ	272	0	106	key	57.02	5.91	no types	0	0
 dialogue	パーフェクト	74	0	47	key	15.51	4.032	no types	0	0
-dialogue	ヒカリ	93	0	27	key	19.49	4.361	no types	0	0
+dialogue	ヒカリ	93	0	27	key	19.5	4.361	no types	0	0
 dialogue	ヒント	201	0	74	key	42.13	5.473	no types	0	0
 dialogue	ビーディ	104	0	4	key	21.8	4.523	no types	0	0
 dialogue	ピュール	115	1	22	key	17.22	3.668	no types	0	0
@@ -2844,13 +2844,13 @@ dialogue	フラダリ	82	0	31	key	17.19	4.18	no types	0	0
 dialogue	フレア	231	2	63	key	34.64	3.674	no types	0	0
 dialogue	ブラックシティ	216	0	14	key	45.28	5.577	no types	0	0
 dialogue	ブルーベリー	105	1	49	key	15.31	3.536	no types	0	0
-dialogue	プラズマ	510	5	120	key	73.68	3.495	no types	0	0
+dialogue	プラズマ	510	5	120	key	73.69	3.495	no types	0	0
 dialogue	プレゼント	516	8	324	key	62.3	2.833	no types	0	0
 dialogue	プロ	73	0	47	key	15.3	4.012	no types	0	0
 dialogue	ベスト	191	1	65	key	32.14	4.4	no types	0	0
 dialogue	ベル	292	2	63	key	46.49	4.012	no types	0	0
 dialogue	ホウエン	300	10	161	key	20.68	1.729	no types	0	0
-dialogue	ホップ	110	0	66	key	23.06	4.603	no types	0	0
+dialogue	ホップ	110	0	66	key	23.06	4.604	no types	0	0
 dialogue	ホテル	311	10	115	key	22.28	1.781	no types	0	0
 dialogue	ホワイトフォレスト	103	0	13	key	21.59	4.509	no types	0	0
 dialogue	ボス	421	16	179	key	24.85	1.54	no types	0	0
@@ -2889,14 +2889,14 @@ dialogue	ランク	365	3	86	key	55.53	3.749	no types	0	0
 dialogue	ランクアップ	143	1	25	key	22.66	3.982	no types	0	0
 dialogue	リブラ	73	0	13	key	15.3	4.012	no types	0	0
 dialogue	リライブ	109	1	11	key	16.07	3.59	no types	0	0
-dialogue	リーグ	175	2	100	key	24.0	3.273	no types	0	0
+dialogue	リーグ	175	2	100	key	24.01	3.273	no types	0	0
 dialogue	リーリエ	154	0	83	key	32.28	5.089	no types	0	0
 dialogue	ルール	187	5	130	key	15.93	2.047	no types	0	0
 dialogue	レッスン	79	0	27	key	16.56	4.126	no types	0	0
 dialogue	レッツ	147	3	94	key	15.25	2.437	no types	0	0
 dialogue	レポート	229	5	126	key	22.73	2.339	no types	0	0
 dialogue	ロイヤル	268	2	45	key	41.8	3.888	no types	0	0
-dialogue	ロケット	395	10	186	key	35.17	2.126	no types	0	0
+dialogue	ロケット	395	10	186	key	35.18	2.126	no types	0	0
 dialogue	ロト	702	0	26	key	147.16	7.277	no types	0	0
 dialogue	ロマン	86	0	58	key	18.03	4.248	no types	0	0
 dialogue	ローガン	152	2	10	key	19.74	3.07	no types	0	0
@@ -2905,10 +2905,10 @@ dialogue	ワイルドゾーン	159	2	45	key	21.03	3.135	no types	0	0
 dialogue	一人	624	9	413	key	77.91	2.938	no types	0	0
 dialogue	一体	443	7	286	key	52.99	2.806	no types	0	0
 dialogue	一匹	137	2	57	key	17.01	2.92	no types	0	0
-dialogue	一寸	3235	106	1353	key	227.2	1.754	no types	0	0
+dialogue	一寸	3235	106	1353	key	227.21	1.754	no types	0	0
 dialogue	一番	809	38	495	key	34.78	1.234	no types	0	0
 dialogue	一緒	2301	111	1036	key	94.34	1.196	no types	0	0
-dialogue	下さる	3905	6	1407	key	756.52	6.168	no types	0	0
+dialogue	下さる	3905	6	1407	key	756.53	6.168	no types	0	0
 dialogue	下っ端	133	0	65	key	27.88	4.877	no types	0	0
 dialogue	世界	1540	81	667	key	53.35	1.071	no types	0	0
 dialogue	中々	769	27	467	key	50.01	1.654	no types	0	0
@@ -2918,7 +2918,7 @@ dialogue	事件	166	3	91	key	18.51	2.612	no types	0	0
 dialogue	二人	586	3	346	key	99.02	4.432	no types	0	0
 dialogue	交換	1455	36	475	key	131.92	2.159	no types	0	0
 dialogue	人生	326	7	176	key	32.72	2.364	no types	0	0
-dialogue	今	3859	41	1580	key	543.06	3.379	no types	0	0
+dialogue	今	3859	41	1580	key	543.07	3.379	no types	0	0
 dialogue	今回	664	0	288	key	139.19	7.197	no types	0	0
 dialogue	今度	877	0	468	key	183.84	7.599	no types	0	0
 dialogue	今後	89	0	71	key	18.66	4.298	no types	0	0
@@ -2933,13 +2933,13 @@ dialogue	代表	95	0	67	key	19.91	4.392	no types	0	0
 dialogue	仲良く	417	18	254	key	20.58	1.356	no types	0	0
 dialogue	任せる	481	5	313	key	68.19	3.41	no types	0	0
 dialogue	会	73	0	29	key	15.3	4.012	no types	0	0
-dialogue	会う	1850	27	864	key	229.75	2.921	no types	0	0
+dialogue	会う	1850	27	864	key	229.76	2.921	no types	0	0
 dialogue	会場	170	4	77	key	16.01	2.232	no types	0	0
 dialogue	伯母	102	0	50	key	21.38	4.495	no types	0	0
 dialogue	伯父	623	0	244	key	130.6	7.105	no types	0	0
 dialogue	位	150	0	32	key	31.44	5.051	no types	0	1
 dialogue	住み心地	170	3	35	key	19.21	2.647	no types	0	0
-dialogue	何	11003	281	3057	key	973.03	2.113	no types	0	1
+dialogue	何	11003	281	3057	key	973.04	2.113	no types	0	1
 dialogue	何の	752	14	463	key	82.45	2.569	no types	0	1
 dialogue	何処	2287	111	1090	key	92.73	1.187	no types	0	1
 dialogue	何方	870	28	491	key	62.27	1.78	no types	0	1
@@ -2947,13 +2947,13 @@ dialogue	何者	129	1	107	key	19.93	3.833	no types	0	0
 dialogue	作品	123	1	49	key	18.77	3.765	no types	0	0
 dialogue	作戦	227	3	122	key	29.43	3.064	no types	0	0
 dialogue	使い	212	3	112	key	26.7	2.965	no types	0	0
-dialogue	依頼	224	2	62	key	33.29	3.629	no types	0	0
+dialogue	依頼	224	2	62	key	33.29	3.63	no types	0	0
 dialogue	修行	487	18	218	key	29.78	1.58	no types	0	0
-dialogue	俺	5761	0	1411	key	1207.64	10.314	no types	0	1
+dialogue	俺	5761	0	1411	key	1207.65	10.314	no types	0	1
 dialogue	僕	5108	5	1230	key	1014.54	6.819	no types	0	1
 dialogue	優勝	458	14	118	key	34.54	1.854	no types	0	0
 dialogue	兄	573	0	196	key	120.11	6.985	no types	0	0
-dialogue	兄弟	165	1	80	key	26.98	4.188	no types	0	0
+dialogue	兄弟	165	1	80	key	26.99	4.188	no types	0	0
 dialogue	兄貴	233	0	104	key	48.84	5.686	no types	0	0
 dialogue	先ず	696	10	472	key	87.05	2.943	no types	0	0
 dialogue	先生	562	5	199	key	83.62	3.635	no types	0	0
@@ -2963,12 +2963,12 @@ dialogue	兎に角	370	13	274	key	24.04	1.653	no types	0	0
 dialogue	全然	422	12	300	key	34.06	1.958	no types	0	0
 dialogue	全部	528	25	367	key	22.38	1.223	no types	0	0
 dialogue	共	835	39	534	key	36.25	1.242	no types	0	0
-dialogue	其れ	8107	67	2685	key	1231.44	3.741	no types	0	1
+dialogue	其れ	8107	67	2685	key	1231.45	3.741	no types	0	1
 dialogue	其処	1260	31	764	key	114.73	2.167	no types	0	1
-dialogue	其奴	253	0	168	key	53.03	5.805	no types	0	1
+dialogue	其奴	253	0	168	key	53.04	5.805	no types	0	1
 dialogue	其方	410	0	239	key	85.95	6.502	no types	0	1
 dialogue	円	494	5	214	key	70.65	3.449	no types	0	0
-dialogue	冒険	308	11	205	key	19.63	1.629	no types	0	0
+dialogue	冒険	308	11	205	key	19.63	1.63	no types	0	0
 dialogue	冗談	73	0	57	key	15.3	4.012	no types	0	0
 dialogue	写真	675	35	224	key	24.08	1.092	no types	0	0
 dialogue	凄い	4155	56	1567	key	534.33	3.035	no types	0	0
@@ -2994,7 +2994,7 @@ dialogue	博士	1418	17	535	key	191.09	3.204	no types	0	0
 dialogue	危ない	267	7	195	key	23.11	2.075	no types	0	0
 dialogue	参る	403	0	228	key	84.48	6.477	no types	0	0
 dialogue	参加	686	17	233	key	62.12	2.157	no types	0	0
-dialogue	又	4470	43	1556	key	649.67	3.522	no types	0	1
+dialogue	又	4470	43	1556	key	649.68	3.522	no types	0	1
 dialogue	友	127	1	62	key	19.54	3.811	no types	0	0
 dialogue	友達	1090	9	518	key	165.61	3.742	no types	0	0
 dialogue	取材	77	0	35	key	16.14	4.089	no types	0	0
@@ -3006,12 +3006,12 @@ dialogue	台詞	106	0	57	key	22.22	4.55	no types	0	0
 dialogue	司会	272	1	24	key	48.42	4.91	no types	0	0
 dialogue	合格	79	0	51	key	16.56	4.126	no types	0	0
 dialogue	名前	675	14	416	key	69.3	2.414	no types	0	0
-dialogue	君	9039	6	2106	key	1822.66	7.379	no types	0	1
+dialogue	君	9039	6	2106	key	1822.67	7.379	no types	0	1
 dialogue	否	777	0	495	key	162.88	7.424	no types	0	1
 dialogue	否々	138	0	96	key	28.93	4.931	no types	0	1
-dialogue	呉れる	7964	118	2521	key	982.25	2.899	no types	0	0
+dialogue	呉れる	7964	118	2521	key	982.26	2.899	no types	0	0
 dialogue	唯	488	18	351	key	29.91	1.583	no types	0	1
-dialogue	問題	342	11	212	key	24.49	1.781	no types	0	0
+dialogue	問題	342	11	212	key	24.5	1.781	no types	0	0
 dialogue	嘘	207	1	150	key	35.34	4.516	no types	0	0
 dialogue	四天王	398	0	190	key	83.43	6.459	no types	0	0
 dialogue	因み	240	2	196	key	36.37	3.729	no types	0	0
@@ -3045,7 +3045,7 @@ dialogue	姫	165	0	8	key	34.59	5.188	no types	0	0
 dialogue	娘	192	4	116	key	19.66	2.407	no types	0	0
 dialogue	婆	238	3	136	key	31.46	3.132	no types	0	0
 dialogue	嫌	612	18	372	key	47.89	1.91	no types	0	0
-dialogue	嬉しい	1504	20	674	key	194.5	3.055	no types	0	0
+dialogue	嬉しい	1504	20	674	key	194.51	3.055	no types	0	0
 dialogue	子	1551	59	699	key	91.44	1.538	no types	0	0
 dialogue	存知	74	0	68	key	15.51	4.032	no types	0	0
 dialogue	学園	175	1	73	key	28.96	4.273	no types	0	0
@@ -3074,18 +3074,18 @@ dialogue	弟子	108	1	49	key	15.88	3.577	no types	0	0
 dialogue	当たり前	78	0	60	key	16.35	4.108	no types	0	0
 dialogue	当然	163	1	123	key	26.59	4.171	no types	0	0
 dialogue	彼	481	1	284	key	91.09	5.732	no types	0	1
-dialogue	彼の	757	0	456	key	158.68	7.386	no types	0	1
+dialogue	彼の	757	0	456	key	158.69	7.386	no types	0	1
 dialogue	彼れ	986	1	554	key	195.52	6.768	no types	0	1
 dialogue	彼処	275	0	211	key	57.65	5.925	no types	0	1
 dialogue	彼女	294	0	170	key	61.63	6.022	no types	0	1
-dialogue	彼奴	519	0	326	key	108.79	6.842	no types	0	1
+dialogue	彼奴	519	0	326	key	108.8	6.842	no types	0	1
 dialogue	彼方	286	9	191	key	20.95	1.812	no types	0	1
 dialogue	待つ	2618	73	1302	key	215.04	1.987	no types	0	0
 dialogue	得	219	2	152	key	32.34	3.597	no types	0	0
-dialogue	御	18939	422	3637	key	1853.73	2.31	no types	0	1
+dialogue	御	18939	422	3637	key	1853.75	2.31	no types	0	1
 dialogue	御免	956	0	467	key	200.4	7.723	no types	0	0
 dialogue	御前	3241	0	948	key	679.39	9.484	no types	0	1
-dialogue	御座る	1424	0	592	key	298.5	8.298	no types	0	0
+dialogue	御座る	1424	0	592	key	298.51	8.298	no types	0	0
 dialogue	御早う	139	0	84	key	29.14	4.941	no types	0	1
 dialogue	御覧	333	0	227	key	69.8	6.202	no types	0	0
 dialogue	御陰	810	27	509	key	55.85	1.729	no types	0	0
@@ -3125,8 +3125,8 @@ dialogue	我が輩	192	0	58	key	40.25	5.407	no types	0	1
 dialogue	戦	255	5	108	key	27.11	2.495	no types	0	1
 dialogue	所	3239	136	1384	key	166.65	1.396	no types	0	0
 dialogue	所長	154	3	42	key	16.44	2.504	no types	0	0
-dialogue	手合わせ	93	0	59	key	19.49	4.361	no types	0	0
-dialogue	才能	209	0	145	key	43.81	5.529	no types	0	0
+dialogue	手合わせ	93	0	59	key	19.5	4.361	no types	0	0
+dialogue	才能	209	0	145	key	43.81	5.53	no types	0	0
 dialogue	扠	569	1	384	key	109.2	5.974	no types	0	1
 dialogue	抑	111	0	77	key	23.27	4.617	no types	0	0
 dialogue	折角	391	2	303	key	66.08	4.433	no types	0	0
@@ -3144,7 +3144,7 @@ dialogue	教える	1986	12	946	key	325.01	4.193	no types	0	0
 dialogue	散歩	211	1	98	key	36.14	4.543	no types	0	0
 dialogue	整理	114	1	86	key	17.03	3.655	no types	0	0
 dialogue	新しい	847	23	520	key	71.19	2.025	no types	0	0
-dialogue	方	2547	101	1139	key	142.11	1.479	no types	0	0
+dialogue	方	2547	101	1139	key	142.12	1.479	no types	0	0
 dialogue	旅	781	30	404	key	45.47	1.524	no types	0	0
 dialogue	旦那	104	0	50	key	21.8	4.523	no types	0	0
 dialogue	早速	626	0	380	key	131.22	7.112	no types	0	0
@@ -3157,12 +3157,12 @@ dialogue	暴走	408	7	62	key	46.8	2.687	no types	0	0
 dialogue	最強	520	12	257	key	49.66	2.26	no types	0	0
 dialogue	最近	652	18	382	key	54.03	2.001	no types	0	0
 dialogue	最高	875	41	441	key	37.77	1.238	no types	0	0
-dialogue	有り難う	2741	2	1057	key	550.91	7.243	no types	0	1
+dialogue	有り難う	2741	2	1057	key	550.92	7.243	no types	0	1
 dialogue	望む	176	1	144	key	29.16	4.282	no types	0	0
 dialogue	期待	260	5	186	key	27.97	2.523	no types	0	0
 dialogue	未だ	1341	67	767	key	51.49	1.145	no types	0	0
 dialogue	未だ未だ	670	18	352	key	56.83	2.04	no types	0	0
-dialogue	本当	2045	18	1012	key	305.21	3.65	no types	0	0
+dialogue	本当	2045	18	1012	key	305.22	3.65	no types	0	0
 dialogue	本日	237	0	114	key	49.68	5.711	no types	0	0
 dialogue	本気	408	10	223	key	37.26	2.173	no types	0	0
 dialogue	本部	73	0	42	key	15.3	4.012	no types	0	0
@@ -3178,9 +3178,9 @@ dialogue	止める	951	38	553	key	52.51	1.468	no types	0	0
 dialogue	正直	108	0	89	key	22.64	4.577	no types	0	0
 dialogue	正義	120	1	53	key	18.19	3.729	no types	0	0
 dialogue	正解	268	0	131	key	56.18	5.888	no types	0	0
-dialogue	此の	8350	172	2525	key	861.04	2.423	no types	0	1
+dialogue	此の	8350	172	2525	key	861.05	2.423	no types	0	1
 dialogue	此の間	103	0	72	key	21.59	4.509	no types	0	0
-dialogue	此れ	6345	62	2298	key	917.68	3.499	no types	0	1
+dialogue	此れ	6345	62	2298	key	917.69	3.499	no types	0	1
 dialogue	此処	5439	2	1953	key	1113.74	8.231	no types	0	1
 dialogue	此奴	605	3	372	key	102.81	4.478	no types	0	1
 dialogue	此方	1725	14	896	key	263.31	3.767	no types	0	1
@@ -3193,8 +3193,8 @@ dialogue	流石	1006	0	575	key	210.88	7.797	no types	0	0
 dialogue	済まない	487	1	309	key	92.32	5.75	no types	0	0
 dialogue	渡す	530	24	356	key	24.24	1.287	no types	0	0
 dialogue	準備	787	23	493	key	61.95	1.919	no types	0	0
-dialogue	為さる	1651	1	859	key	333.88	7.511	no types	0	0
-dialogue	無い	11809	468	3233	key	659.44	1.479	no types	0	0
+dialogue	為さる	1651	1	859	key	333.89	7.511	no types	0	0
+dialogue	無い	11809	468	3233	key	659.45	1.479	no types	0	0
 dialogue	無事	270	1	190	key	48.01	4.899	no types	0	0
 dialogue	無理	444	2	311	key	76.68	4.617	no types	0	0
 dialogue	然う然う	103	0	81	key	21.59	4.509	no types	0	1
@@ -3213,7 +3213,7 @@ dialogue	用意	368	10	234	key	30.91	2.024	no types	0	0
 dialogue	申し訳	261	1	205	key	46.19	4.85	no types	0	0
 dialogue	申す	107	0	82	key	22.43	4.564	no types	0	0
 dialogue	男	563	6	281	key	79.15	3.374	no types	0	0
-dialogue	町	392	13	156	key	27.18	1.736	no types	0	0
+dialogue	町	1579	66	581	key	81.78	1.403	no types	0	0
 dialogue	畜生	81	0	59	key	16.98	4.162	no types	0	0
 dialogue	番	987	13	467	key	128.15	3.069	no types	0	0
 dialogue	番組	174	4	72	key	16.66	2.265	no types	0	0
@@ -3240,7 +3240,7 @@ dialogue	確か	565	0	412	key	118.44	6.964	no types	0	0
 dialogue	礼	584	0	389	key	122.42	7.012	no types	0	0
 dialogue	社	114	1	56	key	17.03	3.655	no types	0	0
 dialogue	祠	114	1	41	key	17.03	3.655	no types	0	0
-dialogue	私	12257	0	2584	key	2569.35	11.403	no types	0	1
+dialogue	私	12257	0	2584	key	2569.37	11.403	no types	0	1
 dialogue	秘密	407	18	224	key	19.34	1.321	no types	0	0
 dialogue	積り	444	9	300	key	46.25	2.447	no types	0	0
 dialogue	競技	97	0	15	key	20.33	4.422	no types	0	0
@@ -3263,17 +3263,16 @@ dialogue	聞く	2779	82	1258	key	216.79	1.905	no types	0	0
 dialogue	自信	255	3	161	key	34.61	3.232	no types	0	0
 dialogue	致す	627	0	298	key	131.43	7.114	no types	0	0
 dialogue	興味	331	11	228	key	22.9	1.733	no types	0	0
-dialogue	良い	13676	360	3418	key	1179.99	2.07	no types	0	0
+dialogue	良い	13676	360	3418	key	1180.0	2.07	no types	0	0
 dialogue	色々	824	37	524	key	38.21	1.299	no types	0	0
 dialogue	若い	490	11	271	key	47.71	2.299	no types	0	0
 dialogue	若し	1328	9	765	key	211.96	4.027	no types	0	0
 dialogue	苦労	146	1	113	key	23.25	4.012	no types	0	0
-dialogue	行く	9390	353	2951	key	562.04	1.556	no types	0	0
-dialogue	街	1188	53	459	key	55.67	1.309	no types	0	0
+dialogue	行く	9390	353	2951	key	562.05	1.556	no types	0	0
 dialogue	褒める	125	1	99	key	19.15	3.788	no types	0	0
 dialogue	見る	8688	432	2577	key	336.69	1.152	no types	0	0
 dialogue	見学	82	0	67	key	17.19	4.18	no types	0	0
-dialogue	親父	198	0	111	key	41.51	5.451	no types	0	0
+dialogue	親父	198	0	111	key	41.51	5.452	no types	0	0
 dialogue	計画	133	2	73	key	16.29	2.877	no types	0	0
 dialogue	訪ねる	74	0	56	key	15.51	4.032	no types	0	0
 dialogue	訳	1360	8	726	key	223.79	4.232	no types	0	0
@@ -3301,10 +3300,10 @@ dialogue	警備隊	79	0	24	key	16.56	4.126	no types	0	0
 dialogue	譲る	185	2	115	key	25.88	3.354	no types	0	0
 dialogue	負け	270	1	143	key	48.01	4.899	no types	0	0
 dialogue	負ける	3389	41	893	key	455.13	3.191	no types	0	0
-dialogue	財団	99	0	52	key	20.75	4.451	no types	0	0
+dialogue	財団	99	0	52	key	20.75	4.452	no types	0	0
 dialogue	責任	80	0	61	key	16.77	4.144	no types	0	0
 dialogue	貰う	3560	106	1666	key	275.35	1.892	no types	0	0
-dialogue	貴方	7495	4	1967	key	1521.3	7.694	no types	0	1
+dialogue	貴方	7495	4	1967	key	1521.31	7.694	no types	0	1
 dialogue	貴様	235	0	77	key	49.26	5.699	no types	0	1
 dialogue	買い物	143	2	102	key	18.1	2.982	no types	0	0
 dialogue	買う	837	22	435	key	72.31	2.072	no types	0	0
@@ -3317,12 +3316,12 @@ dialogue	転送	103	0	44	key	21.59	4.509	no types	0	0
 dialogue	辺	389	7	190	key	43.48	2.618	no types	0	0
 dialogue	返す	288	10	198	key	18.97	1.67	no types	0	0
 dialogue	返る	1131	23	613	key	117.58	2.442	no types	0	0
-dialogue	返事	99	0	87	key	20.75	4.451	no types	0	0
+dialogue	返事	99	0	87	key	20.75	4.452	no types	0	0
 dialogue	迷う	366	13	231	key	23.48	1.637	no types	0	0
-dialogue	迷惑	112	1	93	key	16.65	3.629	no types	0	0
+dialogue	迷惑	112	1	93	key	16.65	3.63	no types	0	0
 dialogue	退屈	152	0	89	key	31.86	5.07	no types	0	0
 dialogue	通り	610	25	413	key	32.51	1.431	no types	0	0
-dialogue	通信	483	19	194	key	27.24	1.49	no types	0	0
+dialogue	通信	483	19	194	key	27.25	1.49	no types	0	0
 dialogue	連れる	1254	60	610	key	52.18	1.208	no types	0	0
 dialogue	連中	219	0	144	key	45.91	5.597	no types	0	0
 dialogue	連勝	149	0	57	key	31.23	5.041	no types	0	0
@@ -3333,16 +3332,16 @@ dialogue	運	120	1	87	key	18.19	3.729	no types	0	0
 dialogue	過ぎ	291	6	207	key	29.99	2.422	no types	0	1
 dialogue	道場	232	1	84	key	40.35	4.68	no types	0	0
 dialogue	道路	700	10	385	key	87.78	2.951	no types	0	0
-dialogue	達	5920	229	1880	key	341.49	1.514	no types	0	1
+dialogue	達	5919	229	1880	key	341.36	1.514	no types	0	1
 dialogue	達成	209	3	124	key	26.15	2.945	no types	0	0
 dialogue	遠慮	229	0	170	key	48.0	5.661	no types	0	0
 dialogue	遣っ付ける	109	1	82	key	16.07	3.59	no types	0	0
-dialogue	遣る	5735	66	1864	key	784.69	3.263	no types	0	0
+dialogue	遣る	5735	66	1864	key	784.7	3.263	no types	0	0
 dialogue	選ぶ	1090	33	541	key	82.97	1.868	no types	0	0
 dialogue	選択	81	0	60	key	16.98	4.162	no types	0	0
-dialogue	遺跡	345	14	152	key	18.64	1.445	no types	0	0
+dialogue	遺跡	345	14	152	key	18.65	1.445	no types	0	0
 dialogue	邪魔	530	20	321	key	31.57	1.55	no types	0	0
-dialogue	釣り	346	8	139	key	32.99	2.257	no types	0	0
+dialogue	釣り	346	8	139	key	33.0	2.257	no types	0	0
 dialogue	開始	137	2	107	key	17.01	2.92	no types	0	0
 dialogue	限界	106	1	70	key	15.5	3.55	no types	0	0
 dialogue	隊長	205	1	68	key	34.94	4.502	no types	0	0
@@ -3352,7 +3351,7 @@ dialogue	電話	283	2	161	key	44.73	3.967	no types	0	0
 dialogue	電話番号	165	0	95	key	34.59	5.188	no types	0	0
 dialogue	面白い	612	2	402	key	110.62	5.08	no types	0	0
 dialogue	鞄	74	0	28	key	15.51	4.032	no types	0	0
-dialogue	頂く	952	17	492	key	106.85	2.629	no types	0	0
+dialogue	頂く	952	17	492	key	106.85	2.63	no types	0	0
 dialogue	頂戴	257	1	143	key	45.39	4.828	no types	0	0
 dialogue	頃	428	20	289	key	18.56	1.242	no types	0	0
 dialogue	順調	76	0	57	key	15.93	4.07	no types	0	0
@@ -3374,7 +3373,7 @@ move	がく	36	13	23	key	266.67	7.927	not	0	0
 move	ぐんと	39	41	23	key	240.07	6.385	not	0	1
 move	ごと	6	50	4	key	16.84	3.398	cannot	0	1
 move	させる	35	679	24	key	50.12	2.179	not	0	1
-move	せる	269	5343	171	key	375.68	2.145	not	0	1
+move	せる	269	5343	171	key	375.67	2.145	not	0	1
 move	など	54	849	35	key	94.91	2.482	not	0	1
 move	ねばねば	6	20	3	key	26.21	4.72	cannot	0	0
 move	ばら蒔く	7	33	6	key	26.47	4.22	cannot	0	0
@@ -3383,11 +3382,11 @@ move	ぶつける	23	103	21	key	88.98	4.294	cannot	0	0
 move	ぶん回す	3	4	2	key	17.45	6.042	cannot	0	0
 move	ほど	44	1135	28	key	44.85	1.768	not	0	1
 move	ぼんぐり	7	78	7	key	16.22	2.979	cannot	0	0
-move	を	2633	77664	853	key	2211.05	1.575	not	0	1
+move	を	2633	77664	853	key	2211.03	1.575	not	0	1
 move	キス	12	9	3	key	79.21	6.872	cannot	0	0
 move	キック	15	47	9	key	67.07	4.809	cannot	0	0
 move	タイプ	54	806	21	key	99.37	2.557	not	0	0
-move	ターン	201	272	110	key	1164.95	6.021	not	0	0
+move	ターン	201	272	110	key	1164.94	6.021	not	0	0
 move	ダイマックス	10	157	10	key	17.6	2.484	cannot	0	0
 move	ダメージ	254	387	167	key	1427.38	5.85	not	0	0
 move	ダークオーラ	15	1	15	key	127.15	10.364	cannot	0	0
@@ -3405,7 +3404,7 @@ move	上げる	154	3477	81	key	185.97	1.96	not	0	0
 move	下がる	39	147	29	key	162.29	4.543	not	0	0
 move	下げる	192	106	102	key	1337.5	7.314	not	0	0
 move	不思議	35	912	24	key	35.19	1.754	not	0	0
-move	与える	157	414	121	key	746.68	5.058	not	0	0
+move	与える	157	414	121	key	746.67	5.058	not	0	0
 move	交代	24	140	18	key	82.0	3.913	cannot	0	0
 move	仕掛ける	11	77	7	key	34.15	3.65	cannot	0	0
 move	仕舞う	75	2383	59	key	55.87	1.467	not	0	0
@@ -3419,7 +3418,7 @@ move	倍	61	348	48	key	210.74	3.945	not	0	0
 move	倒れる	8	100	8	key	17.02	2.813	cannot	0	0
 move	元	28	497	21	key	43.9	2.307	not	0	0
 move	先制	7	6	6	key	45.01	6.68	cannot	0	0
-move	先制攻撃	20	12	15	key	137.42	7.194	cannot	0	0
+move	先制攻撃	20	12	15	key	137.41	7.194	cannot	0	0
 move	光	31	517	18	key	51.61	2.397	not	0	0
 move	光線	13	13	10	key	80.91	6.457	cannot	0	0
 move	入れ替える	16	94	9	key	54.47	3.903	cannot	0	0
@@ -3454,7 +3453,7 @@ move	吸い取る	13	88	9	key	41.1	3.698	cannot	0	0
 move	吹き付ける	12	9	9	key	79.21	6.872	cannot	0	0
 move	吹き掛ける	13	10	6	key	85.4	6.836	cannot	0	0
 move	吹き荒れる	4	6	3	key	22.57	5.872	cannot	0	0
-move	吹き飛ばす	9	94	4	key	21.83	3.073	cannot	0	0
+move	吹き飛ばす	9	94	4	key	21.83	3.072	cannot	0	0
 move	周り	24	502	22	key	31.67	2.071	cannot	0	0
 move	味方	51	123	34	key	249.96	5.187	not	0	0
 move	命中	36	62	33	key	195.6	5.673	not	0	0
@@ -3477,10 +3476,10 @@ move	変化	26	270	19	key	63.32	3.081	not	0	0
 move	外れる	11	57	10	key	39.81	4.084	cannot	0	0
 move	大きい	29	806	24	key	26.63	1.661	not	0	0
 move	大きな	50	826	40	key	83.98	2.411	not	0	0
-move	失敗	43	217	34	key	157.59	4.122	not	0	0
+move	失敗	43	217	34	key	157.58	4.122	not	0	0
 move	威力	134	433	91	key	592.25	4.765	not	0	0
 move	守り	25	97	25	key	102.81	4.501	cannot	0	0
-move	少し	56	1258	51	key	68.04	1.968	not	0	0
+move	少し	56	1258	51	key	68.03	1.968	not	0	0
 move	少ない	14	236	8	key	23.07	2.382	cannot	0	0
 move	尖る	17	59	10	key	73.1	4.662	cannot	0	0
 move	岩	26	672	12	key	26.43	1.765	cannot	0	0
@@ -3491,7 +3490,7 @@ move	巻き込む	6	58	4	key	15.33	3.184	cannot	0	0
 move	度	20	405	12	key	27.35	2.117	cannot	0	0
 move	引っ掻く	6	20	3	key	26.21	4.72	cannot	0	0
 move	引っ込める	6	18	2	key	27.26	4.872	cannot	0	0
-move	弱める	13	8	8	key	88.94	7.158	cannot	0	0
+move	弱める	13	8	8	key	88.93	7.158	cannot	0	0
 move	強力	9	138	9	key	16.18	2.519	cannot	0	0
 move	強烈	9	64	7	key	27.7	3.627	cannot	0	0
 move	当たる	123	448	76	key	518.94	4.592	not	0	0
@@ -3507,7 +3506,7 @@ move	思念	4	2	2	key	28.3	7.457	cannot	0	0
 move	急激	3	3	2	key	18.67	6.457	cannot	0	0
 move	怯える	9	49	3	key	31.81	4.012	cannot	0	0
 move	怯む	62	65	34	key	381.88	6.389	not	0	0
-move	恐ろしい	12	173	7	key	22.75	2.608	cannot	0	0
+move	恐ろしい	12	173	7	key	22.75	2.607	cannot	0	0
 move	成功率	4	2	4	key	28.3	7.457	cannot	0	0
 move	戦闘	36	159	26	key	140.12	4.314	not	0	0
 move	戦闘不能	7	0	7	key	62.82	10.265	cannot	0	0
@@ -3526,7 +3525,7 @@ move	控え	10	11	7	key	60.93	6.32	cannot	0	0
 move	揺らす	6	47	3	key	17.47	3.488	cannot	0	0
 move	撒き散らす	9	43	5	key	33.82	4.201	cannot	0	0
 move	攻め	15	11	15	key	99.44	6.905	cannot	0	0
-move	攻撃	926	1023	484	key	5636.18	6.313	not	0	0
+move	攻撃	926	1023	484	key	5636.17	6.313	not	0	0
 move	攻撃力	13	55	13	key	51.55	4.376	cannot	0	0
 move	放つ	31	251	24	key	88.53	3.44	not	0	0
 move	放出	8	24	8	key	36.35	4.872	cannot	0	0
@@ -3535,13 +3534,13 @@ move	数回	3	1	3	key	22.45	8.042	cannot	0	0
 move	敵	220	549	188	key	1066.08	5.138	not	0	0
 move	日本晴れ	5	2	5	key	36.54	7.779	cannot	0	0
 move	早い	36	1088	22	key	29.1	1.54	not	0	0
-move	易い	69	828	50	key	151.45	2.872	not	0	1
+move	易い	69	828	50	key	151.44	2.872	not	0	1
 move	暗示	5	7	3	key	28.73	5.972	cannot	0	0
 move	暗黒	4	6	2	key	22.57	5.872	cannot	0	0
 move	暫く	17	317	16	key	25.37	2.236	cannot	0	0
 move	暴れる	10	171	4	key	16.26	2.361	cannot	0	0
 move	最大	43	133	28	key	193.19	4.828	not	0	0
-move	最後	19	568	10	key	15.63	1.555	cannot	0	0
+move	最後	19	568	10	key	15.62	1.555	cannot	0	0
 move	棍棒	2	0	2	key	17.95	8.457	cannot	0	0
 move	植え付ける	4	4	2	key	24.9	6.457	cannot	0	0
 move	次	45	1583	26	key	27.96	1.321	not	0	0
@@ -3570,7 +3569,7 @@ move	激しい	35	275	28	key	101.74	3.483	not	0	0
 move	瀕死	34	86	19	key	164.01	5.118	not	0	0
 move	火傷	54	98	30	key	289.03	5.597	not	0	0
 move	炎	41	671	30	key	69.47	2.425	not	0	0
-move	為る	1532	54092	701	key	945.35	1.315	not	0	0
+move	為る	1532	54092	701	key	945.34	1.315	not	0	0
 move	無数	12	13	11	key	73.37	6.342	cannot	0	0
 move	無視	20	59	17	key	91.42	4.896	cannot	0	0
 move	燃え滾る	4	6	3	key	22.57	5.872	cannot	0	0
@@ -3580,7 +3579,7 @@ move	物凄い	28	127	15	key	107.72	4.276	not	0	0
 move	物理	11	53	8	key	41.18	4.189	cannot	0	0
 move	特性	28	364	18	key	57.78	2.757	not	0	0
 move	特殊	43	172	34	key	174.61	4.457	not	0	0
-move	状態	255	304	179	key	1524.66	6.204	not	0	0
+move	状態	255	304	179	key	1524.65	6.204	not	0	0
 move	猛毒	7	72	6	key	17.16	3.095	cannot	0	0
 move	率	25	25	10	key	155.61	6.457	cannot	0	0
 move	生やす	4	16	2	key	16.24	4.457	cannot	0	0
@@ -3589,7 +3588,7 @@ move	発射	51	70	30	key	294.52	6.0	not	0	0
 move	目	75	1705	41	key	89.83	1.95	not	0	0
 move	直す	13	283	10	key	16.39	2.013	cannot	0	0
 move	直前	5	14	4	key	23.29	4.972	cannot	0	0
-move	相手	1151	2913	588	key	5551.18	5.118	not	0	0
+move	相手	1151	2913	588	key	5551.17	5.118	not	0	0
 move	真空	3	2	2	key	20.24	7.042	cannot	0	0
 move	眠り	22	105	16	key	82.72	4.202	cannot	0	0
 move	眠気	11	34	8	key	49.43	4.829	cannot	0	0
@@ -3617,7 +3616,7 @@ move	羽毛	5	26	2	key	18.07	4.079	cannot	0	0
 move	翼	9	127	5	key	17.37	2.638	cannot	0	0
 move	胞子	7	42	2	key	23.58	3.872	cannot	0	0
 move	能力	34	378	23	key	78.93	2.982	not	0	0
-move	自分	452	2289	239	key	1653.78	4.117	not	0	0
+move	自分	452	2289	239	key	1653.77	4.117	not	0	0
 move	舞	6	21	4	key	25.72	4.65	cannot	0	0
 move	菱	7	4	3	key	48.49	7.265	cannot	0	0
 move	落とす	17	215	9	key	35.84	2.796	cannot	0	0
@@ -3650,7 +3649,7 @@ move	鎌	11	46	6	key	43.84	4.393	cannot	0	0
 move	閉じ込める	7	62	5	key	18.92	3.31	cannot	0	0
 move	間	146	1199	106	key	413.42	3.419	not	0	0
 move	防ぐ	10	92	8	key	26.39	3.256	cannot	0	0
-move	防御	133	145	75	key	811.98	6.333	not	0	0
+move	防御	133	145	75	key	811.97	6.333	not	0	0
 move	隙	9	145	6	key	15.47	2.447	cannot	0	0
 move	難い	17	220	13	key	35.21	2.763	cannot	0	1
 move	電撃	11	77	10	key	34.15	3.65	cannot	0	0
