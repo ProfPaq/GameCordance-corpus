@@ -25,7 +25,7 @@ def rd(p):
     o = gzip.open(p, 'rt', encoding='utf-8') if p.endswith('.gz') else open(p, encoding='utf-8')
     with o as f: yield from csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE)
 # word forms corrected in the base after the thirteenth build count under the word named here, wherever the general corpus has them
-SINCE = {'en': {'prof': 'professor', 'profs': 'professor'}, 'fr': {'prof': 'professeur', 'profs': 'professeur'}, 'de': {'prof': 'professor'}}
+SINCE = {'en': {'prof': 'professor', 'profs': 'professor', 'capt': 'captain', 'dept': 'department'}, 'fr': {'prof': 'professeur', 'profs': 'professeur', 'capt': 'capitaine'}, 'de': {'prof': 'professor', 'nr': 'nummer', 'kapt': 'kapitän'}}
 def theirs(L):
     """spellings that the general corpus divides by the sentence: the base's lists, which it has in tools/keyness/ since the twelfth build"""
     return TF.FORMS[L] | {'en': {'rose'}, 'fr': {'aura', 'auras', 'blanche', 'blanches', 'donna'}, 'de': {'weiß', 'weiss', 'krieg'}}[L]
