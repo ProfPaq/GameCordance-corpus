@@ -34,6 +34,7 @@ import os, sys, gzip, pickle, collections, csv, json, time
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import runs as R
+import shared
 from runs import key1, lockv
 C = R.C
 LANGS = ('ja', 'en', 'fr', 'de'); TL = ('en', 'fr', 'de')
@@ -111,7 +112,7 @@ def _partial_parts(g, part, L):
 gi_of = {g: i for i, g in enumerate(GAMES)}
 class Tester:
     def __init__(self, X):
-        self.X = R.Lang(X); self.refs = {}; self.kref = {}
+        self.shared = shared.Shared(X); self.X = R.Lang(X); self.refs = {}; self.kref = {}
     def k3ref(self, g):
         if g not in self.refs: self.refs[g] = (self.X.k3_ref(g), [h for h in self.X.L3M if h != g and h not in R.FAMILY.get(g, ())])
         return self.refs[g]
@@ -132,9 +133,7 @@ class Tester:
             gc = sum(X.gcrate(w) for w in W) * R.NREF / 1e6 + self.scaled(per, 'gc')
             o = sum(X.O[w] for w in W) + self.scaled(per, 'o')
             k1 = key1(f, X.N, gc, R.NREF, len(us)); k2 = key1(f, X.N, o, X.NO, len(us))
-            names = sorted(X.L3M)
-            row = [sum(X.G[g][w] for w in W) + sum(n for (gi, k, ty), n in c.items() if k in R.STORY and GAMES[gi] == g) for g in names]
-            l3 = str(lockv([row], [sum(X.L3M[g].values()) for g in names])[0])
+            l3 = self.shared.results([list(W)])[0][0]                  # (12-29) shared.py; on the words counted in full
             pile = ('franchise lockword' if l3 == 'locked' else 'franchise keyword' if 'key' in (k1, k2)
                     else 'rare' if (k1, k2, l3) == ('cannot', 'cannot', 'cannot') else 'ordinary')
             return pile != 'rare', f'{pile} (K1 {k1}, K2 {k2}, L3 {l3})', f

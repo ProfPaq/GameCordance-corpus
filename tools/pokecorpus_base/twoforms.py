@@ -57,7 +57,7 @@ with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'inputs', 'tw
     for _r in csv.DictReader(_f, delimiter='\t'): TABLE[_r['language']][_r['form']] = (_r['counts_as'], _r['noun'], _r['rule'])
 EN = {'left': 'leave', 'means': 'mean', 'remains': 'remain', 'lives': 'live', 'leaves': 'leave'}      # as a verb
 EN_NOUN = {'left': 'left', 'means': 'means', 'remains': 'remains', 'lives': 'life', 'leaves': 'leaf'}
-EN2 = frozenset('thought building bit shot bound lay stranger wound bore dove halves glasses'.split())       # words beside: _en2
+EN2 = frozenset('thought building bit shot bound lay stranger wound bore dove halves glasses dex'.split())       # words beside: _en2
 FORMS = {'en': frozenset(EN) | EN2 | CR.FORMS['en'], 'fr': frozenset(TABLE['fr']) | frozenset(FR.FORMS) | frozenset(FR.RARE) | {'est', 'été'} | CR.FORMS['fr'], 'de': frozenset(TABLE['de']) | GR.FORMS | CR.FORMS['de']}
 SHOWS = {'left': (r'\bgauches?\b', r'\b[Ll]ink(?:s|e|en|er|es)?\b|\b[Ll]inkshänd', r'左|ひだり'),
          'lives': (r'\bvies?\b', r'\bLebens?\b', r'命|人生|いのち|じんせい'),
@@ -91,6 +91,8 @@ LIE_AFTER = _s('in on at beneath under dormant sleeping ahead before within hidd
 LAY_BEFORE = _s('to will can could would may might must should shall do does did don didn doesn t not i you we they and ll d let')
 def _en2(raw, p2, p, n, n2):
     """thought, building, shot ...: the dictionary form the words beside show"""
+    if raw == 'dex':                                                   # (12-29) the Pokédex by its short name; not Pokopia's Habitat Dex, Sleep's Style Dex, a card dex
+        return 'dex' if p in ('style', 'habitat', 'curry', 'card', 'emblem', 'potato') or not p and n not in ('no', 'navigation', 'rewards') else 'pokédex'
     if raw == 'thought': return 'thought' if p in THOUGHT_BEFORE and not (p in ('that', 'who', 'one', 'first', 'last', 'very') and n in ('it', 'i', 'he', 'she', 'you', 'they', 'we', 'the', 'that', 'of') and p2 not in EN_DET) else 'think'
     if raw == 'building':
         if n in EN_OBJ | {'up'} and p not in EN_DET - {'s'}: return 'build'

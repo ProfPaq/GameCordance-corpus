@@ -10,6 +10,7 @@ Prints a report; writes <BUILD>/steps35/check35.json."""
 import os, sys, gzip, pickle, collections, csv, json, math, random
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import runs as R
+import shared
 from scipy.stats import beta as _beta
 OUT = R.C.p('steps35'); random.seed(1226)
 def g2(f1, n1, f2, n2):
@@ -37,6 +38,27 @@ def lockword(w, members):
         lo, hi = rr_ci(members[m][w], tot, ntok[m], N)
         if lo <= 0 or hi == math.inf or math.log2(lo) < -0.5 or math.log2(hi) > 0.5: return 'not'
     return 'locked'
+PIECES = {}
+def pieces(L):
+    """the pieces of shared.py, cut again here"""
+    if L not in PIECES:
+        d = pickle.load(gzip.open(os.path.join(OUT, f'corpus_{L}.pkl.gz'))); text = {}; had = set()
+        for uid, gi, k, u, s, ty, ws, kept in d['recs']:
+            g = d['games'][gi]; m = shared.FAM.get(g, g)
+            if g in shared.OUT_ or k not in R.STORY or (m, tuple(ws)) in had: continue
+            had.add((m, tuple(ws))); text.setdefault(m, []).extend(ws)
+        PIECES[L] = {m: [set(t[i:i + 200]) for i in range(0, len(t) - 199, 200)] for m, t in text.items()}
+    return PIECES[L]
+def shared_word(w, L):
+    ws = {'battle', 'fight'} if L == 'en' and w in ('battle', 'fight') else {w}
+    P = pieces(L); n = {m: len(p) for m, p in P.items()}; x = {m: sum(1 for s in p if ws & s) for m, p in P.items()}
+    rate = lambda a, b: -math.log(1 - (a + .5) / (b + 1))
+    def lower(a, b, ref):
+        p = (a + .5) / (b + 1); l = rate(a, b); return math.log2(l / ref) + 1.96 * math.sqrt(p / ((1 - p) * b)) / l / math.log(2) < -.5
+    def judged(ref): return sum(lower((1 - math.exp(-ref / 4)) * n[m], n[m], ref) for m in P) >= len(P) / 2
+    if not judged(rate(sum(x.values()), sum(n.values()))): return 'cannot'
+    r = sorted(rate(x[m], n[m]) for m in P); h = len(r) // 2; mid = r[h] if len(r) % 2 else (r[h - 1] + r[h]) / 2
+    return 'locked' if judged(mid) and all(x.values()) and sum(lower(x[m], n[m], mid) for m in P) <= 2 else 'not'
 REP = {}
 for L in ('ja', 'en', 'fr', 'de'):
     X = R.Lang(L); rep = collections.Counter(); bad = []
@@ -57,9 +79,9 @@ for L in ('ja', 'en', 'fr', 'de'):
         rep['arithmetic rows checked'] += 1
         if (k1, k2, p, f, u) != (r['K1'], r['K2'], r['pile'], int(r['count']), int(r['users'])): bad.append((w, (k1, k2, p, f, u), (r['K1'], r['K2'], r['pile'], r['count'], r['users'])))
     # 2. lockwords
-    for r in random.sample(rows, min(300, len(rows))):
+    for r in random.sample(rows, min(300, len(rows))) + [r for r in rows if r['L3'] != 'cannot']:
         rep['L3 rows checked'] += 1
-        s = lockword(r['word'], {g: c for g, c in X.L3M.items()})
+        s = shared_word(r['word'], L)
         if s != r['L3']: bad.append(('L3', r['word'], s, r['L3']))
     rep['mismatches'] = len(bad)
     REP[L] = {'counts': dict(rep), 'mismatches': bad[:20]}

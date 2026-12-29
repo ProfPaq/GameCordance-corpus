@@ -3,7 +3,7 @@
 The general corpus (branch general-corpus, thirteenth build, commit b9fb778) files its words by the base's dictionary forms and decides spellings
 with two dictionary forms with the base's own rules (twoforms.py, french_readings.py, german_readings.py, content_readings.py of 4d73a73), so every word form stays where it
 has it. Left to do here:
-- Word forms that the base has corrected since (SINCE; none at present) go to the base's word, exactly.
+- Word forms that the base has corrected since (SINCE; 12-29: Prof. under Professor) go to the base's word, exactly.
 - A few spellings that the base decides by the English line of the message, which the general corpus does not have (nouvelles: news, or new; élevé;
   copieuse; geschickt), are divided in the same shares as in the games (_split.pkl). That is an estimate.
 - Function words that are ordinary words in some lines (mine, will, son, Gene: ../content_readings.py) have rows of their own there since the thirteenth
@@ -25,7 +25,7 @@ def rd(p):
     o = gzip.open(p, 'rt', encoding='utf-8') if p.endswith('.gz') else open(p, encoding='utf-8')
     with o as f: yield from csv.DictReader(f, delimiter='\t', quoting=csv.QUOTE_NONE)
 # word forms corrected in the base after the thirteenth build count under the word named here, wherever the general corpus has them
-SINCE = {'en': {}, 'fr': {}, 'de': {}}
+SINCE = {'en': {'prof': 'professor', 'profs': 'professor'}, 'fr': {'prof': 'professeur', 'profs': 'professeur'}, 'de': {'prof': 'professor'}}
 def theirs(L):
     """spellings that the general corpus divides by the sentence: the base's lists, which it has in tools/keyness/ since the twelfth build"""
     return TF.FORMS[L] | {'en': {'rose'}, 'fr': {'aura', 'auras', 'blanche', 'blanches', 'donna'}, 'de': {'weiß', 'weiss', 'krieg'}}[L]
