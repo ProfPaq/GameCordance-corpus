@@ -4,7 +4,7 @@ import numpy as np
 from scipy.stats import beta
 sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 import runs as R
-OUT_=set('Sleep Stadium Ranch DreamRadar TCGPocket Box UNITE Colosseum XD BattleRevolution Stadium2 Pokopia LegendsArceus HOME Bank Champions'.split())
+OUT_=set('Sleep Stadium Ranch DreamRadar TCGPocket Box UNITE Colosseum XD BattleRevolution Stadium2 Pokopia LegendsArceus LegendsZA HOME Bank Champions'.split())
 B=os.environ['BASE_BUILD']+'/steps35/'
 def load(L): return pickle.load(gzip.open(B+f'corpus_{L}.pkl.gz'))
 def share(d):
