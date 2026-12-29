@@ -53,6 +53,24 @@ for r in csv.DictReader(open(S + 'trial_step8_games.tsv', encoding='utf-8'), del
     k = (r['language'], r['ja_word'], r['member'], r['translation']); us = r['messages'].split(); us = [us[0]] + ([us[len(us) // 2]] if len(us) > 1 else []); used |= {k} & set(READ)
     T3.append([LN[r['language']], r['ja_word'], rom(r['ja_word']), re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', r['member']), nm(r['translation']), int(r['lines_there']), int(r['ja_lines_there']), None, float(r['share_elsewhere']), nm(r['usual_translation']), float(r['usual_share_elsewhere']), *READ.get(k, ('', '')), *(pair(r['language'], us) + ['', ''])[:4]])
 print('read notes without row', set(READ) - used)
+# groups: the wording choices under their Japanese word, with the usual translation (trial_step8_partners.tsv) and what each game family uses
+HD = os.path.dirname(os.path.abspath(__file__)); CH = collections.defaultdict(lambda: collections.defaultdict(list)); G4 = []; REC = []
+for (L, w, m, t), (c, n) in READ.items():
+    if c == 'Wording': CH[w, L][t].append(m)
+PA = {(r['ja_word'], r['language']): r['usual'].split() for r in csv.DictReader(open(HD + '/trial_step8_partners.tsv', encoding='utf-8'), delimiter='\t')}
+assert set(PA) == set(CH), set(PA) ^ set(CH)
+MEM = ['RedBlue', 'GoldSilver', 'RubySapphire', 'FireRedLeafGreen', 'DiamondPearl', 'HeartGoldSoulSilver', 'BlackWhite', 'Black2White2', 'XY', 'OmegaRubyAlphaSapphire', 'SunMoon', 'LetsGoPikachuLetsGoEevee', 'SwordShield', 'ScarletViolet']
+sp = lambda m: re.sub(r'(?<=[a-z])(?=[A-Z])', ' ', m).replace('Lets Go Pikachu Lets Go Eevee', "Let's Go")
+for (w, L) in sorted(CH, key=lambda k: (rom(k[0]), k[1])):
+    ts = PA[w, L] + [t for t in CH[w, L] if t not in PA[w, L]]; R_ = D['ren'][L][w]
+    for t in ts:
+        for m in MEM:
+            us = [u for u, z in D['ex'][L].get((w, m), []) if t in z]
+            if us: REC.append([w, rom(w), L, t, m, len(us), R_[m]['#'], ' '.join(us)])
+    G4.append([w, rom(w), LN[L], ', '.join(map(nm, PA[w, L])), '; '.join(f"{nm(t)} ({', '.join(map(sp, ms))})" for t, ms in CH[w, L].items()), *[(', '.join(f'{nm(t)} {R_[m][t]}' for t in sorted(ts, key=lambda t: -R_[m].get(t, 0)) if R_[m].get(t)) or '–') + f" (of {R_[m]['#']})" if m in R_ else '' for m in MEM]])
+with open(S + 'trial_step8_groups.tsv', 'w', encoding='utf-8', newline='') as fh:
+    q = csv.writer(fh, delimiter='\t', lineterminator='\n'); q.writerow('ja_word romaji language translation member lines ja_lines messages'.split()); q.writerows(REC)
+print('groups', len(G4), 'words', len({r[0] for r in G4}), 'records', len(REC))
 F = Font(name='Arial', size=10); H = Font(name='Arial', size=10, bold=True, color='FFFFFF'); FI = PatternFill('solid', fgColor='3B4A6B'); wb = Workbook(); wb.remove(wb.active)
 def sheet(name, head, rows, wid, pct=()):
     ws = wb.create_sheet(name); ws.append(head)
@@ -67,10 +85,12 @@ ws = sheet('How to read', ['Step 8 trial: the shared words of the franchise comp
  'A word is "shared" in a translation when one of its translations passes the same test in that language.',
  'Percentages: the share of the Japanese lines with the word in which that translation stands for it. A line can count for several translations.',
  'Sheet "Shared words": one row per Japanese word, with its result and translations in English, French and German.',
+ 'Sheet "Wording groups": the translations that count as one meaning under a Japanese word. Per game family: the number of lines with each translation, and in brackets all lines with the Japanese word. A translation belongs to the group only where it translates that Japanese word.',
  'Sheet "Not shared": one row per word and language where no single translation is shared, with the cause and example lines.',
  'Sheet "One game differs": a game family gives the word a translation the others rarely use (at least 5 lines, a quarter of its lines there, three times the share elsewhere).',
  'Column "Cause": given by Claude after reading example lines of every row. "Wording" means the translators chose another word for the same thing; the other causes are not a choice of wording.')], [120])
 sheet('Shared words', ['Japanese', 'Romaji', 'Languages sharing it', 'English', 'English translations', 'French', 'French translations', 'German', 'German translations'], T1, [14, 16, 11, 14, 40, 14, 40, 14, 40])
+sheet('Wording groups', ['Japanese', 'Romaji', 'Language', 'Usual translations', 'Wording choice (games)', *map(sp, MEM)], G4, [12, 16, 10, 24, 34] + [18] * 14)
 sheet('Not shared', ['Language', 'Japanese', 'Romaji', 'Result', 'Cause', 'Translations', 'Translation 1', 'Japanese line 1', 'Translated line 1', 'Translation 2', 'Japanese line 2', 'Translated line 2'], T2, [10, 12, 14, 15, 34, 40, 14, 42, 48, 14, 42, 48])
 ws = sheet('One game differs', ['Language', 'Japanese', 'Romaji', 'Games', 'Translation there', 'Lines there', 'Japanese lines there', 'Share there', 'Share elsewhere', 'Usual translation', 'Usual share elsewhere', 'Cause', 'Note', 'Japanese line 1', 'Translated line 1', 'Japanese line 2', 'Translated line 2'], T3, [10, 12, 14, 18, 16, 8, 10, 8, 10, 14, 10, 26, 26, 42, 48, 42, 48])
 for i in range(2, ws.max_row + 1):
