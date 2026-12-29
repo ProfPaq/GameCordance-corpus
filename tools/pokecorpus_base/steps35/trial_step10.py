@@ -12,7 +12,7 @@ X = {L: R.Lang(L) for L in ('ja',) + TL}; S3 = {L: {r['word']: r for r in csv.Di
 M = pickle.load(gzip.open(os.path.join(OUT, 'mirrors.pkl.gz')))['PAIR']
 SUBJ = [('技', 'waza', 'move, technique', 'move is the English term; half the uses of move stand for it'),
         ('特性', 'tokusei', 'characteristic; Ability', 'Ability is the English term'),
-        ('能力', 'nouryoku', 'ability; stat', 'stat is the English term'),
+        ('能力', 'nouryoku', 'ability, power', 'ordinary word with one game-term sense (stat)'),
         ('レポート', 'repooto', 'report', 'the translations say save where the Japanese says write a report'),
         ('育てる', 'sodateru', 'raise', 'German trainieren and French entraîner (train) beside aufziehen and élever (raise)'),
         ('特殊', 'tokushu', 'special', 'French spécial as a game term'),
