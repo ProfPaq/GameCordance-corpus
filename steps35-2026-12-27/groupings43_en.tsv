@@ -110,10 +110,10 @@ item category	Effort training	speed	7	4.369	2.19e-09	8	spread	core
 item category	Effort training	battle	7	3.613	3.98e-08	4	cannot tell	core
 item category	Effort training	allow	7	3.175	1.83e-07	3	cannot tell	core
 item category	Effort training	stat	7	2.385	1.00e-05	4	cannot tell	neither
-item category	Event items	board	3	7.084	9.18e-06	5	cannot tell	core
-item category	Event items	island	4	5.259	1.62e-05	9	cannot tell	core
-item category	Event items	ship	3	4.344	6.18e-04	5	cannot tell	core
-item category	Event items	ticket	3	4.264	9.52e-04	7	cannot tell	common
+item category	Event items	board	3	7.08	1.60e-05	5	cannot tell	core
+item category	Event items	island	4	5.16	1.96e-05	9	cannot tell	core
+item category	Event items	ship	3	4.341	7.10e-04	5	cannot tell	core
+item category	Event items	ticket	3	4.33	9.52e-04	7	cannot tell	common
 item category	Evolution	certain	32	3.97	1.56e-32	28	spread	core
 item category	Evolution	peculiar	21	6.281	3.60e-27	14	spread	common
 item category	Evolution	evolve	21	6.156	9.07e-26	18	spread	common
@@ -276,8 +276,8 @@ item category	Picnic	design	13	4.313	2.05e-10	8	spread	core
 item category	Picnic	popular	14	4.608	2.89e-10	8	spread	core
 item category	Picnic	dish	13	3.905	1.13e-09	5	spread	common
 item category	Picnic	table	5	6.75	9.66e-07	5	spread	core
-item category	Picnic	mood	6	inf	3.57e-06	3	spread	common
 item category	Picnic	plenty	6	inf	3.57e-06	3	spread	common
+item category	Picnic	mood	6	inf	3.57e-06	3	spread	common
 item category	Picnic	light	10	2.948	4.01e-06	6	spread	core
 item category	Picnic	fabric	3	inf	4.60e-06	3	spread	common
 item category	Picnic	plaid	3	inf	4.60e-06	3	spread	neither
@@ -314,15 +314,16 @@ item category	Plot advancement	legend	6	5.468	1.81e-06	4	cannot tell	common
 item category	Plot advancement	harvest	7	4.56	3.36e-06	6	cannot tell	common
 item category	Plot advancement	team	7	4.835	3.59e-06	8	cannot tell	common
 item category	Plot advancement	hoenn	3	inf	2.35e-05	2	cannot tell	absent
-item category	Plot advancement	clue	4	inf	8.46e-05	3	cannot tell	common
 item category	Plot advancement	peony	4	inf	8.46e-05	3	cannot tell	cannot tell
+item category	Plot advancement	clue	4	inf	8.46e-05	3	cannot tell	common
 item category	Plot advancement	region	7	2.787	1.20e-04	6	cannot tell	core
 item category	Plot advancement	tone	3	inf	2.04e-04	3	cannot tell	core
 item category	Plot advancement	galactic	3	inf	4.42e-04	3	cannot tell	neither
 item category	Plot advancement	unlock	3	inf	4.72e-04	2	cannot tell	common
+item category	Plot advancement	professor	4	5.126	6.01e-04	5	cannot tell	core
 item category	Plot advancement	steed	4	4.847	7.15e-04	3	cannot tell	neither
-item category	Plot advancement	silph	3	6.248	8.11e-04	5	cannot tell	absent
 item category	Plot advancement	co	3	6.248	8.11e-04	5	cannot tell	core
+item category	Plot advancement	silph	3	6.248	8.11e-04	5	cannot tell	absent
 item category	Plot advancement	belong	4	5.106	8.51e-04	4	cannot tell	core
 item category	Plot advancement	shiny	3	3.945	8.59e-04	2	cannot tell	common
 item category	Plot advancement	devon	4	5.193	9.88e-04	6	cannot tell	common
@@ -453,8 +454,8 @@ item category	Unused	power	23	2.263	3.03e-09	17	not spread	core
 item category	Unused	mina	7	inf	3.28e-09	2	cannot tell	neither
 item category	Unused	petal	8	5.134	5.19e-09	3	cannot tell	neither
 item category	Unused	separate	4	inf	2.79e-04	3	cannot tell	core
-item category	Unused	mt	3	7.513	5.89e-04	3	cannot tell	neither
 item category	Unused	chimney	3	7.513	5.89e-04	3	cannot tell	neither
+item category	Unused	mt	3	7.513	5.89e-04	3	cannot tell	neither
 item category	Unused	turbo	3	3.588	9.25e-04	3	cannot tell	neither
 item category	Vitamins	increase	36	5.266	2.99e-38	6	cannot tell	core
 item category	Vitamins	candy	25	9.025	1.68e-30	7	cannot tell	common
@@ -467,9 +468,9 @@ item category	Vitamins	stat	33	2.435	1.99e-18	8	cannot tell	neither
 item category	Vitamins	pokémon	48	1.196	2.57e-17	41	spread	neither
 item category	Vitamins	level	15	5.58	2.37e-15	7	cannot tell	core
 item category	Vitamins	consume	13	5.025	8.97e-14	5	cannot tell	core
-item category	Vitamins	dough	7	inf	6.75e-12	2	cannot tell	common
-item category	Vitamins	knead	7	inf	6.75e-12	2	cannot tell	neither
 item category	Vitamins	mochi	7	inf	6.75e-12	2	cannot tell	absent
+item category	Vitamins	knead	7	inf	6.75e-12	2	cannot tell	neither
+item category	Vitamins	dough	7	inf	6.75e-12	2	cannot tell	common
 item category	Vitamins	nutritious	6	7.037	8.81e-09	4	cannot tell	neither
 item category	Vitamins	slightly	7	3.673	1.14e-05	5	cannot tell	core
 item category	Vitamins	hp	7	2.999	6.61e-05	10	cannot tell	neither
@@ -591,8 +592,8 @@ item pocket	Key Items	chance	7	2.897	3.47e-04	8	cannot tell	core
 item pocket	Key Items	require	9	5.903	4.17e-04	12	cannot tell	core
 item pocket	Key Items	steed	6	inf	4.35e-04	5	cannot tell	neither
 item pocket	Key Items	signal	3	inf	4.36e-04	6	cannot tell	core
-item pocket	Key Items	mt	4	inf	5.94e-04	5	cannot tell	neither
 item pocket	Key Items	chimney	4	inf	5.94e-04	4	cannot tell	neither
+item pocket	Key Items	mt	4	inf	5.94e-04	5	cannot tell	neither
 item pocket	Key Items	storage	4	inf	8.33e-04	4	cannot tell	common
 item pocket	Key Items	shiny	4	3.306	9.17e-04	6	cannot tell	common
 item pocket	Mail	print	28	inf	3.10e-37	13	spread	core
@@ -621,8 +622,8 @@ item pocket	Medicine	restore	22	4.316	9.53e-16	72	spread	core
 item pocket	Medicine	pack	25	3.873	4.77e-15	7	cannot tell	core
 item pocket	Medicine	base	19	3.063	2.44e-14	10	cannot tell	core
 item pocket	Medicine	mint	21	8.667	4.11e-13	5	cannot tell	common
-item pocket	Medicine	knead	7	inf	6.75e-12	2	cannot tell	neither
 item pocket	Medicine	mochi	7	inf	6.75e-12	2	cannot tell	absent
+item pocket	Medicine	knead	7	inf	6.75e-12	2	cannot tell	neither
 item pocket	Medicine	injure	11	10.288	6.00e-10	10	cannot tell	core
 item pocket	Medicine	heal	13	5.214	9.11e-10	31	spread	common
 item pocket	Medicine	nutritious	7	7.217	1.25e-09	8	cannot tell	neither

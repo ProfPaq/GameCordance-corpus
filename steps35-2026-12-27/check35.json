@@ -6,19 +6,19 @@
    "tokens of the table words": 1177964,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
-   "L3 rows checked": 300,
+   "L3 rows checked": 983,
    "mismatches": 0
   },
   "mismatches": []
  },
  "en": {
   "counts": {
-   "words in step3 table": 17564,
-   "tokens counted (N)": 3126131,
-   "tokens of the table words": 1294080,
+   "words in step3 table": 17563,
+   "tokens counted (N)": 3126009,
+   "tokens of the table words": 1294025,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
-   "L3 rows checked": 300,
+   "L3 rows checked": 1042,
    "mismatches": 0
   },
   "mismatches": [],
@@ -214,24 +214,24 @@
  },
  "fr": {
   "counts": {
-   "words in step3 table": 19610,
-   "tokens counted (N)": 3226098,
-   "tokens of the table words": 1310858,
+   "words in step3 table": 19608,
+   "tokens counted (N)": 3225908,
+   "tokens of the table words": 1310765,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
-   "L3 rows checked": 300,
+   "L3 rows checked": 1103,
    "mismatches": 0
   },
   "mismatches": []
  },
  "de": {
   "counts": {
-   "words in step3 table": 39587,
-   "tokens counted (N)": 3024400,
-   "tokens of the table words": 1284244,
+   "words in step3 table": 39585,
+   "tokens counted (N)": 3024308,
+   "tokens of the table words": 1284189,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
-   "L3 rows checked": 300,
+   "L3 rows checked": 1023,
    "mismatches": 0
   },
   "mismatches": [],
@@ -427,32 +427,32 @@
  },
  "reprint examples (en)": [
   [
-   "sv.iteminfo.ITEMINFO_2429",
-   "a set of chair that be ideal for picnic their design be inspire by the striped tablecloth〈item〉",
-   "sv.iteminfo.ITEMINFO_2418",
-   "a set of chair that be ideal for picnic their design be inspire by the academy tablecloth〈item〉",
-   0.93
+   "sv.iteminfo.ITEMINFO_2528",
+   "a snack make from ingredient favor by the legendary pokémon lugia〈pokémon〉",
+   "sv.iteminfo.ITEMINFO_2522",
+   "a snack make from ingredient favor by the legendary pokémon articuno〈pokémon〉",
+   0.91
   ],
   [
-   "sv.bunpu_comment_dlc2_B.BUNPU_COMMENT_DLC2_B_128_000_01",
-   "live in the savanna biome",
+   "sv.bunpu_comment_dlc2_B.BUNPU_COMMENT_DLC2_B_289_000_01",
+   "live in the coastal biome",
    "sv.bunpu_comment_dlc2_A.BUNPU_COMMENT_DLC2_A_037_001_01",
    "live in the polar biome",
    0.8
   ],
   [
-   "za.iteminfo.ITEMINFO_088",
-   "a rather small pearl that have a nice silvery sheen to it it can be sell at a low price to shop",
-   "xy.common.99.88",
-   "a rather small pearl that have a very nice silvery sheen to it it can be sell cheaply to shop",
-   0.83
+   "za.iteminfo.ITEMINFO_119",
+   "a cassette to be hold by genesect〈pokémon〉 it change genesect〈pokémon〉 s techno blast〈move〉 move so it become ice-type〈type〉",
+   "xy.common.99.116",
+   "a cassette to be hold by genesect〈pokémon〉 it change genesect〈pokémon〉 s techno blast〈move〉 move so it become water-type〈type〉",
+   0.93
   ],
   [
-   "za.iteminfo.ITEMINFO_2393",
-   "a flower pick design to evoke a blaze sunset it s part of a line of sky flower pick use a few be guarantee to boost that special picnic spirit",
-   "sv.iteminfo.ITEMINFO_2392",
-   "a flower pick design to evoke a blue sky it s part of a line of sky flower pick use a few be guarantee to boost that special picnic spirit",
-   0.91
+   "za.iteminfo.ITEMINFO_2421",
+   "a set of chair that be ideal for picnic their design be inspire by the leafy tablecloth〈item〉",
+   "sv.iteminfo.ITEMINFO_2418",
+   "a set of chair that be ideal for picnic their design be inspire by the academy tablecloth〈item〉",
+   0.93
   ],
   [
    "dp.286.0",
@@ -462,53 +462,53 @@
    0.82
   ],
   [
-   "home.nx.zukan_comment_violet.ZKN_VIOLET_0053_000",
-   "it have a vicious temperament beware if it raise its tail straight up this be a signal that it be about to pounce and bite",
-   "frlg.common.pokedex_text_fr.gPersianPokedexText",
-   "have a vicious temperament beware if it raise its tail straight up it be a signal that it be about to pounce and bite",
-   0.95
-  ],
-  [
-   "swsh.wazainfo.WAZAINFO_079",
-   "the user scatter a big cloud of sleep induce dust around the target",
-   "dp.587.79",
-   "the user scatter a big cloud of sleep induce dust around the foe",
-   0.92
-  ],
-  [
-   "sm.common.35.174",
-   "a berry to be consume by pokémon use it on a pokémon make it more friendly but lower its base speed",
-   "xy.common.99.169",
-   "a berry to be consume by pokémon use it on a pokémon make it more friendly but lower its base hp",
-   0.94
-  ],
-  [
-   "home.nx.wazainfo_SV.WAZAINFO_SV_538",
-   "the user protect itself by wrap its body in soft cotton drastically boost its defense stat",
-   "bw.common.202.538",
-   "the user protect itself by wrap its body in soft cotton drastically raise the user s defense stat",
+   "home.nx.zukan_comment_violet.ZKN_VIOLET_0205_000",
+   "its entire body be shield by a steel hard shell what lurk inside this shell be a total mystery",
+   "gs.dex_entries_gold.ForretressPokedexEntry",
+   "its entire body be shield by a steel hard shell what lurk inside the armor be a total mystery",
    0.88
   ],
   [
-   "bank.7.680",
-   "one of a variety of mysterious mega-stone have heracross〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
-   "xy.common.99.656",
-   "one variety of the mysterious mega-stone have gengar〈pokémon〉 hold it and this stone will enable it to mega evolution〈term〉 during battle",
-   0.89
+   "swsh.wazainfo.WAZAINFO_109",
+   "the target be expose to a sinister ray that trigger confusion",
+   "frlg.common.move_descriptions.gMoveDescription_ConfuseRay",
+   "the foe be expose to a sinister ray that trigger confusion",
+   0.91
   ],
   [
-   "bdsp.ss_wazainfo.WAZAINFO_260",
-   "flattery be use to confuse the target however this also raise the target s special attack〈term〉 stat",
-   "dp.587.260",
-   "flattery be use to confuse the foe however it also raise the target s special attack〈term〉 stat",
+   "sm.common.35.191",
+   "if hold by a pokémon this berry will lessen the damage take from one supereffective ground-type move〈type〉",
+   "xy.common.99.184",
+   "if hold by a pokémon this berry will lessen the damage take from one supereffective fire-type move〈type〉",
+   0.94
+  ],
+  [
+   "home.nx.wazainfo_SV.WAZAINFO_SV_583",
+   "the user attack by play rough with the target this may also lower the target s attack stat",
+   "xy.common.15.583",
+   "the user play rough with the target and attack it this may also lower the target s attack stat",
    0.87
   ],
   [
-   "usum.common.49.293",
-   "a value set of quick ball〈item〉",
-   "sm.common.45.200",
-   "a value set of poké ball〈item〉",
-   0.8
+   "bank.7.721",
+   "a case that contain mechanical part of some sort make by the devon corporation",
+   "frlg.common.items.gItemDescription_ITEM_DEVON_GOODS",
+   "a package that contain mechanical part of some sort make by the devon corporation",
+   0.93
+  ],
+  [
+   "bdsp.ss_wazainfo.WAZAINFO_278",
+   "the user recycle a hold item that have be use in battle so it can be use again",
+   "dp.343.394",
+   "the user recycle a single use item that have be use in battle so it can be use again",
+   0.94
+  ],
+  [
+   "usum.common.49.315",
+   "a secret menu item it make a pokémon much more friendly but it reduce the base speed stat to zero",
+   "sm.common.45.310",
+   "a secret menu item it make a pokémon much more friendly but it reduce the base hp to zero",
+   0.89
   ]
  ]
 }

@@ -279,16 +279,17 @@ en	item category	Dex completion	verb.stative	10	contain root come back head keep
 en	item category	Effort training	noun.artifact	11	brace lower bracer cut anklet band belt defense lens max weight	7
 en	item category	Effort training	noun.body	3	stiff band lens	3
 en	item category	Event items	adj.pert	5	electric mystic norman specific electronic	4
-en	item category	Event items	adv.all	12	sometimes ago apparently beautifully brilliantly high last late light live oddly way	14
 en	item category	Event items	noun.act	38	make ferry mask rock echo put sail ball call cause charge cover dish draw drop entrance expedition expression fade feather festival find handwriting last liberty	50
 en	item category	Event items	noun.animal	4	cinnabar world feather teal	6
+en	item category	Event items	noun.attribute	24	key bouquet door echo power sound color drop energy expedition expression face high light luxury mark piece red run sort sparkle stone teal way	33
 en	item category	Event items	noun.communication	30	key rock echo power sound bit book call card cause charge chart expression face feature handwriting letter light mark pass pattern piece reason record request	38
 en	item category	Event items	noun.event	15	occasion birth sound ball bit cause draw drop entrance last open pass piece run sparkle	19
 en	item category	Event items	noun.group	20	bundle mask city power world ball book cluster date energy expedition front garden high pool run suite tech visit year	27
 en	item category	Event items	noun.location	18	key city navel drop earth face front ground heath high light open pattern pool repair route unknown way	23
 en	item category	Event items	noun.motive	6	occasion charge ground light reason signal	8
 en	item category	Event items	noun.object	23	key crystal rock sound world bit cover crater draw drop earth ground lake moon necessary need pass piece pool red run sea stone	32
-en	item category	Event items	noun.person	32	key rock birth echo power author ball boy card charge date dish draw face front great handy leader letter light mark model moon mystic norman	39
+en	item category	Event items	noun.person	31	key rock birth echo power author ball boy card charge date dish draw face front great handy leader letter light mark model moon mystic norman	39
+en	item category	Event items	noun.plant	7	key flower heath meat oak stone vegetable	12
 en	item category	Event items	noun.possession	10	bundle book bread charge cover piece pool record red way	12
 en	item category	Event items	noun.time	17	birthday flower occasion anniversary birth bit date festival last liberty meal moon pass picnic piece run year	25
 en	item category	Event items	verb.body	13	make bundle birth call cover draw drop emit entrance fade feather pass repair	19
@@ -644,13 +645,13 @@ fr	item category	Event items	noun.act	32	aller dernier ferry masque permettre po
 fr	item category	Event items	noun.artifact	37	aller clé arène carte dernier ferry lumière masque porte route application auberge bateau bien bord chose complexe cristal domicile effigie encore entrée escalier flûte hôtel	52
 fr	item category	Event items	noun.attribute	17	clé lumière porte bien billet bord chose encore entrée luxe morceau rouge suite tomber turquoise visage énergie	22
 fr	item category	Event items	noun.body	4	cristallin orbe serrure visage	6
-fr	item category	Event items	noun.cognition	26	clé carte lumière beau billet cauchemar chasser chose complexe cristallisation dire exploration idéal ingrédient monde morceau mystique ouvrir pratique reconnaissance sorte sujet terre trouver viande	30
+fr	item category	Event items	noun.cognition	26	clé carte lumière beau billet cauchemar chasser chose complexe cristallisation dire exploration idéal ingrédient monde morceau mystique ouvrir pratique professeur reconnaissance sorte sujet terre trouver	31
 fr	item category	Event items	noun.communication	28	clé carte dernier lumière permettre roc an application billet charger chose dire entrée lettre montrer morceau offrir reconnaissance roche récit signal spécial suite sujet terre	36
 fr	item category	Event items	noun.event	13	dernier chose dire entrée fête génération morceau occasion ouvrir pratique suite tomber destinée	13
 fr	item category	Event items	noun.group	9	masque chasser fête génération monde suite terre tranche énergie	10
 fr	item category	Event items	noun.location	12	clé arène lumière route sud bien bord domicile fête ouvrir principal terre	20
 fr	item category	Event items	noun.object	16	clé requérir lac roc route cratère cristal cristallisation lune monde morceau nécessaire roche rouge terre tranche	25
-fr	item category	Event items	noun.person	29	clé arène aurore lumière roc an beau cauchemar champion chose fête garçon idéal indispensable lettre lune légume monstre mystique principal roche rouge sorte sujet terre	35
+fr	item category	Event items	noun.person	29	clé arène aurore lumière roc an beau cauchemar champion chose fête garçon idéal indispensable lettre lune légume monstre mystique principal professeur roche rouge sorte sujet	36
 fr	item category	Event items	noun.phenomenon	9	lumière cristallisation fleur lune pratique signal suite énergie destinée	9
 fr	item category	Event items	noun.plant	5	clé cristallin fleur légume viande	9
 fr	item category	Event items	noun.quantity	4	clé dernier dire produire	8
@@ -956,7 +957,8 @@ de	item category	Event items	noun.communication	15	schlüssel fahrkarte ort sign
 de	item category	Event items	noun.group	6	gericht grund reich stück teil welt	6
 de	item category	Event items	noun.location	6	süden ort city reich route weg	9
 de	item category	Event items	noun.object	5	erde gestein mond stück welt	5
-de	item category	Event items	noun.person	7	bouquet erschaffer junge prof schönheit verfasser professor	6
+de	item category	Event items	noun.person	6	bouquet erschaffer junge professor schönheit verfasser	6
+de	item category	Event items	verb.cognition	5	aufheben befinden benötigen erhalten kennen	5
 de	item category	Event items	verb.communication	9	aufheben ausdrücken bergen bestehen bitten erhalten ermöglichen platzieren zeigen	9
 de	item category	Event items	verb.contact	7	öffnen aufheben ausdrücken bergen scheinen verlieren verzieren	8
 de	item category	Event items	verb.possession	7	aufdrucken ermöglichen platzieren teilnehmen verlieren vertreiben zeigen	7
@@ -1109,7 +1111,7 @@ de	item category	Vitamins	noun.attribute	4	anzahl fähigkeit anwendung stufe	11
 de	item pocket	Battle Items	adj.all	9	blau gelb effektiv mehrfach rot einmalig möglich sofort wirksam	17
 de	item pocket	Battle Items	verb.social	5	heilen verhindern fallen verfügen wirken	13
 de	item pocket	Key Items	noun.communication	60	klang thema aufbewahrung ausweis band eingabe eintrittskarte emblem grund gutschein info logo passwort punkt signal sprung sticker teil tipp ton zeichen zugang abhandlung abzeichen album	84
-de	item pocket	Key Items	noun.person	32	juwel kern prof präsident dame gras rute wärter bedienung betrachter bouquet direktor erschaffer fußgänger gigant held mensch mitglied mutter mädchen personal preis rüpel schnitzer schutzpatron	42
+de	item pocket	Key Items	noun.person	31	juwel kern präsident dame gras rute wärter bedienung betrachter bouquet direktor erschaffer fußgänger gigant held mensch mitglied mutter mädchen personal preis rüpel schnitzer schutzpatron schädel	39
 de	item pocket	Key Items	noun.state	26	kern umgebung aussehen durst ehrlichkeit tag teilnahme zeichen abenteuer auswahl dschungel dunkel erfüllung erschütterung fallen ideal land loch mal raum schuh tief trennung verbindung wahrheit	35
 de	item pocket	Key Items	verb.perception	20	scannen abbilden aufnehmen darbieten duften blinken fühlen glänzen herausbringen hören läuten löschen piepen registrieren spüren suchen verschwinden verstecken widerspiegeln wirken	26
 de	item pocket	Key Items	verb.stative	30	symbolisieren schlafen abbilden aufnehmen aussehen festhalten integrieren reagieren zubereiten anhaben annehmen aufheben bleiben empfangen entstehen erreichen gelten glänzen kritzeln leisten nähen stammen unterschreiben verbringen vergessen	42

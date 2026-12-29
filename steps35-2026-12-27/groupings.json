@@ -349,8 +349,8 @@
      "dropped by the general-language test": [
       "か",
       "何",
-      "一部",
       "らしい",
+      "一部",
       "昔",
       "小さな"
      ],
@@ -507,18 +507,18 @@
      "K5 key": 16,
      "second list": 4,
      "dropped by the general-language test": [
-      "易い",
       "一寸",
+      "易い",
       "迚も",
       "上げる",
-      "ポフィン",
       "材料",
+      "ポフィン",
       "中",
       "仲良く",
       "育つ",
       "土",
-      "埋める",
-      "ポロック"
+      "ポロック",
+      "埋める"
      ],
      "words": 4,
      "L1": {
@@ -661,8 +661,8 @@
       "高い",
       "匹",
       "呉れる",
-      "買う",
       "マニア",
+      "買う",
       "製"
      ],
      "words": 4,
@@ -815,8 +815,8 @@
      "dropped by the general-language test": [
       "影響",
       "あらゆる",
-      "あしらう",
-      "木彫り"
+      "木彫り",
+      "あしらう"
      ],
      "words": 14,
      "L1": {
@@ -1001,9 +1001,9 @@
       "出来る",
       "も",
       "食べる",
-      "ポフィン",
-      "させる",
       "材料",
+      "させる",
+      "ポフィン",
       "注意",
       "直す",
       "投げる",
@@ -1178,8 +1178,8 @@
       "成る",
       "易い",
       "は",
-      "さ",
       "素早い",
+      "さ",
       "難い"
      ],
      "words": 7,
@@ -1280,8 +1280,8 @@
       "仕舞う",
       "動く",
       "させる",
-      "最大",
       "半分",
+      "最大",
       "苦手",
       "暫し"
      ],
@@ -1443,8 +1443,8 @@
       "捨てる",
       "王",
       "パス",
-      "ピオニー",
       "メモ",
+      "ピオニー",
       "届ける",
       "博士",
       "デボン",
@@ -1959,8 +1959,8 @@
       "持つ",
       "せる",
       "ポケモン",
-      "ポフィン",
       "材料",
+      "ポフィン",
       "効果",
       "抜群"
      ],
@@ -2075,8 +2075,8 @@
       "ポイント",
       "ポケモン",
       "レベル",
-      "餅",
       "練り込む",
+      "餅",
       "与える",
       "木の実",
       "素早い"
@@ -2549,7 +2549,7 @@
       "異常",
       "防御",
       "素早い",
-      "餅"
+      "練り込む"
      ],
      "cannot tell": 83,
      "4.4": {
@@ -6833,7 +6833,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 3416,
+     "cannot": 3415,
      "not": 41
     },
     "style words": []
@@ -7328,10 +7328,10 @@
       "poffin",
       "feed",
       "lose",
-      "loamy",
       "soil",
-      "pokéblock",
-      "plant"
+      "plant",
+      "loamy",
+      "pokéblock"
      ],
      "words": 6,
      "L1": {
@@ -7421,7 +7421,7 @@
       "ship",
       "ticket"
      ],
-     "cannot tell": 162,
+     "cannot tell": 161,
      "4.4": {
       "members": 20,
       "with a key word": 0,
@@ -7438,8 +7438,8 @@
       "around",
       "exceptionally",
       "happily",
-      "delicious",
       "shape",
+      "delicious",
       "spin",
       "tea"
      ],
@@ -7663,10 +7663,10 @@
       "weather",
       "terrain",
       "mask",
-      "carve",
-      "wield",
       "wooden",
+      "wield",
       "adorn",
+      "carve",
       "persist"
      ],
      "words": 9,
@@ -8145,8 +8145,8 @@
      "dropped by the general-language test": [
       "this",
       "when",
-      "have",
       "more",
+      "have",
       "make",
       "can",
       "may",
@@ -8323,8 +8323,8 @@
       "popular",
       "dish",
       "table",
-      "mood",
       "plenty",
+      "mood",
       "light",
       "fabric",
       "plaid",
@@ -8387,8 +8387,8 @@
     },
     "Plot advancement": {
      "units": 93,
-     "K5 key": 37,
-     "second list": 18,
+     "K5 key": 38,
+     "second list": 17,
      "dropped by the general-language test": [
       "say",
       "open",
@@ -8401,12 +8401,12 @@
       "break",
       "tie"
      ],
-     "words": 26,
+     "words": 27,
      "L1": {
-      "cannot tell": 26
+      "cannot tell": 27
      },
      "everyday": {
-      "core": 12,
+      "core": 13,
       "neither": 3,
       "common": 8,
       "absent": 2,
@@ -8426,18 +8426,18 @@
       "harvest",
       "team",
       "hoenn",
-      "clue",
       "peony",
+      "clue",
       "region",
       "tone",
       "galactic",
       "unlock",
-      "steed"
+      "professor"
      ],
-     "cannot tell": 377,
+     "cannot tell": 376,
      "4.4": {
       "members": 80,
-      "with a key word": 26,
+      "with a key word": 25,
       "avoided group words": 0,
       "examples": [
        [
@@ -9067,8 +9067,8 @@
       "will",
       "against",
       "with",
-      "take",
       "power",
+      "take",
       "from",
       "one",
       "ingredient",
@@ -9139,8 +9139,8 @@
       "mina",
       "petal",
       "separate",
-      "mt",
       "chimney",
+      "mt",
       "turbo"
      ],
      "cannot tell": 218,
@@ -9199,9 +9199,9 @@
       "pokémon",
       "level",
       "consume",
-      "dough",
-      "knead",
       "mochi",
+      "knead",
+      "dough",
       "nutritious",
       "slightly",
       "hp",
@@ -9280,7 +9280,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 3156,
+     "cannot": 3155,
      "not": 301
     },
     "style words": []
@@ -9587,7 +9587,7 @@
       "machine",
       "attach"
      ],
-     "cannot tell": 754,
+     "cannot tell": 753,
      "4.4": {
       "members": 241,
       "with a key word": 81,
@@ -9718,8 +9718,8 @@
       "pack",
       "base",
       "mint",
-      "knead",
       "mochi",
+      "knead",
       "injure",
       "heal",
       "nutritious",
@@ -13929,16 +13929,16 @@
   },
   "5.3": {
    "item category full+partial": {
-    "tested": 1165,
-    "passed": 24,
+    "tested": 1159,
+    "passed": 23,
     "passed, a word passes alone": 18,
-    "passed, no word passes alone": 6
+    "passed, no word passes alone": 5
    },
    "item category full": {
-    "tested": 467,
+    "tested": 463,
     "passed": 11,
-    "passed, a word passes alone": 8,
-    "passed, no word passes alone": 3
+    "passed, a word passes alone": 9,
+    "passed, no word passes alone": 2
    },
    "item pocket full": {
     "tested": 227,
@@ -13947,7 +13947,7 @@
     "passed, a word passes alone": 6
    },
    "item pocket full+partial": {
-    "tested": 656,
+    "tested": 653,
     "passed": 14,
     "passed, no word passes alone": 1,
     "passed, a word passes alone": 13
@@ -14020,7 +14020,7 @@
   "5.4": {
    "item category": {
     "tested": 1410,
-    "passed": 316
+    "passed": 317
    },
    "item pocket": {
     "tested": 325,
@@ -14113,7 +14113,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 3474,
+     "cannot": 3473,
      "not": 32
     },
     "style words": []
@@ -14685,7 +14685,7 @@
       "île",
       "ticket"
      ],
-     "cannot tell": 148,
+     "cannot tell": 147,
      "4.4": {
       "members": 20,
       "with a key word": 0,
@@ -14700,8 +14700,8 @@
      "dropped by the general-language test": [
       "on",
       "comme",
-      "quand",
       "forme",
+      "quand",
       "pomme",
       "lui-même",
       "tourner",
@@ -14769,8 +14769,8 @@
      "dropped by the general-language test": [
       "dont",
       "donner",
-      "prix",
       "bon",
+      "prix",
       "amateur"
      ],
      "words": 6,
@@ -15353,8 +15353,8 @@
      },
      "top": [
       "humer",
-      "aromate",
       "développer",
+      "aromate",
       "pokémon",
       "défense",
       "attaque"
@@ -15504,8 +15504,8 @@
       "pique",
       "pique-nique",
       "tasse",
-      "ambiance",
       "exister",
+      "ambiance",
       "orner",
       "motif",
       "gourde",
@@ -15571,8 +15571,8 @@
     },
     "Plot advancement": {
      "units": 93,
-     "K5 key": 30,
-     "second list": 20,
+     "K5 key": 31,
+     "second list": 19,
      "dropped by the general-language test": [
       "du",
       "avoir",
@@ -15586,12 +15586,12 @@
       "étroit",
       "cabine"
      ],
-     "words": 19,
+     "words": 20,
      "L1": {
-      "cannot tell": 19
+      "cannot tell": 20
      },
      "everyday": {
-      "core": 3,
+      "core": 4,
       "neither": 6,
       "common": 8,
       "absent": 1,
@@ -15615,10 +15615,11 @@
       "devon",
       "destrier",
       "sarl",
+      "professeur",
       "magma",
       "ticket"
      ],
-     "cannot tell": 374,
+     "cannot tell": 373,
      "4.4": {
       "members": 81,
       "with a key word": 17,
@@ -15664,8 +15665,8 @@
      "dropped by the general-language test": [],
      "words": 5,
      "L1": {
-      "not spread": 1,
       "cannot tell": 1,
+      "not spread": 1,
       "spread": 3
      },
      "everyday": {
@@ -15673,8 +15674,8 @@
       "common": 1
      },
      "top": [
-      "réanimer",
       "ranimer",
+      "réanimer",
       "ko",
       "restaurer",
       "pv"
@@ -15749,8 +15750,8 @@
       "sinnoh",
       "super",
       "lors",
-      "show",
-      "dquote"
+      "dquote",
+      "show"
      ],
      "words": 4,
      "L1": {
@@ -16096,8 +16097,8 @@
      "second list": 1,
      "dropped by the general-language test": [
       "attaque",
-      "curieux",
-      "exotique"
+      "exotique",
+      "curieux"
      ],
      "words": 7,
      "L1": {
@@ -16340,7 +16341,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 3355,
+     "cannot": 3354,
      "not": 151
     },
     "style words": []
@@ -16643,9 +16644,9 @@
       "donnée",
       "capacité",
       "seigneur",
-      "destrier"
+      "trouver"
      ],
-     "cannot tell": 787,
+     "cannot tell": 786,
      "4.4": {
       "members": 243,
       "with a key word": 55,
@@ -17254,7 +17255,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 4748,
+     "cannot": 4747,
      "not": 1861,
      "locked": 14
     },
@@ -17996,7 +17997,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 5475,
+     "cannot": 5474,
      "not": 1144,
      "locked": 4
     },
@@ -19010,7 +19011,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 5188,
+     "cannot": 5187,
      "not": 1433,
      "locked": 2
     },
@@ -19663,7 +19664,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 4981,
+     "cannot": 4980,
      "not": 1642
     },
     "style words": []
@@ -20801,7 +20802,7 @@
    "4.2": {
     "L2": {
      "not": 4694,
-     "cannot": 1915,
+     "cannot": 1914,
      "locked": 14
     },
     "style words": [
@@ -20962,10 +20963,10 @@
     "passed, no word passes alone": 4
    },
    "item category full": {
-    "tested": 392,
+    "tested": 388,
     "passed": 7,
-    "passed, a word passes alone": 5,
-    "passed, no word passes alone": 2
+    "passed, a word passes alone": 6,
+    "passed, no word passes alone": 1
    },
    "item pocket full+partial": {
     "tested": 508,
@@ -21134,7 +21135,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 4762,
+     "cannot": 4761,
      "not": 29
     },
     "style words": []
@@ -21549,9 +21550,9 @@
       "land",
       "aussehen",
       "grau",
-      "teilstück",
       "rätsel",
       "vorzeit",
+      "teilstück",
       "lebzeit"
      ],
      "words": 9,
@@ -21612,12 +21613,12 @@
       "verwendung",
       "reduzieren",
       "freundschaft",
-      "zutraulichkeit",
       "euer",
       "permanent",
+      "zutraulichkeit",
       "damit",
       "wachsen",
-      "pokériegel-zutat"
+      "säen"
      ],
      "words": 7,
      "L1": {
@@ -21701,7 +21702,7 @@
       "namens",
       "insel"
      ],
-     "cannot tell": 143,
+     "cannot tell": 142,
      "4.4": {
       "members": 20,
       "with a key word": 0,
@@ -21799,13 +21800,13 @@
      },
      "everyday": {
       "common": 2,
-      "neither": 1,
-      "absent": 1
+      "absent": 1,
+      "neither": 1
      },
      "top": [
       "glas",
-      "gläsern",
       "spielzeugflöte",
+      "gläsern",
       "flöte"
      ],
      "cannot tell": 10,
@@ -22075,8 +22076,8 @@
       "item",
       "zum",
       "vom",
-      "tragen",
       "verstärken",
+      "tragen",
       "stärke"
      ],
      "words": 2,
@@ -22139,8 +22140,8 @@
       "hübsch",
       "klein",
       "glanz",
-      "silber",
       "perle",
+      "silber",
       "schön"
      ],
      "cannot tell": 132,
@@ -22252,14 +22253,14 @@
       "cannot tell": 5
      },
      "everyday": {
-      "absent": 1,
       "common": 1,
+      "absent": 1,
       "neither": 1,
       "core": 2
      },
      "top": [
-      "mega-stein",
       "durchführen",
+      "mega-stein",
       "mysteriös",
       "kampf",
       "tragen"
@@ -22277,8 +22278,8 @@
      "K5 key": 11,
      "second list": 0,
      "dropped by the general-language test": [
-      "pokémon",
       "mit",
+      "pokémon",
       "aus",
       "bestimmt",
       "bei",
@@ -22286,8 +22287,8 @@
       "sie",
       "lösen",
       "daten",
-      "disc",
-      "typenwechsel"
+      "typenwechsel",
+      "disc"
      ],
      "words": 0,
      "L1": {},
@@ -22401,8 +22402,8 @@
       "common": 1
      },
      "top": [
-      "minze",
       "schnuppern",
+      "minze",
       "steigen",
       "pokémon",
       "verteidigung",
@@ -22555,10 +22556,10 @@
       "beliebt",
       "design",
       "material",
-      "variieren",
+      "picknickteller",
       "teller",
       "laune",
-      "picknickteller",
+      "variieren",
       "speise",
       "robust",
       "flasche",
@@ -22588,8 +22589,8 @@
       "sie",
       "item",
       "zum",
-      "tragen",
-      "verstärken"
+      "verstärken",
+      "tragen"
      ],
      "words": 8,
      "L1": {
@@ -22603,8 +22604,8 @@
      "top": [
       "inne",
       "wohnen",
-      "erlangen",
       "steintafel",
+      "erlangen",
       "energie",
       "anwenden",
       "kraft",
@@ -22656,13 +22657,13 @@
       "kabine",
       "notiz",
       "verlieren",
+      "professor",
       "devon",
       "galaktik",
-      "professor",
-      "ross",
-      "treu"
+      "treu",
+      "ross"
      ],
-     "cannot tell": 418,
+     "cannot tell": 417,
      "4.4": {
       "members": 82,
       "with a key word": 23,
@@ -22711,14 +22712,14 @@
      },
      "everyday": {
       "absent": 1,
-      "neither": 3,
       "common": 1,
+      "neither": 3,
       "core": 2
      },
      "top": [
       "kampfunfähig",
-      "wiederbeleben",
       "beleben",
+      "wiederbeleben",
       "auffüllen",
       "kp",
       "vollständig",
@@ -22797,8 +22798,8 @@
       "zu",
       "um",
       "verstärken",
-      "sinnoh",
       "super-wettbewerbs-show",
+      "sinnoh",
       "dquote"
      ],
      "words": 4,
@@ -23179,8 +23180,8 @@
      "second list": 0,
      "dropped by the general-language test": [
       "werden",
-      "räucherwerk",
       "duftkraut",
+      "räucherwerk",
       "effektivität"
      ],
      "words": 6,
@@ -23263,9 +23264,9 @@
       "sammeln",
       "prüfung",
       "rahmen",
+      "matsurika",
       "pressen",
       "sieben",
-      "matsurika",
       "geheimnisvoll",
       "kraft"
      ],
@@ -23274,15 +23275,15 @@
       "cannot tell": 13
      },
      "everyday": {
+      "neither": 4,
       "common": 3,
       "absent": 4,
-      "neither": 4,
       "core": 2
      },
      "top": [
+      "vervielfachen",
       "bedarf",
       "aufstufen",
-      "vervielfachen",
       "kristallisieren",
       "automatisch",
       "z-attacke",
@@ -23406,7 +23407,7 @@
    },
    "4.2": {
     "L2": {
-     "cannot": 4634,
+     "cannot": 4633,
      "not": 157
     },
     "style words": []
@@ -23450,8 +23451,8 @@
       "wert",
       "gebrauch",
       "mitstreiter",
-      "gläsern",
-      "spielzeugflöte"
+      "spielzeugflöte",
+      "gläsern"
      ],
      "cannot tell": 47,
      "4.4": {
@@ -23482,8 +23483,8 @@
       "neu",
       "verringern",
       "jener",
-      "erregen",
       "aufmerksamkeit",
+      "erregen",
       "erde"
      ],
      "words": 28,
@@ -23503,9 +23504,9 @@
       "beere",
       "essen",
       "halten",
-      "pokériegel-zutat",
-      "lehmboden",
       "säen",
+      "lehmboden",
+      "pokériegel-zutat",
       "effektiv",
       "item",
       "schwächen",
@@ -23568,8 +23569,8 @@
       "wohnen",
       "erlangen",
       "effektivität",
-      "disc",
-      "typenwechsel"
+      "typenwechsel",
+      "disc"
      ],
      "words": 36,
      "L1": {
@@ -23649,7 +23650,7 @@
     "Key Items": {
      "units": 363,
      "K5 key": 60,
-     "second list": 35,
+     "second list": 37,
      "dropped by the general-language test": [
       "zu",
       "auf",
@@ -23682,9 +23683,9 @@
       "automatisch",
       "pokéathlon-rekord",
       "innewohnen",
+      "vervielfachen",
       "bedarf",
       "aufstufen",
-      "vervielfachen",
       "kristall",
       "stufen",
       "kristallisieren",
@@ -23696,7 +23697,7 @@
       "blütenblatt",
       "reich"
      ],
-     "cannot tell": 848,
+     "cannot tell": 847,
      "4.4": {
       "members": 255,
       "with a key word": 68,
@@ -23804,8 +23805,8 @@
       "pokémon",
       "dauerhaft",
       "bonbon",
-      "minze",
       "schnuppern",
+      "minze",
       "füllen",
       "stecken",
       "kp",
@@ -27979,19 +27980,19 @@
   },
   "5.3": {
    "item category full": {
-    "tested": 753,
+    "tested": 749,
     "passed": 15,
     "passed, a word passes alone": 13,
     "passed, no word passes alone": 2
    },
    "item category full+partial": {
-    "tested": 732,
-    "passed": 19,
-    "passed, a word passes alone": 17,
+    "tested": 726,
+    "passed": 18,
+    "passed, a word passes alone": 16,
     "passed, no word passes alone": 2
    },
    "item pocket full+partial": {
-    "tested": 442,
+    "tested": 439,
     "passed": 8,
     "passed, no word passes alone": 3,
     "passed, a word passes alone": 5
@@ -28069,7 +28070,7 @@
   "5.4": {
    "item category": {
     "tested": 750,
-    "passed": 215
+    "passed": 216
    },
    "item pocket": {
     "tested": 242,

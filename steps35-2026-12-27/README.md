@@ -4,7 +4,7 @@ Steps 3, 4 and 5 of the GameCordance method (`drafts/proposed-method.md` in the 
 
 Text is UTF-8, tab-separated, without quoting.
 
-**These are the results of the ninth run (12-28)**, on the second build of step 1 and the thirteenth build of the general corpus (scripts: commit `5285e1c`). This branch's history holds the seventh run (commit `4290807`), the sixth (commit `dc77e39`), the fifth (commit `d412ddf`) and the fourth (commit `0e700a8`). The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
+**These are the results of the tenth run (12-29)**, on the second build of step 1 and the thirteenth build of the general corpus (scripts: commit `cb0ca8f`). This branch's history holds the seventh run (commit `4290807`), the sixth (commit `dc77e39`), the fifth (commit `d412ddf`) and the fourth (commit `0e700a8`). The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
 
 | File | What it holds |
 |---|---|
@@ -12,7 +12,7 @@ Text is UTF-8, tab-separated, without quoting.
 | `other_franchises_counts.tsv.gz` | the other franchises' words: `language`, `franchise`, `word`, `count` |
 | `other_franchises_files.tsv` | the other franchises' files read, the rule applied (`all`, `sent` = sentences only, `caption`), and the texts each added |
 | `general_rates_<lang>.tsv.gz` | (added 12-27) the general corpus's rates of English, French and German words, filed under the base's dictionary forms: the reference of K1 |
-| `step3_<lang>.tsv.gz` | every word that is not set aside and not a name: `count`, `users`, general rate, everyday level, K1 (result, G², Log Ratio), the other franchises' count, K2, L3, L4, `pile`, `nominated`, `shared_by_all_games` |
+| `step3_<lang>.tsv.gz` | every word that is not set aside and not a name: `count`, `users`, general rate, everyday level, K1 (result, G², Log Ratio), the other franchises' count, K2, L3, L4, `pile`, `nominated`, `shared_by_all_games`, `L3_used_less_in`, `L3_used_more_in`, `L3_steady` |
 | `step41_<lang>.tsv.gz` | the words key in one game (K3): game, word, counts, users, G², Log Ratio |
 | `step42_<lang>.tsv.gz` | per kind of text, the words key in K4 or locked in L2, and the style words |
 | `step43_<lang>.tsv` | the types' words: kind, type, word, units of the type, log₂ of the rate ratio, chance, count, L1 label, everyday level |

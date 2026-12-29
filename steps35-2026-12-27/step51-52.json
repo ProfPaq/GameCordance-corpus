@@ -1,14 +1,14 @@
 {
  "en": {
   "lines": 182294,
-  "candidates": 37237,
+  "candidates": 37236,
   "routes": {
-   "seen often": 15603,
+   "seen often": 15602,
    "confirmed": 21634
   },
   "members": {
    "full": 9167,
-   "partial": 28070
+   "partial": 28069
   },
   "ja content words": {
    "mirrored": 4613,
@@ -17,9 +17,9 @@
    "cannot tell": 5034
   },
   "labels on ja content-word uses": {
-   "mirrored": 187820,
-   "lumped": 324329,
-   "other rendering": 501119,
+   "mirrored": 187985,
+   "lumped": 324349,
+   "other rendering": 500934,
    "dropped": 166930
   },
   "added (translated content-word uses)": 222818,
@@ -147,14 +147,14 @@
  },
  "fr": {
   "lines": 181965,
-  "candidates": 34954,
+  "candidates": 34955,
   "routes": {
    "confirmed": 21672,
-   "seen often": 13282
+   "seen often": 13283
   },
   "members": {
-   "full": 8122,
-   "partial": 26832
+   "full": 8121,
+   "partial": 26834
   },
   "ja content words": {
    "split": 326,
@@ -163,9 +163,9 @@
    "cannot tell": 5349
   },
   "labels on ja content-word uses": {
-   "mirrored": 138397,
-   "other rendering": 562428,
-   "lumped": 250650,
+   "mirrored": 138713,
+   "other rendering": 561968,
+   "lumped": 250794,
    "dropped": 226431
   },
   "added (translated content-word uses)": 237930,
@@ -293,13 +293,13 @@
  },
  "de": {
   "lines": 182016,
-  "candidates": 33857,
+  "candidates": 33855,
   "routes": {
    "confirmed": 21801,
-   "seen often": 12056
+   "seen often": 12054
   },
   "members": {
-   "partial": 21586,
+   "partial": 21584,
    "full": 12271
   },
   "ja content words": {
@@ -309,9 +309,9 @@
    "cannot tell": 5294
   },
   "labels on ja content-word uses": {
-   "lumped": 199950,
-   "other rendering": 599282,
-   "mirrored": 171234,
+   "lumped": 199960,
+   "other rendering": 598990,
+   "mirrored": 171516,
    "dropped": 207824
   },
   "added (translated content-word uses)": 214287,
