@@ -97,6 +97,9 @@ BYLINE = {'de': {'weiß', 'weiss', 'geschickt', 'krieg'}, 'en': {'rose'}, 'fr': 
 REF = SP.reference(LANG, vocab)
 HY = hyphens.Hyphens(LANG, vocab, lem, (lambda w: SP.verb_pronoun(w, lem, REF)) if LANG == 'fr' else (lambda w: None))
 CAPS_PL = re.compile(r'[A-ZÄÖÜ]{2,}s')
+# (new, 12-29; user: "Yeah, we should split it here.") German writes a region's name and an ordinary word as one word with a hyphen (Hoenn-Region,
+# Alola-Form, Galar-Champ) where English and French write two; the two count apart. Names of things (Schlotberg, Illumina-Galette) stay whole.
+REGION = re.compile(r'(?:kanto|johto|hoenn|sinnoh|einall|kalos|alola|galar|hisui|paldea|kitakami)-[a-zäöüßé]+')
 stats = collections.Counter()
 for g in games:
     MS = C.messages(g)
@@ -113,9 +116,13 @@ for g in games:
             start = TF.marks(LANG, unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(C.restored(mids[uid], LANG, M[uid].get(LANG, '')))), LANG)), toks)
         if not dexmove and any(x[1] in DIG for x in toks):
             digit = after_digit(unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(C.restored(mids[uid], LANG, M[uid].get(LANG, '')))), LANG)), toks)
+        region = {}
         for i, (s, raw, pos, flag) in enumerate(toks):
             if pos:   # joined name, type compound or game term
                 forms.append(raw); continue
+            if LANG == 'de' and REGION.fullmatch(raw):      # (new, 12-29) Hoenn-Region: the word, and the region's name beside it (also)
+                reg, rest = raw.split('-'); r2 = pokename(rest) if len(rest) >= 3 else None
+                forms.append(r2 or lem(rest) or rest); region[i] = reg; fixes[i] = 'region'; continue
             nm = pokename(raw) if len(raw) >= 3 and '-' not in raw else None
             if nm: forms.append(nm); fixes[i] = 'name'; continue
             by = byline(raw, flag, M[uid], toks, i)
@@ -151,7 +158,7 @@ for g in games:
                 if nw is None: L = ''; fixes[i] = 'fix5-drop'
                 else: L = nw; fixes[i] = 'fix5'
             forms.append(L)
-        also = {}
+        also = dict(region)
         SP.apply(LANG, unicodedata.normalize('NFKC', prenorm(Fq.clean(preclean(C.restored(mids[uid], LANG, M[uid].get(LANG, '')))), LANG)),
                  toks, forms, fixes, also, lem, REF)
         if HY.REP:

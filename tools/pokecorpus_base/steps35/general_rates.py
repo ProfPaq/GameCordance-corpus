@@ -28,7 +28,7 @@ def rd(p):
 SINCE = {'en': {'prof': 'professor', 'profs': 'professor', 'capt': 'captain', 'dept': 'department'}, 'fr': {'prof': 'professeur', 'profs': 'professeur', 'capt': 'capitaine'}, 'de': {'prof': 'professor', 'nr': 'nummer', 'kapt': 'kapitän'}}
 def theirs(L):
     """spellings that the general corpus divides by the sentence: the base's lists, which it has in tools/keyness/ since the twelfth build"""
-    return TF.FORMS[L] | {'en': {'rose'}, 'fr': {'aura', 'auras', 'blanche', 'blanches', 'donna'}, 'de': {'weiß', 'weiss', 'krieg'}}[L]
+    return (TF.FORMS[L] | {'en': {'rose'}, 'fr': {'aura', 'auras', 'blanche', 'blanches', 'donna'}, 'de': {'weiß', 'weiss', 'krieg'}}[L]) - CR.NEW1229[L]       # (12-29) kind, pretty: the base's shares
 if __name__ == '__main__':
     FW = collections.defaultdict(set)
     for r in rd(os.path.join(TOOLS, 'function_words.tsv')): FW[r['language']].add(r['word'])

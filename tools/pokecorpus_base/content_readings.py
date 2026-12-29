@@ -15,7 +15,8 @@ def _t(x): return dict(y.split('>') for y in x.split())
 ALWAYS = {
     'en': _t('mines>mine/noun mined>mine/noun mining>mine/noun beings>being/noun cans>can/noun liked>like/verb liking>like/verb owns>own/verb owned>own/verb '
              'owning>own/verb pleased>please/verb pleases>please/verb pleasing>please/verb insides>inside/noun tilled>till/verb tilling>till/verb '
-             'nearing>near/verb nears>near/verb neared>near/verb willed>will/noun wills>will/noun downing>down/verb downed>down/verb'),
+             'nearing>near/verb nears>near/verb neared>near/verb willed>will/noun wills>will/noun downing>down/verb downed>down/verb '
+             'kinder>kind/adjective kindest>kind/adjective prettier>pretty/adjective prettiest>pretty/adjective'),
     'fr': _t('sons>son/noun êtres>être/noun'),
     'de': _t('sondert>sondern/verb')}
 CAP = {'de': _t('gene>gen/noun genen>gen/noun gens>gen/noun gegenübers>gegenüber/noun paare>paar/noun paaren>paar/noun paares>paar/noun')}      # with a capital
@@ -27,7 +28,9 @@ EVID = {('en', 'mine'): (r'\bMinen?\b|-Mine|Bergwerk|Bergbau|Stollen|Kohle|Minen
         ('en', 'might'): (r'Kraft|Kräfte|Macht|Stärke|kräft|mächt', r'\bforces?\b|puissan', r'力|ちから|パワー|全力'),
         ('en', 'being'): (r'Wesen|Geschöpf|Lebewesen|Menschen?\b', r'\bêtres?\b|créature|entité', r'存在|生き物|いきもの|人間|にんげん|神'),
         ('en', 'can'): (r'dosen?\b|Dosen?\b|eimer|kanne|tonne', r'poubelle|canette|arrosoir|\bboîte|conserve', r'缶|カン|かん|ゴミ箱|ゴミばこ|じょうろ|ジョウロ'),
-        ('en', 'down'): (r'Daunen|Flaum|Federn', r'duvet|plumes?\b', r'羽毛|うもう|綿毛|わたげ')}
+        ('en', 'down'): (r'Daunen|Flaum|Federn', r'duvet|plumes?\b', r'羽毛|うもう|綿毛|わたげ'),
+        ('en', 'kind'): (r'\bnett|freundlich|gütig|\blieb|großzügig|liebenswürdig|gutherzig|sanftmütig|Güte', r'gentil|aimable|bonté|généreu|bienveillan|\bsympa', r'優し|やさし|親切|しんせつ'),
+        ('en', 'pretty'): (r'hübsch|(?<!ganz )\bschön(?!\s+(?:stark|gut|hart|schwer|viel))|niedlich|\bsüß|\bschick', r'\bjolie?s?\b|\bbeaux?\b|\bbel(?:le)?s?\b|mignon|ravissant', r'奇麗|綺麗|きれい|キレイ|可愛|かわい|カワイ|美し|うつくし|プリティ')}
 EVID = {k: tuple(re.compile(x) for x in v) for k, v in EVID.items()}
 def votes(raw, lines):
     """how many of the German, French and Japanese versions show the ordinary word; None without versions"""
@@ -39,7 +42,31 @@ PRON_BEFORE = _s('of like than as is s are re was were be been isn not both unli
 CAN_BEFORE = _s('trash garbage watering soda empty tin spray beer paint oil gas petrol fuel jerry aluminum aluminium steel soup milk coke cola tuna rubbish')
 CAN_AFTER = _s(', of in on and or with from at to into opener openers lid lids is was that which for as by collection collecting recycling').union(('',))      # (12-28, general corpus)
 FR_DET = _s('un ce au du quel aucun chaque le')
+# (new, 12-29; user: "Split them in that case.") kind: gentle (kind/adjective) or a sort (kind); pretty: beautiful (pretty/adjective) or quite (pretty)
+DEG = _s('so very too really how awfully quite pretty most more extremely incredibly always as terribly mighty truly super extra awful real exceptionally especially particularly remarkably unusually rather')
+BE = _s('is are was were be been being am m re s isn aren wasn weren seem seems seemed look looks looked sound sounds stay stays remain remains become becomes became act acts feel feels')
+KIND_DET = _s('the a an this that these those what which any some every each same other another different all no its their your my his her our certain right wrong only one two three four five first new special rare strange such whatever whichever many several of own particular similar various')
+KIND_NOUN = _s('person people man woman lady boy girl trainer trainers pokémon gesture smile heart hearts soul souls nature eyes face offer sir stranger word words folk folks master owner friend friends child children kid fellow gentleman old young professor deed deeds act spirit')
+PRETTY_ADV = _s('good much strong cool tough sure well big great hard nice neat amazing awesome impressive bad easy fun rare interesting sweet close far fast quick soon often darn powerful important popular handy useful simple difficult tricky obvious clear lucky busy tired happy exciting weird strange incredible special wild crazy serious small large long old new high low hot cold dangerous scary confident common decent solid similar famous smart clever funny mean harsh intense wicked rad sharp slick swell fine hungry heavy deep dark late early soft rough rude dumb stupid silly bold brave sick mad wide short tall huge tiny keen bright fair damn dang near evenly slim steep sturdy sweet tight tame upset wary')
+PRETTY_NOUN = _s('girl girls flower flowers face lady thing things pokémon color colors colour colours dress ribbon ribbons name picture pictures sight shell shells stone stones penny please one ones petal petals and but or in to when with boy little bow scenery view pattern patterns wings feathers voice song garden town place eyes hair smile sure')
+def _kind(p2, p, n, n2, lines):
+    v = votes('kind', lines)
+    if n == 'of': return p in DEG and p != 'pretty' or bool(v and v >= 2 and p in BE and n2 in ('you', 'him', 'her', 'them', 'me', 'us'))
+    if n in KIND_NOUN and p not in ('what', 'which', 'same', 'this', 'that', 'these', 'those', 'any', 'every', 'each', 'different'): return True
+    if p in KIND_DET: return bool(v and v >= 2) and p in ('a', 'the', 'your', 'my', 'his', 'her', 'their', 'our', 'such', 'that') and n not in ('', 'is', 'are', 'was', 'that', 'which')
+    if p in DEG or p in BE or p in ('and', 'but', 'or', 'not', 't', 'both'): return True
+    return n in ('and', 'to', 'enough', 'but', 'or', 'hearted') or bool(v)
+def _pretty(p2, p, n, n2, lines):
+    v = votes('pretty', lines)
+    if n in PRETTY_ADV or n in ('darned', 'well', 'much', 'soon'): return False
+    if n in PRETTY_NOUN or n == '': return True
+    if re.fullmatch(r'[a-z]+(?:ly|ing|ed|ful|ous|ive|able|ible|al|ic|ish|ant|ent|y)', n): return bool(v and v >= 2)
+    if p in DEG or p in ('and', 'but', 'or', 'not', 'looking', 'looks', 'look', 'something', 'nothing', 'anything'): return True
+    if v is not None: return v >= 1
+    return p in ('a', 'the', 'such', 'her', 'his', 'my', 'your', 'their', 'this', 'that', 'some', 'these', 'those', 'many', 'of')
 def _en(raw, w, p2, p, n, n2, cap, first, lines):
+    if raw == 'kind': return _kind(p2, p, n, n2, lines)
+    if raw == 'pretty': return _pretty(p2, p, n, n2, lines)
     if raw == 'mine':
         v = votes(raw, lines)
         if p in ('of', 'like', 'than') and not (v and v >= 2 and n not in ('', 'i')): return False
@@ -90,7 +117,7 @@ def _en(raw, w, p2, p, n, n2, cap, first, lines):
     if raw == 'ups': return n in _s('the its your all a their his') and p not in ('grown', 'follow')
     return False
 _KIND = {'mine': 'mine/noun', 'will': 'will/noun', 'might': 'might/noun', 'being': 'being/noun', 'can': 'can/noun', 'like': 'like/verb', 'likes': 'like/verb', 'own': 'own/verb',
-         'please': 'please/verb', 'still': 'still/adjective', 'down': 'down/noun', 'ups': 'up/verb'}
+         'please': 'please/verb', 'still': 'still/adjective', 'down': 'down/noun', 'ups': 'up/verb', 'kind': 'kind/adjective', 'pretty': 'pretty/adjective'}
 def _fr(raw, p2, p, n, n2, lines):
     en = ((lines or {}).get('en') or '').lower()
     if raw == 'son':
@@ -128,6 +155,7 @@ def _de(raw, toks, i, p2, p, n, start, lines):
               'mithilfe': _s('meine deine ihre seine eure unsere die der meiner deiner ihrer eurer unserer tatkräftige'), 'trotz': _s('aus dem ihrem seinem reinem mit der')}[raw]
         return _KDE[raw] if p in ok else None
     return _KDE[raw]                                                   # jenseits, gegenüber, paar, samt with a capital inside a sentence
+NEW1229 = {'en': frozenset(('kind', 'pretty')), 'fr': frozenset(), 'de': frozenset()}       # not yet divided by the general corpus (thirteenth build)
 FORMS = {'en': frozenset(ALWAYS['en']) | frozenset(_KIND), 'fr': frozenset(ALWAYS['fr']) | frozenset(_KFR), 'de': frozenset(ALWAYS['de']) | frozenset(CAP['de']) | frozenset(_KDE) | MOEGEN}
 def decide(lang, toks, i, near, start=False, lines=None):
     """near: the two words before and the two after (none across the end of a sentence); start: a sentence begins with the word"""
