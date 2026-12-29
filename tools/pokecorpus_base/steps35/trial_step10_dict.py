@@ -1,5 +1,5 @@
 """Trial, 12-29, of the near-synonym check of step 10: which near-synonyms the sources list for six of the seven words, and which of them the games use.
-Sources, kept outside this repository (their terms do not allow passing the lists on, or ask for other conditions); folder $DICT_DIR:
+Sources, kept outside this repository; folder $DICT_DIR:
   daijisen_near.tsv          word, near-synonym: Digital Daijisen as published on Kotobank, read entry by entry on 12-29
   bunruidb.txt               NINJAL's word list by meaning, Bunrui goihyou, enlarged and revised (github.com/masayu-a/wlsp); words of the same smallest group
   wn-data-jpn.tab            Japanese WordNet (Open Multilingual Wordnet 1.4); words of the same synsets, without the synsets of OUT
