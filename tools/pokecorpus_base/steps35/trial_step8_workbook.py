@@ -86,11 +86,17 @@ ws = sheet('How to read', ['Step 8 trial: the shared words of the franchise comp
  'Percentages: the share of the Japanese lines with the word in which that translation stands for it. A line can count for several translations.',
  'Sheet "Shared words": one row per Japanese word, with its result and translations in English, French and German.',
  'Sheet "Wording groups": the translations that count as one meaning under a Japanese word. Per game family: the number of lines with each translation, and in brackets all lines with the Japanese word. A translation belongs to the group only where it translates that Japanese word.',
+ 'Sheet "Drift": pairs of a Japanese word and its translation where one stands out in Pokémon and the other does not, and the text itself differs. Pairs explained by everyday language alone are left out.',
  'Sheet "Not shared": one row per word and language where no single translation is shared, with the cause and example lines.',
  'Sheet "One game differs": a game family gives the word a translation the others rarely use (at least 5 lines, a quarter of its lines there, three times the share elsewhere).',
  'Column "Cause": given by Claude after reading example lines of every row. "Wording" means the translators chose another word for the same thing; the other causes are not a choice of wording.')], [120])
 sheet('Shared words', ['Japanese', 'Romaji', 'Languages sharing it', 'English', 'English translations', 'French', 'French translations', 'German', 'German translations'], T1, [14, 16, 11, 14, 40, 14, 40, 14, 40])
 sheet('Wording groups', ['Japanese', 'Romaji', 'Language', 'Usual translations', 'Wording choice (games)', *map(sp, MEM)], G4, [12, 16, 10, 24, 34] + [18] * 14)
+DR = pickle.load(open(S + 'trial_drift.pkl', 'rb'))['rows']; KN = {'lumped': 'The translation also stands for other Japanese words', 'split': 'The Japanese word has several translations', 'text': 'Used more on one side', 'counting': 'Difference in which lines are counted'}
+RN = {'K1': 'everyday language', 'K2': 'other franchises'}
+T5 = [[LN[r[1]], *((r[3], rom(r[3]), ' + '.join(map(nm, r[4]))) if r[0] == 'from ja' else (' + '.join(r[4]), ' + '.join(map(rom, r[4])), nm(r[3]))), RN[r[2]], 'Japanese' if (r[5] == 'original side') else LN[r[1]], *((r[8], r[9], round(2 ** r[6], 1), round(2 ** r[7], 1)) if r[0] == 'from ja' else (r[9], r[8], round(2 ** r[7], 1), round(2 ** r[6], 1))), KN[r[-1]]] for r in DR if r[-1] != 'reference']
+T5.sort(key=lambda r: (r[10], r[0], r[2]))
+sheet('Drift', ['Language', 'Japanese', 'Romaji', 'Translation', 'Compared with', 'Stands out in', 'Japanese uses', 'Translation uses', 'Japanese: times more frequent', 'Translation: times more frequent', 'Cause'], T5, [10, 14, 16, 22, 16, 12, 10, 10, 12, 12, 44])
 sheet('Not shared', ['Language', 'Japanese', 'Romaji', 'Result', 'Cause', 'Translations', 'Translation 1', 'Japanese line 1', 'Translated line 1', 'Translation 2', 'Japanese line 2', 'Translated line 2'], T2, [10, 12, 14, 15, 34, 40, 14, 42, 48, 14, 42, 48])
 ws = sheet('One game differs', ['Language', 'Japanese', 'Romaji', 'Games', 'Translation there', 'Lines there', 'Japanese lines there', 'Share there', 'Share elsewhere', 'Usual translation', 'Usual share elsewhere', 'Cause', 'Note', 'Japanese line 1', 'Translated line 1', 'Japanese line 2', 'Translated line 2'], T3, [10, 12, 14, 18, 16, 8, 10, 8, 10, 14, 10, 26, 26, 42, 48, 42, 48])
 for i in range(2, ws.max_row + 1):
