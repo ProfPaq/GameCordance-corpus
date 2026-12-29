@@ -8,7 +8,7 @@ X = {L: R.Lang(L) for L in TL}; TX = {}
 for f in glob.glob(C.p('messages', '*.pkl.gz')):
     for q in pickle.load(gzip.open(f)): TX[q[0]] = q[4]
 kk = pykakasi.kakasi()
-FIX = {'可愛い': 'kawaii', '偶に': 'tama ni', '未だ未だ': 'mada mada', '怒る': 'okoru', '角': 'tsuno', '触る': 'sawaru', '行成': 'ikinari', '止める': 'tomeru, yameru', '良い': 'yoi, ii', '伯父': 'oji', '近付く': 'chikazuku', '信ずる': 'shinzuru, shinjiru'}
+FIX = {'金': 'kane', '得': 'toku', '回': 'kai', '円': 'en', '可愛い': 'kawaii', '偶に': 'tama ni', '未だ未だ': 'mada mada', '怒る': 'okoru', '角': 'tsuno', '触る': 'sawaru', '行成': 'ikinari', '止める': 'tomeru, yameru', '良い': 'yoi, ii', '伯父': 'oji', '近付く': 'chikazuku', '信ずる': 'shinzuru, shinjiru'}
 rom = lambda w: FIX.get(w) or ''.join(x['hepburn'] for x in kk.convert(w))
 KC = dict(NO='の ', WO='を ', WA='は ', NI='に ', GA='が ', TTE='って', TA='た', TO='と ', DE='で ', MO='も ', DA='だ', KA='か')
 def clean(t):
@@ -96,7 +96,7 @@ DR = pickle.load(open(S + 'trial_drift.pkl', 'rb'))['rows']; KN = {'lumped': 'Th
 RN = {'K1': 'everyday language', 'K2': 'other franchises'}
 T5 = [[LN[r[1]], *((r[3], rom(r[3]), ' + '.join(map(nm, r[4]))) if r[0] == 'from ja' else (' + '.join(r[4]), ' + '.join(map(rom, r[4])), nm(r[3]))), RN[r[2]], 'Japanese' if (r[5] == 'original side') else LN[r[1]], *((r[8], r[9], round(2 ** r[6], 1), round(2 ** r[7], 1)) if r[0] == 'from ja' else (r[9], r[8], round(2 ** r[7], 1), round(2 ** r[6], 1))), KN[r[-1]]] for r in DR if r[-1] != 'reference']
 V9 = {(r['language'], r['ja_word'], r['translation']): (r['verdict'], r['note']) for r in csv.DictReader(open(HD + '/trial_step9.tsv', encoding='utf-8'), delimiter='\t')}
-T5 = [t + list(V9[r[1], *((r[3], '+'.join(r[4])) if r[0] == 'from ja' else ('+'.join(r[4]), r[3]))]) for t, r in zip(T5, [r for r in DR if r[-1] != 'reference'])]
+T5 = [t + list(V9.get((r[1], *((r[3], '+'.join(r[4])) if r[0] == 'from ja' else ('+'.join(r[4]), r[3]))), ('Counting', 'The two languages do not have the same lines counted'))) for t, r in zip(T5, [r for r in DR if r[-1] != 'reference'])]
 T5.sort(key=lambda r: (r[11], r[0], r[2]))
 sheet('Drift', ['Language', 'Japanese', 'Romaji', 'Translation', 'Compared with', 'Stands out in', 'Japanese uses', 'Translation uses', 'Japanese: times more frequent', 'Translation: times more frequent', 'Cause', 'Step 9: verdict', 'Step 9: note'], T5, [10, 14, 16, 22, 16, 12, 10, 10, 12, 12, 36, 24, 70])
 sheet('Not shared', ['Language', 'Japanese', 'Romaji', 'Result', 'Cause', 'Translations', 'Translation 1', 'Japanese line 1', 'Translated line 1', 'Translation 2', 'Japanese line 2', 'Translated line 2'], T2, [10, 12, 14, 15, 34, 40, 14, 42, 48, 14, 42, 48])
