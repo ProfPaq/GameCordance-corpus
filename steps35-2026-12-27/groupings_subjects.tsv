@@ -182,16 +182,16 @@ ja	item pocket	TMs and HMs	verb.consumption	9	避ける 切る 終わる 満ち�
 ja	item pocket	TMs and HMs	verb.contact	59	切る 壊す 封ずる 押す 盗む 砕く 磨く 終わる 落ちる 連れ去る 下りる 乗せる 付ける 倒す 削る 動かす 広げる 引っ掛ける 押さえ付ける 持ち上げる 掛ける 撒き散らす 殴り付ける 浮かべる 消す	42
 ja	item pocket	TMs and HMs	verb.motion	52	進む 避ける 切る 壊す 降る 押す 流れ落ちる 落ちる 下りる 乗せる 休む 倒す 倒れる 動かす 広げる 抜け出す 持ち上げる 振り払う 掛ける 揺らす 撒き散らす 泳ぐ 浮かべる 浮き上がる 浮く	47
 ja	damage class	status	noun.process	14	煙 吸収 再生 刺激 成長 活性化 生長 使用 光合成 拡散 浮遊 消費 火 進化	25
-ja	colour	Green	noun.plant	24	林檎 綿 ビート 胞子 皮 作物 切り株 根っ子 水苔 綿毛 髄 サボテン 傘 小枝 幹 果実 果肉 樹皮 若木 茎 茨 草 襞 調子	72
-ja	colour	Pink	noun.feeling	27	喜び 悲しみ 頭痛 ショック 不安 不機嫌 嫌い 安全 怒り 愛 期待 痛み 自慢 反対 好み 容赦 幸 意地悪 感心 慈愛 憎しみ 憤怒 気分 苛々 誇り	43
-ja	shape	Armor	noun.substance	30	石 蜜 擂り鉢 体液 土 氷 粉 エキス 樹液 珊瑚 ガス 小石 泥 アルカリ ガラス コンクリート スクラップ 地 岩石 残り 毒素 汁 油 皮 石ころ	77
-ja	shape	Tentacles	noun.process	9	流れ 代わり 再生 反応 同化 消化 発達 膨張 進化	11
+ja	colour	Black	verb.emotion	28	動かす 恨む 誘う 燃える 誘い込む 好む 引き寄せる 忌み嫌う 泣く 裏切る 覚える 傷付ける 削る 妬む 宿す 引き込む 怒り狂う 憎む 抱く 招く 掴む 揺さぶる 溢れる 溢れ出す 溢れ出る	47
+ja	colour	Green	noun.plant	26	林檎 綿 ビート 胞子 皮 作物 切り株 根っ子 水苔 綿毛 臍 茶 サボテン 傘 小枝 幹 果実 果肉 樹皮 若木 茎 茨 草 襞 調子	75
+ja	colour	Pink	noun.feeling	28	喜び 悲しみ 頭痛 ショック 不安 不機嫌 好み 嫌い 安全 怒り 愛 期待 痛み 自慢 苦手 反対 容赦 幸 意地悪 感心 慈愛 憎しみ 憤怒 気分 苛々	46
+ja	shape	Bug wings	noun.relation	11	余り 成分 方向 一番 一致 一部 前兆 対抗 抵抗 項 頼り	15
+ja	shape	Heads	noun.quantity	14	キロ 三 本 仲間 分 多く 片方 角 カウント 一番 半分 数 最高 貯え	40
 ja	habitat	forest	noun.feeling	27	幸せ 自慢 不安 ショック 不幸 嫌い 容赦 気分 物事 痛み 衝撃 警戒 頭痛 冷静 反対 困難 安心 尊敬 平和 思い 感情 楽 沈着 満足 覚悟	64
 ja	habitat	forest	noun.plant	15	茸 胞子 花 草 綿 蔓 皮 傘 緑 蕾 サボテン スタイル 樹皮 若木 調子	87
 ja	habitat	urban	noun.group	29	塵 空間 女性 玉 側 元 流れ データ 固まり 富 機械 王族 連続 コレクション ストレート ファン プール 会社 内容 再現 分裂 区別 家族 市場 構造	80
-ja	egg group	Grass	noun.food	26	林檎 液 果物 パンチ ビート 皮 氷 湧き水 アイスキャンディー 一口 果実 翼 アイス ジュース ハーブ ブルー 作物 切れ 清水 湧水 生地 糧 食事 食料 香辛料	74
-ja	egg group	Grass	noun.plant	16	綿 林檎 切り株 ビート 皮 綿毛 緑 果実 水苔 ハーブ 作物 果肉 殻 苔 茎 茨	71
-ja	egg group	Undiscovered	noun.feeling	42	影 怒り 覚悟 願い事 喜び 悲しみ 理想 信頼 安全 幸せ 得意 思い 怨念 情熱 感謝 慈愛 敵対 熱 邪悪 願い 冷静 制圧 困難 孤独 平和	77
+ja	egg group	Grass	noun.food	28	林檎 液 果物 卵 パンチ ビート 皮 湧き水 アイスキャンディー 一口 果実 翼 アイス ジュース ハーブ ブルー 作物 切れ 枯れ草 清水 湧水 生地 糧 脳 食事	81
+ja	egg group	Grass	noun.plant	17	綿 林檎 切り株 ビート 皮 綿毛 緑 果実 水苔 ハーブ 作物 果肉 殻 苔 茎 茨 襞	75
 en	item category	All machines	noun.event	47	end climb roar smash thunderbolt bit crack draw exit flash song voice whirlpool dance decrease earthquake howl movement pulse quake result shock spin spread stop	51
 en	item category	All mail	adj.all	26	red favorite blue bright colorful cool express first floral green high huge introductory light mechanical set three underwater world arch chilly extravagant giant gorgeous tough	22
 en	item category	All mail	noun.act	12	thing blaze draw express field first look pose set suspension tension cover	12
@@ -537,16 +537,18 @@ en	item pocket	Poké Balls	verb.emotion	6	throw bug fail capture floor rage	13
 en	item pocket	Poké Balls	verb.perception	7	take bug camouflage offer appear poké spot	15
 en	item pocket	Poké Balls	verb.social	17	turn take sort fail zone offer pal place restore start action appear attempt celebrate decorate gather order	39
 en	item pocket	TMs and HMs	noun.event	47	end climb roar smash thunderbolt bit crack draw exit flash song voice whirlpool dance decrease earthquake howl movement pulse quake result shock spin spread stop	51
-en	colour	Red	adj.pert	36	planetary parasitic solar allergenic aromatic bodily circulatory essential future herbal pectoral poetic specific vertical academic anatomical cellular chaotic comic dimensional electronic ethereal extraterrestrial functional guttural	54
-en	shape	Blob	adj.pert	21	magnetic fahrenheit green hypnotic digestive fossil aromatic ideal radio spectral earthen geometric herbal local volcanic bodily carnivorous essential pectoral regional cellular	65
-en	shape	Bug wings	adj.pert	12	nocturnal digestive floral territorial volcanic critical fahrenheit human melodic mural ritual tropical	20
-en	shape	Fish	noun.plant	16	pod hull pink slip spine branch mate sucker weed flesh lip meat pad rush sac sprout	38
+en	colour	Gray	adj.pert	41	magnetic electromagnetic electrical radio cellular prehistoric specific abdominal geometric microscopic molecular volcanic future ideal mechanical muscular phenomenal physical scientific self territorial ancestral bladed brazen chemical	118
+en	colour	Red	adj.pert	37	planetary parasitic solar allergenic aromatic bodily circulatory essential herbal pectoral poetic specific vertical academic anatomical cellular chaotic comic dimensional electronic ethereal extraterrestrial functional future guttural	54
+en	shape	Blob	adj.pert	22	magnetic fahrenheit hypnotic digestive fossil aromatic green ideal radio spectral earthen electric geometric herbal local regional volcanic bodily carnivorous environmental essential pectoral	67
+en	shape	Bug wings	adj.pert	11	nocturnal digestive floral territorial volcanic critical fahrenheit human melodic mural tropical	19
+en	shape	Fish	noun.plant	16	pod flesh hull pink slip spine branch mate sac sucker weed lip meat pad rush sprout	42
 en	habitat	rare	noun.quantity	21	sea seven hundred million sight first atmosphere exposure foot gain pack drop hair half meter number point run second ton way	48
 en	habitat	water's edge	adj.pert	25	fossil mystical nocturnal pacific prehistoric tidal athletic chemical marine microscopic mucous pectoral poetic structural agricultural ancestral caudal digestive dynamic hydraulic japanese professional proficient specific zero	52
-en	egg group	Amorphous	adj.pert	26	future positive putrid volcanic cellular green aromatic circulatory essential industrial spectral bodily digestive electronic environmental gastric hypnotic incident indian nervous nocturnal perceptive prehistoric radio self	50
-en	egg group	Dragon	adj.pert	28	bladed geothermal mystical vertical mucous cellular conical digestive elemental fahrenheit herbal marine mineral solar structural topographical volcanic agricultural bodily chemical electric fossil incident melodic pectoral	54
-en	egg group	Grass	adj.pert	26	nocturnal fahrenheit aquatic green parasitic tropical chemical cryogenic herbal mineral nervous polish regional ritual scientific carnivorous environmental essential historical incident local mural self sensory skinny	50
-en	gender	Gender unknown	adj.pert	28	magnetic electromagnetic radio fahrenheit nervous planetary cellular green lunar molecular polish scientific solar electronic geometric local mechanical mineral academic chaotic digital dimensional genetic mural neural	112
+en	egg group	Amorphous	adj.pert	27	future positive putrid volcanic cellular green aromatic circulatory essential industrial spectral bodily digestive electronic environmental gastric hypnotic incident indian nervous nocturnal perceptive prehistoric radio regional	51
+en	egg group	Dragon	adj.pert	29	bladed geothermal mystical vertical mucous cellular conical digestive elemental herbal marine mineral solar structural topographical volcanic agricultural bodily chemical cryogenic electric fahrenheit fossil melodic pectoral	54
+en	egg group	Flying	adj.pert	29	future green fossil genetic polish positive skinny electric mystical prehistoric scientific coastal electrical essential ethereal fahrenheit heraldic heroic hormonal ideal melodic mural muscular nocturnal professional	60
+en	egg group	Human-Like	adj.pert	22	electric electrical volcanic geometric positive ideal indicative muscular nocturnal perceptive chemical emotional ethereal incident infantile mystical pharmaceutical proficient recreational self territorial tonic	55
+en	gender	Gender unknown	adj.pert	29	magnetic electromagnetic radio fahrenheit nervous planetary cellular green lunar molecular polish scientific solar electronic geometric local mechanical mineral academic chaotic digital dimensional genetic mural neural	113
 fr	item category	All machines	noun.event	40	fuir rotation tremblement fond hasard ouvrir rassembler torrent voyager balayer concentration côté danse durée déplacement feu foudre idée mouvement part piétiner répéter souffle séisme tourbillon	38
 fr	item category	All mail	adj.all	21	monde aimer bleu froid luxuriant mécanique peu recouvrir rouge solide sous-marin trois vide colorer floral gigantesque magnifique mobile multicolore ravissant voûte	14
 fr	item category	All mail	noun.act	15	dessin aimer air champ froid geler herbe mine mécanique parler question remerciement répondre ligne voûte	15
@@ -890,8 +892,7 @@ fr	item pocket	Poké Balls	noun.location	8	parc endroit sombre sûr début lieu 
 fr	item pocket	Poké Balls	noun.possession	5	espèce action gagner ressource réserver	6
 fr	item pocket	Poké Balls	verb.contact	10	parc grotte sous-marin capsule décorer forêt jeter partir prendre sac	18
 fr	item pocket	TMs and HMs	noun.event	40	fuir rotation tremblement fond hasard ouvrir rassembler torrent voyager balayer concentration côté danse durée déplacement feu foudre idée mouvement part piétiner répéter souffle séisme tourbillon	38
-fr	shape	Legs	noun.plant	27	liane peau branche arbre pétale spore bourgeon graine racine baie oreille balle barbe fleur gland noix noyau voile amertume caoutchouc corne grappe paume pollen protubérance	121
-fr	egg group	Undiscovered	noun.process	29	fleur source souffle culture réaction vapeur végétation civilisation défense déplacement grandir stocker ébullition équilibre carbone congeler croissance explosion expression formation fusion givre guérison incendie mécanisme	63
+fr	shape	Heads	noun.feeling	20	complexe goût alarme distance estomac malheur tendance tremblement certitude choc colère compatibilité cruauté douleur envie pitié soin souci ventre surprise	30
 de	item category	All machines	adj.all	127	bezwingbar bekannt empor energiegeladen stählern allerdings außerdem brutal einsetzbar extrem folgend gewaltig kalt leicht mindestens nah platt unbarmherzig unbeliebt unmöglich verheerend vielleicht virtuell vollkommen allmählich	104
 de	item category	All machines	noun.cognition	25	fähigkeit kralle art verwirrung feld laden ablenkung aura baum bewegung einfluss hindernis raumzeit richtung stechen vertrauen zufall fall gehirn kopie lockvogel plage rücksicht teil weise	29
 de	item category	All machines	noun.event	22	beben umfeld anzahl bein brand erscheinen geheimnis schwall strudel wiederholung zeitraum fest höhe lichtblitz misserfolg rennen schrei schwung stoß strom verlust vibration	17
@@ -1139,22 +1140,24 @@ de	damage class	status	verb.body	25	übertragen atmen betören fallen handeln t�
 de	damage class	status	verb.communication	55	beenden locken wunsch übertragen singen besitzen bündeln entspannen täuschen weinen wählen annehmen brüllen fliegen fordern gewährleisten heulen rufen schießen schmeicheln spinnen zurücksetzen anspornen aufwecken befehlen	98
 de	damage class	status	verb.emotion	14	stimulieren entspannen erschrecken weinen brüllen einschüchtern erzürnen aktivieren anspornen beruhigen hervorrufen irritieren quälen ängstigen	27
 de	damage class	status	verb.perception	23	hören ansehen funktionieren spannen verbergen annullieren besuchen blinken brennen fassen läuten zurückwerfen anstarren auftauchen entdecken erkennen erwischen fangen fühlen hervorrufen kratzen manipulieren reflektieren	42
-de	colour	Pink	noun.feeling	28	schmerz angst liebe scheu durst erschrecken gedanke idee ruhe appetit fröhlichkeit furcht leiden nachdenken schrecken spaß spitze empfindsamkeit gemüt glücksgefühl hang heimweh hingabe inspiration problem	63
-de	colour	Red	noun.substance	22	dampf decke weiß öl ausstrahlung brennstoff ca dna dns knochen kot material nass sauerstoff schwefel allergen ausscheidung gas giftgas hauch pelz stamm	41
-de	colour	Yellow	verb.consumption	24	trocken anfeuern benötigen brauchen schlucken schmecken aushalten einnehmen erfreuen kosten verbrauchen abhängen auflesen beherbergen betreiben ermutigen füttern kauen konsumieren lecken stillen strapazieren verwöhnen verzehren	61
-de	shape	Armor	noun.object	28	fossil sonne strand lagern decke meeresgrund blase grube natur rest anspruch drehen erdreich steigung tümpel ufer felsen küste lage lauf meeresboden menge riss schrott spur	77
-de	shape	Blob	noun.feeling	20	impuls geschmack freude lebenskraft nähe feindseligkeit gedanke gier glück hass herz lust müdigkeit mühe qual schatten schrecken spitze temperament wunsch	32
-de	shape	Heads	noun.quantity	9	km einheit kilometer unmenge dreier haufen typ bewegungsfreiheit nase	32
-de	shape	Squiggle	noun.substance	18	schleim gas asche gift knochen schnee stein ausstrahlung dampf felsbrocken sauerstoff strecken felsgestein hauch haufen kies stamm stoff	55
+de	colour	Black	noun.body	18	kiefer ei magen mähne samen loch klaue kehrseite körperflüssigkeit pfote falte gehör gliedmaße knochen leib pupille rächen wurzel	72
+de	colour	Red	noun.substance	23	dampf decke weiß ausstrahlung brennstoff ca dna dns knochen kot material nass sauerstoff schwefel allergen ausscheidung gas gestein giftgas hauch kies pelz stamm	40
+de	colour	Yellow	verb.consumption	23	trocken anfeuern benötigen brauchen schlucken schmecken aushalten einnehmen erfreuen kosten verbrauchen abhängen auflesen beherbergen betreiben ermutigen füttern kauen konsumieren lecken stillen verwöhnen verzehren	60
+de	shape	Armor	noun.object	28	fossil sonne strand lagern decke meeresgrund blase drehen grube natur rest anspruch erdreich klippe steigung tümpel ufer felsen küste lage lauf meeresboden riss schrott spur	79
+de	shape	Blob	noun.feeling	19	impuls geschmack lebenskraft freude nähe feindseligkeit gedanke gier glück hass herz lust müdigkeit mühe qual schatten schrecken spitze wunsch	32
+de	shape	Blob	noun.phenomenon	16	impuls blut see lebenskraft odem anziehungskraft ozean potenzial strahl tornado brise durchmischung effekt spule wetter windstoß	39
+de	shape	Heads	noun.group	29	bienenstock teil bewohner bürger familie formation gebäude grund haufen jagd schar zusammenschluss anordnung bande dreiergespann erbgut industriebranche kern land masse netzwerk rudel schneesturm seite team	43
+de	shape	Heads	noun.quantity	10	km einheit kilometer unmenge dreier haufen bewegungsfreiheit hälfte raum typ	32
+de	shape	Squiggle	noun.substance	18	schleim gas asche gift knochen schnee stein ausstrahlung dampf felsbrocken felsgestein metall sauerstoff strecken hauch kies stamm stoff	57
+de	shape	Tentacles	verb.consumption	13	brauchen einnehmen essen aussaugen begehren beißen einquartieren erfassen lecken reichen schlucken testen verspeisen	16
+de	habitat	rare	noun.phenomenon	11	elektrizität laserstrahl gewitter meer meteor wolke resultat aurora bote sternschnuppe strahl	33
 de	habitat	rough terrain	noun.phenomenon	15	impuls blut elektrizität strahl strom ergebnis wolke wucht anziehungskraft zug bote flocke folge meer naturenergie	46
 de	habitat	sea	adj.pert	19	elektrisch menschlich verspielt geometrisch prähistorisch beeindruckend außerirdisch bemerkenswert eindrucksvoll gezielt imposant katastrophal kugelrund präzis restlich sintflutartig stromlinienförmig thermisch wolkenbruchartig	37
 de	habitat	urban	adj.pert	16	elektrisch glänzend rund formidabel menschlich rhythmisch bemerkenswert erfahren typisch zugetan besessen einheitlich gezielt verspielt übersinnlich böse	44
-de	egg group	Bug	adj.pert	16	geometrisch imposant erstaunlich gleich eifrig großartig wuchtig beeindruckend flüchtig konisch menschlich restlich typisch uralt vereinzelt überwältigend	31
-de	egg group	Bug	noun.plant	8	rumpf pollen strahl blütenpollen dorn stamm wasserpflanze zweig	20
-de	egg group	Fairy	noun.phenomenon	20	fluss sternschnuppe meteor sonnenschein schneefall luftzug brise luftstrom potenzial bindung durchmischung dusche gewitter kreislauf mond ozean reaktion regenguss spannung zug	61
+de	egg group	Bug	adj.pert	15	geometrisch imposant erstaunlich gleich eifrig großartig wuchtig beeindruckend flüchtig konisch menschlich restlich typisch vereinzelt überwältigend	30
 de	egg group	Fairy	noun.possession	13	beutel rot sicherheit tasche besitz geschenk kauf kosten saat schein treffer vorteil werkzeug	34
-de	egg group	Grass	noun.plant	16	baumstumpf strahl rumpf stamm stiel wasserpflanze flaum fruchtknoten keimling kelch kiefer kraut mandragora obst schilf unkraut	29
-de	egg group	Human-Like	adj.pert	25	geometrisch geistig mental rhythmisch bemerkenswert formidabel spirituell dornig elektrisch erfahren gezielt gleich identisch außerirdisch besessen eifrig eindrücklich einheitlich esoterisch grandios gütig imposant niederträchtig psychisch übersinnlich	50
-de	egg group	Undiscovered	noun.phenomenon	27	laserstrahl gewitter meteor bindung nebel resultat blut luftwiderstand naturenergie strahl wucht aufgabe aurora auswirkung bote brise effekt ergebnis fliehkraft laser luftzug mond potenzial schleier schwung	52
-de	egg group	Water 1	noun.food	20	fisch sirup dose fleisch aroma lebensmittel mahlzeit bitter becken brot brust eingeweide gewürz kleinigkeit küche nahrungsmittel platte wurzel zutat pflanzen	40
-de	gender	Gender unknown	noun.quantity	11	druck ernte raum tasse dreier einheit unmenge kanne kessel kilometer million	25
+de	egg group	Grass	noun.plant	17	baumstumpf strahl rumpf stamm stiel wasserpflanze flaum fruchtknoten keimling kelch kiefer kraut mandragora obst schilf unkraut zweig	30
+de	egg group	Human-Like	adj.pert	23	geometrisch geistig mental rhythmisch bemerkenswert formidabel spirituell dornig elektrisch erfahren gezielt gleich identisch außerirdisch besessen eifrig eindrücklich einheitlich grandios imposant niederträchtig psychisch übersinnlich	48
+de	egg group	Undiscovered	noun.phenomenon	27	laserstrahl gewitter meteor bindung nebel resultat blut luftwiderstand naturenergie wucht aufgabe aurora auswirkung bote brise effekt fliehkraft folge laser luftzug mond potenzial schleier schwung sternschnuppe	51
+de	gender	Gender unknown	adj.pert	11	geometrisch außerirdisch erfahren identisch menschlich typisch bemerkenswert neural seitlich symbolisch vereinzelt	18
+de	gender	Gender unknown	noun.quantity	12	druck ernte tasse dreier einheit unmenge hälfte kanne kessel kilometer million regal	24

@@ -191,8 +191,8 @@ item category	Mulch	土	4	4.833	1.45e-06	7	spread	core
 item category	Mulch	畑	3	inf	4.63e-06	3	not spread	common
 item category	Mulch	使う	7	2.45	7.50e-06	8	spread	core
 item category	Mulch	増える	3	5.495	9.91e-05	3	spread	core
-item category	Nature mints	嗅ぐ	21	inf	5.25e-32	2	spread	neither
 item category	Nature mints	ミント	21	inf	5.25e-32	2	spread	neither
+item category	Nature mints	嗅ぐ	21	inf	5.25e-32	2	spread	neither
 item category	Nature mints	香り	21	5.989	6.45e-28	2	spread	common
 item category	Nature mints	上がる	20	3.863	5.33e-20	2	spread	core
 item category	Nature mints	ポケモン	21	1.66	1.21e-10	2	spread	neither
@@ -227,8 +227,8 @@ item category	Picnic	軽い	6	4.133	4.87e-05	4	spread	common
 item category	Picnic	食卓	4	inf	1.33e-04	3	spread	common
 item category	Picnic	皿	6	inf	3.36e-04	2	spread	common
 item category	Picnic	使い分ける	6	inf	3.36e-04	2	spread	neither
-item category	Picnic	変身	3	inf	4.80e-04	2	spread	neither
 item category	Picnic	厚手	3	inf	4.80e-04	2	spread	neither
+item category	Picnic	変身	3	inf	4.80e-04	2	spread	neither
 item category	Picnic	ボール	8	2.743	5.87e-04	6	spread	common
 item category	Plates	得る	19	inf	2.51e-26	2	spread	core
 item category	Plates	石板	19	inf	2.51e-26	3	spread	neither
@@ -288,8 +288,8 @@ item category	Sandwich ingredients	味	3	inf	1.30e-04	3	spread	common
 item category	Sandwich ingredients	スライス	3	inf	1.78e-04	3	spread	neither
 item category	Sandwich ingredients	パン	4	4.664	3.39e-04	4	spread	common
 item category	Sandwich ingredients	欠かす	3	inf	4.25e-04	3	spread	common
-item category	Sandwich ingredients	未知数	3	inf	6.42e-04	2	spread	absent
 item category	Sandwich ingredients	可能性	3	inf	6.42e-04	2	spread	absent
+item category	Sandwich ingredients	未知数	3	inf	6.42e-04	2	spread	absent
 item category	Sandwich ingredients	扱う	3	inf	6.42e-04	3	spread	core
 item category	Scarves	参加	5	inf	2.68e-09	3	cannot tell	common
 item category	Scarves	コンテスト	5	inf	2.68e-09	3	cannot tell	neither
@@ -510,8 +510,8 @@ item pocket	Mail	書く	7	3.089	3.73e-05	5	not spread	core
 item pocket	Mail	模様	4	4.713	5.51e-04	2	cannot tell	core
 item pocket	Medicine	ポケモン	103	1.668	2.71e-45	56	spread	neither
 item pocket	Medicine	回復	36	5.101	2.37e-31	42	spread	common
-item pocket	Medicine	嗅ぐ	21	inf	1.75e-24	2	cannot tell	neither
 item pocket	Medicine	ミント	21	inf	1.75e-24	2	cannot tell	neither
+item pocket	Medicine	嗅ぐ	21	inf	1.75e-24	2	cannot tell	neither
 item pocket	Medicine	ポイント	25	6.879	8.12e-24	10	cannot tell	neither
 item pocket	Medicine	上げる	40	3.121	1.45e-21	14	cannot tell	core
 item pocket	Medicine	詰まる	25	5.777	1.95e-21	6	cannot tell	common
@@ -640,137 +640,145 @@ damage class	status	仕舞う	37	1.139	3.42e-04	46	spread	core
 damage class	status	特殊	25	1.585	6.57e-04	31	cannot tell	core
 damage class	status	満タン	8	inf	8.06e-04	5	cannot tell	neither
 damage class	status	削る	7	inf	9.53e-04	9	cannot tell	common
-colour	Black	毒素	6	3.066	4.47e-04	9	cannot tell	neither
-colour	Black	コミュニケーション	4	3.693	8.20e-04	6	cannot tell	neither
-colour	Black	闇	4	3.7	9.05e-04	6	cannot tell	common
-colour	Blue	泳ぐ	26	2.068	2.81e-08	76	spread	common
-colour	Blue	海	27	1.556	3.95e-06	88	spread	core
-colour	Blue	威力	19	1.796	2.43e-05	26	cannot tell	common
-colour	Blue	水中	13	2.316	3.97e-05	27	cannot tell	common
-colour	Blue	水	29	1.135	1.40e-04	120	spread	core
-colour	Blue	強靭	9	2.489	6.90e-04	10	cannot tell	common
-colour	Blue	流氷	4	inf	7.91e-04	16	cannot tell	cannot tell
-colour	Blue	水面	10	2.201	8.90e-04	15	cannot tell	common
-colour	Blue	冷たい	9	2.405	9.81e-04	11	cannot tell	common
-colour	Brown	ヘルメット	3	inf	6.05e-04	3	cannot tell	neither
-colour	Gray	鎧	8	3.51	1.55e-05	24	cannot tell	neither
-colour	Gray	丈夫	10	2.308	1.14e-04	13	cannot tell	common
-colour	Gray	守り	5	3.138	4.40e-04	5	cannot tell	common
-colour	Gray	鉄分	5	3.695	6.12e-04	5	cannot tell	neither
+colour	Black	毒素	6	3.056	5.22e-04	9	cannot tell	neither
+colour	Black	闇	4	3.794	7.64e-04	6	cannot tell	common
+colour	Blue	泳ぐ	26	2.121	2.71e-08	76	spread	common
+colour	Blue	海	28	1.658	8.67e-07	90	spread	core
+colour	Blue	水	31	1.293	1.11e-05	124	spread	core
+colour	Blue	水中	13	2.462	2.56e-05	27	cannot tell	common
+colour	Blue	超音波	7	3.387	3.28e-04	15	cannot tell	absent
+colour	Blue	威力	17	1.552	3.90e-04	24	cannot tell	common
+colour	Blue	鰭	8	2.834	5.62e-04	24	cannot tell	neither
+colour	Blue	水面	10	2.26	6.52e-04	15	cannot tell	common
+colour	Blue	強靭	9	2.404	7.82e-04	10	cannot tell	common
+colour	Blue	流氷	4	inf	8.71e-04	16	cannot tell	cannot tell
+colour	Blue	魚	8	2.584	9.38e-04	11	cannot tell	common
+colour	Blue	冷たい	9	2.394	9.69e-04	11	cannot tell	common
+colour	Brown	ヘルメット	3	inf	9.07e-04	3	cannot tell	neither
+colour	Gray	鎧	8	4.121	2.23e-06	24	cannot tell	neither
+colour	Gray	鋼	11	2.141	2.00e-04	32	spread	neither
+colour	Gray	進化	17	1.299	6.12e-04	30	spread	common
+colour	Gray	丈夫	9	2.122	6.22e-04	12	cannot tell	common
+colour	Gray	鋼鉄	6	2.798	7.14e-04	9	cannot tell	neither
+colour	Gray	守り	5	2.915	7.94e-04	5	cannot tell	common
 colour	Gray	磁石	3	4.982	8.84e-04	10	cannot tell	neither
-colour	Gray	鋼	10	1.911	9.00e-04	31	spread	neither
-colour	Green	葉っぱ	14	2.346	7.18e-06	54	spread	neither
-colour	Green	草木	10	3.189	4.31e-05	11	cannot tell	neither
-colour	Green	光合成	5	6.925	7.62e-05	13	cannot tell	absent
-colour	Green	香り	12	2.258	9.01e-05	55	spread	common
-colour	Green	蔓	5	5.142	1.11e-04	17	cannot tell	neither
-colour	Green	蕾	6	3.533	1.47e-04	22	cannot tell	neither
-colour	Green	花	11	2.227	2.16e-04	74	spread	core
-colour	Green	植物	7	3.134	2.60e-04	12	cannot tell	common
-colour	Green	リラックス	6	3.666	2.79e-04	8	cannot tell	neither
-colour	Green	嗅ぐ	6	3.323	2.86e-04	11	cannot tell	neither
-colour	Pink	ピンク	7	6.856	2.40e-07	12	cannot tell	neither
-colour	Pink	喉	6	3.235	1.55e-04	8	cannot tell	common
+colour	Green	葉っぱ	14	2.308	9.59e-06	54	spread	neither
+colour	Green	香り	13	2.455	1.70e-05	57	spread	common
+colour	Green	草木	10	3.096	2.09e-05	11	cannot tell	neither
+colour	Green	植物	7	3.311	1.21e-04	12	cannot tell	common
+colour	Green	蕾	6	3.596	1.31e-04	22	cannot tell	neither
+colour	Green	花	11	2.328	2.04e-04	74	spread	core
+colour	Green	森	15	1.746	2.05e-04	31	spread	common
+colour	Green	心地良い	6	4.239	2.19e-04	8	cannot tell	common
+colour	Green	光合成	5	5.1	2.37e-04	13	cannot tell	absent
+colour	Green	蔓	5	4.147	2.42e-04	17	cannot tell	neither
+colour	Green	リラックス	6	3.651	3.30e-04	8	cannot tell	neither
+colour	Green	嗅ぐ	6	3.383	4.94e-04	11	cannot tell	neither
+colour	Pink	ピンク	7	6.852	3.04e-07	12	cannot tell	neither
 colour	Pink	幸せ	4	4.098	7.28e-04	15	cannot tell	core
-colour	Red	炎	18	2.42	5.13e-08	145	spread	common
-colour	Red	摂氏	7	3.719	2.21e-05	13	cannot tell	neither
-colour	Red	燃やす	10	2.727	2.27e-05	16	cannot tell	common
-colour	Red	灼熱	7	3.764	2.53e-05	15	cannot tell	neither
-colour	Red	火力	5	4.562	5.95e-05	6	cannot tell	neither
-colour	Red	火の玉	5	5.159	1.01e-04	12	cannot tell	neither
-colour	Red	体温	9	2.38	2.01e-04	26	cannot tell	neither
-colour	Red	焼く	9	2.431	2.10e-04	13	cannot tell	common
-colour	Red	火	6	2.865	6.49e-04	13	cannot tell	core
-colour	Red	熱い	7	2.557	6.57e-04	8	cannot tell	common
-colour	Red	燃える	8	2.364	6.77e-04	22	cannot tell	common
-colour	Red	出でる	3	inf	7.31e-04	3	cannot tell	common
-colour	Red	吹く	8	2.186	7.78e-04	12	cannot tell	common
-colour	Red	火山	6	2.93	9.37e-04	31	spread	common
-colour	White	氷柱	4	6.651	1.54e-04	9	cannot tell	neither
-colour	White	持ち帰る	4	4.687	2.92e-04	5	cannot tell	common
-colour	White	猛吹雪	3	inf	5.01e-04	6	cannot tell	absent
-colour	Yellow	電気	17	2.059	9.24e-06	160	spread	core
-colour	Yellow	目覚める	8	3.111	5.96e-05	12	cannot tell	common
-colour	Yellow	火花	5	3.922	6.83e-04	18	cannot tell	neither
-shape	Armor	糸	8	3.434	1.17e-05	30	spread	common
-shape	Armor	もげる	5	4.667	3.57e-05	9	cannot tell	absent
-shape	Armor	鋏	5	4.404	6.62e-05	44	spread	common
-shape	Armor	天敵	7	2.917	1.96e-04	8	cannot tell	neither
-shape	Armor	罠	4	4.872	3.00e-04	6	cannot tell	common
-shape	Armor	鳥	7	2.565	5.64e-04	9	cannot tell	common
-shape	Armor	ねばねば	4	5.044	6.32e-04	6	cannot tell	absent
-shape	Armor	触覚	3	5.719	7.36e-04	3	cannot tell	neither
-shape	Arms	魂	8	2.764	4.70e-05	39	spread	common
-shape	Arms	道端	3	5.737	2.41e-04	4	cannot tell	neither
-shape	Arms	飛び回る	9	2.191	4.04e-04	11	cannot tell	neither
-shape	Arms	彼の世	3	5.737	4.18e-04	6	cannot tell	neither
-shape	Arms	風	6	2.85	6.00e-04	12	cannot tell	core
-shape	Arms	残る	7	2.31	6.86e-04	9	cannot tell	core
-shape	Arms	守り神	4	6.58	7.20e-04	12	cannot tell	cannot tell
-shape	Arms	浮かぶ	6	2.549	7.56e-04	8	cannot tell	common
-shape	Ball	不明	6	2.59	9.29e-04	7	cannot tell	core
-shape	Blob	交信	3	6.268	5.20e-04	3	cannot tell	neither
-shape	Blob	重宝	3	4.52	8.11e-04	4	cannot tell	neither
-shape	Bug wings	鱗粉	7	7.515	1.39e-09	23	cannot tell	absent
-shape	Bug wings	羽根	11	3.393	5.48e-09	63	spread	common
-shape	Bug wings	羽ばたく	7	3.887	1.19e-06	20	cannot tell	common
-shape	Bug wings	飛ぶ	10	2.223	1.80e-05	32	spread	core
-shape	Bug wings	蜜	5	4.263	1.85e-05	19	cannot tell	neither
-shape	Bug wings	高速	6	3.371	6.51e-05	15	cannot tell	neither
-shape	Bug wings	飛び回る	7	2.722	1.45e-04	11	cannot tell	neither
-shape	Bug wings	振り撒く	4	4.109	6.06e-04	5	cannot tell	neither
-shape	Bug wings	花畑	3	4.336	9.68e-04	5	cannot tell	neither
-shape	Fish	海	17	2.658	5.99e-10	64	spread	core
-shape	Fish	泳ぐ	14	2.741	4.68e-09	41	spread	common
-shape	Fish	鰭	6	4.225	2.04e-05	17	cannot tell	neither
-shape	Fish	水	14	1.713	2.91e-05	34	spread	core
-shape	Fish	尾鰭	4	5.031	3.33e-04	13	cannot tell	neither
-shape	Fish	獲物	16	1.195	4.21e-04	50	spread	neither
-shape	Fish	背鰭	4	4.65	5.56e-04	6	cannot tell	neither
-shape	Fish	川	6	2.764	5.93e-04	15	cannot tell	core
-shape	Fish	深海	4	4.178	6.55e-04	16	cannot tell	neither
-shape	Fish	集まる	9	1.847	7.70e-04	11	cannot tell	core
-shape	Fish	海面	4	3.852	7.85e-04	5	cannot tell	neither
+colour	Purple	毒	12	1.799	2.81e-04	55	spread	common
+colour	Red	炎	18	2.389	1.07e-07	147	spread	common
+colour	Red	火力	6	6.262	1.05e-06	7	cannot tell	neither
+colour	Red	摂氏	8	4.378	1.91e-06	14	cannot tell	neither
+colour	Red	燃やす	10	2.894	1.52e-05	16	cannot tell	common
+colour	Red	灼熱	7	3.557	2.93e-05	15	cannot tell	neither
+colour	Red	火の玉	5	5.135	1.40e-04	12	cannot tell	neither
+colour	Red	強敵	7	3.094	1.66e-04	8	cannot tell	neither
+colour	Red	燃える	9	2.578	1.79e-04	23	cannot tell	common
+colour	Red	焼く	9	2.509	1.93e-04	13	cannot tell	common
+colour	Red	体温	9	2.35	2.28e-04	26	cannot tell	neither
+colour	Red	度	18	1.308	4.26e-04	57	spread	core
+colour	Red	熱い	7	2.585	5.57e-04	8	cannot tell	common
+colour	Red	火山	6	3.025	5.59e-04	31	spread	common
+colour	Red	火	6	2.907	7.85e-04	13	cannot tell	core
+colour	Red	吹く	8	2.197	8.04e-04	12	cannot tell	common
+colour	White	雪	8	3.819	9.99e-06	22	cannot tell	common
+colour	White	氷柱	4	6.665	1.12e-04	9	cannot tell	neither
+colour	White	猛吹雪	3	inf	3.42e-04	6	cannot tell	absent
+colour	White	持ち帰る	4	4.207	7.52e-04	5	cannot tell	common
+colour	Yellow	電気	16	1.965	3.40e-05	162	spread	core
+colour	Yellow	目覚める	8	3.022	7.33e-05	12	cannot tell	common
+colour	Yellow	雷	9	2.355	4.48e-04	36	spread	common
+colour	Yellow	火花	5	4.02	5.84e-04	18	cannot tell	neither
+shape	Armor	鋏	6	7.271	4.93e-07	45	spread	common
+shape	Armor	もげる	5	6.989	1.14e-05	9	cannot tell	absent
+shape	Armor	糸	7	3.258	8.04e-05	30	spread	common
+shape	Armor	天敵	7	2.585	3.68e-04	8	cannot tell	neither
+shape	Armor	触覚	3	5.0	6.36e-04	3	cannot tell	neither
+shape	Armor	生息	8	2.266	6.82e-04	11	cannot tell	neither
+shape	Armor	ねばねば	4	4.481	8.69e-04	6	cannot tell	absent
+shape	Arms	魂	8	2.607	1.01e-04	39	spread	common
+shape	Arms	道端	3	6.331	1.04e-04	4	cannot tell	neither
+shape	Arms	飛び回る	9	2.213	3.11e-04	11	cannot tell	neither
+shape	Arms	守り神	4	6.055	3.41e-04	12	cannot tell	cannot tell
+shape	Arms	彼の世	3	5.331	4.18e-04	6	cannot tell	neither
+shape	Arms	浮かぶ	6	2.58	6.97e-04	8	cannot tell	common
+shape	Arms	残る	7	2.298	7.59e-04	9	cannot tell	core
+shape	Arms	さ迷う	5	3.028	9.83e-04	10	cannot tell	common
+shape	Ball	殻	8	2.62	1.63e-04	50	spread	common
+shape	Ball	不明	6	2.613	9.63e-04	7	cannot tell	core
+shape	Blob	交信	3	6.278	4.08e-04	3	cannot tell	neither
+shape	Blob	再生	5	3.319	5.34e-04	15	cannot tell	common
+shape	Bug wings	鱗粉	7	7.527	6.97e-10	23	cannot tell	absent
+shape	Bug wings	羽根	11	3.496	1.80e-09	63	spread	common
+shape	Bug wings	羽ばたく	7	3.728	2.18e-06	20	cannot tell	common
+shape	Bug wings	飛ぶ	10	2.332	7.85e-06	32	spread	core
+shape	Bug wings	蜜	5	4.602	1.08e-05	19	cannot tell	neither
+shape	Bug wings	高速	6	3.244	8.70e-05	15	cannot tell	neither
+shape	Bug wings	飛び回る	7	2.669	1.29e-04	11	cannot tell	neither
+shape	Bug wings	振り撒く	4	4.389	2.82e-04	5	cannot tell	neither
+shape	Fish	海	19	2.811	1.35e-11	67	spread	core
+shape	Fish	泳ぐ	16	3.01	5.19e-11	43	spread	common
+shape	Fish	鰭	7	4.972	1.44e-06	18	cannot tell	neither
+shape	Fish	水	15	1.769	9.17e-06	37	spread	core
+shape	Fish	尾鰭	5	5.604	2.99e-05	14	cannot tell	neither
+shape	Fish	獲物	18	1.309	4.41e-05	54	spread	neither
+shape	Fish	集まる	10	2.041	1.28e-04	12	cannot tell	core
+shape	Fish	背鰭	4	5.649	1.81e-04	6	cannot tell	neither
+shape	Fish	ノット	4	5.624	2.01e-04	10	cannot tell	neither
+shape	Fish	川	6	2.827	5.36e-04	15	cannot tell	core
+shape	Heads	進化	6	3.09	4.37e-05	10	cannot tell	common
+shape	Heads	合う	5	4.215	4.98e-05	5	cannot tell	core
+shape	Heads	双子	3	inf	1.44e-04	6	cannot tell	neither
+shape	Heads	磁力	3	7.295	1.82e-04	16	cannot tell	neither
 shape	Heads	連結	3	7.285	1.91e-04	10	cannot tell	common
-shape	Heads	双子	3	inf	2.20e-04	6	cannot tell	neither
-shape	Heads	磁力	3	5.71	4.87e-04	16	cannot tell	neither
-shape	Humanoid	指先	8	4.318	3.03e-05	13	cannot tell	neither
-shape	Humanoid	鍛え上げる	4	inf	3.02e-04	5	cannot tell	neither
-shape	Humanoid	持ち歩く	5	4.903	6.14e-04	6	cannot tell	neither
-shape	Legs	歩く	8	2.739	3.35e-05	20	cannot tell	core
-shape	Quadruped	鬣	7	inf	6.37e-06	38	spread	neither
-shape	Quadruped	忠実	7	3.877	9.77e-05	12	cannot tell	common
-shape	Quadruped	体毛	20	1.596	1.23e-04	78	spread	neither
-shape	Quadruped	静電気	7	5.097	1.28e-04	16	cannot tell	absent
-shape	Quadruped	毛並み	6	4.959	1.96e-04	15	cannot tell	neither
-shape	Quadruped	群れ	28	1.085	3.58e-04	59	spread	common
-shape	Quadruped	力持ち	8	2.748	4.88e-04	15	cannot tell	neither
-shape	Quadruped	吠える	7	3.427	7.92e-04	15	cannot tell	neither
-shape	Quadruped	匂い	17	1.477	8.81e-04	43	spread	common
-shape	Squiggle	干涸びる	3	7.267	4.83e-04	4	cannot tell	neither
-shape	Tentacles	触手	6	4.835	1.70e-06	36	spread	neither
-shape	Tentacles	海底	6	3.671	9.91e-06	7	cannot tell	neither
-shape	Tentacles	巻き付く	3	4.991	4.91e-04	4	cannot tell	neither
-shape	Upright	叩きのめす	10	3.025	4.06e-05	14	cannot tell	cannot tell
-shape	Upright	尻尾	35	1.085	1.67e-04	167	spread	common
-shape	Wings	飛ぶ	33	2.758	1.20e-18	103	spread	core
-shape	Wings	羽根	23	3.075	8.93e-14	69	spread	common
-shape	Wings	翼	18	4.191	1.92e-13	49	spread	common
-shape	Wings	大空	11	5.161	5.92e-10	27	cannot tell	neither
-shape	Wings	羽ばたく	14	3.676	3.72e-09	32	spread	common
-shape	Wings	空	19	2.415	2.45e-08	34	spread	core
-shape	Wings	飛行	9	3.677	1.13e-06	13	cannot tell	common
-shape	Wings	羽毛	8	4.033	2.43e-06	16	cannot tell	neither
-shape	Wings	飛び回る	14	2.135	1.05e-05	33	spread	neither
-shape	Wings	滑空	5	5.97	1.60e-05	9	cannot tell	neither
-shape	Wings	切り立つ	4	inf	1.34e-04	4	cannot tell	neither
-shape	Wings	巣	13	1.877	1.45e-04	28	cannot tell	common
-shape	Wings	掴む	8	2.731	1.87e-04	9	cannot tell	common
-shape	Wings	尾羽	4	inf	1.87e-04	4	cannot tell	absent
-shape	Wings	旋回	4	6.572	4.14e-04	4	cannot tell	neither
-shape	Wings	鳴く	8	2.286	7.19e-04	13	cannot tell	neither
-shape	Wings	羽音	4	4.314	8.02e-04	6	cannot tell	neither
-shape	Wings	飛翔	4	3.671	9.62e-04	4	cannot tell	neither
+shape	Humanoid	指先	9	6.17	4.87e-07	14	cannot tell	neither
+shape	Humanoid	拳	10	2.725	2.18e-04	14	cannot tell	common
+shape	Humanoid	鍛え上げる	4	inf	3.99e-04	5	cannot tell	neither
+shape	Humanoid	持ち歩く	5	4.903	7.18e-04	6	cannot tell	neither
+shape	Legs	歩く	8	2.726	2.23e-05	20	cannot tell	core
+shape	Quadruped	忠実	8	4.896	4.04e-06	13	cannot tell	common
+shape	Quadruped	鬣	7	inf	4.79e-06	38	spread	neither
+shape	Quadruped	体毛	20	1.534	2.01e-04	78	spread	neither
+shape	Quadruped	毛並み	6	4.949	2.24e-04	15	cannot tell	neither
+shape	Quadruped	群れ	28	1.119	2.43e-04	59	spread	common
+shape	Quadruped	吠える	7	3.51	5.33e-04	15	cannot tell	neither
+shape	Quadruped	力持ち	8	2.712	5.99e-04	15	cannot tell	neither
+shape	Quadruped	御八つ	5	inf	7.00e-04	7	cannot tell	neither
+shape	Squiggle	崩れる	4	3.984	8.04e-04	7	cannot tell	common
+shape	Tentacles	触手	7	5.35	4.43e-08	37	spread	neither
+shape	Tentacles	海底	6	3.565	1.20e-05	7	cannot tell	neither
+shape	Tentacles	絡み付く	3	7.331	4.20e-05	3	cannot tell	neither
+shape	Tentacles	本	7	2.441	1.71e-04	26	spread	core
+shape	Tentacles	巻き付く	3	4.728	7.35e-04	4	cannot tell	neither
+shape	Upright	叩きのめす	10	2.981	4.47e-05	14	cannot tell	cannot tell
+shape	Upright	尻尾	35	1.16	8.72e-05	167	spread	common
+shape	Wings	飛ぶ	33	2.922	1.37e-19	103	spread	core
+shape	Wings	羽根	25	3.396	7.25e-16	75	spread	common
+shape	Wings	翼	19	4.554	7.95e-15	51	spread	common
+shape	Wings	羽ばたく	14	3.672	3.20e-09	32	cannot tell	common
+shape	Wings	空	19	2.545	8.69e-09	34	spread	core
+shape	Wings	大空	10	5.204	1.33e-08	27	cannot tell	neither
+shape	Wings	飛行	10	4.179	8.52e-08	14	cannot tell	common
+shape	Wings	羽毛	9	4.668	3.26e-07	17	cannot tell	neither
+shape	Wings	巣	15	2.221	5.25e-06	31	cannot tell	common
+shape	Wings	飛び回る	14	2.269	8.77e-06	34	spread	neither
+shape	Wings	滑空	5	5.964	2.10e-05	9	cannot tell	neither
+shape	Wings	尾羽	4	inf	1.40e-04	4	cannot tell	absent
+shape	Wings	嘴	7	3.101	1.47e-04	40	spread	neither
+shape	Wings	掴む	8	2.749	2.55e-04	9	cannot tell	common
+shape	Wings	旋回	4	7.549	4.31e-04	4	cannot tell	neither
+shape	Wings	鳴く	8	2.341	6.60e-04	13	cannot tell	neither
 habitat	cave	洞窟	5	3.67	3.84e-04	16	cannot tell	neither
 habitat	cave	圧力	3	inf	4.76e-04	4	cannot tell	common
 habitat	forest	森	14	3.296	9.30e-07	47	spread	common
@@ -786,7 +794,7 @@ habitat	mountain	火口	4	5.129	6.79e-04	9	cannot tell	neither
 habitat	rare	姿	9	1.698	4.24e-04	20	cannot tell	core
 habitat	rough terrain	高速	7	3.175	2.61e-05	10	cannot tell	neither
 habitat	rough terrain	砂漠	3	inf	5.00e-04	29	not spread	common
-habitat	sea	海	21	3.747	1.48e-17	109	spread	core
+habitat	sea	海	21	3.853	4.93e-18	109	spread	core
 habitat	sea	海底	13	6.224	5.21e-13	28	cannot tell	neither
 habitat	sea	泳ぐ	16	3.24	5.25e-11	57	not spread	common
 habitat	sea	海面	7	inf	5.90e-07	9	cannot tell	neither
@@ -812,192 +820,213 @@ habitat	water's edge	水	14	1.544	2.20e-04	65	spread	core
 habitat	water's edge	池	7	3.081	4.54e-04	15	cannot tell	common
 habitat	water's edge	粘液	4	inf	5.26e-04	4	cannot tell	neither
 habitat	water's edge	湖	6	3.585	6.40e-04	20	cannot tell	common
-egg group	Amorphous	さ迷う	8	4.244	4.58e-07	19	cannot tell	common
-egg group	Amorphous	彼の世	5	inf	2.00e-06	15	cannot tell	neither
-egg group	Amorphous	魂	10	2.828	6.26e-06	58	not spread	common
-egg group	Amorphous	呪い	6	3.952	3.29e-05	18	cannot tell	common
-egg group	Amorphous	怨念	5	4.937	5.34e-05	13	cannot tell	absent
-egg group	Amorphous	呪う	4	inf	6.17e-05	4	cannot tell	neither
-egg group	Amorphous	真夜中	6	2.99	2.33e-04	9	cannot tell	absent
-egg group	Amorphous	暗がり	3	inf	6.67e-04	4	cannot tell	neither
-egg group	Amorphous	死者	4	4.03	8.51e-04	5	cannot tell	common
-egg group	Bug	糸	11	5.902	1.31e-10	48	spread	common
-egg group	Bug	鱗粉	7	6.087	3.72e-07	23	cannot tell	absent
-egg group	Bug	蜜	7	4.623	1.23e-06	36	spread	neither
-egg group	Bug	触角	8	4.155	1.29e-06	18	cannot tell	neither
-egg group	Bug	巣	15	2.268	1.42e-06	27	not spread	common
-egg group	Bug	飛ぶ	17	1.576	3.34e-05	33	spread	core
-egg group	Bug	木	14	1.817	4.43e-05	31	spread	core
-egg group	Bug	好物	10	2.386	7.14e-05	11	cannot tell	common
-egg group	Bug	触覚	4	6.037	1.19e-04	5	cannot tell	neither
-egg group	Bug	大きな	19	1.195	1.54e-04	39	spread	core
-egg group	Bug	尻	7	3.052	1.77e-04	19	cannot tell	common
-egg group	Bug	樹液	4	5.307	1.98e-04	11	cannot tell	absent
-egg group	Bug	大木	8	2.581	2.29e-04	11	cannot tell	neither
-egg group	Bug	飛び回る	11	1.89	2.38e-04	17	cannot tell	neither
-egg group	Bug	殻	10	2.076	2.42e-04	40	spread	common
-egg group	Bug	花畑	4	4.644	2.51e-04	7	cannot tell	neither
-egg group	Bug	毒	11	1.925	4.04e-04	41	spread	common
-egg group	Bug	液体	7	2.713	4.32e-04	12	cannot tell	common
-egg group	Bug	羽ばたく	8	2.37	4.46e-04	22	cannot tell	common
-egg group	Bug	高速	8	2.352	4.95e-04	17	cannot tell	neither
-egg group	Bug	羽根	12	1.687	5.33e-04	55	spread	common
-egg group	Bug	天敵	8	2.274	8.12e-04	9	cannot tell	neither
-egg group	Dragon	洞窟	10	3.296	1.13e-06	17	cannot tell	neither
-egg group	Dragon	無敵	3	inf	3.88e-04	5	cannot tell	neither
-egg group	Dragon	吐く	8	2.337	3.91e-04	17	cannot tell	common
-egg group	Dragon	襲い掛かる	8	2.208	6.92e-04	9	cannot tell	common
-egg group	Dragon	巨大	8	2.175	8.73e-04	9	cannot tell	core
-egg group	Fairy	大事	8	2.459	2.80e-04	12	cannot tell	common
-egg group	Fairy	漂う	8	2.418	3.25e-04	16	cannot tell	common
-egg group	Fairy	幸せ	5	3.849	3.41e-04	29	cannot tell	core
-egg group	Fairy	ショート	3	inf	6.10e-04	5	cannot tell	neither
-egg group	Fairy	元気	10	1.812	7.37e-04	14	cannot tell	core
-egg group	Field	尻尾	43	1.631	1.80e-08	226	spread	common
-egg group	Field	体毛	30	2.156	4.36e-08	108	spread	neither
-egg group	Field	毛	18	2.261	3.11e-05	46	not spread	common
-egg group	Field	鼻	20	2.089	3.69e-05	59	spread	common
-egg group	Field	木の実	21	1.828	4.74e-05	47	not spread	neither
-egg group	Field	気性	17	2.137	6.34e-05	27	cannot tell	neither
-egg group	Field	鬣	7	inf	1.45e-04	38	spread	neither
-egg group	Field	顔	21	1.673	2.03e-04	45	spread	core
-egg group	Field	御陰	12	2.773	2.35e-04	13	cannot tell	common
-egg group	Field	立てる	14	2.303	2.54e-04	25	cannot tell	core
-egg group	Field	大切	14	2.118	2.98e-04	17	cannot tell	core
-egg group	Field	引っ掻く	6	inf	3.65e-04	8	cannot tell	neither
-egg group	Field	荒い	14	2.159	3.73e-04	19	cannot tell	common
-egg group	Field	怯む	12	2.282	5.19e-04	13	cannot tell	neither
-egg group	Field	伸びる	17	1.676	5.50e-04	33	cannot tell	core
-egg group	Field	燃やす	13	1.923	7.72e-04	25	cannot tell	common
-egg group	Field	増す	11	2.408	7.77e-04	12	cannot tell	common
-egg group	Field	頭突き	10	2.461	8.61e-04	16	cannot tell	absent
-egg group	Field	リーダー	10	2.578	8.85e-04	17	cannot tell	neither
-egg group	Field	走る	17	1.545	9.77e-04	44	spread	core
-egg group	Flying	羽根	20	3.145	7.64e-13	73	spread	common
-egg group	Flying	飛ぶ	23	2.321	3.73e-11	96	spread	core
-egg group	Flying	大空	11	5.358	4.66e-10	27	cannot tell	neither
-egg group	Flying	空	17	2.706	5.71e-09	29	cannot tell	core
-egg group	Flying	翼	13	3.38	1.64e-08	43	spread	common
-egg group	Flying	飛び回る	15	2.652	5.66e-08	34	spread	neither
-egg group	Flying	羽毛	7	4.087	1.04e-05	10	cannot tell	neither
-egg group	Flying	飛行	7	3.82	2.64e-05	11	cannot tell	common
-egg group	Flying	嘴	7	3.263	7.30e-05	41	spread	neither
-egg group	Flying	飛翔	4	5.322	8.62e-05	5	cannot tell	neither
-egg group	Flying	掴む	8	2.76	1.25e-04	9	cannot tell	common
-egg group	Flying	旋回	4	6.607	1.82e-04	4	cannot tell	neither
-egg group	Flying	羽ばたく	8	2.478	3.60e-04	20	cannot tell	common
-egg group	Flying	鳴く	8	2.414	3.73e-04	13	cannot tell	neither
-egg group	Flying	尾羽	3	6.219	9.51e-04	3	cannot tell	absent
-egg group	Grass	香り	14	3.585	2.14e-09	63	spread	common
-egg group	Grass	花	13	3.209	2.41e-08	76	spread	core
-egg group	Grass	日差し	9	4.624	2.45e-08	17	cannot tell	neither
-egg group	Grass	花弁	9	5.094	2.62e-08	29	cannot tell	common
-egg group	Grass	葉っぱ	13	3.121	4.69e-08	47	spread	neither
-egg group	Grass	蕾	8	5.296	7.85e-08	28	cannot tell	neither
-egg group	Grass	甘い	13	2.874	2.52e-07	45	spread	common
-egg group	Grass	浴びる	16	2.227	5.99e-07	37	spread	common
-egg group	Grass	誘う	11	3.013	6.52e-07	19	cannot tell	core
-egg group	Grass	ばら蒔く	8	4.087	2.86e-06	21	cannot tell	common
+egg group	Amorphous	さ迷う	8	3.989	1.06e-06	19	cannot tell	common
+egg group	Amorphous	彼の世	5	inf	2.13e-06	15	cannot tell	neither
+egg group	Amorphous	魂	10	2.94	3.21e-06	58	not spread	common
+egg group	Amorphous	呪い	6	3.947	3.97e-05	18	cannot tell	common
+egg group	Amorphous	呪う	4	inf	6.59e-05	4	cannot tell	neither
+egg group	Amorphous	怨念	5	4.483	9.28e-05	13	cannot tell	absent
+egg group	Amorphous	暗がり	3	inf	3.88e-04	4	cannot tell	neither
+egg group	Amorphous	真夜中	6	2.902	4.00e-04	9	cannot tell	absent
+egg group	Amorphous	宿る	6	3.136	4.56e-04	14	cannot tell	common
+egg group	Amorphous	死ぬ	8	2.329	4.62e-04	14	cannot tell	core
+egg group	Amorphous	吸い取る	8	2.237	6.27e-04	19	cannot tell	neither
+egg group	Amorphous	死者	4	4.163	6.47e-04	5	cannot tell	common
+egg group	Amorphous	命	7	2.472	7.86e-04	18	cannot tell	core
+egg group	Bug	糸	10	5.758	1.34e-09	48	spread	common
+egg group	Bug	鱗粉	7	5.816	5.35e-07	23	cannot tell	absent
+egg group	Bug	触角	8	4.102	7.78e-07	18	cannot tell	neither
+egg group	Bug	蜜	7	4.511	1.65e-06	36	spread	neither
+egg group	Bug	巣	14	2.189	8.30e-06	25	not spread	common
+egg group	Bug	木	14	1.862	3.18e-05	31	spread	core
+egg group	Bug	飛ぶ	17	1.498	5.51e-05	33	spread	core
+egg group	Bug	好物	10	2.367	7.81e-05	11	cannot tell	common
+egg group	Bug	触覚	4	6.044	7.91e-05	5	cannot tell	neither
+egg group	Bug	樹液	4	5.066	1.28e-04	11	cannot tell	absent
+egg group	Bug	殻	10	2.182	1.29e-04	40	spread	common
+egg group	Bug	大木	8	2.52	2.40e-04	11	cannot tell	neither
+egg group	Bug	尻	7	2.996	2.53e-04	19	cannot tell	common
+egg group	Bug	花畑	4	4.822	2.87e-04	7	cannot tell	neither
+egg group	Bug	毒	11	1.949	3.35e-04	41	spread	common
+egg group	Bug	大きな	19	1.127	3.55e-04	39	spread	core
+egg group	Bug	高速	8	2.423	3.79e-04	17	cannot tell	neither
+egg group	Bug	液体	7	2.69	3.87e-04	12	cannot tell	common
+egg group	Bug	飛び回る	11	1.776	4.95e-04	17	cannot tell	neither
+egg group	Bug	羽ばたく	8	2.315	5.24e-04	22	cannot tell	common
+egg group	Bug	羽根	12	1.674	5.77e-04	55	spread	common
+egg group	Dragon	洞窟	10	3.27	1.22e-06	17	cannot tell	neither
+egg group	Dragon	無敵	3	inf	1.27e-04	5	cannot tell	neither
+egg group	Dragon	襲い掛かる	8	2.348	3.31e-04	9	cannot tell	common
+egg group	Dragon	吐く	8	2.329	4.52e-04	17	cannot tell	common
+egg group	Dragon	巨大	8	2.226	7.51e-04	9	cannot tell	core
+egg group	Fairy	大事	8	2.545	2.75e-04	12	cannot tell	common
+egg group	Fairy	幸せ	5	3.937	2.85e-04	29	cannot tell	core
+egg group	Fairy	元気	10	1.834	6.66e-04	14	cannot tell	core
+egg group	Fairy	漂う	8	2.219	6.75e-04	16	cannot tell	common
+egg group	Field	体毛	31	2.437	1.37e-09	109	spread	neither
+egg group	Field	尻尾	43	1.695	1.01e-08	228	spread	common
+egg group	Field	毛	18	2.259	2.94e-05	46	not spread	common
+egg group	Field	鼻	20	2.142	3.23e-05	59	spread	common
+egg group	Field	群れ	38	1.094	1.04e-04	93	spread	common
+egg group	Field	鬣	7	inf	1.20e-04	38	spread	neither
+egg group	Field	頭突き	11	2.932	1.47e-04	17	cannot tell	absent
+egg group	Field	気性	16	2.07	1.62e-04	26	cannot tell	neither
+egg group	Field	御陰	12	2.764	2.10e-04	13	cannot tell	common
+egg group	Field	木の実	20	1.61	2.56e-04	46	not spread	neither
+egg group	Field	引っ掻く	6	inf	2.92e-04	8	cannot tell	neither
+egg group	Field	顔	21	1.596	3.25e-04	45	spread	core
+egg group	Field	怯む	12	2.34	4.06e-04	13	cannot tell	neither
+egg group	Field	伸びる	17	1.684	4.87e-04	33	cannot tell	core
+egg group	Field	興奮	10	2.449	7.25e-04	14	cannot tell	common
+egg group	Field	立てる	14	1.984	7.69e-04	25	cannot tell	core
+egg group	Field	リーダー	10	2.622	7.98e-04	17	cannot tell	neither
+egg group	Field	燃やす	13	1.885	8.32e-04	25	cannot tell	common
+egg group	Field	走る	17	1.542	8.83e-04	44	spread	core
+egg group	Flying	羽根	22	3.393	5.24e-15	79	spread	common
+egg group	Flying	飛ぶ	23	2.422	1.90e-11	96	spread	core
+egg group	Flying	翼	14	3.822	4.14e-10	45	spread	common
+egg group	Flying	空	17	2.816	2.20e-09	29	cannot tell	core
+egg group	Flying	大空	10	5.447	5.24e-09	27	cannot tell	neither
+egg group	Flying	飛び回る	15	2.821	3.16e-08	35	spread	neither
+egg group	Flying	羽毛	8	4.671	8.77e-07	11	cannot tell	neither
+egg group	Flying	飛行	8	4.49	1.82e-06	12	cannot tell	common
+egg group	Flying	嘴	8	3.552	4.97e-06	42	spread	neither
+egg group	Flying	旋回	4	7.6	1.48e-04	4	cannot tell	neither
+egg group	Flying	掴む	8	2.777	1.77e-04	9	cannot tell	common
+egg group	Flying	鳴く	8	2.552	2.13e-04	13	cannot tell	neither
+egg group	Flying	羽ばたく	8	2.567	2.15e-04	20	cannot tell	common
+egg group	Flying	飛翔	4	4.778	4.40e-04	5	cannot tell	neither
+egg group	Flying	巣	11	1.824	5.52e-04	26	cannot tell	common
+egg group	Flying	尾羽	3	7.209	5.76e-04	3	cannot tell	absent
+egg group	Flying	疲れる	8	2.162	9.87e-04	8	cannot tell	common
+egg group	Grass	香り	15	3.641	1.70e-10	65	spread	common
+egg group	Grass	浴びる	18	2.557	2.53e-09	39	spread	common
+egg group	Grass	花弁	9	5.99	2.63e-09	29	cannot tell	common
+egg group	Grass	日差し	9	4.894	2.65e-09	17	cannot tell	neither
+egg group	Grass	花	13	3.247	2.31e-08	76	spread	core
+egg group	Grass	葉っぱ	13	3.025	6.93e-08	47	spread	neither
+egg group	Grass	蕾	8	5.163	7.26e-08	28	cannot tell	neither
+egg group	Grass	甘い	13	2.86	2.29e-07	45	spread	common
+egg group	Grass	誘う	11	3.09	3.09e-07	19	cannot tell	core
+egg group	Grass	ばら蒔く	8	3.971	2.70e-06	21	cannot tell	common
 egg group	Grass	胞子	5	inf	4.56e-06	37	spread	neither
-egg group	Grass	蔓	5	5.621	3.27e-05	40	spread	neither
-egg group	Grass	昼間	8	2.953	4.44e-05	16	cannot tell	common
-egg group	Grass	リラックス	6	3.671	1.06e-04	8	cannot tell	neither
-egg group	Grass	嗅ぐ	6	3.793	1.21e-04	12	cannot tell	neither
-egg group	Grass	栄養	9	2.474	1.24e-04	24	cannot tell	common
-egg group	Grass	枯れる	6	3.793	1.24e-04	9	cannot tell	common
-egg group	Grass	湿る	6	3.6	1.39e-04	12	cannot tell	common
-egg group	Grass	頭	21	1.109	1.56e-04	63	spread	core
-egg group	Grass	植物	6	3.356	1.70e-04	10	cannot tell	common
-egg group	Grass	太陽	9	2.293	2.44e-04	31	spread	core
-egg group	Grass	傘	4	4.815	2.85e-04	10	cannot tell	common
-egg group	Grass	振り回す	8	2.366	3.76e-04	9	cannot tell	common
-egg group	Grass	誘き寄せる	6	3.015	3.87e-04	11	cannot tell	neither
-egg group	Grass	飲む	8	2.426	4.56e-04	13	cannot tell	core
-egg group	Grass	咲く	6	3.211	4.68e-04	17	cannot tell	common
-egg group	Grass	元気	11	1.751	6.96e-04	24	cannot tell	core
-egg group	Grass	花粉	5	3.305	7.14e-04	16	cannot tell	neither
-egg group	Grass	光合成	4	4.992	8.31e-04	6	cannot tell	absent
-egg group	Grass	南国	3	5.248	8.86e-04	5	cannot tell	common
-egg group	Human-Like	励む	5	inf	7.83e-06	5	cannot tell	common
-egg group	Human-Like	繰り出す	9	2.712	4.80e-05	17	cannot tell	common
-egg group	Human-Like	拳	7	3.056	1.54e-04	10	cannot tell	common
-egg group	Human-Like	技	10	2.024	4.18e-04	17	cannot tell	common
-egg group	Human-Like	チョップ	3	inf	6.22e-04	7	cannot tell	absent
-egg group	Human-Like	腰	4	4.17	7.72e-04	9	cannot tell	common
+egg group	Grass	頭	23	1.249	1.01e-05	66	spread	core
+egg group	Grass	栄養	10	2.73	1.15e-05	26	cannot tell	common
+egg group	Grass	太陽	10	2.513	2.99e-05	32	spread	core
+egg group	Grass	飲む	9	2.762	3.03e-05	14	cannot tell	core
+egg group	Grass	昼間	8	2.936	3.70e-05	16	cannot tell	common
+egg group	Grass	蔓	5	4.937	7.05e-05	40	spread	neither
+egg group	Grass	リラックス	6	3.802	8.56e-05	8	cannot tell	neither
+egg group	Grass	枯れる	6	4.005	9.98e-05	9	cannot tell	common
+egg group	Grass	嗅ぐ	6	3.788	1.25e-04	12	cannot tell	neither
+egg group	Grass	開く	8	2.648	1.50e-04	19	cannot tell	core
+egg group	Grass	湿る	6	3.59	1.64e-04	12	cannot tell	common
+egg group	Grass	植物	6	3.312	1.74e-04	10	cannot tell	common
+egg group	Grass	森	11	1.992	2.02e-04	54	not spread	common
+egg group	Grass	傘	4	5.3	2.14e-04	10	cannot tell	common
+egg group	Grass	養分	4	5.3	2.37e-04	6	cannot tell	neither
+egg group	Grass	光	12	1.7	3.99e-04	36	spread	core
+egg group	Grass	花粉	5	3.316	5.75e-04	16	cannot tell	neither
+egg group	Grass	元気	11	1.75	5.89e-04	24	cannot tell	core
+egg group	Grass	咲く	6	3.077	5.90e-04	17	cannot tell	common
+egg group	Grass	南国	3	5.663	7.03e-04	5	cannot tell	common
+egg group	Grass	強まる	5	3.053	9.00e-04	5	cannot tell	neither
+egg group	Human-Like	励む	5	inf	6.71e-06	5	cannot tell	common
+egg group	Human-Like	繰り出す	9	2.744	3.16e-05	17	cannot tell	common
+egg group	Human-Like	闘志	4	6.03	1.76e-04	4	cannot tell	neither
+egg group	Human-Like	拳	7	3.039	2.05e-04	10	cannot tell	common
+egg group	Human-Like	技	10	1.997	4.10e-04	17	cannot tell	common
+egg group	Human-Like	チョップ	3	inf	6.10e-04	7	cannot tell	absent
+egg group	Human-Like	放つ	14	1.382	6.70e-04	21	cannot tell	common
+egg group	Human-Like	磨く	5	3.603	6.91e-04	5	cannot tell	common
 egg group	Mineral	磁力	5	inf	1.66e-06	57	spread	neither
 egg group	Mineral	磁石	4	inf	2.88e-05	15	cannot tell	neither
-egg group	Mineral	移動	14	1.749	7.10e-05	31	cannot tell	common
-egg group	Mineral	成分	11	1.91	2.01e-04	16	cannot tell	neither
-egg group	Mineral	宇宙	6	2.895	9.54e-04	8	cannot tell	common
-egg group	Monster	背中	14	1.734	9.92e-05	51	spread	common
-egg group	Monster	鋼鉄	7	3.017	2.48e-04	9	cannot tell	neither
-egg group	Monster	山	11	1.975	2.64e-04	37	spread	core
-egg group	Monster	リラックス	6	3.555	3.09e-04	6	cannot tell	neither
-egg group	Monster	兜	3	inf	5.44e-04	3	cannot tell	neither
-egg group	Undiscovered	姿	55	2.166	7.72e-14	108	spread	core
-egg group	Undiscovered	伝説	22	6.966	4.97e-11	55	spread	common
-egg group	Undiscovered	世界	22	4.049	4.42e-08	32	spread	core
-egg group	Undiscovered	持つ	41	1.296	9.18e-07	62	spread	core
-egg group	Undiscovered	力	38	1.478	1.89e-06	62	spread	core
-egg group	Undiscovered	神話	10	inf	3.66e-06	20	cannot tell	common
-egg group	Undiscovered	呼ぶ	21	2.754	3.70e-06	30	cannot tell	core
-egg group	Undiscovered	能力	14	3.164	4.34e-05	22	cannot tell	common
-egg group	Undiscovered	大地	11	5.708	4.57e-05	24	cannot tell	common
-egg group	Undiscovered	別世界	5	inf	1.52e-04	9	cannot tell	absent
-egg group	Undiscovered	湧き上がる	3	inf	2.33e-04	3	cannot tell	neither
+egg group	Mineral	移動	14	1.716	7.33e-05	31	cannot tell	common
+egg group	Mineral	成分	11	2.049	1.20e-04	18	cannot tell	neither
+egg group	Mineral	生まれる	14	1.458	5.49e-04	26	cannot tell	core
+egg group	Mineral	ビーム	6	2.858	9.94e-04	8	cannot tell	neither
+egg group	Monster	背中	14	1.881	3.54e-05	51	spread	common
+egg group	Monster	リラックス	6	3.685	2.23e-04	6	cannot tell	neither
+egg group	Monster	鋼鉄	7	2.974	2.61e-04	9	cannot tell	neither
+egg group	Monster	山	11	1.895	3.92e-04	37	spread	core
+egg group	Monster	兜	3	inf	6.21e-04	3	cannot tell	neither
+egg group	Undiscovered	姿	55	2.207	2.54e-14	114	spread	core
+egg group	Undiscovered	伝説	22	7.211	5.94e-11	55	spread	common
+egg group	Undiscovered	世界	22	4.905	1.01e-09	32	spread	core
+egg group	Undiscovered	力	37	1.923	1.40e-08	63	spread	core
+egg group	Undiscovered	呼ぶ	21	2.509	2.83e-06	30	cannot tell	core
+egg group	Undiscovered	神話	10	inf	3.04e-06	20	cannot tell	common
+egg group	Undiscovered	持つ	43	1.2	3.86e-06	64	spread	core
+egg group	Undiscovered	大地	12	8.516	2.30e-05	25	cannot tell	common
+egg group	Undiscovered	別世界	5	inf	1.08e-04	9	cannot tell	absent
+egg group	Undiscovered	能力	14	2.263	2.06e-04	22	cannot tell	common
+egg group	Undiscovered	生物	18	5.931	2.50e-04	17	cannot tell	common
+egg group	Undiscovered	湧き上がる	3	inf	2.72e-04	3	cannot tell	neither
+egg group	Undiscovered	本来	10	4.793	3.55e-04	6	cannot tell	core
 egg group	Undiscovered	伝わる	7	7.948	5.21e-04	6	cannot tell	core
-egg group	Water 1	泳ぐ	24	2.733	4.84e-12	87	spread	common
-egg group	Water 1	海	26	2.379	4.60e-11	128	spread	core
-egg group	Water 1	水	30	1.959	1.10e-10	103	spread	core
-egg group	Water 1	水中	15	3.785	2.16e-10	34	cannot tell	common
-egg group	Water 1	陸地	8	4.992	7.07e-07	12	cannot tell	neither
-egg group	Water 1	粘液	8	4.181	2.95e-06	13	cannot tell	neither
-egg group	Water 1	上がる	15	2.066	7.04e-06	20	cannot tell	core
-egg group	Water 1	長い	24	1.285	1.29e-05	39	spread	core
-egg group	Water 1	くねる	6	4.71	2.15e-05	8	cannot tell	neither
-egg group	Water 1	鰭	8	3.581	3.01e-05	14	cannot tell	neither
-egg group	Water 1	地上	13	2.182	3.81e-05	19	cannot tell	core
-egg group	Water 1	川	11	2.571	3.98e-05	24	cannot tell	core
-egg group	Water 1	川底	6	4.771	4.25e-05	10	cannot tell	cannot tell
-egg group	Water 1	流れ	10	2.758	4.58e-05	17	cannot tell	core
-egg group	Water 1	泳ぎ回る	7	3.943	7.31e-05	10	cannot tell	absent
-egg group	Water 1	浮き袋	4	inf	7.55e-05	16	cannot tell	absent
-egg group	Water 1	水辺	9	2.714	7.56e-05	13	cannot tell	neither
-egg group	Water 1	陸	8	3.059	7.75e-05	19	cannot tell	common
-egg group	Water 1	水草	4	inf	3.22e-04	9	cannot tell	neither
-egg group	Water 1	再生	8	2.784	3.56e-04	14	cannot tell	common
-egg group	Water 1	泳ぎ	5	4.285	4.18e-04	18	cannot tell	neither
-egg group	Water 1	泥	6	3.271	4.86e-04	17	cannot tell	common
-egg group	Water 1	水温	4	inf	7.59e-04	6	cannot tell	neither
-egg group	Water 1	弾く	6	3.052	8.24e-04	9	cannot tell	common
-egg group	Water 2	泳ぐ	11	2.737	1.00e-07	28	cannot tell	common
-egg group	Water 2	海	11	2.302	4.69e-06	28	cannot tell	core
-egg group	Water 2	尾鰭	4	5.651	7.00e-05	13	cannot tell	neither
-egg group	Water 2	背鰭	4	5.658	1.09e-04	6	cannot tell	neither
-egg group	Water 2	鰭	5	4.07	1.13e-04	16	cannot tell	neither
-egg group	Water 2	深海	4	4.495	2.29e-04	16	cannot tell	neither
-egg group	Water 2	海面	4	4.35	2.41e-04	5	cannot tell	neither
-egg group	Water 3	海底	8	3.856	9.51e-07	16	cannot tell	neither
-egg group	Water 3	復活	7	3.369	2.34e-05	14	cannot tell	common
-egg group	Water 3	鋏	5	5.913	3.60e-05	49	spread	common
-egg group	Water 3	もげる	4	7.607	5.37e-05	9	cannot tell	absent
-egg group	Water 3	砂浜	5	4.363	5.90e-05	10	cannot tell	common
-egg group	Water 3	甲羅	5	5.106	6.28e-05	10	cannot tell	neither
-egg group	Water 3	化石	6	3.848	6.32e-05	30	spread	common
-egg group	Water 3	海	10	2.186	7.20e-05	61	spread	core
-egg group	Water 3	再生	5	3.972	1.03e-04	17	cannot tell	common
-egg group	Water 3	陸	5	4.471	1.13e-04	8	cannot tell	common
-egg group	Water 3	祖先	4	6.555	3.87e-04	11	cannot tell	common
-egg group	Water 3	潮	3	5.276	4.76e-04	6	cannot tell	common
-egg group	Water 3	復元	5	3.334	7.10e-04	10	cannot tell	neither
-egg group	Water 3	殻	7	2.517	7.82e-04	47	not spread	common
-egg group	Water 3	隠れる	6	2.749	7.87e-04	7	cannot tell	common
-egg group	Water 3	中身	5	3.141	8.99e-04	8	cannot tell	common
-gender	Gender unknown	謎	10	3.37	6.05e-08	20	cannot tell	core
-gender	Gender unknown	宇宙	6	4.434	1.10e-05	12	cannot tell	common
-gender	Gender unknown	空中	6	3.782	5.43e-05	14	cannot tell	common
+egg group	Undiscovered	化身	6	6.216	9.49e-04	8	cannot tell	neither
+egg group	Undiscovered	崇める	5	5.977	9.60e-04	5	cannot tell	neither
+egg group	Water 1	泳ぐ	25	2.889	2.65e-13	89	spread	common
+egg group	Water 1	海	27	2.549	2.12e-12	129	spread	core
+egg group	Water 1	水	30	1.977	9.22e-11	102	spread	core
+egg group	Water 1	水中	15	3.775	4.04e-10	34	cannot tell	common
+egg group	Water 1	陸地	8	4.4	2.52e-06	12	cannot tell	neither
+egg group	Water 1	粘液	8	3.763	7.68e-06	13	cannot tell	neither
+egg group	Water 1	上がる	15	1.952	1.81e-05	20	cannot tell	core
+egg group	Water 1	獲物	31	1.026	2.09e-05	84	spread	neither
+egg group	Water 1	長い	24	1.252	2.22e-05	39	spread	core
+egg group	Water 1	鰭	8	3.593	2.47e-05	14	cannot tell	neither
+egg group	Water 1	川底	6	4.787	3.28e-05	10	cannot tell	cannot tell
+egg group	Water 1	川	11	2.582	3.30e-05	24	cannot tell	core
+egg group	Water 1	弾く	7	3.49	4.01e-05	10	cannot tell	common
+egg group	Water 1	流れ	10	2.743	4.44e-05	17	cannot tell	core
+egg group	Water 1	地上	13	2.134	4.76e-05	19	cannot tell	core
+egg group	Water 1	くねる	6	4.549	6.40e-05	8	cannot tell	neither
+egg group	Water 1	泳ぎ回る	7	3.943	7.54e-05	10	cannot tell	absent
+egg group	Water 1	水辺	9	2.718	7.83e-05	13	cannot tell	neither
+egg group	Water 1	陸	8	3.059	7.84e-05	19	cannot tell	common
+egg group	Water 1	浮き袋	4	inf	1.01e-04	16	cannot tell	absent
+egg group	Water 1	餌	27	1.036	1.05e-04	82	spread	common
+egg group	Water 1	再生	8	3.016	1.34e-04	14	cannot tell	common
+egg group	Water 1	水草	4	inf	2.69e-04	9	cannot tell	neither
+egg group	Water 1	泥	6	3.611	2.86e-04	17	cannot tell	common
+egg group	Water 1	泳ぎ	5	4.194	3.34e-04	18	cannot tell	neither
+egg group	Water 1	膨らむ	10	1.988	6.79e-04	17	cannot tell	common
+egg group	Water 1	水温	4	inf	7.38e-04	6	cannot tell	neither
+egg group	Water 2	泳ぐ	12	2.819	1.81e-08	29	cannot tell	common
+egg group	Water 2	海	12	2.372	1.04e-06	30	cannot tell	core
+egg group	Water 2	尾鰭	5	5.983	2.70e-06	14	cannot tell	neither
+egg group	Water 2	鰭	6	4.355	5.69e-06	17	cannot tell	neither
+egg group	Water 2	背鰭	4	6.08	5.71e-05	6	cannot tell	neither
+egg group	Water 2	海面	4	3.986	3.68e-04	5	cannot tell	neither
+egg group	Water 2	深海	4	4.095	3.75e-04	16	cannot tell	neither
+egg group	Water 2	船	4	3.872	5.43e-04	8	cannot tell	common
+egg group	Water 2	水面	5	2.871	8.40e-04	6	cannot tell	common
+egg group	Water 2	水	10	1.543	9.34e-04	26	cannot tell	core
+egg group	Water 2	眩む	3	4.691	9.72e-04	5	cannot tell	neither
+egg group	Water 3	鋏	6	6.624	7.96e-07	50	spread	common
+egg group	Water 3	海底	8	3.737	9.00e-07	16	cannot tell	neither
+egg group	Water 3	復活	7	3.692	4.18e-06	14	cannot tell	common
+egg group	Water 3	化石	6	4.303	1.37e-05	30	spread	common
+egg group	Water 3	海	10	2.271	3.29e-05	61	spread	core
+egg group	Water 3	砂浜	5	4.153	9.41e-05	10	cannot tell	common
+egg group	Water 3	甲羅	5	4.755	1.01e-04	10	cannot tell	neither
+egg group	Water 3	もげる	4	6.615	1.01e-04	9	cannot tell	absent
+egg group	Water 3	生息	8	2.4	1.16e-04	10	cannot tell	neither
+egg group	Water 3	祖先	4	6.03	1.87e-04	11	cannot tell	common
+egg group	Water 3	陸	5	3.943	2.08e-04	8	cannot tell	common
+egg group	Water 3	復元	5	3.568	2.32e-04	10	cannot tell	neither
+egg group	Water 3	再生	5	3.512	2.72e-04	17	cannot tell	common
+egg group	Water 3	泳ぐ	8	2.163	3.24e-04	27	cannot tell	common
+egg group	Water 3	殻	7	2.636	3.30e-04	47	not spread	common
+egg group	Water 3	中身	5	3.283	3.81e-04	8	cannot tell	common
+egg group	Water 3	潮	3	4.954	6.77e-04	6	cannot tell	common
+gender	Gender unknown	謎	9	3.552	1.35e-07	19	cannot tell	core
+gender	Gender unknown	宇宙	6	5.06	5.06e-06	12	cannot tell	common
 gender	Gender unknown	発信	3	inf	5.53e-05	8	cannot tell	neither
+gender	Gender unknown	空中	6	3.77	7.53e-05	14	cannot tell	common
+gender	Gender unknown	古代	7	2.956	9.04e-05	15	cannot tell	common
 gender	Gender unknown	不可思議	3	5.919	1.87e-04	3	cannot tell	neither
-gender	Gender unknown	古代	7	2.805	2.37e-04	15	cannot tell	common
 gender	Gender unknown	科学力	3	6.884	4.61e-04	7	cannot tell	absent
-gender	Gender unknown	組み替える	3	inf	8.24e-04	8	cannot tell	neither
+gender	Gender unknown	組み替える	3	inf	6.18e-04	8	cannot tell	neither
+gender	Gender unknown	戻る	6	2.764	9.65e-04	9	cannot tell	core

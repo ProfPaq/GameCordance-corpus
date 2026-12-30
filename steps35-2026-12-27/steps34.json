@@ -27,19 +27,19 @@
   "step3": {
    "words": 26964,
    "piles": {
-    "ordinary": 9526,
-    "rare": 9337,
+    "ordinary": 9524,
+    "rare": 9339,
     "franchise keyword": 7506,
     "franchise lockword": 595
    },
    "K1": {
-    "not": 10772,
-    "cannot": 9337,
+    "not": 10770,
+    "cannot": 9339,
     "key": 6855
    },
    "K2": {
-    "not": 13485,
-    "cannot": 9337,
+    "not": 13483,
+    "cannot": 9339,
     "key": 4142
    },
    "L3": {
@@ -774,9 +774,9 @@
    },
    "ScarletViolet": {
     "tokens": 207990,
-    "words tested": 8304,
+    "words tested": 8302,
     "key": 677,
-    "cannot tell": 3320,
+    "cannot tell": 3323,
     "top": [
      "パルデア",
      "先生",
@@ -794,9 +794,9 @@
    },
    "Sleep": {
     "tokens": 15216,
-    "words tested": 1645,
+    "words tested": 1643,
     "key": 127,
-    "cannot tell": 957,
+    "cannot tell": 955,
     "top": [
      "眠る",
      "居る",
@@ -879,13 +879,13 @@
     "reference tokens": 2325726,
     "games": 26,
     "K4": {
-     "cannot": 3207,
-     "not": 2960,
-     "key": 1492
+     "cannot": 3219,
+     "not": 2949,
+     "key": 1491
     },
     "L2": {
-     "cannot": 6318,
-     "not": 1334,
+     "cannot": 6314,
+     "not": 1338,
      "locked": 7
     },
     "style words": 1,
@@ -924,7 +924,7 @@
      "大きな",
      "迚も"
     ],
-    "cannot tell (to step 5)": 5997
+    "cannot tell (to step 5)": 5994
    },
    "item": {
     "tokens": 38534,
@@ -1119,7 +1119,7 @@
     "units of the type": 74,
     "other units": 479,
     "K5 key": 4,
-    "second list (1/1000-1/100)": 21,
+    "second list (1/1000-1/100)": 23,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
@@ -1133,72 +1133,75 @@
      "core": 1
     },
     "words": [
-     "見張り",
      "懐く",
      "体毛",
+     "見張り",
      "優れる"
     ],
-    "K5 cannot tell (to step 5)": 1876
+    "K5 cannot tell (to step 5)": 1868
    },
    "dex Fire": {
-    "units of the type": 50,
+    "units of the type": 51,
     "other units": 506,
-    "K5 key": 32,
-    "second list (1/1000-1/100)": 25,
+    "K5 key": 35,
+    "second list (1/1000-1/100)": 23,
     "dropped by the general-language test": [
-     "達する",
      "直前"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 30,
+    "type's words": 34,
     "L1": {
      "spread": 8,
-     "cannot tell": 22
+     "cannot tell": 26
     },
     "everyday": {
-     "common": 10,
-     "core": 2,
-     "neither": 18
+     "common": 11,
+     "neither": 18,
+     "core": 5
     },
     "words": [
      "炎",
      "燃える",
      "燃やす",
-     "火",
-     "吹き出す",
-     "熱い",
      "摂氏",
-     "燃え盛る",
-     "焼く",
+     "火",
      "燃え上がる",
-     "火の粉",
+     "燃え盛る",
+     "吹き出す",
      "度",
-     "火山",
+     "熱い",
+     "焼く",
+     "火の粉",
+     "火力",
      "灼熱",
      "吹く",
-     "火力",
-     "高温",
      "火の玉",
+     "火山",
+     "高温",
      "温度",
      "吹き上げる",
      "体内",
-     "体温",
-     "熱する",
-     "煙",
-     "焦がす",
-     "高熱",
-     "火口",
      "マグマ",
+     "達する",
+     "強敵",
+     "煙",
+     "体温",
+     "焦がす",
+     "火口",
+     "熱する",
+     "高熱",
+     "戦い",
+     "激しい",
      "鬣",
-     "強敵"
+     "熱"
     ],
-    "K5 cannot tell (to step 5)": 1325
+    "K5 cannot tell (to step 5)": 1321
    },
    "dex Water": {
-    "units of the type": 88,
+    "units of the type": 89,
     "other units": 469,
-    "K5 key": 34,
+    "K5 key": 37,
     "second list (1/1000-1/100)": 41,
     "dropped by the general-language test": [
      "生活"
@@ -1207,17 +1210,17 @@
     "dropped as set aside": [
      "ぬるぬる"
     ],
-    "type's words": 32,
+    "type's words": 35,
     "L1": {
-     "spread": 4,
+     "spread": 5,
      "not spread": 2,
-     "cannot tell": 26
+     "cannot tell": 28
     },
     "everyday": {
-     "common": 16,
+     "common": 15,
      "core": 4,
-     "neither": 10,
-     "absent": 1,
+     "neither": 13,
+     "absent": 2,
      "cannot tell": 1
     },
     "words": [
@@ -1227,155 +1230,160 @@
      "水中",
      "海底",
      "川",
-     "深海",
-     "流れ",
-     "水面",
-     "海水",
-     "海面",
-     "泳ぎ回る",
      "魚",
+     "流れ",
+     "深海",
+     "水面",
+     "海面",
      "鰭",
+     "泳ぎ回る",
+     "海水",
      "川底",
+     "獲物",
      "粘液",
+     "尾鰭",
      "陸上",
      "砂浜",
-     "池",
-     "底",
-     "水辺",
-     "陸地",
-     "漁師",
-     "尾鰭",
-     "船",
-     "膨らむ",
-     "陸",
      "ノット",
+     "船",
+     "底",
+     "池",
+     "水辺",
+     "膨らむ",
+     "漁師",
+     "陸地",
+     "浮き袋",
+     "溺れる",
      "波",
-     "呼吸",
-     "潮",
-     "噴射"
+     "背鰭",
+     "噴射",
+     "珊瑚",
+     "潮"
     ],
-    "K5 cannot tell (to step 5)": 1998
+    "K5 cannot tell (to step 5)": 1984
    },
    "dex Grass": {
     "units of the type": 65,
     "other units": 482,
-    "K5 key": 26,
-    "second list (1/1000-1/100)": 41,
+    "K5 key": 30,
+    "second list (1/1000-1/100)": 37,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 26,
+    "type's words": 30,
     "L1": {
      "spread": 10,
-     "cannot tell": 15,
-     "not spread": 1
+     "cannot tell": 20
     },
     "everyday": {
-     "neither": 7,
-     "common": 14,
-     "core": 4,
+     "neither": 8,
+     "common": 13,
+     "core": 8,
      "absent": 1
     },
     "words": [
      "葉っぱ",
      "草木",
      "香り",
-     "花",
      "日差し",
+     "花",
+     "花弁",
+     "浴びる",
+     "森",
      "栄養",
      "蕾",
-     "花弁",
      "甘い",
      "光合成",
      "誘う",
      "蔓",
-     "浴びる",
-     "森",
-     "胞子",
      "咲く",
-     "昼間",
-     "嗅ぐ",
-     "ばら蒔く",
-     "植物",
-     "振り回す",
+     "飲む",
      "太陽",
-     "光",
+     "昼間",
+     "胞子",
+     "植物",
+     "嗅ぐ",
      "枯れる",
-     "匂い",
+     "ばら蒔く",
+     "光",
+     "振り回す",
+     "開く",
+     "好む",
+     "元気",
+     "養分",
      "傘"
     ],
-    "K5 cannot tell (to step 5)": 1661
+    "K5 cannot tell (to step 5)": 1676
    },
    "dex Electric": {
     "units of the type": 48,
     "other units": 500,
-    "K5 key": 38,
-    "second list (1/1000-1/100)": 22,
+    "K5 key": 37,
+    "second list (1/1000-1/100)": 23,
     "dropped by the general-language test": [
      "量"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [
      "ぱちぱち",
-     "びりびり"
+     "びりびり",
+     "ぴりぴり"
     ],
-    "type's words": 35,
+    "type's words": 33,
     "L1": {
-     "spread": 7,
+     "spread": 8,
      "not spread": 1,
-     "cannot tell": 27
+     "cannot tell": 24
     },
     "everyday": {
-     "core": 5,
-     "neither": 15,
+     "core": 4,
      "common": 10,
+     "neither": 14,
      "cannot tell": 2,
      "absent": 3
     },
     "words": [
      "電気",
-     "電撃",
      "雷",
+     "電撃",
      "放電",
      "発電",
      "感電",
      "電力",
-     "発電所",
-     "電流",
      "痺れる",
+     "電流",
      "雷雲",
+     "発電所",
      "落雷",
-     "充電",
      "発生",
      "ボルト",
+     "充電",
      "帯電",
+     "放つ",
      "静電気",
-     "流す",
      "稲妻",
+     "袋",
      "火花",
-     "溜め込む",
+     "蓄える",
+     "流す",
+     "溜める",
      "迸る",
+     "器官",
+     "溜め込む",
      "打つ",
      "停電",
-     "袋",
-     "溜める",
-     "放つ",
      "雷鳴",
-     "蓄える",
-     "コンセント",
      "触る",
-     "器官",
-     "刺激",
-     "浮遊",
-     "落ちる"
+     "落ちる",
+     "浮遊"
     ],
-    "K5 cannot tell (to step 5)": 1299
+    "K5 cannot tell (to step 5)": 1283
    },
    "dex Ice": {
     "units of the type": 38,
     "other units": 517,
-    "K5 key": 27,
-    "second list (1/1000-1/100)": 15,
+    "K5 key": 26,
+    "second list (1/1000-1/100)": 13,
     "dropped by the general-language test": [
      "冷凍"
     ],
@@ -1383,14 +1391,14 @@
     "dropped as set aside": [
      "漬け"
     ],
-    "type's words": 25,
+    "type's words": 24,
     "L1": {
      "spread": 3,
      "not spread": 1,
-     "cannot tell": 21
+     "cannot tell": 20
     },
     "everyday": {
-     "common": 10,
+     "common": 9,
      "neither": 9,
      "absent": 5,
      "core": 1
@@ -1399,13 +1407,13 @@
      "氷",
      "冷気",
      "凍る",
-     "マイナス",
      "雪",
+     "マイナス",
      "寒い",
      "雪山",
      "吹雪",
-     "凍り付く",
      "冷やす",
+     "凍り付く",
      "氷柱",
      "氷山",
      "積もる",
@@ -1413,37 +1421,37 @@
      "氷河期",
      "万年雪",
      "凍傷",
-     "猛吹雪",
-     "粒",
      "降る",
+     "猛吹雪",
      "暑い",
-     "度",
+     "粒",
      "アローラ",
-     "吐く",
-     "極寒"
+     "極寒",
+     "成す"
     ],
-    "K5 cannot tell (to step 5)": 1155
+    "K5 cannot tell (to step 5)": 1139
    },
    "dex Fighting": {
     "units of the type": 59,
     "other units": 504,
-    "K5 key": 25,
-    "second list (1/1000-1/100)": 29,
+    "K5 key": 28,
+    "second list (1/1000-1/100)": 28,
     "dropped by the general-language test": [
+     "決める",
      "運動"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 24,
+    "type's words": 26,
     "L1": {
-     "cannot tell": 21,
+     "cannot tell": 23,
      "spread": 3
     },
     "everyday": {
-     "common": 13,
-     "neither": 5,
-     "core": 2,
+     "common": 14,
+     "neither": 6,
      "absent": 3,
+     "core": 2,
      "cannot tell": 1
     },
     "words": [
@@ -1452,46 +1460,48 @@
      "パンチ",
      "繰り出す",
      "格闘",
-     "戦う",
-     "熟す",
      "筋肉",
-     "鍛え上げる",
-     "一撃",
      "格闘技",
+     "熟す",
+     "戦う",
+     "鍛え上げる",
+     "挑む",
      "強靭",
      "修行",
-     "気合い",
+     "一撃",
      "技",
      "トレーニング",
-     "得意",
+     "気合い",
      "励む",
+     "戦い",
+     "パワー",
      "自慢",
+     "得意",
      "兼ね備える",
      "投げ飛ばす",
-     "挑む",
-     "チョップ",
-     "力自慢"
+     "力自慢",
+     "チョップ"
     ],
-    "K5 cannot tell (to step 5)": 1410
+    "K5 cannot tell (to step 5)": 1393
    },
    "dex Poison": {
     "units of the type": 45,
     "other units": 502,
-    "K5 key": 17,
+    "K5 key": 21,
     "second list (1/1000-1/100)": 28,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 17,
+    "type's words": 21,
     "L1": {
-     "spread": 2,
-     "cannot tell": 14,
+     "spread": 3,
+     "cannot tell": 17,
      "not spread": 1
     },
     "everyday": {
-     "common": 4,
+     "common": 5,
      "cannot tell": 1,
-     "neither": 7,
+     "neither": 10,
      "absent": 4,
      "core": 1
     },
@@ -1499,28 +1509,32 @@
      "毒",
      "猛毒",
      "毒素",
-     "さす",
      "毒液",
+     "さす",
      "毒針",
      "刺す",
      "侵す",
-     "悪臭",
      "ばら蒔く",
      "街灯",
-     "馳走",
+     "撒き散らす",
+     "悪臭",
      "弱る",
+     "突き出す",
+     "寝込む",
      "犯す",
-     "分泌",
+     "馳走",
+     "ガス",
      "証拠",
-     "寝込む"
+     "分泌",
+     "蕾"
     ],
-    "K5 cannot tell (to step 5)": 1462
+    "K5 cannot tell (to step 5)": 1435
    },
    "dex Ground": {
     "units of the type": 45,
     "other units": 513,
     "K5 key": 16,
-    "second list (1/1000-1/100)": 30,
+    "second list (1/1000-1/100)": 31,
     "dropped by the general-language test": [
      "下"
     ],
@@ -1539,67 +1553,66 @@
     },
     "words": [
      "地中",
-     "掘る",
      "泥",
+     "掘る",
      "掘り進む",
      "砂嵐",
      "砂",
-     "泥遊び",
      "土",
-     "力持ち",
-     "トンネル",
+     "泥遊び",
      "岩盤",
      "覆う",
+     "力持ち",
+     "トンネル",
      "待ち構える",
      "巻き上げる",
      "大岩"
     ],
-    "K5 cannot tell (to step 5)": 1447
+    "K5 cannot tell (to step 5)": 1449
    },
    "dex Flying": {
     "units of the type": 76,
     "other units": 485,
-    "K5 key": 16,
+    "K5 key": 15,
     "second list (1/1000-1/100)": 23,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 16,
+    "type's words": 15,
     "L1": {
      "spread": 9,
-     "cannot tell": 7
+     "cannot tell": 6
     },
     "everyday": {
      "core": 2,
      "common": 6,
-     "neither": 7,
+     "neither": 6,
      "absent": 1
     },
     "words": [
      "飛ぶ",
      "羽根",
      "空",
-     "大空",
      "飛び回る",
      "翼",
+     "大空",
      "羽ばたく",
      "巣",
-     "滑空",
-     "尾羽",
-     "飛翔",
      "飛行",
-     "掴む",
+     "滑空",
      "嘴",
-     "切り立つ",
-     "羽毛"
+     "羽毛",
+     "飛翔",
+     "尾羽",
+     "掴む"
     ],
-    "K5 cannot tell (to step 5)": 1750
+    "K5 cannot tell (to step 5)": 1744
    },
    "dex Psychic": {
-    "units of the type": 71,
+    "units of the type": 72,
     "other units": 485,
-    "K5 key": 25,
-    "second list (1/1000-1/100)": 31,
+    "K5 key": 26,
+    "second list (1/1000-1/100)": 35,
     "dropped by the general-language test": [
      "考える",
      "考え",
@@ -1607,187 +1620,215 @@
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 22,
+    "type's words": 23,
     "L1": {
      "spread": 2,
-     "cannot tell": 19,
-     "not spread": 1
+     "cannot tell": 21
     },
     "everyday": {
      "absent": 5,
-     "common": 9,
-     "core": 5,
+     "core": 4,
+     "common": 11,
      "neither": 2,
      "cannot tell": 1
     },
     "words": [
      "サイコパワー",
+     "未来",
      "念力",
      "祭る",
      "超能力",
      "出来事",
-     "未来",
+     "放出",
      "予知",
      "心",
-     "映る",
      "テレパシー",
+     "映る",
      "消す",
-     "操る",
-     "脳味噌",
-     "放出",
      "放つ",
-     "催眠術",
      "知能",
+     "催眠術",
+     "脳味噌",
+     "宇宙",
      "空中",
      "読み取る",
-     "浮かぶ",
-     "宇宙",
-     "呼ぶ"
+     "放射",
+     "能力",
+     "操る",
+     "浮かぶ"
     ],
-    "K5 cannot tell (to step 5)": 1657
+    "K5 cannot tell (to step 5)": 1634
    },
    "dex Bug": {
     "units of the type": 47,
     "other units": 496,
-    "K5 key": 20,
+    "K5 key": 18,
     "second list (1/1000-1/100)": 30,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
-    "dropped as set aside": [
-     "じっと"
-    ],
-    "type's words": 19,
+    "dropped as set aside": [],
+    "type's words": 18,
     "L1": {
      "spread": 7,
-     "cannot tell": 12
+     "cannot tell": 11
     },
     "everyday": {
      "common": 8,
      "absent": 2,
      "neither": 6,
-     "core": 3
+     "core": 2
     },
     "words": [
      "糸",
      "鱗粉",
      "蜜",
      "触角",
-     "飛び回る",
      "好物",
+     "殻",
+     "飛び回る",
+     "木",
+     "進化",
+     "触覚",
+     "樹液",
      "巣",
      "飛ぶ",
-     "尻",
-     "触覚",
-     "木",
-     "殻",
      "花畑",
-     "樹液",
-     "液体",
      "大木",
-     "大きな",
-     "羽根",
-     "進化"
+     "液体",
+     "尻",
+     "羽根"
     ],
-    "K5 cannot tell (to step 5)": 1360
+    "K5 cannot tell (to step 5)": 1348
    },
    "dex Rock": {
-    "units of the type": 48,
+    "units of the type": 49,
     "other units": 502,
-    "K5 key": 17,
-    "second list (1/1000-1/100)": 33,
+    "K5 key": 21,
+    "second list (1/1000-1/100)": 24,
     "dropped by the general-language test": [
      "年",
      "約"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 15,
+    "type's words": 19,
     "L1": {
      "spread": 3,
-     "cannot tell": 12
+     "cannot tell": 16
     },
     "everyday": {
-     "common": 8,
-     "neither": 5,
-     "core": 2
+     "common": 9,
+     "neither": 7,
+     "core": 2,
+     "absent": 1
     },
     "words": [
      "化石",
      "復元",
-     "復活",
      "岩",
+     "復活",
      "億",
      "凡そ",
-     "古代",
-     "岩盤",
-     "地層",
-     "岩石",
      "石",
+     "古代",
+     "地層",
+     "岩盤",
      "掘り出す",
+     "岩石",
      "前",
-     "絶滅",
-     "欠ける"
+     "守り",
+     "頑丈",
+     "成分",
+     "地底",
+     "削れる",
+     "絶滅"
     ],
-    "K5 cannot tell (to step 5)": 1414
+    "K5 cannot tell (to step 5)": 1379
    },
    "dex Ghost": {
     "units of the type": 49,
     "other units": 511,
-    "K5 key": 29,
+    "K5 key": 32,
     "second list (1/1000-1/100)": 33,
     "dropped by the general-language test": [
      "へ"
     ],
     "dropped as style words (4.2)": [],
-    "dropped as set aside": [],
-    "type's words": 28,
+    "dropped as set aside": [
+     "誰"
+    ],
+    "type's words": 30,
     "L1": {
      "spread": 1,
-     "cannot tell": 27
+     "cannot tell": 29
     },
     "everyday": {
-     "common": 12,
-     "neither": 8,
+     "common": 11,
+     "neither": 11,
      "absent": 4,
      "core": 4
     },
     "words": [
      "魂",
-     "呪い",
-     "彼の世",
+     "生気",
      "吸い取る",
-     "死者",
+     "呪い",
      "さ迷う",
      "怨念",
-     "生気",
+     "彼の世",
+     "死者",
+     "宿る",
+     "死ぬ",
      "死",
      "呪う",
-     "奪う",
-     "宿る",
+     "無念",
      "言い伝え",
      "潜む",
-     "恐ろしい",
+     "奪う",
      "此の世",
+     "恐ろしい",
      "影",
+     "手",
      "行い",
      "暗がり",
-     "死ぬ",
-     "子供",
      "人魂",
-     "恨み",
+     "行き場",
+     "道連れ",
      "真夜中",
      "城",
-     "行き場",
-     "驚かす",
+     "墓場",
+     "古びる",
      "ゴーストポケモン"
     ],
-    "K5 cannot tell (to step 5)": 1303
+    "K5 cannot tell (to step 5)": 1282
    },
    "dex Dragon": {
     "units of the type": 52,
     "other units": 501,
+    "K5 key": 3,
+    "second list (1/1000-1/100)": 17,
+    "dropped by the general-language test": [],
+    "dropped as style words (4.2)": [],
+    "dropped as set aside": [],
+    "type's words": 3,
+    "L1": {
+     "cannot tell": 3
+    },
+    "everyday": {
+     "neither": 3
+    },
+    "words": [
+     "洞窟",
+     "凶暴",
+     "無敵"
+    ],
+    "K5 cannot tell (to step 5)": 1376
+   },
+   "dex Dark": {
+    "units of the type": 56,
+    "other units": 509,
     "K5 key": 4,
-    "second list (1/1000-1/100)": 18,
+    "second list (1/1000-1/100)": 21,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
@@ -1796,55 +1837,32 @@
      "cannot tell": 4
     },
     "everyday": {
-     "neither": 2,
-     "common": 1,
-     "core": 1
-    },
-    "words": [
-     "洞窟",
-     "無敵",
-     "尽くす",
-     "巨大"
-    ],
-    "K5 cannot tell (to step 5)": 1420
-   },
-   "dex Dark": {
-    "units of the type": 56,
-    "other units": 509,
-    "K5 key": 5,
-    "second list (1/1000-1/100)": 24,
-    "dropped by the general-language test": [],
-    "dropped as style words (4.2)": [],
-    "dropped as set aside": [],
-    "type's words": 5,
-    "L1": {
-     "cannot tell": 5
-    },
-    "everyday": {
      "cannot tell": 1,
-     "common": 3,
+     "common": 2,
      "absent": 1
     },
     "words": [
      "忌み嫌う",
      "追い詰める",
      "恐れる",
-     "止め",
-     "刺す"
+     "狡賢い"
     ],
-    "K5 cannot tell (to step 5)": 1461
+    "K5 cannot tell (to step 5)": 1465
    },
    "dex Steel": {
     "units of the type": 56,
     "other units": 508,
-    "K5 key": 12,
-    "second list (1/1000-1/100)": 13,
+    "K5 key": 14,
+    "second list (1/1000-1/100)": 12,
     "dropped by the general-language test": [
      "構造",
-     "方向"
+     "方向",
+     "機械"
     ],
     "dropped as style words (4.2)": [],
-    "dropped as set aside": [],
+    "dropped as set aside": [
+     "つ"
+    ],
     "type's words": 10,
     "L1": {
      "spread": 3,
@@ -1859,39 +1877,36 @@
      "鉄分",
      "金属",
      "鉄",
-     "錆びる",
-     "磁力",
-     "鋼鉄",
-     "硬度",
      "頑丈",
+     "錆びる",
+     "鋼鉄",
+     "磁力",
+     "硬度",
      "高速"
     ],
-    "K5 cannot tell (to step 5)": 1360
+    "K5 cannot tell (to step 5)": 1361
    },
    "dex Fairy": {
     "units of the type": 47,
     "other units": 506,
-    "K5 key": 4,
-    "second list (1/1000-1/100)": 16,
+    "K5 key": 2,
+    "second list (1/1000-1/100)": 21,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 4,
+    "type's words": 2,
     "L1": {
-     "cannot tell": 4
+     "cannot tell": 2
     },
     "everyday": {
-     "core": 1,
-     "common": 2,
+     "common": 1,
      "cannot tell": 1
     },
     "words": [
-     "表わす",
      "大事",
-     "守り神",
-     "降り注ぐ"
+     "守り神"
     ],
-    "K5 cannot tell (to step 5)": 1391
+    "K5 cannot tell (to step 5)": 1382
    },
    "move Normal": {
     "units of the type": 200,
@@ -1938,8 +1953,8 @@
     "words": [
      "炎",
      "火傷",
-     "焼く",
      "尽くす",
+     "焼く",
      "燃え滾る",
      "状態",
      "纏う",
@@ -2337,11 +2352,11 @@
   "step4.4": {
    "dex Normal": {
     "members": 74,
-    "members with a key word": 71,
+    "members with a key word": 74,
     "word-member results": {
-     "cannot": 5339,
-     "not": 2458,
-     "key": 545
+     "cannot": 5348,
+     "not": 2496,
+     "key": 564
     },
     "examples": [
      [
@@ -2407,12 +2422,12 @@
     "avoided examples": []
    },
    "dex Fire": {
-    "members": 48,
+    "members": 49,
     "members with a key word": 43,
     "word-member results": {
-     "key": 211,
-     "not": 1468,
-     "cannot": 3046
+     "key": 209,
+     "not": 1461,
+     "cannot": 3051
     },
     "examples": [
      [
@@ -2476,7 +2491,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 14,
+    "avoided type words (pairs)": 13,
     "avoided examples": [
      [
       "line-25",
@@ -2499,18 +2514,18 @@
       "炎"
      ],
      [
-      "line-2",
+      "line-32",
       "度"
      ]
     ]
    },
    "dex Water": {
-    "members": 86,
-    "members with a key word": 81,
+    "members": 87,
+    "members with a key word": 80,
     "word-member results": {
-     "not": 3267,
-     "cannot": 6601,
-     "key": 703
+     "not": 3268,
+     "cannot": 6614,
+     "key": 686
     },
     "examples": [
      [
@@ -2574,7 +2589,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 17,
+    "avoided type words (pairs)": 28,
     "avoided examples": [
      [
       "line-33",
@@ -2585,30 +2600,30 @@
       "水"
      ],
      [
+      "line-33",
+      "獲物"
+     ],
+     [
       "line-64",
       "海"
      ],
      [
+      "line-64",
+      "獲物"
+     ],
+     [
       "line-30",
       "泳ぐ"
-     ],
-     [
-      "line-56",
-      "水"
-     ],
-     [
-      "line-3",
-      "海"
      ]
     ]
    },
    "dex Grass": {
     "members": 63,
-    "members with a key word": 59,
+    "members with a key word": 57,
     "word-member results": {
-     "key": 357,
-     "not": 2111,
-     "cannot": 4416
+     "key": 354,
+     "not": 2097,
+     "cannot": 4431
     },
     "examples": [
      [
@@ -2672,7 +2687,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 4,
+    "avoided type words (pairs)": 5,
     "avoided examples": [
      [
       "line-45",
@@ -2681,6 +2696,10 @@
      [
       "line-45",
       "花"
+     ],
+     [
+      "line-45",
+      "森"
      ],
      [
       "line-18",
@@ -2696,9 +2715,9 @@
     "members": 46,
     "members with a key word": 39,
     "word-member results": {
-     "cannot": 2753,
-     "not": 1333,
-     "key": 212
+     "cannot": 2712,
+     "not": 1335,
+     "key": 215
     },
     "examples": [
      [
@@ -2715,10 +2734,10 @@
       "line-34",
       [
        "磁力",
+       "出す",
        "ユニット",
        "電波",
-       "強い",
-       "左右"
+       "強い"
       ]
      ],
      [
@@ -2727,8 +2746,8 @@
        "伝説",
        "ポケモン",
        "鳥",
-       "雲",
-       "羽根"
+       "操る",
+       "雲"
       ]
      ],
      [
@@ -2759,7 +2778,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 16,
+    "avoided type words (pairs)": 15,
     "avoided examples": [
      [
       "line-34",
@@ -2767,11 +2786,11 @@
      ],
      [
       "line-34",
-      "電撃"
+      "雷"
      ],
      [
       "line-34",
-      "雷"
+      "電撃"
      ],
      [
       "line-34",
@@ -2791,9 +2810,9 @@
     "members": 36,
     "members with a key word": 30,
     "word-member results": {
-     "key": 134,
-     "not": 1124,
-     "cannot": 2346
+     "key": 133,
+     "not": 1118,
+     "cannot": 2309
     },
     "examples": [
      [
@@ -2855,7 +2874,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 10,
+    "avoided type words (pairs)": 14,
     "avoided examples": [
      [
       "line-65",
@@ -2866,30 +2885,30 @@
       "氷"
      ],
      [
+      "line-59",
+      "凍る"
+     ],
+     [
+      "line-39",
+      "氷"
+     ],
+     [
       "line-109",
       "氷"
      ],
      [
       "line-109",
       "冷気"
-     ],
-     [
-      "line-109",
-      "凍る"
-     ],
-     [
-      "line-115",
-      "氷"
      ]
     ]
    },
    "dex Fighting": {
     "members": 58,
-    "members with a key word": 44,
+    "members with a key word": 46,
     "word-member results": {
-     "not": 1285,
-     "cannot": 3328,
-     "key": 177
+     "not": 1303,
+     "cannot": 3309,
+     "key": 187
     },
     "examples": [
      [
@@ -2918,8 +2937,8 @@
        "怒る",
        "も",
        "出す",
-       "暴れる",
-       "逃げる"
+       "怒り",
+       "暴れる"
       ]
      ],
      [
@@ -2963,11 +2982,11 @@
    },
    "dex Poison": {
     "members": 43,
-    "members with a key word": 37,
+    "members with a key word": 39,
     "word-member results": {
-     "key": 293,
-     "not": 1703,
-     "cannot": 3476
+     "key": 300,
+     "not": 1701,
+     "cannot": 3423
     },
     "examples": [
      [
@@ -3031,13 +3050,21 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 10,
+    "avoided type words (pairs)": 16,
     "avoided examples": [
      [
       "line-1",
       "毒"
      ],
      [
+      "line-1",
+      "ガス"
+     ],
+     [
+      "line-38",
+      "ガス"
+     ],
+     [
       "line-40",
       "毒"
      ],
@@ -3046,26 +3073,18 @@
       "猛毒"
      ],
      [
-      "line-9",
-      "毒"
-     ],
-     [
-      "line-17",
-      "毒"
-     ],
-     [
-      "line-17",
-      "猛毒"
+      "line-30",
+      "ガス"
      ]
     ]
    },
    "dex Ground": {
     "members": 43,
-    "members with a key word": 41,
+    "members with a key word": 38,
     "word-member results": {
-     "not": 1670,
-     "key": 288,
-     "cannot": 3348
+     "not": 1665,
+     "key": 286,
+     "cannot": 3370
     },
     "examples": [
      [
@@ -3143,11 +3162,11 @@
    },
    "dex Flying": {
     "members": 74,
-    "members with a key word": 69,
+    "members with a key word": 70,
     "word-member results": {
-     "key": 501,
-     "not": 2356,
-     "cannot": 5020
+     "key": 506,
+     "not": 2373,
+     "cannot": 5043
     },
     "examples": [
      [
@@ -3184,10 +3203,10 @@
       "line-6",
       [
        "爪",
-       "縄張り",
        "発達",
        "砂",
-       "掛ける"
+       "掛ける",
+       "広い"
       ]
      ],
      [
@@ -3239,12 +3258,12 @@
     ]
    },
    "dex Psychic": {
-    "members": 69,
-    "members with a key word": 61,
+    "members": 70,
+    "members with a key word": 60,
     "word-member results": {
-     "not": 1956,
-     "cannot": 4120,
-     "key": 402
+     "not": 1949,
+     "cannot": 4134,
+     "key": 395
     },
     "examples": [
      [
@@ -3308,7 +3327,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 3,
+    "avoided type words (pairs)": 4,
     "avoided examples": [
      [
       "line-33",
@@ -3321,6 +3340,10 @@
      [
       "line-42",
       "サイコパワー"
+     ],
+     [
+      "line-88",
+      "サイコパワー"
      ]
     ]
    },
@@ -3328,9 +3351,9 @@
     "members": 45,
     "members with a key word": 43,
     "word-member results": {
-     "key": 256,
+     "key": 261,
      "not": 1635,
-     "cannot": 3253
+     "cannot": 3213
     },
     "examples": [
      [
@@ -3349,8 +3372,8 @@
        "角",
        "挟む",
        "寒い",
-       "本",
-       "ちぎれる"
+       "ちぎれる",
+       "パワフル"
       ]
      ],
      [
@@ -3388,7 +3411,8 @@
       [
        "殻",
        "中身",
-       "柔らかい"
+       "柔らかい",
+       "強烈"
       ]
      ]
     ],
@@ -3401,12 +3425,12 @@
     ]
    },
    "dex Rock": {
-    "members": 46,
-    "members with a key word": 44,
+    "members": 47,
+    "members with a key word": 43,
     "word-member results": {
-     "not": 1624,
-     "key": 294,
-     "cannot": 3111
+     "not": 1636,
+     "key": 287,
+     "cannot": 3095
     },
     "examples": [
      [
@@ -3500,11 +3524,11 @@
    },
    "dex Ghost": {
     "members": 47,
-    "members with a key word": 39,
+    "members with a key word": 41,
     "word-member results": {
-     "cannot": 2697,
-     "not": 1240,
-     "key": 182
+     "cannot": 2686,
+     "not": 1232,
+     "key": 190
     },
     "examples": [
      [
@@ -3531,8 +3555,7 @@
       "line-144",
       [
        "不思議",
-       "背中",
-       "全く"
+       "背中"
       ]
      ],
      [
@@ -3566,7 +3589,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 6,
+    "avoided type words (pairs)": 5,
     "avoided examples": [
      [
       "line-40",
@@ -3575,10 +3598,6 @@
      [
       "line-40",
       "吸い取る"
-     ],
-     [
-      "line-40",
-      "子供"
      ],
      [
       "line-98",
@@ -3596,11 +3615,11 @@
    },
    "dex Dragon": {
     "members": 50,
-    "members with a key word": 42,
+    "members with a key word": 43,
     "word-member results": {
-     "not": 1224,
-     "cannot": 2991,
-     "key": 204
+     "not": 1210,
+     "cannot": 2946,
+     "key": 213
     },
     "examples": [
      [
@@ -3655,11 +3674,11 @@
      [
       "line-196",
       [
-       "せる",
        "姿",
        "羽毛",
        "光",
-       "屈折"
+       "屈折",
+       "包み込む"
       ]
      ]
     ],
@@ -3668,11 +3687,11 @@
    },
    "dex Dark": {
     "members": 54,
-    "members with a key word": 48,
+    "members with a key word": 44,
     "word-member results": {
-     "not": 1294,
-     "cannot": 3158,
-     "key": 227
+     "not": 1303,
+     "cannot": 3171,
+     "key": 225
     },
     "examples": [
      [
@@ -3741,8 +3760,8 @@
     "members": 54,
     "members with a key word": 41,
     "word-member results": {
-     "cannot": 3012,
-     "not": 1238,
+     "cannot": 2993,
+     "not": 1245,
      "key": 201
     },
     "examples": [
@@ -3822,11 +3841,11 @@
    },
    "dex Fairy": {
     "members": 45,
-    "members with a key word": 34,
+    "members with a key word": 37,
     "word-member results": {
-     "key": 254,
-     "not": 1216,
-     "cannot": 2680
+     "key": 260,
+     "not": 1224,
+     "cannot": 2648
     },
     "examples": [
      [
@@ -4758,19 +4777,19 @@
    "words": 17563,
    "piles": {
     "ordinary": 8081,
-    "franchise keyword": 3468,
-    "rare": 5381,
+    "franchise keyword": 3467,
+    "rare": 5382,
     "franchise lockword": 633
    },
    "K1": {
     "not": 9219,
-    "key": 2963,
-    "cannot": 5381
+    "key": 2962,
+    "cannot": 5382
    },
    "K2": {
     "not": 9844,
-    "key": 2338,
-    "cannot": 5381
+    "key": 2337,
+    "cannot": 5382
    },
    "L3": {
     "cannot": 16820,
@@ -5527,9 +5546,9 @@
    },
    "ScarletViolet": {
     "tokens": 277873,
-    "words tested": 6579,
+    "words tested": 6578,
     "key": 431,
-    "cannot tell": 2239,
+    "cannot tell": 2240,
     "top": [
      "academy",
      "paldea",
@@ -5547,9 +5566,9 @@
    },
    "Sleep": {
     "tokens": 13937,
-    "words tested": 1646,
+    "words tested": 1645,
     "key": 109,
-    "cannot tell": 874,
+    "cannot tell": 873,
     "top": [
      "sleep",
      "asleep",
@@ -5632,13 +5651,13 @@
     "reference tokens": 2734519,
     "games": 27,
     "K4": {
-     "not": 2840,
-     "cannot": 2300,
-     "key": 1381
+     "not": 2838,
+     "cannot": 2304,
+     "key": 1379
     },
     "L2": {
-     "locked": 4,
-     "cannot": 4917,
+     "locked": 5,
+     "cannot": 4916,
      "not": 1600
     },
     "style words": 1,
@@ -5871,88 +5890,87 @@
    "dex Normal": {
     "units of the type": 74,
     "other units": 479,
-    "K5 key": 4,
-    "second list (1/1000-1/100)": 20,
+    "K5 key": 2,
+    "second list (1/1000-1/100)": 18,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 4,
+    "type's words": 2,
     "L1": {
      "spread": 1,
-     "cannot tell": 3
+     "cannot tell": 1
     },
     "everyday": {
-     "common": 2,
-     "core": 1,
-     "absent": 1
+     "common": 1,
+     "core": 1
     },
     "words": [
      "fur",
-     "friendly",
-     "unfailingly",
-     "groom"
+     "friendly"
     ],
-    "K5 cannot tell (to step 5)": 1874
+    "K5 cannot tell (to step 5)": 1846
    },
    "dex Fire": {
-    "units of the type": 50,
+    "units of the type": 51,
     "other units": 506,
-    "K5 key": 30,
-    "second list (1/1000-1/100)": 31,
+    "K5 key": 32,
+    "second list (1/1000-1/100)": 33,
     "dropped by the general-language test": [
      "ash"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 29,
+    "type's words": 31,
     "L1": {
      "spread": 11,
-     "cannot tell": 18
+     "cannot tell": 20
     },
     "everyday": {
      "common": 14,
-     "core": 8,
-     "neither": 6,
+     "core": 9,
+     "neither": 7,
      "cannot tell": 1
     },
     "words": [
      "flame",
      "burn",
-     "hot",
      "fire",
      "fiery",
+     "hot",
      "fahrenheit",
      "degree",
+     "blaze",
      "spew",
      "heat",
      "volcano",
-     "blaze",
-     "fireball",
      "temperature",
+     "fireball",
+     "spout",
      "ember",
      "scorch",
-     "spout",
      "magma",
      "flare",
+     "reach",
      "volcanic",
      "crisp",
      "incinerate",
      "fuel",
-     "reach",
+     "intimidate",
      "smoke",
+     "intensity",
      "intensely",
+     "loyal",
      "excite",
      "internal",
-     "intense",
-     "intimidate"
+     "lava"
     ],
-    "K5 cannot tell (to step 5)": 1271
+    "K5 cannot tell (to step 5)": 1282
    },
    "dex Water": {
-    "units of the type": 88,
+    "units of the type": 89,
     "other units": 469,
-    "K5 key": 36,
-    "second list (1/1000-1/100)": 46,
+    "K5 key": 39,
+    "second list (1/1000-1/100)": 41,
     "dropped by the general-language test": [
      "school",
      "ship",
@@ -5963,14 +5981,14 @@
     "dropped as set aside": [
      "along"
     ],
-    "type's words": 31,
+    "type's words": 34,
     "L1": {
-     "spread": 6,
-     "cannot tell": 25
+     "spread": 8,
+     "cannot tell": 26
     },
     "everyday": {
-     "core": 12,
-     "common": 13,
+     "core": 13,
+     "common": 15,
      "neither": 5,
      "cannot tell": 1
     },
@@ -5978,103 +5996,114 @@
      "water",
      "swim",
      "sea",
+     "fin",
      "fish",
      "ocean",
-     "fin",
      "river",
      "beach",
-     "shore",
+     "prey",
+     "seawater",
      "seafloor",
      "floor",
+     "shore",
      "underwater",
      "swimmer",
      "surface",
-     "seawater",
      "wash",
-     "swallow",
      "riverbed",
+     "swallow",
      "murky",
-     "bottom",
      "depth",
-     "lake",
-     "shallow",
-     "propel",
-     "jet",
-     "flow",
-     "bubble",
      "knot",
+     "shallow",
+     "lake",
+     "bottom",
      "dive",
-     "pond",
-     "slippery"
+     "aquatic",
+     "jet",
+     "propel",
+     "wave",
+     "bubble",
+     "flow",
+     "slippery",
+     "tide"
     ],
-    "K5 cannot tell (to step 5)": 1951
+    "K5 cannot tell (to step 5)": 1961
    },
    "dex Grass": {
     "units of the type": 65,
     "other units": 482,
-    "K5 key": 26,
-    "second list (1/1000-1/100)": 27,
+    "K5 key": 30,
+    "second list (1/1000-1/100)": 29,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 26,
+    "type's words": 30,
     "L1": {
-     "spread": 11,
-     "cannot tell": 15
+     "spread": 10,
+     "cannot tell": 19,
+     "not spread": 1
     },
     "everyday": {
-     "core": 11,
+     "core": 14,
      "neither": 7,
-     "common": 8
+     "common": 9
     },
     "words": [
      "plant",
      "leaf",
      "flower",
      "nutrient",
-     "scent",
-     "bloom",
      "sunlight",
-     "spore",
-     "forest",
+     "scent",
      "petal",
-     "bud",
+     "bloom",
+     "forest",
+     "spore",
      "sun",
-     "sweet",
+     "bud",
      "vine",
+     "sweet",
      "aroma",
-     "photosynthesis",
-     "seed",
      "tree",
-     "attract",
-     "lure",
-     "pollen",
-     "fragrance",
-     "cap",
-     "swing",
+     "photosynthesis",
      "bask",
+     "seed",
+     "attract",
+     "pollen",
+     "swing",
+     "fruit",
+     "fragrance",
+     "grass",
+     "spring",
+     "cap",
+     "wither",
+     "lure",
      "refresh"
     ],
-    "K5 cannot tell (to step 5)": 1553
+    "K5 cannot tell (to step 5)": 1559
    },
    "dex Electric": {
     "units of the type": 48,
     "other units": 500,
-    "K5 key": 33,
-    "second list (1/1000-1/100)": 29,
-    "dropped by the general-language test": [],
+    "K5 key": 38,
+    "second list (1/1000-1/100)": 25,
+    "dropped by the general-language test": [
+     "much",
+     "battery"
+    ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 33,
+    "type's words": 36,
     "L1": {
      "spread": 8,
-     "not spread": 2,
-     "cannot tell": 23
+     "cannot tell": 26,
+     "not spread": 2
     },
     "everyday": {
-     "common": 14,
+     "common": 16,
      "neither": 10,
-     "core": 7,
+     "core": 8,
      "absent": 2
     },
     "words": [
@@ -6082,144 +6111,147 @@
      "electric",
      "generate",
      "discharge",
-     "electrical",
-     "jolt",
-     "bolt",
      "lightning",
+     "jolt",
      "shock",
-     "thundercloud",
-     "charge",
+     "electrical",
+     "bolt",
      "store",
      "crackle",
-     "thunder",
+     "thundercloud",
+     "zap",
+     "charge",
      "voltage",
      "electrify",
-     "zap",
+     "thunder",
      "volt",
-     "spark",
      "electrically",
+     "spark",
      "static",
      "electrocute",
-     "outlet",
-     "thunderbolt",
-     "produce",
-     "cheek",
      "organ",
+     "thunderbolt",
+     "sac",
+     "amount",
+     "outlet",
+     "produce",
+     "shower",
+     "cheek",
      "flash",
      "fully",
-     "shower",
-     "tingle",
+     "rub",
      "loose",
-     "amount"
+     "rod",
+     "send"
     ],
-    "K5 cannot tell (to step 5)": 1222
+    "K5 cannot tell (to step 5)": 1203
    },
    "dex Ice": {
     "units of the type": 38,
     "other units": 517,
     "K5 key": 26,
-    "second list (1/1000-1/100)": 13,
+    "second list (1/1000-1/100)": 12,
     "dropped by the general-language test": [
-     "area"
+     "area",
+     "weather"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 25,
+    "type's words": 24,
     "L1": {
      "spread": 8,
-     "cannot tell": 17
+     "cannot tell": 16
     },
     "everyday": {
      "core": 9,
-     "common": 6,
+     "common": 5,
      "neither": 8,
      "absent": 2
     },
     "words": [
      "ice",
      "freeze",
-     "cold",
      "icy",
+     "cold",
      "snow",
      "snowy",
      "frigid",
      "blizzard",
-     "fahrenheit",
-     "degree",
-     "icicle",
-     "air",
-     "iceberg",
-     "chill",
      "temperature",
+     "fahrenheit",
+     "icicle",
+     "degree",
+     "air",
      "frostbite",
-     "solid",
+     "chill",
+     "iceberg",
+     "cool",
      "impressive",
+     "solid",
      "cover",
      "exhale",
      "mountain",
-     "cool",
      "crystal",
-     "alola",
-     "breath"
+     "alola"
     ],
-    "K5 cannot tell (to step 5)": 1077
+    "K5 cannot tell (to step 5)": 1059
    },
    "dex Fighting": {
     "units of the type": 59,
     "other units": 504,
     "K5 key": 15,
-    "second list (1/1000-1/100)": 31,
+    "second list (1/1000-1/100)": 33,
     "dropped by the general-language test": [
      "art",
-     "style"
+     "perform"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
     "type's words": 13,
     "L1": {
-     "spread": 5,
-     "cannot tell": 7,
+     "cannot tell": 8,
+     "spread": 4,
      "not spread": 1
     },
     "everyday": {
-     "core": 6,
      "common": 6,
-     "neither": 1
+     "core": 5,
+     "neither": 2
     },
     "words": [
+     "fist",
      "train",
      "punch",
-     "fist",
-     "martial",
      "battle",
-     "muscle",
+     "martial",
      "fight",
      "master",
+     "muscle",
      "throw",
      "flurry",
+     "leap",
      "muscular",
-     "chop",
-     "kick"
+     "pulverize"
     ],
-    "K5 cannot tell (to step 5)": 1316
+    "K5 cannot tell (to step 5)": 1308
    },
    "dex Poison": {
     "units of the type": 45,
     "other units": 502,
-    "K5 key": 26,
+    "K5 key": 27,
     "second list (1/1000-1/100)": 35,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 26,
+    "type's words": 27,
     "L1": {
-     "spread": 2,
+     "spread": 4,
      "not spread": 1,
-     "cannot tell": 23
+     "cannot tell": 22
     },
     "everyday": {
-     "common": 11,
-     "neither": 13,
+     "common": 13,
+     "neither": 12,
      "core": 1,
      "absent": 1
     },
@@ -6229,35 +6261,36 @@
      "poisonous",
      "toxin",
      "venomous",
-     "venom",
-     "horribly",
-     "vile",
-     "potent",
      "spray",
+     "venom",
+     "potent",
+     "horribly",
      "secrete",
-     "weaken",
      "stench",
-     "douse",
-     "inject",
-     "smell",
      "virulent",
-     "scatter",
-     "faint",
-     "needle",
-     "constrict",
+     "smell",
+     "inject",
+     "vile",
+     "weaken",
      "foul",
+     "douse",
+     "needle",
+     "faint",
      "contain",
      "streetlight",
-     "potency",
-     "puncture"
+     "scatter",
+     "constrict",
+     "gas",
+     "puncture",
+     "fluid"
     ],
-    "K5 cannot tell (to step 5)": 1416
+    "K5 cannot tell (to step 5)": 1393
    },
    "dex Ground": {
     "units of the type": 45,
     "other units": 513,
     "K5 key": 13,
-    "second list (1/1000-1/100)": 31,
+    "second list (1/1000-1/100)": 32,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
@@ -6275,77 +6308,84 @@
     "words": [
      "mud",
      "dig",
-     "rugged",
      "soil",
      "burrow",
-     "tunnel",
+     "rugged",
      "sandstorm",
+     "tunnel",
      "bury",
+     "crop",
      "sand",
      "underground",
-     "skin",
      "bone",
-     "crop"
+     "rain"
     ],
-    "K5 cannot tell (to step 5)": 1424
+    "K5 cannot tell (to step 5)": 1427
    },
    "dex Flying": {
     "units of the type": 76,
     "other units": 485,
-    "K5 key": 16,
-    "second list (1/1000-1/100)": 24,
+    "K5 key": 20,
+    "second list (1/1000-1/100)": 20,
     "dropped by the general-language test": [
      "switch"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 15,
+    "type's words": 19,
     "L1": {
-     "spread": 6,
-     "cannot tell": 9
+     "spread": 9,
+     "cannot tell": 9,
+     "not spread": 1
     },
     "everyday": {
-     "core": 6,
-     "common": 4,
-     "neither": 5
+     "core": 8,
+     "common": 5,
+     "neither": 6
     },
     "words": [
      "fly",
      "wing",
      "sky",
+     "feather",
      "flap",
      "flock",
      "flight",
-     "feather",
      "talon",
      "peck",
+     "bird",
      "plumage",
      "flit",
-     "bird",
      "flutter",
+     "beak",
+     "nest",
+     "carry",
      "circle",
+     "wind",
      "swoop"
     ],
-    "K5 cannot tell (to step 5)": 1712
+    "K5 cannot tell (to step 5)": 1718
    },
    "dex Psychic": {
-    "units of the type": 71,
+    "units of the type": 72,
     "other units": 485,
-    "K5 key": 16,
-    "second list (1/1000-1/100)": 37,
-    "dropped by the general-language test": [],
+    "K5 key": 18,
+    "second list (1/1000-1/100)": 33,
+    "dropped by the general-language test": [
+     "think"
+    ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 16,
+    "type's words": 17,
     "L1": {
      "spread": 3,
-     "cannot tell": 13
+     "cannot tell": 14
     },
     "everyday": {
-     "neither": 4,
+     "neither": 3,
      "core": 6,
-     "absent": 1,
-     "common": 5
+     "absent": 2,
+     "common": 6
     },
     "words": [
      "psychic",
@@ -6353,118 +6393,117 @@
      "psychokinetic",
      "ability",
      "stare",
+     "future",
      "unleash",
      "unison",
      "predict",
-     "intelligence",
+     "levitate",
      "brain",
+     "intelligence",
      "reminiscent",
-     "wield",
-     "future",
-     "communicate",
      "space",
-     "teleport"
+     "wield",
+     "emit",
+     "intelligent"
     ],
-    "K5 cannot tell (to step 5)": 1510
+    "K5 cannot tell (to step 5)": 1516
    },
    "dex Bug": {
     "units of the type": 47,
     "other units": 496,
     "K5 key": 17,
-    "second list (1/1000-1/100)": 38,
-    "dropped by the general-language test": [
-     "six"
-    ],
+    "second list (1/1000-1/100)": 36,
+    "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 16,
+    "type's words": 17,
     "L1": {
      "cannot tell": 13,
-     "spread": 3
+     "spread": 4
     },
     "everyday": {
      "common": 8,
      "neither": 5,
-     "core": 3
+     "core": 4
     },
     "words": [
      "thread",
      "silk",
      "nectar",
+     "shell",
      "antenna",
      "swarm",
-     "shell",
      "cocoon",
-     "secrete",
      "abdomen",
-     "tree",
-     "honey",
-     "motionless",
+     "secrete",
      "powder",
+     "honey",
+     "tree",
+     "evolve",
+     "motionless",
      "large",
-     "spit",
-     "sticky"
+     "bird",
+     "evolution"
     ],
-    "K5 cannot tell (to step 5)": 1334
+    "K5 cannot tell (to step 5)": 1331
    },
    "dex Rock": {
-    "units of the type": 48,
+    "units of the type": 49,
     "other units": 502,
-    "K5 key": 24,
-    "second list (1/1000-1/100)": 27,
+    "K5 key": 21,
+    "second list (1/1000-1/100)": 26,
     "dropped by the general-language test": [
      "year",
      "modern"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 22,
+    "type's words": 19,
     "L1": {
      "spread": 2,
-     "cannot tell": 20
+     "cannot tell": 17
     },
     "everyday": {
-     "common": 8,
+     "common": 7,
      "core": 9,
-     "neither": 4,
+     "neither": 2,
      "cannot tell": 1
     },
     "words": [
      "fossil",
      "rock",
-     "ago",
      "restore",
      "million",
+     "ago",
      "resurrect",
      "stone",
      "crumble",
      "diamond",
-     "feed",
      "extinct",
      "discover",
      "roughly",
-     "carapace",
-     "ancestor",
-     "hundred",
-     "withstand",
+     "feed",
      "primeval",
-     "regenerate",
-     "rough",
-     "bedrock",
-     "prehistoric"
+     "layer",
+     "species",
+     "hundred",
+     "carapace",
+     "regenerate"
     ],
-    "K5 cannot tell (to step 5)": 1351
+    "K5 cannot tell (to step 5)": 1337
    },
    "dex Ghost": {
     "units of the type": 49,
     "other units": 511,
-    "K5 key": 23,
-    "second list (1/1000-1/100)": 26,
+    "K5 key": 25,
+    "second list (1/1000-1/100)": 27,
     "dropped by the general-language test": [
+     "who",
      "home",
+     "die",
      "cast",
-     "belong",
-     "scream"
+     "regret",
+     "residence"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [
@@ -6476,106 +6515,103 @@
      "spread": 2
     },
     "everyday": {
+     "core": 7,
      "common": 8,
-     "core": 8,
-     "neither": 2
+     "neither": 3
     },
     "words": [
-     "curse",
      "soul",
-     "spirit",
-     "depart",
-     "afterlife",
+     "curse",
      "wander",
+     "afterlife",
+     "spirit",
+     "life",
+     "depart",
      "ghost",
+     "linger",
+     "pretend",
+     "inhabit",
+     "steal",
      "force",
      "child",
-     "pretend",
-     "life",
-     "steal",
      "abandon",
      "eerie",
-     "inhabit",
-     "invisible",
-     "lose",
-     "terrify"
+     "grudge",
+     "resentment"
     ],
-    "K5 cannot tell (to step 5)": 1299
+    "K5 cannot tell (to step 5)": 1273
    },
    "dex Dragon": {
     "units of the type": 52,
     "other units": 501,
-    "K5 key": 6,
-    "second list (1/1000-1/100)": 14,
+    "K5 key": 4,
+    "second list (1/1000-1/100)": 15,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
-    "dropped as set aside": [
-     "everything"
-    ],
-    "type's words": 5,
+    "dropped as set aside": [],
+    "type's words": 4,
     "L1": {
-     "cannot tell": 5
+     "cannot tell": 4
     },
     "everyday": {
-     "common": 4,
+     "common": 3,
      "neither": 1
     },
     "words": [
-     "cave",
      "dragon",
+     "cave",
      "shred",
-     "melt",
      "uncontrollable"
     ],
-    "K5 cannot tell (to step 5)": 1343
+    "K5 cannot tell (to step 5)": 1323
    },
    "dex Dark": {
     "units of the type": 56,
     "other units": 509,
     "K5 key": 8,
-    "second list (1/1000-1/100)": 25,
+    "second list (1/1000-1/100)": 27,
     "dropped by the general-language test": [
+     "thing",
      "pursue"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 7,
+    "type's words": 6,
     "L1": {
-     "spread": 1,
-     "cannot tell": 6
+     "cannot tell": 5,
+     "spread": 1
     },
     "everyday": {
-     "core": 1,
      "common": 3,
-     "neither": 3
+     "core": 1,
+     "neither": 2
     },
     "words": [
-     "pack",
      "evil",
+     "pack",
      "ruffian",
-     "rip",
-     "ferocious",
+     "deed",
      "pursuer",
-     "sharply"
+     "rip"
     ],
-    "K5 cannot tell (to step 5)": 1374
+    "K5 cannot tell (to step 5)": 1361
    },
    "dex Steel": {
     "units of the type": 56,
     "other units": 508,
-    "K5 key": 9,
-    "second list (1/1000-1/100)": 17,
+    "K5 key": 10,
+    "second list (1/1000-1/100)": 19,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 9,
+    "type's words": 10,
     "L1": {
      "spread": 3,
-     "cannot tell": 6
+     "cannot tell": 7
     },
     "everyday": {
      "core": 3,
-     "common": 5,
+     "common": 6,
      "neither": 1
     },
     "words": [
@@ -6583,20 +6619,23 @@
      "iron",
      "metal",
      "dig",
+     "magnetism",
      "scratch",
      "slash",
-     "magnetism",
-     "rust",
-     "attach"
+     "armor",
+     "attach",
+     "rust"
     ],
-    "K5 cannot tell (to step 5)": 1314
+    "K5 cannot tell (to step 5)": 1289
    },
    "dex Fairy": {
     "units of the type": 47,
     "other units": 506,
-    "K5 key": 4,
+    "K5 key": 5,
     "second list (1/1000-1/100)": 17,
-    "dropped by the general-language test": [],
+    "dropped by the general-language test": [
+     "gift"
+    ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
     "type's words": 4,
@@ -6611,10 +6650,10 @@
     "words": [
      "lightly",
      "happy",
-     "deity",
-     "fairy"
+     "fairy",
+     "deity"
     ],
-    "K5 cannot tell (to step 5)": 1324
+    "K5 cannot tell (to step 5)": 1309
    },
    "move Normal": {
     "units of the type": 200,
@@ -7087,9 +7126,9 @@
     "members": 74,
     "members with a key word": 72,
     "word-member results": {
-     "not": 3596,
-     "cannot": 5875,
-     "key": 674
+     "not": 3641,
+     "cannot": 5901,
+     "key": 696
     },
     "examples": [
      [
@@ -7147,8 +7186,7 @@
       [
        "charge",
        "whip",
-       "herd",
-       "ride"
+       "herd"
       ]
      ]
     ],
@@ -7156,12 +7194,12 @@
     "avoided examples": []
    },
    "dex Fire": {
-    "members": 48,
+    "members": 49,
     "members with a key word": 44,
     "word-member results": {
-     "not": 1982,
-     "cannot": 3390,
-     "key": 286
+     "not": 1973,
+     "cannot": 3413,
+     "key": 284
     },
     "examples": [
      [
@@ -7225,7 +7263,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 34,
+    "avoided type words (pairs)": 36,
     "avoided examples": [
      [
       "line-25",
@@ -7237,11 +7275,11 @@
      ],
      [
       "line-25",
-      "hot"
+      "fire"
      ],
      [
       "line-25",
-      "fire"
+      "hot"
      ],
      [
       "line-25",
@@ -7254,12 +7292,12 @@
     ]
    },
    "dex Water": {
-    "members": 86,
-    "members with a key word": 79,
+    "members": 87,
+    "members with a key word": 78,
     "word-member results": {
-     "not": 4821,
-     "cannot": 7059,
-     "key": 863
+     "not": 4801,
+     "cannot": 7056,
+     "key": 856
     },
     "examples": [
      [
@@ -7323,7 +7361,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 39,
+    "avoided type words (pairs)": 51,
     "avoided examples": [
      [
       "line-33",
@@ -7338,16 +7376,16 @@
       "sea"
      ],
      [
+      "line-64",
+      "prey"
+     ],
+     [
       "line-39",
       "water"
      ],
      [
-      "line-30",
-      "swim"
-     ],
-     [
-      "line-56",
-      "water"
+      "line-39",
+      "prey"
      ]
     ]
    },
@@ -7355,9 +7393,9 @@
     "members": 63,
     "members with a key word": 56,
     "word-member results": {
-     "not": 2973,
-     "key": 474,
-     "cannot": 4716
+     "not": 2966,
+     "key": 483,
+     "cannot": 4727
     },
     "examples": [
      [
@@ -7421,7 +7459,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 21,
+    "avoided type words (pairs)": 22,
     "avoided examples": [
      [
       "line-1",
@@ -7451,11 +7489,11 @@
    },
    "dex Electric": {
     "members": 46,
-    "members with a key word": 41,
+    "members with a key word": 39,
     "word-member results": {
-     "not": 1877,
-     "cannot": 2964,
-     "key": 255
+     "not": 1878,
+     "cannot": 2926,
+     "key": 250
     },
     "examples": [
      [
@@ -7518,7 +7556,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 23,
+    "avoided type words (pairs)": 24,
     "avoided examples": [
      [
       "line-34",
@@ -7538,21 +7576,21 @@
      ],
      [
       "line-34",
-      "charge"
+      "store"
      ],
      [
       "line-34",
-      "store"
+      "charge"
      ]
     ]
    },
    "dex Ice": {
     "members": 36,
-    "members with a key word": 30,
+    "members with a key word": 29,
     "word-member results": {
-     "not": 1468,
-     "cannot": 2602,
-     "key": 167
+     "not": 1462,
+     "cannot": 2550,
+     "key": 169
     },
     "examples": [
      [
@@ -7616,7 +7654,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 27,
+    "avoided type words (pairs)": 29,
     "avoided examples": [
      [
       "line-65",
@@ -7646,11 +7684,11 @@
    },
    "dex Fighting": {
     "members": 58,
-    "members with a key word": 42,
+    "members with a key word": 43,
     "word-member results": {
-     "not": 1797,
-     "cannot": 3665,
-     "key": 251
+     "not": 1823,
+     "cannot": 3635,
+     "key": 250
     },
     "examples": [
      [
@@ -7680,7 +7718,7 @@
        "if",
        "become",
        "anger",
-       "chase"
+       "rage"
       ]
      ],
      [
@@ -7714,15 +7752,11 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 8,
+    "avoided type words (pairs)": 6,
     "avoided examples": [
      [
       "line-28",
       "fight"
-     ],
-     [
-      "line-28",
-      "kick"
      ],
      [
       "line-24",
@@ -7737,17 +7771,21 @@
       "battle"
      ],
      [
-      "line-24",
-      "kick"
+      "line-232",
+      "train"
+     ],
+     [
+      "line-232",
+      "punch"
      ]
     ]
    },
    "dex Poison": {
     "members": 43,
-    "members with a key word": 38,
+    "members with a key word": 39,
     "word-member results": {
-     "cannot": 3694,
-     "not": 2539,
+     "cannot": 3616,
+     "not": 2567,
      "key": 384
     },
     "examples": [
@@ -7812,8 +7850,12 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 16,
+    "avoided type words (pairs)": 26,
     "avoided examples": [
+     [
+      "line-13",
+      "gas"
+     ],
      [
       "line-1",
       "poison"
@@ -7825,28 +7867,24 @@
      [
       "line-1",
       "poisonous"
+     ],
+     [
+      "line-1",
+      "gas"
      ],
      [
       "line-38",
       "poisonous"
-     ],
-     [
-      "line-40",
-      "poison"
-     ],
-     [
-      "line-40",
-      "toxic"
      ]
     ]
    },
    "dex Ground": {
     "members": 43,
-    "members with a key word": 41,
+    "members with a key word": 39,
     "word-member results": {
      "not": 2397,
-     "key": 392,
-     "cannot": 3538
+     "key": 391,
+     "cannot": 3553
     },
     "examples": [
      [
@@ -7940,11 +7978,11 @@
    },
    "dex Flying": {
     "members": 74,
-    "members with a key word": 68,
+    "members with a key word": 71,
     "word-member results": {
-     "not": 3276,
-     "cannot": 5368,
-     "key": 693
+     "not": 3302,
+     "cannot": 5386,
+     "key": 704
     },
     "examples": [
      [
@@ -8008,7 +8046,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 30,
+    "avoided type words (pairs)": 32,
     "avoided examples": [
      [
       "line-64",
@@ -8037,12 +8075,12 @@
     ]
    },
    "dex Psychic": {
-    "members": 69,
-    "members with a key word": 60,
+    "members": 70,
+    "members with a key word": 62,
     "word-member results": {
-     "not": 2713,
-     "cannot": 4447,
-     "key": 541
+     "not": 2703,
+     "cannot": 4416,
+     "key": 539
     },
     "examples": [
      [
@@ -8106,7 +8144,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 21,
+    "avoided type words (pairs)": 22,
     "avoided examples": [
      [
       "line-33",
@@ -8138,9 +8176,9 @@
     "members": 45,
     "members with a key word": 44,
     "word-member results": {
-     "not": 2309,
-     "key": 325,
-     "cannot": 3513
+     "not": 2297,
+     "key": 331,
+     "cannot": 3474
     },
     "examples": [
      [
@@ -8229,12 +8267,12 @@
     ]
    },
    "dex Rock": {
-    "members": 46,
-    "members with a key word": 43,
+    "members": 47,
+    "members with a key word": 41,
     "word-member results": {
-     "not": 2287,
-     "key": 362,
-     "cannot": 3478
+     "not": 2285,
+     "key": 354,
+     "cannot": 3473
     },
     "examples": [
      [
@@ -8310,15 +8348,15 @@
      ],
      [
       "line-31",
-      "ago"
-     ],
-     [
-      "line-31",
       "restore"
      ],
      [
       "line-31",
       "million"
+     ],
+     [
+      "line-31",
+      "ago"
      ],
      [
       "line-31",
@@ -8328,11 +8366,11 @@
    },
    "dex Ghost": {
     "members": 47,
-    "members with a key word": 37,
+    "members with a key word": 38,
     "word-member results": {
-     "not": 1577,
-     "cannot": 3228,
-     "key": 209
+     "not": 1599,
+     "cannot": 3199,
+     "key": 214
     },
     "examples": [
      [
@@ -8382,7 +8420,7 @@
        "emotion",
        "feel",
        "grudge",
-       "throw"
+       "strong"
       ]
      ],
      [
@@ -8396,11 +8434,15 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 5,
+    "avoided type words (pairs)": 6,
     "avoided examples": [
      [
       "line-40",
       "soul"
+     ],
+     [
+      "line-40",
+      "wander"
      ],
      [
       "line-40",
@@ -8422,11 +8464,11 @@
    },
    "dex Dragon": {
     "members": 50,
-    "members with a key word": 39,
+    "members with a key word": 40,
     "word-member results": {
-     "not": 1598,
-     "cannot": 3404,
-     "key": 214
+     "not": 1601,
+     "cannot": 3319,
+     "key": 218
     },
     "examples": [
      [
@@ -8495,21 +8537,21 @@
    },
    "dex Dark": {
     "members": 54,
-    "members with a key word": 45,
+    "members with a key word": 44,
     "word-member results": {
-     "key": 248,
-     "cannot": 3633,
-     "not": 1771
+     "key": 249,
+     "cannot": 3632,
+     "not": 1777
     },
     "examples": [
      [
       "line-67",
       [
        "when",
-       "on",
        "ring",
        "body",
-       "glow"
+       "glow",
+       "darkness"
       ]
      ],
      [
@@ -8545,7 +8587,6 @@
      [
       "line-126",
       [
-       "can",
        "mountain",
        "crumble"
       ]
@@ -8566,11 +8607,11 @@
    },
    "dex Steel": {
     "members": 54,
-    "members with a key word": 43,
+    "members with a key word": 42,
     "word-member results": {
-     "not": 1664,
-     "key": 276,
-     "cannot": 3349
+     "not": 1687,
+     "key": 271,
+     "cannot": 3308
     },
     "examples": [
      [
@@ -8630,7 +8671,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 6,
+    "avoided type words (pairs)": 8,
     "avoided examples": [
      [
       "line-34",
@@ -8645,26 +8686,26 @@
       "metal"
      ],
      [
+      "line-151",
+      "metal"
+     ],
+     [
       "line-192",
       "steel"
      ],
      [
       "line-192",
       "iron"
-     ],
-     [
-      "line-192",
-      "metal"
      ]
     ]
    },
    "dex Fairy": {
     "members": 45,
-    "members with a key word": 35,
+    "members with a key word": 36,
     "word-member results": {
-     "not": 1645,
-     "cannot": 3094,
-     "key": 267
+     "not": 1653,
+     "cannot": 3036,
+     "key": 269
     },
     "examples": [
      [
@@ -8724,7 +8765,7 @@
        "timid",
        "heavy",
        "face",
-       "easily"
+       "well"
       ]
      ]
     ],
@@ -9854,19 +9895,19 @@
   "step3": {
    "words": 19607,
    "piles": {
-    "rare": 5986,
-    "ordinary": 8899,
+    "rare": 5987,
+    "ordinary": 8898,
     "franchise lockword": 668,
     "franchise keyword": 4054
    },
    "K1": {
-    "cannot": 5986,
-    "not": 10032,
+    "cannot": 5987,
+    "not": 10031,
     "key": 3589
    },
    "K2": {
-    "cannot": 5986,
-    "not": 11127,
+    "cannot": 5987,
+    "not": 11126,
     "key": 2494
    },
    "L3": {
@@ -10623,9 +10664,9 @@
    },
    "ScarletViolet": {
     "tokens": 285038,
-    "words tested": 7048,
+    "words tested": 7047,
     "key": 429,
-    "cannot tell": 2292,
+    "cannot tell": 2296,
     "top": [
      "paldea",
      "myrtille",
@@ -10643,9 +10684,9 @@
    },
    "Sleep": {
     "tokens": 14543,
-    "words tested": 1825,
+    "words tested": 1824,
     "key": 119,
-    "cannot tell": 1000,
+    "cannot tell": 999,
     "top": [
      "dormir",
      "sommeil",
@@ -10727,14 +10768,14 @@
     "reference tokens": 2806512,
     "games": 27,
     "K4": {
-     "cannot": 2295,
-     "not": 3051,
+     "cannot": 2298,
+     "not": 3048,
      "key": 1276
     },
     "L2": {
-     "cannot": 4999,
-     "not": 1613,
-     "locked": 10
+     "cannot": 4996,
+     "not": 1617,
+     "locked": 9
     },
     "style words": 2,
     "style examples": [
@@ -10773,7 +10814,7 @@
      "électricité",
      "servir"
     ],
-    "cannot tell (to step 5)": 4962
+    "cannot tell (to step 5)": 4959
    },
    "item": {
     "tokens": 47069,
@@ -10985,81 +11026,83 @@
     "words": [
      "pelage",
      "fourrure",
-     "nid",
      "territoire",
-     "cercle"
+     "nid",
+     "posséder"
     ],
-    "K5 cannot tell (to step 5)": 1880
+    "K5 cannot tell (to step 5)": 1856
    },
    "dex Fire": {
-    "units of the type": 50,
+    "units of the type": 51,
     "other units": 506,
-    "K5 key": 37,
-    "second list (1/1000-1/100)": 29,
+    "K5 key": 41,
+    "second list (1/1000-1/100)": 27,
     "dropped by the general-language test": [
      "incendie"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 36,
+    "type's words": 40,
     "L1": {
      "spread": 13,
-     "cannot tell": 23
+     "cannot tell": 27
     },
     "everyday": {
-     "common": 16,
+     "common": 17,
      "core": 6,
-     "neither": 13,
+     "neither": 16,
      "absent": 1
     },
     "words": [
      "flamme",
      "feu",
      "enflammer",
-     "ardent",
      "brûler",
+     "ardent",
      "brûlant",
      "cracher",
      "celsius",
      "embraser",
      "volcan",
-     "chaleur",
      "température",
+     "chaleur",
+     "consumer",
+     "magma",
+     "atteindre",
      "cendre",
      "chauffer",
      "flammèche",
-     "vaciller",
+     "jaillir",
      "chaud",
-     "fusion",
      "flamboyant",
-     "magma",
-     "atteindre",
-     "consumer",
+     "fusion",
      "boule",
-     "carboniser",
-     "cratère",
+     "vaciller",
      "incroyable",
-     "dépasser",
      "avoisiner",
+     "ardeur",
+     "carboniser",
+     "dépasser",
      "degré",
+     "cratère",
      "combustion",
      "veine",
-     "jaillir",
-     "intimider",
-     "exalter",
+     "attiser",
      "calciner",
-     "bouillant"
+     "intimider",
+     "charbon",
+     "exalter",
+     "bouillant",
+     "surchauffer"
     ],
-    "K5 cannot tell (to step 5)": 1348
+    "K5 cannot tell (to step 5)": 1356
    },
    "dex Water": {
-    "units of the type": 88,
+    "units of the type": 89,
     "other units": 469,
-    "K5 key": 38,
-    "second list (1/1000-1/100)": 46,
+    "K5 key": 36,
+    "second list (1/1000-1/100)": 50,
     "dropped by the general-language test": [
-     "organisme",
-     "cuisine",
      "rivage"
     ],
     "dropped as style words (4.2)": [],
@@ -11068,14 +11111,14 @@
     ],
     "type's words": 34,
     "L1": {
-     "spread": 8,
-     "cannot tell": 25,
+     "spread": 9,
+     "cannot tell": 24,
      "not spread": 1
     },
     "everyday": {
      "core": 16,
-     "common": 11,
-     "neither": 5,
+     "common": 13,
+     "neither": 3,
      "cannot tell": 2
     },
     "words": [
@@ -11084,119 +11127,118 @@
      "mer",
      "océan",
      "marin",
-     "rivière",
      "nageoire",
+     "rivière",
      "plage",
      "fond",
      "ferme",
-     "banc",
-     "nageur",
      "aquatique",
+     "proie",
+     "poisson",
+     "banc",
      "surface",
      "bord",
      "jet",
-     "poisson",
+     "nageur",
      "pêcheur",
      "profondeur",
-     "étang",
+     "bateau",
      "prédateur",
+     "étang",
      "pression",
-     "mucus",
      "lac",
      "vague",
+     "mucus",
+     "abysse",
      "côte",
-     "bateau",
+     "courant",
      "caudal",
      "nœud",
-     "courant",
-     "abysse",
-     "visqueux",
-     "corail",
-     "voyou"
+     "noyer",
+     "algue"
     ],
-    "K5 cannot tell (to step 5)": 1941
+    "K5 cannot tell (to step 5)": 1938
    },
    "dex Grass": {
     "units of the type": 65,
     "other units": 482,
     "K5 key": 35,
-    "second list (1/1000-1/100)": 23,
+    "second list (1/1000-1/100)": 28,
     "dropped by the general-language test": [
      "joli",
-     "confirmer",
-     "pendre"
+     "confirmer"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 32,
+    "type's words": 33,
     "L1": {
-     "spread": 15,
-     "cannot tell": 17
+     "spread": 14,
+     "cannot tell": 19
     },
     "everyday": {
-     "core": 8,
-     "neither": 12,
+     "core": 7,
+     "neither": 14,
      "common": 12
     },
     "words": [
-     "plante",
      "feuille",
+     "plante",
      "fleur",
-     "bourgeon",
      "nutriment",
-     "parfum",
      "soleil",
+     "bourgeon",
+     "parfum",
      "photosynthèse",
+     "pétale",
      "végétal",
+     "forêt",
      "liane",
      "spore",
      "luxuriant",
-     "forêt",
-     "répandre",
-     "pétale",
-     "odeur",
-     "graine",
-     "dégager",
-     "éclore",
-     "sucré",
      "végétation",
-     "immobile",
-     "jungle",
-     "flétrir",
-     "racine",
+     "répandre",
+     "éclore",
+     "graine",
      "absorber",
-     "senteur",
-     "attirer",
-     "pollen",
-     "énormément",
+     "humide",
+     "sucré",
+     "dégager",
+     "jungle",
+     "immobile",
+     "odeur",
      "herbe",
-     "humide"
+     "racine",
+     "flétrir",
+     "senteur",
+     "énormément",
+     "pollen",
+     "arôme",
+     "faner"
     ],
-    "K5 cannot tell (to step 5)": 1585
+    "K5 cannot tell (to step 5)": 1590
    },
    "dex Electric": {
     "units of the type": 48,
     "other units": 500,
-    "K5 key": 44,
-    "second list (1/1000-1/100)": 24,
+    "K5 key": 42,
+    "second list (1/1000-1/100)": 20,
     "dropped by the general-language test": [
      "recevoir",
-     "diffuser",
      "v"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 41,
+    "type's words": 40,
     "L1": {
-     "spread": 11,
+     "spread": 10,
      "cannot tell": 28,
      "not spread": 2
     },
     "everyday": {
      "common": 19,
-     "core": 9,
-     "neither": 10,
-     "absent": 3
+     "core": 8,
+     "absent": 3,
+     "neither": 10
     },
     "words": [
      "électricité",
@@ -11204,104 +11246,107 @@
      "décharge",
      "foudre",
      "courant",
+     "éclair",
      "orage",
      "produire",
-     "éclair",
-     "générer",
      "électrocuter",
-     "charger",
-     "tonnerre",
+     "générer",
      "envoyer",
-     "électrifier",
+     "tonnerre",
      "libérer",
+     "charger",
+     "emmagasiner",
+     "électrifier",
      "volt",
      "quantité",
      "stocker",
+     "statique",
+     "intensité",
+     "tension",
      "centrale",
      "décharger",
-     "emmagasiner",
-     "statique",
-     "tension",
      "étincelle",
      "orageux",
-     "intensité",
      "électrik",
      "émettre",
-     "recharger",
      "électrocution",
-     "énergie",
-     "gronder",
-     "panne",
-     "accumuler",
-     "joue",
      "poche",
+     "panne",
+     "gronder",
+     "joue",
      "griller",
-     "organe",
+     "recharger",
      "lancer",
-     "survolter"
+     "survolter",
+     "organe",
+     "choc",
+     "accumuler"
     ],
-    "K5 cannot tell (to step 5)": 1288
+    "K5 cannot tell (to step 5)": 1277
    },
    "dex Ice": {
     "units of the type": 38,
     "other units": 517,
-    "K5 key": 31,
-    "second list (1/1000-1/100)": 16,
-    "dropped by the general-language test": [],
+    "K5 key": 33,
+    "second list (1/1000-1/100)": 20,
+    "dropped by the general-language test": [
+     "habitant"
+    ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 31,
+    "type's words": 32,
     "L1": {
      "spread": 9,
-     "cannot tell": 22
+     "cannot tell": 23
     },
     "everyday": {
-     "core": 8,
-     "common": 11,
+     "core": 10,
+     "common": 10,
      "neither": 10,
-     "cannot tell": 1,
-     "absent": 1
+     "absent": 1,
+     "cannot tell": 1
     },
     "words": [
      "glace",
      "geler",
+     "neige",
      "froid",
      "glacer",
-     "neige",
      "enneiger",
      "glacial",
      "blizzard",
+     "température",
      "celsius",
      "congeler",
-     "température",
-     "air",
      "iceberg",
+     "air",
      "neigeux",
-     "pic",
      "souffle",
+     "pic",
      "cristal",
      "eau",
      "sommet",
      "glacier",
-     "glaciaire",
-     "créer",
-     "neiger",
-     "stalactite",
      "montagne",
      "alola",
-     "givre",
      "descendre",
+     "créer",
+     "glaciaire",
+     "neiger",
+     "stalactite",
+     "givre",
+     "protéger",
+     "humidité",
      "flocon",
-     "mont",
-     "fondre"
+     "couche"
     ],
-    "K5 cannot tell (to step 5)": 1135
+    "K5 cannot tell (to step 5)": 1120
    },
    "dex Fighting": {
     "units of the type": 59,
     "other units": 504,
-    "K5 key": 21,
-    "second list (1/1000-1/100)": 28,
+    "K5 key": 23,
+    "second list (1/1000-1/100)": 30,
     "dropped by the general-language test": [
      "simple",
      "série",
@@ -11309,14 +11354,14 @@
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 18,
+    "type's words": 20,
     "L1": {
      "spread": 5,
-     "cannot tell": 13
+     "cannot tell": 15
     },
     "everyday": {
-     "common": 6,
-     "core": 7,
+     "common": 7,
+     "core": 8,
      "neither": 4,
      "absent": 1
     },
@@ -11325,71 +11370,75 @@
      "combat",
      "technique",
      "adversaire",
-     "coup",
-     "muscle",
-     "entraînement",
-     "attaque",
-     "muscler",
      "frapper",
-     "combatif",
-     "combattre",
-     "herculéen",
+     "muscle",
+     "muscler",
+     "entraînement",
      "martial",
+     "coup",
+     "combattre",
+     "attaque",
+     "herculéen",
+     "combatif",
      "infatigable",
+     "rapide",
+     "guerrier",
+     "défier",
      "pratiquer",
-     "valser",
-     "défier"
+     "valser"
     ],
     "K5 cannot tell (to step 5)": 1410
    },
    "dex Poison": {
     "units of the type": 45,
     "other units": 502,
-    "K5 key": 24,
-    "second list (1/1000-1/100)": 33,
+    "K5 key": 26,
+    "second list (1/1000-1/100)": 31,
     "dropped by the general-language test": [
      "mortel",
      "hautement"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 22,
+    "type's words": 24,
     "L1": {
      "spread": 5,
      "not spread": 1,
-     "cannot tell": 16
+     "cannot tell": 18
     },
     "everyday": {
+     "common": 8,
      "neither": 13,
-     "common": 6,
      "core": 2,
      "cannot tell": 1
     },
     "words": [
-     "toxique",
      "poison",
+     "toxique",
      "empoisonner",
      "toxine",
-     "sécréter",
      "venin",
+     "sécréter",
      "contenir",
      "venimeux",
-     "dard",
+     "liquide",
      "répandre",
+     "dard",
      "nauséabond",
      "chimique",
-     "liquide",
      "imprudent",
      "virulent",
      "réverbère",
-     "filet",
-     "horrible",
      "nocif",
-     "fétide",
+     "horrible",
      "fluide",
-     "puanteur"
+     "filet",
+     "puanteur",
+     "asperger",
+     "fétide",
+     "substance"
     ],
-    "K5 cannot tell (to step 5)": 1567
+    "K5 cannot tell (to step 5)": 1544
    },
    "dex Ground": {
     "units of the type": 45,
@@ -11411,82 +11460,84 @@
     },
     "words": [
      "boue",
-     "creuser",
      "terre",
+     "creuser",
      "tunnel",
      "agrandir",
      "percuter",
-     "vase",
-     "passage",
-     "sable",
-     "argile",
-     "roche",
      "pierre",
+     "passage",
+     "argile",
+     "sable",
+     "vase",
      "enfouir",
+     "roche",
      "dur",
      "épiderme"
     ],
-    "K5 cannot tell (to step 5)": 1457
+    "K5 cannot tell (to step 5)": 1465
    },
    "dex Flying": {
     "units of the type": 76,
     "other units": 485,
-    "K5 key": 17,
-    "second list (1/1000-1/100)": 23,
+    "K5 key": 19,
+    "second list (1/1000-1/100)": 24,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 17,
+    "type's words": 19,
     "L1": {
-     "spread": 8,
+     "spread": 10,
      "cannot tell": 9
     },
     "everyday": {
-     "core": 8,
-     "neither": 2,
-     "common": 7
+     "core": 9,
+     "common": 8,
+     "neither": 2
     },
     "words": [
      "aile",
      "voler",
      "vol",
      "ciel",
-     "survoler",
-     "planer",
      "plume",
+     "planer",
+     "survoler",
+     "bec",
      "serre",
      "envoler",
-     "bec",
-     "battre",
-     "oiseau",
      "altitude",
+     "oiseau",
      "volée",
+     "battre",
+     "nid",
+     "plumage",
      "vite",
      "piquer",
-     "plumage"
+     "transporter"
     ],
-    "K5 cannot tell (to step 5)": 1701
+    "K5 cannot tell (to step 5)": 1702
    },
    "dex Psychic": {
-    "units of the type": 71,
+    "units of the type": 72,
     "other units": 485,
-    "K5 key": 20,
-    "second list (1/1000-1/100)": 38,
+    "K5 key": 21,
+    "second list (1/1000-1/100)": 39,
     "dropped by the general-language test": [
      "lire",
      "parce"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 18,
+    "type's words": 19,
     "L1": {
      "spread": 4,
-     "cannot tell": 14
+     "cannot tell": 15
     },
     "everyday": {
      "neither": 3,
      "absent": 4,
-     "common": 5,
+     "common": 6,
      "core": 6
     },
     "words": [
@@ -11496,172 +11547,181 @@
      "prédire",
      "télékinésique",
      "penser",
-     "télépathie",
-     "pensée",
      "onde",
+     "pensée",
+     "télépathie",
      "léviter",
-     "matérialiser",
-     "langage",
-     "puissance",
      "raconter",
+     "mystérieux",
+     "langage",
      "cerveau",
+     "matérialiser",
+     "doter",
      "manipuler",
-     "mental",
-     "rêve"
+     "rêve",
+     "futur"
     ],
-    "K5 cannot tell (to step 5)": 1642
+    "K5 cannot tell (to step 5)": 1615
    },
    "dex Bug": {
     "units of the type": 47,
     "other units": 496,
-    "K5 key": 19,
-    "second list (1/1000-1/100)": 37,
+    "K5 key": 22,
+    "second list (1/1000-1/100)": 32,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 19,
+    "type's words": 22,
     "L1": {
-     "cannot tell": 10,
+     "cannot tell": 12,
      "spread": 8,
-     "not spread": 1
+     "not spread": 2
     },
     "everyday": {
      "neither": 9,
-     "core": 5,
-     "common": 5
+     "core": 6,
+     "common": 7
     },
     "words": [
      "mandibule",
      "fil",
      "récolter",
+     "soie",
      "abdomen",
      "sécréter",
-     "miel",
-     "soie",
      "antenne",
-     "sève",
      "arbre",
      "carapace",
-     "défendre",
+     "miel",
+     "sève",
      "nectar",
      "voler",
-     "essaim",
+     "défendre",
+     "évolution",
      "aile",
-     "patte",
+     "essaim",
      "écaille",
-     "cocon"
+     "patte",
+     "cocon",
+     "oiseau",
+     "poudre"
     ],
-    "K5 cannot tell (to step 5)": 1307
+    "K5 cannot tell (to step 5)": 1301
    },
    "dex Rock": {
-    "units of the type": 48,
+    "units of the type": 49,
     "other units": 502,
-    "K5 key": 25,
-    "second list (1/1000-1/100)": 25,
+    "K5 key": 27,
+    "second list (1/1000-1/100)": 31,
     "dropped by the general-language test": [
-     "depuis",
      "zone",
      "moderne"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 22,
+    "type's words": 25,
     "L1": {
-     "spread": 6,
-     "cannot tell": 16
+     "spread": 5,
+     "cannot tell": 20
     },
     "everyday": {
-     "common": 11,
-     "neither": 5,
-     "core": 6
+     "common": 12,
+     "neither": 6,
+     "core": 7
     },
     "words": [
      "fossile",
      "préhistorique",
-     "reconstituer",
-     "roche",
-     "million",
      "année",
+     "roche",
+     "reconstituer",
+     "million",
      "ressusciter",
-     "restaurer",
      "pierre",
-     "rocheux",
+     "restaurer",
      "ébrécher",
-     "rocher",
+     "rocheux",
      "terrestre",
-     "robustesse",
+     "rocher",
      "recréer",
+     "robustesse",
      "éteindre",
      "démolir",
-     "roc",
-     "profondeur",
      "diamant",
+     "régénérer",
+     "roc",
+     "solide",
      "fossiliser",
-     "partir"
+     "profondeur",
+     "découvrir",
+     "plaque"
     ],
-    "K5 cannot tell (to step 5)": 1442
+    "K5 cannot tell (to step 5)": 1432
    },
    "dex Ghost": {
     "units of the type": 49,
     "other units": 511,
-    "K5 key": 32,
-    "second list (1/1000-1/100)": 23,
+    "K5 key": 35,
+    "second list (1/1000-1/100)": 27,
     "dropped by the general-language test": [
      "mort",
+     "ville",
      "votre",
+     "chez",
      "soir",
-     "rire",
-     "spectre"
+     "voyageur",
+     "fantôme"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [
      "quiconque"
     ],
-    "type's words": 26,
+    "type's words": 27,
     "L1": {
-     "spread": 4,
-     "cannot tell": 22
+     "spread": 6,
+     "cannot tell": 21
     },
     "everyday": {
      "core": 10,
-     "common": 13,
+     "common": 14,
      "neither": 3
     },
     "words": [
      "âme",
      "maudire",
      "vital",
+     "errer",
      "défunt",
      "malédiction",
      "naître",
-     "errer",
      "aspirer",
-     "au-delà",
      "rancœur",
-     "enfant",
+     "au-delà",
+     "errant",
+     "être/noun",
+     "énergie",
+     "regret",
      "gens",
-     "ténèbres",
      "malheur",
+     "ténèbres",
      "possession",
      "esprit",
-     "énergie",
      "pénombre",
-     "être/noun",
      "inquiétant",
-     "emmener",
-     "spectral",
-     "victime",
+     "enfant",
      "emprisonner",
-     "ombre",
-     "errant"
+     "spectral",
+     "emmener",
+     "animer",
+     "victime"
     ],
-    "K5 cannot tell (to step 5)": 1285
+    "K5 cannot tell (to step 5)": 1255
    },
    "dex Dragon": {
     "units of the type": 52,
     "other units": 501,
     "K5 key": 4,
-    "second list (1/1000-1/100)": 13,
+    "second list (1/1000-1/100)": 14,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
@@ -11673,72 +11733,71 @@
      "common": 4
     },
     "words": [
-     "affluer",
-     "mythe",
      "grotte",
-     "métal"
+     "dragon",
+     "mythe",
+     "affluer"
     ],
-    "K5 cannot tell (to step 5)": 1386
+    "K5 cannot tell (to step 5)": 1353
    },
    "dex Dark": {
     "units of the type": 56,
     "other units": 509,
-    "K5 key": 5,
-    "second list (1/1000-1/100)": 17,
+    "K5 key": 4,
+    "second list (1/1000-1/100)": 16,
     "dropped by the general-language test": [
      "réputation"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 4,
+    "type's words": 3,
     "L1": {
-     "cannot tell": 4
+     "cannot tell": 3
     },
     "everyday": {
      "common": 2,
-     "core": 1,
-     "neither": 1
+     "core": 1
     },
     "words": [
      "traquer",
      "ordre",
-     "meute",
-     "rusé"
+     "meute"
     ],
-    "K5 cannot tell (to step 5)": 1443
+    "K5 cannot tell (to step 5)": 1455
    },
    "dex Steel": {
     "units of the type": 56,
     "other units": 508,
-    "K5 key": 5,
-    "second list (1/1000-1/100)": 13,
+    "K5 key": 6,
+    "second list (1/1000-1/100)": 16,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 5,
+    "type's words": 6,
     "L1": {
-     "spread": 3,
+     "spread": 4,
      "cannot tell": 2
     },
     "everyday": {
      "common": 3,
-     "core": 1,
+     "core": 2,
      "neither": 1
     },
     "words": [
      "acier",
-     "métallique",
      "fer",
      "métal",
-     "magnétisme"
+     "métallique",
+     "magnétisme",
+     "force"
     ],
-    "K5 cannot tell (to step 5)": 1362
+    "K5 cannot tell (to step 5)": 1369
    },
    "dex Fairy": {
     "units of the type": 47,
     "other units": 506,
     "K5 key": 6,
-    "second list (1/1000-1/100)": 21,
+    "second list (1/1000-1/100)": 15,
     "dropped by the general-language test": [
      "maître",
      "devant",
@@ -11759,7 +11818,7 @@
      "candide",
      "fée"
     ],
-    "K5 cannot tell (to step 5)": 1413
+    "K5 cannot tell (to step 5)": 1411
    },
    "move Normal": {
     "units of the type": 199,
@@ -12210,11 +12269,11 @@
   "step4.4": {
    "dex Normal": {
     "members": 74,
-    "members with a key word": 69,
+    "members with a key word": 71,
     "word-member results": {
-     "not": 3706,
-     "key": 697,
-     "cannot": 5712
+     "not": 3737,
+     "key": 723,
+     "cannot": 5743
     },
     "examples": [
      [
@@ -12282,12 +12341,12 @@
     "avoided examples": []
    },
    "dex Fire": {
-    "members": 48,
+    "members": 49,
     "members with a key word": 42,
     "word-member results": {
-     "not": 2087,
-     "key": 310,
-     "cannot": 3308
+     "not": 2082,
+     "key": 314,
+     "cannot": 3329
     },
     "examples": [
      [
@@ -12351,11 +12410,15 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 23,
+    "avoided type words (pairs)": 26,
     "avoided examples": [
      [
       "line-25",
       "flamme"
+     ],
+     [
+      "line-25",
+      "feu"
      ],
      [
       "line-25",
@@ -12372,20 +12435,16 @@
      [
       "line-15",
       "brûler"
-     ],
-     [
-      "line-15",
-      "celsius"
      ]
     ]
    },
    "dex Water": {
-    "members": 86,
+    "members": 87,
     "members with a key word": 79,
     "word-member results": {
-     "not": 4991,
-     "key": 882,
-     "cannot": 7068
+     "not": 5000,
+     "key": 881,
+     "cannot": 7044
     },
     "examples": [
      [
@@ -12449,7 +12508,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 35,
+    "avoided type words (pairs)": 46,
     "avoided examples": [
      [
       "line-33",
@@ -12472,18 +12531,18 @@
       "mer"
      ],
      [
-      "line-39",
-      "eau"
+      "line-64",
+      "proie"
      ]
     ]
    },
    "dex Grass": {
     "members": 63,
-    "members with a key word": 58,
+    "members with a key word": 60,
     "word-member results": {
-     "not": 3106,
-     "key": 512,
-     "cannot": 4687
+     "not": 3104,
+     "key": 515,
+     "cannot": 4680
     },
     "examples": [
      [
@@ -12571,17 +12630,17 @@
      ],
      [
       "line-18",
-      "liane"
+      "forêt"
      ]
     ]
    },
    "dex Electric": {
     "members": 46,
-    "members with a key word": 41,
+    "members with a key word": 39,
     "word-member results": {
-     "cannot": 2964,
+     "cannot": 2915,
      "not": 1950,
-     "key": 256
+     "key": 264
     },
     "examples": [
      [
@@ -12645,7 +12704,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 39,
+    "avoided type words (pairs)": 36,
     "avoided examples": [
      [
       "line-44",
@@ -12675,11 +12734,11 @@
    },
    "dex Ice": {
     "members": 36,
-    "members with a key word": 31,
+    "members with a key word": 30,
     "word-member results": {
-     "not": 1605,
-     "key": 158,
-     "cannot": 2494
+     "not": 1595,
+     "key": 159,
+     "cannot": 2442
     },
     "examples": [
      [
@@ -12716,8 +12775,7 @@
       "line-37",
       [
        "nœud",
-       "blanc",
-       "emmagasiner"
+       "blanc"
       ]
      ],
      [
@@ -12741,7 +12799,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 26,
+    "avoided type words (pairs)": 27,
     "avoided examples": [
      [
       "line-65",
@@ -12764,18 +12822,18 @@
       "neige"
      ],
      [
-      "line-39",
+      "line-37",
       "glace"
      ]
     ]
    },
    "dex Fighting": {
     "members": 58,
-    "members with a key word": 42,
+    "members with a key word": 43,
     "word-member results": {
-     "not": 1962,
-     "cannot": 3568,
-     "key": 248
+     "not": 1977,
+     "cannot": 3512,
+     "key": 256
     },
     "examples": [
      [
@@ -12869,11 +12927,11 @@
    },
    "dex Poison": {
     "members": 43,
-    "members with a key word": 37,
+    "members with a key word": 38,
     "word-member results": {
-     "not": 2703,
-     "cannot": 3602,
-     "key": 394
+     "not": 2704,
+     "cannot": 3557,
+     "key": 400
     },
     "examples": [
      [
@@ -12945,11 +13003,11 @@
      ],
      [
       "line-1",
-      "toxique"
+      "poison"
      ],
      [
       "line-1",
-      "poison"
+      "toxique"
      ],
      [
       "line-1",
@@ -12967,11 +13025,11 @@
    },
    "dex Ground": {
     "members": 43,
-    "members with a key word": 38,
+    "members with a key word": 36,
     "word-member results": {
-     "not": 2507,
-     "key": 405,
-     "cannot": 3460
+     "not": 2527,
+     "key": 402,
+     "cannot": 3470
     },
     "examples": [
      [
@@ -13039,11 +13097,11 @@
     "avoided examples": [
      [
       "line-50",
-      "creuser"
+      "terre"
      ],
      [
       "line-50",
-      "terre"
+      "creuser"
      ],
      [
       "line-50",
@@ -13051,11 +13109,11 @@
      ],
      [
       "line-46",
-      "creuser"
+      "terre"
      ],
      [
       "line-46",
-      "terre"
+      "creuser"
      ],
      [
       "line-46",
@@ -13065,11 +13123,11 @@
    },
    "dex Flying": {
     "members": 74,
-    "members with a key word": 68,
+    "members with a key word": 70,
     "word-member results": {
-     "not": 3475,
-     "cannot": 5280,
-     "key": 690
+     "not": 3496,
+     "cannot": 5306,
+     "key": 694
     },
     "examples": [
      [
@@ -13162,12 +13220,12 @@
     ]
    },
    "dex Psychic": {
-    "members": 69,
-    "members with a key word": 60,
+    "members": 70,
+    "members with a key word": 62,
     "word-member results": {
-     "not": 2871,
-     "key": 574,
-     "cannot": 4316
+     "not": 2874,
+     "key": 573,
+     "cannot": 4306
     },
     "examples": [
      [
@@ -13261,11 +13319,11 @@
    },
    "dex Bug": {
     "members": 45,
-    "members with a key word": 43,
+    "members with a key word": 45,
     "word-member results": {
-     "key": 358,
-     "not": 2479,
-     "cannot": 3362
+     "key": 369,
+     "not": 2463,
+     "cannot": 3319
     },
     "examples": [
      [
@@ -13325,11 +13383,11 @@
        "protéger",
        "fleur",
        "mou",
-       "grimper"
+       "transporter"
       ]
      ]
     ],
-    "avoided type words (pairs)": 7,
+    "avoided type words (pairs)": 8,
     "avoided examples": [
      [
       "line-58",
@@ -13352,18 +13410,18 @@
       "arbre"
      ],
      [
-      "line-135",
-      "carapace"
+      "line-85",
+      "aile"
      ]
     ]
    },
    "dex Rock": {
-    "members": 46,
-    "members with a key word": 43,
+    "members": 47,
+    "members with a key word": 41,
     "word-member results": {
-     "not": 2272,
-     "key": 383,
-     "cannot": 3392
+     "not": 2279,
+     "key": 373,
+     "cannot": 3386
     },
     "examples": [
      [
@@ -13379,11 +13437,11 @@
      [
       "line-41",
       [
+       "en",
        "creuser",
        "sol",
        "km",
-       "h",
-       "robuste"
+       "h"
       ]
      ],
      [
@@ -13399,11 +13457,11 @@
      [
       "line-70",
       [
-       "proie",
        "lacérer",
        "griffe",
        "marin",
-       "créature"
+       "créature",
+       "vital"
       ]
      ],
      [
@@ -13427,7 +13485,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 12,
+    "avoided type words (pairs)": 9,
     "avoided examples": [
      [
       "line-50",
@@ -13436,10 +13494,6 @@
      [
       "line-50",
       "année"
-     ],
-     [
-      "line-50",
-      "partir"
      ],
      [
       "line-31",
@@ -13451,17 +13505,21 @@
      ],
      [
       "line-31",
+      "année"
+     ],
+     [
+      "line-31",
       "million"
      ]
     ]
    },
    "dex Ghost": {
     "members": 47,
-    "members with a key word": 38,
+    "members with a key word": 39,
     "word-member results": {
-     "not": 1656,
-     "cannot": 3078,
-     "key": 215
+     "not": 1662,
+     "cannot": 3068,
+     "key": 213
     },
     "examples": [
      [
@@ -13524,7 +13582,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 11,
+    "avoided type words (pairs)": 12,
     "avoided examples": [
      [
       "line-40",
@@ -13540,15 +13598,15 @@
      ],
      [
       "line-40",
-      "enfant"
-     ],
-     [
-      "line-40",
       "gens"
      ],
      [
       "line-40",
       "esprit"
+     ],
+     [
+      "line-40",
+      "enfant"
      ]
     ]
    },
@@ -13556,9 +13614,9 @@
     "members": 50,
     "members with a key word": 39,
     "word-member results": {
-     "not": 1694,
-     "cannot": 3259,
-     "key": 238
+     "not": 1688,
+     "cannot": 3185,
+     "key": 244
     },
     "examples": [
      [
@@ -13575,10 +13633,10 @@
       "line-54",
       [
        "océan",
+       "au",
        "dormir",
        "fond",
-       "tourbillon",
-       "profondeur"
+       "tourbillon"
       ]
      ],
      [
@@ -13627,11 +13685,11 @@
    },
    "dex Dark": {
     "members": 54,
-    "members with a key word": 46,
+    "members with a key word": 45,
     "word-member results": {
-     "not": 1850,
-     "cannot": 3352,
-     "key": 300
+     "not": 1858,
+     "cannot": 3341,
+     "key": 299
     },
     "examples": [
      [
@@ -13698,11 +13756,11 @@
    },
    "dex Steel": {
     "members": 54,
-    "members with a key word": 41,
+    "members with a key word": 42,
     "word-member results": {
-     "not": 1816,
-     "cannot": 3195,
-     "key": 253
+     "not": 1791,
+     "cannot": 3201,
+     "key": 255
     },
     "examples": [
      [
@@ -13763,7 +13821,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 7,
+    "avoided type words (pairs)": 8,
     "avoided examples": [
      [
       "line-34",
@@ -13793,11 +13851,11 @@
    },
    "dex Fairy": {
     "members": 45,
-    "members with a key word": 35,
+    "members with a key word": 36,
     "word-member results": {
-     "key": 290,
-     "cannot": 3041,
-     "not": 1740
+     "key": 296,
+     "cannot": 2999,
+     "not": 1737
     },
     "examples": [
      [
@@ -14904,20 +14962,20 @@
   "step3": {
    "words": 39488,
    "piles": {
-    "rare": 17754,
-    "franchise keyword": 8673,
-    "ordinary": 12467,
+    "rare": 17763,
+    "franchise keyword": 8670,
+    "ordinary": 12461,
     "franchise lockword": 594
    },
    "K1": {
-    "cannot": 17754,
-    "key": 8086,
-    "not": 13648
+    "cannot": 17763,
+    "key": 8083,
+    "not": 13642
    },
    "K2": {
-    "cannot": 17754,
+    "cannot": 17763,
     "key": 4071,
-    "not": 17663
+    "not": 17654
    },
    "L3": {
     "cannot": 38764,
@@ -15116,7 +15174,7 @@
     "gar"
    ]
   },
-  "one installment only, too few to be key": 1094,
+  "one installment only, too few to be key": 1093,
   "step4.1": {
    "RedBlue": {
     "tokens": 22160,
@@ -15674,9 +15732,9 @@
    },
    "ScarletViolet": {
     "tokens": 243111,
-    "words tested": 9387,
+    "words tested": 9378,
     "key": 529,
-    "cannot tell": 3748,
+    "cannot tell": 3740,
     "top": [
      "akademie",
      "paldea",
@@ -15694,9 +15752,9 @@
    },
    "Sleep": {
     "tokens": 12842,
-    "words tested": 1854,
+    "words tested": 1850,
     "key": 114,
-    "cannot tell": 1094,
+    "cannot tell": 1090,
     "top": [
      "schlaf",
      "schlafen",
@@ -15734,9 +15792,9 @@
    },
    "LegendsZA": {
     "tokens": 213203,
-    "words tested": 8110,
+    "words tested": 8106,
     "key": 494,
-    "cannot tell": 3416,
+    "cannot tell": 3412,
     "top": [
      "illumina",
      "z-a",
@@ -15779,19 +15837,18 @@
     "reference tokens": 2644586,
     "games": 27,
     "K4": {
-     "key": 1528,
-     "not": 3520,
-     "cannot": 4339
+     "key": 1524,
+     "not": 3507,
+     "cannot": 4356
     },
     "L2": {
-     "not": 1527,
-     "cannot": 7855,
+     "not": 1524,
+     "cannot": 7858,
      "locked": 5
     },
-    "style words": 2,
+    "style words": 1,
     "style examples": [
-     "es",
-     "dieser"
+     "es"
     ],
     "K4 key, most used": [
      "es",
@@ -15825,7 +15882,7 @@
      "wachsen",
      "unter"
     ],
-    "cannot tell (to step 5)": 7777
+    "cannot tell (to step 5)": 7780
    },
    "item": {
     "tokens": 42003,
@@ -16020,14 +16077,14 @@
     "units of the type": 74,
     "other units": 479,
     "K5 key": 8,
-    "second list (1/1000-1/100)": 20,
+    "second list (1/1000-1/100)": 25,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
     "type's words": 8,
     "L1": {
-     "spread": 2,
-     "cannot tell": 6
+     "spread": 1,
+     "cannot tell": 7
     },
     "everyday": {
      "common": 4,
@@ -16037,90 +16094,94 @@
     "words": [
      "fell",
      "zutraulich",
-     "ständig",
-     "essbar",
-     "revier",
      "eigen",
-     "ding",
-     "putzen"
+     "revier",
+     "ständig",
+     "putzen",
+     "essbar",
+     "ding"
     ],
-    "K5 cannot tell (to step 5)": 2323
+    "K5 cannot tell (to step 5)": 2307
    },
    "dex Fire": {
-    "units of the type": 50,
+    "units of the type": 51,
     "other units": 506,
-    "K5 key": 41,
-    "second list (1/1000-1/100)": 28,
+    "K5 key": 43,
+    "second list (1/1000-1/100)": 27,
     "dropped by the general-language test": [
      "früh",
      "richtig"
     ],
     "dropped as style words (4.2)": [],
-    "dropped as set aside": [],
-    "type's words": 39,
+    "dropped as set aside": [
+     "nie"
+    ],
+    "type's words": 40,
     "L1": {
-     "spread": 6,
+     "spread": 7,
      "cannot tell": 32,
      "not spread": 1
     },
     "everyday": {
      "common": 14,
      "core": 6,
-     "neither": 14,
+     "neither": 16,
      "cannot tell": 2,
-     "absent": 3
+     "absent": 2
     },
     "words": [
      "flamme",
      "feuer",
      "lodern",
      "heiß",
-     "brennen",
-     "celsius",
      "feurig",
+     "celsius",
      "verbrennen",
+     "brennen",
      "glühend",
      "speien",
      "vulkan",
      "körpertemperatur",
      "brand",
      "feuerball",
+     "temperatur",
+     "erreichen",
      "erhitzen",
+     "feuer-energie",
      "magma",
      "hitze",
      "flammensack",
-     "verkohlen",
-     "erreichen",
-     "vulkanisch",
-     "rösten",
-     "asche",
-     "schüren",
-     "erlöschen",
      "hell",
-     "spucken",
+     "verkohlen",
+     "erlöschen",
      "entzünden",
-     "temperatur",
-     "erkälten",
-     "grad",
-     "feuer-energie",
-     "versengen",
-     "rauch",
-     "heizen",
+     "vulkanisch",
      "schmelzen",
+     "asche",
+     "spucken",
+     "rösten",
+     "schüren",
+     "heizen",
+     "erkälten",
+     "versengen",
+     "lava",
+     "grad",
+     "rauch",
      "auflodern",
      "verbrennung",
-     "vulkankrater"
+     "flackern"
     ],
-    "K5 cannot tell (to step 5)": 1562
+    "K5 cannot tell (to step 5)": 1583
    },
    "dex Water": {
-    "units of the type": 88,
+    "units of the type": 89,
     "other units": 469,
-    "K5 key": 40,
-    "second list (1/1000-1/100)": 34,
+    "K5 key": 41,
+    "second list (1/1000-1/100)": 36,
     "dropped by the general-language test": [
      "schiff",
-     "fischer"
+     "fischer",
+     "druck"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
@@ -16131,249 +16192,253 @@
     },
     "everyday": {
      "core": 9,
-     "common": 15,
      "neither": 8,
-     "absent": 5,
+     "common": 14,
+     "absent": 6,
      "cannot tell": 1
     },
     "words": [
      "wasser",
      "schwimmen",
      "meer",
-     "strömung",
      "flosse",
-     "meeresgrund",
-     "schwimmer",
+     "strömung",
      "beute",
-     "land",
-     "fluss",
-     "welle",
-     "gewässer",
      "fisch-pokémon",
-     "see",
-     "strand",
-     "ufer",
+     "schwimmer",
+     "meeresgrund",
      "schwanzflosse",
-     "tauchen",
-     "küste",
+     "welle",
      "meerwasser",
-     "teich",
-     "ozean",
-     "schwarm",
-     "meeresboden",
-     "wasseroberfläche",
-     "wasserstrahl",
-     "meeresoberfläche",
-     "jagen",
-     "durchdringen",
-     "glitschig",
-     "verschmutzen",
-     "fangen",
-     "küstengewässer",
+     "fluss",
+     "land",
+     "gewässer",
+     "see",
+     "tauchen",
+     "strand",
+     "küste",
+     "ufer",
      "knoten",
-     "wassersalve",
+     "ozean",
+     "meeresboden",
+     "teich",
+     "jagen",
+     "wasseroberfläche",
+     "schwarm",
+     "meeresoberfläche",
+     "wasserstrahl",
+     "fangen",
+     "glitschig",
+     "wegspülen",
+     "verschmutzen",
+     "rückenflosse",
      "treiben",
-     "abtrennen",
+     "wassersalve",
+     "küstengewässer",
      "austrocknen"
     ],
-    "K5 cannot tell (to step 5)": 2596
+    "K5 cannot tell (to step 5)": 2570
    },
    "dex Grass": {
     "units of the type": 65,
     "other units": 482,
-    "K5 key": 32,
+    "K5 key": 36,
     "second list (1/1000-1/100)": 29,
     "dropped by the general-language test": [
-     "frisch"
+     "frisch",
+     "tee"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 31,
+    "type's words": 34,
     "L1": {
-     "spread": 12,
-     "cannot tell": 19
+     "spread": 13,
+     "cannot tell": 21
     },
     "everyday": {
-     "core": 4,
+     "core": 5,
      "common": 14,
-     "neither": 12,
+     "neither": 14,
      "cannot tell": 1
     },
     "words": [
      "blatt",
      "pflanze",
-     "blüte",
      "nährstoff",
+     "blüte",
+     "wald",
+     "sonnenlicht",
      "blume",
      "ranke",
      "duft",
-     "wald",
-     "sonnenlicht",
-     "blühen",
      "sonne",
-     "verströmen",
-     "süß",
      "fotosynthese",
-     "anlocken",
+     "verströmen",
+     "blühen",
+     "süß",
+     "blütenblatt",
      "wurzel",
      "knospe",
      "spore",
      "verstreuen",
-     "riechen",
-     "wachsen",
+     "feucht",
      "aroma",
+     "anlocken",
+     "duften",
+     "wachsen",
+     "riechen",
      "samen",
      "pollen",
-     "blütenblatt",
-     "duften",
-     "feucht",
+     "aromatisch",
      "betreiben",
+     "baum",
      "nett",
      "tagsüber",
-     "dschungel"
+     "dschungel",
+     "schmackhaft"
     ],
-    "K5 cannot tell (to step 5)": 1956
+    "K5 cannot tell (to step 5)": 1966
    },
    "dex Electric": {
     "units of the type": 48,
     "other units": 500,
     "K5 key": 42,
-    "second list (1/1000-1/100)": 26,
+    "second list (1/1000-1/100)": 25,
     "dropped by the general-language test": [
-     "produzieren",
      "v"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 40,
+    "type's words": 41,
     "L1": {
-     "spread": 9,
-     "cannot tell": 31
+     "spread": 8,
+     "cannot tell": 33
     },
     "everyday": {
      "common": 16,
      "core": 4,
      "cannot tell": 2,
-     "absent": 5,
+     "absent": 6,
      "neither": 13
     },
     "words": [
      "elektrizität",
-     "elektrisch",
      "strom",
+     "elektrisch",
      "entladen",
-     "erzeugen",
      "blitz",
+     "erzeugen",
      "stromschlag",
      "laden",
      "aufladen",
      "stromstoß",
+     "speichern",
      "kraftwerk",
      "generieren",
      "gewitterwolke",
      "funke",
-     "speichern",
      "gewitter",
      "volt",
-     "ladung",
      "statisch",
+     "ladung",
      "knistern",
+     "organ",
      "einschlagen",
      "donner",
-     "organ",
-     "spannung",
-     "stromausfall",
-     "verpassen",
-     "sprühen",
-     "verbrauchen",
      "menge",
-     "aufladung",
+     "verpassen",
+     "spannung",
+     "sprühen",
+     "stromausfall",
      "lähmen",
-     "energie",
+     "elektroschock",
+     "aufladung",
+     "verbrauchen",
+     "backentasche",
      "abzapfen",
      "zapfen",
      "steckdose",
-     "verursachen",
      "aneinanderreiben",
+     "verursachen",
      "überschüssig",
-     "blitzgewitter",
-     "donnergrollen"
+     "blitzgewitter"
     ],
-    "K5 cannot tell (to step 5)": 1476
+    "K5 cannot tell (to step 5)": 1445
    },
    "dex Ice": {
     "units of the type": 38,
     "other units": 517,
-    "K5 key": 30,
-    "second list (1/1000-1/100)": 14,
+    "K5 key": 31,
+    "second list (1/1000-1/100)": 15,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [
      "minus"
     ],
-    "type's words": 29,
+    "type's words": 30,
     "L1": {
-     "spread": 7,
-     "cannot tell": 22
+     "spread": 6,
+     "cannot tell": 24
     },
     "everyday": {
-     "core": 4,
+     "core": 3,
      "common": 9,
-     "neither": 10,
+     "neither": 12,
      "absent": 6
     },
     "words": [
      "eis",
      "frieren",
-     "kalt",
      "gefrieren",
+     "kalt",
      "schnee",
-     "einfrieren",
      "eisig",
+     "einfrieren",
      "kälte",
      "schneesturm",
      "celsius",
      "eiskalt",
      "verschneien",
+     "schneien",
      "eisberg",
      "eiszapfen",
-     "schneien",
      "schneebedeckt",
      "eiskristall",
      "zerschmettern",
-     "berg",
+     "bedecken",
      "eispanzer",
      "eiskörper",
-     "bedecken",
+     "überqueren",
+     "berg",
      "ewig",
      "eiszeit",
-     "überqueren",
-     "luft",
+     "atem",
+     "kühlen",
+     "temperatur",
      "alola",
-     "schmelzen",
      "eisscholle"
     ],
-    "K5 cannot tell (to step 5)": 1304
+    "K5 cannot tell (to step 5)": 1271
    },
    "dex Fighting": {
     "units of the type": 59,
     "other units": 504,
-    "K5 key": 21,
-    "second list (1/1000-1/100)": 26,
+    "K5 key": 22,
+    "second list (1/1000-1/100)": 23,
     "dropped by the general-language test": [
      "gegen"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 20,
+    "type's words": 21,
     "L1": {
      "cannot tell": 16,
-     "spread": 4
+     "spread": 5
     },
     "everyday": {
-     "common": 7,
-     "core": 2,
-     "neither": 9,
+     "common": 8,
+     "core": 3,
+     "neither": 8,
      "absent": 2
     },
     "words": [
@@ -16384,43 +16449,44 @@
      "muskel",
      "kampftechnik",
      "stählen",
-     "tritt",
-     "training",
      "technik",
+     "training",
+     "tritt",
      "beherrschen",
-     "niemals",
+     "zuschlagen",
      "attacke",
+     "niemals",
      "faustschlag",
      "durchtrainieren",
-     "pose",
+     "kampf",
+     "gürtel",
      "kamerad",
      "austeilen",
-     "konzentration",
-     "gürtel"
+     "kampfgeist"
     ],
-    "K5 cannot tell (to step 5)": 1581
+    "K5 cannot tell (to step 5)": 1584
    },
    "dex Poison": {
     "units of the type": 45,
     "other units": 502,
-    "K5 key": 29,
-    "second list (1/1000-1/100)": 31,
+    "K5 key": 31,
+    "second list (1/1000-1/100)": 33,
     "dropped by the general-language test": [
      "schlimm"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 28,
+    "type's words": 30,
     "L1": {
-     "spread": 6,
-     "cannot tell": 21,
+     "spread": 5,
+     "cannot tell": 24,
      "not spread": 1
     },
     "everyday": {
      "common": 10,
      "absent": 5,
+     "neither": 12,
      "core": 2,
-     "neither": 10,
      "cannot tell": 1
     },
     "words": [
@@ -16428,97 +16494,97 @@
      "giftig",
      "hochgiftig",
      "vergiften",
-     "enthalten",
      "toxin",
+     "flüssigkeit",
      "injizieren",
      "giftstoff",
+     "enthalten",
      "absondern",
      "giftstachel",
      "besprühen",
-     "flüssigkeit",
-     "versuchen",
-     "tödlich",
-     "giftgas",
-     "chemisch",
-     "scheiden",
-     "sondern/verb",
-     "giftsack",
-     "stinken",
-     "verstreuen",
-     "vergiftung",
-     "straßenlaterne",
-     "tropfen",
-     "zustechen",
      "stachel",
+     "versuchen",
+     "chemisch",
+     "giftgas",
+     "tödlich",
+     "lähmen",
+     "toxisch",
+     "stinken",
+     "scheiden",
+     "giftsack",
+     "straßenlaterne",
+     "vergiftung",
+     "sondern/verb",
+     "ahnungslos",
+     "zustechen",
+     "knospe",
      "vorsicht",
-     "knospe"
+     "tropfen"
     ],
-    "K5 cannot tell (to step 5)": 1813
+    "K5 cannot tell (to step 5)": 1802
    },
    "dex Ground": {
     "units of the type": 45,
     "other units": 513,
-    "K5 key": 18,
-    "second list (1/1000-1/100)": 21,
+    "K5 key": 17,
+    "second list (1/1000-1/100)": 22,
     "dropped by the general-language test": [
      "leisten"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 17,
+    "type's words": 16,
     "L1": {
      "spread": 4,
-     "cannot tell": 13
+     "cannot tell": 12
     },
     "everyday": {
-     "common": 9,
+     "common": 8,
      "cannot tell": 1,
-     "neither": 3,
      "core": 2,
+     "neither": 3,
      "absent": 2
     },
     "words": [
      "graben",
      "schlamm",
      "sandsturm",
-     "schlammig",
      "erde",
-     "vergraben",
+     "schlammig",
      "erdboden",
-     "haut",
+     "vergraben",
      "erdreich",
-     "wüstensand",
      "sand",
-     "aufhalten",
+     "wüstensand",
      "überziehen",
      "austrocknen",
-     "tunnelbau",
+     "aufhalten",
+     "haut",
      "felsblock",
-     "tonne"
+     "tunnelbau"
     ],
-    "K5 cannot tell (to step 5)": 1778
+    "K5 cannot tell (to step 5)": 1780
    },
    "dex Flying": {
     "units of the type": 76,
     "other units": 485,
-    "K5 key": 21,
-    "second list (1/1000-1/100)": 30,
+    "K5 key": 22,
+    "second list (1/1000-1/100)": 27,
     "dropped by the general-language test": [
-     "höhe",
-     "globus"
+     "höhe"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 19,
+    "type's words": 21,
     "L1": {
-     "spread": 4,
+     "spread": 6,
      "cannot tell": 15
     },
     "everyday": {
      "core": 3,
-     "common": 6,
+     "common": 7,
      "neither": 6,
-     "absent": 4
+     "absent": 5
     },
     "words": [
      "fliegen",
@@ -16528,81 +16594,88 @@
      "schwinge",
      "luft",
      "himmel",
+     "gefieder",
      "flattern",
      "feder",
-     "umherfliegen",
      "umher",
+     "nest",
+     "umherfliegen",
+     "schwarm",
      "gleiten",
      "picken",
+     "schnabel",
      "flugfertigkeit",
-     "nest",
-     "schwarm",
      "schwanzfeder",
-     "gefieder",
-     "flugfähigkeit"
+     "flugfähigkeit",
+     "vogel-pokémon"
     ],
-    "K5 cannot tell (to step 5)": 2093
+    "K5 cannot tell (to step 5)": 2098
    },
    "dex Psychic": {
-    "units of the type": 71,
+    "units of the type": 72,
     "other units": 485,
-    "K5 key": 19,
-    "second list (1/1000-1/100)": 39,
+    "K5 key": 23,
+    "second list (1/1000-1/100)": 44,
     "dropped by the general-language test": [
+     "sagen",
      "etwas",
+     "ob",
      "lesen",
+     "situation",
      "bett"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 16,
+    "type's words": 17,
     "L1": {
      "not spread": 1,
-     "cannot tell": 13,
+     "cannot tell": 14,
      "spread": 2
     },
     "everyday": {
      "absent": 3,
      "common": 5,
-     "core": 5,
-     "neither": 2,
-     "cannot tell": 1
+     "core": 6,
+     "neither": 3
     },
     "words": [
      "psycho-kraft",
-     "psychokinetisch",
      "schweben",
+     "psychokinetisch",
      "psykraft",
      "gedanke",
      "kraft",
-     "telepathisch",
-     "kommunizieren",
-     "kontrollieren",
      "glauben",
+     "kommunizieren",
+     "telepathisch",
+     "zukunft",
      "mystisch",
      "verleihen",
      "gehirn",
      "intelligenz",
-     "telepathie",
-     "erlangen"
+     "kontrollieren",
+     "freisetzen",
+     "vermuten"
     ],
-    "K5 cannot tell (to step 5)": 1905
+    "K5 cannot tell (to step 5)": 1894
    },
    "dex Bug": {
     "units of the type": 47,
     "other units": 496,
     "K5 key": 23,
-    "second list (1/1000-1/100)": 28,
-    "dropped by the general-language test": [],
+    "second list (1/1000-1/100)": 29,
+    "dropped by the general-language test": [
+     "natürlich"
+    ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 23,
+    "type's words": 22,
     "L1": {
-     "cannot tell": 20,
+     "cannot tell": 19,
      "spread": 3
     },
     "everyday": {
-     "common": 8,
+     "common": 7,
      "neither": 8,
      "core": 3,
      "absent": 4
@@ -16612,81 +16685,80 @@
      "laub",
      "honig",
      "entwicklung",
-     "hinterleib",
      "verstreuen",
-     "klebrig",
      "puder",
-     "schere",
-     "antenne",
-     "nest",
      "panzer",
+     "antenne",
+     "klebrig",
+     "hinterleib",
      "baum",
-     "flügel",
-     "blütennektar",
      "baumsaft",
+     "schere",
      "saft",
-     "mundwerkzeug",
-     "dünn",
      "regungslos",
+     "blütennektar",
      "warten",
+     "flügel",
+     "flügelstaub",
      "fühler",
-     "flügelstaub"
+     "mundwerkzeug",
+     "dünn"
     ],
-    "K5 cannot tell (to step 5)": 1640
+    "K5 cannot tell (to step 5)": 1626
    },
    "dex Rock": {
-    "units of the type": 48,
+    "units of the type": 49,
     "other units": 502,
     "K5 key": 23,
     "second list (1/1000-1/100)": 19,
     "dropped by the general-language test": [
      "jahr",
+     "neu",
      "modern",
      "erstrecken"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 20,
+    "type's words": 19,
     "L1": {
      "spread": 5,
-     "cannot tell": 15
+     "cannot tell": 14
     },
     "everyday": {
      "neither": 3,
      "absent": 4,
-     "common": 8,
      "core": 3,
+     "common": 7,
      "cannot tell": 2
     },
     "words": [
      "fossil",
      "wiederbeleben",
      "urzeitlich",
-     "fels",
      "million",
+     "fels",
      "zurückverwandeln",
-     "reproduzieren",
      "beleben",
-     "reanimieren",
      "aussterben",
-     "diamant",
-     "urzeit-pokémon",
+     "reanimieren",
      "antik",
+     "diamant",
+     "hart",
      "stein",
      "ernähren",
      "felsbrocken",
-     "hart",
+     "urzeit-pokémon",
      "prähistorisch",
-     "schale",
-     "pokémon-spezies"
+     "erdschicht",
+     "kristall"
     ],
-    "K5 cannot tell (to step 5)": 1732
+    "K5 cannot tell (to step 5)": 1717
    },
    "dex Ghost": {
     "units of the type": 49,
     "other units": 511,
-    "K5 key": 21,
-    "second list (1/1000-1/100)": 28,
+    "K5 key": 23,
+    "second list (1/1000-1/100)": 36,
     "dropped by the general-language test": [
      "sollen",
      "stadt",
@@ -16694,43 +16766,45 @@
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 18,
+    "type's words": 20,
     "L1": {
      "spread": 2,
-     "cannot tell": 16
+     "cannot tell": 18
     },
     "everyday": {
-     "common": 8,
-     "core": 4,
+     "common": 9,
+     "core": 5,
      "neither": 6
     },
     "words": [
      "seele",
      "versterben",
+     "lebensenergie",
      "fluch",
      "verfluchen",
-     "lebensenergie",
      "jenseits/noun",
      "groll",
+     "aussaugen",
+     "saugen",
+     "besitz",
      "entführen",
+     "lebenskraft",
      "irren",
      "kind",
-     "besitz",
-     "aussaugen",
+     "ergreifen",
      "opfer",
-     "angeblich",
-     "saugen",
-     "rauben",
      "belegen",
-     "quellen"
+     "hausen",
+     "entstehen",
+     "erschrecken"
     ],
-    "K5 cannot tell (to step 5)": 1514
+    "K5 cannot tell (to step 5)": 1480
    },
    "dex Dragon": {
     "units of the type": 52,
     "other units": 501,
     "K5 key": 3,
-    "second list (1/1000-1/100)": 17,
+    "second list (1/1000-1/100)": 15,
     "dropped by the general-language test": [
      "darstellen"
     ],
@@ -16747,92 +16821,93 @@
      "höhle",
      "mythos"
     ],
-    "K5 cannot tell (to step 5)": 1578
+    "K5 cannot tell (to step 5)": 1529
    },
    "dex Dark": {
     "units of the type": 56,
     "other units": 509,
-    "K5 key": 5,
-    "second list (1/1000-1/100)": 18,
-    "dropped by the general-language test": [
-     "deuten"
-    ],
+    "K5 key": 3,
+    "second list (1/1000-1/100)": 17,
+    "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 4,
+    "type's words": 3,
     "L1": {
-     "cannot tell": 4
+     "cannot tell": 3
     },
     "everyday": {
      "neither": 2,
-     "common": 1,
-     "core": 1
+     "common": 1
     },
     "words": [
      "rudel",
      "böse",
-     "kaltblütig",
-     "gruppe"
+     "kaltblütig"
     ],
-    "K5 cannot tell (to step 5)": 1585
+    "K5 cannot tell (to step 5)": 1583
    },
    "dex Steel": {
     "units of the type": 56,
     "other units": 508,
-    "K5 key": 11,
-    "second list (1/1000-1/100)": 8,
+    "K5 key": 13,
+    "second list (1/1000-1/100)": 9,
     "dropped by the general-language test": [
      "teil"
     ],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 10,
+    "type's words": 12,
     "L1": {
-     "cannot tell": 8,
+     "cannot tell": 10,
      "spread": 2
     },
     "everyday": {
      "neither": 4,
-     "common": 5,
+     "common": 7,
      "cannot tell": 1
     },
     "words": [
      "stählern",
      "stahl",
      "eisenhaltig",
+     "metallen",
      "magnetismus",
      "eisen",
      "helm",
      "metall",
+     "robust",
      "rosten",
-     "metallen",
+     "fels",
      "magnetisch"
     ],
-    "K5 cannot tell (to step 5)": 1552
+    "K5 cannot tell (to step 5)": 1545
    },
    "dex Fairy": {
     "units of the type": 47,
     "other units": 506,
-    "K5 key": 4,
-    "second list (1/1000-1/100)": 18,
+    "K5 key": 6,
+    "second list (1/1000-1/100)": 15,
     "dropped by the general-language test": [],
     "dropped as style words (4.2)": [],
     "dropped as set aside": [],
-    "type's words": 4,
+    "type's words": 6,
     "L1": {
-     "cannot tell": 4
+     "cannot tell": 6
     },
     "everyday": {
      "common": 2,
-     "neither": 2
+     "neither": 2,
+     "core": 2
     },
     "words": [
      "glücklich",
      "schutzpatron",
      "lächeln",
+     "wirkung",
+     "beliebt",
      "federn"
     ],
-    "K5 cannot tell (to step 5)": 1615
+    "K5 cannot tell (to step 5)": 1598
    },
    "move Normal": {
     "units of the type": 200,
@@ -17283,11 +17358,11 @@
   "step4.4": {
    "dex Normal": {
     "members": 74,
-    "members with a key word": 71,
+    "members with a key word": 73,
     "word-member results": {
-     "not": 3356,
-     "key": 755,
-     "cannot": 5926
+     "not": 3401,
+     "key": 769,
+     "cannot": 5968
     },
     "examples": [
      [
@@ -17355,12 +17430,12 @@
     "avoided examples": []
    },
    "dex Fire": {
-    "members": 48,
+    "members": 49,
     "members with a key word": 42,
     "word-member results": {
-     "not": 1966,
-     "cannot": 3347,
-     "key": 311
+     "not": 1968,
+     "cannot": 3340,
+     "key": 315
     },
     "examples": [
      [
@@ -17424,7 +17499,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 25,
+    "avoided type words (pairs)": 26,
     "avoided examples": [
      [
       "line-25",
@@ -17443,22 +17518,22 @@
       "magma"
      ],
      [
-      "line-15",
-      "feuer"
+      "line-61",
+      "lodern"
      ],
      [
       "line-15",
-      "lodern"
+      "feuer"
      ]
     ]
    },
    "dex Water": {
-    "members": 86,
+    "members": 87,
     "members with a key word": 79,
     "word-member results": {
-     "not": 4623,
-     "key": 981,
-     "cannot": 7302
+     "not": 4616,
+     "key": 984,
+     "cannot": 7276
     },
     "examples": [
      [
@@ -17476,19 +17551,19 @@
       [
        "mensch",
        "rücken",
-       "meer",
        "verstehen",
-       "sprache"
+       "sprache",
+       "tragen"
       ]
      ],
      [
       "line-64",
       [
        "schwach",
+       "ganz",
        "alt",
        "platschen",
-       "niederbrennen",
-       "stadt"
+       "niederbrennen"
       ]
      ],
      [
@@ -17522,7 +17597,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 44,
+    "avoided type words (pairs)": 45,
     "avoided examples": [
      [
       "line-33",
@@ -17552,11 +17627,11 @@
    },
    "dex Grass": {
     "members": 63,
-    "members with a key word": 57,
+    "members with a key word": 56,
     "word-member results": {
-     "not": 2831,
-     "key": 559,
-     "cannot": 4713
+     "not": 2839,
+     "key": 562,
+     "cannot": 4743
     },
     "examples": [
      [
@@ -17620,7 +17695,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 13,
+    "avoided type words (pairs)": 15,
     "avoided examples": [
      [
       "line-1",
@@ -17644,17 +17719,17 @@
      ],
      [
       "line-18",
-      "ranke"
+      "wald"
      ]
     ]
    },
    "dex Electric": {
     "members": 46,
-    "members with a key word": 41,
+    "members with a key word": 40,
     "word-member results": {
-     "not": 1787,
-     "key": 289,
-     "cannot": 2979
+     "not": 1800,
+     "key": 286,
+     "cannot": 2933
     },
     "examples": [
      [
@@ -17714,11 +17789,11 @@
        "nadel",
        "volt",
        "stärke",
-       "ion"
+       "scharf"
       ]
      ]
     ],
-    "avoided type words (pairs)": 31,
+    "avoided type words (pairs)": 33,
     "avoided examples": [
      [
       "line-44",
@@ -17726,11 +17801,11 @@
      ],
      [
       "line-44",
-      "erzeugen"
+      "blitz"
      ],
      [
       "line-44",
-      "blitz"
+      "erzeugen"
      ],
      [
       "line-60",
@@ -17742,7 +17817,7 @@
      ],
      [
       "line-34",
-      "elektrisch"
+      "strom"
      ]
     ]
    },
@@ -17750,9 +17825,9 @@
     "members": 36,
     "members with a key word": 30,
     "word-member results": {
-     "not": 1455,
-     "cannot": 2565,
-     "key": 198
+     "not": 1453,
+     "cannot": 2515,
+     "key": 197
     },
     "examples": [
      [
@@ -17816,7 +17891,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 19,
+    "avoided type words (pairs)": 15,
     "avoided examples": [
      [
       "line-65",
@@ -17846,11 +17921,11 @@
    },
    "dex Fighting": {
     "members": 58,
-    "members with a key word": 43,
+    "members with a key word": 46,
     "word-member results": {
-     "not": 1750,
-     "cannot": 3625,
-     "key": 234
+     "not": 1755,
+     "cannot": 3593,
+     "key": 244
     },
     "examples": [
      [
@@ -17877,10 +17952,10 @@
       "line-24",
       [
        "wütend",
+       "zorn",
        "verfolgen",
        "grundlos",
-       "zornig",
-       "reizbar"
+       "zornig"
       ]
      ],
      [
@@ -17924,11 +17999,11 @@
    },
    "dex Poison": {
     "members": 43,
-    "members with a key word": 35,
+    "members with a key word": 37,
     "word-member results": {
-     "not": 2448,
-     "key": 439,
-     "cannot": 3725
+     "not": 2460,
+     "key": 452,
+     "cannot": 3632
     },
     "examples": [
      [
@@ -18022,11 +18097,11 @@
    },
    "dex Ground": {
     "members": 43,
-    "members with a key word": 40,
+    "members with a key word": 39,
     "word-member results": {
-     "not": 2408,
-     "key": 405,
-     "cannot": 3497
+     "not": 2407,
+     "key": 406,
+     "cannot": 3515
     },
     "examples": [
      [
@@ -18122,9 +18197,9 @@
     "members": 74,
     "members with a key word": 68,
     "word-member results": {
-     "not": 3117,
-     "cannot": 5408,
-     "key": 738
+     "not": 3132,
+     "cannot": 5452,
+     "key": 742
     },
     "examples": [
      [
@@ -18188,7 +18263,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 25,
+    "avoided type words (pairs)": 27,
     "avoided examples": [
      [
       "line-64",
@@ -18217,12 +18292,12 @@
     ]
    },
    "dex Psychic": {
-    "members": 69,
+    "members": 70,
     "members with a key word": 61,
     "word-member results": {
-     "not": 2548,
-     "key": 604,
-     "cannot": 4551
+     "not": 2551,
+     "key": 596,
+     "cannot": 4530
     },
     "examples": [
      [
@@ -18316,11 +18391,11 @@
    },
    "dex Bug": {
     "members": 45,
-    "members with a key word": 42,
+    "members with a key word": 43,
     "word-member results": {
-     "not": 2217,
-     "cannot": 3550,
-     "key": 360
+     "not": 2211,
+     "cannot": 3502,
+     "key": 367
     },
     "examples": [
      [
@@ -18377,10 +18452,10 @@
       "line-4",
       [
        "panzer",
+       "sehr",
        "weich",
        "inner",
-       "blume",
-       "gestank"
+       "blume"
       ]
      ]
     ],
@@ -18393,12 +18468,12 @@
     ]
    },
    "dex Rock": {
-    "members": 46,
-    "members with a key word": 43,
+    "members": 47,
+    "members with a key word": 42,
     "word-member results": {
-     "not": 2136,
-     "key": 397,
-     "cannot": 3534
+     "not": 2132,
+     "key": 398,
+     "cannot": 3536
     },
     "examples": [
      [
@@ -18462,7 +18537,7 @@
       ]
      ]
     ],
-    "avoided type words (pairs)": 9,
+    "avoided type words (pairs)": 8,
     "avoided examples": [
      [
       "line-50",
@@ -18481,22 +18556,22 @@
       "aussterben"
      ],
      [
-      "line-31",
-      "schale"
-     ],
-     [
       "line-91",
       "hart"
+     ],
+     [
+      "line-126",
+      "stein"
      ]
     ]
    },
    "dex Ghost": {
     "members": 47,
-    "members with a key word": 37,
+    "members with a key word": 39,
     "word-member results": {
-     "not": 1497,
-     "cannot": 3093,
-     "key": 215
+     "not": 1506,
+     "cannot": 3080,
+     "key": 216
     },
     "examples": [
      [
@@ -18553,10 +18628,10 @@
       "line-182",
       [
        "körper",
+       "kind",
        "verfolgen",
        "schwarz",
-       "empfangen",
-       "radiowelle"
+       "empfangen"
       ]
      ]
     ],
@@ -18590,11 +18665,11 @@
    },
    "dex Dragon": {
     "members": 50,
-    "members with a key word": 39,
+    "members with a key word": 40,
     "word-member results": {
-     "not": 1452,
-     "key": 243,
-     "cannot": 3325
+     "not": 1454,
+     "key": 247,
+     "cannot": 3238
     },
     "examples": [
      [
@@ -18663,10 +18738,10 @@
    },
    "dex Dark": {
     "members": 54,
-    "members with a key word": 45,
+    "members with a key word": 42,
     "word-member results": {
-     "cannot": 3493,
-     "not": 1613,
+     "cannot": 3490,
+     "not": 1623,
      "key": 300
     },
     "examples": [
@@ -18677,7 +18752,7 @@
        "ring",
        "aussetzen",
        "dunkelheit",
-       "schutz"
+       "aura"
       ]
      ],
      [
@@ -18687,7 +18762,7 @@
        "locken",
        "glitzern",
        "unheil",
-       "überbringer"
+       "objekt"
       ]
      ],
      [
@@ -18735,11 +18810,11 @@
    },
    "dex Steel": {
     "members": 54,
-    "members with a key word": 43,
+    "members with a key word": 44,
     "word-member results": {
-     "not": 1616,
-     "cannot": 3246,
-     "key": 241
+     "not": 1613,
+     "cannot": 3208,
+     "key": 248
     },
     "examples": [
      [
@@ -18815,11 +18890,11 @@
    },
    "dex Fairy": {
     "members": 45,
-    "members with a key word": 36,
+    "members with a key word": 39,
     "word-member results": {
-     "not": 1548,
-     "key": 290,
-     "cannot": 3087
+     "not": 1546,
+     "key": 303,
+     "cannot": 3025
     },
     "examples": [
      [
@@ -18866,10 +18941,10 @@
       "line-90",
       [
        "schweif",
+       "können",
        "wasser",
        "als",
-       "fluss",
-       "dienen"
+       "fluss"
       ]
      ],
      [

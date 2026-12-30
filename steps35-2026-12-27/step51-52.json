@@ -1,25 +1,25 @@
 {
  "en": {
   "lines": 182293,
-  "candidates": 37231,
+  "candidates": 37234,
   "routes": {
-   "seen often": 15597,
-   "confirmed": 21634
+   "seen often": 15593,
+   "confirmed": 21641
   },
   "members": {
-   "full": 9167,
-   "partial": 28064
+   "full": 9172,
+   "partial": 28062
   },
   "ja content words": {
-   "mirrored": 4615,
-   "no mirror": 16866,
-   "split": 359,
+   "mirrored": 4616,
+   "no mirror": 16864,
+   "split": 360,
    "cannot tell": 5034
   },
   "labels on ja content-word uses": {
-   "mirrored": 188138,
-   "lumped": 324163,
-   "other rendering": 500960,
+   "mirrored": 188184,
+   "lumped": 324147,
+   "other rendering": 500930,
    "dropped": 166929
   },
   "added (translated content-word uses)": 222816,
@@ -147,25 +147,25 @@
  },
  "fr": {
   "lines": 181964,
-  "candidates": 34952,
+  "candidates": 34953,
   "routes": {
-   "confirmed": 21672,
-   "seen often": 13280
+   "confirmed": 21677,
+   "seen often": 13276
   },
   "members": {
-   "full": 8118,
-   "partial": 26834
+   "full": 8116,
+   "partial": 26837
   },
   "ja content words": {
-   "split": 325,
-   "no mirror": 17108,
-   "mirrored": 4060,
+   "split": 326,
+   "no mirror": 17111,
+   "mirrored": 4056,
    "cannot tell": 5349
   },
   "labels on ja content-word uses": {
-   "mirrored": 138895,
-   "other rendering": 561966,
-   "lumped": 250609,
+   "mirrored": 138832,
+   "other rendering": 561968,
+   "lumped": 250670,
    "dropped": 226428
   },
   "added (translated content-word uses)": 237929,
@@ -293,25 +293,25 @@
  },
  "de": {
   "lines": 182015,
-  "candidates": 33844,
+  "candidates": 33845,
   "routes": {
-   "confirmed": 21794,
-   "seen often": 12050
+   "confirmed": 21800,
+   "seen often": 12045
   },
   "members": {
-   "partial": 21600,
-   "full": 12244
+   "partial": 21599,
+   "full": 12246
   },
   "ja content words": {
-   "mirrored": 6598,
-   "no mirror": 14023,
-   "split": 944,
+   "mirrored": 6595,
+   "no mirror": 14024,
+   "split": 946,
    "cannot tell": 5294
   },
   "labels on ja content-word uses": {
-   "lumped": 200562,
-   "other rendering": 598382,
-   "mirrored": 171516,
+   "lumped": 200990,
+   "other rendering": 598370,
+   "mirrored": 171100,
    "dropped": 207822
   },
   "added (translated content-word uses)": 214285,

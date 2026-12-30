@@ -9,29 +9,29 @@
  },
  "4.1 ja": {
   "full": {
-   "tested": 39962,
-   "passed": 1718,
-   "a word of the group passes alone": 1506,
+   "tested": 39986,
+   "passed": 1720,
+   "a word of the group passes alone": 1508,
    "words that fell short and words that failed": 192,
    "every word fell short": 20
   }
  },
  "4.2 ja": {
   "full": {
-   "tested": 9201,
-   "passed": 588,
-   "a word of the group passes alone": 538,
+   "tested": 9209,
+   "passed": 586,
+   "a word of the group passes alone": 536,
    "words that fell short and words that failed": 48,
    "every word fell short": 2
   }
  },
  "4.3 ja": {
   "full": {
-   "tested": 27328,
-   "passed": 270,
+   "tested": 27172,
+   "passed": 288,
    "a word of the group passes alone": 218,
-   "words that fell short and words that failed": 48,
-   "every word fell short": 4
+   "words that fell short and words that failed": 64,
+   "every word fell short": 6
   }
  },
  "3 en": {
@@ -49,14 +49,14 @@
  },
  "4.1 en": {
   "full+partial": {
-   "tested": 70021,
-   "passed": 1330,
+   "tested": 70043,
+   "passed": 1332,
    "a word of the group passes alone": 1071,
-   "words that fell short and words that failed": 256,
+   "words that fell short and words that failed": 258,
    "every word fell short": 3
   },
   "full": {
-   "tested": 3170,
+   "tested": 3172,
    "passed": 129,
    "words that fell short and words that failed": 22,
    "a word of the group passes alone": 105,
@@ -65,7 +65,7 @@
  },
  "4.2 en": {
   "full+partial": {
-   "tested": 14065,
+   "tested": 14071,
    "passed": 209,
    "a word of the group passes alone": 185,
    "words that fell short and words that failed": 24
@@ -79,17 +79,17 @@
  },
  "4.3 en": {
   "full+partial": {
-   "tested": 77517,
-   "passed": 235,
-   "a word of the group passes alone": 185,
-   "words that fell short and words that failed": 50
+   "tested": 77433,
+   "passed": 239,
+   "a word of the group passes alone": 198,
+   "words that fell short and words that failed": 41
   },
   "full": {
-   "tested": 2519,
-   "passed": 25,
+   "tested": 2500,
+   "passed": 26,
    "every word fell short": 1,
-   "a word of the group passes alone": 22,
-   "words that fell short and words that failed": 2
+   "a word of the group passes alone": 21,
+   "words that fell short and words that failed": 4
   }
  },
  "3 fr": {
@@ -107,30 +107,30 @@
  },
  "4.1 fr": {
   "full+partial": {
-   "tested": 66983,
-   "passed": 1199,
-   "a word of the group passes alone": 944,
+   "tested": 67006,
+   "passed": 1198,
+   "a word of the group passes alone": 943,
    "words that fell short and words that failed": 252,
    "every word fell short": 3
   },
   "full": {
-   "tested": 2355,
-   "passed": 103,
-   "a word of the group passes alone": 88,
+   "tested": 2360,
+   "passed": 102,
+   "a word of the group passes alone": 87,
    "words that fell short and words that failed": 14,
    "every word fell short": 1
   }
  },
  "4.2 fr": {
   "full+partial": {
-   "tested": 13194,
+   "tested": 13180,
    "passed": 214,
    "a word of the group passes alone": 190,
    "words that fell short and words that failed": 23,
    "every word fell short": 1
   },
   "full": {
-   "tested": 629,
+   "tested": 626,
    "passed": 30,
    "a word of the group passes alone": 29,
    "words that fell short and words that failed": 1
@@ -138,17 +138,16 @@
  },
  "4.3 fr": {
   "full+partial": {
-   "tested": 70359,
-   "passed": 234,
-   "a word of the group passes alone": 192,
-   "words that fell short and words that failed": 41,
-   "every word fell short": 1
+   "tested": 70206,
+   "passed": 248,
+   "a word of the group passes alone": 200,
+   "words that fell short and words that failed": 48
   },
   "full": {
-   "tested": 1542,
-   "passed": 19,
+   "tested": 1516,
+   "passed": 21,
    "a word of the group passes alone": 15,
-   "words that fell short and words that failed": 4
+   "words that fell short and words that failed": 6
   }
  },
  "3 de": {
@@ -160,37 +159,37 @@
    "words that fell short and words that failed": 1
   },
   "full+partial": {
-   "tested": 964,
-   "passed": 900,
-   "a word of the group passes alone": 900
+   "tested": 965,
+   "passed": 901,
+   "a word of the group passes alone": 901
   }
  },
  "4.1 de": {
   "full+partial": {
-   "tested": 59763,
-   "passed": 1200,
-   "a word of the group passes alone": 996,
-   "words that fell short and words that failed": 203,
+   "tested": 59767,
+   "passed": 1204,
+   "a word of the group passes alone": 999,
+   "words that fell short and words that failed": 204,
    "every word fell short": 1
   },
   "full": {
-   "tested": 7529,
-   "passed": 434,
-   "a word of the group passes alone": 374,
+   "tested": 7535,
+   "passed": 433,
+   "a word of the group passes alone": 373,
    "words that fell short and words that failed": 50,
    "every word fell short": 10
   }
  },
  "4.2 de": {
   "full+partial": {
-   "tested": 12088,
+   "tested": 12099,
    "passed": 308,
    "a word of the group passes alone": 272,
    "words that fell short and words that failed": 32,
    "every word fell short": 4
   },
   "full": {
-   "tested": 2364,
+   "tested": 2367,
    "passed": 153,
    "a word of the group passes alone": 125,
    "words that fell short and words that failed": 26,
@@ -199,52 +198,53 @@
  },
  "4.3 de": {
   "full+partial": {
-   "tested": 52470,
-   "passed": 182,
-   "a word of the group passes alone": 151,
-   "words that fell short and words that failed": 30,
+   "tested": 52235,
+   "passed": 210,
+   "a word of the group passes alone": 168,
+   "words that fell short and words that failed": 41,
    "every word fell short": 1
   },
   "full": {
-   "tested": 4381,
-   "passed": 56,
-   "a word of the group passes alone": 51,
-   "words that fell short and words that failed": 5
+   "tested": 4297,
+   "passed": 63,
+   "a word of the group passes alone": 54,
+   "words that fell short and words that failed": 8,
+   "every word fell short": 1
   }
  },
  "5.4": {
   "3 ja": {
-   "words left after 5.3": 7188,
+   "words left after 5.3": 7190,
    "with no subject": 4654,
    "subject groups tested": 43,
    "passed": 43
   },
   "4.1 ja": {
-   "words left after 5.3": 55835,
+   "words left after 5.3": 55833,
    "with no subject": 16676,
    "subject groups tested": 1397,
    "passed": 67
   },
   "4.2 ja": {
-   "words left after 5.3": 19602,
-   "with no subject": 8874,
+   "words left after 5.3": 19601,
+   "with no subject": 8873,
    "subject groups tested": 218,
    "passed": 5
   },
   "4.3 ja": {
-   "words left after 5.3": 29985,
-   "with no subject": 5852,
+   "words left after 5.3": 29723,
+   "with no subject": 5803,
    "subject groups tested": 1501,
-   "passed": 50
+   "passed": 48
   },
   "3 en": {
-   "words left after 5.3": 4969,
+   "words left after 5.3": 4970,
    "with no subject": 2021,
    "subject groups tested": 43,
    "passed": 43
   },
   "4.1 en": {
-   "words left after 5.3": 43761,
+   "words left after 5.3": 43759,
    "with no subject": 2039,
    "subject groups tested": 1449,
    "passed": 66
@@ -256,55 +256,55 @@
    "passed": 3
   },
   "4.3 en": {
-   "words left after 5.3": 29378,
-   "with no subject": 525,
-   "subject groups tested": 1561,
-   "passed": 40
+   "words left after 5.3": 29201,
+   "with no subject": 521,
+   "subject groups tested": 1560,
+   "passed": 39
   },
   "3 fr": {
-   "words left after 5.3": 5591,
+   "words left after 5.3": 5592,
    "with no subject": 3833,
    "subject groups tested": 43,
    "passed": 43
   },
   "4.1 fr": {
-   "words left after 5.3": 48599,
-   "with no subject": 11945,
+   "words left after 5.3": 48603,
+   "with no subject": 11946,
    "subject groups tested": 1457,
    "passed": 58
   },
   "4.2 fr": {
-   "words left after 5.3": 15146,
+   "words left after 5.3": 15143,
    "with no subject": 6058,
    "subject groups tested": 221
   },
   "4.3 fr": {
-   "words left after 5.3": 30330,
-   "with no subject": 4241,
+   "words left after 5.3": 30168,
+   "with no subject": 4229,
    "subject groups tested": 1558,
    "passed": 41
   },
   "3 de": {
-   "words left after 5.3": 16406,
-   "with no subject": 13283,
+   "words left after 5.3": 16413,
+   "with no subject": 13290,
    "subject groups tested": 44,
    "passed": 44
   },
   "4.1 de": {
-   "words left after 5.3": 70958,
-   "with no subject": 20509,
+   "words left after 5.3": 70940,
+   "with no subject": 20494,
    "subject groups tested": 1412,
    "passed": 73
   },
   "4.2 de": {
-   "words left after 5.3": 30409,
-   "with no subject": 18275,
+   "words left after 5.3": 30412,
+   "with no subject": 18274,
    "subject groups tested": 218,
    "passed": 3
   },
   "4.3 de": {
-   "words left after 5.3": 35774,
-   "with no subject": 8310,
+   "words left after 5.3": 35535,
+   "with no subject": 8260,
    "subject groups tested": 1419,
    "passed": 53
   }
@@ -312,77 +312,77 @@
  "rare words": {
   "ja": {
    "words that fell short somewhere": 25582,
-   "rows by word, level and context": 117655,
+   "rows by word, level and context": 117425,
    "rare words (a keyword run could not judge them somewhere)": 25582,
    "rare in the franchise": {
-    "rare in the franchise": 9337,
+    "rare in the franchise": 9339,
     "a mirror group passed": 2149,
-    "a subject group passed": 2534,
+    "a subject group passed": 2536,
     "neither passed": 4654,
     "one newly written use": 7845
    },
    "where all uses are": {
     "franchise: one installment, several kinds of text": 7,
     "franchise: one unit, one installment": 9198,
-    "franchise: one unit, several installments": 92,
+    "franchise: one unit, several installments": 94,
     "franchise: several installments, several kinds of text": 40,
     "not rare in the franchise: one installment, one kind of text": 1173,
     "not rare in the franchise: one installment, several kinds of text": 338,
     "not rare in the franchise: one unit, one installment": 40,
     "not rare in the franchise: one unit, several installments": 6,
-    "not rare in the franchise: several installments, one kind of text": 6728,
+    "not rare in the franchise: several installments, one kind of text": 6726,
     "not rare in the franchise: several installments, several kinds of text": 7960
    },
-   "rare words with a common group-mate": 10802,
+   "rare words with a common group-mate": 10805,
    "rare in the franchise, with a common group-mate": 2047
   },
   "en": {
    "words that fell short somewhere": 16813,
-   "rows by word, level and context": 94662,
+   "rows by word, level and context": 94493,
    "rare words (a keyword run could not judge them somewhere)": 16812,
    "rare in the franchise": {
-    "rare in the franchise": 5381,
+    "rare in the franchise": 5382,
     "a mirror group passed": 412,
-    "a subject group passed": 2947,
+    "a subject group passed": 2948,
     "neither passed": 2022,
     "one newly written use": 4356
    },
    "where all uses are": {
     "franchise: one installment, several kinds of text": 3,
     "franchise: one unit, one installment": 5303,
-    "franchise: one unit, several installments": 52,
+    "franchise: one unit, several installments": 53,
     "franchise: several installments, several kinds of text": 23,
     "not rare in the franchise: one installment, one kind of text": 638,
     "not rare in the franchise: one installment, several kinds of text": 170,
     "not rare in the franchise: one unit, one installment": 24,
     "not rare in the franchise: one unit, several installments": 6,
-    "not rare in the franchise: several installments, one kind of text": 3793,
+    "not rare in the franchise: several installments, one kind of text": 3792,
     "not rare in the franchise: several installments, several kinds of text": 6800
    },
-   "rare words with a common group-mate": 5717,
+   "rare words with a common group-mate": 5718,
    "rare in the franchise, with a common group-mate": 413
   },
   "fr": {
    "words that fell short somewhere": 18766,
-   "rows by word, level and context": 101800,
+   "rows by word, level and context": 101658,
    "rare words (a keyword run could not judge them somewhere)": 18765,
    "rare in the franchise": {
-    "rare in the franchise": 5986,
+    "rare in the franchise": 5987,
     "a mirror group passed": 395,
-    "a subject group passed": 1758,
+    "a subject group passed": 1759,
     "neither passed": 3833,
     "one newly written use": 4980
    },
    "where all uses are": {
     "franchise: one installment, several kinds of text": 2,
     "franchise: one unit, one installment": 5916,
-    "franchise: one unit, several installments": 45,
+    "franchise: one unit, several installments": 46,
     "franchise: several installments, several kinds of text": 23,
     "not rare in the franchise: one installment, one kind of text": 709,
     "not rare in the franchise: one installment, several kinds of text": 191,
     "not rare in the franchise: one unit, one installment": 16,
     "not rare in the franchise: one unit, several installments": 3,
-    "not rare in the franchise: several installments, one kind of text": 4642,
+    "not rare in the franchise: several installments, one kind of text": 4641,
     "not rare in the franchise: several installments, several kinds of text": 7218
    },
    "rare words with a common group-mate": 5725,
@@ -390,29 +390,29 @@
   },
   "de": {
    "words that fell short somewhere": 37985,
-   "rows by word, level and context": 157058,
+   "rows by word, level and context": 156829,
    "rare words (a keyword run could not judge them somewhere)": 37982,
    "rare in the franchise": {
-    "rare in the franchise": 17754,
-    "a mirror group passed": 1348,
+    "rare in the franchise": 17763,
+    "a mirror group passed": 1350,
     "a subject group passed": 3123,
-    "neither passed": 13283,
+    "neither passed": 13290,
     "one newly written use": 15307
    },
    "where all uses are": {
     "franchise: one installment, several kinds of text": 15,
-    "franchise: one unit, one installment": 17433,
-    "franchise: one unit, several installments": 229,
+    "franchise: one unit, one installment": 17434,
+    "franchise: one unit, several installments": 237,
     "franchise: several installments, several kinds of text": 77,
-    "not rare in the franchise: one installment, one kind of text": 1772,
+    "not rare in the franchise: one installment, one kind of text": 1771,
     "not rare in the franchise: one installment, several kinds of text": 425,
     "not rare in the franchise: one unit, one installment": 184,
     "not rare in the franchise: one unit, several installments": 52,
-    "not rare in the franchise: several installments, one kind of text": 8588,
+    "not rare in the franchise: several installments, one kind of text": 8580,
     "not rare in the franchise: several installments, several kinds of text": 9207
    },
-   "rare words with a common group-mate": 6859,
-   "rare in the franchise, with a common group-mate": 945
+   "rare words with a common group-mate": 6861,
+   "rare in the franchise, with a common group-mate": 947
   }
  }
 }

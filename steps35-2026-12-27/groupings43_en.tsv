@@ -31,8 +31,8 @@ item category	All machines	psychic	9	4.423	5.14e-04	3	cannot tell	neither
 item category	All machines	hit	28	1.665	7.29e-04	17	cannot tell	core
 item category	All machines	flame	6	5.085	9.90e-04	4	cannot tell	common
 item category	All mail	print	28	inf	3.10e-37	13	spread	core
-item category	All mail	stationery	24	inf	4.69e-34	26	not spread	neither
 item category	All mail	delivery	24	inf	4.69e-34	24	not spread	common
+item category	All mail	stationery	24	inf	4.69e-34	26	not spread	neither
 item category	All mail	feature	28	6.882	2.03e-33	17	spread	core
 item category	All mail	let	24	7.243	7.50e-31	16	not spread	core
 item category	All mail	hold	35	2.454	4.53e-25	31	spread	core
@@ -454,8 +454,8 @@ item category	Unused	power	23	2.263	3.03e-09	17	not spread	core
 item category	Unused	mina	7	inf	3.28e-09	2	cannot tell	neither
 item category	Unused	petal	8	5.134	5.19e-09	3	cannot tell	neither
 item category	Unused	separate	4	inf	2.79e-04	3	cannot tell	core
-item category	Unused	mt	3	7.513	5.89e-04	3	cannot tell	neither
 item category	Unused	chimney	3	7.513	5.89e-04	3	cannot tell	neither
+item category	Unused	mt	3	7.513	5.89e-04	3	cannot tell	neither
 item category	Unused	turbo	3	3.588	9.25e-04	3	cannot tell	neither
 item category	Vitamins	increase	36	5.266	2.99e-38	6	cannot tell	core
 item category	Vitamins	candy	25	9.025	1.68e-30	7	cannot tell	common
@@ -468,9 +468,9 @@ item category	Vitamins	stat	33	2.435	1.99e-18	8	cannot tell	neither
 item category	Vitamins	pokémon	48	1.196	2.57e-17	41	spread	neither
 item category	Vitamins	level	15	5.58	2.37e-15	7	cannot tell	core
 item category	Vitamins	consume	13	5.025	8.97e-14	5	cannot tell	core
-item category	Vitamins	mochi	7	inf	6.75e-12	2	cannot tell	absent
 item category	Vitamins	dough	7	inf	6.75e-12	2	cannot tell	common
 item category	Vitamins	knead	7	inf	6.75e-12	2	cannot tell	neither
+item category	Vitamins	mochi	7	inf	6.75e-12	2	cannot tell	absent
 item category	Vitamins	nutritious	6	7.037	8.81e-09	4	cannot tell	neither
 item category	Vitamins	slightly	7	3.673	1.14e-05	5	cannot tell	core
 item category	Vitamins	hp	7	2.999	6.61e-05	10	cannot tell	neither
@@ -592,13 +592,13 @@ item pocket	Key Items	chance	7	2.897	3.47e-04	8	cannot tell	core
 item pocket	Key Items	require	9	5.903	4.17e-04	12	cannot tell	core
 item pocket	Key Items	steed	6	inf	4.35e-04	5	cannot tell	neither
 item pocket	Key Items	signal	3	inf	4.36e-04	6	cannot tell	core
-item pocket	Key Items	mt	4	inf	5.94e-04	5	cannot tell	neither
 item pocket	Key Items	chimney	4	inf	5.94e-04	4	cannot tell	neither
+item pocket	Key Items	mt	4	inf	5.94e-04	5	cannot tell	neither
 item pocket	Key Items	storage	4	inf	8.33e-04	4	cannot tell	common
 item pocket	Key Items	shiny	4	3.306	9.17e-04	6	cannot tell	common
 item pocket	Mail	print	28	inf	3.10e-37	13	spread	core
-item pocket	Mail	stationery	24	inf	4.69e-34	26	not spread	neither
 item pocket	Mail	delivery	24	inf	4.69e-34	24	not spread	common
+item pocket	Mail	stationery	24	inf	4.69e-34	26	not spread	neither
 item pocket	Mail	feature	28	6.882	2.03e-33	17	spread	core
 item pocket	Mail	let	24	7.243	7.50e-31	16	not spread	core
 item pocket	Mail	hold	35	2.454	4.53e-25	31	spread	core
@@ -622,8 +622,8 @@ item pocket	Medicine	restore	22	4.316	9.53e-16	72	spread	core
 item pocket	Medicine	pack	25	3.873	4.77e-15	7	cannot tell	core
 item pocket	Medicine	base	19	3.063	2.44e-14	10	cannot tell	core
 item pocket	Medicine	mint	21	8.667	4.11e-13	5	cannot tell	common
-item pocket	Medicine	mochi	7	inf	6.75e-12	2	cannot tell	absent
 item pocket	Medicine	knead	7	inf	6.75e-12	2	cannot tell	neither
+item pocket	Medicine	mochi	7	inf	6.75e-12	2	cannot tell	absent
 item pocket	Medicine	injure	11	10.288	6.00e-10	10	cannot tell	core
 item pocket	Medicine	heal	13	5.214	9.11e-10	31	spread	common
 item pocket	Medicine	nutritious	7	7.217	1.25e-09	8	cannot tell	neither
@@ -769,135 +769,151 @@ damage class	status	unaffected	7	inf	3.73e-04	5	cannot tell	common
 damage class	status	reduce	26	1.398	4.59e-04	54	spread	core
 damage class	status	enable	9	3.144	6.99e-04	13	cannot tell	core
 damage class	status	asleep	9	3.007	9.48e-04	16	cannot tell	common
-colour	Black	ominous	3	5.682	8.39e-04	6	cannot tell	neither
-colour	Blue	water	43	1.453	2.68e-09	242	spread	core
-colour	Blue	dive	11	3.764	1.13e-06	24	cannot tell	common
-colour	Blue	swim	23	1.898	1.66e-06	109	spread	core
-colour	Blue	sea	25	1.535	1.42e-05	111	spread	core
-colour	Blue	fish	12	2.629	4.28e-05	21	cannot tell	core
-colour	Blue	ocean	18	1.643	1.64e-04	41	not spread	core
-colour	Blue	shore	9	2.834	3.21e-04	12	cannot tell	common
-colour	Blue	jet	10	2.385	3.77e-04	30	cannot tell	common
-colour	Blue	bottom	10	2.308	5.18e-04	17	cannot tell	core
-colour	Blue	underwater	7	2.955	6.09e-04	10	cannot tell	neither
-colour	Brown	distinguish	9	2.529	4.68e-04	10	cannot tell	common
-colour	Gray	steel	17	1.997	2.77e-06	51	spread	core
-colour	Gray	protect	22	1.444	1.74e-05	39	cannot tell	core
-colour	Gray	armor	9	2.767	2.41e-05	36	cannot tell	common
-colour	Gray	mineral	7	3.3	1.48e-04	9	cannot tell	common
-colour	Gray	metal	10	2.236	2.36e-04	25	cannot tell	common
-colour	Gray	clad	6	2.901	2.77e-04	9	cannot tell	common
+colour	Black	ominous	3	5.71	4.79e-04	6	cannot tell	neither
+colour	Blue	water	42	1.34	4.56e-08	242	spread	core
+colour	Blue	swim	24	1.945	6.47e-07	110	spread	core
+colour	Blue	dive	11	3.707	8.72e-07	24	cannot tell	common
+colour	Blue	sea	25	1.5	2.21e-05	111	spread	core
+colour	Blue	ocean	19	1.729	6.01e-05	42	not spread	core
+colour	Blue	fish	12	2.553	6.70e-05	21	cannot tell	core
+colour	Blue	crystal	9	3.048	7.21e-05	23	cannot tell	common
+colour	Blue	fin	11	2.483	1.66e-04	53	spread	common
+colour	Blue	ultrasonic	7	3.694	2.13e-04	17	cannot tell	neither
+colour	Blue	seawater	7	3.549	2.54e-04	20	cannot tell	neither
+colour	Blue	jet	10	2.444	2.63e-04	30	cannot tell	common
+colour	Blue	underwater	7	2.89	6.77e-04	10	cannot tell	neither
+colour	Gray	steel	18	2.08	8.50e-07	52	spread	core
+colour	Gray	protect	23	1.58	1.86e-06	40	cannot tell	core
+colour	Gray	armor	9	3.1	4.35e-06	36	cannot tell	common
+colour	Gray	tunnel	5	3.627	7.20e-04	15	cannot tell	common
 colour	Gray	magnet	3	5.304	7.94e-04	7	cannot tell	common
-colour	Gray	rock	16	1.289	9.73e-04	37	cannot tell	core
-colour	Green	plant	19	2.64	4.63e-08	39	spread	core
-colour	Green	leaf	16	2.286	3.17e-06	93	spread	core
-colour	Green	flower	12	2.516	3.54e-05	93	spread	core
-colour	Green	vine	6	3.819	1.25e-04	23	cannot tell	common
-colour	Green	scent	13	1.868	2.59e-04	27	cannot tell	common
-colour	Green	bud	6	3.326	2.64e-04	28	cannot tell	common
-colour	Green	photosynthesis	4	7.577	4.84e-04	11	cannot tell	neither
-colour	Green	forest	16	1.545	4.90e-04	39	spread	core
-colour	Green	occasion	12	1.677	5.87e-04	16	cannot tell	core
-colour	Green	aroma	9	2.218	6.38e-04	29	cannot tell	common
-colour	Green	dissolve	6	3.265	6.46e-04	15	cannot tell	common
-colour	Green	acid	4	3.867	9.34e-04	13	cannot tell	common
-colour	Pink	pink	7	5.473	2.54e-07	14	cannot tell	core
-colour	Pink	pleasant	6	3.734	4.09e-05	8	cannot tell	common
-colour	Pink	enrapture	3	6.258	6.72e-04	4	cannot tell	absent
-colour	Purple	poison	11	1.939	2.79e-04	56	spread	common
-colour	Purple	moonless	4	4.467	8.33e-04	5	cannot tell	absent
-colour	Purple	fear	11	1.806	9.03e-04	14	cannot tell	core
-colour	Red	flame	16	2.621	7.45e-08	127	spread	common
-colour	Red	fiery	9	3.359	6.12e-06	18	cannot tell	common
-colour	Red	burn	15	2.007	1.68e-05	60	spread	core
-colour	Red	fireball	6	4.313	5.13e-05	20	cannot tell	neither
-colour	Red	degree	13	2.08	6.42e-05	58	spread	core
-colour	Red	fahrenheit	12	2.128	9.24e-05	47	spread	neither
-colour	Red	spew	10	2.348	1.44e-04	19	cannot tell	neither
-colour	Red	hot	13	1.81	1.67e-04	40	spread	core
-colour	Red	volcano	6	3.256	4.10e-04	24	cannot tell	common
-colour	Red	crisp	4	4.467	8.44e-04	6	cannot tell	common
-colour	White	icicle	4	6.607	2.52e-04	9	cannot tell	neither
-colour	White	blizzard	5	3.205	7.36e-04	16	cannot tell	neither
-colour	Yellow	electricity	18	1.914	1.22e-05	175	spread	common
-colour	Yellow	fully	7	3.37	8.96e-05	9	cannot tell	core
-colour	Yellow	spark	7	3.338	1.60e-04	31	cannot tell	common
-colour	Yellow	drop	8	2.456	2.43e-04	14	cannot tell	core
-colour	Yellow	crackle	6	3.375	3.14e-04	14	cannot tell	neither
-colour	Yellow	electrically	4	5.632	3.62e-04	8	cannot tell	neither
+colour	Gray	metal	9	2.208	8.80e-04	24	cannot tell	common
+colour	Green	plant	19	2.558	8.57e-08	39	spread	core
+colour	Green	leaf	16	2.165	7.90e-06	93	spread	core
+colour	Green	flower	12	2.537	3.35e-05	93	spread	core
+colour	Green	vine	6	3.871	1.74e-04	23	cannot tell	common
+colour	Green	forest	17	1.575	2.40e-04	40	spread	core
+colour	Green	tree	20	1.366	2.78e-04	62	spread	core
+colour	Green	dissolve	6	3.384	3.45e-04	15	cannot tell	common
+colour	Green	bud	6	3.148	3.69e-04	28	cannot tell	common
+colour	Green	scent	13	1.808	3.91e-04	27	cannot tell	common
+colour	Green	sun	12	1.895	5.22e-04	24	cannot tell	core
+colour	Green	occasion	12	1.642	7.34e-04	16	cannot tell	core
+colour	Green	aroma	9	2.155	8.13e-04	29	cannot tell	common
+colour	Green	acid	4	4.184	8.30e-04	13	cannot tell	common
+colour	Pink	pink	7	4.974	1.80e-06	14	cannot tell	core
+colour	Pink	pleasant	6	3.845	5.33e-05	8	cannot tell	common
+colour	Pink	enrapture	3	6.249	7.76e-04	4	cannot tell	absent
+colour	Purple	poison	12	2.114	6.06e-05	57	spread	common
+colour	Purple	poisonous	10	1.931	5.94e-04	20	cannot tell	common
+colour	Purple	moonless	4	4.329	7.21e-04	5	cannot tell	absent
+colour	Purple	fear	11	1.793	7.57e-04	14	cannot tell	core
+colour	Purple	silently	6	2.907	8.91e-04	8	cannot tell	neither
+colour	Red	flame	17	2.719	1.69e-08	128	spread	common
+colour	Red	burn	17	2.309	3.74e-07	62	spread	core
+colour	Red	fiery	10	3.615	5.51e-07	19	cannot tell	common
+colour	Red	degree	15	2.454	1.08e-06	60	spread	core
+colour	Red	fahrenheit	14	2.505	1.81e-06	49	spread	neither
+colour	Red	fireball	6	4.332	3.20e-05	20	cannot tell	neither
+colour	Red	spew	10	2.331	1.73e-04	19	cannot tell	neither
+colour	Red	melt	9	2.329	1.99e-04	19	cannot tell	common
+colour	Red	hot	13	1.781	2.27e-04	40	spread	core
+colour	Red	crisp	4	5.087	2.60e-04	6	cannot tell	common
+colour	Red	volcano	6	3.318	3.04e-04	24	cannot tell	common
+colour	Red	lava	4	4.2	8.32e-04	7	cannot tell	neither
+colour	White	icicle	4	6.679	1.02e-04	9	cannot tell	neither
+colour	White	snowy	7	3.208	1.54e-04	12	cannot tell	neither
+colour	White	snow	7	3.009	2.48e-04	32	not spread	core
+colour	White	blizzard	5	3.262	4.63e-04	16	cannot tell	neither
+colour	White	icy	7	2.713	6.12e-04	10	cannot tell	neither
+colour	Yellow	electricity	18	1.957	8.07e-06	180	spread	common
+colour	Yellow	store	20	1.537	3.99e-05	58	spread	core
+colour	Yellow	lightning	10	2.604	6.66e-05	45	spread	common
+colour	Yellow	thundercloud	6	4.392	8.28e-05	17	cannot tell	absent
+colour	Yellow	fully	7	3.405	9.89e-05	9	cannot tell	core
+colour	Yellow	spark	7	2.984	3.12e-04	31	cannot tell	common
+colour	Yellow	electrically	4	5.625	3.95e-04	8	cannot tell	neither
+colour	Yellow	crackle	6	3.009	4.51e-04	14	cannot tell	neither
+colour	Yellow	drop	8	2.322	4.66e-04	14	cannot tell	core
 colour	Yellow	alolan	4	3.806	6.44e-04	7	cannot tell	absent
-colour	Yellow	thundercloud	5	3.649	7.38e-04	16	cannot tell	absent
-colour	Yellow	store	18	1.286	8.38e-04	56	spread	core
-shape	Armor	thread	7	4.24	3.01e-06	20	cannot tell	common
-shape	Armor	secrete	7	2.651	3.52e-04	15	cannot tell	neither
-shape	Armor	pincer	4	4.851	5.11e-04	33	spread	cannot tell
-shape	Armor	claw	9	2.038	5.61e-04	46	spread	common
-shape	Armor	tip	8	2.326	5.75e-04	18	cannot tell	core
-shape	Armor	molt	3	inf	7.17e-04	6	cannot tell	neither
-shape	Armor	silk	4	4.329	7.99e-04	10	cannot tell	common
-shape	Arms	float	8	2.078	7.60e-04	18	cannot tell	core
-shape	Ball	unknown	8	2.635	1.31e-04	11	cannot tell	core
-shape	Ball	reaction	4	4.851	3.63e-04	6	cannot tell	common
-shape	Ball	shape	10	1.948	7.27e-04	14	cannot tell	core
-shape	Blob	anchor	5	7.996	6.32e-07	11	cannot tell	common
-shape	Blob	regenerative	3	5.297	9.06e-04	3	cannot tell	neither
-shape	Bug wings	wing	12	3.027	7.96e-09	97	spread	core
-shape	Bug wings	flap	9	3.645	8.88e-08	22	cannot tell	common
-shape	Bug wings	scale	7	3.98	2.94e-06	24	cannot tell	core
-shape	Bug wings	nectar	5	4.895	6.03e-06	7	cannot tell	neither
-shape	Bug wings	fly	11	1.834	5.19e-05	47	spread	core
+colour	Yellow	bolt	6	2.873	9.13e-04	15	cannot tell	common
+colour	Yellow	thunderbolt	4	4.321	9.54e-04	7	cannot tell	neither
+shape	Armor	thread	6	4.078	3.39e-05	20	cannot tell	common
+shape	Armor	claw	10	2.286	4.43e-05	47	spread	common
+shape	Armor	pincer	4	5.672	2.62e-04	33	spread	cannot tell
+shape	Armor	secrete	7	2.534	5.55e-04	15	cannot tell	neither
+shape	Armor	silk	4	4.343	6.80e-04	10	cannot tell	common
+shape	Armor	molt	3	inf	6.83e-04	6	cannot tell	neither
+shape	Armor	tip	8	2.219	7.56e-04	18	cannot tell	core
+shape	Arms	float	8	2.045	7.36e-04	18	cannot tell	core
+shape	Ball	unknown	8	3.121	2.78e-05	11	cannot tell	core
+shape	Ball	reaction	4	5.365	1.85e-04	6	cannot tell	common
+shape	Blob	anchor	5	8.002	9.04e-07	11	cannot tell	common
+shape	Blob	regenerative	3	7.287	1.83e-04	3	cannot tell	neither
+shape	Bug wings	wing	12	3.156	3.42e-09	97	spread	core
+shape	Bug wings	flap	9	3.688	6.33e-08	22	cannot tell	common
+shape	Bug wings	scale	7	4.058	1.72e-06	24	cannot tell	core
+shape	Bug wings	nectar	5	5.251	4.51e-06	7	cannot tell	neither
+shape	Bug wings	fly	11	1.887	3.08e-05	47	spread	core
 shape	Bug wings	flit	3	7.304	1.08e-04	5	cannot tell	neither
-shape	Bug wings	flutter	5	3.235	3.82e-04	6	cannot tell	neither
-shape	Bug wings	collect	4	3.728	4.03e-04	10	cannot tell	core
-shape	Fish	sea	18	2.848	7.62e-12	85	spread	core
-shape	Fish	fin	12	4.535	9.26e-11	42	spread	common
-shape	Fish	swim	14	2.586	1.54e-08	60	spread	core
-shape	Fish	water	20	1.78	2.81e-08	83	spread	core
-shape	Fish	nickname	5	4.398	1.96e-05	9	cannot tell	common
-shape	Fish	predator	7	2.842	1.78e-04	9	cannot tell	neither
-shape	Fish	dorsal	4	4.074	9.48e-04	7	cannot tell	neither
-shape	Heads	together	10	2.635	7.19e-07	23	cannot tell	core
+shape	Bug wings	flutter	5	3.523	2.03e-04	6	cannot tell	neither
+shape	Bug wings	toxic	5	3.175	5.02e-04	14	cannot tell	neither
+shape	Bug wings	collect	4	3.635	5.76e-04	10	cannot tell	core
+shape	Fish	fin	13	4.955	8.26e-13	43	spread	common
+shape	Fish	sea	19	2.921	9.42e-13	86	spread	core
+shape	Fish	swim	16	2.808	4.79e-10	62	spread	core
+shape	Fish	water	20	1.783	2.00e-08	84	spread	core
+shape	Fish	nickname	5	4.972	1.27e-05	9	cannot tell	common
+shape	Fish	predator	7	2.816	1.70e-04	9	cannot tell	neither
+shape	Fish	dorsal	4	5.335	1.81e-04	7	cannot tell	neither
+shape	Fish	prey	17	1.053	7.76e-04	73	spread	common
+shape	Fish	knot	4	4.174	9.25e-04	13	cannot tell	common
+shape	Heads	together	12	3.058	8.52e-10	27	cannot tell	core
+shape	Heads	two	9	2.384	7.53e-06	31	cannot tell	core
+shape	Heads	teamwork	4	4.914	6.54e-05	6	cannot tell	neither
+shape	Heads	three	6	2.878	1.23e-04	27	cannot tell	core
 shape	Heads	twin	3	6.304	2.01e-04	7	cannot tell	common
 shape	Heads	magnetic	3	5.719	3.59e-04	16	cannot tell	common
-shape	Heads	three	5	2.835	7.66e-04	26	cannot tell	core
-shape	Heads	form	10	1.42	9.86e-04	29	cannot tell	core
-shape	Humanoid	finger	8	4.186	1.08e-05	16	cannot tell	core
-shape	Humanoid	skill	17	1.901	5.47e-05	25	cannot tell	core
-shape	Humanoid	pleasant	8	2.888	2.59e-04	10	cannot tell	common
+shape	Humanoid	finger	8	4.186	1.06e-05	16	cannot tell	core
+shape	Humanoid	skill	17	1.874	5.43e-05	25	cannot tell	core
+shape	Humanoid	arm	25	1.228	2.67e-04	78	spread	core
+shape	Humanoid	pleasant	8	2.721	3.00e-04	10	cannot tell	common
 shape	Humanoid	awesome	4	inf	3.94e-04	5	cannot tell	neither
 shape	Humanoid	drowsiness	4	inf	6.18e-04	5	cannot tell	neither
-shape	Humanoid	arm	24	1.132	7.97e-04	77	spread	core
-shape	Legs	walk	7	2.599	2.49e-04	22	cannot tell	core
-shape	Legs	breathe	5	3.919	2.57e-04	8	cannot tell	common
-shape	Legs	scientific	3	4.538	8.81e-04	6	cannot tell	core
-shape	Quadruped	fur	27	1.969	1.29e-07	111	spread	common
-shape	Quadruped	herd	12	4.39	3.56e-07	22	cannot tell	common
-shape	Quadruped	mane	7	5.615	8.51e-06	43	spread	neither
-shape	Quadruped	rub	12	2.211	1.93e-04	24	cannot tell	common
-shape	Quadruped	headlong	5	inf	2.25e-04	6	cannot tell	neither
-shape	Quadruped	hoof	5	inf	2.41e-04	10	cannot tell	neither
-shape	Quadruped	static	7	3.723	3.77e-04	22	cannot tell	neither
-shape	Quadruped	charge	16	1.652	3.80e-04	53	spread	core
-shape	Quadruped	smell	15	1.704	5.17e-04	30	cannot tell	common
-shape	Quadruped	cautious	8	2.881	8.48e-04	13	cannot tell	common
-shape	Squiggle	confirm	4	5.373	1.24e-04	6	cannot tell	core
-shape	Tentacles	tentacle	6	4.986	6.16e-07	50	spread	neither
-shape	Upright	perhaps	25	1.521	2.67e-05	29	cannot tell	core
-shape	Upright	throw	17	1.693	4.00e-04	33	cannot tell	core
-shape	Wings	wing	30	3.052	4.21e-18	143	spread	core
-shape	Wings	fly	35	2.077	7.91e-15	150	spread	core
-shape	Wings	feather	16	4.562	2.52e-12	51	spread	common
-shape	Wings	sky	22	2.632	8.63e-11	68	spread	core
-shape	Wings	flock	10	4.364	3.13e-08	25	cannot tell	common
-shape	Wings	talon	6	inf	3.88e-07	9	cannot tell	neither
-shape	Wings	flight	10	3.546	7.78e-07	15	cannot tell	core
-shape	Wings	flap	13	2.769	1.30e-06	41	spread	common
-shape	Wings	plumage	5	inf	3.36e-06	10	cannot tell	neither
-shape	Wings	peck	9	2.984	1.99e-05	15	cannot tell	common
-shape	Wings	swoop	5	5.614	5.52e-05	6	cannot tell	neither
-shape	Wings	pitch	7	3.049	1.76e-04	10	cannot tell	core
-shape	Wings	cry	13	1.625	4.32e-04	32	cannot tell	common
-shape	Wings	beak	6	3.045	5.04e-04	38	not spread	neither
+shape	Legs	breathe	5	4.117	1.24e-04	8	cannot tell	common
+shape	Legs	walk	7	2.521	2.81e-04	22	cannot tell	core
+shape	Quadruped	fur	28	2.186	1.09e-08	112	spread	common
+shape	Quadruped	herd	12	4.346	3.08e-07	22	cannot tell	common
+shape	Quadruped	mane	7	5.619	7.50e-06	43	spread	neither
+shape	Quadruped	rub	12	2.635	5.43e-05	25	cannot tell	common
+shape	Quadruped	loyal	6	4.624	7.56e-05	11	cannot tell	core
+shape	Quadruped	headlong	5	inf	1.90e-04	6	cannot tell	neither
+shape	Quadruped	hoof	5	inf	2.23e-04	10	cannot tell	neither
+shape	Quadruped	smell	15	1.785	3.52e-04	30	cannot tell	common
+shape	Quadruped	friendly	9	2.268	3.93e-04	14	cannot tell	core
+shape	Quadruped	charge	16	1.636	4.69e-04	53	spread	core
+shape	Quadruped	cautious	8	2.877	8.79e-04	13	cannot tell	common
+shape	Squiggle	confirm	4	4.894	1.68e-04	6	cannot tell	core
+shape	Tentacles	tentacle	7	5.365	1.32e-08	51	spread	neither
+shape	Upright	perhaps	25	1.491	3.36e-05	29	cannot tell	core
+shape	Upright	throw	17	1.666	4.92e-04	33	cannot tell	core
+shape	Wings	wing	31	3.218	2.72e-19	145	spread	core
+shape	Wings	fly	37	2.22	2.45e-17	152	spread	core
+shape	Wings	feather	19	5.093	9.77e-16	58	spread	common
+shape	Wings	sky	22	2.68	5.17e-11	68	spread	core
+shape	Wings	flock	10	4.601	2.21e-08	29	cannot tell	common
+shape	Wings	flap	13	2.923	5.04e-07	41	spread	common
+shape	Wings	talon	6	inf	1.24e-06	9	cannot tell	neither
+shape	Wings	flight	10	3.529	1.39e-06	15	cannot tell	core
+shape	Wings	plumage	5	inf	1.16e-05	10	cannot tell	neither
+shape	Wings	peck	9	2.904	2.49e-05	15	cannot tell	common
+shape	Wings	beak	7	3.484	6.22e-05	39	not spread	neither
+shape	Wings	swoop	5	5.123	9.14e-05	6	cannot tell	neither
+shape	Wings	pitch	7	3.063	1.45e-04	10	cannot tell	core
+shape	Wings	nest	17	1.411	2.77e-04	43	spread	common
+shape	Wings	bird	10	2.036	4.52e-04	49	spread	core
+shape	Wings	cry	13	1.6	4.90e-04	32	cannot tell	common
+shape	Wings	soar	5	3.671	8.67e-04	11	cannot tell	common
 habitat	forest	tree	22	2.161	1.16e-08	136	spread	core
 habitat	forest	forest	13	2.86	6.65e-06	59	spread	core
 habitat	forest	powder	8	4.055	7.99e-06	14	cannot tell	common
@@ -917,7 +933,7 @@ habitat	mountain	crater	4	inf	2.00e-04	8	cannot tell	common
 habitat	mountain	temper	5	4.444	3.41e-04	12	cannot tell	common
 habitat	mountain	wear	6	3.278	7.58e-04	23	cannot tell	core
 habitat	rough terrain	desert	4	3.868	6.81e-04	40	cannot tell	core
-habitat	sea	sea	21	4.011	7.81e-18	148	spread	core
+habitat	sea	sea	21	4.142	2.60e-18	148	spread	core
 habitat	sea	swim	17	3.145	2.17e-11	86	spread	core
 habitat	sea	ocean	15	4.272	3.90e-11	38	cannot tell	core
 habitat	sea	water	19	1.785	6.46e-08	98	spread	core
@@ -939,165 +955,159 @@ habitat	water's edge	lake	8	3.907	8.50e-06	30	cannot tell	core
 habitat	water's edge	riverbed	5	inf	1.25e-05	7	cannot tell	cannot tell
 habitat	water's edge	swim	11	1.972	1.32e-04	81	spread	core
 habitat	water's edge	pond	6	3.365	3.28e-04	19	cannot tell	common
-egg group	Amorphous	curse	8	4.177	4.49e-07	25	cannot tell	common
-egg group	Amorphous	wander	10	2.37	6.17e-05	18	cannot tell	common
-egg group	Amorphous	afterlife	5	4.937	6.52e-05	14	cannot tell	neither
-egg group	Amorphous	chill	6	3.74	9.67e-05	11	cannot tell	common
-egg group	Amorphous	spirit	11	1.875	2.25e-04	54	spread	core
-egg group	Amorphous	awful	3	inf	6.35e-04	4	cannot tell	common
-egg group	Amorphous	pretend	5	3.419	6.54e-04	8	cannot tell	common
-egg group	Amorphous	child	9	1.987	6.72e-04	38	cannot tell	core
-egg group	Bug	thread	9	7.2	1.03e-09	22	cannot tell	common
-egg group	Bug	silk	6	6.615	8.75e-07	33	not spread	common
-egg group	Bug	nectar	6	5.035	4.58e-06	18	cannot tell	neither
-egg group	Bug	antenna	7	3.975	7.35e-06	28	cannot tell	neither
-egg group	Bug	swarm	7	3.619	2.84e-05	21	cannot tell	common
-egg group	Bug	cocoon	5	4.954	3.61e-05	16	cannot tell	neither
-egg group	Bug	nest	17	1.518	6.38e-05	41	spread	common
-egg group	Bug	shell	13	1.845	9.95e-05	76	spread	core
-egg group	Bug	tree	16	1.506	1.16e-04	72	spread	core
-egg group	Bug	secrete	10	2.371	1.40e-04	22	cannot tell	neither
-egg group	Bug	honey	5	4.453	1.63e-04	25	cannot tell	common
-egg group	Bug	motionless	6	3.165	2.72e-04	10	cannot tell	neither
-egg group	Bug	powder	6	3.317	3.48e-04	16	cannot tell	common
-egg group	Bug	flap	9	2.264	3.54e-04	33	spread	common
-egg group	Bug	abdomen	3	inf	4.57e-04	6	cannot tell	common
-egg group	Bug	fly	19	1.122	4.83e-04	48	spread	core
-egg group	Bug	large	20	1.026	5.21e-04	47	spread	core
-egg group	Bug	scatter	10	1.941	9.44e-04	32	spread	common
-egg group	Dragon	cave	10	2.787	6.37e-06	25	cannot tell	common
-egg group	Dragon	melt	8	2.473	3.34e-04	16	cannot tell	common
-egg group	Dragon	enough	16	1.194	5.68e-04	23	cannot tell	core
-egg group	Fairy	cute	6	3.392	1.70e-04	14	cannot tell	neither
+egg group	Amorphous	curse	8	3.911	1.52e-06	25	cannot tell	common
+egg group	Amorphous	wander	11	2.368	2.39e-05	19	cannot tell	common
+egg group	Amorphous	afterlife	5	5.34	5.04e-05	14	cannot tell	neither
+egg group	Amorphous	pretend	6	3.817	5.77e-05	9	cannot tell	common
+egg group	Amorphous	chill	6	3.595	1.78e-04	11	cannot tell	common
+egg group	Amorphous	spirit	11	1.736	6.41e-04	54	spread	core
+egg group	Amorphous	child	9	1.977	8.79e-04	38	cannot tell	core
+egg group	Amorphous	awful	3	inf	8.89e-04	4	cannot tell	common
+egg group	Bug	thread	8	6.033	2.06e-08	22	cannot tell	common
+egg group	Bug	silk	6	6.629	4.18e-07	33	not spread	common
+egg group	Bug	nectar	6	4.61	8.16e-06	18	cannot tell	neither
+egg group	Bug	antenna	7	3.841	1.07e-05	28	cannot tell	neither
+egg group	Bug	cocoon	5	5.363	1.70e-05	16	cannot tell	neither
+egg group	Bug	swarm	7	3.568	3.00e-05	21	cannot tell	common
+egg group	Bug	shell	13	1.955	5.26e-05	76	spread	core
+egg group	Bug	nest	16	1.493	1.23e-04	37	spread	common
+egg group	Bug	secrete	10	2.307	1.44e-04	22	cannot tell	neither
+egg group	Bug	tree	16	1.457	1.45e-04	72	spread	core
+egg group	Bug	powder	6	3.536	1.95e-04	16	cannot tell	common
+egg group	Bug	honey	5	4.322	2.19e-04	25	cannot tell	common
+egg group	Bug	abdomen	3	inf	2.67e-04	6	cannot tell	common
+egg group	Bug	await	4	4.087	3.63e-04	11	cannot tell	common
+egg group	Bug	motionless	6	2.966	3.77e-04	10	cannot tell	neither
+egg group	Bug	flap	9	2.16	5.07e-04	33	spread	common
+egg group	Bug	large	20	1.015	6.11e-04	47	spread	core
+egg group	Bug	wait	10	1.871	6.26e-04	30	cannot tell	core
+egg group	Dragon	cave	10	2.736	1.06e-05	26	cannot tell	common
+egg group	Dragon	enough	16	1.205	4.79e-04	23	cannot tell	core
+egg group	Fairy	cute	6	3.351	1.50e-04	14	cannot tell	neither
 egg group	Fairy	homeland	3	inf	5.82e-04	4	cannot tell	neither
-egg group	Fairy	rich	6	2.624	7.48e-04	10	cannot tell	core
-egg group	Fairy	blossom	3	5.653	8.76e-04	5	cannot tell	common
-egg group	Field	fur	39	2.603	2.47e-12	157	spread	common
-egg group	Field	tail	43	1.273	2.81e-06	284	spread	common
-egg group	Field	herd	11	3.404	4.99e-05	26	cannot tell	common
-egg group	Field	cute	10	3.755	1.06e-04	17	cannot tell	neither
-egg group	Field	run	36	1.095	1.25e-04	91	spread	core
-egg group	Field	nose	19	1.839	1.86e-04	46	spread	common
-egg group	Field	berry	19	1.695	2.20e-04	45	not spread	common
-egg group	Field	fiery	11	2.787	2.78e-04	23	cannot tell	common
-egg group	Field	cautious	9	2.75	5.38e-04	15	cannot tell	common
-egg group	Field	mane	7	3.984	9.31e-04	43	spread	neither
-egg group	Field	disposition	18	1.558	9.67e-04	23	cannot tell	common
-egg group	Field	roast	5	inf	9.95e-04	8	cannot tell	common
-egg group	Flying	wing	23	2.822	1.81e-13	129	spread	core
-egg group	Flying	flock	10	5.26	4.23e-10	25	cannot tell	common
-egg group	Flying	fly	25	1.796	1.40e-09	143	spread	core
-egg group	Flying	feather	12	4.117	2.01e-09	41	spread	common
-egg group	Flying	talon	6	inf	5.18e-07	9	cannot tell	neither
-egg group	Flying	peck	10	3.23	7.99e-07	18	cannot tell	common
-egg group	Flying	plumage	5	inf	9.99e-07	10	cannot tell	neither
-egg group	Flying	sky	14	2.274	4.53e-06	52	spread	core
-egg group	Flying	flight	8	3.333	1.24e-05	14	cannot tell	core
-egg group	Flying	flap	9	2.448	1.24e-04	20	cannot tell	common
-egg group	Flying	beak	6	3.097	3.33e-04	38	not spread	neither
-egg group	Flying	luck	4	5.022	4.70e-04	7	cannot tell	common
-egg group	Flying	sync	3	5.672	4.91e-04	3	cannot tell	neither
-egg group	Flying	cry	12	1.658	4.96e-04	30	cannot tell	common
-egg group	Flying	soar	5	3.901	5.68e-04	11	cannot tell	common
-egg group	Grass	flower	13	3.413	8.40e-09	92	spread	core
-egg group	Grass	petal	10	4.541	1.48e-08	36	cannot tell	neither
-egg group	Grass	leaf	14	2.932	3.80e-08	74	spread	core
-egg group	Grass	bud	8	5.441	9.11e-08	33	cannot tell	common
-egg group	Grass	scent	14	2.715	2.17e-07	36	cannot tell	common
-egg group	Grass	aroma	11	3.428	2.29e-07	34	cannot tell	common
-egg group	Grass	spore	6	inf	3.33e-07	52	spread	neither
-egg group	Grass	sweet	13	2.73	6.09e-07	47	spread	core
-egg group	Grass	plant	14	2.295	1.21e-06	36	cannot tell	core
-egg group	Grass	sun	13	2.578	1.47e-06	29	cannot tell	core
-egg group	Grass	bloom	9	3.537	1.73e-06	26	cannot tell	common
-egg group	Grass	sunlight	12	2.71	1.80e-06	49	spread	common
-egg group	Grass	lure	10	2.94	4.87e-06	23	cannot tell	common
-egg group	Grass	vine	6	4.755	1.15e-05	58	spread	common
-egg group	Grass	attract	9	2.798	2.46e-05	24	cannot tell	core
-egg group	Grass	nutrient	10	2.519	2.78e-05	34	cannot tell	neither
-egg group	Grass	pollen	6	3.827	4.05e-05	24	cannot tell	neither
-egg group	Grass	seed	6	3.479	8.01e-05	31	cannot tell	core
-egg group	Grass	forest	12	1.957	9.94e-05	62	not spread	core
-egg group	Grass	cap	4	6.022	2.24e-04	12	cannot tell	core
-egg group	Grass	fruit	6	3.07	3.33e-04	27	cannot tell	core
-egg group	Grass	relax	7	2.694	3.92e-04	10	cannot tell	common
-egg group	Grass	refresh	4	5.015	4.29e-04	6	cannot tell	common
-egg group	Grass	head	21	1.007	4.71e-04	82	spread	core
-egg group	Grass	photosynthesize	3	inf	5.72e-04	3	cannot tell	absent
-egg group	Grass	waft	5	3.749	5.94e-04	11	cannot tell	neither
-egg group	Grass	fragrance	5	3.477	6.85e-04	18	cannot tell	neither
-egg group	Grass	soak	6	2.778	8.48e-04	8	cannot tell	common
-egg group	Human-Like	train	11	2.432	1.18e-05	55	spread	core
-egg group	Human-Like	karate	3	inf	2.67e-04	3	cannot tell	neither
-egg group	Human-Like	belt	3	inf	2.67e-04	14	cannot tell	core
-egg group	Human-Like	dream	11	1.626	6.23e-04	35	cannot tell	core
-egg group	Human-Like	master	8	2.333	7.41e-04	20	cannot tell	core
-egg group	Human-Like	fist	6	3.026	9.26e-04	7	cannot tell	common
+egg group	Field	fur	40	2.799	1.19e-13	158	spread	common
+egg group	Field	tail	44	1.359	7.21e-07	288	spread	common
+egg group	Field	herd	11	3.479	4.04e-05	26	cannot tell	common
+egg group	Field	cute	10	3.655	1.23e-04	17	cannot tell	neither
+egg group	Field	nose	19	1.879	1.64e-04	46	spread	common
+egg group	Field	fluffy	12	2.563	2.37e-04	24	cannot tell	neither
+egg group	Field	run	35	1.003	4.66e-04	90	spread	core
+egg group	Field	cautious	9	2.78	6.79e-04	15	cannot tell	common
+egg group	Field	roast	5	inf	8.80e-04	8	cannot tell	common
+egg group	Flying	wing	24	3.077	3.53e-15	131	spread	core
+egg group	Flying	feather	15	4.751	6.33e-13	48	spread	common
+egg group	Flying	fly	27	2.006	8.47e-12	145	spread	core
+egg group	Flying	flock	10	5.123	9.16e-10	29	cannot tell	common
+egg group	Flying	peck	10	3.103	1.69e-06	18	cannot tell	common
+egg group	Flying	talon	6	inf	2.41e-06	9	cannot tell	neither
+egg group	Flying	sky	14	2.271	4.60e-06	52	spread	core
+egg group	Flying	plumage	5	inf	9.12e-06	10	cannot tell	neither
+egg group	Flying	flight	8	3.419	1.51e-05	14	cannot tell	core
+egg group	Flying	beak	7	3.511	2.15e-05	39	not spread	neither
+egg group	Flying	flap	9	2.54	6.92e-05	20	cannot tell	common
+egg group	Flying	noisy	4	6.6	1.73e-04	4	cannot tell	common
+egg group	Flying	soar	5	4.573	2.08e-04	11	cannot tell	common
+egg group	Flying	luck	4	5.977	5.26e-04	7	cannot tell	common
+egg group	Flying	cry	12	1.639	6.34e-04	30	cannot tell	common
+egg group	Grass	petal	10	5.018	3.84e-09	36	cannot tell	neither
+egg group	Grass	flower	13	3.519	4.02e-09	92	spread	core
+egg group	Grass	leaf	14	3.043	2.62e-08	74	spread	core
+egg group	Grass	bud	8	5.293	8.37e-08	33	cannot tell	common
+egg group	Grass	scent	14	2.764	1.26e-07	36	cannot tell	common
+egg group	Grass	sun	14	2.731	1.48e-07	30	cannot tell	core
+egg group	Grass	sunlight	13	2.868	2.19e-07	50	spread	common
+egg group	Grass	aroma	11	3.303	2.32e-07	34	cannot tell	common
+egg group	Grass	spore	6	inf	2.59e-07	52	spread	neither
+egg group	Grass	nutrient	12	2.885	4.36e-07	37	spread	neither
+egg group	Grass	sweet	13	2.771	5.64e-07	47	spread	core
+egg group	Grass	plant	14	2.351	8.64e-07	36	cannot tell	core
+egg group	Grass	bloom	9	3.785	8.79e-07	26	cannot tell	common
+egg group	Grass	head	24	1.242	4.66e-06	88	spread	core
+egg group	Grass	vine	6	4.644	8.86e-06	58	spread	common
+egg group	Grass	fruit	7	3.556	3.35e-05	30	cannot tell	core
+egg group	Grass	attract	9	2.661	3.53e-05	24	cannot tell	core
+egg group	Grass	pollen	6	3.644	4.74e-05	24	cannot tell	neither
+egg group	Grass	lure	9	2.712	5.38e-05	21	cannot tell	common
+egg group	Grass	seed	6	3.436	7.13e-05	31	cannot tell	core
+egg group	Grass	cap	4	6.03	1.85e-04	12	cannot tell	core
+egg group	Grass	relax	7	2.824	2.01e-04	10	cannot tell	common
+egg group	Grass	forest	12	1.868	2.08e-04	63	not spread	core
+egg group	Grass	refresh	4	6.0	3.31e-04	6	cannot tell	common
+egg group	Grass	waft	5	3.689	4.99e-04	11	cannot tell	neither
+egg group	Grass	fragrance	5	3.352	8.28e-04	18	cannot tell	neither
+egg group	Human-Like	train	11	2.48	1.11e-05	55	spread	core
+egg group	Human-Like	skill	11	1.923	1.68e-04	16	cannot tell	core
+egg group	Human-Like	karate	3	inf	2.03e-04	3	cannot tell	neither
+egg group	Human-Like	belt	3	inf	3.05e-04	14	cannot tell	core
+egg group	Human-Like	master	8	2.337	6.51e-04	20	cannot tell	core
+egg group	Mineral	mineral	8	4.095	1.48e-06	9	cannot tell	common
 egg group	Mineral	magnetism	5	inf	1.66e-06	33	cannot tell	neither
-egg group	Mineral	similar	9	3.053	1.53e-05	11	cannot tell	core
+egg group	Mineral	discover	9	2.965	1.45e-05	18	cannot tell	core
 egg group	Mineral	magnet	4	inf	2.88e-05	10	cannot tell	common
-egg group	Mineral	discover	9	2.879	4.45e-05	18	cannot tell	core
-egg group	Mineral	core	5	4.176	7.11e-05	18	cannot tell	common
 egg group	Mineral	magnetic	4	5.307	1.02e-04	55	spread	common
-egg group	Mineral	mineral	6	3.412	1.27e-04	7	cannot tell	common
-egg group	Mineral	crystal	6	3.01	3.19e-04	16	cannot tell	common
-egg group	Mineral	link	5	3.562	4.55e-04	22	cannot tell	common
-egg group	Mineral	composition	6	2.866	5.15e-04	9	cannot tell	common
-egg group	Monster	crush	11	2.203	6.99e-05	19	cannot tell	core
-egg group	Monster	armor	8	3.027	1.06e-04	27	cannot tell	common
-egg group	Monster	strength	13	1.659	3.96e-04	17	cannot tell	core
-egg group	Undiscovered	say	56	1.713	2.31e-10	127	spread	core
-egg group	Undiscovered	legend	22	6.532	2.86e-09	32	cannot tell	common
-egg group	Undiscovered	world	28	3.021	3.43e-08	55	spread	core
-egg group	Undiscovered	appear	33	2.21	4.94e-08	46	spread	core
-egg group	Undiscovered	form	38	1.83	1.32e-07	74	not spread	core
-egg group	Undiscovered	legendary	12	inf	3.24e-06	42	spread	common
-egg group	Undiscovered	power	40	1.282	1.64e-05	81	spread	core
+egg group	Mineral	born	13	1.717	2.10e-04	18	cannot tell	core
+egg group	Mineral	composition	6	2.919	6.43e-04	9	cannot tell	common
+egg group	Mineral	link	5	3.483	6.60e-04	22	cannot tell	common
+egg group	Mineral	crystal	6	2.837	6.83e-04	16	cannot tell	common
+egg group	Monster	crush	11	2.206	6.22e-05	19	cannot tell	core
+egg group	Monster	armor	8	2.8	2.02e-04	27	cannot tell	common
+egg group	Monster	strength	13	1.618	4.51e-04	17	cannot tell	core
+egg group	Undiscovered	say	59	2.018	5.74e-12	130	spread	core
+egg group	Undiscovered	legend	22	6.563	1.83e-09	32	cannot tell	common
+egg group	Undiscovered	world	28	3.453	9.20e-09	55	spread	core
+egg group	Undiscovered	appear	33	2.143	9.92e-08	46	spread	core
+egg group	Undiscovered	form	37	1.855	1.19e-07	78	not spread	core
+egg group	Undiscovered	power	40	1.48	8.98e-07	82	spread	core
+egg group	Undiscovered	legendary	12	inf	3.54e-06	42	spread	common
 egg group	Undiscovered	myth	6	inf	3.99e-05	6	cannot tell	common
-egg group	Undiscovered	people	36	1.326	6.49e-05	52	spread	core
-egg group	Undiscovered	true	10	2.864	2.44e-04	19	cannot tell	core
-egg group	Undiscovered	land	16	1.933	2.91e-04	30	cannot tell	core
-egg group	Undiscovered	solid	5	3.913	4.25e-04	7	cannot tell	core
-egg group	Undiscovered	control	14	2.309	7.20e-04	29	cannot tell	core
-egg group	Water 1	water	42	2.085	1.51e-18	257	spread	core
-egg group	Water 1	swim	27	2.994	7.62e-15	134	spread	core
-egg group	Water 1	sea	29	2.681	2.36e-14	134	spread	core
-egg group	Water 1	ocean	19	2.58	3.23e-08	54	spread	core
-egg group	Water 1	fish	12	3.152	3.46e-07	29	cannot tell	core
-egg group	Water 1	underwater	8	4.843	1.19e-06	11	cannot tell	neither
-egg group	Water 1	fin	11	3.251	2.43e-06	34	cannot tell	common
-egg group	Water 1	river	12	2.385	2.09e-05	30	cannot tell	core
-egg group	Water 1	surface	16	1.777	4.27e-05	31	cannot tell	core
-egg group	Water 1	swimmer	9	3.199	4.68e-05	31	cannot tell	common
-egg group	Water 1	flow	11	2.302	1.11e-04	14	cannot tell	core
-egg group	Water 1	bottom	8	2.831	1.72e-04	19	cannot tell	core
-egg group	Water 1	seafloor	7	3.037	4.01e-04	9	cannot tell	neither
-egg group	Water 1	shore	7	2.839	5.34e-04	10	cannot tell	common
-egg group	Water 1	naturally	6	3.364	5.63e-04	7	cannot tell	common
-egg group	Water 1	land	18	1.247	7.24e-04	63	spread	core
-egg group	Water 2	fin	10	4.538	5.81e-10	38	spread	common
-egg group	Water 2	swim	11	2.823	5.22e-08	43	spread	core
-egg group	Water 2	sea	12	2.573	1.15e-07	55	spread	core
-egg group	Water 2	water	14	1.693	5.68e-06	65	spread	core
-egg group	Water 2	nickname	5	4.294	1.65e-05	9	cannot tell	common
-egg group	Water 2	swallow	7	2.553	2.02e-04	15	cannot tell	common
-egg group	Water 2	dorsal	4	4.858	2.34e-04	7	cannot tell	neither
-egg group	Water 2	propel	4	3.672	5.65e-04	4	cannot tell	common
-egg group	Water 3	shell	11	2.71	1.24e-06	74	spread	core
-egg group	Water 3	sea	11	2.28	7.31e-06	64	spread	core
-egg group	Water 3	regenerate	6	4.141	9.52e-06	21	cannot tell	common
-egg group	Water 3	ancestor	4	inf	2.16e-05	12	cannot tell	common
-egg group	Water 3	fossil	6	3.971	2.73e-05	36	cannot tell	common
-egg group	Water 3	floor	6	3.715	2.87e-05	10	cannot tell	core
-egg group	Water 3	beach	6	3.484	3.38e-05	17	cannot tell	common
-egg group	Water 3	ocean	8	2.347	1.81e-04	20	cannot tell	core
-egg group	Water 3	pincer	4	4.459	5.26e-04	34	cannot tell	cannot tell
-egg group	Water 3	primordial	3	inf	6.47e-04	4	cannot tell	neither
-egg group	Water 3	seabed	4	4.445	6.66e-04	6	cannot tell	neither
-gender	Gender unknown	link	5	4.83	3.02e-05	22	cannot tell	common
-gender	Gender unknown	outer	4	7.296	3.09e-05	7	cannot tell	common
-gender	Gender unknown	unknown	7	2.902	9.83e-05	14	cannot tell	core
-gender	Gender unknown	bizarre	4	5.692	1.11e-04	8	cannot tell	neither
-gender	Gender unknown	core	4	5.675	1.52e-04	43	spread	common
-gender	Gender unknown	float	8	2.497	2.22e-04	22	cannot tell	core
-gender	Gender unknown	space	6	2.655	9.71e-04	18	cannot tell	core
+egg group	Undiscovered	solid	6	4.099	1.81e-04	8	cannot tell	core
+egg group	Undiscovered	true	10	2.534	2.41e-04	19	cannot tell	core
+egg group	Undiscovered	control	15	2.56	2.97e-04	30	cannot tell	core
+egg group	Undiscovered	land	17	1.96	4.14e-04	31	cannot tell	core
+egg group	Undiscovered	people	32	1.145	5.54e-04	51	spread	core
+egg group	Water 1	water	42	2.073	1.99e-18	258	spread	core
+egg group	Water 1	sea	29	2.738	7.07e-15	134	spread	core
+egg group	Water 1	swim	27	2.984	7.58e-15	134	spread	core
+egg group	Water 1	ocean	20	2.639	4.67e-09	55	spread	core
+egg group	Water 1	fish	12	2.975	9.23e-07	29	cannot tell	core
+egg group	Water 1	swimmer	10	3.607	1.77e-06	32	cannot tell	common
+egg group	Water 1	underwater	8	4.728	1.93e-06	11	cannot tell	neither
+egg group	Water 1	fin	11	3.113	2.06e-06	34	cannot tell	common
+egg group	Water 1	prey	34	1.006	4.23e-06	130	spread	common
+egg group	Water 1	river	12	2.393	1.79e-05	30	cannot tell	core
+egg group	Water 1	surface	16	1.767	4.01e-05	31	cannot tell	core
+egg group	Water 1	flow	11	2.248	1.33e-04	14	cannot tell	core
+egg group	Water 1	food	26	1.017	1.75e-04	74	not spread	core
+egg group	Water 1	dive	8	2.733	1.83e-04	15	cannot tell	common
+egg group	Water 1	bottom	8	2.726	2.51e-04	20	cannot tell	core
+egg group	Water 1	seafloor	7	3.027	3.35e-04	9	cannot tell	neither
+egg group	Water 1	shore	7	2.88	4.46e-04	11	cannot tell	common
+egg group	Water 1	naturally	6	3.317	5.90e-04	7	cannot tell	common
+egg group	Water 1	land	18	1.262	6.71e-04	63	spread	core
+egg group	Water 2	fin	11	4.598	2.67e-11	39	spread	common
+egg group	Water 2	swim	12	2.736	3.99e-08	44	spread	core
+egg group	Water 2	sea	12	2.647	1.15e-07	55	spread	core
+egg group	Water 2	water	14	1.679	6.44e-06	66	spread	core
+egg group	Water 2	nickname	5	3.994	2.91e-05	9	cannot tell	common
+egg group	Water 2	dorsal	4	5.637	1.25e-04	7	cannot tell	neither
+egg group	Water 2	swallow	7	2.435	2.64e-04	15	cannot tell	common
+egg group	Water 3	shell	11	2.896	5.97e-07	74	spread	core
+egg group	Water 3	sea	11	2.232	1.05e-05	64	spread	core
+egg group	Water 3	fossil	6	4.307	1.59e-05	36	cannot tell	common
+egg group	Water 3	regenerate	6	3.971	1.60e-05	21	cannot tell	common
+egg group	Water 3	floor	6	3.7	3.05e-05	10	cannot tell	core
+egg group	Water 3	ancestor	4	7.644	3.33e-05	12	cannot tell	common
+egg group	Water 3	beach	6	3.279	6.38e-05	17	cannot tell	common
+egg group	Water 3	ocean	8	2.47	1.17e-04	20	cannot tell	core
+egg group	Water 3	pincer	4	4.459	4.66e-04	34	cannot tell	cannot tell
+egg group	Water 3	seabed	4	4.43	8.12e-04	6	cannot tell	neither
+egg group	Water 3	restore	5	3.053	9.93e-04	12	cannot tell	core
+gender	Gender known	long	153	2.257	6.54e-04	335	spread	core
+gender	Gender unknown	link	5	5.013	4.47e-05	22	cannot tell	common
+gender	Gender unknown	outer	4	7.278	5.43e-05	7	cannot tell	common
+gender	Gender unknown	bizarre	4	5.674	1.51e-04	8	cannot tell	neither
+gender	Gender unknown	appear	13	1.355	2.33e-04	25	cannot tell	core
+gender	Gender unknown	space	7	2.774	2.93e-04	19	cannot tell	core
+gender	Gender unknown	float	8	2.471	3.58e-04	22	cannot tell	core
+gender	Gender unknown	unknown	6	2.703	7.98e-04	12	cannot tell	core
+gender	Gender unknown	machine	3	5.298	8.65e-04	9	cannot tell	core

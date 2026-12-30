@@ -1,0 +1,23 @@
+characteristic	group	word	units_of_group	log2_MH_ratio	chance	count_in_group_text	L1	everyday_level
+stages nobaby, all	one stage	人間	21	1.852	3.82e-04	33	cannot tell	core
+stages nobaby, all	one stage	理解	9	4.47	4.51e-04	17	cannot tell	core
+stages nobaby, all	three stages	飛行	11	3.964	2.51e-04	16	cannot tell	common
+stages nobaby, all	two stages	直ぐ	43	1.239	4.43e-04	56	spread	core
+stages path, all	one stage	姿	71	1.085	4.42e-05	181	spread	core
+stages path, all	one stage	能力	20	3.063	3.09e-04	28	cannot tell	common
+stages path, all	one stage	伝説	21	4.937	5.24e-04	54	spread	common
+stages path, all	two stages	毒液	10	inf	1.51e-05	20	cannot tell	absent
+stages path, all	two stages	捕らえる	24	2.137	5.29e-04	33	spread	core
+stages then, all	one stage	姿	76	1.165	9.07e-06	189	spread	core
+stages then, all	one stage	能力	21	3.341	6.16e-05	29	cannot tell	common
+stages then, all	three stages	飛行	11	3.755	7.18e-04	16	cannot tell	common
+stages then, all	two stages	毒液	10	inf	2.06e-05	20	cannot tell	absent
+stages then, all	two stages	捕らえる	24	2.053	8.50e-04	33	spread	core
+stages nobaby, ordinary	three stages	飛行	11	4.544	9.84e-05	16	cannot tell	common
+stages nobaby, ordinary	three stages	叩きのめす	10	3.333	4.59e-04	14	cannot tell	cannot tell
+stages nobaby, ordinary	two stages	直ぐ	42	1.21	5.39e-04	53	spread	core
+stages path, ordinary	three stages	飛行	11	4.571	2.39e-04	16	cannot tell	common
+stages path, ordinary	three stages	気持ち	31	1.362	5.47e-04	55	spread	core
+stages path, ordinary	three stages	叩きのめす	10	3.286	8.31e-04	14	cannot tell	cannot tell
+stages path, ordinary	three stages	穏やか	20	1.615	9.14e-04	22	cannot tell	common
+stages then, ordinary	three stages	飛行	11	4.276	3.37e-04	16	cannot tell	common

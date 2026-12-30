@@ -4,7 +4,9 @@ Steps 3, 4 and 5 of the GameCordance method (`drafts/proposed-method.md` in the 
 
 Text is UTF-8, tab-separated, without quoting.
 
-**These are the results of the tenth run (12-29)**, on the second build of step 1 and the thirteenth build of the general corpus (scripts: commit `f4db7e9`). This branch's history holds the seventh run (commit `4290807`), the sixth (commit `dc77e39`), the fifth (commit `d412ddf`) and the fourth (commit `0e700a8`). The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
+**These are the results of the twelfth run (12-30)**, on the second build of step 1 and the thirteenth build of the general corpus (scripts: commit `30c5cd7`). In the eleven runs before it, 356 Pokédex entries (*Scarlet and Violet* 248, *Black 2 and White 2* 82, *Pokopia* 26) and their copies in HOME and TCG Pocket counted under the wrong Pokémon, 754 messages in all: the list they came from had read those games' own numbering as National numbers. The words of the types, egg groups, colours, shapes, habitats and genders in Pokédex entries, and the evolution lines' key words, are therefore to be taken from this run on. The key words per game (4.1) are the same as in the eleventh run; in the lists per kind (4.2) ten words change.
+
+This branch's history holds the eleventh run (commit `a21cfae`), the tenth (commit `bb9beb3`), the ninth (commit `0ccb875`), the eighth (commit `8a0b59c`), the seventh (commit `4290807`), the sixth (commit `dc77e39`), the fifth (commit `d412ddf`) and the fourth (commit `0e700a8`). The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
 
 | File | What it holds |
 |---|---|
@@ -32,6 +34,8 @@ Text is UTF-8, tab-separated, without quoting.
 | `type_words_<lang>`, `egg_group_words_<lang>`, `gender_words_<lang>` (`.tsv` or `.tsv.gz`) | (12-28) the key words of each tag, with the IDs of the entries they rest on. A list is counted by its own tag only; `also_key_for_…` is for comparison |
 | `steps34.json`, `step51-52.json`, `step53-54.json` | the summaries |
 | `check35.json`, `check_rare.json` | the checks (`check35.py`, `check_rare.py`) |
+| `trial_stages/` | (12-30) the method on the Pokédex entries of evolution lines with one, two and three stages (`trial_stages.py` and its two companions): `groupings43_<lang>.tsv` the key words, `variants/` other ways of counting stages, `single/` one Pokémon per line, `checks.json` (luck, amount of text, other characteristics), `tendencies.tsv`, `meanings.tsv`, `evolving.tsv` |
+| `trial_mineral/`, `trial_mineral_nopsychic/` | (12-30) the key words of the genderless Pokémon of the Mineral Egg Group (`trial_mineral.py`), and the same without Psychic-type Pokémon |
 | `SHA256SUMS` | checksums |
 
 A word written with its part of speech (*mine/noun*, *like/verb*) is the ordinary word where the spelling is also a function word; the plain form is the function word.

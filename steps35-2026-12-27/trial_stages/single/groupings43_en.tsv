@@ -1,0 +1,52 @@
+characteristic	group	word	units_of_group	log2_MH_ratio	chance	count_in_group_text	L1	everyday_level
+stages first, all	one stage	form	51	1.323	1.67e-06	127	not spread	core
+stages first, all	one stage	legend	20	3.534	1.82e-06	30	cannot tell	common
+stages first, all	one stage	magazine	20	inf	7.13e-05	20	cannot tell	common
+stages first, all	one stage	legendary	12	3.715	1.53e-04	42	spread	common
+stages first, all	one stage	battle	35	1.142	2.63e-04	71	spread	core
+stages first, all	one stage	guardian	9	inf	4.28e-04	20	cannot tell	core
+stages first, all	one stage	sky	20	1.733	4.55e-04	45	spread	core
+stages first, all	one stage	appear	41	1.003	5.06e-04	59	spread	core
+stages first, all	one stage	true	13	2.225	5.97e-04	21	cannot tell	core
+stages first, all	one stage	expedition	12	inf	7.30e-04	12	cannot tell	common
+stages first, all	three stages	small	24	1.284	6.84e-04	55	spread	core
+stages first, all	two stages	evolve	19	2.615	9.27e-05	39	spread	common
+stages first, all	two stages	liquid	13	3.531	1.64e-04	20	cannot tell	common
+stages first, all	two stages	popular	20	2.072	5.04e-04	27	cannot tell	core
+1v2 first, all	one stage	magazine	20	inf	3.64e-05	20	cannot tell	common
+1v2 first, all	one stage	legend	20	3.306	4.57e-05	30	cannot tell	common
+1v2 first, all	one stage	form	51	1.162	8.08e-05	127	not spread	core
+1v2 first, all	one stage	feather	12	3.509	2.58e-04	31	cannot tell	common
+1v2 first, all	one stage	legendary	12	4.295	2.78e-04	42	spread	common
+1v2 first, all	one stage	battle	35	1.195	4.21e-04	71	spread	core
+1v2 first, all	one stage	paranormal	15	inf	8.38e-04	15	cannot tell	neither
+1v2 first, all	one stage	ability	18	2.112	8.96e-04	28	cannot tell	core
+1v2 first, all	two stages	eat	64	1.596	1.85e-06	135	spread	core
+1v2 first, all	two stages	evolve	19	inf	3.97e-06	39	spread	common
+1v2 first, all	two stages	poison	22	2.545	4.24e-04	62	spread	common
+1v2 first, all	two stages	liquid	13	3.749	7.59e-04	20	cannot tell	common
+1v2 first, all	two stages	spray	11	inf	8.56e-04	17	cannot tell	common
+1v3 first, all	one stage	form	51	1.664	2.15e-05	127	not spread	core
+1v3 first, all	one stage	power	54	1.196	4.79e-04	111	spread	core
+1v3 first, all	three stages	nose	11	inf	3.31e-05	19	cannot tell	common
+1v3 first, all	three stages	eat	34	1.546	1.03e-04	66	spread	core
+1v3 first, all	three stages	small	24	2.012	2.16e-04	55	spread	core
+stages last, all	one stage	legendary	12	5.307	2.21e-05	42	spread	common
+stages last, all	one stage	magazine	20	4.789	7.73e-05	20	cannot tell	common
+stages last, all	one stage	paranormal	15	inf	3.71e-04	15	cannot tell	neither
+stages last, all	one stage	expedition	12	inf	5.86e-04	12	cannot tell	common
+stages last, all	two stages	nose	8	inf	4.56e-04	16	cannot tell	common
+stages last, all	two stages	harden	15	2.673	6.43e-04	29	cannot tell	common
+1v2 last, all	one stage	magazine	20	4.436	3.59e-04	20	cannot tell	common
+1v2 last, all	one stage	legendary	12	4.383	6.71e-04	42	spread	common
+1v2 last, all	two stages	evolve	24	inf	2.08e-05	47	spread	common
+1v2 last, all	two stages	prey	75	1.193	2.47e-05	273	spread	common
+1v2 last, all	two stages	poisonous	18	3.261	6.77e-04	39	cannot tell	common
+1v2 last, all	two stages	arm	34	2.013	7.58e-04	69	spread	core
+1v3 last, all	three stages	evolve	13	inf	1.01e-05	20	cannot tell	common
+1v3 last, all	three stages	opponent	45	1.124	3.93e-05	78	not spread	common
+1v3 last, all	three stages	arm	19	2.232	3.91e-04	57	spread	core
+1v2 last, ordinary	two stages	arm	33	3.873	9.59e-05	68	spread	core
+1v2 last, ordinary	two stages	evolve	23	inf	2.82e-04	45	spread	common
+1v3 last, ordinary	three stages	arm	19	4.1	1.97e-04	57	spread	core
+1v3 last, ordinary	three stages	evolve	13	inf	4.16e-04	20	cannot tell	common

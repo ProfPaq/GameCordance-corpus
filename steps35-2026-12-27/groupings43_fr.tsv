@@ -228,8 +228,8 @@ item category	PP recovery	restaurer	5	5.319	2.76e-08	11	spread	common
 item category	PP recovery	sélectionner	3	6.669	1.60e-05	5	cannot tell	neither
 item category	PP recovery	attaque	4	3.906	4.82e-05	5	cannot tell	core
 item category	Picky healing	aimer	5	7.044	1.61e-08	3	cannot tell	core
-item category	Picky healing	cas	5	7.044	1.61e-08	3	cannot tell	core
 item category	Picky healing	besoin	5	7.044	1.61e-08	3	cannot tell	core
+item category	Picky healing	cas	5	7.044	1.61e-08	3	cannot tell	core
 item category	Picky healing	confus	5	5.459	1.50e-07	4	cannot tell	common
 item category	Picky healing	rendre	5	5.044	3.37e-07	4	cannot tell	core
 item category	Picky healing	goût	5	5.044	3.37e-07	2	cannot tell	core
@@ -241,8 +241,8 @@ item category	Picnic	nappe	19	inf	3.48e-17	12	spread	common
 item category	Picnic	pique	15	inf	2.31e-13	8	spread	neither
 item category	Picnic	pique-nique	16	5.821	9.20e-13	11	spread	neither
 item category	Picnic	tasse	12	5.457	1.72e-09	8	spread	common
-item category	Picnic	exister	9	inf	1.58e-07	6	spread	core
 item category	Picnic	ambiance	9	inf	1.58e-07	6	spread	neither
+item category	Picnic	exister	9	inf	1.58e-07	6	spread	core
 item category	Picnic	orner	10	3.935	1.08e-06	4	spread	common
 item category	Picnic	motif	8	5.413	1.25e-06	5	spread	core
 item category	Picnic	gourde	5	inf	1.81e-05	3	spread	neither
@@ -675,134 +675,144 @@ damage class	status	diminuer	15	2.072	6.78e-04	17	cannot tell	core
 damage class	status	assaillant	7	inf	7.08e-04	6	cannot tell	common
 damage class	status	forcer	9	3.121	7.34e-04	9	cannot tell	core
 damage class	status	soigner	15	1.935	9.04e-04	29	cannot tell	core
-colour	Black	rancune	4	7.679	3.43e-05	15	cannot tell	neither
-colour	Blue	eau	45	1.164	1.04e-07	283	spread	core
-colour	Blue	nager	23	2.029	6.16e-07	88	spread	common
-colour	Blue	mer	25	1.483	2.13e-05	87	spread	core
-colour	Blue	balle	9	3.193	8.76e-05	15	cannot tell	core
-colour	Blue	océan	15	1.871	1.65e-04	42	spread	core
-colour	Blue	aileron	5	inf	2.71e-04	6	cannot tell	neither
-colour	Blue	jet	8	2.903	6.42e-04	24	cannot tell	common
-colour	Brown	ossement	4	inf	3.71e-04	9	cannot tell	neither
-colour	Gray	acier	15	1.877	2.90e-05	54	spread	common
-colour	Gray	armure	8	2.474	2.81e-04	22	cannot tell	common
-colour	Gray	recouvrir	15	1.438	6.24e-04	26	cannot tell	core
-colour	Gray	pression	7	2.852	9.01e-04	22	cannot tell	common
-colour	Green	plante	16	2.696	3.53e-07	33	spread	core
-colour	Green	feuille	17	2.299	7.88e-07	91	spread	core
-colour	Green	liane	7	4.256	1.50e-05	26	cannot tell	neither
-colour	Green	dégager	16	1.947	2.49e-05	31	cannot tell	common
-colour	Green	bourgeon	7	3.573	4.49e-05	28	cannot tell	neither
-colour	Green	fleur	11	2.487	8.21e-05	84	spread	core
-colour	Green	photosynthèse	5	4.007	5.98e-04	12	cannot tell	neither
-colour	Green	soleil	17	1.381	6.38e-04	62	spread	core
-colour	Green	odeur	13	1.677	7.67e-04	27	cannot tell	common
-colour	Green	parfum	11	1.827	8.88e-04	53	spread	common
-colour	Pink	rose	8	5.179	1.26e-07	15	cannot tell	core
-colour	Pink	doux	11	1.923	2.90e-04	30	cannot tell	core
-colour	Pink	sentiment	6	3.316	3.21e-04	8	cannot tell	core
-colour	Pink	serrer	5	3.221	4.13e-04	8	cannot tell	core
-colour	Pink	beauté	6	2.756	6.49e-04	11	cannot tell	core
-colour	Purple	nocturne	10	2.42	1.61e-04	17	cannot tell	core
-colour	Purple	victime	12	1.968	2.02e-04	26	cannot tell	core
+colour	Black	rancune	4	7.687	2.46e-05	15	cannot tell	neither
+colour	Black	messager	3	5.295	4.93e-04	3	cannot tell	common
+colour	Blue	eau	46	1.208	2.63e-08	285	spread	core
+colour	Blue	nager	23	2.064	4.61e-07	88	spread	common
+colour	Blue	mer	26	1.62	3.79e-06	89	spread	core
+colour	Blue	océan	15	1.902	1.30e-04	42	spread	core
+colour	Blue	aileron	5	inf	2.52e-04	6	cannot tell	neither
+colour	Blue	ultrason	7	3.299	3.54e-04	15	cannot tell	neither
+colour	Blue	balle	8	2.831	5.14e-04	14	cannot tell	core
+colour	Blue	jet	8	2.845	5.53e-04	24	cannot tell	common
+colour	Blue	cristal	9	2.388	8.71e-04	28	cannot tell	common
+colour	Brown	ossement	4	inf	5.44e-04	9	cannot tell	neither
+colour	Gray	acier	16	1.996	6.67e-06	55	spread	common
+colour	Gray	armure	8	2.838	9.83e-05	22	cannot tell	common
+colour	Green	plante	16	2.757	1.93e-07	33	spread	core
+colour	Green	feuille	17	2.302	1.42e-06	91	spread	core
+colour	Green	liane	7	4.165	2.52e-05	26	cannot tell	neither
+colour	Green	dégager	16	1.96	2.64e-05	31	cannot tell	common
+colour	Green	soleil	19	1.667	3.25e-05	64	spread	core
+colour	Green	bourgeon	7	3.589	4.12e-05	28	cannot tell	neither
+colour	Green	fleur	11	2.53	7.91e-05	84	spread	core
+colour	Green	parfum	11	1.948	5.73e-04	53	spread	common
+colour	Green	photosynthèse	5	3.737	8.57e-04	12	cannot tell	neither
+colour	Green	nutriment	10	1.988	9.45e-04	21	cannot tell	neither
+colour	Pink	rose	8	5.338	7.06e-08	15	cannot tell	core
+colour	Pink	sentiment	6	3.32	3.10e-04	8	cannot tell	core
+colour	Pink	beauté	6	2.743	5.35e-04	11	cannot tell	core
+colour	Pink	clair	6	2.711	8.50e-04	12	cannot tell	core
+colour	Pink	serrer	5	2.933	9.19e-04	8	cannot tell	core
+colour	Purple	nocturne	10	2.422	1.17e-04	17	cannot tell	core
+colour	Purple	victime	12	2.048	1.38e-04	26	cannot tell	core
+colour	Purple	poison	12	1.922	2.02e-04	44	spread	common
+colour	Purple	dent	7	2.537	6.47e-04	11	cannot tell	common
 colour	Purple	germe	3	inf	6.96e-04	4	cannot tell	common
-colour	Purple	poison	11	1.767	9.28e-04	43	spread	common
-colour	Red	feu	16	2.259	9.26e-07	73	spread	core
-colour	Red	flamme	14	2.469	1.32e-06	135	spread	common
-colour	Red	chaleur	14	2.137	2.14e-05	34	spread	common
-colour	Red	cracher	14	1.932	5.45e-05	49	spread	neither
-colour	Red	enflammer	8	2.907	6.25e-05	20	cannot tell	common
-colour	Red	brûler	10	2.316	7.59e-05	35	spread	core
-colour	Red	celsius	12	2.088	8.55e-05	48	spread	neither
-colour	Red	ardent	7	2.933	1.50e-04	17	cannot tell	common
-colour	Red	exciter	6	3.346	1.65e-04	6	cannot tell	common
-colour	Red	carboniser	4	5.658	2.68e-04	9	cannot tell	neither
-colour	Red	température	15	1.493	4.50e-04	51	spread	common
-colour	White	glacial	6	3.088	9.73e-04	9	cannot tell	common
-colour	Yellow	électricité	17	2.087	7.70e-06	147	spread	common
-colour	Yellow	électrique	14	1.977	9.14e-05	58	spread	common
-colour	Yellow	étincelle	6	3.52	2.31e-04	29	cannot tell	common
-colour	Yellow	stocker	10	2.117	4.40e-04	30	cannot tell	neither
-colour	Yellow	foudre	8	2.561	6.05e-04	38	spread	common
-colour	Yellow	produire	20	1.153	9.71e-04	33	cannot tell	core
-shape	Armor	pince	7	4.17	2.75e-06	71	spread	neither
-shape	Armor	sécréter	10	2.71	6.59e-06	22	cannot tell	neither
-shape	Armor	repousser	11	2.549	8.32e-06	25	cannot tell	core
-shape	Armor	fil	8	3.112	1.40e-05	36	spread	core
-shape	Armor	creuser	9	2.472	6.51e-05	25	cannot tell	core
-shape	Armor	servir	17	1.187	4.45e-04	25	cannot tell	core
-shape	Armor	mandibule	4	4.35	5.62e-04	13	cannot tell	neither
-shape	Armor	prospérer	3	inf	6.96e-04	4	cannot tell	common
-shape	Armor	dos	10	1.698	8.75e-04	35	spread	core
+colour	Red	flamme	16	2.747	5.30e-08	138	spread	common
+colour	Red	celsius	14	2.417	2.87e-06	50	spread	neither
+colour	Red	feu	15	2.115	7.16e-06	73	spread	core
+colour	Red	chaleur	14	2.119	2.24e-05	34	spread	common
+colour	Red	cracher	14	1.9	5.62e-05	49	spread	neither
+colour	Red	brûler	10	2.367	7.36e-05	35	spread	core
+colour	Red	enflammer	8	2.893	8.67e-05	20	cannot tell	common
+colour	Red	exciter	6	3.341	1.76e-04	6	cannot tell	common
+colour	Red	ardent	7	2.948	1.86e-04	17	cannot tell	common
+colour	Red	carboniser	4	5.658	2.47e-04	9	cannot tell	neither
+colour	Red	température	14	1.512	6.25e-04	51	spread	common
+colour	Red	veine	4	4.227	6.48e-04	8	cannot tell	common
+colour	White	neige	7	3.154	3.19e-04	38	spread	common
+colour	White	glace	9	2.171	8.11e-04	35	spread	core
+colour	White	glacial	6	3.061	9.15e-04	9	cannot tell	common
+colour	Yellow	électricité	17	2.106	6.32e-06	150	spread	common
+colour	Yellow	foudre	9	3.117	3.11e-05	39	spread	common
+colour	Yellow	électrique	14	2.103	5.05e-05	59	spread	common
+colour	Yellow	étincelle	6	3.516	2.03e-04	29	cannot tell	common
+colour	Yellow	orage	6	3.451	3.51e-04	18	cannot tell	common
+colour	Yellow	stocker	10	2.139	4.76e-04	30	cannot tell	neither
+colour	Yellow	éclair	9	2.18	6.85e-04	25	cannot tell	common
+colour	Yellow	produire	20	1.206	7.51e-04	34	cannot tell	core
+shape	Armor	pince	8	5.213	4.60e-08	72	spread	neither
+shape	Armor	repousser	11	2.859	4.78e-06	25	cannot tell	core
+shape	Armor	sécréter	10	2.519	2.07e-05	22	cannot tell	neither
+shape	Armor	fil	7	2.791	2.84e-04	36	spread	core
+shape	Armor	creuser	8	2.227	4.52e-04	24	cannot tell	core
+shape	Armor	prospérer	3	inf	4.64e-04	4	cannot tell	common
+shape	Armor	mandibule	4	5.066	4.87e-04	13	cannot tell	neither
 shape	Arms	trépasser	3	inf	9.11e-05	4	cannot tell	neither
-shape	Arms	âme	8	2.491	1.46e-04	38	not spread	core
-shape	Arms	au-delà	4	4.914	1.49e-04	10	cannot tell	common
+shape	Arms	âme	8	2.516	1.16e-04	38	not spread	core
 shape	Arms	dimension	4	4.728	1.54e-04	10	cannot tell	common
-shape	Arms	raconter	15	1.222	8.66e-04	20	cannot tell	core
-shape	Ball	soudainement	5	4.288	1.43e-04	7	cannot tell	common
-shape	Blob	ancrer	3	inf	8.70e-05	7	cannot tell	common
-shape	Bug wings	aile	13	3.001	8.08e-10	110	spread	core
-shape	Bug wings	écaille	6	4.408	2.68e-06	22	cannot tell	neither
-shape	Bug wings	nectar	5	4.755	5.25e-06	18	cannot tell	neither
-shape	Bug wings	battre	12	1.932	5.92e-06	33	spread	core
-shape	Bug wings	récolter	4	4.17	1.01e-04	8	cannot tell	common
-shape	Bug wings	voler	10	1.739	2.65e-04	53	spread	core
-shape	Bug wings	nuée	3	5.011	4.13e-04	5	cannot tell	neither
-shape	Bug wings	empoisonner	5	2.913	8.05e-04	15	cannot tell	common
+shape	Arms	au-delà	4	4.721	1.55e-04	10	cannot tell	common
+shape	Arms	confondre	4	3.8	8.95e-04	6	cannot tell	core
+shape	Ball	carapace	8	2.409	4.14e-04	32	spread	neither
+shape	Blob	ancrer	3	inf	9.28e-05	7	cannot tell	common
+shape	Bug wings	aile	13	2.987	7.35e-10	110	spread	core
+shape	Bug wings	battre	12	1.969	4.33e-06	33	spread	core
+shape	Bug wings	écaille	6	4.309	4.60e-06	22	cannot tell	neither
+shape	Bug wings	nectar	5	4.898	5.50e-06	18	cannot tell	neither
+shape	Bug wings	récolter	4	4.163	1.17e-04	8	cannot tell	common
+shape	Bug wings	voler	10	1.708	2.80e-04	53	spread	core
+shape	Bug wings	nuée	3	5.002	5.49e-04	5	cannot tell	neither
 shape	Fish	banc	10	6.173	1.65e-12	25	cannot tell	common
-shape	Fish	océan	14	4.444	1.80e-12	25	cannot tell	core
-shape	Fish	nageoire	10	5.162	2.01e-10	43	spread	neither
-shape	Fish	nager	15	2.845	1.66e-09	46	spread	common
-shape	Fish	mer	16	2.346	5.74e-08	69	spread	core
-shape	Fish	eau	21	1.589	6.56e-08	115	spread	core
-shape	Fish	prédateur	9	2.82	1.06e-05	12	cannot tell	neither
-shape	Fish	proie	19	1.25	2.91e-05	68	spread	common
+shape	Fish	océan	14	4.442	2.18e-12	25	cannot tell	core
+shape	Fish	nager	17	3.205	3.54e-12	48	spread	common
+shape	Fish	nageoire	11	5.522	5.78e-12	44	spread	neither
+shape	Fish	mer	18	2.558	4.78e-10	72	spread	core
+shape	Fish	eau	22	1.649	7.44e-09	117	spread	core
+shape	Fish	proie	20	1.345	5.94e-06	71	spread	common
+shape	Fish	prédateur	9	2.729	1.47e-05	12	cannot tell	neither
 shape	Fish	rivière	7	2.908	8.28e-05	27	cannot tell	core
 shape	Fish	caudal	3	5.286	3.63e-04	12	cannot tell	cannot tell
-shape	Fish	dévorer	7	2.516	3.79e-04	7	cannot tell	common
+shape	Fish	dévorer	7	2.512	4.08e-04	7	cannot tell	common
 shape	Fish	fleuve	4	3.984	4.24e-04	7	cannot tell	common
-shape	Heads	combiner	3	inf	1.22e-05	4	cannot tell	common
-shape	Heads	magnétique	3	5.719	3.59e-04	17	cannot tell	common
-shape	Heads	trois	5	2.829	7.91e-04	25	cannot tell	core
-shape	Heads	former	6	2.308	9.26e-04	12	cannot tell	core
-shape	Humanoid	doigt	11	2.974	3.28e-05	25	cannot tell	common
-shape	Humanoid	entraîner	17	1.75	7.46e-05	40	spread	core
-shape	Humanoid	bras	23	1.344	1.46e-04	80	spread	core
-shape	Humanoid	main	17	1.538	2.73e-04	34	spread	core
-shape	Legs	immobile	6	3.259	1.27e-04	9	cannot tell	common
-shape	Quadruped	troupeau	10	inf	9.41e-08	18	cannot tell	common
-shape	Quadruped	charge	12	3.416	1.93e-06	20	cannot tell	core
-shape	Quadruped	apprivoiser	9	3.845	4.35e-06	12	cannot tell	neither
-shape	Quadruped	meute	8	3.348	5.26e-05	29	cannot tell	common
-shape	Quadruped	crinière	7	5.519	5.31e-05	42	spread	neither
-shape	Quadruped	frotter	14	2.177	6.78e-05	21	cannot tell	common
-shape	Quadruped	adorable	7	4.022	1.09e-04	13	cannot tell	neither
+shape	Fish	fond	9	1.877	5.96e-04	25	cannot tell	core
+shape	Fish	nœud	4	3.859	6.36e-04	14	cannot tell	common
+shape	Fish	gober	5	3.103	8.66e-04	6	cannot tell	neither
+shape	Heads	combiner	3	inf	2.45e-05	4	cannot tell	common
+shape	Heads	distinct	3	inf	4.81e-05	3	cannot tell	common
+shape	Heads	former	7	2.487	1.14e-04	13	cannot tell	core
+shape	Heads	magnétique	3	5.304	5.24e-04	17	cannot tell	common
+shape	Heads	trois	5	2.829	7.96e-04	25	cannot tell	core
+shape	Humanoid	doigt	12	3.135	4.32e-06	26	cannot tell	common
+shape	Humanoid	entraîner	17	1.721	9.76e-05	40	spread	core
+shape	Humanoid	bras	23	1.344	1.53e-04	80	spread	core
+shape	Humanoid	main	17	1.614	1.65e-04	34	spread	core
+shape	Legs	immobile	6	3.322	1.56e-04	9	cannot tell	common
+shape	Quadruped	troupeau	10	inf	1.08e-07	18	cannot tell	common
+shape	Quadruped	charge	12	3.4	2.72e-06	20	cannot tell	core
+shape	Quadruped	apprivoiser	9	3.944	4.06e-06	12	cannot tell	neither
+shape	Quadruped	frotter	14	2.583	1.36e-05	22	cannot tell	common
+shape	Quadruped	fourrure	17	1.962	3.31e-05	62	spread	common
+shape	Quadruped	meute	8	3.315	5.17e-05	29	cannot tell	common
+shape	Quadruped	pelage	14	2.267	6.78e-05	32	cannot tell	neither
+shape	Quadruped	crinière	7	5.496	7.32e-05	42	spread	neither
+shape	Quadruped	mordre	14	2.098	9.88e-05	38	spread	common
+shape	Quadruped	adorable	7	4.027	9.99e-05	13	cannot tell	neither
 shape	Quadruped	sabot	6	inf	1.40e-04	13	cannot tell	common
-shape	Quadruped	prudent	7	4.322	1.53e-04	11	cannot tell	common
-shape	Quadruped	fourrure	16	1.813	1.53e-04	61	spread	common
-shape	Quadruped	pelage	15	1.936	1.86e-04	32	cannot tell	neither
-shape	Quadruped	dresser	12	2.146	2.48e-04	25	cannot tell	core
-shape	Quadruped	poil	16	1.726	4.43e-04	56	spread	common
-shape	Quadruped	statique	7	3.95	4.94e-04	24	cannot tell	neither
-shape	Quadruped	mordre	13	1.812	5.12e-04	37	spread	common
-shape	Tentacles	tentacule	7	5.923	2.14e-08	55	spread	neither
-shape	Tentacles	enserrer	5	4.13	2.57e-05	8	cannot tell	neither
-shape	Tentacles	marin	6	3.047	9.76e-05	8	cannot tell	core
-shape	Tentacles	rocheux	4	3.547	7.01e-04	4	cannot tell	common
-shape	Upright	son/noun	17	1.634	2.85e-04	31	cannot tell	core
-shape	Upright	assommer	8	2.968	6.04e-04	13	cannot tell	common
-shape	Wings	aile	28	2.921	8.83e-16	160	spread	core
-shape	Wings	plume	16	4.624	2.44e-13	52	spread	core
-shape	Wings	voler	31	2.044	2.51e-12	125	spread	core
-shape	Wings	vol	14	3.746	8.06e-10	18	cannot tell	core
-shape	Wings	serre	7	6.11	8.08e-08	19	cannot tell	common
-shape	Wings	bec	11	3.204	5.55e-07	60	spread	common
-shape	Wings	ciel	17	2.218	6.95e-07	51	spread	core
-shape	Wings	planer	9	3.917	3.39e-06	27	cannot tell	common
-shape	Wings	plumage	5	4.397	7.43e-05	10	cannot tell	neither
-shape	Wings	volée	6	4.018	8.82e-05	15	cannot tell	common
-shape	Wings	survoler	6	3.644	2.07e-04	11	cannot tell	neither
-shape	Wings	cri	11	1.712	8.39e-04	15	cannot tell	common
+shape	Quadruped	prudent	7	4.317	1.51e-04	11	cannot tell	common
+shape	Quadruped	dresser	12	2.153	2.23e-04	25	cannot tell	core
+shape	Quadruped	doux	20	1.572	2.25e-04	29	cannot tell	core
+shape	Quadruped	dos	25	1.179	5.45e-04	97	spread	core
+shape	Squiggle	dessécher	5	3.852	1.64e-04	6	cannot tell	neither
+shape	Tentacles	tentacule	8	6.365	1.28e-09	56	spread	neither
+shape	Tentacles	enserrer	6	4.377	1.51e-06	9	cannot tell	neither
+shape	Tentacles	marin	6	2.973	1.07e-04	8	cannot tell	core
+shape	Upright	son/noun	17	1.652	3.05e-04	31	cannot tell	core
+shape	Upright	assommer	8	2.993	5.92e-04	13	cannot tell	common
+shape	Wings	plume	19	5.345	2.52e-17	56	spread	core
+shape	Wings	aile	29	2.957	2.29e-16	162	spread	core
+shape	Wings	voler	32	2.157	1.12e-13	126	spread	core
+shape	Wings	vol	14	3.606	2.36e-09	18	cannot tell	core
+shape	Wings	bec	12	3.521	3.81e-08	61	spread	common
+shape	Wings	serre	7	6.094	1.70e-07	19	cannot tell	common
+shape	Wings	planer	10	4.14	2.75e-07	28	cannot tell	common
+shape	Wings	ciel	16	2.125	3.86e-06	51	spread	core
+shape	Wings	volée	7	4.808	6.32e-06	17	cannot tell	common
+shape	Wings	plumage	5	5.976	1.23e-05	12	cannot tell	neither
+shape	Wings	nid	16	1.692	5.75e-05	40	spread	common
+shape	Wings	survoler	6	3.791	1.44e-04	11	cannot tell	neither
+shape	Wings	altitude	5	4.102	4.27e-04	10	cannot tell	common
+shape	Wings	oiseau	10	2.072	4.29e-04	42	spread	core
 habitat	cave	caverne	5	5.539	6.78e-06	11	cannot tell	neither
 habitat	cave	ténèbres	4	inf	7.89e-05	7	cannot tell	common
 habitat	cave	obscurité	5	3.524	2.07e-04	10	cannot tell	common
@@ -823,7 +833,7 @@ habitat	mountain	cratère	5	5.48	2.08e-04	12	cannot tell	neither
 habitat	rare	choisir	5	inf	2.15e-04	6	cannot tell	core
 habitat	rough terrain	haut	8	2.004	6.18e-04	18	cannot tell	core
 habitat	rough terrain	sien	3	inf	7.50e-04	6	cannot tell	common
-habitat	sea	mer	21	3.498	1.18e-16	121	not spread	core
+habitat	sea	mer	21	3.59	3.95e-17	121	not spread	core
 habitat	sea	marin	13	6.15	2.46e-11	28	cannot tell	core
 habitat	sea	océan	12	5.33	1.06e-09	30	cannot tell	core
 habitat	sea	nager	15	3.054	4.20e-09	62	spread	common
@@ -848,188 +858,203 @@ habitat	water's edge	lac	7	3.858	5.53e-05	28	spread	core
 habitat	water's edge	aquatique	6	4.059	1.63e-04	10	cannot tell	common
 habitat	water's edge	fond	12	1.661	2.17e-04	31	spread	core
 habitat	water's edge	ferme	7	3.08	3.48e-04	25	cannot tell	core
-egg group	Amorphous	malédiction	6	5.059	3.52e-06	15	cannot tell	common
-egg group	Amorphous	âme	10	2.617	1.72e-05	53	not spread	core
-egg group	Amorphous	maudire	6	3.769	3.00e-05	8	cannot tell	common
-egg group	Amorphous	naître	11	2.184	3.62e-05	29	cannot tell	core
-egg group	Amorphous	composer	11	2.127	5.34e-05	25	cannot tell	core
-egg group	Amorphous	errer	8	2.804	8.02e-05	15	cannot tell	common
-egg group	Amorphous	vital	8	2.768	1.08e-04	22	cannot tell	common
+egg group	Amorphous	malédiction	6	4.902	4.42e-06	15	cannot tell	common
+egg group	Amorphous	vital	9	3.06	9.69e-06	24	cannot tell	common
+egg group	Amorphous	errer	9	2.909	1.81e-05	16	cannot tell	common
+egg group	Amorphous	âme	10	2.544	3.29e-05	53	not spread	core
+egg group	Amorphous	naître	11	2.157	5.53e-05	29	cannot tell	core
+egg group	Amorphous	maudire	6	3.62	5.96e-05	8	cannot tell	common
+egg group	Amorphous	aspirer	10	2.34	8.16e-05	33	cannot tell	common
+egg group	Amorphous	composer	11	2.035	1.03e-04	24	cannot tell	core
 egg group	Amorphous	trépasser	3	inf	3.88e-04	4	cannot tell	neither
-egg group	Amorphous	enfant	9	2.006	6.10e-04	35	cannot tell	core
-egg group	Amorphous	aspirer	9	2.056	6.24e-04	31	cannot tell	common
-egg group	Amorphous	emprisonner	4	4.052	8.60e-04	5	cannot tell	common
-egg group	Amorphous	errant	3	6.219	9.85e-04	6	cannot tell	common
-egg group	Bug	mandibule	6	inf	2.53e-07	19	cannot tell	neither
-egg group	Bug	fil	11	3.115	4.78e-07	45	spread	core
-egg group	Bug	récolter	7	4.03	3.65e-06	18	cannot tell	common
-egg group	Bug	abdomen	7	4.183	4.86e-06	12	cannot tell	neither
-egg group	Bug	sécréter	13	2.313	5.63e-06	27	cannot tell	neither
-egg group	Bug	servir	26	1.044	2.78e-05	45	spread	core
-egg group	Bug	miel	6	3.888	4.61e-05	11	cannot tell	common
-egg group	Bug	soie	5	5.112	7.09e-05	29	spread	common
-egg group	Bug	arbre	16	1.585	7.17e-05	71	spread	core
-egg group	Bug	voler	19	1.367	7.19e-05	57	spread	core
-egg group	Bug	antenne	8	2.876	9.71e-05	36	spread	common
-egg group	Bug	sève	5	4.609	1.02e-04	16	cannot tell	neither
-egg group	Bug	carapace	11	2.074	1.26e-04	57	spread	neither
-egg group	Bug	nectar	5	4.141	1.48e-04	32	not spread	neither
-egg group	Bug	essaim	4	5.637	1.54e-04	7	cannot tell	neither
-egg group	Bug	défendre	12	1.812	2.28e-04	15	cannot tell	core
-egg group	Bug	aile	14	1.596	3.08e-04	109	spread	core
-egg group	Bug	empoisonner	9	2.236	3.11e-04	43	spread	common
-egg group	Bug	patte	16	1.339	3.78e-04	40	spread	common
-egg group	Bug	préparer	9	2.105	5.16e-04	16	cannot tell	core
-egg group	Bug	patiemment	6	3.046	5.56e-04	15	cannot tell	neither
-egg group	Bug	cocon	4	4.3	5.78e-04	18	cannot tell	neither
-egg group	Bug	nid	13	1.514	7.38e-04	24	cannot tell	common
-egg group	Bug	poudre	6	2.899	8.39e-04	23	cannot tell	common
-egg group	Bug	écaille	6	2.97	8.56e-04	22	cannot tell	neither
-egg group	Dragon	asperger	5	4.2	3.34e-04	7	cannot tell	common
-egg group	Dragon	grotte	7	2.598	6.17e-04	18	cannot tell	common
-egg group	Dragon	caverne	6	2.88	7.79e-04	7	cannot tell	neither
-egg group	Fairy	capter	7	2.833	2.85e-04	8	cannot tell	common
-egg group	Field	poil	24	2.399	3.83e-07	78	spread	common
-egg group	Field	fourrure	23	2.495	4.79e-07	83	spread	common
-egg group	Field	pelage	20	2.865	6.39e-07	42	not spread	neither
-egg group	Field	queue	44	1.323	1.26e-06	301	spread	common
-egg group	Field	dresser	16	2.625	9.67e-06	34	spread	core
-egg group	Field	apprivoiser	10	4.611	1.29e-05	13	cannot tell	neither
-egg group	Field	crinière	8	inf	2.04e-05	43	spread	neither
-egg group	Field	baie	21	1.842	3.41e-05	44	spread	common
-egg group	Field	hérisser	10	4.155	3.80e-05	25	cannot tell	neither
-egg group	Field	prudent	8	4.672	1.91e-04	13	cannot tell	common
-egg group	Field	enflammer	12	2.413	5.49e-04	29	cannot tell	common
-egg group	Field	adorable	7	3.58	5.87e-04	13	cannot tell	neither
-egg group	Field	courir	21	1.427	6.94e-04	60	spread	core
-egg group	Field	troupeau	8	3.59	8.59e-04	14	cannot tell	common
-egg group	Field	meute	9	2.943	8.60e-04	32	cannot tell	common
-egg group	Field	peur	16	1.673	9.64e-04	29	cannot tell	core
-egg group	Flying	aile	22	2.757	2.08e-12	142	spread	core
-egg group	Flying	plume	12	4.354	4.99e-10	42	not spread	core
-egg group	Flying	voler	23	1.986	1.84e-09	121	spread	core
-egg group	Flying	vol	12	3.442	3.44e-08	16	cannot tell	core
-egg group	Flying	bec	11	3.279	1.96e-07	60	spread	common
-egg group	Flying	serre	6	4.878	7.31e-06	16	cannot tell	common
-egg group	Flying	ciel	13	2.184	2.12e-05	38	spread	core
-egg group	Flying	plumage	5	4.796	3.27e-05	10	cannot tell	neither
-egg group	Flying	planer	7	3.301	1.03e-04	18	cannot tell	common
-egg group	Flying	volée	5	3.943	2.53e-04	14	cannot tell	common
-egg group	Flying	vite	12	1.663	3.64e-04	22	cannot tell	core
-egg group	Flying	survoler	5	3.837	4.43e-04	9	cannot tell	neither
-egg group	Flying	gracieux	5	3.55	5.11e-04	6	cannot tell	common
-egg group	Flying	picorer	5	3.395	6.90e-04	6	cannot tell	neither
-egg group	Grass	fleur	13	3.401	1.17e-08	88	spread	core
-egg group	Grass	nutriment	13	3.147	3.92e-08	44	spread	neither
-egg group	Grass	bourgeon	9	4.533	3.93e-08	31	cannot tell	neither
-egg group	Grass	feuille	15	2.742	4.48e-08	79	spread	core
-egg group	Grass	parfum	13	3.108	5.82e-08	58	spread	common
-egg group	Grass	plante	14	2.791	6.06e-08	24	cannot tell	core
-egg group	Grass	pétale	9	4.392	1.61e-07	41	spread	neither
-egg group	Grass	spore	6	inf	4.75e-07	47	spread	neither
-egg group	Grass	liane	7	4.845	1.48e-06	51	spread	neither
-egg group	Grass	répandre	13	2.61	1.50e-06	24	cannot tell	core
-egg group	Grass	dégager	14	2.164	5.62e-06	29	cannot tell	common
-egg group	Grass	odeur	13	2.202	6.44e-06	38	spread	common
-egg group	Grass	graine	6	4.141	1.38e-05	29	cannot tell	common
-egg group	Grass	immobile	11	2.466	1.88e-05	18	cannot tell	common
-egg group	Grass	faner	6	5.005	1.94e-05	9	cannot tell	neither
-egg group	Grass	soleil	16	1.687	2.72e-05	83	spread	core
-egg group	Grass	attirer	14	1.83	3.01e-05	52	spread	core
-egg group	Grass	flétrir	5	5.106	3.77e-05	7	cannot tell	neither
-egg group	Grass	sucré	9	2.569	5.07e-05	21	cannot tell	common
-egg group	Grass	pollen	6	3.519	8.11e-05	27	cannot tell	neither
-egg group	Grass	humide	6	3.605	1.25e-04	19	cannot tell	common
-egg group	Grass	senteur	3	inf	2.33e-04	3	cannot tell	neither
-egg group	Grass	refermer	5	3.773	2.81e-04	5	cannot tell	common
-egg group	Grass	éclore	8	2.578	2.84e-04	19	cannot tell	neither
-egg group	Grass	absorber	15	1.459	3.23e-04	39	spread	common
-egg group	Grass	forêt	13	1.638	3.41e-04	56	spread	core
-egg group	Grass	racine	6	2.934	4.35e-04	22	cannot tell	core
-egg group	Human-Like	entraîner	14	2.093	1.63e-06	47	spread	core
-egg group	Human-Like	donner	23	1.178	4.79e-06	47	spread	core
-egg group	Human-Like	poing	10	2.479	4.99e-05	36	spread	common
-egg group	Human-Like	main	12	1.851	1.65e-04	26	cannot tell	core
+egg group	Amorphous	enfant	9	2.144	3.92e-04	35	cannot tell	core
+egg group	Amorphous	pénombre	4	3.943	6.99e-04	3	cannot tell	neither
+egg group	Amorphous	décharge	7	2.228	7.37e-04	19	cannot tell	common
+egg group	Amorphous	errant	3	inf	7.76e-04	6	cannot tell	common
+egg group	Bug	mandibule	6	inf	4.34e-07	19	cannot tell	neither
+egg group	Bug	fil	10	2.922	4.82e-06	45	spread	core
+egg group	Bug	sécréter	13	2.317	7.86e-06	27	cannot tell	neither
+egg group	Bug	récolter	7	3.937	9.34e-06	18	cannot tell	common
+egg group	Bug	abdomen	7	3.946	1.78e-05	12	cannot tell	neither
+egg group	Bug	soie	5	5.591	4.50e-05	29	spread	common
+egg group	Bug	arbre	16	1.594	5.72e-05	71	spread	core
+egg group	Bug	antenne	8	2.899	7.85e-05	36	spread	common
+egg group	Bug	carapace	11	2.153	8.03e-05	57	spread	neither
+egg group	Bug	miel	6	3.783	9.47e-05	11	cannot tell	common
+egg group	Bug	voler	19	1.32	1.04e-04	57	spread	core
+egg group	Bug	sève	5	4.597	1.28e-04	16	cannot tell	neither
+egg group	Bug	nectar	5	4.106	2.13e-04	32	not spread	neither
+egg group	Bug	aile	14	1.604	3.10e-04	109	spread	core
+egg group	Bug	essaim	4	5.6	3.16e-04	7	cannot tell	neither
+egg group	Bug	préparer	9	2.162	3.68e-04	16	cannot tell	core
+egg group	Bug	empoisonner	9	2.188	4.42e-04	43	spread	common
+egg group	Bug	défendre	12	1.718	4.51e-04	15	cannot tell	core
+egg group	Bug	patiemment	6	3.005	6.19e-04	15	cannot tell	neither
+egg group	Bug	cocon	4	4.293	6.37e-04	18	cannot tell	neither
+egg group	Bug	écaille	6	3.121	6.98e-04	22	cannot tell	neither
+egg group	Bug	poudre	6	2.965	7.77e-04	23	cannot tell	common
+egg group	Bug	patte	16	1.251	8.85e-04	41	spread	common
+egg group	Dragon	asperger	5	4.597	1.47e-04	7	cannot tell	common
+egg group	Dragon	grotte	7	2.637	7.26e-04	18	cannot tell	common
+egg group	Dragon	cracher	10	1.788	7.48e-04	35	cannot tell	neither
+egg group	Dragon	métal	8	2.067	8.37e-04	14	cannot tell	common
+egg group	Dragon	caverne	6	2.807	9.73e-04	7	cannot tell	neither
+egg group	Dragon	colère	11	1.652	9.77e-04	16	cannot tell	common
+egg group	Fairy	capter	7	2.761	4.26e-04	8	cannot tell	common
+egg group	Field	fourrure	24	2.836	1.75e-08	84	spread	common
+egg group	Field	pelage	20	3.117	1.09e-07	42	not spread	neither
+egg group	Field	queue	45	1.436	1.43e-07	305	spread	common
+egg group	Field	poil	24	2.378	2.46e-07	78	spread	common
+egg group	Field	dresser	16	2.635	1.35e-05	34	spread	core
+egg group	Field	apprivoiser	10	4.363	1.59e-05	13	cannot tell	neither
+egg group	Field	crinière	8	inf	2.03e-05	43	spread	neither
+egg group	Field	hérisser	10	4.204	4.74e-05	25	cannot tell	neither
+egg group	Field	baie	20	1.677	1.83e-04	43	spread	common
+egg group	Field	prudent	8	4.649	2.47e-04	13	cannot tell	common
+egg group	Field	troupeau	8	3.696	4.83e-04	14	cannot tell	common
+egg group	Field	adorable	7	3.59	5.04e-04	13	cannot tell	neither
+egg group	Field	courir	21	1.376	7.30e-04	59	spread	core
+egg group	Field	enflammer	12	2.354	7.65e-04	29	cannot tell	common
+egg group	Field	menaçant	7	3.834	8.17e-04	8	cannot tell	common
+egg group	Flying	plume	15	5.074	2.92e-14	46	not spread	core
+egg group	Flying	aile	23	2.869	1.74e-13	144	spread	core
+egg group	Flying	voler	25	2.148	1.72e-11	123	spread	core
+egg group	Flying	bec	12	3.52	9.97e-09	61	spread	common
+egg group	Flying	vol	12	3.31	7.35e-08	16	cannot tell	core
+egg group	Flying	planer	8	3.592	8.63e-06	19	cannot tell	common
+egg group	Flying	plumage	5	5.948	1.35e-05	12	cannot tell	neither
+egg group	Flying	serre	6	4.489	1.40e-05	16	cannot tell	common
+egg group	Flying	volée	6	4.387	2.35e-05	16	cannot tell	common
+egg group	Flying	altitude	5	4.773	6.92e-05	10	cannot tell	common
+egg group	Flying	ciel	12	2.023	1.09e-04	38	spread	core
+egg group	Flying	survoler	5	4.006	4.30e-04	9	cannot tell	neither
+egg group	Flying	vite	12	1.63	4.47e-04	22	cannot tell	core
+egg group	Flying	picorer	5	3.287	7.10e-04	6	cannot tell	neither
+egg group	Flying	gracieux	5	3.665	7.22e-04	6	cannot tell	common
+egg group	Grass	nutriment	15	3.562	7.49e-11	47	spread	neither
+egg group	Grass	fleur	13	3.45	8.01e-09	88	spread	core
+egg group	Grass	pétale	9	5.463	1.40e-08	41	spread	neither
+egg group	Grass	feuille	15	2.85	2.08e-08	79	spread	core
+egg group	Grass	bourgeon	9	4.533	2.98e-08	31	cannot tell	neither
+egg group	Grass	plante	14	2.776	6.86e-08	24	cannot tell	core
+egg group	Grass	parfum	13	3.065	8.59e-08	58	spread	common
+egg group	Grass	spore	6	inf	4.22e-07	47	spread	neither
+egg group	Grass	soleil	18	1.945	5.44e-07	85	spread	core
+egg group	Grass	répandre	13	2.651	1.01e-06	24	cannot tell	core
+egg group	Grass	dégager	14	2.164	5.84e-06	29	cannot tell	common
+egg group	Grass	humide	7	3.958	1.06e-05	20	cannot tell	common
+egg group	Grass	liane	6	4.421	1.46e-05	50	spread	neither
+egg group	Grass	faner	6	5.175	1.56e-05	9	cannot tell	neither
+egg group	Grass	immobile	11	2.446	2.17e-05	18	cannot tell	common
+egg group	Grass	graine	6	3.986	2.18e-05	29	cannot tell	common
+egg group	Grass	éclore	7	3.692	4.23e-05	19	cannot tell	neither
+egg group	Grass	pollen	6	3.431	5.78e-05	27	cannot tell	neither
+egg group	Grass	odeur	12	2.007	5.85e-05	37	spread	common
+egg group	Grass	sucré	9	2.494	5.89e-05	21	cannot tell	common
+egg group	Grass	flétrir	5	4.895	6.60e-05	7	cannot tell	neither
+egg group	Grass	tête	23	1.043	9.65e-05	94	spread	core
+egg group	Grass	absorber	15	1.581	1.28e-04	39	spread	common
+egg group	Grass	senteur	3	inf	1.94e-04	3	cannot tell	neither
+egg group	Grass	forêt	13	1.733	2.02e-04	56	spread	core
+egg group	Grass	refermer	5	3.843	3.74e-04	5	cannot tell	common
+egg group	Grass	racine	6	2.897	4.69e-04	22	cannot tell	core
+egg group	Grass	attirer	12	1.575	6.99e-04	49	spread	core
+egg group	Grass	fruit	7	2.445	8.36e-04	29	cannot tell	core
+egg group	Grass	délicieux	7	2.314	8.56e-04	11	cannot tell	neither
+egg group	Grass	relaxer	4	4.77	9.81e-04	6	cannot tell	neither
+egg group	Human-Like	entraîner	14	2.068	1.79e-06	47	spread	core
+egg group	Human-Like	donner	23	1.194	3.45e-06	47	spread	core
+egg group	Human-Like	poing	10	2.521	3.35e-05	36	spread	common
 egg group	Human-Like	ceinture	3	inf	1.78e-04	13	cannot tell	common
-egg group	Human-Like	attaque	18	1.181	2.47e-04	33	spread	core
-egg group	Human-Like	karaté	3	inf	5.33e-04	3	cannot tell	neither
+egg group	Human-Like	main	12	1.798	1.92e-04	26	cannot tell	core
+egg group	Human-Like	attaque	18	1.161	2.99e-04	33	spread	core
+egg group	Human-Like	karaté	3	inf	7.11e-04	3	cannot tell	neither
 egg group	Mineral	magnétisme	5	inf	1.66e-06	22	cannot tell	neither
+egg group	Mineral	naître	15	2.192	2.54e-06	37	not spread	core
 egg group	Mineral	aimant	4	inf	2.88e-05	15	cannot tell	common
-egg group	Mineral	naître	13	1.916	7.15e-05	35	spread	core
+egg group	Mineral	rocheux	7	3.212	3.98e-05	9	cannot tell	common
 egg group	Mineral	magnétique	4	5.3	1.31e-04	69	spread	common
-egg group	Mineral	cristal	7	2.762	1.95e-04	15	cannot tell	common
-egg group	Mineral	rocheux	6	2.866	5.63e-04	8	cannot tell	common
-egg group	Mineral	souffle	7	2.39	7.90e-04	17	cannot tell	common
-egg group	Monster	démolir	6	inf	3.44e-06	10	cannot tell	common
-egg group	Undiscovered	légendaire	13	inf	1.98e-08	46	spread	common
-egg group	Undiscovered	raconter	30	2.218	1.82e-07	54	spread	core
-egg group	Undiscovered	apparaître	24	2.533	9.89e-07	39	spread	core
-egg group	Undiscovered	légende	18	4.711	1.01e-06	32	cannot tell	common
-egg group	Undiscovered	monde	28	2.386	1.82e-06	51	spread	core
-egg group	Undiscovered	forme	33	1.692	3.06e-06	64	not spread	core
-egg group	Undiscovered	contrôler	14	3.044	2.20e-05	25	cannot tell	common
-egg group	Undiscovered	dire	32	1.48	3.22e-05	50	spread	core
-egg group	Undiscovered	apparence	15	2.652	7.09e-05	18	cannot tell	core
-egg group	Undiscovered	puissance	20	1.778	2.44e-04	31	cannot tell	core
-egg group	Undiscovered	ténèbres	4	6.238	3.54e-04	4	cannot tell	common
-egg group	Undiscovered	avatar	4	inf	4.96e-04	4	cannot tell	neither
-egg group	Undiscovered	mythologie	5	inf	8.22e-04	10	cannot tell	common
-egg group	Water 1	eau	43	1.773	4.80e-17	279	spread	core
-egg group	Water 1	nager	25	2.883	5.38e-13	107	spread	common
-egg group	Water 1	mer	27	2.442	1.30e-11	116	spread	core
-egg group	Water 1	ferme	17	3.638	9.99e-11	43	cannot tell	core
-egg group	Water 1	bord	16	2.945	2.31e-08	21	cannot tell	core
-egg group	Water 1	aquatique	10	4.858	5.87e-08	14	cannot tell	common
-egg group	Water 1	océan	14	2.583	1.07e-06	38	cannot tell	core
-egg group	Water 1	nageur	10	3.817	1.34e-06	20	cannot tell	common
-egg group	Water 1	marin	13	2.614	2.66e-06	23	cannot tell	core
-egg group	Water 1	nageoire	10	3.51	2.71e-06	37	cannot tell	neither
-egg group	Water 1	rivière	12	2.646	1.01e-05	30	cannot tell	core
-egg group	Water 1	mucus	6	4.61	1.16e-05	7	cannot tell	cannot tell
-egg group	Water 1	algue	7	4.196	2.32e-05	18	cannot tell	common
-egg group	Water 1	jet	7	3.576	5.99e-05	27	cannot tell	common
-egg group	Water 1	surface	15	1.688	1.55e-04	27	cannot tell	core
+egg group	Mineral	minéral	6	3.351	2.02e-04	9	cannot tell	common
+egg group	Mineral	cristal	7	2.829	2.24e-04	15	cannot tell	common
+egg group	Mineral	souffle	7	2.39	7.73e-04	17	cannot tell	common
+egg group	Mineral	argile	3	inf	8.06e-04	16	cannot tell	common
+egg group	Mineral	laser	5	3.459	8.43e-04	7	cannot tell	neither
+egg group	Monster	démolir	6	inf	2.87e-06	10	cannot tell	common
+egg group	Undiscovered	légendaire	13	inf	6.70e-08	46	spread	common
+egg group	Undiscovered	monde	28	2.835	1.44e-07	51	spread	core
+egg group	Undiscovered	raconter	31	2.261	1.70e-07	55	spread	core
+egg group	Undiscovered	légende	18	4.454	1.53e-06	32	cannot tell	common
+egg group	Undiscovered	apparaître	24	2.344	2.74e-06	39	spread	core
+egg group	Undiscovered	dire	30	1.783	3.80e-06	50	spread	core
+egg group	Undiscovered	forme	33	1.566	7.22e-06	68	not spread	core
+egg group	Undiscovered	apparence	15	2.742	1.02e-04	18	cannot tell	core
+egg group	Undiscovered	contrôler	14	2.458	1.43e-04	25	cannot tell	common
+egg group	Undiscovered	créature	20	3.843	1.70e-04	21	cannot tell	common
+egg group	Undiscovered	ténèbres	4	6.267	2.27e-04	4	cannot tell	common
+egg group	Undiscovered	mystérieux	21	2.216	5.51e-04	23	cannot tell	common
+egg group	Undiscovered	puissance	18	1.583	6.41e-04	29	cannot tell	core
+egg group	Undiscovered	éveiller	5	7.401	8.98e-04	6	cannot tell	common
+egg group	Water 1	eau	43	1.791	4.73e-17	279	spread	core
+egg group	Water 1	nager	26	3.095	1.07e-14	109	spread	common
+egg group	Water 1	mer	28	2.585	4.14e-13	117	spread	core
+egg group	Water 1	ferme	17	3.658	9.79e-11	43	cannot tell	core
+egg group	Water 1	bord	16	2.914	2.73e-08	21	cannot tell	core
+egg group	Water 1	aquatique	9	4.62	6.22e-07	13	cannot tell	common
+egg group	Water 1	nageur	10	3.864	1.01e-06	20	cannot tell	common
+egg group	Water 1	océan	14	2.557	1.21e-06	38	cannot tell	core
+egg group	Water 1	nageoire	10	3.697	1.35e-06	37	cannot tell	neither
+egg group	Water 1	marin	13	2.602	2.58e-06	23	cannot tell	core
+egg group	Water 1	mucus	6	4.74	8.17e-06	7	cannot tell	cannot tell
+egg group	Water 1	rivière	12	2.628	1.16e-05	30	cannot tell	core
+egg group	Water 1	algue	7	4.04	2.95e-05	18	cannot tell	common
+egg group	Water 1	jet	7	3.629	5.34e-05	27	cannot tell	common
+egg group	Water 1	surface	15	1.675	1.63e-04	27	cannot tell	core
 egg group	Water 1	nage	5	5.044	2.43e-04	18	cannot tell	common
-egg group	Water 1	pêcher	5	4.682	3.04e-04	15	cannot tell	common
-egg group	Water 1	plage	8	2.673	3.70e-04	12	cannot tell	common
-egg group	Water 1	fond	16	1.409	5.19e-04	45	cannot tell	core
-egg group	Water 1	peupler	7	2.894	5.39e-04	9	cannot tell	core
+egg group	Water 1	pêcher	5	4.688	2.60e-04	15	cannot tell	common
+egg group	Water 1	plage	8	2.677	3.42e-04	12	cannot tell	common
+egg group	Water 1	courant	13	1.666	3.76e-04	34	cannot tell	core
 egg group	Water 1	banquise	4	inf	5.44e-04	7	cannot tell	neither
-egg group	Water 1	long	22	1.02	5.64e-04	49	cannot tell	core
-egg group	Water 1	prédateur	11	1.854	6.04e-04	14	cannot tell	neither
-egg group	Water 1	pêcheur	7	2.759	6.26e-04	12	cannot tell	common
-egg group	Water 1	profondeur	9	2.175	9.16e-04	28	cannot tell	core
-egg group	Water 1	noyer	5	3.707	9.19e-04	9	cannot tell	common
+egg group	Water 1	long	22	1.017	5.62e-04	49	cannot tell	core
+egg group	Water 1	peupler	7	2.83	6.17e-04	9	cannot tell	core
+egg group	Water 1	prédateur	11	1.837	6.44e-04	14	cannot tell	neither
+egg group	Water 1	pêcheur	7	2.755	6.71e-04	12	cannot tell	common
+egg group	Water 1	noyer	5	3.963	7.41e-04	9	cannot tell	common
+egg group	Water 1	fond	16	1.341	8.11e-04	46	cannot tell	core
+egg group	Water 1	bateau	7	2.667	9.30e-04	17	cannot tell	core
 egg group	Water 2	banc	8	5.672	5.69e-10	20	cannot tell	common
-egg group	Water 2	océan	11	3.846	1.13e-09	20	cannot tell	core
-egg group	Water 2	nager	11	2.643	2.62e-07	33	spread	common
-egg group	Water 2	nageoire	7	4.314	6.22e-07	38	spread	neither
-egg group	Water 2	approprier	4	5.08	1.42e-04	4	cannot tell	common
-egg group	Water 2	gober	5	3.476	2.02e-04	6	cannot tell	neither
-egg group	Water 2	surnommer	6	2.895	2.33e-04	12	cannot tell	common
-egg group	Water 2	rivière	6	2.798	2.78e-04	25	cannot tell	core
-egg group	Water 2	eau	13	1.242	4.32e-04	81	spread	core
+egg group	Water 2	océan	11	3.844	1.12e-09	20	cannot tell	core
+egg group	Water 2	nager	12	2.833	1.51e-08	34	spread	common
+egg group	Water 2	nageoire	8	4.585	3.63e-08	39	spread	neither
+egg group	Water 2	eau	14	1.355	8.33e-05	83	spread	core
+egg group	Water 2	mer	10	2.038	9.84e-05	41	spread	core
+egg group	Water 2	gober	5	3.541	1.67e-04	6	cannot tell	neither
+egg group	Water 2	surnommer	6	2.895	2.08e-04	12	cannot tell	common
+egg group	Water 2	approprier	4	4.665	2.21e-04	4	cannot tell	common
+egg group	Water 2	rivière	6	2.831	2.37e-04	25	cannot tell	core
+egg group	Water 2	proie	14	1.193	3.06e-04	53	spread	common
 egg group	Water 2	caudal	3	4.963	4.99e-04	12	cannot tell	cannot tell
-egg group	Water 2	mer	9	1.849	6.45e-04	39	not spread	core
-egg group	Water 2	voyou	3	5.257	6.67e-04	4	cannot tell	common
-egg group	Water 2	dévorer	6	2.534	7.23e-04	6	cannot tell	common
-egg group	Water 3	mer	13	2.596	7.71e-08	55	spread	core
-egg group	Water 3	ferme	7	3.672	3.64e-06	17	cannot tell	core
-egg group	Water 3	ancêtre	5	6.369	1.11e-05	17	cannot tell	common
+egg group	Water 2	chair	4	3.773	6.46e-04	6	cannot tell	common
+egg group	Water 2	dévorer	6	2.529	7.82e-04	6	cannot tell	common
+egg group	Water 2	prédateur	6	2.42	9.93e-04	8	cannot tell	neither
+egg group	Water 3	mer	13	2.698	3.09e-08	55	spread	core
+egg group	Water 3	ferme	7	3.787	1.42e-06	17	cannot tell	core
+egg group	Water 3	pince	7	4.519	1.42e-06	84	spread	neither
+egg group	Water 3	fossile	6	4.141	1.28e-05	38	cannot tell	common
 egg group	Water 3	plage	6	3.503	2.08e-05	15	cannot tell	common
-egg group	Water 3	pince	6	4.595	3.19e-05	83	spread	neither
-egg group	Water 3	fossile	6	3.7	3.73e-05	38	cannot tell	common
+egg group	Water 3	ancêtre	5	5.375	2.47e-05	17	cannot tell	common
 egg group	Water 3	marin	7	2.888	8.02e-05	14	cannot tell	core
-egg group	Water 3	eau	13	1.378	1.94e-04	64	spread	core
-egg group	Water 3	coquille	6	2.902	3.61e-04	46	spread	common
-egg group	Water 3	carapace	7	2.474	4.13e-04	22	cannot tell	neither
-egg group	Water 3	repousser	9	1.838	5.60e-04	24	cannot tell	core
-egg group	Water 3	survivre	6	2.713	8.63e-04	6	cannot tell	core
-gender	Gender known	servir	155	2.292	7.16e-04	284	spread	core
-gender	Gender unknown	flotter	8	2.878	2.64e-05	17	cannot tell	common
-gender	Gender unknown	mystérieux	10	2.215	4.00e-05	26	cannot tell	common
-gender	Gender unknown	espace	6	3.428	7.12e-05	21	cannot tell	core
-gender	Gender unknown	lien	5	3.374	3.50e-04	9	cannot tell	core
-gender	Gender unknown	civilisation	3	inf	4.86e-04	10	cannot tell	common
-gender	Gender unknown	noyau	3	5.323	5.78e-04	16	cannot tell	common
-gender	Gender unknown	apparaître	9	1.679	8.75e-04	19	cannot tell	core
+egg group	Water 3	eau	13	1.423	1.21e-04	64	spread	core
+egg group	Water 3	carapace	7	2.622	2.16e-04	22	cannot tell	neither
+egg group	Water 3	sable	6	2.832	4.02e-04	20	cannot tell	common
+egg group	Water 3	coquille	6	2.769	4.11e-04	46	spread	common
+egg group	Water 3	repousser	9	1.853	5.01e-04	24	cannot tell	core
+egg group	Water 3	nager	7	2.158	7.09e-04	26	cannot tell	common
+egg group	Water 3	espèce	7	2.25	8.35e-04	13	cannot tell	core
+gender	Gender unknown	lien	7	4.277	1.99e-06	12	cannot tell	core
+gender	Gender unknown	espace	7	3.831	9.48e-06	22	cannot tell	core
+gender	Gender unknown	mystérieux	9	2.734	9.65e-06	25	cannot tell	common
+gender	Gender unknown	flotter	8	2.708	6.82e-05	17	cannot tell	common
+gender	Gender unknown	naître	9	2.38	1.79e-04	20	cannot tell	core
+gender	Gender unknown	apparaître	10	1.823	2.67e-04	20	cannot tell	core
+gender	Gender unknown	civilisation	3	inf	6.48e-04	10	cannot tell	common
+gender	Gender unknown	noyau	3	4.908	8.47e-04	16	cannot tell	common

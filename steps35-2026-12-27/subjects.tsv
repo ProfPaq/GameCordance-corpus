@@ -1,5 +1,5 @@
 level	context	language	subject	words	words_most_used	uses	result
-3		ja	adj.all	272	フランク おしゃま スタック ダイト 耐性 アンバランス ダーティー 極度 深奥 潔白 異 真っ黒い 陰々滅々 魅惑的 あくどい ごった せこい せせこましい どぎつい なまじっか べこべこ ぺた アブストラクト アンフェア インプレッシヴ エキセントリック エッチ クレージー グロ サイケデリック	292	franchise lockword (K1 not, K2 not, L3 locked)
+3		ja	adj.all	273	フランク おしゃま スタック ダイト 耐性 アンバランス ダーティー 未発達 極度 深奥 潔白 異 真っ黒い 陰々滅々 魅惑的 あくどい ごった せこい せせこましい どぎつい なまじっか べこべこ ぺた アブストラクト アンフェア インプレッシヴ エキセントリック エッチ クレージー グロ	294	franchise lockword (K1 not, K2 not, L3 locked)
 3		ja	adj.pert	18	トリ あくどい シーク ノース メタフィジカル リリック 倫理的 全国的 家庭的 文化的 普遍 母性 現実的 社会的 統計的 美的 視覚的 風流	19	ordinary (K1 not, K2 not, L3 cannot)
 3		ja	adv.all	79	ラルゴ 極度 しこたま そそくさ だだ つらつら どの道 ひょい ぺいぺい またぞろ めっきり 一向 下劣 不敬 不注意 不確か 丑 任意 個々 倫理的 偶 元来 全国的 冷え冷え 大っぴら 大至急 始終 実に 客観的 家庭的	88	ordinary (K1 not, K2 not, L3 cannot)
 3		ja	noun.Tops	9	アクト 四つ足 心持ち 所有物 栄養素 様相 歳月 気色 過程	10	ordinary (K1 not, K2 not, L3 cannot)
@@ -7,7 +7,7 @@ level	context	language	subject	words	words_most_used	uses	result
 3		ja	noun.animal	58	ヒバリ タガ 兵士 肘 蛍 アトリ アルカ エクス タック ツグミ ラム カーディガン クロウ グマ ジェル 虫螻 アイアイ アルバトロス カナリア カメレオン ダークホース デン トーキング パイ ピピ 一飲み 哺乳 四つ足 土竜 変温動物	91	ordinary (K1 not, K2 not, L3 cannot)
 3		ja	noun.artifact	398	バーブ エル 塗装 砲丸 CPU アダプター グライダー ストッキング タービン フロート レイ 砲弾 筏 肘 アース グロス ケード コルク サード スタック タク タック ダム トール ハンク バーベル マグ 同盟 アイロン ウィス	505	franchise lockword (K1 not, K2 not, L3 locked)
 3		ja	noun.attribute	247	塗装 エチケット ゲイン 大部分 耐性 サイレンス シアン ジャッジメント レット 動揺 平然 掠り傷 極度 無価値 焦点 焦点距離 粉飾 遣り口 険 VOL いざこざ ずれ ぽろ アドバンテージ アビリティー アルト エコー エントロピー オーディオ クレー	273	ordinary (K1 not, K2 not, L3 cannot)
-3		ja	noun.body	42	肘 半球 ヒップ 水晶体 面皰 おみ足 べそ アーム ウエスト ジーン セメント ネック ヒール ミイラ 中指 丹田 人体 体制 唾 因子 大脳 歯牙 死骸 残骸 皮膜 盲点 眉間 肋骨 胃腸 胸倉	50	ordinary (K1 not, K2 not, L3 cannot)
+3		ja	noun.body	43	肘 半球 ヒップ 上顎 水晶体 面皰 おみ足 べそ アーム ウエスト ジーン セメント ネック ヒール ミイラ 中指 丹田 人体 体制 唾 因子 大脳 歯牙 死骸 残骸 皮膜 盲点 眉間 肋骨 胃腸	52	ordinary (K1 not, K2 not, L3 cannot)
 3		ja	noun.cognition	221	節電 要石 通訳 メソッド 内観 熟知 ジャッジメント リーダーシップ 問い合わせ 焦点 種目 等級 証 論理 遣り口 黙考 アビリティー インテリジェンス ウイット オブジェクト オリジナリティ オリジナリティー グレイト スキーム セオリー セクション ディスカバリー デフォルト デリカシー ハイブリッド	246	ordinary (K1 not, K2 not, L3 cannot)
 3		ja	noun.communication	305	ラルゴ ブログ 一筆 透視 オーパス ドキュメンタリー フランク ヤマ 接待 エチケット タク タック ハンク ルンパ 同盟 韻 ウェブサイト クロウ シュード ジグ ジャッジメント ハッチ ヒサ ピクチャー ヘッダー ホイッスル ルーク 世迷言 仲裁 伝達	378	franchise lockword (K1 not, K2 not, L3 locked)
 3		ja	noun.event	117	ヤマ ハンク 分け 同盟 感染 腕比べ 動揺 失速 崩落 磁気嵐 終盤戦 脈拍 難破 SOS いざこざ どん詰まり エクスプロージョン カタストロフィー コンペ シーク ピーク リピート レボリューション ロス 一飲み 下がり 不都合 中庸 中道 予選	137	ordinary (K1 not, K2 not, L3 cannot)
@@ -66,7 +66,7 @@ level	context	language	subject	words	words_most_used	uses	result
 4.1	Ranch	ja	verb.perception	32	受ける 聞こえる 食う 気付く 当てる 飛び出す 打つ 歌う 食らう 眺める 焼く 掘り出す 叩く 響く 見張る 襲い掛かる 鳴らす 嗅ぐ 発する 刺す 感じ取る きらめく 光り輝く 帯びる 夢見る 滲み出る 見分ける 疼く 見せびらかす ぼやける	38	K3 key
 4.1	RubySapphire	ja	noun.body	29	髪 ゲン 肩 背 頭脳 胃袋 根 右手 膝 左手 粘膜 唇 斑 液 懐 染み 脂肪 節 手首 消化液 毛穴 付け根 ベット 乳 肺 下顎 声帯 太腿 関節	39	K3 key
 4.1	Sleep	ja	noun.act	112	挑戦 道 写真 プレゼント 完成 匂い 情報 大切 登録 感謝 興味 冒険 自由 協力 達成 音楽 勢い 行動 癖 装置 面倒 息 成功 流れ 活動 防御 首 仕様 苦労 ジャンプ	147	K3 key
-4.1	Sleep	ja	noun.body	31	人間 爪 筋肉 骨 胸 首 鼻 カット 血 拳 髭 脳 頬っぺ ハンマー 体液 掌 涎 胃袋 髪の毛 頬 神経 頬っぺた 肉 分泌 突起 粘膜 液 チョップ 手首 胃	41	K3 key
+4.1	Sleep	ja	noun.body	30	人間 爪 筋肉 骨 胸 首 鼻 カット 血 拳 髭 脳 頬っぺ ハンマー 体液 掌 涎 胃袋 髪の毛 頬 神経 頬っぺた 肉 分泌 突起 粘膜 液 チョップ 手首 胃	40	K3 key
 4.1	Sleep	ja	noun.event	41	最後 心配 結果 達成 アップ 面倒 成功 輝き 流れ 結晶 交代 祝い サイン 原因 解放 偶然 始め 例 呪い ビート 噴火 遭遇 再現 打撃 対抗 振動 調整 改良 ハム 変形	52	K3 key
 4.1	Sleep	ja	noun.food	30	草 茸 パン 首 レシピ タフ 馳走 脳 ビート ハーブ 湧き水 果物 一品 鍋 ケーキ 生地 肉 液 ジャム チョップ ハム ソーダ アボカド オムレツ 調理法 ヨーグルト エクレア 朝食 プディング タルト	34	K3 key
 4.1	Sleep	ja	noun.phenomenon	17	結果 命 天気 息 輝き 霧 機能 電波 磁力 煙 生命力 生 電磁波 変形 咄嗟 容量 屈折	27	K3 key
@@ -114,9 +114,7 @@ level	context	language	subject	words	words_most_used	uses	result
 4.2	item	ja	noun.food	51	首 コーヒー ブルーベリー ペパー 馳走 オレンジ クレーン 舌 聖 カプ 皮 飲み物 一口 果物 塩 タラゴン 肉 液 ジャム ハイ ハム レバー 養分 ピース 果実 ミックス 薬草 滋養 豆腐 パンケーキ	55	K4 key (no types)
 4.2	item	ja	noun.plant	28	棘 ブルーベリー ペパー オレンジ 蕾 スイレン 胞子 カプ 皮 傘 根 ブライア 芽 小枝 タラゴン 肉 ヘザー 椰子 臍 果実 綿毛 玉葱 苺 ゴーン サボテン パプリカ ピーマン 羊歯	30	K4 key (no types)
 4.2	item	ja	noun.substance	29	土地 息 大地 ガス 毛 オレンジ 皮 石炭 塩 小枝 タイヤ 炭 琥珀 磁石 液 蒸気 酸素 肥料 破片 綿毛 ミックス 新聞 風情 原料 鉛筆 スポンジ 洗剤 ステンレス 化学	34	K4 key (no types)
-4.3	dex Bug	ja	noun.animal	18	人類 嘴 裏側 魚 皮 蓋 後ろ足 繭 雛 前足 大砲 女王 吸盤 蛹 餌食 微生物 幼虫 腹部	36	K5 key (17 units), general key
-4.3	dex Dragon	ja	noun.feeling	34	苦手 疲れ 安心 思い 無事 覚悟 平気 理想 好み 煩い 影 喜び ショック 衝撃 警戒 頭痛 孤独 恨み 厄介 誇り 怨念 怖じ気 欲 妬み 敵意 制圧 邪悪 慈悲 嫉妬 敵対	45	K5 key (24 units), general key
-4.3	dex Grass	ja	noun.plant	23	殻 緑 林檎 綿 苔 ビート 皮 ハーブ 茎 作物 紅茶 切り株 果肉 果実 綿毛 カボチャ 水苔 茨 髄 新芽 樹皮 薄紅 若木	89	K5 key (22 units), general key
+4.3	dex Grass	ja	noun.plant	23	殻 緑 林檎 綿 苔 ビート 皮 茶 ハーブ 茎 作物 紅茶 果肉 果実 綿毛 カボチャ 水苔 襞 茨 新芽 樹皮 薄紅 若木	83	K5 key (22 units), general key
 4.3	dex Water	ja	adj.pert	4	プロフェッショナル ストイック 幾何学的 耳障り	7	K5 key (5 units), general key
 4.3	move Bug	ja	noun.artifact	26	物 トレーナー 後 本 光 口 足 羽根 角 爪 種 場 防御 守り 剣 鋏 粉 針 鎌 罠 ネット 背後 破片 斧 バレーボール 増大	38	K5 key (19 units), general key
 4.3	move Bug	ja	noun.communication	13	本 光 元 口 足 注意 種 場 大会 爆発 抵抗 舞 控え	15	K5 key (15 units), general key
@@ -168,7 +166,7 @@ level	context	language	subject	words	words_most_used	uses	result
 3		en	adj.pert	106	roman sabine abdominal nasal anesthetic biological circulatory dorian german informational italian korean olfactory scholastic soapy spanish structural subtropical topographical agricultural allergic alphabetical anatomical ancestral anemic anticlimactic atmospheric avian behavioral bony	143	ordinary (K1 not, K2 not, L3 cannot)
 3		en	adv.all	247	offside cooperatively vigilantly enjoyably fitfully geothermally hideously languorously magnetically ordinarily pianissimo plaintively rigorously shrilly soundlessly unerringly vacantly ably abreast abstractly acutely affectionately aft agonizingly alarmingly allegedly allegro amply anxiously apace	271	franchise lockword (K1 not, K2 not, L3 locked)
 3		en	noun.act	297	blockade offside din ringer canter contraction gallantry housecleaning wile audible authorization bloomer hopscotch induction iv lurch merrymaking overexposure pant redemption skincare specification touchdown upkeep acquisition acrobatics acupuncture adherence admittance advent	338	franchise lockword (K1 not, K2 not, L3 locked)
-3		en	noun.animal	70	penelope hag firefly lucy moray castor dam eira kelp cardigan flea lovebird omnivore albatross beetle brill buffalo buzzard cairn calf cardinal chameleon chestnut chrysalis crab cur dipper dug earwig eel	130	ordinary (K1 not, K2 not, L3 cannot)
+3		en	noun.animal	71	penelope forepaw hag firefly lucy moray castor dam eira kelp cardigan flea lovebird omnivore albatross beetle brill buffalo buzzard cairn calf cardinal chameleon chestnut chrysalis crab cur dipper dug earwig	136	ordinary (K1 not, K2 not, L3 cannot)
 3		en	noun.artifact	413	zill buzzer blockade aperture cpu glider marseille prison turner visor archive cannonball castor dam flashlight funnel washroom anesthetic bangle beater bedspread bivouac buggy cardigan coif cruet excavator fess garland gel	501	franchise lockword (K1 not, K2 not, L3 locked)
 3		en	noun.attribute	230	longevity gallantry nimbleness relativity authorization cyan dynamism fairness felicity flatness moxie pianissimo sneakiness taupe thrift accountability adherence admittance aggressiveness amenity animation apathy aquamarine athleticism atrocity attentiveness audacity availability avarice awfulness	252	franchise lockword (K1 not, K2 not, L3 locked)
 3		en	noun.body	60	abdominal nasal posterior coif follicle hemisphere porta rima tum anatomy anterior bellybutton bladder bypass calf cavity cerebrum chassis contractor corpse countenance crus dewlap dimple dominant eardrum exoskeleton filament flab fuzz	72	ordinary (K1 not, K2 not, L3 cannot)
@@ -221,7 +219,7 @@ level	context	language	subject	words	words_most_used	uses	result
 4.1	Ranch	en	noun.time	16	run full set last sleep watch year fall tomorrow half nap slot era period friday calendar	44	K3 key
 4.1	Ranch	en	verb.motion	40	work run face set fall walk ride send carry miss dig draw stick remain arrive correct lower chase spin trip quit blast introduce board left shy lift square dive stroll	78	K3 key
 4.1	RedBlue	en	adj.pert	22	ideal physical local self volcanic specific coastal japanese mystical solar floral territorial aquatic tragic muscular graphic vocal lunar carnivorous pectoral maternal traumatic	22	K3 key
-4.1	Sleep	en	noun.animal	27	human dragon cross baby fang pad worker mane rod tusk pincer whisker web layer bay sole feeler paw wool flicker knee vent bass perch forepaw sleeper shaft	38	K3 key
+4.1	Sleep	en	noun.animal	26	human dragon cross baby fang pad worker mane rod tusk pincer whisker web layer bay sole feeler paw wool flicker knee vent bass perch sleeper shaft	35	K3 key
 4.1	Sleep	en	noun.food	44	grass round delicious shake green mushroom plate sake bread whip tongue sour herb chop chew gem roast puff sage pulse tuck sole dip meat batter breakfast kiss smoothie soda bun	44	K3 key
 4.1	Sleep	en	noun.plant	33	stone grass rocket key ear hop mushroom branch harvest pink rush pad crown herb cap poke bark pollen spore sage needle bay pod palm meat pulp savory foliage avocado climber	40	K3 key
 4.1	Sleep	en	noun.substance	38	base stone lead bond steel snow shake crystal bone breath dust active glass pad paper log preparation ore gem tusk liquid scrap slack string mineral sap dna particle amber wool	53	K3 key
@@ -276,9 +274,8 @@ level	context	language	subject	words	words_most_used	uses	result
 4.2	description	en	adj.pert	28	zero polish official coastal mineral prehistoric romance mural epic mystic mechanical aromatic historical ritual abyssal functional immune infernal spatial nutritional skeletal angular monochromatic parental pompous economical gothic rotational	30	K4 key (no types)
 4.2	description	en	noun.food	55	wing hero rose saffron split sprout blade puff preserve tuck brew entree heel meat batter breakfast kiss portion soda bun bass mash eater syrup plug slug topping macaron mint fiber	57	K4 key (no types)
 4.2	item	en	adj.pert	30	radio musical specific commemorative coastal static artistic marine norman critical aquatic digital futuristic academic functional digestive phenomenal hexagonal industrial evolutionary flaky realistic technological ethereal classical astronomical iconic mosaic textile metropolitan	33	K4 key (no types)
-4.3	dex Fairy	en	adj.pert	21	future electric physical local royal self polish electrical magnetic specific positive coastal mineral regional mental aquatic aromatic medical vocal heavenly perceptive	46	K5 key (20 units), general key
-4.3	dex Fire	en	adj.pert	25	future physical specific mineral essential mental mystical mural territorial mystic aromatic ritual bodily functional vocal heavenly hypnotic locomotive chinese thermal indicative circulatory guttural igneous olfactory	30	K5 key (18 units), general key
-4.3	dex Rock	en	adj.pert	28	electric green ideal physical royal electrical magnetic professional specific genetic solar territorial dynamic digestive phenomenal hexagonal heavenly microscopic lunar skeletal carnivorous elemental pectoral facial frontal physiological temperamental ancestral	69	K5 key (23 units), general key
+4.3	dex Dragon	en	adj.pert	31	future fossil ideal local polish volcanic specific mineral mystical prehistoric static marine mural solar chemical geothermal aquatic historical academic cellular digestive heavenly mucous spatial bladed elemental sensory cryogenic melodic topographical	51	K5 key (24 units), general key
+4.3	dex Rock	en	adj.pert	29	future electric green ideal royal electrical magnetic professional specific genetic solar territorial dynamic digestive phenomenal hexagonal heavenly microscopic lunar skeletal carnivorous elemental pectoral conical facial frontal physiological temperamental ancestral	70	K5 key (24 units), general key
 4.3	move Bug	en	noun.animal	13	wing foot shell claw horn cross scale shield ray web foreleg stinger ram	35	K5 key (10 units), general key
 4.3	move Dark	en	noun.animal	10	world head style shell hair claw fang throat vent sucker	23	K5 key (9 units), general key
 4.3	move Dragon	en	noun.body	8	head part form tail wave mouth tear hammer	22	K5 key (10 units), general key
@@ -332,7 +329,7 @@ level	context	language	subject	words	words_most_used	uses	result
 3		fr	noun.group	60	om conspiration diète número portfolio académicien avant-poste berbère bourgeoisie brigade bûcher camping-car cavalcade cavalerie collage colloque conjonction convocation convoi cortège dictateur dispersion dynastie ec exaltation expo firme forum féminité garde-côte	66	ordinary (K1 not, K2 not, L3 cannot)
 3		fr	noun.location	48	charlotte damas amérique burg hémisphère north perm râ régine tapa texas apex arctique avant-poste baku berlin berne bohème bonn butte centrer colon contour corse exaltation extrême-orient faubourg faîte fes frise	61	ordinary (K1 not, K2 not, L3 cannot)
 3		fr	noun.motive	2	hédonisme éthique	2	ordinary (K1 not, K2 not, L3 cannot)
-3		fr	noun.object	43	stalagmite tourbière amérique automobile bouilloire bourbe caméléon everest granule hercule péninsule râ amazone antarctique astéroïde baleine bled bolide bourbier butte cataracte coma corbeau cumulonimbus cygne déchirure geyser grêle inclinaison indien	57	ordinary (K1 not, K2 not, L3 cannot)
+3		fr	noun.object	44	stalagmite tourbière amérique automobile bouilloire bourbe caméléon copeau everest granule hercule péninsule râ amazone antarctique astéroïde baleine bled bolide bourbier butte cataracte coma corbeau cumulonimbus cygne déchirure geyser grêle inclinaison	59	ordinary (K1 not, K2 not, L3 cannot)
 3		fr	noun.person	328	demi-finaliste jonas legat abraham basile boone géomètre havel kidd romain romeo edouard gabriel gendarme grégoire hugo kruger mathias rapatrier thérèse étienne araignée cake caméléon chambellan claude doris footballeur fugitif geisha	421	franchise lockword (K1 not, K2 not, L3 locked)
 3		fr	noun.phenomenon	19	radiation induction age auréole aérosol bolide cerne conductivité conjonction crachin grésil grêle grêlon propagation racé réchauffement réfraction simoun électromagnétisme	24	ordinary (K1 not, K2 not, L3 cannot)
 3		fr	noun.plant	48	pistil émilie eugenia guimauve aqueux semence stigmate sépale ancolie avoine branchage chaux chiendent coma corolle criquet cube cuscute dentaire fiel fleuron ivraie lis lotte lotus mandragore mangrove marguerite mille-feuille mâche	63	ordinary (K1 not, K2 not, L3 cannot)
@@ -579,10 +576,10 @@ level	context	language	subject	words	words_most_used	uses	result
 4.2	item	de	noun.plant	16	kiefer dorn stamm rinde stab baumstumpf palme buche flaum zwiebel stiel schüssel kaktus bonsai spross farn	16	K4 key (no types)
 4.2	item	de	noun.substance	24	aqua gas medaille atem produkt kohle strecken element putz wolle bernstein stamm abfall niederschlag sauerstoff splitter piepen pflaster formation treibholz wurst edelstahl gelee lake	29	K4 key (no types)
 4.3	dex Bug	de	noun.plant	8	strahl zweig pollen dorn stamm rumpf wasserpflanze blütenpollen	20	K5 key (11 units), general key
-4.3	dex Dark	de	noun.feeling	27	leid freude problem lust geschmack gedanke liebe erschrecken sicherheit leiden hunger schmerz bedenken stress aufregung appetit erwartung scheu sehnen wärme furcht lebenskraft unruhe trieb hang frustration hysterie	34	K5 key (22 units), general key
-4.3	dex Electric	de	noun.feeling	29	herz freude ruhe wunsch sicherheit leiden hunger vergnügen ärger schmerz stress aufregung schrecken appetit schreck scheu erstaunen furcht faszination ohnmacht impuls hass reibung vitalität wonne frustration wutausbruch aggressivität wutanfall	51	K5 key (21 units), general key
-4.3	dex Grass	de	noun.food	14	bitter wecken gipfel pflanzen apfel snack gewürz tropfen mineral mark nahrungsmittel kürbis speiseeis zwischenmahlzeit	44	K5 key (15 units), general key
-4.3	dex Grass	de	noun.plant	16	kiefer strahl kraut obst stamm unkraut rumpf baumstumpf flaum stiel schilf keimling fruchtknoten kelch mandragora pflanzentrieb	32	K5 key (18 units), general key
+4.3	dex Dark	de	noun.feeling	29	spaß leid freude problem lust geschmack gedanke liebe erschrecken sicherheit leiden hunger schmerz bedenken stress aufregung appetit erwartung scheu sehnen wärme furcht lebenskraft unruhe hass trieb hang frustration hysterie	36	K5 key (24 units), general key
+4.3	dex Dragon	de	noun.feeling	21	spaß freude schatten vergnügen spannung bedenken stress gemüt sehnen erstaunen wärme reiben frust konflikt krankheit annahme gier feindseligkeit vitalität hungergefühl wutanfall	36	K5 key (17 units), general key
+4.3	dex Dragon	de	noun.shape	8	träne grenze kreis reif strudel topf kerbe wasserstrudel	19	K5 key (7 units), general key
+4.3	dex Grass	de	noun.food	14	wecken gipfel pflanzen apfel snack gewürz küche tropfen mischung mineral nahrungsmittel kürbis speiseeis zwischenmahlzeit	38	K5 key (12 units), general key
 4.3	move Bug	de	noun.event	8	sieg wind turnier serie kriechen wechsel vibration zeitraum	10	K5 key (6 units), general key
 4.3	move Bug	de	verb.motion	22	kommen ziehen fallen verschwinden drücken treten betreten leisten schießen stürzen richten rollen feuern erleiden eilen entziehen erzielen kreuzen kriechen spannen anspringen umleiten	26	K5 key (19 units), general key
 4.3	move Dark	de	noun.attribute	20	tun körper hart energie nutzen handeln erscheinen dunkel gelegenheit sicherheit anzahl aura stil zorn genauigkeit rage schwachstelle unachtsamkeit boshaftigkeit immunität	30	K5 key (20 units), general key

@@ -1,0 +1,5116 @@
+{
+ "amounts": [
+  [
+   "all",
+   "line",
+   "one stage",
+   200,
+   23.0,
+   68.0
+  ],
+  [
+   "all",
+   "line",
+   "two stages",
+   224,
+   74.0,
+   157.5
+  ],
+  [
+   "all",
+   "line",
+   "three stages",
+   116,
+   121.0,
+   210.5
+  ],
+  [
+   "all",
+   "first",
+   "one stage",
+   200,
+   23.0,
+   68.0
+  ],
+  [
+   "all",
+   "first",
+   "two stages",
+   224,
+   37.5,
+   90.0
+  ],
+  [
+   "all",
+   "first",
+   "three stages",
+   116,
+   40.5,
+   91.0
+  ],
+  [
+   "all",
+   "last",
+   "one stage",
+   200,
+   23.0,
+   68.0
+  ],
+  [
+   "all",
+   "last",
+   "two stages",
+   224,
+   37.0,
+   96.0
+  ],
+  [
+   "all",
+   "last",
+   "three stages",
+   116,
+   38.0,
+   94.0
+  ],
+  [
+   "set aside",
+   "line",
+   "one stage",
+   180,
+   28.5,
+   74.5
+  ],
+  [
+   "set aside",
+   "line",
+   "two stages",
+   222,
+   74.0,
+   157.5
+  ],
+  [
+   "set aside",
+   "line",
+   "three stages",
+   115,
+   122,
+   211
+  ],
+  [
+   "set aside",
+   "first",
+   "one stage",
+   180,
+   28.5,
+   74.5
+  ],
+  [
+   "set aside",
+   "first",
+   "two stages",
+   222,
+   37.5,
+   90.0
+  ],
+  [
+   "set aside",
+   "first",
+   "three stages",
+   115,
+   41,
+   91
+  ],
+  [
+   "set aside",
+   "last",
+   "one stage",
+   180,
+   28.5,
+   74.5
+  ],
+  [
+   "set aside",
+   "last",
+   "two stages",
+   222,
+   37.0,
+   96.0
+  ],
+  [
+   "set aside",
+   "last",
+   "three stages",
+   115,
+   38,
+   94
+  ],
+  [
+   "ordinary",
+   "line",
+   "one stage",
+   88,
+   33.0,
+   88.0
+  ],
+  [
+   "ordinary",
+   "line",
+   "two stages",
+   219,
+   74,
+   159
+  ],
+  [
+   "ordinary",
+   "line",
+   "three stages",
+   115,
+   122,
+   211
+  ],
+  [
+   "ordinary",
+   "first",
+   "one stage",
+   88,
+   33.0,
+   88.0
+  ],
+  [
+   "ordinary",
+   "first",
+   "two stages",
+   219,
+   39,
+   92
+  ],
+  [
+   "ordinary",
+   "first",
+   "three stages",
+   115,
+   41,
+   91
+  ],
+  [
+   "ordinary",
+   "last",
+   "one stage",
+   88,
+   33.0,
+   88.0
+  ],
+  [
+   "ordinary",
+   "last",
+   "two stages",
+   219,
+   37,
+   96
+  ],
+  [
+   "ordinary",
+   "last",
+   "three stages",
+   115,
+   38,
+   94
+  ]
+ ],
+ "luck": [
+  [
+   "ja",
+   "all",
+   "line",
+   "one stage",
+   200,
+   3011,
+   3,
+   0.496,
+   0.022
+  ],
+  [
+   "ja",
+   "all",
+   "line",
+   "two stages",
+   224,
+   3011,
+   1,
+   0.459,
+   0.364
+  ],
+  [
+   "ja",
+   "all",
+   "line",
+   "three stages",
+   116,
+   3011,
+   1,
+   0.506,
+   0.386
+  ],
+  [
+   "ja",
+   "all",
+   "line",
+   "together",
+   540,
+   "",
+   5,
+   1.461,
+   0.017
+  ],
+  [
+   "ja",
+   "all",
+   "first",
+   "one stage",
+   200,
+   1965,
+   16,
+   0.332,
+   0.0
+  ],
+  [
+   "ja",
+   "all",
+   "first",
+   "two stages",
+   224,
+   1965,
+   2,
+   0.247,
+   0.028
+  ],
+  [
+   "ja",
+   "all",
+   "first",
+   "three stages",
+   116,
+   1965,
+   2,
+   0.4,
+   0.061
+  ],
+  [
+   "ja",
+   "all",
+   "first",
+   "together",
+   540,
+   "",
+   20,
+   0.979,
+   0.0
+  ],
+  [
+   "ja",
+   "all",
+   "last",
+   "one stage",
+   200,
+   2164,
+   8,
+   0.359,
+   0.0
+  ],
+  [
+   "ja",
+   "all",
+   "last",
+   "two stages",
+   224,
+   2164,
+   2,
+   0.271,
+   0.033
+  ],
+  [
+   "ja",
+   "all",
+   "last",
+   "three stages",
+   116,
+   2164,
+   1,
+   0.42,
+   0.331
+  ],
+  [
+   "ja",
+   "all",
+   "last",
+   "together",
+   540,
+   "",
+   11,
+   1.05,
+   0.0
+  ],
+  [
+   "ja",
+   "set aside",
+   "line",
+   "one stage",
+   180,
+   2986,
+   3,
+   0.486,
+   0.02
+  ],
+  [
+   "ja",
+   "set aside",
+   "line",
+   "two stages",
+   222,
+   2986,
+   1,
+   0.473,
+   0.379
+  ],
+  [
+   "ja",
+   "set aside",
+   "line",
+   "three stages",
+   115,
+   2986,
+   1,
+   0.479,
+   0.387
+  ],
+  [
+   "ja",
+   "set aside",
+   "line",
+   "together",
+   517,
+   "",
+   5,
+   1.438,
+   0.012
+  ],
+  [
+   "ja",
+   "set aside",
+   "first",
+   "one stage",
+   180,
+   1939,
+   12,
+   0.354,
+   0.0
+  ],
+  [
+   "ja",
+   "set aside",
+   "first",
+   "two stages",
+   222,
+   1939,
+   2,
+   0.233,
+   0.029
+  ],
+  [
+   "ja",
+   "set aside",
+   "first",
+   "three stages",
+   115,
+   1939,
+   2,
+   0.392,
+   0.057
+  ],
+  [
+   "ja",
+   "set aside",
+   "first",
+   "together",
+   517,
+   "",
+   16,
+   0.979,
+   0.0
+  ],
+  [
+   "ja",
+   "set aside",
+   "last",
+   "one stage",
+   180,
+   2141,
+   4,
+   0.378,
+   0.0
+  ],
+  [
+   "ja",
+   "set aside",
+   "last",
+   "two stages",
+   222,
+   2141,
+   2,
+   0.268,
+   0.027
+  ],
+  [
+   "ja",
+   "set aside",
+   "last",
+   "three stages",
+   115,
+   2141,
+   1,
+   0.414,
+   0.339
+  ],
+  [
+   "ja",
+   "set aside",
+   "last",
+   "together",
+   517,
+   "",
+   7,
+   1.06,
+   0.0
+  ],
+  [
+   "ja",
+   "ordinary",
+   "line",
+   "one stage",
+   88,
+   2825,
+   0,
+   0.487,
+   1.0
+  ],
+  [
+   "ja",
+   "ordinary",
+   "line",
+   "two stages",
+   219,
+   2825,
+   0,
+   0.358,
+   1.0
+  ],
+  [
+   "ja",
+   "ordinary",
+   "line",
+   "three stages",
+   115,
+   2825,
+   3,
+   0.494,
+   0.018
+  ],
+  [
+   "ja",
+   "ordinary",
+   "line",
+   "together",
+   422,
+   "",
+   3,
+   1.339,
+   0.164
+  ],
+  [
+   "ja",
+   "ordinary",
+   "first",
+   "one stage",
+   88,
+   1742,
+   1,
+   0.363,
+   0.302
+  ],
+  [
+   "ja",
+   "ordinary",
+   "first",
+   "two stages",
+   219,
+   1742,
+   0,
+   0.163,
+   1.0
+  ],
+  [
+   "ja",
+   "ordinary",
+   "first",
+   "three stages",
+   115,
+   1742,
+   0,
+   0.355,
+   1.0
+  ],
+  [
+   "ja",
+   "ordinary",
+   "first",
+   "together",
+   422,
+   "",
+   1,
+   0.881,
+   0.569
+  ],
+  [
+   "ja",
+   "ordinary",
+   "last",
+   "one stage",
+   88,
+   1938,
+   4,
+   0.439,
+   0.003
+  ],
+  [
+   "ja",
+   "ordinary",
+   "last",
+   "two stages",
+   219,
+   1938,
+   0,
+   0.192,
+   1.0
+  ],
+  [
+   "ja",
+   "ordinary",
+   "last",
+   "three stages",
+   115,
+   1938,
+   2,
+   0.349,
+   0.051
+  ],
+  [
+   "ja",
+   "ordinary",
+   "last",
+   "together",
+   422,
+   "",
+   6,
+   0.98,
+   0.001
+  ],
+  [
+   "en",
+   "all",
+   "line",
+   "one stage",
+   200,
+   3088,
+   2,
+   0.423,
+   0.073
+  ],
+  [
+   "en",
+   "all",
+   "line",
+   "two stages",
+   224,
+   3088,
+   0,
+   0.403,
+   1.0
+  ],
+  [
+   "en",
+   "all",
+   "line",
+   "three stages",
+   116,
+   3088,
+   0,
+   0.409,
+   1.0
+  ],
+  [
+   "en",
+   "all",
+   "line",
+   "together",
+   540,
+   "",
+   2,
+   1.235,
+   0.351
+  ],
+  [
+   "en",
+   "all",
+   "first",
+   "one stage",
+   200,
+   2078,
+   10,
+   0.34,
+   0.0
+  ],
+  [
+   "en",
+   "all",
+   "first",
+   "two stages",
+   224,
+   2078,
+   3,
+   0.241,
+   0.004
+  ],
+  [
+   "en",
+   "all",
+   "first",
+   "three stages",
+   116,
+   2078,
+   1,
+   0.369,
+   0.3
+  ],
+  [
+   "en",
+   "all",
+   "first",
+   "together",
+   540,
+   "",
+   14,
+   0.95,
+   0.0
+  ],
+  [
+   "en",
+   "all",
+   "last",
+   "one stage",
+   200,
+   2256,
+   4,
+   0.351,
+   0.0
+  ],
+  [
+   "en",
+   "all",
+   "last",
+   "two stages",
+   224,
+   2256,
+   2,
+   0.273,
+   0.025
+  ],
+  [
+   "en",
+   "all",
+   "last",
+   "three stages",
+   116,
+   2256,
+   0,
+   0.403,
+   1.0
+  ],
+  [
+   "en",
+   "all",
+   "last",
+   "together",
+   540,
+   "",
+   6,
+   1.027,
+   0.001
+  ],
+  [
+   "en",
+   "set aside",
+   "line",
+   "one stage",
+   180,
+   3052,
+   1,
+   0.44,
+   0.357
+  ],
+  [
+   "en",
+   "set aside",
+   "line",
+   "two stages",
+   222,
+   3052,
+   0,
+   0.376,
+   1.0
+  ],
+  [
+   "en",
+   "set aside",
+   "line",
+   "three stages",
+   115,
+   3052,
+   1,
+   0.413,
+   0.329
+  ],
+  [
+   "en",
+   "set aside",
+   "line",
+   "together",
+   517,
+   "",
+   2,
+   1.229,
+   0.345
+  ],
+  [
+   "en",
+   "set aside",
+   "first",
+   "one stage",
+   180,
+   2044,
+   9,
+   0.3,
+   0.0
+  ],
+  [
+   "en",
+   "set aside",
+   "first",
+   "two stages",
+   222,
+   2044,
+   3,
+   0.247,
+   0.005
+  ],
+  [
+   "en",
+   "set aside",
+   "first",
+   "three stages",
+   115,
+   2044,
+   1,
+   0.393,
+   0.324
+  ],
+  [
+   "en",
+   "set aside",
+   "first",
+   "together",
+   517,
+   "",
+   13,
+   0.94,
+   0.0
+  ],
+  [
+   "en",
+   "set aside",
+   "last",
+   "one stage",
+   180,
+   2217,
+   4,
+   0.406,
+   0.002
+  ],
+  [
+   "en",
+   "set aside",
+   "last",
+   "two stages",
+   222,
+   2217,
+   2,
+   0.28,
+   0.032
+  ],
+  [
+   "en",
+   "set aside",
+   "last",
+   "three stages",
+   115,
+   2217,
+   0,
+   0.436,
+   1.0
+  ],
+  [
+   "en",
+   "set aside",
+   "last",
+   "together",
+   517,
+   "",
+   6,
+   1.122,
+   0.002
+  ],
+  [
+   "en",
+   "ordinary",
+   "line",
+   "one stage",
+   88,
+   2915,
+   0,
+   0.468,
+   1.0
+  ],
+  [
+   "en",
+   "ordinary",
+   "line",
+   "two stages",
+   219,
+   2915,
+   0,
+   0.352,
+   1.0
+  ],
+  [
+   "en",
+   "ordinary",
+   "line",
+   "three stages",
+   115,
+   2915,
+   1,
+   0.438,
+   0.341
+  ],
+  [
+   "en",
+   "ordinary",
+   "line",
+   "together",
+   422,
+   "",
+   1,
+   1.258,
+   0.694
+  ],
+  [
+   "en",
+   "ordinary",
+   "first",
+   "one stage",
+   88,
+   1838,
+   0,
+   0.352,
+   1.0
+  ],
+  [
+   "en",
+   "ordinary",
+   "first",
+   "two stages",
+   219,
+   1838,
+   0,
+   0.185,
+   1.0
+  ],
+  [
+   "en",
+   "ordinary",
+   "first",
+   "three stages",
+   115,
+   1838,
+   0,
+   0.328,
+   1.0
+  ],
+  [
+   "en",
+   "ordinary",
+   "first",
+   "together",
+   422,
+   "",
+   0,
+   0.865,
+   1.0
+  ],
+  [
+   "en",
+   "ordinary",
+   "last",
+   "one stage",
+   88,
+   2034,
+   0,
+   0.415,
+   1.0
+  ],
+  [
+   "en",
+   "ordinary",
+   "last",
+   "two stages",
+   219,
+   2034,
+   0,
+   0.175,
+   1.0
+  ],
+  [
+   "en",
+   "ordinary",
+   "last",
+   "three stages",
+   115,
+   2034,
+   0,
+   0.337,
+   1.0
+  ],
+  [
+   "en",
+   "ordinary",
+   "last",
+   "together",
+   422,
+   "",
+   0,
+   0.927,
+   1.0
+  ],
+  [
+   "fr",
+   "all",
+   "line",
+   "one stage",
+   200,
+   3250,
+   2,
+   0.469,
+   0.087
+  ],
+  [
+   "fr",
+   "all",
+   "line",
+   "two stages",
+   224,
+   3250,
+   1,
+   0.461,
+   0.346
+  ],
+  [
+   "fr",
+   "all",
+   "line",
+   "three stages",
+   116,
+   3250,
+   1,
+   0.488,
+   0.374
+  ],
+  [
+   "fr",
+   "all",
+   "line",
+   "together",
+   540,
+   "",
+   4,
+   1.418,
+   0.072
+  ],
+  [
+   "fr",
+   "all",
+   "first",
+   "one stage",
+   200,
+   2188,
+   14,
+   0.397,
+   0.0
+  ],
+  [
+   "fr",
+   "all",
+   "first",
+   "two stages",
+   224,
+   2188,
+   2,
+   0.293,
+   0.038
+  ],
+  [
+   "fr",
+   "all",
+   "first",
+   "three stages",
+   116,
+   2188,
+   3,
+   0.448,
+   0.016
+  ],
+  [
+   "fr",
+   "all",
+   "first",
+   "together",
+   540,
+   "",
+   19,
+   1.138,
+   0.0
+  ],
+  [
+   "fr",
+   "all",
+   "last",
+   "one stage",
+   200,
+   2348,
+   9,
+   0.405,
+   0.0
+  ],
+  [
+   "fr",
+   "all",
+   "last",
+   "two stages",
+   224,
+   2348,
+   1,
+   0.263,
+   0.224
+  ],
+  [
+   "fr",
+   "all",
+   "last",
+   "three stages",
+   116,
+   2348,
+   1,
+   0.476,
+   0.39
+  ],
+  [
+   "fr",
+   "all",
+   "last",
+   "together",
+   540,
+   "",
+   11,
+   1.144,
+   0.0
+  ],
+  [
+   "fr",
+   "set aside",
+   "line",
+   "one stage",
+   180,
+   3226,
+   1,
+   0.465,
+   0.354
+  ],
+  [
+   "fr",
+   "set aside",
+   "line",
+   "two stages",
+   222,
+   3226,
+   0,
+   0.437,
+   1.0
+  ],
+  [
+   "fr",
+   "set aside",
+   "line",
+   "three stages",
+   115,
+   3226,
+   0,
+   0.485,
+   1.0
+  ],
+  [
+   "fr",
+   "set aside",
+   "line",
+   "together",
+   517,
+   "",
+   1,
+   1.387,
+   0.735
+  ],
+  [
+   "fr",
+   "set aside",
+   "first",
+   "one stage",
+   180,
+   2161,
+   7,
+   0.414,
+   0.0
+  ],
+  [
+   "fr",
+   "set aside",
+   "first",
+   "two stages",
+   222,
+   2161,
+   2,
+   0.268,
+   0.032
+  ],
+  [
+   "fr",
+   "set aside",
+   "first",
+   "three stages",
+   115,
+   2161,
+   3,
+   0.458,
+   0.01
+  ],
+  [
+   "fr",
+   "set aside",
+   "first",
+   "together",
+   517,
+   "",
+   12,
+   1.14,
+   0.0
+  ],
+  [
+   "fr",
+   "set aside",
+   "last",
+   "one stage",
+   180,
+   2327,
+   3,
+   0.442,
+   0.01
+  ],
+  [
+   "fr",
+   "set aside",
+   "last",
+   "two stages",
+   222,
+   2327,
+   1,
+   0.298,
+   0.25
+  ],
+  [
+   "fr",
+   "set aside",
+   "last",
+   "three stages",
+   115,
+   2327,
+   0,
+   0.453,
+   1.0
+  ],
+  [
+   "fr",
+   "set aside",
+   "last",
+   "together",
+   517,
+   "",
+   4,
+   1.193,
+   0.029
+  ],
+  [
+   "fr",
+   "ordinary",
+   "line",
+   "one stage",
+   88,
+   3100,
+   1,
+   0.459,
+   0.363
+  ],
+  [
+   "fr",
+   "ordinary",
+   "line",
+   "two stages",
+   219,
+   3100,
+   0,
+   0.422,
+   1.0
+  ],
+  [
+   "fr",
+   "ordinary",
+   "line",
+   "three stages",
+   115,
+   3100,
+   2,
+   0.517,
+   0.095
+  ],
+  [
+   "fr",
+   "ordinary",
+   "line",
+   "together",
+   422,
+   "",
+   3,
+   1.398,
+   0.167
+  ],
+  [
+   "fr",
+   "ordinary",
+   "first",
+   "one stage",
+   88,
+   1965,
+   0,
+   0.399,
+   1.0
+  ],
+  [
+   "fr",
+   "ordinary",
+   "first",
+   "two stages",
+   219,
+   1965,
+   1,
+   0.205,
+   0.183
+  ],
+  [
+   "fr",
+   "ordinary",
+   "first",
+   "three stages",
+   115,
+   1965,
+   2,
+   0.357,
+   0.052
+  ],
+  [
+   "fr",
+   "ordinary",
+   "first",
+   "together",
+   422,
+   "",
+   3,
+   0.961,
+   0.077
+  ],
+  [
+   "fr",
+   "ordinary",
+   "last",
+   "one stage",
+   88,
+   2159,
+   0,
+   0.445,
+   1.0
+  ],
+  [
+   "fr",
+   "ordinary",
+   "last",
+   "two stages",
+   219,
+   2159,
+   0,
+   0.256,
+   1.0
+  ],
+  [
+   "fr",
+   "ordinary",
+   "last",
+   "three stages",
+   115,
+   2159,
+   1,
+   0.359,
+   0.298
+  ],
+  [
+   "fr",
+   "ordinary",
+   "last",
+   "together",
+   422,
+   "",
+   1,
+   1.06,
+   0.636
+  ],
+  [
+   "de",
+   "all",
+   "line",
+   "one stage",
+   200,
+   3418,
+   3,
+   0.507,
+   0.018
+  ],
+  [
+   "de",
+   "all",
+   "line",
+   "two stages",
+   224,
+   3418,
+   3,
+   0.445,
+   0.01
+  ],
+  [
+   "de",
+   "all",
+   "line",
+   "three stages",
+   116,
+   3418,
+   1,
+   0.565,
+   0.421
+  ],
+  [
+   "de",
+   "all",
+   "line",
+   "together",
+   540,
+   "",
+   7,
+   1.517,
+   0.0
+  ],
+  [
+   "de",
+   "all",
+   "first",
+   "one stage",
+   200,
+   2167,
+   9,
+   0.363,
+   0.0
+  ],
+  [
+   "de",
+   "all",
+   "first",
+   "two stages",
+   224,
+   2167,
+   2,
+   0.25,
+   0.027
+  ],
+  [
+   "de",
+   "all",
+   "first",
+   "three stages",
+   116,
+   2167,
+   0,
+   0.375,
+   1.0
+  ],
+  [
+   "de",
+   "all",
+   "first",
+   "together",
+   540,
+   "",
+   11,
+   0.988,
+   0.0
+  ],
+  [
+   "de",
+   "all",
+   "last",
+   "one stage",
+   200,
+   2328,
+   3,
+   0.418,
+   0.012
+  ],
+  [
+   "de",
+   "all",
+   "last",
+   "two stages",
+   224,
+   2328,
+   2,
+   0.274,
+   0.029
+  ],
+  [
+   "de",
+   "all",
+   "last",
+   "three stages",
+   116,
+   2328,
+   0,
+   0.445,
+   1.0
+  ],
+  [
+   "de",
+   "all",
+   "last",
+   "together",
+   540,
+   "",
+   5,
+   1.137,
+   0.003
+  ],
+  [
+   "de",
+   "set aside",
+   "line",
+   "one stage",
+   180,
+   3385,
+   2,
+   0.489,
+   0.097
+  ],
+  [
+   "de",
+   "set aside",
+   "line",
+   "two stages",
+   222,
+   3385,
+   2,
+   0.429,
+   0.081
+  ],
+  [
+   "de",
+   "set aside",
+   "line",
+   "three stages",
+   115,
+   3385,
+   1,
+   0.508,
+   0.403
+  ],
+  [
+   "de",
+   "set aside",
+   "line",
+   "together",
+   517,
+   "",
+   5,
+   1.426,
+   0.014
+  ],
+  [
+   "de",
+   "set aside",
+   "first",
+   "one stage",
+   180,
+   2133,
+   6,
+   0.376,
+   0.0
+  ],
+  [
+   "de",
+   "set aside",
+   "first",
+   "two stages",
+   222,
+   2133,
+   2,
+   0.219,
+   0.017
+  ],
+  [
+   "de",
+   "set aside",
+   "first",
+   "three stages",
+   115,
+   2133,
+   1,
+   0.399,
+   0.321
+  ],
+  [
+   "de",
+   "set aside",
+   "first",
+   "together",
+   517,
+   "",
+   9,
+   0.994,
+   0.0
+  ],
+  [
+   "de",
+   "set aside",
+   "last",
+   "one stage",
+   180,
+   2299,
+   3,
+   0.384,
+   0.01
+  ],
+  [
+   "de",
+   "set aside",
+   "last",
+   "two stages",
+   222,
+   2299,
+   1,
+   0.296,
+   0.256
+  ],
+  [
+   "de",
+   "set aside",
+   "last",
+   "three stages",
+   115,
+   2299,
+   1,
+   0.457,
+   0.373
+  ],
+  [
+   "de",
+   "set aside",
+   "last",
+   "together",
+   517,
+   "",
+   5,
+   1.137,
+   0.008
+  ],
+  [
+   "de",
+   "ordinary",
+   "line",
+   "one stage",
+   88,
+   3214,
+   1,
+   0.509,
+   0.398
+  ],
+  [
+   "de",
+   "ordinary",
+   "line",
+   "two stages",
+   219,
+   3214,
+   2,
+   0.376,
+   0.062
+  ],
+  [
+   "de",
+   "ordinary",
+   "line",
+   "three stages",
+   115,
+   3214,
+   1,
+   0.456,
+   0.358
+  ],
+  [
+   "de",
+   "ordinary",
+   "line",
+   "together",
+   422,
+   "",
+   4,
+   1.341,
+   0.053
+  ],
+  [
+   "de",
+   "ordinary",
+   "first",
+   "one stage",
+   88,
+   1910,
+   0,
+   0.405,
+   1.0
+  ],
+  [
+   "de",
+   "ordinary",
+   "first",
+   "two stages",
+   219,
+   1910,
+   1,
+   0.183,
+   0.164
+  ],
+  [
+   "de",
+   "ordinary",
+   "first",
+   "three stages",
+   115,
+   1910,
+   0,
+   0.318,
+   1.0
+  ],
+  [
+   "de",
+   "ordinary",
+   "first",
+   "together",
+   422,
+   "",
+   1,
+   0.906,
+   0.581
+  ],
+  [
+   "de",
+   "ordinary",
+   "last",
+   "one stage",
+   88,
+   2101,
+   0,
+   0.449,
+   1.0
+  ],
+  [
+   "de",
+   "ordinary",
+   "last",
+   "two stages",
+   219,
+   2101,
+   1,
+   0.213,
+   0.192
+  ],
+  [
+   "de",
+   "ordinary",
+   "last",
+   "three stages",
+   115,
+   2101,
+   0,
+   0.353,
+   1.0
+  ],
+  [
+   "de",
+   "ordinary",
+   "last",
+   "together",
+   422,
+   "",
+   1,
+   1.015,
+   0.642
+  ]
+ ],
+ "others": [
+  [
+   "ja",
+   "line",
+   "number of stages",
+   3,
+   1.0,
+   0,
+   3,
+   {
+    "one stage": [
+     88,
+     0
+    ],
+    "three stages": [
+     115,
+     3
+    ],
+    "two stages": [
+     219,
+     0
+    ]
+   }
+  ],
+  [
+   "ja",
+   "line",
+   "type",
+   16,
+   18.75,
+   2,
+   34,
+   {
+    "Bug": [
+     41,
+     19
+    ],
+    "Dark": [
+     40,
+     4
+    ],
+    "Electric": [
+     33,
+     33
+    ],
+    "Fairy": [
+     32,
+     2
+    ],
+    "Fighting": [
+     39,
+     23
+    ],
+    "Fire": [
+     36,
+     34
+    ],
+    "Flying": [
+     60,
+     15
+    ],
+    "Ghost": [
+     37,
+     29
+    ],
+    "Grass": [
+     52,
+     28
+    ],
+    "Ground": [
+     36,
+     15
+    ],
+    "Normal": [
+     69,
+     4
+    ],
+    "Poison": [
+     35,
+     19
+    ],
+    "Psychic": [
+     44,
+     20
+    ],
+    "Rock": [
+     39,
+     14
+    ],
+    "Steel": [
+     37,
+     10
+    ],
+    "Water": [
+     75,
+     31
+    ]
+   }
+  ],
+  [
+   "ja",
+   "line",
+   "Egg Group",
+   11,
+   12.82,
+   3,
+   29,
+   {
+    "Amorphous": [
+     31,
+     11
+    ],
+    "Bug": [
+     42,
+     18
+    ],
+    "Dragon": [
+     30,
+     5
+    ],
+    "Fairy": [
+     35,
+     3
+    ],
+    "Field": [
+     132,
+     15
+    ],
+    "Flying": [
+     37,
+     15
+    ],
+    "Grass": [
+     38,
+     29
+    ],
+    "Human-Like": [
+     34,
+     9
+    ],
+    "Mineral": [
+     41,
+     9
+    ],
+    "Monster": [
+     36,
+     4
+    ],
+    "Water 1": [
+     52,
+     23
+    ]
+   }
+  ],
+  [
+   "ja",
+   "line",
+   "colour",
+   9,
+   5.33,
+   0,
+   17,
+   {
+    "Blue": [
+     80,
+     10
+    ],
+    "Brown": [
+     81,
+     1
+    ],
+    "Gray": [
+     55,
+     4
+    ],
+    "Green": [
+     64,
+     7
+    ],
+    "Pink": [
+     35,
+     2
+    ],
+    "Purple": [
+     47,
+     0
+    ],
+    "Red": [
+     52,
+     17
+    ],
+    "White": [
+     49,
+     4
+    ],
+    "Yellow": [
+     52,
+     3
+    ]
+   }
+  ],
+  [
+   "ja",
+   "line",
+   "shape",
+   6,
+   6.67,
+   0,
+   17,
+   {
+    "Armor": [
+     33,
+     8
+    ],
+    "Ball": [
+     37,
+     0
+    ],
+    "Humanoid": [
+     82,
+     4
+    ],
+    "Quadruped": [
+     94,
+     9
+    ],
+    "Upright": [
+     119,
+     2
+    ],
+    "Wings": [
+     40,
+     17
+    ]
+   }
+  ],
+  [
+   "ja",
+   "line",
+   "generation",
+   9,
+   1.0,
+   0,
+   3,
+   {
+    "Generation 1": [
+     72,
+     0
+    ],
+    "Generation 2": [
+     62,
+     1
+    ],
+    "Generation 3": [
+     65,
+     2
+    ],
+    "Generation 4": [
+     58,
+     3
+    ],
+    "Generation 5": [
+     69,
+     1
+    ],
+    "Generation 6": [
+     32,
+     1
+    ],
+    "Generation 7": [
+     34,
+     1
+    ],
+    "Generation 8": [
+     49,
+     0
+    ],
+    "Generation 9": [
+     47,
+     0
+    ]
+   }
+  ],
+  [
+   "ja",
+   "first",
+   "number of stages",
+   3,
+   0.33,
+   0,
+   1,
+   {
+    "one stage": [
+     88,
+     1
+    ],
+    "three stages": [
+     115,
+     0
+    ],
+    "two stages": [
+     219,
+     0
+    ]
+   }
+  ],
+  [
+   "ja",
+   "first",
+   "type",
+   10,
+   10.6,
+   1,
+   20,
+   {
+    "Bug": [
+     41,
+     7
+    ],
+    "Electric": [
+     31,
+     20
+    ],
+    "Fire": [
+     31,
+     16
+    ],
+    "Flying": [
+     48,
+     11
+    ],
+    "Grass": [
+     50,
+     11
+    ],
+    "Normal": [
+     69,
+     1
+    ],
+    "Poison": [
+     33,
+     6
+    ],
+    "Psychic": [
+     35,
+     3
+    ],
+    "Rock": [
+     35,
+     14
+    ],
+    "Water": [
+     72,
+     17
+    ]
+   }
+  ],
+  [
+   "ja",
+   "first",
+   "Egg Group",
+   11,
+   6.45,
+   1,
+   14,
+   {
+    "Amorphous": [
+     31,
+     7
+    ],
+    "Bug": [
+     42,
+     8
+    ],
+    "Dragon": [
+     30,
+     2
+    ],
+    "Fairy": [
+     35,
+     1
+    ],
+    "Field": [
+     132,
+     10
+    ],
+    "Flying": [
+     37,
+     7
+    ],
+    "Grass": [
+     38,
+     14
+    ],
+    "Human-Like": [
+     34,
+     3
+    ],
+    "Mineral": [
+     40,
+     6
+    ],
+    "Monster": [
+     36,
+     2
+    ],
+    "Water 1": [
+     52,
+     11
+    ]
+   }
+  ],
+  [
+   "ja",
+   "first",
+   "colour",
+   9,
+   1.89,
+   0,
+   5,
+   {
+    "Blue": [
+     66,
+     3
+    ],
+    "Brown": [
+     68,
+     0
+    ],
+    "Gray": [
+     43,
+     0
+    ],
+    "Green": [
+     49,
+     0
+    ],
+    "Pink": [
+     31,
+     3
+    ],
+    "Purple": [
+     33,
+     1
+    ],
+    "Red": [
+     37,
+     5
+    ],
+    "White": [
+     38,
+     2
+    ],
+    "Yellow": [
+     37,
+     3
+    ]
+   }
+  ],
+  [
+   "ja",
+   "first",
+   "shape",
+   6,
+   3.0,
+   0,
+   8,
+   {
+    "Armor": [
+     32,
+     5
+    ],
+    "Ball": [
+     34,
+     2
+    ],
+    "Humanoid": [
+     46,
+     0
+    ],
+    "Quadruped": [
+     83,
+     3
+    ],
+    "Upright": [
+     74,
+     0
+    ],
+    "Wings": [
+     36,
+     8
+    ]
+   }
+  ],
+  [
+   "ja",
+   "first",
+   "generation",
+   9,
+   0.44,
+   0,
+   2,
+   {
+    "Generation 1": [
+     62,
+     0
+    ],
+    "Generation 2": [
+     48,
+     0
+    ],
+    "Generation 3": [
+     63,
+     2
+    ],
+    "Generation 4": [
+     38,
+     0
+    ],
+    "Generation 5": [
+     69,
+     1
+    ],
+    "Generation 6": [
+     31,
+     0
+    ],
+    "Generation 7": [
+     34,
+     0
+    ],
+    "Generation 8": [
+     37,
+     1
+    ],
+    "Generation 9": [
+     40,
+     0
+    ]
+   }
+  ],
+  [
+   "ja",
+   "last",
+   "number of stages",
+   3,
+   2.0,
+   0,
+   4,
+   {
+    "one stage": [
+     88,
+     4
+    ],
+    "three stages": [
+     115,
+     2
+    ],
+    "two stages": [
+     219,
+     0
+    ]
+   }
+  ],
+  [
+   "ja",
+   "last",
+   "type",
+   16,
+   9.81,
+   1,
+   23,
+   {
+    "Bug": [
+     40,
+     11
+    ],
+    "Dark": [
+     40,
+     1
+    ],
+    "Electric": [
+     33,
+     23
+    ],
+    "Fairy": [
+     31,
+     1
+    ],
+    "Fighting": [
+     39,
+     12
+    ],
+    "Fire": [
+     36,
+     20
+    ],
+    "Flying": [
+     57,
+     11
+    ],
+    "Ghost": [
+     37,
+     7
+    ],
+    "Grass": [
+     52,
+     15
+    ],
+    "Ground": [
+     34,
+     6
+    ],
+    "Normal": [
+     64,
+     1
+    ],
+    "Poison": [
+     35,
+     9
+    ],
+    "Psychic": [
+     44,
+     15
+    ],
+    "Rock": [
+     37,
+     3
+    ],
+    "Steel": [
+     37,
+     5
+    ],
+    "Water": [
+     71,
+     17
+    ]
+   }
+  ],
+  [
+   "ja",
+   "last",
+   "Egg Group",
+   11,
+   6.91,
+   2,
+   17,
+   {
+    "Amorphous": [
+     31,
+     4
+    ],
+    "Bug": [
+     42,
+     12
+    ],
+    "Dragon": [
+     30,
+     5
+    ],
+    "Fairy": [
+     35,
+     2
+    ],
+    "Field": [
+     132,
+     5
+    ],
+    "Flying": [
+     37,
+     11
+    ],
+    "Grass": [
+     38,
+     17
+    ],
+    "Human-Like": [
+     34,
+     5
+    ],
+    "Mineral": [
+     41,
+     4
+    ],
+    "Monster": [
+     36,
+     3
+    ],
+    "Water 1": [
+     52,
+     8
+    ]
+   }
+  ],
+  [
+   "ja",
+   "last",
+   "colour",
+   8,
+   2.75,
+   0,
+   5,
+   {
+    "Blue": [
+     70,
+     4
+    ],
+    "Brown": [
+     63,
+     0
+    ],
+    "Gray": [
+     43,
+     4
+    ],
+    "Green": [
+     55,
+     5
+    ],
+    "Purple": [
+     42,
+     0
+    ],
+    "Red": [
+     47,
+     3
+    ],
+    "White": [
+     37,
+     2
+    ],
+    "Yellow": [
+     40,
+     4
+    ]
+   }
+  ],
+  [
+   "ja",
+   "last",
+   "shape",
+   4,
+   5.25,
+   2,
+   11,
+   {
+    "Humanoid": [
+     66,
+     2
+    ],
+    "Quadruped": [
+     65,
+     6
+    ],
+    "Upright": [
+     101,
+     2
+    ],
+    "Wings": [
+     38,
+     11
+    ]
+   }
+  ],
+  [
+   "ja",
+   "last",
+   "generation",
+   9,
+   0.89,
+   0,
+   3,
+   {
+    "Generation 1": [
+     57,
+     1
+    ],
+    "Generation 2": [
+     41,
+     0
+    ],
+    "Generation 3": [
+     59,
+     2
+    ],
+    "Generation 4": [
+     52,
+     3
+    ],
+    "Generation 5": [
+     67,
+     0
+    ],
+    "Generation 6": [
+     32,
+     0
+    ],
+    "Generation 7": [
+     34,
+     1
+    ],
+    "Generation 8": [
+     47,
+     0
+    ],
+    "Generation 9": [
+     47,
+     1
+    ]
+   }
+  ],
+  [
+   "en",
+   "line",
+   "number of stages",
+   3,
+   0.33,
+   0,
+   1,
+   {
+    "one stage": [
+     88,
+     0
+    ],
+    "three stages": [
+     115,
+     1
+    ],
+    "two stages": [
+     219,
+     0
+    ]
+   }
+  ],
+  [
+   "en",
+   "line",
+   "type",
+   16,
+   17.0,
+   2,
+   32,
+   {
+    "Bug": [
+     41,
+     18
+    ],
+    "Dark": [
+     40,
+     5
+    ],
+    "Electric": [
+     33,
+     31
+    ],
+    "Fairy": [
+     32,
+     2
+    ],
+    "Fighting": [
+     39,
+     15
+    ],
+    "Fire": [
+     36,
+     28
+    ],
+    "Flying": [
+     60,
+     16
+    ],
+    "Ghost": [
+     37,
+     20
+    ],
+    "Grass": [
+     52,
+     25
+    ],
+    "Ground": [
+     36,
+     11
+    ],
+    "Normal": [
+     69,
+     2
+    ],
+    "Poison": [
+     35,
+     24
+    ],
+    "Psychic": [
+     44,
+     15
+    ],
+    "Rock": [
+     39,
+     22
+    ],
+    "Steel": [
+     37,
+     6
+    ],
+    "Water": [
+     75,
+     32
+    ]
+   }
+  ],
+  [
+   "en",
+   "line",
+   "Egg Group",
+   11,
+   10.64,
+   2,
+   28,
+   {
+    "Amorphous": [
+     31,
+     7
+    ],
+    "Bug": [
+     42,
+     18
+    ],
+    "Dragon": [
+     30,
+     2
+    ],
+    "Fairy": [
+     35,
+     3
+    ],
+    "Field": [
+     132,
+     10
+    ],
+    "Flying": [
+     37,
+     14
+    ],
+    "Grass": [
+     38,
+     28
+    ],
+    "Human-Like": [
+     34,
+     6
+    ],
+    "Mineral": [
+     41,
+     9
+    ],
+    "Monster": [
+     36,
+     3
+    ],
+    "Water 1": [
+     52,
+     17
+    ]
+   }
+  ],
+  [
+   "en",
+   "line",
+   "colour",
+   9,
+   5.89,
+   1,
+   12,
+   {
+    "Blue": [
+     80,
+     12
+    ],
+    "Brown": [
+     81,
+     1
+    ],
+    "Gray": [
+     55,
+     5
+    ],
+    "Green": [
+     64,
+     7
+    ],
+    "Pink": [
+     35,
+     3
+    ],
+    "Purple": [
+     47,
+     1
+    ],
+    "Red": [
+     52,
+     12
+    ],
+    "White": [
+     49,
+     7
+    ],
+    "Yellow": [
+     52,
+     5
+    ]
+   }
+  ],
+  [
+   "en",
+   "line",
+   "shape",
+   6,
+   7.33,
+   2,
+   17,
+   {
+    "Armor": [
+     33,
+     6
+    ],
+    "Ball": [
+     37,
+     2
+    ],
+    "Humanoid": [
+     82,
+     6
+    ],
+    "Quadruped": [
+     94,
+     11
+    ],
+    "Upright": [
+     119,
+     2
+    ],
+    "Wings": [
+     40,
+     17
+    ]
+   }
+  ],
+  [
+   "en",
+   "line",
+   "generation",
+   9,
+   1.44,
+   0,
+   3,
+   {
+    "Generation 1": [
+     72,
+     3
+    ],
+    "Generation 2": [
+     62,
+     0
+    ],
+    "Generation 3": [
+     65,
+     2
+    ],
+    "Generation 4": [
+     58,
+     0
+    ],
+    "Generation 5": [
+     69,
+     1
+    ],
+    "Generation 6": [
+     32,
+     1
+    ],
+    "Generation 7": [
+     34,
+     3
+    ],
+    "Generation 8": [
+     49,
+     2
+    ],
+    "Generation 9": [
+     47,
+     1
+    ]
+   }
+  ],
+  [
+   "en",
+   "first",
+   "number of stages",
+   3,
+   0.0,
+   0,
+   0,
+   {
+    "one stage": [
+     88,
+     0
+    ],
+    "three stages": [
+     115,
+     0
+    ],
+    "two stages": [
+     219,
+     0
+    ]
+   }
+  ],
+  [
+   "en",
+   "first",
+   "type",
+   10,
+   11.5,
+   1,
+   20,
+   {
+    "Bug": [
+     41,
+     9
+    ],
+    "Electric": [
+     31,
+     19
+    ],
+    "Fire": [
+     31,
+     17
+    ],
+    "Flying": [
+     48,
+     9
+    ],
+    "Grass": [
+     50,
+     7
+    ],
+    "Normal": [
+     69,
+     1
+    ],
+    "Poison": [
+     33,
+     14
+    ],
+    "Psychic": [
+     35,
+     4
+    ],
+    "Rock": [
+     35,
+     20
+    ],
+    "Water": [
+     72,
+     15
+    ]
+   }
+  ],
+  [
+   "en",
+   "first",
+   "Egg Group",
+   11,
+   5.91,
+   0,
+   14,
+   {
+    "Amorphous": [
+     31,
+     5
+    ],
+    "Bug": [
+     42,
+     11
+    ],
+    "Dragon": [
+     30,
+     1
+    ],
+    "Fairy": [
+     35,
+     2
+    ],
+    "Field": [
+     132,
+     6
+    ],
+    "Flying": [
+     37,
+     7
+    ],
+    "Grass": [
+     38,
+     14
+    ],
+    "Human-Like": [
+     34,
+     1
+    ],
+    "Mineral": [
+     40,
+     9
+    ],
+    "Monster": [
+     36,
+     0
+    ],
+    "Water 1": [
+     52,
+     9
+    ]
+   }
+  ],
+  [
+   "en",
+   "first",
+   "colour",
+   9,
+   1.89,
+   0,
+   5,
+   {
+    "Blue": [
+     66,
+     3
+    ],
+    "Brown": [
+     68,
+     1
+    ],
+    "Gray": [
+     43,
+     2
+    ],
+    "Green": [
+     49,
+     0
+    ],
+    "Pink": [
+     31,
+     1
+    ],
+    "Purple": [
+     33,
+     1
+    ],
+    "Red": [
+     37,
+     5
+    ],
+    "White": [
+     38,
+     1
+    ],
+    "Yellow": [
+     37,
+     3
+    ]
+   }
+  ],
+  [
+   "en",
+   "first",
+   "shape",
+   6,
+   3.33,
+   0,
+   8,
+   {
+    "Armor": [
+     32,
+     4
+    ],
+    "Ball": [
+     34,
+     2
+    ],
+    "Humanoid": [
+     46,
+     0
+    ],
+    "Quadruped": [
+     83,
+     6
+    ],
+    "Upright": [
+     74,
+     0
+    ],
+    "Wings": [
+     36,
+     8
+    ]
+   }
+  ],
+  [
+   "en",
+   "first",
+   "generation",
+   9,
+   0.44,
+   0,
+   3,
+   {
+    "Generation 1": [
+     62,
+     3
+    ],
+    "Generation 2": [
+     48,
+     0
+    ],
+    "Generation 3": [
+     63,
+     0
+    ],
+    "Generation 4": [
+     38,
+     0
+    ],
+    "Generation 5": [
+     69,
+     0
+    ],
+    "Generation 6": [
+     31,
+     0
+    ],
+    "Generation 7": [
+     34,
+     0
+    ],
+    "Generation 8": [
+     37,
+     1
+    ],
+    "Generation 9": [
+     40,
+     0
+    ]
+   }
+  ],
+  [
+   "en",
+   "last",
+   "number of stages",
+   3,
+   0.0,
+   0,
+   0,
+   {
+    "one stage": [
+     88,
+     0
+    ],
+    "three stages": [
+     115,
+     0
+    ],
+    "two stages": [
+     219,
+     0
+    ]
+   }
+  ],
+  [
+   "en",
+   "last",
+   "type",
+   16,
+   10.81,
+   1,
+   23,
+   {
+    "Bug": [
+     40,
+     12
+    ],
+    "Dark": [
+     40,
+     6
+    ],
+    "Electric": [
+     33,
+     23
+    ],
+    "Fairy": [
+     31,
+     4
+    ],
+    "Fighting": [
+     39,
+     12
+    ],
+    "Fire": [
+     36,
+     22
+    ],
+    "Flying": [
+     57,
+     13
+    ],
+    "Ghost": [
+     37,
+     9
+    ],
+    "Grass": [
+     52,
+     14
+    ],
+    "Ground": [
+     34,
+     6
+    ],
+    "Normal": [
+     64,
+     1
+    ],
+    "Poison": [
+     35,
+     17
+    ],
+    "Psychic": [
+     44,
+     11
+    ],
+    "Rock": [
+     37,
+     6
+    ],
+    "Steel": [
+     37,
+     6
+    ],
+    "Water": [
+     71,
+     11
+    ]
+   }
+  ],
+  [
+   "en",
+   "last",
+   "Egg Group",
+   11,
+   6.55,
+   0,
+   17,
+   {
+    "Amorphous": [
+     31,
+     3
+    ],
+    "Bug": [
+     42,
+     13
+    ],
+    "Dragon": [
+     30,
+     4
+    ],
+    "Fairy": [
+     35,
+     2
+    ],
+    "Field": [
+     132,
+     3
+    ],
+    "Flying": [
+     37,
+     9
+    ],
+    "Grass": [
+     38,
+     17
+    ],
+    "Human-Like": [
+     34,
+     7
+    ],
+    "Mineral": [
+     41,
+     5
+    ],
+    "Monster": [
+     36,
+     0
+    ],
+    "Water 1": [
+     52,
+     9
+    ]
+   }
+  ],
+  [
+   "en",
+   "last",
+   "colour",
+   8,
+   3.75,
+   0,
+   8,
+   {
+    "Blue": [
+     70,
+     5
+    ],
+    "Brown": [
+     63,
+     0
+    ],
+    "Gray": [
+     43,
+     4
+    ],
+    "Green": [
+     55,
+     3
+    ],
+    "Purple": [
+     42,
+     2
+    ],
+    "Red": [
+     47,
+     8
+    ],
+    "White": [
+     37,
+     4
+    ],
+    "Yellow": [
+     40,
+     4
+    ]
+   }
+  ],
+  [
+   "en",
+   "last",
+   "shape",
+   4,
+   6.25,
+   3,
+   12,
+   {
+    "Humanoid": [
+     66,
+     3
+    ],
+    "Quadruped": [
+     65,
+     6
+    ],
+    "Upright": [
+     101,
+     4
+    ],
+    "Wings": [
+     38,
+     12
+    ]
+   }
+  ],
+  [
+   "en",
+   "last",
+   "generation",
+   9,
+   0.89,
+   0,
+   3,
+   {
+    "Generation 1": [
+     57,
+     2
+    ],
+    "Generation 2": [
+     41,
+     1
+    ],
+    "Generation 3": [
+     59,
+     0
+    ],
+    "Generation 4": [
+     52,
+     1
+    ],
+    "Generation 5": [
+     67,
+     0
+    ],
+    "Generation 6": [
+     32,
+     0
+    ],
+    "Generation 7": [
+     34,
+     1
+    ],
+    "Generation 8": [
+     47,
+     3
+    ],
+    "Generation 9": [
+     47,
+     0
+    ]
+   }
+  ],
+  [
+   "fr",
+   "line",
+   "number of stages",
+   3,
+   1.0,
+   0,
+   2,
+   {
+    "one stage": [
+     88,
+     1
+    ],
+    "three stages": [
+     115,
+     2
+    ],
+    "two stages": [
+     219,
+     0
+    ]
+   }
+  ],
+  [
+   "fr",
+   "line",
+   "type",
+   16,
+   20.25,
+   2,
+   39,
+   {
+    "Bug": [
+     41,
+     22
+    ],
+    "Dark": [
+     40,
+     2
+    ],
+    "Electric": [
+     33,
+     39
+    ],
+    "Fairy": [
+     32,
+     2
+    ],
+    "Fighting": [
+     39,
+     20
+    ],
+    "Fire": [
+     36,
+     32
+    ],
+    "Flying": [
+     60,
+     20
+    ],
+    "Ghost": [
+     37,
+     31
+    ],
+    "Grass": [
+     52,
+     30
+    ],
+    "Ground": [
+     36,
+     16
+    ],
+    "Normal": [
+     69,
+     6
+    ],
+    "Poison": [
+     35,
+     22
+    ],
+    "Psychic": [
+     44,
+     21
+    ],
+    "Rock": [
+     39,
+     22
+    ],
+    "Steel": [
+     37,
+     7
+    ],
+    "Water": [
+     75,
+     32
+    ]
+   }
+  ],
+  [
+   "fr",
+   "line",
+   "Egg Group",
+   11,
+   13.27,
+   1,
+   29,
+   {
+    "Amorphous": [
+     31,
+     12
+    ],
+    "Bug": [
+     42,
+     23
+    ],
+    "Dragon": [
+     30,
+     2
+    ],
+    "Fairy": [
+     35,
+     2
+    ],
+    "Field": [
+     132,
+     13
+    ],
+    "Flying": [
+     37,
+     15
+    ],
+    "Grass": [
+     38,
+     29
+    ],
+    "Human-Like": [
+     34,
+     8
+    ],
+    "Mineral": [
+     41,
+     12
+    ],
+    "Monster": [
+     36,
+     1
+    ],
+    "Water 1": [
+     52,
+     29
+    ]
+   }
+  ],
+  [
+   "fr",
+   "line",
+   "colour",
+   9,
+   4.67,
+   1,
+   16,
+   {
+    "Blue": [
+     80,
+     9
+    ],
+    "Brown": [
+     81,
+     1
+    ],
+    "Gray": [
+     55,
+     3
+    ],
+    "Green": [
+     64,
+     6
+    ],
+    "Pink": [
+     35,
+     1
+    ],
+    "Purple": [
+     47,
+     2
+    ],
+    "Red": [
+     52,
+     16
+    ],
+    "White": [
+     49,
+     2
+    ],
+    "Yellow": [
+     52,
+     2
+    ]
+   }
+  ],
+  [
+   "fr",
+   "line",
+   "shape",
+   6,
+   6.67,
+   1,
+   14,
+   {
+    "Armor": [
+     33,
+     5
+    ],
+    "Ball": [
+     37,
+     2
+    ],
+    "Humanoid": [
+     82,
+     5
+    ],
+    "Quadruped": [
+     94,
+     14
+    ],
+    "Upright": [
+     119,
+     1
+    ],
+    "Wings": [
+     40,
+     13
+    ]
+   }
+  ],
+  [
+   "fr",
+   "line",
+   "generation",
+   9,
+   0.89,
+   0,
+   3,
+   {
+    "Generation 1": [
+     72,
+     3
+    ],
+    "Generation 2": [
+     62,
+     0
+    ],
+    "Generation 3": [
+     65,
+     0
+    ],
+    "Generation 4": [
+     58,
+     0
+    ],
+    "Generation 5": [
+     69,
+     1
+    ],
+    "Generation 6": [
+     32,
+     0
+    ],
+    "Generation 7": [
+     34,
+     1
+    ],
+    "Generation 8": [
+     49,
+     2
+    ],
+    "Generation 9": [
+     47,
+     1
+    ]
+   }
+  ],
+  [
+   "fr",
+   "first",
+   "number of stages",
+   3,
+   1.0,
+   0,
+   2,
+   {
+    "one stage": [
+     88,
+     0
+    ],
+    "three stages": [
+     115,
+     2
+    ],
+    "two stages": [
+     219,
+     1
+    ]
+   }
+  ],
+  [
+   "fr",
+   "first",
+   "type",
+   10,
+   13.2,
+   2,
+   27,
+   {
+    "Bug": [
+     41,
+     8
+    ],
+    "Electric": [
+     31,
+     27
+    ],
+    "Fire": [
+     31,
+     21
+    ],
+    "Flying": [
+     48,
+     9
+    ],
+    "Grass": [
+     50,
+     13
+    ],
+    "Normal": [
+     69,
+     2
+    ],
+    "Poison": [
+     33,
+     12
+    ],
+    "Psychic": [
+     35,
+     7
+    ],
+    "Rock": [
+     35,
+     15
+    ],
+    "Water": [
+     72,
+     18
+    ]
+   }
+  ],
+  [
+   "fr",
+   "first",
+   "Egg Group",
+   11,
+   6.45,
+   1,
+   14,
+   {
+    "Amorphous": [
+     31,
+     9
+    ],
+    "Bug": [
+     42,
+     9
+    ],
+    "Dragon": [
+     30,
+     1
+    ],
+    "Fairy": [
+     35,
+     1
+    ],
+    "Field": [
+     132,
+     7
+    ],
+    "Flying": [
+     37,
+     8
+    ],
+    "Grass": [
+     38,
+     14
+    ],
+    "Human-Like": [
+     34,
+     1
+    ],
+    "Mineral": [
+     40,
+     9
+    ],
+    "Monster": [
+     36,
+     1
+    ],
+    "Water 1": [
+     52,
+     11
+    ]
+   }
+  ],
+  [
+   "fr",
+   "first",
+   "colour",
+   9,
+   2.22,
+   0,
+   6,
+   {
+    "Blue": [
+     66,
+     6
+    ],
+    "Brown": [
+     68,
+     0
+    ],
+    "Gray": [
+     43,
+     1
+    ],
+    "Green": [
+     49,
+     0
+    ],
+    "Pink": [
+     31,
+     2
+    ],
+    "Purple": [
+     33,
+     2
+    ],
+    "Red": [
+     37,
+     5
+    ],
+    "White": [
+     38,
+     1
+    ],
+    "Yellow": [
+     37,
+     3
+    ]
+   }
+  ],
+  [
+   "fr",
+   "first",
+   "shape",
+   6,
+   5.0,
+   0,
+   11,
+   {
+    "Armor": [
+     32,
+     8
+    ],
+    "Ball": [
+     34,
+     1
+    ],
+    "Humanoid": [
+     46,
+     0
+    ],
+    "Quadruped": [
+     83,
+     11
+    ],
+    "Upright": [
+     74,
+     1
+    ],
+    "Wings": [
+     36,
+     9
+    ]
+   }
+  ],
+  [
+   "fr",
+   "first",
+   "generation",
+   9,
+   0.78,
+   0,
+   3,
+   {
+    "Generation 1": [
+     62,
+     3
+    ],
+    "Generation 2": [
+     48,
+     1
+    ],
+    "Generation 3": [
+     63,
+     1
+    ],
+    "Generation 4": [
+     38,
+     1
+    ],
+    "Generation 5": [
+     69,
+     0
+    ],
+    "Generation 6": [
+     31,
+     0
+    ],
+    "Generation 7": [
+     34,
+     0
+    ],
+    "Generation 8": [
+     37,
+     1
+    ],
+    "Generation 9": [
+     40,
+     0
+    ]
+   }
+  ],
+  [
+   "fr",
+   "last",
+   "number of stages",
+   3,
+   0.33,
+   0,
+   1,
+   {
+    "one stage": [
+     88,
+     0
+    ],
+    "three stages": [
+     115,
+     1
+    ],
+    "two stages": [
+     219,
+     0
+    ]
+   }
+  ],
+  [
+   "fr",
+   "last",
+   "type",
+   16,
+   10.12,
+   0,
+   23,
+   {
+    "Bug": [
+     40,
+     13
+    ],
+    "Dark": [
+     40,
+     0
+    ],
+    "Electric": [
+     33,
+     23
+    ],
+    "Fairy": [
+     31,
+     0
+    ],
+    "Fighting": [
+     39,
+     10
+    ],
+    "Fire": [
+     36,
+     20
+    ],
+    "Flying": [
+     57,
+     13
+    ],
+    "Ghost": [
+     37,
+     13
+    ],
+    "Grass": [
+     52,
+     14
+    ],
+    "Ground": [
+     34,
+     5
+    ],
+    "Normal": [
+     64,
+     6
+    ],
+    "Poison": [
+     35,
+     12
+    ],
+    "Psychic": [
+     44,
+     10
+    ],
+    "Rock": [
+     37,
+     3
+    ],
+    "Steel": [
+     37,
+     3
+    ],
+    "Water": [
+     71,
+     17
+    ]
+   }
+  ],
+  [
+   "fr",
+   "last",
+   "Egg Group",
+   11,
+   7.27,
+   2,
+   16,
+   {
+    "Amorphous": [
+     31,
+     5
+    ],
+    "Bug": [
+     42,
+     12
+    ],
+    "Dragon": [
+     30,
+     5
+    ],
+    "Fairy": [
+     35,
+     2
+    ],
+    "Field": [
+     132,
+     7
+    ],
+    "Flying": [
+     37,
+     9
+    ],
+    "Grass": [
+     38,
+     16
+    ],
+    "Human-Like": [
+     34,
+     7
+    ],
+    "Mineral": [
+     41,
+     4
+    ],
+    "Monster": [
+     36,
+     3
+    ],
+    "Water 1": [
+     52,
+     10
+    ]
+   }
+  ],
+  [
+   "fr",
+   "last",
+   "colour",
+   8,
+   2.88,
+   0,
+   7,
+   {
+    "Blue": [
+     70,
+     6
+    ],
+    "Brown": [
+     63,
+     0
+    ],
+    "Gray": [
+     43,
+     1
+    ],
+    "Green": [
+     55,
+     3
+    ],
+    "Purple": [
+     42,
+     0
+    ],
+    "Red": [
+     47,
+     7
+    ],
+    "White": [
+     37,
+     2
+    ],
+    "Yellow": [
+     40,
+     4
+    ]
+   }
+  ],
+  [
+   "fr",
+   "last",
+   "shape",
+   4,
+   6.25,
+   2,
+   11,
+   {
+    "Humanoid": [
+     66,
+     5
+    ],
+    "Quadruped": [
+     65,
+     7
+    ],
+    "Upright": [
+     101,
+     2
+    ],
+    "Wings": [
+     38,
+     11
+    ]
+   }
+  ],
+  [
+   "fr",
+   "last",
+   "generation",
+   9,
+   0.67,
+   0,
+   2,
+   {
+    "Generation 1": [
+     57,
+     0
+    ],
+    "Generation 2": [
+     41,
+     0
+    ],
+    "Generation 3": [
+     59,
+     2
+    ],
+    "Generation 4": [
+     52,
+     1
+    ],
+    "Generation 5": [
+     67,
+     1
+    ],
+    "Generation 6": [
+     32,
+     1
+    ],
+    "Generation 7": [
+     34,
+     1
+    ],
+    "Generation 8": [
+     47,
+     0
+    ],
+    "Generation 9": [
+     47,
+     0
+    ]
+   }
+  ],
+  [
+   "de",
+   "line",
+   "number of stages",
+   3,
+   1.33,
+   1,
+   2,
+   {
+    "one stage": [
+     88,
+     1
+    ],
+    "three stages": [
+     115,
+     1
+    ],
+    "two stages": [
+     219,
+     2
+    ]
+   }
+  ],
+  [
+   "de",
+   "line",
+   "type",
+   16,
+   20.69,
+   2,
+   40,
+   {
+    "Bug": [
+     41,
+     20
+    ],
+    "Dark": [
+     40,
+     2
+    ],
+    "Electric": [
+     33,
+     37
+    ],
+    "Fairy": [
+     32,
+     3
+    ],
+    "Fighting": [
+     39,
+     23
+    ],
+    "Fire": [
+     36,
+     40
+    ],
+    "Flying": [
+     60,
+     18
+    ],
+    "Ghost": [
+     37,
+     22
+    ],
+    "Grass": [
+     52,
+     31
+    ],
+    "Ground": [
+     36,
+     20
+    ],
+    "Normal": [
+     69,
+     7
+    ],
+    "Poison": [
+     35,
+     27
+    ],
+    "Psychic": [
+     44,
+     17
+    ],
+    "Rock": [
+     39,
+     19
+    ],
+    "Steel": [
+     37,
+     8
+    ],
+    "Water": [
+     75,
+     37
+    ]
+   }
+  ],
+  [
+   "de",
+   "line",
+   "Egg Group",
+   11,
+   11.18,
+   2,
+   32,
+   {
+    "Amorphous": [
+     31,
+     15
+    ],
+    "Bug": [
+     42,
+     20
+    ],
+    "Dragon": [
+     30,
+     3
+    ],
+    "Fairy": [
+     35,
+     5
+    ],
+    "Field": [
+     132,
+     7
+    ],
+    "Flying": [
+     37,
+     12
+    ],
+    "Grass": [
+     38,
+     32
+    ],
+    "Human-Like": [
+     34,
+     4
+    ],
+    "Mineral": [
+     41,
+     7
+    ],
+    "Monster": [
+     36,
+     2
+    ],
+    "Water 1": [
+     52,
+     16
+    ]
+   }
+  ],
+  [
+   "de",
+   "line",
+   "colour",
+   9,
+   7.11,
+   3,
+   18,
+   {
+    "Blue": [
+     80,
+     10
+    ],
+    "Brown": [
+     81,
+     3
+    ],
+    "Gray": [
+     55,
+     5
+    ],
+    "Green": [
+     64,
+     13
+    ],
+    "Pink": [
+     35,
+     3
+    ],
+    "Purple": [
+     47,
+     5
+    ],
+    "Red": [
+     52,
+     18
+    ],
+    "White": [
+     49,
+     3
+    ],
+    "Yellow": [
+     52,
+     4
+    ]
+   }
+  ],
+  [
+   "de",
+   "line",
+   "shape",
+   6,
+   4.33,
+   1,
+   12,
+   {
+    "Armor": [
+     33,
+     3
+    ],
+    "Ball": [
+     37,
+     3
+    ],
+    "Humanoid": [
+     82,
+     3
+    ],
+    "Quadruped": [
+     94,
+     4
+    ],
+    "Upright": [
+     119,
+     1
+    ],
+    "Wings": [
+     40,
+     12
+    ]
+   }
+  ],
+  [
+   "de",
+   "line",
+   "generation",
+   9,
+   1.11,
+   0,
+   4,
+   {
+    "Generation 1": [
+     72,
+     2
+    ],
+    "Generation 2": [
+     62,
+     0
+    ],
+    "Generation 3": [
+     65,
+     2
+    ],
+    "Generation 4": [
+     58,
+     0
+    ],
+    "Generation 5": [
+     69,
+     0
+    ],
+    "Generation 6": [
+     32,
+     1
+    ],
+    "Generation 7": [
+     34,
+     4
+    ],
+    "Generation 8": [
+     49,
+     1
+    ],
+    "Generation 9": [
+     47,
+     0
+    ]
+   }
+  ],
+  [
+   "de",
+   "first",
+   "number of stages",
+   3,
+   0.33,
+   0,
+   1,
+   {
+    "one stage": [
+     88,
+     0
+    ],
+    "three stages": [
+     115,
+     0
+    ],
+    "two stages": [
+     219,
+     1
+    ]
+   }
+  ],
+  [
+   "de",
+   "first",
+   "type",
+   10,
+   11.8,
+   4,
+   21,
+   {
+    "Bug": [
+     41,
+     5
+    ],
+    "Electric": [
+     31,
+     21
+    ],
+    "Fire": [
+     31,
+     19
+    ],
+    "Flying": [
+     48,
+     9
+    ],
+    "Grass": [
+     50,
+     8
+    ],
+    "Normal": [
+     69,
+     4
+    ],
+    "Poison": [
+     33,
+     13
+    ],
+    "Psychic": [
+     35,
+     4
+    ],
+    "Rock": [
+     35,
+     17
+    ],
+    "Water": [
+     72,
+     18
+    ]
+   }
+  ],
+  [
+   "de",
+   "first",
+   "Egg Group",
+   11,
+   5.36,
+   1,
+   12,
+   {
+    "Amorphous": [
+     31,
+     6
+    ],
+    "Bug": [
+     42,
+     5
+    ],
+    "Dragon": [
+     30,
+     1
+    ],
+    "Fairy": [
+     35,
+     2
+    ],
+    "Field": [
+     132,
+     7
+    ],
+    "Flying": [
+     37,
+     6
+    ],
+    "Grass": [
+     38,
+     12
+    ],
+    "Human-Like": [
+     34,
+     3
+    ],
+    "Mineral": [
+     40,
+     5
+    ],
+    "Monster": [
+     36,
+     2
+    ],
+    "Water 1": [
+     52,
+     10
+    ]
+   }
+  ],
+  [
+   "de",
+   "first",
+   "colour",
+   9,
+   2.11,
+   0,
+   8,
+   {
+    "Blue": [
+     66,
+     4
+    ],
+    "Brown": [
+     68,
+     0
+    ],
+    "Gray": [
+     43,
+     1
+    ],
+    "Green": [
+     49,
+     0
+    ],
+    "Pink": [
+     31,
+     0
+    ],
+    "Purple": [
+     33,
+     2
+    ],
+    "Red": [
+     37,
+     8
+    ],
+    "White": [
+     38,
+     1
+    ],
+    "Yellow": [
+     37,
+     3
+    ]
+   }
+  ],
+  [
+   "de",
+   "first",
+   "shape",
+   6,
+   2.67,
+   0,
+   8,
+   {
+    "Armor": [
+     32,
+     3
+    ],
+    "Ball": [
+     34,
+     3
+    ],
+    "Humanoid": [
+     46,
+     0
+    ],
+    "Quadruped": [
+     83,
+     1
+    ],
+    "Upright": [
+     74,
+     1
+    ],
+    "Wings": [
+     36,
+     8
+    ]
+   }
+  ],
+  [
+   "de",
+   "first",
+   "generation",
+   9,
+   0.67,
+   0,
+   3,
+   {
+    "Generation 1": [
+     62,
+     2
+    ],
+    "Generation 2": [
+     48,
+     0
+    ],
+    "Generation 3": [
+     63,
+     0
+    ],
+    "Generation 4": [
+     38,
+     0
+    ],
+    "Generation 5": [
+     69,
+     0
+    ],
+    "Generation 6": [
+     31,
+     3
+    ],
+    "Generation 7": [
+     34,
+     0
+    ],
+    "Generation 8": [
+     37,
+     1
+    ],
+    "Generation 9": [
+     40,
+     0
+    ]
+   }
+  ],
+  [
+   "de",
+   "last",
+   "number of stages",
+   3,
+   0.33,
+   0,
+   1,
+   {
+    "one stage": [
+     88,
+     0
+    ],
+    "three stages": [
+     115,
+     0
+    ],
+    "two stages": [
+     219,
+     1
+    ]
+   }
+  ],
+  [
+   "de",
+   "last",
+   "type",
+   16,
+   9.75,
+   1,
+   19,
+   {
+    "Bug": [
+     40,
+     9
+    ],
+    "Dark": [
+     40,
+     1
+    ],
+    "Electric": [
+     33,
+     18
+    ],
+    "Fairy": [
+     31,
+     1
+    ],
+    "Fighting": [
+     39,
+     13
+    ],
+    "Fire": [
+     36,
+     19
+    ],
+    "Flying": [
+     57,
+     12
+    ],
+    "Ghost": [
+     37,
+     7
+    ],
+    "Grass": [
+     52,
+     16
+    ],
+    "Ground": [
+     34,
+     8
+    ],
+    "Normal": [
+     64,
+     3
+    ],
+    "Poison": [
+     35,
+     13
+    ],
+    "Psychic": [
+     44,
+     12
+    ],
+    "Rock": [
+     37,
+     5
+    ],
+    "Steel": [
+     37,
+     4
+    ],
+    "Water": [
+     71,
+     15
+    ]
+   }
+  ],
+  [
+   "de",
+   "last",
+   "Egg Group",
+   11,
+   5.73,
+   1,
+   15,
+   {
+    "Amorphous": [
+     31,
+     3
+    ],
+    "Bug": [
+     42,
+     10
+    ],
+    "Dragon": [
+     30,
+     1
+    ],
+    "Fairy": [
+     35,
+     3
+    ],
+    "Field": [
+     132,
+     6
+    ],
+    "Flying": [
+     37,
+     8
+    ],
+    "Grass": [
+     38,
+     15
+    ],
+    "Human-Like": [
+     34,
+     4
+    ],
+    "Mineral": [
+     41,
+     2
+    ],
+    "Monster": [
+     36,
+     3
+    ],
+    "Water 1": [
+     52,
+     8
+    ]
+   }
+  ],
+  [
+   "de",
+   "last",
+   "colour",
+   8,
+   3.62,
+   1,
+   8,
+   {
+    "Blue": [
+     70,
+     5
+    ],
+    "Brown": [
+     63,
+     1
+    ],
+    "Gray": [
+     43,
+     1
+    ],
+    "Green": [
+     55,
+     4
+    ],
+    "Purple": [
+     42,
+     2
+    ],
+    "Red": [
+     47,
+     8
+    ],
+    "White": [
+     37,
+     4
+    ],
+    "Yellow": [
+     40,
+     4
+    ]
+   }
+  ],
+  [
+   "de",
+   "last",
+   "shape",
+   4,
+   3.75,
+   1,
+   9,
+   {
+    "Humanoid": [
+     66,
+     1
+    ],
+    "Quadruped": [
+     65,
+     4
+    ],
+    "Upright": [
+     101,
+     1
+    ],
+    "Wings": [
+     38,
+     9
+    ]
+   }
+  ],
+  [
+   "de",
+   "last",
+   "generation",
+   9,
+   0.78,
+   0,
+   3,
+   {
+    "Generation 1": [
+     57,
+     1
+    ],
+    "Generation 2": [
+     41,
+     0
+    ],
+    "Generation 3": [
+     59,
+     3
+    ],
+    "Generation 4": [
+     52,
+     0
+    ],
+    "Generation 5": [
+     67,
+     0
+    ],
+    "Generation 6": [
+     32,
+     0
+    ],
+    "Generation 7": [
+     34,
+     1
+    ],
+    "Generation 8": [
+     47,
+     1
+    ],
+    "Generation 9": [
+     47,
+     1
+    ]
+   }
+  ]
+ ],
+ "tendencies": [
+  [
+   "ordinary",
+   "line",
+   422,
+   6,
+   2.7,
+   0.095,
+   4,
+   0.86,
+   0.035
+  ],
+  [
+   "ordinary",
+   "first",
+   422,
+   7,
+   1.58,
+   0.004,
+   3,
+   0.51,
+   0.026
+  ],
+  [
+   "ordinary",
+   "last",
+   422,
+   7,
+   1.71,
+   0.006,
+   4,
+   0.55,
+   0.008
+  ],
+  [
+   "all",
+   "line",
+   540,
+   18,
+   2.99,
+   0.0,
+   8,
+   0.98,
+   0.0
+  ],
+  [
+   "all",
+   "first",
+   540,
+   34,
+   1.88,
+   0.0,
+   19,
+   0.6,
+   0.0
+  ],
+  [
+   "all",
+   "last",
+   540,
+   27,
+   1.88,
+   0.0,
+   14,
+   0.62,
+   0.0
+  ]
+ ]
+}

@@ -1,0 +1,20 @@
+characteristic	group	word	units_of_group	log2_MH_ratio	chance	count_in_group_text	L1	everyday_level
+stages nobaby, all	one stage	langage	8	3.649	3.94e-04	26	cannot tell	core
+stages nobaby, all	three stages	combat	56	1.068	1.90e-06	112	spread	core
+stages nobaby, all	three stages	puissance	42	1.21	1.70e-05	74	not spread	core
+stages path, all	one stage	agir	25	1.401	4.43e-04	31	cannot tell	core
+stages path, all	three stages	puissance	43	1.044	1.55e-04	76	not spread	core
+stages path, all	two stages	principalement	16	2.808	1.92e-04	22	cannot tell	common
+stages then, all	one stage	agir	25	1.422	3.48e-04	31	cannot tell	core
+stages then, all	one stage	gens	35	1.272	9.80e-04	64	spread	core
+stages nobaby, ordinary	one stage	langage	6	4.019	5.16e-04	19	cannot tell	core
+stages nobaby, ordinary	three stages	combat	56	1.167	4.61e-07	112	spread	core
+stages nobaby, ordinary	three stages	puissance	41	1.256	1.60e-05	73	not spread	core
+stages path, ordinary	one stage	abri	5	4.216	3.05e-04	6	cannot tell	common
+stages path, ordinary	three stages	combat	58	1.038	6.95e-06	113	spread	core
+stages path, ordinary	three stages	puissance	42	1.125	8.64e-05	75	not spread	core
+stages path, ordinary	two stages	principalement	16	2.632	4.78e-04	22	cannot tell	common
+stages then, ordinary	one stage	abri	6	5.774	4.95e-05	7	cannot tell	common
+stages then, ordinary	three stages	combat	57	1.095	2.90e-06	112	spread	core
+stages then, ordinary	three stages	puissance	41	1.119	1.02e-04	74	not spread	core
+stages then, ordinary	three stages	découper	9	3.423	8.92e-04	16	cannot tell	common
