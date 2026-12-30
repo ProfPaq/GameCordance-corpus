@@ -34,7 +34,7 @@ This branch's history holds the eleventh run (commit `a21cfae`), the tenth (comm
 | `type_words_<lang>`, `egg_group_words_<lang>`, `gender_words_<lang>` (`.tsv` or `.tsv.gz`) | (12-28) the key words of each tag, with the IDs of the entries they rest on. A list is counted by its own tag only; `also_key_for_…` is for comparison |
 | `steps34.json`, `step51-52.json`, `step53-54.json` | the summaries |
 | `check35.json`, `check_rare.json` | the checks (`check35.py`, `check_rare.py`) |
-| `trial_stages/` | (12-30) the method on the Pokédex entries of evolution lines with one, two and three stages (`trial_stages.py` and its two companions): `groupings43_<lang>.tsv` the key words, `variants/` other ways of counting stages, `single/` one Pokémon per line, `checks.json` (luck, amount of text, other characteristics), `tendencies.tsv`, `meanings.tsv`, `evolving.tsv` |
+| `trial_stages/` | (12-30) the method on the Pokédex entries of evolution lines with one, two and three stages (`trial_stages.py` and its two companions, commit `e0563f4`): `groupings43_<lang>.tsv` the key words, `variants/` other ways of counting stages, `single/` one Pokémon per line, `checks.json` (luck, amount of text, other characteristics), `tendencies.tsv`, `meanings.tsv`, `evolving.tsv` |
 | `trial_mineral/`, `trial_mineral_nopsychic/` | (12-30) the key words of the genderless Pokémon of the Mineral Egg Group (`trial_mineral.py`), and the same without Psychic-type Pokémon |
 | `SHA256SUMS` | checksums |
 
