@@ -32,6 +32,9 @@ KIND = pickle.load(gzip.open(C.p('kinds', 'kinds.pkl.gz')))
 GROUP = pickle.load(gzip.open(C.p('reprints', 'groups.pkl.gz')))
 SUBJ = {r['message_id']: r['subject'] for r in csv.DictReader(open(os.path.join(INP, 'dex_move_lines.tsv'), encoding='utf-8'), delimiter='\t')}
 TYPES = {r['message_id']: frozenset(r['types'].split(',')) for r in csv.DictReader(open(os.path.join(INP, 'dex_move_types.tsv'), encoding='utf-8'), delimiter='\t')}
+# (12-30) copies of entries in HOME and Bank whose text two Pokémon share or nearly share (Groudon and Kyogre, Solgaleo and Lunala, Karrablast and Shelmet, seven Ultra
+# Beasts): the reprint group would give them the first of the two. inputs/dex_copies.tsv (check_species.py) gives the Pokémon by the number in the message ID.
+COPY = {r['message_id']: (r['subject'], frozenset(r['types'].split(','))) for r in csv.DictReader(open(os.path.join(INP, 'dex_copies.tsv'), encoding='utf-8'), delimiter='\t')}
 EV = {int(r['id']): r['evolution_chain_id'] for r in csv.DictReader(open(f'{C.POKEAPI}/pokemon_species.csv', encoding='utf-8'))}
 LANGID = {1: 'ja-Hrkt', 11: 'ja', 9: 'en', 5: 'fr', 6: 'de'}
 def norm(s):
@@ -61,7 +64,7 @@ for gi, g in enumerate(games):
 def user_of(uid, gi, k, mid, stem, first):
     """(user, subject, types) of a message."""
     if k in ('dex', 'move'):
-        s, ty = (SUBJ[mid], TYPES.get(mid)) if mid in SUBJ else grp_subj.get(first, (None, None))
+        s, ty = (SUBJ[mid], TYPES.get(mid)) if mid in SUBJ else COPY.get(mid) or grp_subj.get(first, (None, None))
         if s is None: return ('grp-' + first, None, None)
         if s.startswith('dex'): return ('line-' + EV[int(s.split('-')[1])], s, ty)
         return (s, s, ty)

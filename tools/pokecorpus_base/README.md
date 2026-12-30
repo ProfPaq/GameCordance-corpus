@@ -12,7 +12,7 @@ The scripts in this folder carry out step 1 of the GameCordance method (`drafts/
 | `tools/keyness/freq.py` (cleaning, Japanese tokens), `tools/keyness/forms.py` (dictionary forms) | commit 8fbabab |
 | UniDic (unidic-lite 1.0.8 through fugashi), Kiwi (kiwipiepy 0.26), eflomal 2.0, JMdict (jamdict-data 1.5), hanja 0.15, OpenCC (python reimplementation 0.1.7) | as installed for the build |
 
-`inputs/dex_move_lines.tsv` lists the Pokédex entries and move descriptions the type keyness work identified (message ID, game, kind, subject); some rules below apply to those lines only, because they were made and checked on them.
+`inputs/dex_move_lines.tsv` lists the Pokédex entries and move descriptions the type keyness work identified (message ID, game, kind, subject); some rules below apply to those lines only, because they were made and checked on them. (12-30) Its subjects were wrong for 356 entries: *Scarlet and Violet* number 106 of the 120 Pokémon of Generation 9 by an index of their own, and *Black 2 and White 2* list forms after number 649; both had been read as National numbers. Corrected, and checked by `steps35/check_species.py`. The tables of step 1 do not use the subject, so they are unchanged.
 
 ## Order of the scripts
 
