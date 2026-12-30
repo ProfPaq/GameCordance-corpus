@@ -40,7 +40,8 @@ def key_rows(sub, designs):
     return sorted(out, key=lambda r: (-q[r[0]], z[r[1]], r[3] != 'all other lines', r[3], GN[r[2]], list(LN.values()).index(r[4]), r[14]))
 S1 = key_rows('', None); S2 = key_rows('single', None)
 CK = json.load(open(os.path.join(D, 'checks.json'), encoding='utf-8'))
-S3 = [[PN[p], DN[d], LN[L], g, n, k, l, c] for L, p, d, g, n, t, k, l, c in CK['luck']]; S3.sort(key=lambda r: (-list(PN.values()).index(r[0]), list(DN.values()).index(r[1])))
+PN2 = {**PN, 'no first partners': 'also without the 27 lines of first partner Pokémon'}
+S3 = [[PN2[p], DN[d], LN[L], g, n, k, l, c] for L, p, d, g, n, t, k, l, c in CK['luck']]; S3.sort(key=lambda r: (-list(PN2.values()).index(r[0]), list(DN.values()).index(r[1])))
 S4 = [[DN[d], LN[L], n, k, m, a, b] for L, d, n, k, m, a, b, _ in CK['others']]
 S5 = []
 for r in csv.reader(open(os.path.join(D, 'tendencies.tsv'), encoding='utf-8'), delimiter='\t'):
@@ -108,7 +109,7 @@ sheet('How to read', ['Pokédex entries of evolution lines with one, two and thr
  'Every figure is a number of evolution lines whose entries have the word, not a number of uses.',
  'Which Pokémon: all; without the Pokémon you set aside (Paradox Pokémon, the lines of Cosmog, Poipole and Staryu); also without Legendary and Mythical Pokémon and Ultra Beasts.',
  'Sheet "Key words": the words that pass the method’s test: at least 3 lines, at least twice as often as lines with a similar amount of text, chance under 1 in 1,000. "One Pokémon per line" is the same test with every line standing for its first or its last Pokémon only, so that all lines have about as much text.',
- 'Sheet "Chance": how many key words the same lists have when the number of stages is dealt out at random (1,000 deals). Share of deals with as many = how often chance does as well.',
+ 'Sheet "Chance": how many key words the same lists have when the number of stages is dealt out at random (1,000 deals). Share of deals with as many = how often chance does as well. The first rows leave out the 27 lines of first partner Pokémon as well, which all have three stages: over the whole lines 4 words pass there, against 11 with them.',
  'Sheet "Other traits": the same test on the same Pokémon, split by type, Egg Group, colour, shape and generation.',
  'Sheets "Small differences" and "Small differences, chance": words that a group uses more or less than chance gives once in 100, in Japanese and in at least two translations. The translations tell the same entries, so their agreement is no evidence against chance; the chance sheet makes the same count on 1,000 random deals.',
  'Sheet "Meanings": several words of one meaning counted together, with the difference tested again among lines of similar height, base stats, type and generation, and without the first partner Pokémon and the lines that end at a base stat total of 600. Claude drew up the word lists after seeing the key words, so these counts describe and do not test.',

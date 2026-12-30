@@ -23,7 +23,7 @@ M = {  # meaning: (design, group in question, words)
 PK = {r['species_id']: r for r in ST.rd('pokemon.csv') if r['is_default'] == '1'}; BST = collections.Counter()
 for r in ST.rd('pokemon_stats.csv'): BST[r['pokemon_id']] += int(r['base_stat'])
 H = {i: int(PK[i]['height']) / 10 for i in PK}; B = {i: BST[PK[i]['id']] for i in PK}; lo = ST.line_of
-START = {lo(n) for n in 'Bulbasaur Charmander Squirtle Chikorita Cyndaquil Totodile Treecko Torchic Mudkip Turtwig Chimchar Piplup Snivy Tepig Oshawott Chespin Fennekin Froakie Rowlet Litten Popplio Grookey Scorbunny Sobble Sprigatito Fuecoco Quaxly'.split()}
+START = ST.PARTNER
 S600 = {l for l, m in ST.MEMB.items() if ST.STAGES[l] == 3 and l not in START and max(B[i] for i in m) == 600 and not {'1'} & {ST.SP[i]['is_legendary'] for i in m}}
 assert len(START) == 27 and len(S600) == 10, (len(START), sorted(ST.NAME[ST.MEMB[l][0]] for l in S600))
 TY1 = {}

@@ -23,6 +23,10 @@ line_of = lambda name: LINE[next(i for i, n in NAME.items() if n == name)]
 ASIDE = {i for i in SP if int(i) in PARADOX or LINE[i] in {line_of('Cosmog'), line_of('Poipole'), line_of('Staryu')}}      # user, in the chat "Basal traits and heritability"
 LEGEND = {i for i, r in SP.items() if r['is_legendary'] == '1' or r['is_mythical'] == '1' or int(i) in ULTRA}
 POOL = {'all': set(SP), 'set aside': set(SP) - ASIDE, 'ordinary': set(SP) - ASIDE - LEGEND}
+PARTNER = {line_of(n) for n in '''Bulbasaur Charmander Squirtle Chikorita Cyndaquil Totodile Treecko Torchic Mudkip Turtwig Chimchar Piplup Snivy Tepig Oshawott Chespin Fennekin Froakie Rowlet Litten Popplio
+Grookey Scorbunny Sobble Sprigatito Fuecoco Quaxly'''.split()}      # the lines of the 27 first partner Pokémon, all of three stages
+CHECKPOOL = {**POOL, 'no first partners': {i for i in POOL['ordinary'] if LINE[i] not in PARTNER}}      # the last one for the checks only
+assert len(PARTNER) == 27 and {STAGES[l] for l in PARTNER} == {3}
 # ---- variants ----
 BABY = {i for i, r in SP.items() if r['is_baby'] == '1'}
 NOBABY = {l: max(depth(i) - (1 if any(j in BABY for j in m) else 0) for i in m) for l, m in MEMB.items()}

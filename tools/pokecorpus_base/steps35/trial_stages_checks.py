@@ -2,6 +2,7 @@
   amounts:  how much text each group has, per line and per Pokémon.
   luck:     how many key words the same lists have when the number of stages is dealt out at random among lines with a similar amount of text (the ten bands of K5; 1,000 deals).
             A word is listed by K5 and the general-language test, as in step 4.3; the L2 filter is left out (it removes nothing here).
+            Also for the ordinary Pokémon without the 27 lines of first partner Pokémon, which all have three stages (pool no first partners).
   others:   the same lists for other characteristics of the same Pokémon (type, Egg Group, colour, shape, generation), groups of 30 lines or more: does the test see
             differences where there are any?
   tendencies: smaller differences. A Japanese word counts when a group uses it more, or less, than chance gives once in 100, and one of its translations (step 5.1) does the
@@ -19,7 +20,7 @@ def load(L):
     d = pickle.load(gzip.open(C.p('steps35', f'corpus_{L}.pkl.gz')))
     return [(x[0], x[3], str(int(x[4].split('-')[1])), x[6], x[7]) for x in d['recs'] if x[2] == 'dex' and x[4] and x[4].startswith('dex-')]
 REC = {L: load(L) for L in LS}; LG = {L: R.Lang(L) for L in LS}
-def inside(i, u, pool, des): return i in ST.POOL[pool] and not (des == 'first' and ST.depth(i) != 1 or des == 'last' and ST.depth(i) != ST.STAGES[u])
+def inside(i, u, pool, des): return i in ST.CHECKPOOL[pool] and not (des == 'first' and ST.depth(i) != 1 or des == 'last' and ST.depth(i) != ST.STAGES[u])
 def docs(L, pool, des):
     D = {}; CT = collections.defaultdict(collections.Counter); n = collections.Counter()
     for uid, u, i, ws, kept in REC[L]:
@@ -38,9 +39,9 @@ if 'amounts' in WHAT:
             for g in (1, 2, 3):
                 k = [x for x in D if x[0] == g]; J['amounts'].append([pool, des, ST.LAB[g], len(k), statistics.median(n[x] for x in k), statistics.median(len(D[x]) for x in k)])
 if 'luck' in WHAT:
-    J['luck'] = []
+    J['luck'] = []; J['luck_words'] = []
     for L in LS:
-        for pool in ST.POOL:
+        for pool in ST.CHECKPOOL:
             for des in DES:
                 D, CT, _ = docs(L, pool, des); allsum = np.zeros(S + 1)
                 for g in (1, 2, 3):
@@ -65,7 +66,8 @@ if 'luck' in WHAT:
                     tf = T @ Y; tn = size @ Y; gc = np.array([LG[L].gcrate(w) * R.NREF / 1e6 for w in words]); n = np.zeros(S + 1)
                     for s in range(S + 1):
                         j = np.where(key[:, s])[0]
-                        if len(j): n[s] = (R.keyv(tf[j, s], tn[s], gc[j], R.NREF, np.full(len(j), 2)) == 'key').sum()
+                        if len(j): z = R.keyv(tf[j, s], tn[s], gc[j], R.NREF, np.full(len(j), 2)) == 'key'; n[s] = z.sum()
+                        if len(j) and not s: J['luck_words'].append([L, pool, des, ST.LAB[g], [words[q] for q in j[z]]])
                     allsum += n; J['luck'].append([L, pool, des, ST.LAB[g], int(y.sum()), len(words), int(n[0]), round(float(n[1:].mean()), 3), float((n[1:] >= n[0]).mean())])
                 J['luck'].append([L, pool, des, 'together', len(D), '', int(allsum[0]), round(float(allsum[1:].mean()), 3), float((allsum[1:] >= allsum[0]).mean())]); print(*J['luck'][-1], flush=True)
 if 'others' in WHAT:
