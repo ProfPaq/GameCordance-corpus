@@ -66,12 +66,32 @@ sheet('How to read', ['Pokédex entries of the 32 genderless Pokémon of the Min
  'Every count is a number of evolution lines whose entries have the word, not a number of uses. The Nincada line is on both sides: Shedinja among the 18, Nincada and Ninjask among the others.',
  'Sheet "Key words": the words that pass the test: at least 3 lines, at least twice as often as lines with a similar amount of text, chance under 1 in 1,000.',
  'Sheet "Meanings": several words of one meaning counted together. Claude chose the words after seeing the key words, so these counts describe and do not test.',
+ 'Sheets "Control counts" and "Control Pokémon": the reverse check. Every Pokémon (species, not lines) whose Japanese entries have one of five key words, sorted by group.',
  'Sheet "Entries": the entries behind the meanings, for the genderless and the gendered Mineral Pokémon. The same English text of a species is given once.')], [130])
 sheet('Key words', ['Comparison', 'Language', 'Word', 'Romaji', 'Genderless Mineral lines (of 18)', 'Gendered Mineral lines (of 23)', 'Chance', 'Lines (first genderless species)'], S1, [28, 11, 16, 14, 16, 16, 11, 70])
 ws = sheet('Meanings', ['Meaning', 'Language', 'Genderless Mineral', 'of', 'share', 'Gendered Mineral', 'of', 'share', 'All other Pokémon', 'of', 'share', 'Lines (first genderless species)', 'Words counted'], S2, [11, 11, 12, 6, 8, 12, 6, 8, 12, 6, 8, 60, 50])
 for i in range(2, ws.max_row + 1):
     for a, b, c in ('CDE', 'FGH', 'IJK'): ws[f'{c}{i}'] = f'={a}{i}/{b}{i}'; ws[f'{c}{i}'].number_format = '0%'; ws[f'{c}{i}'].font = F
 sheet('Entries', ['Meaning', 'Group', 'Species', 'Message', 'Found in', 'Japanese', 'English', 'French', 'German'], S3, [10, 11, 13, 28, 16, 42, 48, 48, 48])
+# control (user, 12-30): every Pokémon whose Japanese entries have one of the key words, with its group
+def grp(r):
+    g = r['gender']
+    return ('Genderless Mineral' if mn(r) else 'Genderless, other Egg Group') if g == 'Gender unknown' else ('Gendered Mineral' if mn(r) else 'Gendered, other Egg Group') if g == 'Gender known' else g
+SPC = {}
+for r in tags: SPC.setdefault(r['species'], r)
+NG = collections.Counter(grp(r) for r in SPC.values()); CW = ['謎', '何故', '空中', '浮かぶ', '宇宙']; S4 = []; S5 = []; GO = ['Genderless Mineral', 'Genderless, other Egg Group', 'Gendered Mineral', 'Gendered, other Egg Group', 'Legendary', 'Mythical', 'Ultra Beast', 'Paradox Pokémon']
+for w in CW:
+    hit = {}
+    for r in sorted(tags, key=lambda r: (int(r['national_number']), r['message'])):
+        if w in W['ja'].get(r['message'], (0, ()))[1]: hit.setdefault(r['species'], r['message'])
+    c = collections.Counter(grp(SPC[x]) for x in hit)
+    for g in GO: S4.append([w, rom(w), g, c[g], NG[g], None])
+    for x, u in sorted(hit.items(), key=lambda q: (GO.index(grp(SPC[q[0]])), int(SPC[q[0]]['national_number']))):
+        r = SPC[x]; S5.append([w, rom(w), grp(r), x, ' / '.join(t for t in (r['type_1'], r['type_2']) if t), ' / '.join(t for t in (r['egg_group_1'], r['egg_group_2']) if t), u, clean(TX[u].get('ja') or TX[u].get('ja-Hrkt')), clean(TX[u].get('en'))])
+ws = sheet('Control counts', ['Word', 'Romaji', 'Group', 'Pokémon with the word', 'Pokémon in the group', 'Share'], S4, [10, 12, 30, 14, 14, 9])
+for i in range(2, ws.max_row + 1): ws[f'F{i}'] = f'=D{i}/E{i}'; ws[f'F{i}'].number_format = '0%'; ws[f'F{i}'].font = F
+sheet('Control Pokémon', ['Word', 'Romaji', 'Group', 'Species', 'Types', 'Egg Groups', 'Message (first entry with the word)', 'Japanese', 'English'], S5, [9, 11, 26, 14, 16, 20, 28, 46, 52])
+print('control', len(S4), len(S5))
 for r in wb['Key words'].iter_rows(min_row=2, min_col=7, max_col=7): r[0].number_format = '0.00000'
 wb.save(os.path.join(sys.argv[1], 'Genderless Mineral Pokedex words.xlsx')); print(len(S1), len(S2), len(S3))
 for r in S1: print(*r)
