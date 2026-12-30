@@ -63,8 +63,9 @@ def sheet(name, head, rows, wid):
     ws.freeze_panes = 'A2'; ws.auto_filter.ref = ws.dimensions; return ws
 sheet('How to read', ['Pokédex entries of the 32 genderless Pokémon of the Mineral Egg Group (18 evolution lines)'], [[t] for t in (
  'Comparison 1: the 53 gendered Pokémon of the Mineral Egg Group (23 evolution lines). Comparison 2: all other Pokémon (523 evolution lines). 2b leaves out Legendary and Mythical Pokémon, Ultra Beasts and Paradox Pokémon.',
+ 'Corrected on 30 December 2026, evening: until then 356 Pokédex entries, most of them from Scarlet and Violet, had counted under the wrong Pokémon. This file replaces the one of midday.',
  'Every count is a number of evolution lines whose entries have the word, not a number of uses. The Nincada line is on both sides: Shedinja among the 18, Nincada and Ninjask among the others.',
- 'Sheet "Key words": the words that pass the test: at least 3 lines, at least twice as often as lines with a similar amount of text, chance under 1 in 1,000.',
+ 'Sheet "Key words": the words that pass the test: at least 3 lines, at least twice as often as lines with a similar amount of text, chance under 1 in 1,000. In comparison 1 no word passes for the genderless Pokémon; for the gendered ones 岩 (iwa, rock) does: 10 of 23 lines, none of the 18.',
  'Sheet "Meanings": several words of one meaning counted together. Claude chose the words after seeing the key words, so these counts describe and do not test.',
  'Sheets "Control counts" and "Control Pokémon": the reverse check. Every Pokémon (species, not lines) whose Japanese entries have one of five key words, sorted by group.',
  'Sheet "Entries": the entries behind the meanings, for the genderless and the gendered Mineral Pokémon. The same English text of a species is given once.')], [130])
