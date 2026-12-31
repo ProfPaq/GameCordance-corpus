@@ -12,6 +12,7 @@ kanatag/train.sh $1               # 1.3 the kana tagger
 for g in $(python3 -c "import config; print(' '.join(config.ORDER))"); do python3 tokenize_game.py "$g"; done
 for l in en fr de; do python3 lemmatize.py "$l"; done   # 1.4 dictionary forms, 1.7 spellings
 python3 reprints.py               # reprint groups (the counting units of the kana fix)
+python3 subject_lines.py          # the lines whose Pokémon, move or item a number or name in the game gives
 python3 kinds.py                  # 3 the kind of text of every message
 for p in "ja en" "ja fr" "ja de" "ja ko" "en fr" "en de" "fr de"; do python3 align.py $p; done   # 1.1 word alignment
 for l in en fr de; do python3 sounds.py "$l"; done      # 2.2 interjections, cries and noises

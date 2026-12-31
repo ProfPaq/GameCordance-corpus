@@ -6,6 +6,9 @@ stops        An abbreviation written with full stops was cut into letters, and s
              could not become a keyword, while KO without stops could. It is one word now, spelled as without the stops where the games write
              that too (KO, OK, QG, AZ), else with them (C.R.I.). Words spelled out with stops (S.E.C.R.E.T.) count under the word. Left as
              letters: abbreviations of grammar and time (z. B., u. a., a.m.) and S.S. (Anne).
+short        (new, 12-31) A term of the games shortened with a full stop, where the letters without it are another word: French cap. (capacité, move)
+             stood under cap, VIT. (vitesse, Speed) under vivre (to live). Rulebook 5.9a: an in-game abbreviation counts as the name it stands for.
+             Short forms that are no word of their own are in inputs/word_forms_<lang>.tsv (BTL, CBT, MONDST.).
 degree       °C stood under the letter c, and ºC, which newer games write with another sign, under oc. Both count under Celsius, as F does
              under Fahrenheit in English.
 joined       A name with a digit in it (DYN4MO) and English Wi-Fi, e-mail and sci-fi, whose parts are no words, are one word.
@@ -29,6 +32,10 @@ STOPS = {
           (r'(?<!\w)[Bb]\.[Aa]\.-(?:BA|ba)\b', 'b.a.-ba'), (r'(?<!\w)T\.R\.É\.S\.O\.R\.S\b\.?', '=trésor'), (r'(?<!\w)H\.e\.u\.r\.e\.u\.x\b\.?', '=heureux'),
           (r'(?<!\w)S\.E\.C\.R\.E\.T\b\.?', '=secret'), (r'(?<!\w)T\.O\.I\b\.?', '=toi'), (r'(?<!\w)M\.A\.L\b\.?', '=mal')),
  'de': _r((r'(?<!\w)[Kk]\.\s?[Oo]\b\.?', 'ko'), (r'(?<!\w)[Oo]\.[Kk]\b\.?', 'ok'), (r'(?<!\w)J\.F\.I\b\.?', 'j.f.i.'), (r'(?<!\w)E\.P\.K\b\.?', 'e.p.k.'))}
+SHORT = {'en': [], 'fr': _r((r'(?i)(?<=(?:ère|\sla|une|les|tte|\ssa|\sta)\s)cap\.', '=capacité'), (r'(?i)(?<!\w)cap\.(?=\s?sp[ée])', '=capacité'), (r'(?<!\w)VIT\.', '=vitesse'),
+                          (r'(?<!\w)INTEL\.', '=intelligence'), (r'(?<!\w)adv\.', '=adversaire'), (r'(?<!\w)résist\.', '=résistance'), (r'(?<!\w)électr\.', '=électrique'),
+                          (r'(?<!\w)(?:PUIS|Puis)\.(?=\s?[Cc][Aa][Cc][Hh])', '=puissance'), (r'(?<!\w)puis\.(?=\s(?:des|de)\b)', '=puissance'), (r'(?<!\w)niv\.', '=niveau')),
+         'de': _r((r'(?<=(?:bei|rkt)\s)Verwirr\.', '=verwirrung'))}
 _STOP = re.compile(r'(?<!\w)[^\W\d_]\.\s?[^\W\d_]\b')
 _H = '[-\u2010\u2011]'
 JOINED = {L: _r((r'\bDYN4MO\b', 'dyn4mo'), (r'\bZ4P\b', 'z4p'), (r'\bH2O\b', 'h2o'), *(((rf'(?i)\bwi{_H}fi\b', 'wifi'), (rf'(?i)\be{_H}mails?\b', 'email'), (rf'(?i)\bsci{_H}fi\b', 'scifi')) if L == 'en' else ())) for L in ('en', 'fr', 'de')}
@@ -76,6 +83,8 @@ def apply(lang, text, toks, forms, fixes, also, lem):
     if _STOP.search(text):
         pos = SP.positions(text, toks)
         for rx, w in STOPS[lang]: _one(rx, w, 'stops', text, pos, toks, forms, fixes, also, lem)
+    for rx, w in SHORT[lang]:
+        if rx.search(text): pos = pos or SP.positions(text, toks); _one(rx, w, 'short', text, pos, toks, forms, fixes, also, lem)
     if _JOIN.search(text):
         pos = pos or SP.positions(text, toks)
         for rx, w in JOINED[lang]: _one(rx, w, 'joined', text, pos, toks, forms, fixes, also, lem)

@@ -2,9 +2,16 @@
 lines, lore, Pokédex and item descriptions; leave out menus, settings, battle and system messages, stat text").
 (new, 12-26) PokéCorpus has no such labels, so they are made here, by Claude:
 
-1. Known lines: Pokédex entries and move descriptions of the type keyness work (inputs/dex_move_lines.tsv); item and
-   ability descriptions found in PokeAPI's flavor texts (any of ja, ja-Hrkt, en, fr, de, spacing and punctuation
-   ignored); and every line of a reprint group that holds such a line.
+1. Known lines: Pokédex entries and move descriptions of the type keyness work (inputs/dex_move_lines.tsv) and, (new,
+   12-30) those it had left out (inputs/subject_lines.tsv: files whose lines are numbered or named); item descriptions
+   whose item the game's own list of names gives (inputs/item_lines.tsv); item and ability descriptions found in
+   PokeAPI's flavor texts (any of ja, ja-Hrkt, en, fr, de, spacing and punctuation ignored); and every line that
+   repeats such a line: (corrected, 12-30) at least 80 % of its words are the same (reprints.py's measure). Until then
+   every line of the known line's reprint group counted as known. A group is a chain of lines that resemble each other
+   two by two, so 6,040 lines had got a kind from a line they do not repeat: the battle message "... switched stat
+   changes with the target!" was a move description, "You schooled me!" an ability. The line repeated is kept in
+   <BUILD>/kinds/sources.pkl.gz, for steps35/load.py: the copy counts under its Pokémon, move or item. In a unit of dialogue,
+   battle or system text, items or abilities a repeat keeps the unit's kind (a teacher who quotes a Pokédex entry speaks).
 2. Unit names (message ID minus its last part): battle-message, Pokédex, move, ability and item files by name; the
    story-script files (the "script" file of Black/White onward, script.* of the Game Boy Advance games, the map texts of
    the Game Boy games); description files (ribbons, decorations, Berries ...); story names (chapters, side stories,
@@ -12,17 +19,19 @@ lines, lore, Pokédex and item descriptions; leave out menus, settings, battle a
 3. Everything else, by a line classifier (logistic regression over English words and word pairs) trained on the lines
    of step 2's units: dialogue, system, battle or description. A unit takes the kind most of its sentence lines get;
    a unit of 500 lines or more where no kind has 70 % keeps the kind of each line ("mixed"). On units held out of
-   training, the unit kind was right for 1,554 of 1,593 (97.6 %).
+   training, the unit kind was right for 1,554 of 1,593 (97.6 %). (12-30) These decisions, of 12-27, are kept in inputs/unit_kinds.tsv.
 4. A unit whose lines are mostly not sentences (under 30 % with four words or more and a sentence end) is a names list.
 5. (new, 12-26, found by reading the words used only once in the franchise) A line of a story-and-lore unit that is no text but a label
    is a name: at most four words (Japanese: 14 characters) and no sentence mark in any of its languages. These are the lists that stand inside
    a unit of dialogue: the six nicknames of every trainer's team in Stadium 2 (GOLAGE, REMORADY), menu choices, name choices,
    Pokédex categories (SEED), "no data", N/A.
 6. (new, 12-27) Some files of the applications and the Stadium games were read, and their kind set by hand (inputs/kinds_by_hand.tsv): the classifier
-   had taken the shop and event messages of UNITE and the data lines of TCG Pocket's cards for dialogue.
+   had taken the shop and event messages of UNITE and the data lines of TCG Pocket's cards for dialogue. (corrected, 12-30) These rules go
+   before a kind given by a text or a repeat; only the Pokédex entries and move descriptions of the two lists keep theirs.
 
 Kinds: dex, move, item, ability, dialogue, description, names, system, battle. Story and lore: dex, item, dialogue,
-description. Output: <BUILD>/kinds/kinds.pkl.gz {uid: kind}; <BUILD>/manifest/kinds.tsv (one row per unit)."""
+description. Output: <BUILD>/kinds/kinds.pkl.gz {uid: kind}; <BUILD>/kinds/sources.pkl.gz {uid: (message ID of the line it repeats, share of words)};
+<BUILD>/manifest/kinds.tsv (one row per unit)."""
 import gzip, pickle, sys, os, collections, re, csv, unicodedata, random
 import numpy as np
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -49,9 +58,11 @@ for fn in ('pokemon_species_names.csv', 'move_names.csv', 'item_names.csv', 'abi
         if int(r['local_language_id']) in (1, 11, 9, 5, 6):
             n = norm(r['name'])
             if n: NAMES.add(n)
+INP = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'inputs')
 DM = {}
-for r in csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'inputs', 'dex_move_lines.tsv'), encoding='utf-8'), delimiter='\t'):
-    DM[r['message_id']] = r['kind']
+for fn in ('dex_move_lines.tsv', 'subject_lines.tsv'):
+    for r in csv.DictReader(open(os.path.join(INP, fn), encoding='utf-8'), delimiter='\t'): DM[r['message_id']] = r['kind']
+ITEMLINE = {r['message_id'] for r in csv.DictReader(open(os.path.join(INP, 'item_lines.tsv'), encoding='utf-8'), delimiter='\t')}
 def norm(s):
     s = unicodedata.normalize('NFKC', F.clean(preclean(s or ''))).lower()
     return re.sub(r'[\W_]+', '', s)
@@ -84,16 +95,50 @@ for key, L in UNITS.items():
         k = DM.get(mid)
         if not k:
             ns = [norm(t.get(l)) for l in ('en', 'ja', 'ja-Hrkt', 'fr', 'de') if t.get(l)]
-            if any(n in ITEMF for n in ns): k = 'item'
+            if mid in ITEMLINE or any(n in ITEMF for n in ns): k = 'item'
             elif any(n in ABILF for n in ns): k = 'ability'
         if k: known[uid] = k
-gk = collections.defaultdict(collections.Counter)
-for uid, k in known.items():
-    if uid in GROUPS: gk[GROUPS[uid][0]][k] += 1
-for key, L in UNITS.items():
-    for uid, mid, t in L:
-        if uid not in known and uid in GROUPS and gk.get(GROUPS[uid][0]):
-            known[uid] = gk[GROUPS[uid][0]].most_common(1)[0][0]
+def closest():
+    """{uid: (kind, uid and message ID of the known line it repeats, share of words)} for the lines of a reprint group that holds a known line: the known line that
+    shares most of its words, at least 80 % of the larger set, by the words reprints.py compares (Japanese, else English); under 5 different words the same sequence.
+    Lines equally close: the kind most of them have, then the earliest."""
+    KG = {GROUPS[u][0] for u in known if u in GROUPS}
+    KN = collections.defaultdict(dict); LEFT = []                     # group -> (language, words) -> known lines in release order
+    for g in C.ORDER:
+        if not os.path.exists(C.p('tok', f'{g}.pkl.gz')): continue
+        T = pickle.load(gzip.open(C.p('tok', f'{g}.pkl.gz'))); LG = pickle.load(gzip.open(C.p('lang', f'{g}.pkl.gz')))
+        JS = {u: v[1] for u, v in pickle.load(gzip.open(C.p('ja_text', f'{g}.pkl.gz'))).items()}
+        for uid, mid, stem, row, t in C.messages(g):
+            if uid not in GROUPS or GROUPS[uid][0] not in KG: continue
+            r = T.get(uid)
+            if not r: continue
+            lang = 'ja' if r.get('ja') and C.ja_usable(LG.get(uid), JS.get(uid, '')) else 'en' if r.get('en') else None
+            if not lang: continue
+            seq = tuple(sys.intern(x[1]) for x in r[lang])
+            if not seq: continue                                     # a line without a word (a dash, a question mark) repeats nothing
+            if uid in known: KN[GROUPS[uid][0]].setdefault((lang, seq), []).append((uid, mid))
+            else: LEFT.append((uid, lang, seq))
+        del T
+    OUT = {}
+    for uid, lang, seq in LEFT:
+        D = KN[GROUPS[uid][0]]; s_ = frozenset(seq); best, at = 0.0, []
+        if (lang, seq) in D: best, at = 1.0, list(D[(lang, seq)])
+        if len(s_) >= 5:
+            for (l2, q), us in D.items():
+                if l2 != lang or q == seq: continue
+                o = frozenset(q); x = len(s_ & o) / max(len(s_), len(o)) if len(o) >= 5 else 0
+                if x < 0.8 or x < best: continue
+                if x > best: best, at = x, []
+                at += us
+        if at:
+            c = collections.Counter(known[u] for u, m in at); k = c.most_common(1)[0][0]; u, m = next((u, m) for u, m in at if known[u] == k)
+            OUT[uid] = (k, u, m, round(best, 3))
+    return OUT
+REPEATS = closest()
+known.update({u: v[0] for u, v in REPEATS.items()})
+os.makedirs(C.p('kinds'), exist_ok=True)
+with gzip.open(C.p('kinds', 'sources.pkl.gz'), 'wb') as fh: pickle.dump({u: (v[1], v[2], v[3]) for u, v in REPEATS.items()}, fh, protocol=5)
+print('repeats of a known line', len(REPEATS), flush=True)
 print('known lines', collections.Counter(known.values()), flush=True)
 # ---- labels from unit names ----
 SYS_TOK = set("""debug dmy dummy test menu option options config setting settings save report wifi gts mystery gift error
@@ -152,6 +197,10 @@ ok = sum(uv[u].most_common(1)[0][0] == ut[u] for u in uv); print('held-out units
 vec = TfidfVectorizer(ngram_range=(1, 2), min_df=3, sublinear_tf=True, token_pattern=r"[a-zé'’]+|[A-Z]{4,}")
 clf = LogisticRegression(max_iter=2000, C=4, class_weight='balanced').fit(vec.fit_transform([feat(s) for s in X]), y)
 # ---- assign ----
+# (new, 12-30) The classifier's decisions of 12-27 stand (inputs/unit_kinds.tsv; line by line for the 13 mixed units, inputs/unit_line_kinds.tsv): it is trained on the known
+# lines, so without this a corrected list of known lines would change the kind of units it has nothing to do with (1,400 lines did). It decides only for units it had not.
+PIN = {(r['game'], r['unit']): r['kind'] for r in csv.DictReader(open(os.path.join(INP, 'unit_kinds.tsv'), encoding='utf-8'), delimiter='\t')}
+PINLINE = {r['uid']: r['kind'] for r in csv.DictReader(open(os.path.join(INP, 'unit_line_kinds.tsv'), encoding='utf-8'), delimiter='\t')}
 KIND = {}; UNITKIND = {}; LINEPRED = {}
 for key, L in UNITS.items():
     g, stem, unit = key
@@ -168,16 +217,18 @@ for key, L in UNITS.items():
     elif re.search(r'(?i)iteminfo|item_desc|itemexp|item_info', unit) and len(sent) >= 0.3 * ne: uk = 'item'
     elif len(sent) < 0.3 * ne: uk = 'names'
     elif lab: uk = lab
+    elif PIN.get((g, unit), 'mixed') != 'mixed': uk = PIN[(g, unit)]
     else:
         pr = clf.predict(vec.transform([feat(en) for uid, en in sent]))
         pc = collections.Counter(pr); uk = pc.most_common(1)[0][0]
         if sum(bool(BATTLE.search(en)) for uid, en in sent) >= 0.5 * len(sent): uk = 'battle'
-        elif len(L) >= 500 and pc.most_common(1)[0][1] < 0.7 * len(sent):
-            uk = 'mixed'; LINEPRED.update({uid: str(p) for (uid, en), p in zip(sent, pr)})
+        if (g, unit) in PIN or uk != 'battle' and len(L) >= 500 and pc.most_common(1)[0][1] < 0.7 * len(sent):
+            uk = 'mixed'; LINEPRED.update({uid: PINLINE.get(uid) or str(p) for (uid, en), p in zip(sent, pr)})
     src = 'known' if (top[0] and top[1] >= 0.4 * len(L)) else ('name' if DEX_NAME.search(unit) else ('short' if len(sent) < 0.3 * ne else ('name' if lab else 'clf')))
     UNITKIND[key] = (str(uk), len(L), len(sent) / ne, src, [e for u, e in sent[:: max(1, len(sent) // 3)][:3]])
     for uid, mid, t in L:
         k = known.get(uid)
+        if uid in REPEATS and uk in ('dialogue', 'battle', 'system', 'item', 'ability'): k = None     # (new, 12-30) a teacher who quotes an entry speaks; an HM repeats its move
         if k in ('dex', 'move', 'item', 'ability'): KIND[uid] = k
         elif uk == 'mixed': KIND[uid] = LINEPRED.get(uid, 'names')
         elif uk in ('description', 'names'):
@@ -185,7 +236,7 @@ for key, L in UNITS.items():
         else: KIND[uid] = str(uk)
 print(collections.Counter(KIND.values()), flush=True)
 
-# (new, 12-27) lines whose kind was decided by reading them (inputs/kinds_by_hand.tsv); known lines keep theirs
+# (new, 12-27) lines whose kind was decided by reading them (inputs/kinds_by_hand.tsv); (corrected, 12-30) only the Pokédex entries and move descriptions of the lists keep theirs
 HAND = collections.defaultdict(list)
 for r in csv.DictReader(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'inputs', 'kinds_by_hand.tsv'), encoding='utf-8'), delimiter='\t'):
     HAND[r['game']].append((re.compile(r['messages']), re.compile(r['text']) if r['text'] else None, r['kind']))
@@ -194,7 +245,7 @@ for key, L in UNITS.items():
     if key[0] not in HAND: continue
     done = 0
     for uid, mid, t in L:
-        if uid in known: continue
+        if mid in DM: continue
         for rx, tx, k in HAND[key[0]]:
             if rx.search(mid) and (tx is None or tx.search(t.get('en') or '')):
                 nh[(key[0], KIND[uid], k)] += KIND[uid] != k; KIND[uid] = k; done += 1; break

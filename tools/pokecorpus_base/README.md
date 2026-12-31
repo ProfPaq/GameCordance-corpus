@@ -14,6 +14,14 @@ The scripts in this folder carry out step 1 of the GameCordance method (`drafts/
 
 `inputs/dex_move_lines.tsv` lists the Pokédex entries and move descriptions the type keyness work identified (message ID, game, kind, subject); some rules below apply to those lines only, because they were made and checked on them. (12-30) Its subjects were wrong for 356 entries: *Scarlet and Violet* number 106 of the 120 Pokémon of Generation 9 by an index of their own, and *Black 2 and White 2* list forms after number 649; both had been read as National numbers. Corrected, and checked by `steps35/check_species.py`. The tables of step 1 do not use the subject, so they are unchanged.
 
+(12-31) The user, after that error: "Check for similar errors elsewhere." Every other place where a text gets its Pokémon, move or item from a number, or from another text, was checked:
+
+- **Copies.** A line without a subject of its own took that of the first line of its reprint group. A group is a chain of lines that resemble each other two by two, so its first line can be about another move: 558 copies of move descriptions stood under another move than their own (HOME's *Slam* under *Pound*), and 6,040 lines had got a kind of text from a line they do not repeat (battle messages as move descriptions). Now a copy counts under the line it repeats, with at least 80 % of its words (`kinds.py`, `<BUILD>/kinds/sources.pkl.gz`).
+- **Files whose lines are numbered or named** are read by that number or name: `subject_lines.py` writes `inputs/subject_lines.tsv` (Pokédex entries and move descriptions the first list had left out: HOME, Bank, Battle Revolution, Stadium, the Pokédex in other languages of Platinum to Black 2/White 2) and `inputs/item_lines.tsv` (item descriptions whose item stood in another category, or that no text of PokeAPI matches; by the games' own lists of names). Three numbered move descriptions of the first list stood under *Pound* and are corrected.
+- **Whole files under the wrong kind:** the item descriptions of Gold, Silver and Crystal (as moves), move descriptions with the text of a TM (as items), the foreign-language Pokédex files (as dialogue), what a condition in battle does (as items, moves and abilities), and some smaller ones (`inputs/kinds_by_hand.tsv`, rows of 12-30).
+- `steps35/check_subjects.py` compares every move with the number in its ID and with PokeAPI's texts, every item with the games' own lists of names, and the kind of every line with the name of its file, and stops the run when one is wrong.
+- The decisions of the line classifier of 12-27 are kept in `inputs/unit_kinds.tsv` and `unit_line_kinds.tsv`, so that a corrected list does not change the kind of files it has nothing to do with.
+
 ## Order of the scripts
 
 `run.sh` runs them in order.
@@ -32,7 +40,8 @@ The scripts in this folder carry out step 1 of the GameCordance method (`drafts/
 | `signs.py` | 1.1, 1.7, 2.2 | (new, second build, 12-27) What only the marks around a word show: abbreviations with full stops (*K.O.*), °C, *DYN4MO*, sounds printed as they are heard (*Sigh…*, *Seufz!*). |
 | `notwords.py` | 1.1 | (new, second build) Tokens that are no words of their message: copies of a line inside one message, names of pictures, place-holders. |
 | `reprints.py` | 1.1 | Reprint groups. |
-| `kinds.py` | 3 | The kind of text of every message, and the story-and-lore flag of rulebook 5.9a. |
+| `subject_lines.py` | – | (12-31) The lists of lines whose Pokémon, move or item a number or name in the game gives (`inputs/subject_lines.tsv`, `item_lines.tsv`). Run it again only when PokéCorpus or PokeAPI changes. |
+| `kinds.py` | 3 | The kind of text of every message, the story-and-lore flag of rulebook 5.9a, and the line that a copy repeats. |
 | `align.py` | 1.1 | Word alignment, both directions combined. |
 | `kana_fix.py` | 1.2, 1.3 | Misread kana, decided by the other languages. |
 | `ja_fixes.py` | 1.3–1.6 | The later fixes of the type keyness work, kanji compounds, split readings. |
@@ -82,6 +91,7 @@ Rules made by the user are in the rulebook (`rules/rulebook.md` in the project, 
 | °C, written with two signs, under the letter *c* and under *oc* | *10 °C*, *10 ºC*: *celsius*, as *14 °F* is *fahrenheit* | `signs.py` |
 | Abbreviations of the games' own terms | *Lv.* apart from *level*, *INIT* from *Initiative*, *PUI* from *puissance*; *UB* and *UBs*, French *UC*, apart from *Ultra Beast* (rulebook 5.9a, 12-22) | `word_forms/cons6.py`, last lines of FORMS; `joinnames.py`, GAME_TERMS |
 | Words the game stores as a code | *#MON* (POKéMON) read as *mon*, そろ`<TTE>`る as そろ + る, *PKMN* | `config.codes` |
+| Terms of the games shortened with a full stop, where the letters are another word (12-31) | French *cap.* (*capacité*) under *cap*, *VIT.* (*vitesse*) under *vivre*; *(1 BTL)*, *(1 CBT)* in Gold/Silver | `signs.py`, `inputs/word_forms_<lang>.tsv` |
 | Names in capitals, without accents, in an old spelling or in the plural | *LEVIATOR* (Léviator), *SOLARBEAM* (Solar Beam), *Pokébälle*, きずぐすり (キズぐすり) | `name_lists.py`, `joinnames.py` |
 | Lines in a language the game does not speak there | English lines in the French file | `langid.py`, `inputs/restored_lines.tsv` |
 | Lists of names inside dialogue files | the six nicknames of every Stadium 2 trainer | `kinds.py`, rule 5 |

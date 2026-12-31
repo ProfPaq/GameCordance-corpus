@@ -14,6 +14,7 @@ Claude's own decisions are marked **(new)**; readings carried over from the tria
 | `others.py` | 3 (K2, L4) | The other franchises' story and lore text, counted as PokéCorpus is counted. |
 | `load.py` | 3–5 | The words each message counts under, its user, and whether it is newly written. |
 | `check_species.py` | – | (added 12-30) Stops when a Pokédex entry stands under another Pokémon than in HOME's copies (National number in the message ID) or in PokeAPI's table of texts. |
+| `check_subjects.py` | – | (added 12-31) The same for moves (by the number in the message ID and by PokeAPI's texts) and items (by the games' own lists of names), and for the kind of text of files whose name says it. |
 | `step34.py` | 3, 4 | The runs K1, K2, L3, L4, K3, K4, L2, K5, L1, K6. |
 | `mirrors.py` | 5.1, 5.2 | Mirrors and the labels of every use. |
 | `rescue.py` | 5.3, 5.4 | Mirror groups and subject groups for the words that fell short; the rare words, tracked apart from their groups. |
@@ -40,7 +41,7 @@ Run three times on 12-26 on the first build of the base: first as built; then wi
 
 ## Users and units (new)
 
-The rulebook's general key rule asks for 2 speakers. PokéCorpus has no speaker labels, so: a Pokédex entry's user is its evolution line; a move description's, the move; an item description's, the item (PokeAPI's item flavor texts, matched as `kinds.py` matches them), else its reprint group; a description's, its reprint group; a dialogue line's, its text unit (game, file and message ID without its last part: one map, script or message file). The same units serve step 5.1.
+The rulebook's general key rule asks for 2 speakers. PokéCorpus has no speaker labels, so: a Pokédex entry's user is its evolution line; a move description's, the move; an item description's, the item (the games' own lists of names, else PokeAPI's item flavor texts), else its reprint group; a copy's, that of the line it repeats (corrected 12-31; it had been that of the first line of the reprint group); a description's, its reprint group; a dialogue line's, its text unit (game, file and message ID without its last part: one map, script or message file). The same units serve step 5.1.
 
 ## The other franchises (K2, L4)
 

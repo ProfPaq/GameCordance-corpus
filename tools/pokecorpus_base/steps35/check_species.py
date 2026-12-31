@@ -5,7 +5,8 @@
   - The Zen Mode of Unova's Darmanitan had the types of the Galarian one.
 The inputs are corrected. This script reads every entry of the corpus made by load.py and compares its Pokémon with two outside sources that give the same text:
 HOME's copies, whose message IDs hold the National number, and PokeAPI's table of Pokédex texts (Red to Scarlet and Violet).
-It also writes inputs/dex_copies.tsv (argument write): the copies in HOME and Bank that carry the number of another Pokémon than the one they count under.
+It also writes inputs/dex_copies.tsv (argument write): the copies in HOME and Bank that carry the number of another Pokémon, or of a form of other types, than the one
+they count under.
 Usage: check_species.py [write]. Stops with an error when an entry stands under the wrong Pokémon."""
 import os, sys, csv, gzip, pickle, collections, re, unicodedata, glob
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
@@ -36,7 +37,7 @@ for u, t in TX.items():
             if len(n) > 12: OUTSIDE[n].add(int(m[1]))
 for r in csv.DictReader(open(f'{C.POKEAPI}/pokemon_species_flavor_text.csv', encoding='utf-8')):
     if r['language_id'] in ('1', '11', '9', '5', '6') and len(norm(r['flavor_text'])) > 12: OUTSIDE[norm(r['flavor_text'])].add(int(r['species_id']))
-INFILE = {r['message_id'] for r in csv.DictReader(open(os.path.join(INP, 'dex_move_lines.tsv'), encoding='utf-8'), delimiter='\t')}
+INFILE = {r['message_id'] for f in ('dex_move_lines.tsv', 'subject_lines.tsv') for r in csv.DictReader(open(os.path.join(INP, f), encoding='utf-8'), delimiter='\t')}
 right = wrong = 0; bad = []; none = collections.Counter(); copies = []
 BYFORM = {}                                                   # (species, form number) -> types, from the entries of the games themselves
 for u, (sp, ty) in SUB.items():
@@ -49,6 +50,8 @@ for u, (sp, ty) in sorted(SUB.items()):
     s = {int(m[1])} if m else next((OUTSIDE[n] for n in (norm(TX[u].get(L)) for L in ('en', 'ja', 'fr', 'de')) if len(n) > 12 and n in OUTSIDE), None)
     if s is None: none[u.split('.')[0]] += 1; continue
     num = int(m[1]) if m else int(b[1]) if b else None
+    form = BYFORM.get((sp, int(m[2]))) if m and num == sp and u not in INFILE else None    # (12-30) the types of the form: Silvally's eighteen share one text
+    if form and form != ty: copies.append((u, num, form)); right += 1; continue
     if sp in s and not (num and num in s and num != sp): right += 1; continue
     if not num and len(s) == 1 and u not in INFILE: num = min(s)                       # a card or another copy without a number
     if num and num in s and u not in INFILE: copies.append((u, num, BYFORM.get((num, int(m[2]) if m else 0)) or SPT[num].most_common(1)[0][0]))

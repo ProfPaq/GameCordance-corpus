@@ -13,7 +13,33 @@ Stadium	^stad\.12\.	PP/	names	the data of a TM's move
 Stadium	^stad\.12\.		item	item descriptions
 Stadium	^stad\.(0|28|29|43|44)\.		system	Game Pak check, controls of the mini-games, the photo album
 Stadium	^stad\.23\.		description	places of Stadium
-Stadium2	^stad2\.11\.	PP/	names	the data of a TM's move
+Stadium2	^stad2\.(9|11)\.	PP/	names	the data of a TM's move
 Stadium2	^stad2\.(9|11)\.		item	item descriptions
 Stadium2	^stad2\.50\.		system	rules and scores of the mini-games
 Stadium2	^stad2\.69\.		battle	battle and evolution messages
+GoldSilver	^gs\.descriptions\.\w+Desc$		item	(12-30) item descriptions; the move descriptions of the file end in Description
+Crystal	^c\.descriptions\.\w+Desc$		item	(12-30) the same
+DiamondPearl	^dp\.569\.(6[2-9]|[7-9]\d|1[01]\d|12[01])$		item	(12-30) the treasures of the Underground with their item descriptions
+Platinum	^pt\.628\.(6[2-9]|[7-9]\d|1[01]\d|12[01])$		item	(12-30) the same
+HeartGoldSoulSilver	^hgss\.191\.(39[6-9]|4[0-2]\d|43[0-7])$		item	(12-30) the prizes of the Battle Frontier with their item descriptions
+Champions	^cmp\.iteminfo_syn\.		item	(12-30) item descriptions
+SunMoon	^sm\.common\.16\.		battle	(12-30) what a condition in battle does
+UltraSunUltraMoon	^usum\.common\.16\.		battle	(12-30) the same
+LetsGoPikachuLetsGoEevee	^lgpe\.btl_state\.		battle	(12-30) the same
+SwordShield	^swsh\.btl_state\.		battle	(12-30) the same
+BrilliantDiamondShiningPearl	^bdsp\.ss_btl_state\.		battle	(12-30) the same
+LegendsArceus	^la\.btl_state\.		battle	(12-30) the same
+ScarletViolet	^sv\.btl_state\.		battle	(12-30) the same
+LegendsZA	^za\.btl_state\.		battle	(12-30) the same
+Champions	^cmp\.btl_state_syn\.		battle	(12-30) the same
+DiamondPearl	^dp\.569\.([1-5]?\d|6[01])$		names	(12-30) their names
+Platinum	^pt\.628\.([1-5]?\d|6[01])$		names	(12-30) the same
+Champions	^cmp\.tokuseiinfo_syn\.		ability	(12-30) ability descriptions
+Emerald	^e\.script\.BattleFrontier_Lounge7\.		dialogue	(12-30) what the two tutors say; their move descriptions are in the list
+BattleRevolution	^pbr\.1\.(152[4-9]|15[3-9]\d|1[6-8]\d\d|19[0-7]\d|198[0-7])$		item	(12-30) item descriptions, those of the TMs among them
+BattleRevolution	^pbr\.1\.(311[5-9]|31[2-9]\d|32[0-2]\d|323[0-7])$		ability	(12-30) ability descriptions
+BattleRevolution	^pbr\.2\.(11[6-9]\d|1[2-9]\d\d|2\d\d\d|3[0-7]\d\d|38[0-4]\d)$		battle	(12-30) battle messages, one after the other
+Sleep	^sleep\.MD_item_name_data\.item_desc_		item	(12-30) item descriptions
+TCGPocket	\.ITEM_DESC_		item	(12-30) item descriptions
+BrilliantDiamondShiningPearl	^bdsp\.dp_underground_info\.		item	(12-30) the treasures of the Underground with their item descriptions
+HeartGoldSoulSilver	^hgss\.2\.		description	(12-30) the inscriptions of the Ruins of Alph

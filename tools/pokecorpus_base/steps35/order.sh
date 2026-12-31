@@ -7,6 +7,7 @@ python3 general_rates.py          # the general corpus under the base's dictiona
 python3 others.py                 # the other franchises' text, counted as the base counts
 python3 load.py                   # the counted words, users, newly written messages
 python3 check_species.py          # is every Pokédex entry under the right Pokémon? stops with an error when one is not
+python3 check_subjects.py         # the same for move and item descriptions, and for the kinds of text of files whose name says it
 for l in ja en fr de; do python3 step34.py $l; done    # steps 3 and 4
 python3 mirrors.py                # 5.1, 5.2
 python3 rescue.py                 # 5.3, 5.4 and the rare words
