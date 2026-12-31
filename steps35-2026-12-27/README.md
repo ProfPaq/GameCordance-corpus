@@ -7,6 +7,7 @@ Text is UTF-8, tab-separated, without quoting.
 **These are the results of the thirteenth run (12-31)**, on the second build of step 1 and the thirteenth build of the general corpus (scripts: commit `3bf8054`). In the runs before it, some texts counted under the wrong move, item or kind of text:
 
 - 558 copies of move descriptions stood under another move (HOME 404, *Battle Revolution* 88, Bank 59, others 7). A copy counted under the first line of its reprint group, and such a group is a chain of lines that resemble each other two by two. A copy now counts under the line it repeats.
+- 286 copies in HOME of Pokédex entries about Mega, Primal and regional forms counted under the right Pokémon, but with the types of the ordinary form.
 - Three move descriptions stood under Pound: Tera Blast (the second text in *Scarlet and Violet*), Nihil Light (*Legends: Z-A*) and Curse (the second text in *Champions*).
 - 6,040 lines had the kind of a line they do not repeat, and some whole files had the wrong kind: the item descriptions of *Gold, Silver* and *Crystal* counted as move descriptions, about 1,950 move descriptions of HOME and Bank as item descriptions. In all, 21,641 lines changed kind.
 
