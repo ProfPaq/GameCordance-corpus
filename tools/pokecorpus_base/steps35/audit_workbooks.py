@@ -63,7 +63,8 @@ def book(kind,out):
      'Evolution lines: how many lines of the group use the word. At least three are needed.',
      'Strength: base-2 logarithm of how much more often lines in the group use the word than lines outside it (1 = twice, 2 = four times); "only here" = no line outside the group uses it.',
      'The "Also a word of" columns are for comparison only and play no part in the count.',
-     'Romaji: made by program, then read through and corrected by Claude against the spellings in the games.']
+     'Romaji: made by program, then read through and corrected by Claude against the spellings in the games.',
+     'Counted on 31 December 2026. This file replaces the one of 30 December.']
     if egg: notes[7:7]=['A Pokémon with two egg groups counts in both. Babies have the egg groups of the species they evolve into, and Nidorina and Nidoqueen those of Nidoran♀ (user, 28 December 2026). Ditto has no list: one evolution line is too few.']
     sheet(wb,'Read me',[notes[0]],[[n] for n in notes[1:]],[130])
     sheet(wb,'Pokémon',['No.','Pokémon',*([lab] if gen else [lab+' 1',lab+' 2'])]+(['Source'] if egg else [])+['Pokédex entries'],P,[7,20,15,15]+([24] if egg else [])+[16])
