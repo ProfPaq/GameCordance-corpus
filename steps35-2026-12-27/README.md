@@ -4,9 +4,15 @@ Steps 3, 4 and 5 of the GameCordance method (`drafts/proposed-method.md` in the 
 
 Text is UTF-8, tab-separated, without quoting.
 
-**These are the results of the twelfth run (12-30)**, on the second build of step 1 and the thirteenth build of the general corpus (scripts: commit `30c5cd7`). In the eleven runs before it, 356 Pokédex entries (*Scarlet and Violet* 248, *Black 2 and White 2* 82, *Pokopia* 26) and their copies in HOME and TCG Pocket counted under the wrong Pokémon, 754 messages in all: the list they came from had read those games' own numbering as National numbers. The words of the types, egg groups, colours, shapes, habitats and genders in Pokédex entries, and the evolution lines' key words, are therefore to be taken from this run on. The key words per game (4.1) are the same as in the eleventh run; in the lists per kind (4.2) ten words change.
+**These are the results of the thirteenth run (12-31)**, on the second build of step 1 and the thirteenth build of the general corpus (scripts: commit `3bf8054`). In the runs before it, some texts counted under the wrong move, item or kind of text:
 
-This branch's history holds the eleventh run (commit `a21cfae`), the tenth (commit `bb9beb3`), the ninth (commit `0ccb875`), the eighth (commit `8a0b59c`), the seventh (commit `4290807`), the sixth (commit `dc77e39`), the fifth (commit `d412ddf`) and the fourth (commit `0e700a8`). The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
+- 558 copies of move descriptions stood under another move (HOME 404, *Battle Revolution* 88, Bank 59, others 7). A copy counted under the first line of its reprint group, and such a group is a chain of lines that resemble each other two by two. A copy now counts under the line it repeats.
+- Three move descriptions stood under Pound: Tera Blast (the second text in *Scarlet and Violet*), Nihil Light (*Legends: Z-A*) and Curse (the second text in *Champions*).
+- 6,040 lines had the kind of a line they do not repeat, and some whole files had the wrong kind: the item descriptions of *Gold, Silver* and *Crystal* counted as move descriptions, about 1,950 move descriptions of HOME and Bank as item descriptions. In all, 21,641 lines changed kind.
+
+The scripts now check this themselves (`check_species.py`, `check_subjects.py`): 43,588 Pokédex entries, 31,671 move descriptions and 25,907 item descriptions were compared with the games' own numbers, names and texts, and none stands under a wrong one; 3,483 entries and 4,621 item descriptions have nothing outside their own file to compare them with. Against the twelfth run, 27 to 34 of the types' words change per language (4.3), 81 to 102 of the key words per game (4.1), 79 to 144 of the words per kind of text (4.2), and 181 to 207 of the words of the other characteristics, most of them of the item categories.
+
+This branch's history holds the twelfth run (commit `dc0c8eb`; it was the first with the Pokédex entries of *Scarlet and Violet*, *Black 2 and White 2* and *Pokopia* under the right Pokémon, and its types' words are to be preferred to those of earlier runs), the eleventh (commit `a21cfae`), the tenth (commit `bb9beb3`), the ninth (commit `0ccb875`), the eighth (commit `8a0b59c`), the seventh (commit `4290807`), the sixth (commit `dc77e39`), the fifth (commit `d412ddf`) and the fourth (commit `0e700a8`). The three runs on the first build are on branch `pokecorpus-base-data`, folder `steps35-2026-12-26/`. In them many rare words were spellings or forms of a common word, cries, or lines in another language.
 
 | File | What it holds |
 |---|---|
@@ -34,7 +40,7 @@ This branch's history holds the eleventh run (commit `a21cfae`), the tenth (comm
 | `type_words_<lang>`, `egg_group_words_<lang>`, `gender_words_<lang>` (`.tsv` or `.tsv.gz`) | (12-28) the key words of each tag, with the IDs of the entries they rest on. A list is counted by its own tag only; `also_key_for_…` is for comparison |
 | `steps34.json`, `step51-52.json`, `step53-54.json` | the summaries |
 | `check35.json`, `check_rare.json` | the checks (`check35.py`, `check_rare.py`) |
-| `trial_stages/` | (12-30) the method on the Pokédex entries of evolution lines with one, two and three stages (`trial_stages.py` and its two companions, commit `e0563f4`): `groupings43_<lang>.tsv` the key words, `variants/` other ways of counting stages, `single/` one Pokémon per line, `checks.json` (luck, amount of text, other characteristics), `tendencies.tsv`, `meanings.tsv`, `evolving.tsv` |
+| `trial_stages/` | (12-30) the method on the Pokédex entries of evolution lines with one, two and three stages (`trial_stages.py` and its two companions): `groupings43_<lang>.tsv` the key words, `variants/` other ways of counting stages, `single/` one Pokémon per line, `checks.json` (luck, amount of text, other characteristics), `tendencies.tsv`, `meanings.tsv`, `evolving.tsv` |
 | `trial_mineral/`, `trial_mineral_nopsychic/` | (12-30) the key words of the genderless Pokémon of the Mineral Egg Group (`trial_mineral.py`), and the same without Psychic-type Pokémon |
 | `SHA256SUMS` | checksums |
 

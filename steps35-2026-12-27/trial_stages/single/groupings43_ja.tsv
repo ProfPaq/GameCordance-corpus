@@ -1,84 +1,83 @@
 characteristic	group	word	units_of_group	log2_MH_ratio	chance	count_in_group_text	L1	everyday_level
-stages first, all	one stage	伝説	21	4.642	1.49e-08	54	spread	common
+stages first, all	one stage	伝説	21	4.638	1.68e-08	54	spread	common
 stages first, all	one stage	雑誌	20	inf	9.13e-07	20	cannot tell	core
-stages first, all	one stage	記す	18	inf	1.57e-06	19	cannot tell	core
+stages first, all	one stage	記す	18	inf	1.48e-06	19	cannot tell	core
+stages first, all	one stage	目撃	14	inf	4.66e-06	14	cannot tell	common
 stages first, all	one stage	オカルト	15	inf	2.66e-05	15	cannot tell	neither
-stages first, all	one stage	目撃	13	inf	3.38e-05	13	cannot tell	common
-stages first, all	one stage	呼ぶ	25	1.91	6.30e-05	37	not spread	core
-stages first, all	one stage	心	21	2.06	7.36e-05	34	spread	core
-stages first, all	one stage	大地	13	3.664	9.10e-05	26	cannot tell	common
-stages first, all	one stage	巨大	11	3.086	2.86e-04	14	cannot tell	core
-stages first, all	one stage	争い	11	3.108	3.14e-04	12	cannot tell	common
-stages first, all	one stage	生物	17	2.946	3.36e-04	16	cannot tell	common
-stages first, all	one stage	能力	20	1.742	3.44e-04	28	cannot tell	common
-stages first, all	one stage	尽くす	14	2.748	3.64e-04	18	cannot tell	common
-stages first, all	one stage	探検	11	inf	5.25e-04	11	cannot tell	common
-stages first, all	one stage	取り戻す	7	inf	6.97e-04	6	cannot tell	common
-stages first, all	one stage	巻き起こす	5	inf	9.46e-04	5	cannot tell	common
-stages first, all	three stages	小さい	19	1.592	4.04e-04	27	cannot tell	core
-stages first, all	three stages	下手	8	3.144	6.68e-04	13	cannot tell	common
-stages first, all	two stages	進化	23	2.419	6.40e-05	48	spread	common
-stages first, all	two stages	獲物	54	1.102	1.31e-04	116	spread	neither
-1v2 first, all	one stage	伝説	21	4.935	5.40e-07	54	spread	common
+stages first, all	one stage	心	21	2.054	8.41e-05	35	cannot tell	core
+stages first, all	one stage	大地	13	3.661	9.56e-05	26	cannot tell	common
+stages first, all	one stage	呼ぶ	25	1.822	1.03e-04	37	not spread	core
+stages first, all	one stage	争い	11	3.548	1.82e-04	12	cannot tell	common
+stages first, all	one stage	巨大	11	3.101	2.60e-04	14	cannot tell	core
+stages first, all	one stage	生物	17	2.979	2.90e-04	16	cannot tell	common
+stages first, all	one stage	尽くす	14	2.739	3.38e-04	18	cannot tell	common
+stages first, all	one stage	能力	20	1.734	3.89e-04	28	cannot tell	common
+stages first, all	one stage	探検	11	inf	4.94e-04	11	cannot tell	common
+stages first, all	one stage	取り戻す	7	inf	6.56e-04	6	cannot tell	common
+stages first, all	three stages	小さい	19	1.625	3.64e-04	27	cannot tell	core
+stages first, all	three stages	下手	8	3.165	7.82e-04	13	cannot tell	common
+stages first, all	two stages	進化	23	2.391	6.37e-05	48	spread	common
+stages first, all	two stages	獲物	54	1.107	1.18e-04	116	spread	neither
+1v2 first, all	one stage	伝説	21	5.035	5.00e-07	54	spread	common
+1v2 first, all	one stage	記す	18	inf	5.17e-06	19	cannot tell	core
 1v2 first, all	one stage	雑誌	20	inf	5.28e-06	20	cannot tell	core
-1v2 first, all	one stage	記す	18	inf	5.86e-06	19	cannot tell	core
+1v2 first, all	one stage	目撃	14	inf	1.15e-04	14	cannot tell	common
 1v2 first, all	one stage	オカルト	15	inf	1.39e-04	15	cannot tell	neither
-1v2 first, all	one stage	力	47	1.09	2.45e-04	79	spread	core
-1v2 first, all	one stage	能力	20	2.033	3.07e-04	28	cannot tell	common
-1v2 first, all	one stage	目撃	13	inf	4.45e-04	13	cannot tell	common
-1v2 first, all	one stage	心	21	1.886	6.19e-04	34	spread	core
-1v2 first, all	one stage	尽くす	14	3.218	7.47e-04	18	cannot tell	common
-1v2 first, all	one stage	エネルギー	38	1.162	8.15e-04	73	spread	common
-1v2 first, all	one stage	激しい	19	1.814	8.18e-04	21	cannot tell	core
-1v2 first, all	one stage	電撃	9	inf	8.45e-04	12	cannot tell	neither
-1v2 first, all	one stage	呼ぶ	25	1.756	8.54e-04	37	not spread	core
-1v2 first, all	one stage	理解	7	inf	9.63e-04	14	cannot tell	core
-1v2 first, all	two stages	進化	23	inf	6.05e-07	48	spread	common
-1v2 first, all	two stages	食べる	59	1.485	2.09e-05	112	spread	core
-1v2 first, all	two stages	直ぐ	29	2.687	2.41e-04	35	spread	core
-1v2 first, all	two stages	代わり	13	inf	5.17e-04	16	cannot tell	core
-1v3 first, all	one stage	姿	71	1.183	1.48e-05	181	spread	core
-1v3 first, all	one stage	伝説	21	4.05	3.15e-04	54	spread	common
-1v3 first, all	three stages	代わり	11	inf	1.49e-04	13	cannot tell	core
-1v3 first, all	three stages	小さい	19	2.239	2.54e-04	27	cannot tell	core
-stages last, all	one stage	似る	31	2.744	5.61e-07	39	spread	core
+1v2 first, all	one stage	力	47	1.083	2.76e-04	80	spread	core
+1v2 first, all	one stage	能力	20	1.994	3.51e-04	28	cannot tell	common
+1v2 first, all	one stage	心	21	1.913	5.86e-04	35	cannot tell	core
+1v2 first, all	one stage	尽くす	14	3.136	7.76e-04	18	cannot tell	common
+1v2 first, all	one stage	電撃	9	inf	8.32e-04	12	cannot tell	neither
+1v2 first, all	one stage	呼ぶ	25	1.753	8.99e-04	37	not spread	core
+1v2 first, all	one stage	激しい	19	1.774	9.07e-04	21	cannot tell	core
+1v2 first, all	one stage	エネルギー	38	1.152	9.40e-04	73	spread	common
+1v2 first, all	two stages	進化	23	inf	5.67e-07	48	spread	common
+1v2 first, all	two stages	食べる	59	1.477	2.24e-05	112	spread	core
+1v2 first, all	two stages	直ぐ	29	2.67	2.44e-04	35	spread	core
+1v2 first, all	two stages	代わり	13	inf	5.48e-04	16	cannot tell	core
+1v3 first, all	one stage	姿	71	1.174	1.73e-05	181	spread	core
+1v3 first, all	one stage	伝説	21	4.162	2.84e-04	54	spread	common
+1v3 first, all	one stage	心	21	2.312	8.78e-04	35	cannot tell	core
+1v3 first, all	three stages	代わり	11	inf	1.44e-04	13	cannot tell	core
+1v3 first, all	three stages	小さい	19	2.369	1.68e-04	27	cannot tell	core
+2v3 first, all	two stages	獲物	54	1.301	9.65e-04	116	spread	neither
+stages last, all	one stage	似る	31	2.833	3.88e-07	39	spread	core
 stages last, all	one stage	雑誌	20	inf	1.72e-06	20	cannot tell	core
-stages last, all	one stage	伝説	21	3.041	5.87e-06	54	spread	common
-stages last, all	one stage	記す	18	4.245	2.93e-05	19	cannot tell	core
+stages last, all	one stage	伝説	21	3.095	4.95e-06	54	spread	common
+stages last, all	one stage	記す	18	4.429	2.36e-05	19	cannot tell	core
 stages last, all	one stage	オカルト	15	inf	4.42e-05	15	cannot tell	neither
 stages last, all	one stage	取り戻す	7	inf	5.34e-04	6	cannot tell	common
+stages last, all	one stage	生まれる	21	1.747	6.63e-04	34	cannot tell	core
 stages last, all	one stage	謎	19	2.29	7.19e-04	20	cannot tell	core
 stages last, all	one stage	ライバル	6	inf	8.35e-04	6	cannot tell	neither
-stages last, all	three stages	アップ	7	4.15	5.43e-04	8	cannot tell	neither
-stages last, all	two stages	獲物	73	1.146	9.42e-07	202	spread	neither
-stages last, all	two stages	目玉	8	inf	5.82e-04	17	cannot tell	common
-1v2 last, all	one stage	似る	31	2.611	6.15e-06	39	spread	core
+stages last, all	three stages	アップ	7	4.072	5.13e-04	8	cannot tell	neither
+stages last, all	two stages	獲物	73	1.123	1.44e-06	202	spread	neither
+stages last, all	two stages	目玉	8	inf	8.82e-04	17	cannot tell	common
+1v2 last, all	one stage	似る	31	2.709	4.31e-06	39	spread	core
 1v2 last, all	one stage	雑誌	20	inf	7.71e-06	20	cannot tell	core
-1v2 last, all	one stage	伝説	21	2.709	1.62e-04	54	spread	common
-1v2 last, all	one stage	記す	18	3.777	2.02e-04	19	cannot tell	core
+1v2 last, all	one stage	伝説	21	2.702	1.71e-04	54	spread	common
+1v2 last, all	one stage	記す	18	3.786	1.85e-04	19	cannot tell	core
 1v2 last, all	one stage	オカルト	15	inf	2.46e-04	15	cannot tell	neither
-1v2 last, all	one stage	能力	20	2.022	4.00e-04	28	cannot tell	common
-1v2 last, all	two stages	獲物	73	1.37	5.34e-06	202	spread	neither
-1v2 last, all	two stages	進化	25	inf	9.62e-06	44	not spread	common
-1v2 last, all	two stages	仕留める	24	2.733	4.19e-04	28	cannot tell	neither
-1v3 last, all	one stage	伝説	21	3.88	1.95e-04	54	spread	common
-1v3 last, all	one stage	似る	31	2.757	9.84e-04	39	spread	core
-1v3 last, all	three stages	進化	16	inf	2.08e-07	25	cannot tell	common
+1v2 last, all	one stage	能力	20	2.091	3.39e-04	28	cannot tell	common
+1v2 last, all	two stages	獲物	73	1.369	5.74e-06	202	spread	neither
+1v2 last, all	two stages	進化	25	inf	6.58e-06	44	not spread	common
+1v2 last, all	two stages	仕留める	24	2.675	4.93e-04	28	cannot tell	neither
+1v3 last, all	one stage	伝説	21	3.796	2.06e-04	54	spread	common
+1v3 last, all	one stage	似る	31	2.774	8.50e-04	39	spread	core
+1v3 last, all	three stages	進化	16	inf	2.07e-07	25	cannot tell	common
 1v3 last, all	three stages	砕く	8	3.852	5.84e-04	14	cannot tell	common
-1v3 last, all	three stages	発射	9	4.715	9.20e-04	14	cannot tell	common
+1v3 last, all	three stages	発射	9	4.706	9.80e-04	14	cannot tell	common
 2v3 last, all	three stages	飛行	9	5.202	6.65e-04	13	cannot tell	common
-stages first, ordinary	one stage	尽くす	8	2.736	7.79e-04	10	cannot tell	common
-1v2 first, ordinary	two stages	進化	21	inf	8.92e-04	46	spread	common
+stages first, ordinary	one stage	尽くす	8	2.736	7.82e-04	10	cannot tell	common
+1v2 first, ordinary	two stages	進化	21	inf	9.99e-04	46	spread	common
 1v3 first, ordinary	three stages	小さな	13	inf	7.80e-04	18	cannot tell	core
-2v3 first, ordinary	two stages	獲物	54	1.319	9.27e-04	116	spread	neither
-stages last, ordinary	one stage	ライバル	5	inf	5.21e-04	5	cannot tell	neither
-stages last, ordinary	one stage	苦手	10	2.37	6.81e-04	12	cannot tell	common
-stages last, ordinary	one stage	絶滅	7	3.434	7.72e-04	9	cannot tell	common
-stages last, ordinary	one stage	悪い	8	2.565	9.76e-04	17	cannot tell	core
-stages last, ordinary	three stages	飛行	9	3.838	4.76e-04	13	cannot tell	common
-stages last, ordinary	three stages	アップ	7	5.401	5.36e-04	8	cannot tell	neither
+2v3 first, ordinary	two stages	獲物	54	1.317	9.84e-04	116	spread	neither
+stages last, ordinary	one stage	ライバル	5	inf	5.27e-04	5	cannot tell	neither
+stages last, ordinary	one stage	絶滅	7	3.446	6.56e-04	9	cannot tell	common
+stages last, ordinary	one stage	苦手	10	2.399	7.57e-04	12	cannot tell	common
+stages last, ordinary	three stages	アップ	7	5.422	4.31e-04	8	cannot tell	neither
+stages last, ordinary	three stages	飛行	9	3.921	4.39e-04	13	cannot tell	common
 1v2 last, ordinary	one stage	悪い	8	3.268	6.61e-04	17	cannot tell	core
-1v2 last, ordinary	two stages	進化	24	inf	6.70e-04	42	not spread	common
-1v3 last, ordinary	three stages	進化	15	inf	4.29e-05	24	cannot tell	common
-2v3 last, ordinary	three stages	飛行	9	5.207	6.65e-04	13	cannot tell	common
-2v3 last, ordinary	two stages	獲物	73	1.005	3.80e-04	202	spread	neither
+1v2 last, ordinary	two stages	進化	24	inf	7.92e-04	42	not spread	common
+1v3 last, ordinary	three stages	進化	15	inf	4.77e-05	24	cannot tell	common
+2v3 last, ordinary	three stages	飛行	9	5.184	7.91e-04	13	cannot tell	common

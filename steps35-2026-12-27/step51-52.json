@@ -1,28 +1,28 @@
 {
  "en": {
-  "lines": 182293,
-  "candidates": 37234,
+  "lines": 182250,
+  "candidates": 37246,
   "routes": {
-   "seen often": 15593,
-   "confirmed": 21641
+   "seen often": 15602,
+   "confirmed": 21644
   },
   "members": {
-   "full": 9172,
-   "partial": 28062
+   "full": 9169,
+   "partial": 28077
   },
   "ja content words": {
-   "mirrored": 4616,
-   "no mirror": 16864,
+   "mirrored": 4610,
+   "no mirror": 16879,
    "split": 360,
-   "cannot tell": 5034
+   "cannot tell": 5035
   },
   "labels on ja content-word uses": {
-   "mirrored": 188184,
-   "lumped": 324147,
-   "other rendering": 500930,
-   "dropped": 166929
+   "mirrored": 188017,
+   "lumped": 324675,
+   "other rendering": 500943,
+   "dropped": 167002
   },
-  "added (translated content-word uses)": 222816,
+  "added (translated content-word uses)": 222894,
   "no mirror, most units": [
    "為る",
    "居る",
@@ -146,29 +146,29 @@
   ]
  },
  "fr": {
-  "lines": 181964,
-  "candidates": 34953,
+  "lines": 181921,
+  "candidates": 34983,
   "routes": {
-   "confirmed": 21677,
-   "seen often": 13276
+   "confirmed": 21685,
+   "seen often": 13298
   },
   "members": {
    "full": 8116,
-   "partial": 26837
+   "partial": 26867
   },
   "ja content words": {
-   "split": 326,
-   "no mirror": 17111,
-   "mirrored": 4056,
-   "cannot tell": 5349
+   "split": 327,
+   "no mirror": 17120,
+   "mirrored": 4055,
+   "cannot tell": 5350
   },
   "labels on ja content-word uses": {
-   "mirrored": 138832,
-   "other rendering": 561968,
-   "lumped": 250670,
-   "dropped": 226428
+   "mirrored": 137935,
+   "other rendering": 562065,
+   "lumped": 251818,
+   "dropped": 226527
   },
-  "added (translated content-word uses)": 237929,
+  "added (translated content-word uses)": 238005,
   "no mirror, most units": [
    "為る",
    "居る",
@@ -278,8 +278,8 @@
    "petit",
    "devoir",
    "alors",
-   "venir",
    "donner",
+   "venir",
    "prendre",
    "trop",
    "passer",
@@ -292,29 +292,29 @@
   ]
  },
  "de": {
-  "lines": 182015,
-  "candidates": 33845,
+  "lines": 181972,
+  "candidates": 33847,
   "routes": {
-   "confirmed": 21800,
+   "confirmed": 21802,
    "seen often": 12045
   },
   "members": {
-   "partial": 21599,
-   "full": 12246
+   "partial": 21595,
+   "full": 12252
   },
   "ja content words": {
-   "mirrored": 6595,
-   "no mirror": 14024,
-   "split": 946,
-   "cannot tell": 5294
+   "mirrored": 6599,
+   "no mirror": 14027,
+   "split": 947,
+   "cannot tell": 5296
   },
   "labels on ja content-word uses": {
-   "lumped": 200990,
-   "other rendering": 598370,
-   "mirrored": 171100,
-   "dropped": 207822
+   "lumped": 201679,
+   "other rendering": 598315,
+   "mirrored": 170816,
+   "dropped": 207919
   },
-  "added (translated content-word uses)": 214285,
+  "added (translated content-word uses)": 214323,
   "no mirror, most units": [
    "為る",
    "居る",
@@ -353,12 +353,12 @@
     "arenaleiter | arenaleiterin"
    ],
    [
-    "守る",
-    "beschützen | schützen"
-   ],
-   [
     "交換",
     "tausch | tauschen"
+   ],
+   [
+    "守る",
+    "beschützen | schützen"
    ],
    [
     "進化",
@@ -375,10 +375,6 @@
    [
     "電気",
     "elektrizität | strom"
-   ],
-   [
-    "炎",
-    "feuer | flamme"
    ],
    [
     "ポケモンリーグ",
@@ -407,6 +403,10 @@
    [
     "星",
     "stern | wölkchen"
+   ],
+   [
+    "研究所",
+    "labor | pokémon-labor"
    ]
   ],
   "added, most used": [

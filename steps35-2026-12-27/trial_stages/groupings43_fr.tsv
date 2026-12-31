@@ -1,28 +1,28 @@
 characteristic	group	word	units_of_group	log2_MH_ratio	chance	count_in_group_text	L1	everyday_level
-stages, all	one stage	agir	24	1.775	7.93e-05	29	cannot tell	core
-stages, all	one stage	gens	30	1.357	9.33e-04	53	spread	core
-stages, all	three stages	puissance	43	1.018	2.51e-04	76	not spread	core
+stages, all	one stage	agir	24	1.812	4.83e-05	30	cannot tell	core
+stages, all	one stage	gens	30	1.356	9.49e-04	53	spread	core
+stages, all	three stages	puissance	43	1.001	2.93e-04	76	not spread	core
 stages, all	two stages	poisson	12	3.362	8.91e-04	23	cannot tell	core
-1v2, all	one stage	agir	24	1.987	2.92e-05	29	cannot tell	core
-1v2, all	two stages	proie	97	1.224	2.03e-04	432	spread	common
-1v3, all	three stages	calme	22	inf	7.91e-04	35	spread	common
-2v3, all	three stages	combat	58	1.001	1.54e-05	115	spread	core
-2v3, all	two stages	mer	38	1.624	2.59e-04	162	spread	core
-2v3, all	two stages	poisson	12	inf	3.73e-04	23	cannot tell	core
-2v3, all	two stages	plage	14	4.196	4.38e-04	27	cannot tell	common
-2v3, all	two stages	alola	28	1.684	7.43e-04	46	not spread	absent
-stages, set aside	one stage	agir	22	1.671	1.42e-04	27	cannot tell	core
-1v2, set aside	one stage	agir	22	1.954	4.70e-05	27	cannot tell	core
-1v2, set aside	two stages	proie	96	1.103	8.93e-04	431	spread	common
-1v3, set aside	three stages	calme	22	inf	2.56e-04	35	spread	common
-2v3, set aside	three stages	combat	58	1.039	9.83e-06	115	spread	core
-2v3, set aside	two stages	alola	28	1.857	3.41e-04	46	not spread	absent
-2v3, set aside	two stages	mer	37	1.513	8.97e-04	155	spread	core
-stages, ordinary	one stage	profiter	8	2.478	5.49e-04	12	cannot tell	core
-stages, ordinary	three stages	combat	58	1.038	8.10e-06	115	spread	core
-stages, ordinary	three stages	puissance	42	1.045	2.99e-04	75	not spread	core
+1v2, all	one stage	agir	24	2.148	1.13e-05	30	cannot tell	core
+1v2, all	two stages	proie	97	1.225	2.10e-04	434	spread	common
+1v3, all	three stages	calme	22	inf	7.79e-04	35	cannot tell	common
+2v3, all	three stages	combat	58	1.03	9.38e-06	115	spread	core
+2v3, all	three stages	puissance	43	1.011	3.92e-04	76	not spread	core
+2v3, all	two stages	mer	38	1.648	2.75e-04	163	spread	core
+2v3, all	two stages	poisson	12	inf	3.98e-04	23	cannot tell	core
+2v3, all	two stages	plage	14	4.302	4.71e-04	27	cannot tell	common
+2v3, all	two stages	alola	28	1.705	6.29e-04	46	not spread	absent
+stages, set aside	one stage	agir	22	1.648	1.74e-04	28	cannot tell	core
+1v2, set aside	one stage	agir	22	1.994	3.47e-05	28	cannot tell	core
+1v2, set aside	two stages	proie	96	1.137	7.29e-04	433	spread	common
+1v3, set aside	three stages	calme	22	inf	1.55e-04	35	cannot tell	common
+2v3, set aside	three stages	combat	58	1.083	4.72e-06	115	spread	core
+2v3, set aside	two stages	alola	28	1.879	2.75e-04	46	not spread	absent
+stages, ordinary	one stage	profiter	8	2.377	6.60e-04	12	cannot tell	core
+stages, ordinary	three stages	combat	58	1.04	7.87e-06	115	spread	core
+stages, ordinary	three stages	puissance	42	1.041	2.79e-04	75	not spread	core
 1v3, ordinary	three stages	puissance	42	3.109	2.73e-04	75	not spread	core
-1v3, ordinary	three stages	calme	22	inf	7.09e-04	35	spread	common
-2v3, ordinary	three stages	combat	58	1.104	3.95e-06	115	spread	core
-2v3, ordinary	two stages	alola	28	1.868	2.84e-04	46	not spread	absent
-2v3, ordinary	two stages	mer	37	1.508	9.70e-04	155	spread	core
+1v3, ordinary	three stages	calme	22	inf	7.09e-04	35	cannot tell	common
+2v3, ordinary	three stages	combat	58	1.096	4.37e-06	115	spread	core
+2v3, ordinary	two stages	alola	28	1.902	2.31e-04	46	not spread	absent
+2v3, ordinary	two stages	mer	37	1.512	8.81e-04	156	spread	core

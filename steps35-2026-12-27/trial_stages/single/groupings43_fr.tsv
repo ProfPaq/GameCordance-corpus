@@ -1,81 +1,83 @@
 characteristic	group	word	units_of_group	log2_MH_ratio	chance	count_in_group_text	L1	everyday_level
 stages first, all	one stage	revue	20	inf	1.79e-06	20	cannot tell	core
-stages first, all	one stage	légende	18	2.888	3.33e-05	32	cannot tell	common
+stages first, all	one stage	légende	18	2.906	3.19e-05	32	cannot tell	common
 stages first, all	one stage	évoquer	15	inf	3.35e-05	18	cannot tell	core
 stages first, all	one stage	paranormal	15	inf	4.56e-05	15	cannot tell	neither
-stages first, all	one stage	ciel	20	2.35	5.41e-05	38	spread	core
-stages first, all	one stage	plume	12	3.381	6.47e-05	29	cannot tell	core
-stages first, all	one stage	créature	20	2.623	1.71e-04	21	cannot tell	common
-stages first, all	one stage	raconter	39	1.162	2.01e-04	71	spread	core
-stages first, all	one stage	exploration	12	inf	2.04e-04	17	cannot tell	common
-stages first, all	one stage	combat	30	1.28	2.15e-04	55	spread	core
-stages first, all	one stage	phénomène	19	3.155	2.23e-04	22	cannot tell	core
-stages first, all	one stage	légendaire	12	3.311	2.59e-04	45	spread	common
-stages first, all	one stage	agir	24	1.399	3.25e-04	29	cannot tell	core
+stages first, all	one stage	ciel	20	2.361	5.22e-05	37	spread	core
+stages first, all	one stage	plume	12	3.384	6.13e-05	29	cannot tell	core
+stages first, all	one stage	raconter	39	1.182	1.62e-04	74	spread	core
+stages first, all	one stage	exploration	12	inf	1.90e-04	17	cannot tell	common
+stages first, all	one stage	combat	30	1.277	2.07e-04	56	spread	core
+stages first, all	one stage	créature	20	2.575	2.09e-04	21	cannot tell	common
+stages first, all	one stage	phénomène	19	3.106	2.34e-04	22	cannot tell	core
+stages first, all	one stage	légendaire	12	3.277	2.73e-04	45	spread	common
+stages first, all	one stage	agir	24	1.37	4.06e-04	30	cannot tell	core
 stages first, all	one stage	récit	11	inf	7.33e-04	11	cannot tell	core
-stages first, all	three stages	petit	37	1.106	4.27e-05	87	spread	core
-stages first, all	three stages	fatiguer	9	2.937	4.06e-04	15	cannot tell	common
-stages first, all	three stages	calme	10	2.789	4.39e-04	14	cannot tell	common
-stages first, all	two stages	proie	64	1.134	9.31e-06	176	spread	common
-stages first, all	two stages	partir	24	1.715	5.20e-04	58	spread	core
+stages first, all	three stages	petit	37	1.131	2.87e-05	87	spread	core
+stages first, all	three stages	fatiguer	9	2.968	3.65e-04	15	cannot tell	common
+stages first, all	three stages	calme	10	2.76	4.65e-04	14	cannot tell	common
+stages first, all	two stages	proie	64	1.128	9.83e-06	177	spread	common
+stages first, all	two stages	partir	24	1.706	5.20e-04	58	spread	core
 1v2 first, all	one stage	revue	20	inf	1.64e-05	20	cannot tell	core
-1v2 first, all	one stage	combat	30	1.712	3.09e-05	55	spread	core
-1v2 first, all	one stage	plume	12	inf	3.25e-05	29	cannot tell	core
-1v2 first, all	one stage	évoquer	15	inf	2.58e-04	18	cannot tell	core
+1v2 first, all	one stage	combat	30	1.722	2.53e-05	56	spread	core
+1v2 first, all	one stage	plume	12	inf	2.76e-05	29	cannot tell	core
+1v2 first, all	one stage	évoquer	15	inf	2.31e-04	18	cannot tell	core
 1v2 first, all	one stage	paranormal	15	inf	2.94e-04	15	cannot tell	neither
-1v2 first, all	one stage	ciel	20	2.121	6.12e-04	38	spread	core
-1v2 first, all	one stage	légendaire	12	4.17	8.33e-04	45	spread	common
-1v2 first, all	two stages	souvent	47	1.779	3.68e-05	71	spread	core
-1v2 first, all	two stages	aimer	46	1.459	2.06e-04	69	spread	core
-1v2 first, all	two stages	proie	64	1.135	2.06e-04	176	spread	common
-1v2 first, all	two stages	évoluer	20	3.58	3.64e-04	45	spread	common
-1v2 first, all	two stages	poison	19	2.891	8.93e-04	34	spread	common
-1v2 first, all	two stages	repousser	25	2.257	9.86e-04	41	spread	core
-1v3 first, all	one stage	mystérieux	23	inf	1.15e-04	28	cannot tell	common
-1v3 first, all	one stage	ciel	20	3.008	8.66e-04	38	spread	core
-1v3 first, all	three stages	petit	37	1.455	2.92e-05	87	spread	core
-1v3 first, all	three stages	grandir	13	3.902	1.23e-04	30	cannot tell	core
-1v3 first, all	three stages	souvent	22	1.608	4.90e-04	31	cannot tell	core
-1v3 first, all	three stages	nez	9	inf	8.21e-04	18	cannot tell	common
+1v2 first, all	one stage	légendaire	12	4.272	7.86e-04	45	spread	common
+1v2 first, all	one stage	ciel	20	2.084	8.45e-04	37	spread	core
+1v2 first, all	two stages	souvent	47	1.811	2.56e-05	71	spread	core
+1v2 first, all	two stages	proie	64	1.155	1.54e-04	177	spread	common
+1v2 first, all	two stages	aimer	46	1.462	2.08e-04	68	spread	core
+1v2 first, all	two stages	évoluer	20	3.545	3.31e-04	45	spread	common
+1v2 first, all	two stages	poison	19	2.928	8.28e-04	34	spread	common
+1v2 first, all	two stages	repousser	25	2.243	9.78e-04	41	spread	core
+1v3 first, all	one stage	mystérieux	23	inf	7.91e-05	29	cannot tell	common
+1v3 first, all	one stage	ciel	20	3.008	8.66e-04	37	spread	core
+1v3 first, all	three stages	petit	37	1.446	3.25e-05	87	spread	core
+1v3 first, all	three stages	grandir	13	3.902	1.31e-04	30	cannot tell	core
+1v3 first, all	three stages	souvent	22	1.605	5.38e-04	31	cannot tell	core
+1v3 first, all	three stages	nez	9	inf	7.99e-04	18	cannot tell	common
 2v3 first, all	three stages	fatiguer	9	inf	3.12e-05	15	cannot tell	common
 2v3 first, all	three stages	calme	10	3.15	9.18e-04	14	cannot tell	common
-2v3 first, all	two stages	proie	64	1.219	2.24e-04	176	spread	common
+2v3 first, all	two stages	proie	64	1.234	1.63e-04	177	spread	common
+2v3 first, all	two stages	mer	29	2.322	9.56e-04	70	not spread	core
 stages last, all	one stage	revue	20	5.051	1.48e-05	20	cannot tell	core
-stages last, all	one stage	gens	30	1.527	2.81e-05	53	spread	core
-stages last, all	one stage	légendaire	12	4.112	4.03e-05	45	spread	common
+stages last, all	one stage	gens	30	1.537	2.58e-05	53	spread	core
+stages last, all	one stage	légendaire	12	4.105	4.74e-05	45	spread	common
 stages last, all	one stage	paranormal	15	inf	7.69e-05	15	cannot tell	neither
 stages last, all	one stage	phénomène	19	3.976	8.18e-05	22	cannot tell	core
-stages last, all	one stage	exploration	12	inf	2.07e-04	17	cannot tell	common
-stages last, all	one stage	raconter	39	1.112	3.59e-04	71	spread	core
-stages last, all	one stage	mystérieux	23	1.906	5.95e-04	28	cannot tell	common
-stages last, all	one stage	météorite	6	inf	7.80e-04	10	cannot tell	neither
-stages last, all	three stages	tirer	18	1.491	9.18e-04	27	cannot tell	core
-stages last, all	two stages	proie	78	1.025	3.43e-06	256	spread	common
-1v2 last, all	one stage	gens	30	1.631	4.33e-05	53	spread	core
-1v2 last, all	one stage	raconter	39	1.411	9.97e-05	71	spread	core
-1v2 last, all	one stage	phénomène	19	4.784	1.91e-04	22	cannot tell	core
+stages last, all	one stage	exploration	12	inf	2.27e-04	17	cannot tell	common
+stages last, all	one stage	raconter	39	1.118	3.52e-04	74	spread	core
+stages last, all	one stage	mystérieux	23	1.917	5.64e-04	29	cannot tell	common
+stages last, all	one stage	météorite	6	inf	7.31e-04	10	cannot tell	neither
+stages last, all	three stages	tirer	18	1.469	9.59e-04	27	cannot tell	core
+stages last, all	two stages	proie	78	1.04	2.95e-06	257	spread	common
+1v2 last, all	one stage	gens	30	1.612	5.54e-05	53	spread	core
+1v2 last, all	one stage	raconter	39	1.418	1.10e-04	74	spread	core
+1v2 last, all	one stage	phénomène	19	4.788	1.82e-04	22	cannot tell	core
 1v2 last, all	one stage	revue	20	4.378	2.50e-04	20	cannot tell	core
-1v2 last, all	one stage	agir	24	1.522	3.73e-04	29	cannot tell	core
+1v2 last, all	one stage	agir	24	1.531	3.56e-04	30	cannot tell	core
 1v2 last, all	one stage	paranormal	15	inf	6.71e-04	15	cannot tell	neither
-1v2 last, all	one stage	légendaire	12	3.438	8.63e-04	45	spread	common
-1v2 last, all	two stages	proie	78	1.501	3.66e-07	256	spread	common
-1v2 last, all	two stages	toxique	19	3.069	3.89e-04	49	spread	neither
-1v3 last, all	three stages	adversaire	45	1.264	1.32e-05	74	spread	core
-1v3 last, all	three stages	bras	19	2.48	1.71e-04	69	spread	core
-1v3 last, all	three stages	puissant	39	1.27	2.01e-04	84	spread	core
-1v3 last, all	three stages	évoluer	10	3.826	2.78e-04	19	cannot tell	common
-1v3 last, all	three stages	enflammer	8	inf	5.50e-04	13	cannot tell	common
-1v3 last, all	three stages	calme	9	3.697	7.23e-04	16	cannot tell	common
-1v3 last, all	three stages	poing	13	3.088	8.78e-04	34	spread	common
+1v2 last, all	one stage	légendaire	12	3.46	7.44e-04	45	spread	common
+1v2 last, all	two stages	proie	78	1.501	4.16e-07	257	spread	common
+1v2 last, all	two stages	toxique	19	3.068	3.85e-04	49	spread	neither
+1v3 last, all	one stage	apparence	21	2.336	9.34e-04	56	spread	core
+1v3 last, all	three stages	adversaire	45	1.268	1.43e-05	74	spread	core
+1v3 last, all	three stages	bras	19	2.437	1.73e-04	69	spread	core
+1v3 last, all	three stages	puissant	39	1.266	2.09e-04	84	spread	core
+1v3 last, all	three stages	évoluer	10	3.811	3.23e-04	19	cannot tell	common
+1v3 last, all	three stages	enflammer	8	inf	4.25e-04	13	cannot tell	common
+1v3 last, all	three stages	calme	9	3.895	7.05e-04	16	cannot tell	common
+1v3 last, all	three stages	poing	13	3.13	8.82e-04	34	spread	common
 stages first, ordinary	three stages	calme	10	2.949	4.97e-04	14	cannot tell	common
 stages first, ordinary	three stages	fatiguer	9	2.839	5.44e-04	15	cannot tell	common
-stages first, ordinary	two stages	partir	24	2.161	3.41e-04	58	spread	core
-1v2 first, ordinary	one stage	combat	17	1.729	4.43e-04	30	cannot tell	core
-2v3 first, ordinary	three stages	fatiguer	9	inf	2.95e-05	15	cannot tell	common
-2v3 first, ordinary	three stages	petit	37	1.014	4.32e-04	87	spread	core
+stages first, ordinary	two stages	partir	24	2.167	3.21e-04	58	spread	core
+1v2 first, ordinary	one stage	combat	17	1.729	4.55e-04	30	cannot tell	core
+2v3 first, ordinary	three stages	fatiguer	9	inf	2.52e-05	15	cannot tell	common
+2v3 first, ordinary	three stages	petit	37	1.039	3.29e-04	87	spread	core
 2v3 first, ordinary	three stages	calme	10	3.195	6.85e-04	14	cannot tell	common
-2v3 first, ordinary	two stages	proie	63	1.184	3.31e-04	175	spread	common
-stages last, ordinary	three stages	puissance	21	1.474	4.60e-04	34	not spread	core
-1v3 last, ordinary	three stages	puissance	21	3.128	1.51e-04	34	not spread	core
-1v3 last, ordinary	three stages	capable	38	1.412	2.81e-04	67	spread	core
-1v3 last, ordinary	three stages	adversaire	45	1.143	9.22e-04	74	spread	core
+2v3 first, ordinary	two stages	proie	63	1.18	3.66e-04	176	spread	common
+stages last, ordinary	three stages	puissance	21	1.409	7.40e-04	34	not spread	core
+1v3 last, ordinary	three stages	puissance	21	3.051	1.89e-04	34	not spread	core
+1v3 last, ordinary	three stages	capable	38	1.421	2.43e-04	67	spread	core
+1v3 last, ordinary	three stages	bras	19	2.679	7.97e-04	69	spread	core

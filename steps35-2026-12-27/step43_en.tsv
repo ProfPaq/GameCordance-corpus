@@ -1,415 +1,414 @@
 kind	type	word	units_of_type	log2_MH_ratio	chance	count_in_type_text	L1	everyday_level
-dex	Normal	fur	21	1.801	3.74e-06	71	spread	common
-dex	Normal	friendly	8	2.606	5.75e-04	10	cannot tell	core
-dex	Fire	flame	37	6.611	7.72e-43	213	spread	common
-dex	Fire	burn	33	4.415	1.16e-29	119	spread	core
-dex	Fire	fire	34	2.716	2.04e-20	149	spread	core
-dex	Fire	fiery	15	7.006	1.18e-17	35	spread	common
-dex	Fire	hot	23	3.474	4.04e-16	62	spread	core
-dex	Fire	fahrenheit	19	3.892	6.95e-14	64	spread	neither
-dex	Fire	degree	19	3.589	3.60e-13	70	spread	core
-dex	Fire	blaze	12	4.584	2.09e-10	26	cannot tell	common
-dex	Fire	spew	14	3.683	2.88e-10	20	cannot tell	neither
-dex	Fire	heat	18	2.72	9.13e-10	48	spread	core
-dex	Fire	volcano	9	6.247	2.71e-09	35	spread	common
-dex	Fire	temperature	17	2.574	7.54e-09	46	spread	common
-dex	Fire	fireball	8	6.32	1.46e-08	22	cannot tell	neither
-dex	Fire	spout	9	4.506	9.15e-08	20	cannot tell	neither
-dex	Fire	ember	5	inf	8.13e-07	15	cannot tell	neither
-dex	Fire	scorch	7	4.881	1.67e-06	17	cannot tell	common
-dex	Fire	magma	7	4.555	3.45e-06	52	spread	neither
-dex	Fire	flare	6	4.671	7.55e-06	17	cannot tell	common
-dex	Fire	reach	11	2.393	2.00e-05	22	cannot tell	core
-dex	Fire	volcanic	6	3.726	2.43e-05	16	cannot tell	common
-dex	Fire	crisp	5	5.388	2.79e-05	7	cannot tell	common
-dex	Fire	incinerate	5	4.298	8.07e-05	6	cannot tell	cannot tell
-dex	Fire	fuel	6	3.303	2.31e-04	8	cannot tell	common
-dex	Fire	intimidate	8	2.406	2.73e-04	13	cannot tell	common
-dex	Fire	smoke	3	inf	4.17e-04	10	cannot tell	core
-dex	Fire	intensity	5	3.871	4.65e-04	8	cannot tell	core
-dex	Fire	intensely	6	2.868	5.14e-04	13	cannot tell	common
-dex	Fire	loyal	4	4.214	6.53e-04	8	cannot tell	core
-dex	Fire	excite	6	2.634	6.70e-04	12	cannot tell	common
-dex	Fire	internal	7	2.619	7.11e-04	10	cannot tell	common
-dex	Fire	lava	4	4.472	7.48e-04	7	cannot tell	neither
-dex	Water	water	66	2.703	3.91e-35	384	spread	core
-dex	Water	swim	42	4.578	5.21e-29	188	spread	core
-dex	Water	sea	40	3.235	7.57e-21	195	spread	core
+dex	Normal	fur	21	1.808	3.26e-06	71	spread	common
+dex	Normal	friendly	8	2.492	8.10e-04	10	cannot tell	core
+dex	Fire	flame	37	6.772	6.74e-43	215	spread	common
+dex	Fire	burn	33	4.433	1.43e-29	120	spread	core
+dex	Fire	fire	34	2.716	4.04e-20	150	spread	core
+dex	Fire	fiery	15	6.778	1.47e-17	35	spread	common
+dex	Fire	hot	23	3.526	3.45e-16	62	spread	core
+dex	Fire	fahrenheit	19	3.844	1.09e-13	64	spread	neither
+dex	Fire	degree	19	3.55	6.30e-13	76	spread	core
+dex	Fire	blaze	12	4.772	1.24e-10	26	cannot tell	common
+dex	Fire	heat	19	2.69	2.56e-10	50	spread	core
+dex	Fire	spew	14	3.679	3.28e-10	20	cannot tell	neither
+dex	Fire	volcano	9	6.02	4.99e-09	35	spread	common
+dex	Fire	fireball	8	6.32	1.62e-08	25	cannot tell	neither
+dex	Fire	temperature	17	2.462	2.55e-08	48	spread	common
+dex	Fire	spout	9	4.509	8.51e-08	21	cannot tell	neither
+dex	Fire	magma	8	4.583	2.27e-07	54	spread	neither
+dex	Fire	ember	5	inf	1.26e-06	15	cannot tell	neither
+dex	Fire	scorch	7	4.766	1.86e-06	17	cannot tell	common
+dex	Fire	flare	6	4.552	1.10e-05	17	cannot tell	common
+dex	Fire	volcanic	6	3.726	2.43e-05	17	cannot tell	common
+dex	Fire	crisp	5	5.388	3.05e-05	7	cannot tell	common
+dex	Fire	reach	11	2.289	4.50e-05	22	cannot tell	core
+dex	Fire	incinerate	5	4.533	7.91e-05	6	cannot tell	cannot tell
+dex	Fire	fuel	6	3.303	2.33e-04	8	cannot tell	common
+dex	Fire	intimidate	8	2.352	3.50e-04	13	cannot tell	common
+dex	Fire	intensely	6	2.933	4.70e-04	13	cannot tell	common
+dex	Fire	smoke	3	inf	4.87e-04	10	cannot tell	core
+dex	Fire	intensity	5	3.718	5.46e-04	8	cannot tell	core
+dex	Fire	excite	6	2.63	7.20e-04	12	cannot tell	common
+dex	Fire	internal	7	2.598	7.38e-04	10	cannot tell	common
+dex	Fire	loyal	4	4.091	7.52e-04	8	cannot tell	core
+dex	Fire	lava	4	4.328	7.90e-04	7	cannot tell	neither
+dex	Water	water	66	2.699	6.69e-35	384	spread	core
+dex	Water	swim	42	4.596	4.96e-29	188	spread	core
+dex	Water	sea	40	3.229	7.22e-21	195	spread	core
 dex	Water	fin	17	4.857	1.39e-11	74	spread	common
-dex	Water	fish	18	4.174	1.91e-11	35	cannot tell	core
-dex	Water	ocean	26	2.839	3.92e-11	64	spread	core
-dex	Water	river	18	3.067	5.66e-09	50	spread	core
+dex	Water	fish	18	4.172	2.15e-11	35	cannot tell	core
+dex	Water	ocean	26	2.812	5.31e-11	64	spread	core
+dex	Water	river	18	3.052	6.02e-09	50	spread	core
 dex	Water	beach	12	4.228	1.81e-07	27	cannot tell	common
-dex	Water	prey	47	1.008	5.22e-07	195	spread	common
+dex	Water	prey	47	1.002	5.89e-07	195	spread	common
 dex	Water	seawater	9	5.522	9.77e-07	24	cannot tell	neither
 dex	Water	seafloor	10	4.372	1.52e-06	16	cannot tell	neither
 dex	Water	floor	12	3.533	1.60e-06	15	cannot tell	core
 dex	Water	shore	10	3.806	3.05e-06	13	cannot tell	common
-dex	Water	underwater	9	4.407	5.69e-06	13	cannot tell	neither
-dex	Water	swimmer	11	3.312	8.04e-06	33	cannot tell	common
-dex	Water	surface	20	1.757	1.68e-05	41	cannot tell	core
-dex	Water	wash	12	2.515	2.64e-05	17	cannot tell	common
+dex	Water	underwater	9	4.411	5.26e-06	13	cannot tell	neither
+dex	Water	swimmer	11	3.283	8.75e-06	33	cannot tell	common
+dex	Water	surface	20	1.741	1.95e-05	41	cannot tell	core
+dex	Water	wash	12	2.513	2.82e-05	17	cannot tell	common
 dex	Water	riverbed	6	inf	3.72e-05	8	cannot tell	cannot tell
-dex	Water	swallow	15	2.039	6.43e-05	39	cannot tell	common
+dex	Water	swallow	15	2.039	6.89e-05	39	cannot tell	common
 dex	Water	murky	6	4.44	8.04e-05	9	cannot tell	neither
 dex	Water	depth	10	2.846	1.06e-04	28	cannot tell	core
-dex	Water	knot	6	5.507	1.45e-04	16	cannot tell	common
-dex	Water	shallow	7	3.579	2.14e-04	15	cannot tell	common
-dex	Water	lake	9	2.738	2.33e-04	29	cannot tell	core
-dex	Water	bottom	10	2.582	2.43e-04	24	cannot tell	core
-dex	Water	dive	9	2.847	2.59e-04	17	cannot tell	common
-dex	Water	aquatic	5	inf	2.62e-04	10	cannot tell	common
-dex	Water	jet	10	2.531	2.77e-04	26	cannot tell	common
-dex	Water	propel	7	3.495	2.94e-04	7	cannot tell	common
-dex	Water	wave	21	1.343	3.33e-04	54	spread	core
+dex	Water	knot	6	5.284	1.63e-04	16	cannot tell	common
+dex	Water	aquatic	5	inf	2.38e-04	10	cannot tell	common
+dex	Water	shallow	7	3.476	2.47e-04	15	cannot tell	common
+dex	Water	lake	9	2.692	2.66e-04	29	cannot tell	core
+dex	Water	jet	10	2.516	2.72e-04	26	cannot tell	common
+dex	Water	bottom	10	2.545	2.73e-04	24	cannot tell	core
+dex	Water	dive	9	2.822	2.77e-04	17	cannot tell	common
+dex	Water	propel	7	3.444	2.83e-04	7	cannot tell	common
+dex	Water	wave	21	1.344	3.24e-04	54	spread	core
 dex	Water	bubble	5	4.682	3.93e-04	38	cannot tell	common
-dex	Water	flow	12	2.056	4.90e-04	17	cannot tell	core
-dex	Water	slippery	4	inf	5.31e-04	4	cannot tell	neither
+dex	Water	flow	12	2.026	5.46e-04	17	cannot tell	core
+dex	Water	slippery	4	inf	6.20e-04	4	cannot tell	neither
 dex	Water	tide	5	4.661	9.08e-04	8	cannot tell	common
-dex	Grass	plant	24	3.085	2.59e-13	53	spread	core
-dex	Grass	leaf	21	3.589	3.60e-13	116	spread	core
-dex	Grass	flower	16	3.627	3.30e-10	94	spread	core
-dex	Grass	nutrient	17	3.285	1.44e-09	44	spread	neither
-dex	Grass	sunlight	16	2.934	1.57e-08	53	spread	common
-dex	Grass	scent	17	2.583	7.16e-08	45	spread	common
-dex	Grass	petal	10	4.787	1.04e-07	37	cannot tell	neither
-dex	Grass	bloom	11	3.766	1.15e-07	29	cannot tell	common
-dex	Grass	forest	19	2.166	5.83e-07	85	not spread	core
+dex	Grass	plant	24	3.059	2.33e-13	53	spread	core
+dex	Grass	leaf	21	3.571	4.44e-13	116	spread	core
+dex	Grass	flower	16	3.613	2.38e-10	94	spread	core
+dex	Grass	nutrient	17	3.306	1.18e-09	44	spread	neither
+dex	Grass	sunlight	16	2.932	1.89e-08	53	spread	common
+dex	Grass	scent	17	2.581	8.30e-08	45	spread	common
+dex	Grass	bloom	11	3.841	9.92e-08	29	cannot tell	common
+dex	Grass	petal	10	4.79	1.02e-07	37	cannot tell	neither
+dex	Grass	forest	19	2.16	5.90e-07	85	not spread	core
+dex	Grass	sun	15	2.463	1.34e-06	31	cannot tell	core
 dex	Grass	spore	6	inf	1.39e-06	52	spread	neither
-dex	Grass	sun	15	2.459	1.44e-06	31	cannot tell	core
-dex	Grass	bud	8	4.139	2.45e-06	33	cannot tell	common
-dex	Grass	vine	7	4.609	5.57e-06	55	spread	common
-dex	Grass	sweet	14	2.349	7.61e-06	49	spread	core
-dex	Grass	aroma	11	2.554	2.08e-05	34	cannot tell	common
-dex	Grass	tree	21	1.509	2.39e-05	91	spread	core
+dex	Grass	bud	8	4.276	1.97e-06	33	cannot tell	common
+dex	Grass	vine	7	4.604	6.58e-06	55	spread	common
+dex	Grass	sweet	14	2.321	8.41e-06	49	spread	core
+dex	Grass	tree	21	1.506	2.07e-05	91	spread	core
+dex	Grass	aroma	11	2.554	2.14e-05	34	cannot tell	common
+dex	Grass	seed	7	3.557	3.91e-05	36	cannot tell	core
 dex	Grass	photosynthesis	5	inf	4.53e-05	13	cannot tell	neither
-dex	Grass	bask	7	4.168	6.89e-05	10	cannot tell	neither
-dex	Grass	seed	7	3.36	7.17e-05	36	cannot tell	core
-dex	Grass	attract	10	2.317	1.15e-04	25	cannot tell	core
-dex	Grass	pollen	6	3.24	2.39e-04	24	cannot tell	neither
-dex	Grass	swing	12	1.876	2.60e-04	17	cannot tell	core
-dex	Grass	fruit	7	3.075	3.22e-04	30	cannot tell	core
-dex	Grass	fragrance	6	3.319	4.06e-04	19	cannot tell	neither
-dex	Grass	grass	11	2.019	4.51e-04	20	cannot tell	core
-dex	Grass	spring	9	2.412	5.26e-04	12	cannot tell	core
+dex	Grass	bask	7	4.1	6.64e-05	10	cannot tell	neither
+dex	Grass	attract	10	2.335	1.03e-04	25	cannot tell	core
+dex	Grass	pollen	6	3.292	2.05e-04	24	cannot tell	neither
+dex	Grass	fruit	7	3.084	2.82e-04	30	cannot tell	core
+dex	Grass	swing	12	1.842	3.38e-04	17	cannot tell	core
+dex	Grass	grass	11	2.044	3.49e-04	20	cannot tell	core
+dex	Grass	fragrance	6	3.319	4.19e-04	19	cannot tell	neither
+dex	Grass	spring	9	2.401	4.98e-04	12	cannot tell	core
 dex	Grass	cap	4	5.966	6.14e-04	12	cannot tell	core
-dex	Grass	wither	5	3.892	6.98e-04	7	cannot tell	common
-dex	Grass	lure	9	2.191	8.09e-04	21	cannot tell	common
+dex	Grass	wither	5	3.806	7.86e-04	7	cannot tell	common
 dex	Grass	refresh	4	5.568	8.21e-04	6	cannot tell	common
-dex	Electric	electricity	39	5.712	4.26e-41	339	spread	common
-dex	Electric	electric	26	5.734	3.10e-27	78	spread	common
-dex	Electric	generate	27	4.052	6.04e-21	76	spread	common
-dex	Electric	discharge	17	7.102	1.27e-18	56	spread	common
-dex	Electric	lightning	18	6.171	1.39e-17	70	spread	common
-dex	Electric	jolt	10	inf	8.15e-14	16	cannot tell	neither
-dex	Electric	shock	16	4.086	1.82e-13	44	spread	core
-dex	Electric	electrical	13	5.039	2.36e-13	38	not spread	common
-dex	Electric	bolt	11	inf	3.95e-13	23	cannot tell	common
-dex	Electric	store	23	2.477	6.73e-11	73	spread	core
-dex	Electric	crackle	10	5.919	6.16e-10	18	cannot tell	neither
-dex	Electric	thundercloud	8	inf	3.87e-09	19	cannot tell	absent
-dex	Electric	zap	7	5.487	3.05e-08	11	cannot tell	neither
-dex	Electric	charge	14	2.765	4.63e-08	56	spread	core
-dex	Electric	voltage	6	inf	8.53e-08	11	cannot tell	neither
-dex	Electric	electrify	6	inf	1.51e-07	8	cannot tell	neither
-dex	Electric	thunder	7	inf	2.20e-07	13	cannot tell	common
-dex	Electric	volt	5	inf	3.08e-07	21	cannot tell	neither
-dex	Electric	electrically	5	inf	3.89e-07	9	cannot tell	neither
-dex	Electric	spark	8	4.313	4.70e-07	36	not spread	common
-dex	Electric	static	6	4.944	4.98e-07	27	cannot tell	neither
-dex	Electric	electrocute	6	inf	5.49e-07	6	cannot tell	absent
-dex	Electric	organ	9	2.906	4.08e-05	16	cannot tell	common
+dex	Grass	lure	9	2.164	8.66e-04	21	cannot tell	common
+dex	Electric	electricity	39	5.752	3.06e-41	342	spread	common
+dex	Electric	electric	26	5.796	1.94e-27	77	spread	common
+dex	Electric	generate	27	4.052	5.85e-21	78	spread	common
+dex	Electric	discharge	17	7.104	8.05e-19	56	spread	common
+dex	Electric	lightning	18	6.166	1.81e-17	70	spread	common
+dex	Electric	jolt	10	inf	4.07e-14	16	cannot tell	neither
+dex	Electric	shock	16	4.182	1.19e-13	44	spread	core
+dex	Electric	electrical	13	5.118	1.38e-13	38	not spread	common
+dex	Electric	bolt	11	inf	4.30e-13	23	cannot tell	common
+dex	Electric	store	23	2.464	9.87e-11	73	spread	core
+dex	Electric	crackle	10	6.102	7.16e-10	18	cannot tell	neither
+dex	Electric	thundercloud	8	inf	3.48e-09	19	cannot tell	absent
+dex	Electric	zap	7	5.688	1.62e-08	11	cannot tell	neither
+dex	Electric	charge	14	2.812	2.90e-08	55	spread	core
+dex	Electric	voltage	6	inf	6.98e-08	11	cannot tell	neither
+dex	Electric	thunder	7	inf	1.20e-07	12	cannot tell	common
+dex	Electric	volt	5	inf	1.54e-07	21	cannot tell	neither
+dex	Electric	electrically	5	inf	1.94e-07	9	cannot tell	neither
+dex	Electric	spark	8	4.387	4.56e-07	36	not spread	common
+dex	Electric	static	6	4.94	5.41e-07	27	cannot tell	neither
+dex	Electric	electrocute	6	inf	6.59e-07	6	cannot tell	absent
+dex	Electric	electrify	5	inf	2.45e-06	7	cannot tell	neither
+dex	Electric	organ	9	2.834	5.43e-05	16	cannot tell	common
 dex	Electric	thunderbolt	4	4.879	7.41e-05	7	cannot tell	neither
-dex	Electric	sac	7	3.414	8.60e-05	26	cannot tell	neither
-dex	Electric	amount	9	2.412	1.01e-04	19	cannot tell	core
+dex	Electric	amount	9	2.464	7.74e-05	19	cannot tell	core
+dex	Electric	sac	7	3.456	8.62e-05	26	cannot tell	neither
 dex	Electric	outlet	3	inf	1.47e-04	6	cannot tell	common
-dex	Electric	produce	11	2.027	1.75e-04	15	cannot tell	core
-dex	Electric	shower	6	3.308	2.74e-04	9	cannot tell	common
-dex	Electric	cheek	6	3.824	2.76e-04	33	cannot tell	common
-dex	Electric	flash	7	2.978	2.97e-04	15	cannot tell	core
-dex	Electric	fully	5	3.397	4.11e-04	9	cannot tell	core
-dex	Electric	rub	7	2.763	4.54e-04	12	cannot tell	common
-dex	Electric	loose	5	3.08	5.28e-04	12	cannot tell	common
+dex	Electric	cheek	6	3.97	2.31e-04	33	cannot tell	common
+dex	Electric	produce	11	1.961	2.56e-04	15	cannot tell	core
+dex	Electric	flash	7	2.921	2.86e-04	15	cannot tell	core
+dex	Electric	shower	6	3.261	3.10e-04	9	cannot tell	common
+dex	Electric	loose	5	3.091	4.08e-04	12	cannot tell	common
+dex	Electric	fully	5	3.339	4.88e-04	9	cannot tell	core
+dex	Electric	rub	7	2.759	4.95e-04	12	cannot tell	common
 dex	Electric	rod	3	7.247	5.47e-04	5	cannot tell	common
-dex	Electric	send	11	1.629	9.09e-04	20	cannot tell	core
-dex	Ice	ice	28	6.171	7.81e-34	147	spread	core
-dex	Ice	freeze	22	5.275	2.93e-22	101	spread	common
-dex	Ice	icy	16	8.674	2.51e-20	23	cannot tell	neither
-dex	Ice	cold	25	3.361	4.31e-20	67	spread	core
-dex	Ice	snow	16	6.366	6.36e-18	64	spread	core
-dex	Ice	snowy	13	7.37	3.41e-15	29	cannot tell	neither
-dex	Ice	frigid	13	5.567	2.05e-13	26	cannot tell	neither
-dex	Ice	blizzard	8	6.092	5.75e-09	20	cannot tell	neither
-dex	Ice	temperature	14	2.442	4.25e-07	22	cannot tell	common
-dex	Ice	fahrenheit	12	2.71	7.50e-07	32	spread	neither
-dex	Ice	icicle	5	inf	1.10e-06	10	cannot tell	neither
-dex	Ice	degree	12	2.508	2.03e-06	29	cannot tell	core
-dex	Ice	air	15	1.74	2.04e-05	53	spread	core
+dex	Electric	send	11	1.659	7.60e-04	20	cannot tell	core
+dex	Electric	tingle	3	4.696	8.79e-04	5	cannot tell	neither
+dex	Ice	ice	28	6.244	7.92e-34	148	spread	core
+dex	Ice	freeze	22	5.231	3.90e-22	104	spread	common
+dex	Ice	icy	16	8.089	2.73e-20	24	cannot tell	neither
+dex	Ice	cold	25	3.323	4.44e-20	69	spread	core
+dex	Ice	snow	16	6.23	5.63e-18	66	spread	core
+dex	Ice	snowy	13	7.372	2.67e-15	29	cannot tell	neither
+dex	Ice	frigid	13	5.465	2.70e-13	26	cannot tell	neither
+dex	Ice	blizzard	8	6.092	5.19e-09	20	cannot tell	neither
+dex	Ice	temperature	15	2.519	7.68e-08	23	cannot tell	common
+dex	Ice	fahrenheit	12	2.744	6.41e-07	33	spread	neither
+dex	Ice	icicle	5	inf	1.45e-06	10	cannot tell	neither
+dex	Ice	degree	12	2.579	1.47e-06	32	spread	core
+dex	Ice	air	15	1.771	1.80e-05	54	spread	core
+dex	Ice	chill	6	4.433	1.92e-05	8	cannot tell	common
 dex	Ice	frostbite	3	inf	2.45e-05	3	cannot tell	absent
-dex	Ice	chill	6	4.24	2.71e-05	8	cannot tell	common
-dex	Ice	iceberg	4	5.141	5.51e-05	5	cannot tell	neither
-dex	Ice	cool	7	3.3	6.43e-05	9	cannot tell	core
-dex	Ice	impressive	5	3.698	1.10e-04	7	cannot tell	common
-dex	Ice	solid	7	2.964	1.12e-04	10	cannot tell	core
-dex	Ice	cover	14	1.517	2.01e-04	31	spread	core
-dex	Ice	exhale	4	4.687	2.28e-04	6	cannot tell	neither
-dex	Ice	mountain	11	1.799	2.99e-04	49	spread	core
-dex	Ice	crystal	5	3.3	6.05e-04	9	cannot tell	common
-dex	Ice	alola	7	2.1	7.99e-04	9	cannot tell	absent
-dex	Fighting	fist	12	4.605	7.54e-11	16	cannot tell	common
-dex	Fighting	train	14	3.415	1.28e-09	59	spread	core
-dex	Fighting	punch	14	3.045	3.31e-08	60	spread	common
-dex	Fighting	battle	26	1.415	1.30e-07	53	not spread	core
-dex	Fighting	martial	6	inf	4.67e-07	14	cannot tell	common
-dex	Fighting	fight	21	1.639	8.71e-07	40	spread	core
-dex	Fighting	master	10	3.346	9.57e-07	18	cannot tell	core
-dex	Fighting	muscle	13	2.561	2.99e-06	49	spread	common
-dex	Fighting	throw	10	2.353	6.86e-05	30	cannot tell	core
-dex	Fighting	flurry	4	5.631	3.81e-04	6	cannot tell	neither
-dex	Fighting	leap	8	2.259	5.01e-04	13	cannot tell	common
+dex	Ice	iceberg	4	5.155	3.27e-05	5	cannot tell	neither
+dex	Ice	cool	7	3.184	8.05e-05	9	cannot tell	core
+dex	Ice	impressive	5	3.562	1.53e-04	7	cannot tell	common
+dex	Ice	solid	7	2.863	1.60e-04	10	cannot tell	core
+dex	Ice	exhale	4	4.687	2.12e-04	7	cannot tell	neither
+dex	Ice	cover	14	1.48	2.66e-04	32	spread	core
+dex	Ice	mountain	11	1.718	4.38e-04	50	spread	core
+dex	Ice	crystal	5	3.476	4.45e-04	9	cannot tell	common
+dex	Fighting	fist	12	4.71	1.01e-10	16	cannot tell	common
+dex	Fighting	train	14	3.432	1.21e-09	59	spread	core
+dex	Fighting	punch	14	3.069	3.76e-08	60	spread	common
+dex	Fighting	battle	26	1.402	2.46e-07	53	not spread	core
+dex	Fighting	martial	6	inf	3.89e-07	14	cannot tell	common
+dex	Fighting	master	10	3.34	1.03e-06	18	cannot tell	core
+dex	Fighting	fight	21	1.58	1.82e-06	40	spread	core
+dex	Fighting	muscle	13	2.61	2.61e-06	49	spread	common
+dex	Fighting	throw	10	2.33	6.43e-05	30	cannot tell	core
+dex	Fighting	kick	9	2.437	3.33e-04	45	spread	core
+dex	Fighting	leap	8	2.31	4.29e-04	13	cannot tell	common
+dex	Fighting	flurry	4	5.609	4.69e-04	6	cannot tell	neither
 dex	Fighting	muscular	3	inf	6.83e-04	3	cannot tell	common
-dex	Fighting	pulverize	6	3.341	9.25e-04	7	cannot tell	neither
-dex	Poison	poison	30	4.827	2.70e-28	151	spread	common
-dex	Poison	toxic	25	5.309	6.05e-24	76	spread	neither
-dex	Poison	poisonous	24	4.392	1.92e-20	63	not spread	common
-dex	Poison	toxin	13	5.501	1.89e-12	29	cannot tell	neither
-dex	Poison	venomous	7	5.817	6.10e-07	9	cannot tell	neither
-dex	Poison	spray	10	3.077	1.97e-06	24	cannot tell	common
-dex	Poison	venom	6	5.906	2.74e-06	11	cannot tell	neither
-dex	Poison	potent	8	3.811	4.35e-06	8	cannot tell	common
-dex	Poison	horribly	6	4.616	1.00e-05	8	cannot tell	neither
-dex	Poison	secrete	10	2.473	5.31e-05	20	cannot tell	neither
-dex	Poison	stench	5	5.328	5.70e-05	18	cannot tell	neither
-dex	Poison	virulent	4	inf	5.86e-05	4	cannot tell	common
-dex	Poison	smell	11	2.212	6.83e-05	27	cannot tell	common
-dex	Poison	inject	5	4.496	7.65e-05	6	cannot tell	neither
-dex	Poison	vile	4	inf	8.31e-05	5	cannot tell	neither
-dex	Poison	weaken	9	2.438	1.12e-04	14	cannot tell	common
-dex	Poison	foul	5	4.94	1.45e-04	12	cannot tell	common
-dex	Poison	douse	5	4.609	1.46e-04	9	cannot tell	neither
-dex	Poison	needle	5	4.329	1.84e-04	10	cannot tell	common
-dex	Poison	faint	9	2.254	2.14e-04	14	cannot tell	common
-dex	Poison	contain	11	1.983	2.23e-04	22	cannot tell	core
-dex	Poison	streetlight	3	inf	3.67e-04	8	cannot tell	absent
-dex	Poison	scatter	10	2.038	4.38e-04	27	cannot tell	common
-dex	Poison	constrict	4	5.29	4.93e-04	8	cannot tell	neither
-dex	Poison	gas	6	3.034	6.85e-04	79	spread	common
+dex	Fighting	pulverize	6	3.398	8.03e-04	7	cannot tell	neither
+dex	Poison	poison	30	4.951	3.02e-29	150	spread	common
+dex	Poison	toxic	25	5.518	9.66e-25	77	spread	neither
+dex	Poison	poisonous	24	4.516	1.36e-21	64	not spread	common
+dex	Poison	toxin	13	5.408	2.06e-12	29	cannot tell	neither
+dex	Poison	venomous	7	5.826	4.38e-07	9	cannot tell	neither
+dex	Poison	venom	6	6.652	1.10e-06	11	cannot tell	neither
+dex	Poison	spray	10	2.971	1.20e-06	24	cannot tell	common
+dex	Poison	potent	8	3.987	1.74e-06	8	cannot tell	common
+dex	Poison	horribly	6	4.64	3.51e-06	8	cannot tell	neither
+dex	Poison	vile	4	inf	8.31e-06	5	cannot tell	neither
+dex	Poison	secrete	10	2.617	2.78e-05	20	cannot tell	neither
+dex	Poison	stench	5	5.346	2.88e-05	18	cannot tell	neither
+dex	Poison	inject	5	4.783	5.33e-05	6	cannot tell	neither
+dex	Poison	weaken	9	2.578	5.46e-05	14	cannot tell	common
+dex	Poison	douse	5	4.632	7.28e-05	9	cannot tell	neither
+dex	Poison	virulent	4	inf	7.33e-05	4	cannot tell	common
+dex	Poison	smell	11	2.153	7.93e-05	27	cannot tell	common
+dex	Poison	foul	5	4.498	1.47e-04	12	cannot tell	common
+dex	Poison	faint	9	2.245	2.11e-04	14	cannot tell	common
+dex	Poison	needle	5	4.116	2.59e-04	10	cannot tell	common
+dex	Poison	streetlight	3	inf	3.31e-04	8	cannot tell	absent
+dex	Poison	gas	6	3.103	3.71e-04	79	spread	common
+dex	Poison	constrict	4	5.611	4.17e-04	8	cannot tell	neither
+dex	Poison	contain	11	1.826	4.37e-04	22	cannot tell	core
+dex	Poison	potency	3	inf	4.49e-04	3	cannot tell	neither
+dex	Poison	scatter	10	2.011	4.76e-04	28	cannot tell	common
+dex	Poison	fluid	9	2.025	6.00e-04	46	spread	common
 dex	Poison	puncture	3	inf	8.98e-04	6	cannot tell	neither
-dex	Poison	fluid	9	1.996	9.62e-04	46	spread	common
-dex	Ground	mud	8	4.293	3.02e-07	44	not spread	common
-dex	Ground	dig	12	2.796	1.43e-06	50	spread	common
-dex	Ground	soil	9	3.074	1.24e-05	33	cannot tell	core
-dex	Ground	burrow	9	2.877	2.56e-05	33	cannot tell	common
+dex	Poison	paralysis	4	4.176	9.23e-04	4	cannot tell	common
+dex	Ground	mud	8	4.223	4.37e-07	45	not spread	common
+dex	Ground	dig	12	2.794	1.59e-06	50	spread	common
+dex	Ground	soil	9	3.074	1.26e-05	33	cannot tell	core
+dex	Ground	burrow	9	2.9	2.36e-05	33	cannot tell	common
 dex	Ground	rugged	6	4.329	3.02e-05	8	cannot tell	common
 dex	Ground	sandstorm	4	inf	3.79e-05	17	cannot tell	absent
-dex	Ground	tunnel	6	4.072	4.32e-05	16	cannot tell	common
-dex	Ground	bury	8	2.634	1.49e-04	20	cannot tell	core
+dex	Ground	tunnel	6	3.99	5.82e-05	16	cannot tell	common
+dex	Ground	bury	8	2.485	2.43e-04	20	cannot tell	core
 dex	Ground	crop	4	5.664	2.87e-04	9	cannot tell	core
 dex	Ground	sand	7	2.772	3.72e-04	67	spread	core
-dex	Ground	underground	7	2.685	4.13e-04	35	cannot tell	common
-dex	Ground	bone	7	2.501	5.93e-04	29	cannot tell	core
+dex	Ground	underground	7	2.712	3.83e-04	35	cannot tell	common
+dex	Ground	muddy	3	inf	4.25e-04	8	cannot tell	common
+dex	Ground	bone	7	2.478	6.42e-04	29	cannot tell	core
 dex	Ground	rain	9	1.971	7.67e-04	9	cannot tell	core
-dex	Flying	fly	54	2.48	7.55e-27	232	spread	core
-dex	Flying	wing	42	3.478	2.95e-25	210	spread	core
-dex	Flying	sky	29	2.689	5.14e-13	80	spread	core
-dex	Flying	feather	18	3.976	1.24e-11	54	spread	common
-dex	Flying	flap	19	3.641	2.45e-11	47	spread	common
-dex	Flying	flock	12	5.993	4.10e-10	31	cannot tell	common
-dex	Flying	flight	13	4.203	3.79e-09	25	cannot tell	core
-dex	Flying	talon	6	inf	1.29e-06	9	cannot tell	neither
-dex	Flying	peck	10	2.714	1.92e-05	18	cannot tell	common
-dex	Flying	bird	13	2.209	3.23e-05	52	spread	core
-dex	Flying	plumage	5	inf	5.12e-05	10	cannot tell	neither
-dex	Flying	flit	5	5.334	1.36e-04	11	cannot tell	neither
-dex	Flying	flutter	9	2.543	2.41e-04	12	cannot tell	neither
-dex	Flying	beak	7	3.192	2.42e-04	39	not spread	neither
-dex	Flying	nest	21	1.321	2.90e-04	50	spread	common
-dex	Flying	carry	17	1.42	4.57e-04	51	spread	core
-dex	Flying	circle	7	3.202	5.42e-04	12	cannot tell	core
-dex	Flying	wind	12	1.748	7.16e-04	39	spread	core
-dex	Flying	swoop	5	4.386	7.59e-04	6	cannot tell	neither
-dex	Psychic	psychic	33	5.343	5.76e-28	126	spread	neither
-dex	Psychic	power	50	1.533	5.83e-15	228	spread	core
-dex	Psychic	psychokinetic	7	6.11	1.80e-07	23	cannot tell	absent
-dex	Psychic	ability	18	2.061	1.44e-06	35	cannot tell	core
-dex	Psychic	stare	6	4.527	2.10e-05	14	cannot tell	common
-dex	Psychic	future	8	3.386	2.67e-05	34	cannot tell	core
-dex	Psychic	unleash	12	2.418	2.97e-05	18	cannot tell	neither
-dex	Psychic	unison	4	inf	4.37e-05	6	cannot tell	neither
-dex	Psychic	predict	6	4.037	6.54e-05	14	cannot tell	common
-dex	Psychic	levitate	5	5.6	7.00e-05	6	cannot tell	absent
-dex	Psychic	brain	11	2.204	1.63e-04	67	spread	core
-dex	Psychic	intelligence	7	3.225	1.79e-04	14	cannot tell	core
-dex	Psychic	reminiscent	4	6.603	3.42e-04	4	cannot tell	common
-dex	Psychic	space	10	2.07	5.09e-04	21	cannot tell	core
-dex	Psychic	wield	8	2.475	6.08e-04	11	cannot tell	common
-dex	Psychic	emit	13	1.549	8.58e-04	36	cannot tell	common
-dex	Psychic	intelligent	9	2.164	9.01e-04	15	cannot tell	common
-dex	Bug	thread	8	6.034	1.17e-08	22	cannot tell	common
+dex	Flying	fly	54	2.423	1.12e-25	230	spread	core
+dex	Flying	wing	42	3.393	2.08e-24	210	spread	core
+dex	Flying	sky	29	2.577	2.70e-12	78	spread	core
+dex	Flying	feather	18	3.95	1.67e-11	53	spread	common
+dex	Flying	flap	19	3.669	4.28e-11	47	spread	common
+dex	Flying	flight	14	4.397	4.63e-10	25	cannot tell	core
+dex	Flying	flock	12	5.841	5.40e-10	31	cannot tell	common
+dex	Flying	talon	6	inf	2.75e-06	9	cannot tell	neither
+dex	Flying	peck	10	2.633	3.81e-05	18	cannot tell	common
+dex	Flying	bird	13	2.078	5.91e-05	52	spread	core
+dex	Flying	plumage	5	inf	8.39e-05	10	cannot tell	neither
+dex	Flying	flit	5	5.117	1.28e-04	11	cannot tell	neither
+dex	Flying	flutter	9	2.594	2.28e-04	12	cannot tell	neither
+dex	Flying	beak	7	3.116	2.77e-04	39	not spread	neither
+dex	Flying	circle	7	3.381	3.72e-04	12	cannot tell	core
+dex	Flying	nest	21	1.275	4.27e-04	50	spread	common
+dex	Flying	swoop	5	4.399	6.62e-04	6	cannot tell	neither
+dex	Flying	carry	17	1.367	6.85e-04	51	spread	core
+dex	Psychic	psychic	33	5.421	4.70e-28	126	spread	neither
+dex	Psychic	power	50	1.519	6.50e-15	230	spread	core
+dex	Psychic	psychokinetic	7	6.11	1.88e-07	23	cannot tell	absent
+dex	Psychic	ability	18	2.03	1.85e-06	35	cannot tell	core
+dex	Psychic	stare	6	4.641	1.89e-05	14	cannot tell	common
+dex	Psychic	future	8	3.426	2.56e-05	34	cannot tell	core
+dex	Psychic	unleash	12	2.408	2.95e-05	18	cannot tell	neither
+dex	Psychic	unison	4	inf	5.25e-05	6	cannot tell	neither
+dex	Psychic	predict	6	4.037	6.69e-05	14	cannot tell	common
+dex	Psychic	levitate	5	5.582	1.05e-04	6	cannot tell	absent
+dex	Psychic	brain	11	2.209	1.51e-04	67	spread	core
+dex	Psychic	intelligence	7	3.225	1.77e-04	14	cannot tell	core
+dex	Psychic	reminiscent	4	6.595	3.98e-04	4	cannot tell	common
+dex	Psychic	space	10	2.104	4.66e-04	21	cannot tell	core
+dex	Psychic	wield	8	2.499	5.51e-04	11	cannot tell	common
+dex	Psychic	emit	13	1.548	9.22e-04	36	cannot tell	common
+dex	Bug	thread	8	6.03	1.31e-08	22	cannot tell	common
 dex	Bug	silk	6	6.629	2.81e-07	33	cannot tell	common
 dex	Bug	nectar	6	4.484	1.29e-05	18	cannot tell	neither
-dex	Bug	shell	14	2.008	1.97e-05	79	spread	core
+dex	Bug	shell	14	1.966	2.45e-05	79	spread	core
 dex	Bug	antenna	7	3.753	2.58e-05	28	cannot tell	neither
-dex	Bug	swarm	7	3.655	3.10e-05	21	cannot tell	common
-dex	Bug	cocoon	5	4.784	3.85e-05	16	cannot tell	neither
+dex	Bug	cocoon	5	4.952	2.77e-05	16	cannot tell	neither
+dex	Bug	swarm	7	3.651	3.37e-05	21	cannot tell	common
 dex	Bug	abdomen	3	inf	7.62e-05	6	cannot tell	common
-dex	Bug	secrete	10	2.363	1.01e-04	22	cannot tell	neither
-dex	Bug	powder	6	3.666	1.33e-04	16	cannot tell	common
+dex	Bug	secrete	10	2.439	8.11e-05	22	cannot tell	neither
+dex	Bug	powder	6	3.666	1.33e-04	17	cannot tell	common
 dex	Bug	honey	5	4.2	2.78e-04	25	cannot tell	common
-dex	Bug	tree	16	1.387	2.81e-04	72	spread	core
-dex	Bug	evolve	13	1.556	3.80e-04	30	cannot tell	common
-dex	Bug	motionless	6	2.98	4.70e-04	10	cannot tell	neither
-dex	Bug	large	20	1.031	5.38e-04	47	spread	core
-dex	Bug	bird	8	2.195	7.19e-04	12	cannot tell	core
-dex	Bug	evolution	9	1.917	7.89e-04	36	spread	common
-dex	Rock	fossil	11	6.127	8.81e-12	48	spread	common
-dex	Rock	rock	24	2.388	1.04e-11	110	spread	core
-dex	Rock	restore	10	4.105	5.65e-08	24	cannot tell	core
-dex	Rock	million	9	4.17	3.02e-07	28	cannot tell	core
-dex	Rock	ago	17	2.098	6.60e-07	35	cannot tell	core
+dex	Bug	tree	16	1.378	2.96e-04	73	spread	core
+dex	Bug	evolve	13	1.56	3.96e-04	30	cannot tell	common
+dex	Bug	large	20	1.027	5.81e-04	47	spread	core
+dex	Bug	scale	7	2.573	6.53e-04	24	cannot tell	core
+dex	Bug	motionless	6	2.798	7.66e-04	10	cannot tell	neither
+dex	Bug	evolution	9	1.913	8.32e-04	37	spread	common
+dex	Rock	fossil	11	6.319	7.74e-12	48	spread	common
+dex	Rock	rock	24	2.404	1.11e-11	110	spread	core
+dex	Rock	restore	10	3.761	2.12e-07	24	cannot tell	core
+dex	Rock	million	9	4.056	4.42e-07	28	cannot tell	core
 dex	Rock	resurrect	5	inf	1.54e-06	9	cannot tell	neither
-dex	Rock	stone	11	2.846	4.02e-06	24	cannot tell	core
+dex	Rock	stone	11	2.889	2.97e-06	22	cannot tell	core
+dex	Rock	ago	16	1.977	4.78e-06	34	cannot tell	core
+dex	Rock	diamond	7	3.332	6.02e-05	12	cannot tell	common
 dex	Rock	crumble	4	inf	6.68e-05	9	cannot tell	common
-dex	Rock	diamond	7	3.248	7.79e-05	12	cannot tell	common
-dex	Rock	extinct	7	3.117	9.05e-05	28	cannot tell	common
-dex	Rock	discover	8	2.61	1.84e-04	21	cannot tell	core
-dex	Rock	roughly	6	3.141	3.90e-04	7	cannot tell	common
-dex	Rock	feed	12	1.672	4.26e-04	21	cannot tell	core
+dex	Rock	extinct	7	3.18	9.43e-05	28	cannot tell	common
+dex	Rock	discover	8	2.524	2.64e-04	21	cannot tell	core
+dex	Rock	feed	12	1.685	4.10e-04	21	cannot tell	core
 dex	Rock	primeval	3	inf	4.90e-04	5	cannot tell	neither
-dex	Rock	layer	6	2.822	5.95e-04	9	cannot tell	common
-dex	Rock	species	11	1.749	6.59e-04	21	cannot tell	core
-dex	Rock	hundred	8	2.234	6.65e-04	14	cannot tell	core
-dex	Rock	carapace	3	inf	7.35e-04	5	cannot tell	cannot tell
-dex	Rock	regenerate	5	3.177	7.64e-04	15	cannot tell	common
-dex	Ghost	soul	16	5.631	2.74e-14	35	cannot tell	core
-dex	Ghost	curse	12	8.248	1.76e-13	31	cannot tell	common
-dex	Ghost	wander	14	3.168	1.50e-09	23	cannot tell	common
+dex	Rock	roughly	6	3.015	5.15e-04	8	cannot tell	common
+dex	Rock	carapace	3	inf	6.12e-04	5	cannot tell	cannot tell
+dex	Rock	hundred	8	2.264	6.14e-04	14	cannot tell	core
+dex	Rock	regenerate	5	3.284	6.34e-04	15	cannot tell	common
+dex	Rock	prehistoric	4	4.081	8.32e-04	11	cannot tell	neither
+dex	Rock	layer	6	2.71	9.52e-04	9	cannot tell	common
+dex	Ghost	soul	16	5.637	2.00e-14	35	cannot tell	core
+dex	Ghost	curse	12	8.248	2.28e-13	31	cannot tell	common
+dex	Ghost	wander	14	3.17	1.45e-09	23	cannot tell	common
 dex	Ghost	afterlife	7	inf	4.75e-09	16	cannot tell	neither
-dex	Ghost	spirit	15	2.751	5.13e-08	63	spread	core
-dex	Ghost	life	21	1.737	8.61e-07	50	spread	core
-dex	Ghost	depart	7	4.895	1.10e-06	7	cannot tell	common
-dex	Ghost	ghost	6	7.238	1.71e-06	6	cannot tell	common
+dex	Ghost	spirit	15	2.63	1.06e-07	63	spread	core
+dex	Ghost	life	21	1.741	7.41e-07	50	spread	core
+dex	Ghost	depart	7	4.771	1.85e-06	7	cannot tell	common
+dex	Ghost	ghost	6	7.238	1.89e-06	6	cannot tell	common
 dex	Ghost	linger	6	5.257	4.34e-06	7	cannot tell	common
 dex	Ghost	pretend	6	4.478	7.80e-06	9	cannot tell	common
-dex	Ghost	inhabit	8	3.644	1.23e-05	8	cannot tell	common
-dex	Ghost	steal	10	2.741	1.45e-05	24	cannot tell	core
-dex	Ghost	force	15	1.869	1.76e-05	23	cannot tell	core
-dex	Ghost	child	9	2.325	1.22e-04	38	cannot tell	core
+dex	Ghost	inhabit	8	3.617	8.75e-06	8	cannot tell	common
+dex	Ghost	force	15	1.897	1.49e-05	23	cannot tell	core
+dex	Ghost	steal	10	2.655	2.06e-05	24	cannot tell	core
+dex	Ghost	child	9	2.388	9.51e-05	38	cannot tell	core
 dex	Ghost	abandon	4	4.406	2.07e-04	6	cannot tell	core
 dex	Ghost	eerie	5	3.989	2.66e-04	7	cannot tell	neither
 dex	Ghost	grudge	4	4.665	4.22e-04	11	cannot tell	neither
 dex	Ghost	resentment	3	inf	4.87e-04	4	cannot tell	common
-dex	Dragon	dragon	6	5.158	1.73e-05	9	cannot tell	common
-dex	Dragon	cave	10	2.627	2.45e-05	26	cannot tell	common
-dex	Dragon	shred	5	3.619	2.53e-04	7	cannot tell	common
+dex	Ghost	invisible	5	3.079	6.34e-04	5	cannot tell	common
+dex	Ghost	terrify	5	3.187	9.91e-04	8	cannot tell	common
+dex	Dragon	dragon	6	5.192	1.10e-05	9	cannot tell	common
+dex	Dragon	cave	10	2.503	4.06e-05	26	cannot tell	common
+dex	Dragon	shred	5	3.428	3.33e-04	7	cannot tell	common
 dex	Dragon	uncontrollable	3	5.257	6.01e-04	6	cannot tell	neither
-dex	Dark	evil	7	4.262	1.27e-05	7	cannot tell	common
-dex	Dark	pack	12	2.272	2.34e-05	34	spread	core
-dex	Dark	ruffian	5	4.18	1.52e-04	5	cannot tell	neither
-dex	Dark	deed	4	inf	4.11e-04	4	cannot tell	common
-dex	Dark	pursuer	3	inf	6.27e-04	3	cannot tell	neither
-dex	Dark	rip	4	4.095	6.54e-04	7	cannot tell	common
-dex	Steel	steel	26	3.877	1.50e-18	84	spread	core
-dex	Steel	iron	16	3.809	7.73e-11	50	spread	core
-dex	Steel	metal	11	3.197	8.82e-07	37	spread	common
-dex	Steel	dig	11	2.786	3.99e-06	20	cannot tell	common
-dex	Steel	magnetism	4	4.894	1.73e-04	24	cannot tell	neither
-dex	Steel	scratch	6	3.12	3.13e-04	8	cannot tell	common
-dex	Steel	slash	6	2.859	5.32e-04	7	cannot tell	common
-dex	Steel	armor	6	2.96	6.19e-04	21	cannot tell	common
-dex	Steel	attach	7	2.548	8.64e-04	10	cannot tell	core
-dex	Steel	rust	3	inf	9.40e-04	3	cannot tell	common
+dex	Dark	evil	7	4.439	9.17e-06	7	cannot tell	common
+dex	Dark	pack	12	2.241	3.30e-05	34	spread	core
+dex	Dark	ruffian	5	4.39	1.66e-04	5	cannot tell	neither
+dex	Dark	deed	4	inf	4.70e-04	4	cannot tell	common
+dex	Dark	rip	4	4.087	7.00e-04	7	cannot tell	common
+dex	Dark	pursuer	3	inf	8.95e-04	3	cannot tell	neither
+dex	Steel	steel	26	3.907	2.91e-18	84	spread	core
+dex	Steel	iron	16	3.723	6.83e-11	50	spread	core
+dex	Steel	metal	11	3.258	5.14e-07	37	spread	common
+dex	Steel	dig	11	2.722	7.55e-06	20	cannot tell	common
+dex	Steel	magnetism	4	4.687	2.83e-04	24	cannot tell	neither
+dex	Steel	scratch	6	3.148	3.84e-04	8	cannot tell	common
+dex	Steel	slash	6	2.841	7.29e-04	7	cannot tell	common
+dex	Steel	armor	6	2.978	7.92e-04	21	cannot tell	common
+dex	Steel	attach	7	2.595	8.00e-04	10	cannot tell	core
 dex	Fairy	lightly	4	4.517	6.93e-05	6	cannot tell	common
-dex	Fairy	happy	7	2.73	2.80e-04	11	cannot tell	core
-dex	Fairy	fairy	3	inf	5.31e-04	5	cannot tell	common
-dex	Fairy	deity	5	3.782	5.77e-04	18	cannot tell	neither
-move	Normal	type	20	1.998	3.22e-05	60	spread	core
-move	Normal	copy	7	5.278	2.81e-04	30	cannot tell	core
-move	Normal	maximum	8	3.761	3.30e-04	14	cannot tell	common
-move	Normal	change	14	1.929	4.48e-04	25	cannot tell	core
-move	Normal	evasiveness	7	3.808	9.94e-04	23	cannot tell	absent
-move	Fire	flame	21	7.639	6.04e-27	30	not spread	common
-move	Fire	burn	24	5.385	2.54e-25	62	spread	core
-move	Fire	fire	16	3.14	6.51e-11	30	spread	core
-move	Fire	fiery	7	inf	2.34e-09	13	cannot tell	common
-move	Fire	intense	9	4.551	8.64e-09	8	cannot tell	core
-move	Fire	leave	20	2.012	3.27e-08	30	spread	core
-move	Fire	hot	5	5.166	1.05e-05	7	cannot tell	core
-move	Fire	cloak	7	3.462	1.80e-05	11	cannot tell	common
-move	Fire	scorch	4	5.414	8.09e-05	4	cannot tell	common
-move	Fire	raze	3	inf	1.11e-04	4	cannot tell	neither
-move	Fire	inflict	16	1.253	6.98e-04	17	cannot tell	common
-move	Water	water	22	5.734	5.80e-24	44	spread	core
-move	Water	bubble	4	inf	2.68e-06	10	cannot tell	common
-move	Water	blast	8	2.623	1.04e-04	14	cannot tell	common
-move	Water	submerge	3	inf	2.50e-04	2	cannot tell	common
-move	Water	shoot	7	2.251	8.94e-04	7	cannot tell	core
-move	Grass	leaf	6	inf	2.75e-08	22	spread	core
-move	Grass	drain	6	4.297	3.99e-05	7	cannot tell	common
-move	Grass	restore	11	2.295	5.99e-05	17	spread	core
-move	Grass	seed	5	4.299	1.15e-04	16	cannot tell	core
-move	Grass	scatter	6	3.282	2.73e-04	23	spread	common
-move	Grass	root	3	5.193	5.37e-04	6	cannot tell	core
-move	Electric	electricity	20	7.14	1.17e-23	30	spread	common
-move	Electric	electric	13	7.511	1.11e-15	23	spread	common
-move	Electric	paralysis	16	4.485	2.14e-15	27	spread	common
-move	Electric	electrify	10	7.152	4.38e-13	19	spread	neither
-move	Electric	paralyze	11	4.177	2.38e-10	29	spread	common
-move	Electric	jolt	6	6.656	5.59e-07	10	cannot tell	neither
-move	Electric	charge	10	2.85	4.42e-06	22	spread	core
-move	Electric	leave	16	1.573	5.73e-05	28	spread	core
-move	Electric	electrically	4	5.595	1.22e-04	8	cannot tell	neither
-move	Ice	freeze	13	5.182	1.12e-14	33	spread	common
-move	Ice	ice	8	7.109	2.63e-11	13	cannot tell	core
-move	Ice	cold	7	5.548	1.52e-08	8	cannot tell	core
-move	Ice	snow	5	5.944	1.49e-06	6	cannot tell	core
-move	Ice	icy	4	6.096	2.15e-05	10	cannot tell	neither
+dex	Fairy	happy	7	2.88	1.67e-04	11	cannot tell	core
+dex	Fairy	fairy	3	inf	6.20e-04	5	cannot tell	common
+move	Normal	type	20	1.79	1.34e-04	62	spread	core
+move	Normal	copy	7	5.266	3.34e-04	32	cannot tell	core
+move	Normal	maximum	8	3.658	3.73e-04	16	cannot tell	common
+move	Normal	change	14	2.036	4.70e-04	25	cannot tell	core
+move	Normal	repeatedly	5	inf	8.22e-04	9	cannot tell	common
+move	Normal	evasiveness	7	3.801	9.67e-04	23	cannot tell	absent
+move	Fire	flame	20	7.573	5.29e-26	31	spread	common
+move	Fire	burn	24	5.512	5.31e-26	63	spread	core
+move	Fire	fire	15	3.175	2.65e-10	29	spread	core
+move	Fire	intense	8	5.046	9.02e-09	7	cannot tell	core
+move	Fire	leave	20	2.03	2.91e-08	30	spread	core
+move	Fire	fiery	6	inf	4.02e-08	13	cannot tell	common
+move	Fire	cloak	6	3.348	1.21e-04	11	cannot tell	common
+move	Fire	hot	4	4.837	1.71e-04	7	cannot tell	core
+move	Fire	scorch	3	5.426	6.13e-04	3	cannot tell	common
+move	Fire	inflict	16	1.257	6.99e-04	18	cannot tell	common
+move	Water	water	22	6.943	2.76e-25	45	spread	core
+move	Water	bubble	4	inf	1.67e-06	10	cannot tell	common
+move	Water	blast	8	2.554	1.59e-04	15	cannot tell	common
+move	Water	submerge	3	inf	4.66e-04	2	cannot tell	common
+move	Water	shoot	7	2.367	5.53e-04	7	cannot tell	core
+move	Grass	leaf	6	inf	3.89e-08	23	spread	core
+move	Grass	root	3	inf	7.25e-05	6	cannot tell	core
+move	Grass	drain	6	4.162	7.25e-05	9	cannot tell	common
+move	Grass	restore	11	2.163	1.53e-04	17	cannot tell	core
+move	Grass	scatter	6	3.582	1.59e-04	24	spread	common
+move	Grass	seed	5	4.841	1.62e-04	18	cannot tell	core
+move	Grass	grass	5	4.11	1.65e-04	10	cannot tell	core
+move	Grass	plant	4	7.323	2.18e-04	11	cannot tell	core
+move	Electric	electricity	20	8.728	5.75e-25	30	spread	common
+move	Electric	electric	13	inf	3.00e-17	23	spread	common
+move	Electric	paralysis	16	4.627	1.74e-15	27	spread	common
+move	Electric	electrify	10	inf	1.10e-14	19	spread	neither
+move	Electric	paralyze	11	4.224	3.42e-10	30	spread	common
+move	Electric	jolt	6	inf	8.56e-08	10	cannot tell	neither
+move	Electric	charge	10	2.866	4.97e-06	22	spread	core
+move	Electric	leave	16	1.641	3.75e-05	28	spread	core
+move	Electric	electrically	4	6.396	9.51e-05	9	cannot tell	neither
+move	Ice	freeze	13	5.326	1.11e-14	34	spread	common
+move	Ice	ice	8	inf	3.88e-12	13	cannot tell	core
+move	Ice	cold	6	6.033	8.88e-08	8	cannot tell	core
+move	Ice	snow	5	8.748	2.44e-07	6	cannot tell	core
+move	Ice	icy	4	inf	7.32e-06	10	cannot tell	neither
 move	Ice	snowstorm	3	inf	3.22e-05	2	cannot tell	neither
 move	Ice	hailstorm	3	inf	6.37e-05	4	cannot tell	absent
-move	Ice	icicle	3	7.017	1.67e-04	7	cannot tell	neither
-move	Ice	chunk	3	5.69	3.42e-04	6	cannot tell	neither
-move	Fighting	kick	9	3.86	1.68e-06	34	spread	core
-move	Fighting	defense	13	1.606	5.03e-04	28	spread	core
-move	Fighting	punch	7	2.466	6.73e-04	19	spread	common
-move	Poison	poison	23	6.77	3.14e-30	85	spread	common
-move	Poison	poisonous	8	inf	6.55e-12	10	cannot tell	common
-move	Poison	toxic	8	inf	6.32e-11	15	spread	neither
-move	Poison	badly	5	6.42	1.38e-06	11	cannot tell	common
-move	Poison	melt	4	inf	1.90e-05	6	cannot tell	common
-move	Poison	chance	15	1.51	8.24e-05	8	cannot tell	core
-move	Poison	filthy	3	inf	9.66e-05	4	cannot tell	neither
-move	Poison	leave	12	1.765	1.67e-04	12	cannot tell	core
-move	Poison	gas	3	inf	1.69e-04	9	cannot tell	common
-move	Poison	sludge	3	7.978	4.21e-04	7	cannot tell	neither
-move	Ground	ground	9	4.345	2.63e-08	17	cannot tell	core
-move	Ground	mud	4	6.447	7.66e-06	13	cannot tell	common
-move	Ground	sand	3	inf	4.25e-05	10	cannot tell	core
-move	Flying	sky	6	5.853	5.77e-08	13	cannot tell	core
-move	Flying	soar	3	inf	6.51e-05	3	cannot tell	common
-move	Flying	beak	3	5.195	6.77e-04	12	cannot tell	neither
-move	Flying	wing	3	4.703	9.54e-04	16	cannot tell	core
-move	Psychic	psychic	24	8.145	2.56e-26	29	spread	neither
-move	Psychic	employ	8	inf	3.49e-09	8	cannot tell	core
-move	Psychic	special	14	3.039	2.80e-08	14	cannot tell	core
-move	Psychic	swap	7	4.299	7.33e-06	9	cannot tell	neither
-move	Psychic	telekinetic	4	inf	2.74e-05	10	cannot tell	absent
-move	Psychic	power	30	1.011	1.35e-04	41	spread	core
-move	Psychic	barrier	4	4.293	6.07e-04	5	cannot tell	common
-move	Psychic	light	9	2.066	6.79e-04	13	cannot tell	core
-move	Psychic	odd	5	3.503	7.71e-04	6	cannot tell	common
-move	Psychic	wall	4	4.197	8.08e-04	8	cannot tell	core
-move	Bug	underling	3	inf	2.12e-05	6	cannot tell	absent
-move	Bug	silk	3	6.41	3.51e-04	5	cannot tell	common
-move	Rock	rock	6	5.207	2.22e-07	15	cannot tell	core
-move	Rock	boulder	6	5.21	2.33e-07	13	cannot tell	common
-move	Rock	stone	4	5.117	6.07e-05	12	cannot tell	core
-move	Ghost	shadow	6	inf	9.28e-09	14	cannot tell	core
-move	Ghost	grudge	3	inf	1.41e-04	3	cannot tell	neither
-move	Steel	steel	7	6.24	9.10e-09	14	cannot tell	core
-move	Steel	shield	5	5.957	1.50e-06	6	cannot tell	common
-move	Steel	twice	6	3.523	5.57e-05	7	cannot tell	core
-move	Steel	gear	3	7.99	2.61e-04	4	cannot tell	common
-move	Steel	spin	4	3.862	4.78e-04	5	cannot tell	common
-move	Steel	slam	6	2.695	6.09e-04	9	cannot tell	common
-move	Steel	body	8	2.118	7.13e-04	15	cannot tell	core
-move	Steel	hard	6	2.55	7.98e-04	12	cannot tell	core
+move	Ice	icicle	3	inf	6.37e-05	7	cannot tell	neither
+move	Ice	chunk	3	inf	9.66e-05	6	cannot tell	neither
+move	Ice	chill	3	6.005	5.70e-04	8	cannot tell	common
+move	Fighting	kick	9	4.296	2.36e-07	35	spread	core
+move	Fighting	punch	7	2.836	2.25e-04	20	spread	common
+move	Poison	poison	23	7.361	4.66e-32	93	spread	common
+move	Poison	poisonous	8	inf	1.69e-12	11	cannot tell	common
+move	Poison	toxic	8	inf	1.32e-11	15	not spread	neither
+move	Poison	badly	5	6.436	1.22e-06	12	cannot tell	common
+move	Poison	melt	4	inf	1.88e-05	7	cannot tell	common
+move	Poison	chance	15	1.441	1.31e-04	12	cannot tell	core
+move	Poison	sludge	3	inf	1.63e-04	7	cannot tell	neither
+move	Poison	filthy	3	inf	2.25e-04	4	cannot tell	neither
+move	Poison	leave	12	1.696	2.34e-04	13	cannot tell	core
+move	Poison	gas	3	inf	3.42e-04	10	cannot tell	common
+move	Ground	ground	10	4.038	1.45e-08	21	spread	core
+move	Ground	mud	4	7.451	2.42e-06	13	cannot tell	common
+move	Ground	sand	3	6.416	3.02e-04	11	cannot tell	core
+move	Flying	sky	6	5.442	9.38e-08	12	cannot tell	core
+move	Flying	soar	3	inf	9.77e-05	4	cannot tell	common
+move	Flying	beak	3	5.195	7.22e-04	13	cannot tell	neither
+move	Psychic	psychic	24	8.131	1.04e-25	28	spread	neither
+move	Psychic	special	16	3.375	6.93e-10	23	not spread	core
+move	Psychic	employ	8	inf	4.17e-09	8	cannot tell	core
+move	Psychic	swap	7	4.095	1.35e-05	9	cannot tell	neither
+move	Psychic	telekinetic	4	inf	3.29e-05	10	cannot tell	absent
+move	Psychic	power	30	1.007	1.53e-04	41	spread	core
+move	Psychic	odd	5	3.669	6.43e-04	6	cannot tell	common
+move	Psychic	barrier	4	4.285	7.22e-04	6	cannot tell	common
+move	Bug	underling	3	inf	2.65e-05	6	cannot tell	absent
+move	Bug	silk	3	inf	1.30e-04	5	cannot tell	common
+move	Rock	rock	6	6.025	3.16e-08	16	cannot tell	core
+move	Rock	boulder	6	5.438	1.09e-07	15	cannot tell	common
+move	Rock	stone	4	5.445	3.75e-05	12	cannot tell	core
+move	Ghost	shadow	6	inf	5.30e-09	14	cannot tell	core
+move	Ghost	grudge	3	inf	4.78e-05	3	cannot tell	neither
+move	Steel	steel	7	6.433	6.25e-09	14	cannot tell	core
+move	Steel	twice	6	3.465	5.60e-05	8	cannot tell	core
+move	Steel	gear	3	inf	1.61e-04	4	cannot tell	common
+move	Steel	shield	3	5.237	3.33e-04	6	cannot tell	common
+move	Steel	spin	4	3.989	3.51e-04	5	cannot tell	common
+move	Steel	body	8	2.087	8.66e-04	15	cannot tell	core

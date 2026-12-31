@@ -1,38 +1,36 @@
 characteristic	group	word	units_of_group	log2_MH_ratio	chance	count_in_group_text	L1	everyday_level
-stages, all	one stage	rivale	5	inf	2.14e-04	9	cannot tell	neither
-stages, all	one stage	welt	30	2.116	4.81e-04	48	spread	core
-stages, all	one stage	legendär	14	5.818	9.80e-04	47	spread	neither
-stages, all	three stages	verbrennen	11	2.992	2.76e-04	25	cannot tell	common
-stages, all	two stages	flüssigkeit	23	1.91	3.32e-04	62	spread	common
-stages, all	two stages	jagen	39	1.526	3.35e-04	85	spread	common
-stages, all	two stages	gebiet	30	1.767	4.70e-04	53	spread	core
-1v2, all	one stage	rivale	5	inf	4.72e-04	9	cannot tell	neither
-1v2, all	one stage	welt	30	2.135	6.49e-04	48	spread	core
-1v2, all	two stages	giftig	25	inf	1.99e-04	78	spread	common
-1v2, all	two stages	flüssigkeit	23	3.741	5.86e-04	62	spread	common
-1v3, all	one stage	zerreißen	4	inf	8.62e-04	4	cannot tell	common
-2v3, all	three stages	verbrennen	11	3.046	6.42e-04	25	cannot tell	common
-2v3, all	three stages	gesund	8	4.663	9.83e-04	22	cannot tell	common
-2v3, all	two stages	alola	30	1.715	2.01e-04	54	not spread	absent
-2v3, all	two stages	unheimlich	15	3.322	4.68e-04	29	cannot tell	common
-2v3, all	two stages	jagen	39	1.699	5.61e-04	85	spread	common
-stages, set aside	one stage	welt	30	2.834	1.18e-04	48	spread	core
-stages, set aside	one stage	rivale	5	inf	2.11e-04	9	cannot tell	neither
+stages, all	one stage	rivale	5	inf	4.57e-04	9	cannot tell	neither
+stages, all	one stage	welt	29	2.097	5.77e-04	47	spread	core
+stages, all	three stages	verbrennen	11	3.061	2.34e-04	25	cannot tell	common
+stages, all	two stages	gebiet	31	1.844	2.04e-04	54	spread	core
+stages, all	two stages	jagen	39	1.541	2.66e-04	85	spread	common
+stages, all	two stages	flüssigkeit	23	1.907	3.59e-04	62	spread	common
+1v2, all	two stages	giftig	25	inf	2.03e-04	79	spread	common
+1v2, all	two stages	flüssigkeit	23	3.283	6.88e-04	62	spread	common
+2v3, all	three stages	verbrennen	11	3.04	6.88e-04	25	cannot tell	common
+2v3, all	three stages	gesund	8	4.663	9.85e-04	22	cannot tell	common
+2v3, all	two stages	unheimlich	15	3.334	4.04e-04	29	cannot tell	common
+2v3, all	two stages	alola	30	1.641	4.36e-04	54	not spread	absent
+2v3, all	two stages	jagen	39	1.663	6.98e-04	85	spread	common
+stages, set aside	one stage	welt	29	2.76	2.19e-04	47	spread	core
+stages, set aside	one stage	rivale	5	inf	4.22e-04	9	cannot tell	neither
 stages, set aside	three stages	verbrennen	11	3.092	2.88e-04	25	cannot tell	common
-stages, set aside	two stages	jagen	39	1.581	1.95e-04	85	spread	common
-stages, set aside	two stages	gebiet	30	1.679	7.43e-04	53	spread	core
-1v2, set aside	one stage	welt	30	2.758	2.91e-04	48	spread	core
-1v2, set aside	one stage	rivale	5	inf	4.64e-04	9	cannot tell	neither
+stages, set aside	two stages	jagen	39	1.575	1.75e-04	85	spread	common
+stages, set aside	two stages	gebiet	31	1.766	2.71e-04	54	spread	core
+1v2, set aside	one stage	welt	29	2.61	5.20e-04	47	spread	core
+1v2, set aside	one stage	rivale	5	inf	9.60e-04	9	cannot tell	neither
 1v3, set aside	three stages	speichern	21	4.671	7.93e-04	59	spread	neither
-2v3, set aside	three stages	gesund	8	4.935	5.42e-04	22	cannot tell	common
-2v3, set aside	three stages	verbrennen	11	2.991	8.29e-04	25	cannot tell	common
-2v3, set aside	two stages	alola	30	2.046	3.95e-05	54	not spread	absent
-2v3, set aside	two stages	jagen	39	1.689	6.77e-04	85	spread	common
+2v3, set aside	three stages	gesund	8	4.895	6.25e-04	22	cannot tell	common
+2v3, set aside	three stages	verbrennen	11	2.938	8.28e-04	25	cannot tell	common
+2v3, set aside	two stages	alola	30	1.963	8.70e-05	54	not spread	absent
+2v3, set aside	two stages	jagen	39	1.716	5.15e-04	85	spread	common
+2v3, set aside	two stages	unheimlich	14	3.149	9.05e-04	28	cannot tell	common
 stages, ordinary	one stage	rivale	4	inf	5.65e-04	8	cannot tell	neither
 stages, ordinary	three stages	verbrennen	11	2.939	8.57e-04	25	cannot tell	common
-stages, ordinary	two stages	jagen	39	1.706	7.78e-05	85	spread	common
-stages, ordinary	two stages	gebiet	30	1.636	8.01e-04	53	spread	core
-2v3, ordinary	three stages	gesund	8	4.888	5.95e-04	22	cannot tell	common
-2v3, ordinary	three stages	verbrennen	11	2.982	8.93e-04	25	cannot tell	common
-2v3, ordinary	two stages	alola	30	2.064	3.27e-05	54	not spread	absent
-2v3, ordinary	two stages	jagen	39	1.703	5.86e-04	85	spread	common
+stages, ordinary	two stages	jagen	39	1.699	7.69e-05	85	spread	common
+stages, ordinary	two stages	gebiet	31	1.706	3.90e-04	54	spread	core
+2v3, ordinary	three stages	gesund	8	4.848	6.85e-04	22	cannot tell	common
+2v3, ordinary	three stages	verbrennen	11	2.929	8.86e-04	25	cannot tell	common
+2v3, ordinary	two stages	alola	30	1.956	1.01e-04	54	not spread	absent
+2v3, ordinary	two stages	jagen	39	1.728	4.52e-04	85	spread	common
+2v3, ordinary	two stages	unheimlich	14	3.208	7.03e-04	28	cannot tell	common

@@ -1,21 +1,21 @@
 {
  "ja": {
   "counts": {
-   "words in step3 table": 26964,
-   "tokens counted (N)": 2746732,
-   "tokens of the table words": 1177956,
+   "words in step3 table": 26982,
+   "tokens counted (N)": 2747961,
+   "tokens of the table words": 1178783,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
-   "L3 rows checked": 982,
+   "L3 rows checked": 985,
    "mismatches": 0
   },
   "mismatches": []
  },
  "en": {
   "counts": {
-   "words in step3 table": 17563,
-   "tokens counted (N)": 3125922,
-   "tokens of the table words": 1293988,
+   "words in step3 table": 17568,
+   "tokens counted (N)": 3127203,
+   "tokens of the table words": 1294793,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 1043,
@@ -25,8 +25,8 @@
   "K5 vs type keyness lists (old key, new key, both)": {
    "all types": [
     464,
-    475,
-    415
+    476,
+    418
    ],
    "per type": {
     "dex Normal": [
@@ -36,7 +36,7 @@
     ],
     "dex Fire": [
      34,
-     32,
+     33,
      28
     ],
     "dex Water": [
@@ -51,37 +51,37 @@
     ],
     "dex Electric": [
      34,
-     38,
-     33
+     39,
+     34
     ],
     "dex Ice": [
      27,
-     26,
-     25
+     25,
+     24
     ],
     "dex Fighting": [
      14,
-     15,
-     12
+     16,
+     13
     ],
     "dex Poison": [
      26,
-     27,
-     25
+     29,
+     26
     ],
     "dex Ground": [
      17,
-     13,
+     14,
      13
     ],
     "dex Flying": [
      16,
-     20,
+     19,
      16
     ],
     "dex Psychic": [
      20,
-     18,
+     17,
      15
     ],
     "dex Bug": [
@@ -92,12 +92,12 @@
     "dex Rock": [
      21,
      22,
-     18
+     19
     ],
     "dex Ghost": [
      24,
-     25,
-     18
+     27,
+     20
     ],
     "dex Dragon": [
      7,
@@ -116,17 +116,17 @@
     ],
     "dex Fairy": [
      5,
-     5,
-     4
+     4,
+     3
     ],
     "move Normal": [
      8,
-     7,
-     7
+     8,
+     8
     ],
     "move Fire": [
      11,
-     13,
+     11,
      10
     ],
     "move Water": [
@@ -136,43 +136,43 @@
     ],
     "move Grass": [
      9,
-     8,
-     8
+     9,
+     7
     ],
     "move Electric": [
      12,
-     12,
+     13,
      12
     ],
     "move Ice": [
      14,
-     11,
-     11
+     12,
+     12
     ],
     "move Fighting": [
      3,
-     4,
+     3,
      3
     ],
     "move Poison": [
      11,
-     13,
+     12,
      11
     ],
     "move Ground": [
      5,
-     4,
+     5,
      4
     ],
     "move Flying": [
      5,
-     5,
-     5
+     4,
+     4
     ],
     "move Psychic": [
      11,
-     13,
-     11
+     12,
+     10
     ],
     "move Bug": [
      5,
@@ -201,7 +201,7 @@
     ],
     "move Steel": [
      6,
-     8,
+     6,
      6
     ],
     "move Fairy": [
@@ -214,9 +214,9 @@
  },
  "fr": {
   "counts": {
-   "words in step3 table": 19607,
-   "tokens counted (N)": 3225841,
-   "tokens of the table words": 1310740,
+   "words in step3 table": 19608,
+   "tokens counted (N)": 3227437,
+   "tokens of the table words": 1311477,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
    "L3 rows checked": 1103,
@@ -226,30 +226,30 @@
  },
  "de": {
   "counts": {
-   "words in step3 table": 39488,
-   "tokens counted (N)": 3025416,
-   "tokens of the table words": 1285337,
+   "words in step3 table": 39520,
+   "tokens counted (N)": 3026596,
+   "tokens of the table words": 1285855,
    "N equals the sum of all counted words": 1,
    "arithmetic rows checked": 400,
-   "L3 rows checked": 1024,
+   "L3 rows checked": 1023,
    "mismatches": 0
   },
   "mismatches": [],
   "K5 vs type keyness lists (old key, new key, both)": {
    "all types": [
     482,
-    520,
-    432
+    525,
+    431
    ],
    "per type": {
     "dex Normal": [
      11,
-     9,
+     10,
      8
     ],
     "dex Fire": [
      45,
-     44,
+     46,
      37
     ],
     "dex Water": [
@@ -259,33 +259,33 @@
     ],
     "dex Grass": [
      30,
-     37,
-     30
+     35,
+     29
     ],
     "dex Electric": [
      41,
      44,
-     35
+     34
     ],
     "dex Ice": [
      30,
-     31,
+     33,
      26
     ],
     "dex Fighting": [
      19,
-     22,
-     17
+     20,
+     16
     ],
     "dex Poison": [
      27,
      31,
-     25
+     24
     ],
     "dex Ground": [
      19,
-     17,
-     16
+     18,
+     17
     ],
     "dex Flying": [
      21,
@@ -294,23 +294,23 @@
     ],
     "dex Psychic": [
      17,
-     23,
+     25,
      16
     ],
     "dex Bug": [
      25,
      24,
-     24
+     23
     ],
     "dex Rock": [
      24,
-     24,
-     22
+     22,
+     20
     ],
     "dex Ghost": [
      21,
-     23,
-     15
+     26,
+     18
     ],
     "dex Dragon": [
      5,
@@ -319,7 +319,7 @@
     ],
     "dex Dark": [
      2,
-     3,
+     4,
      2
     ],
     "dex Steel": [
@@ -329,17 +329,17 @@
     ],
     "dex Fairy": [
      3,
-     6,
+     5,
      3
     ],
     "move Normal": [
      7,
-     8,
+     7,
      6
     ],
     "move Fire": [
      8,
-     11,
+     10,
      8
     ],
     "move Water": [
@@ -349,7 +349,7 @@
     ],
     "move Grass": [
      9,
-     11,
+     9,
      9
     ],
     "move Electric": [
@@ -364,8 +364,8 @@
     ],
     "move Fighting": [
      2,
-     3,
-     1
+     5,
+     2
     ],
     "move Poison": [
      9,
@@ -374,7 +374,7 @@
     ],
     "move Ground": [
      5,
-     5,
+     6,
      5
     ],
     "move Flying": [
@@ -384,7 +384,7 @@
     ],
     "move Psychic": [
      15,
-     13,
+     14,
      13
     ],
     "move Bug": [
@@ -395,7 +395,7 @@
     "move Rock": [
      4,
      4,
-     3
+     4
     ],
     "move Ghost": [
      2,
@@ -427,88 +427,88 @@
  },
  "reprint examples (en)": [
   [
-   "za.iteminfo.ITEMINFO_2424",
-   "a set of chair that be ideal for picnic their design be inspire by the blue plaid tablecloth",
-   "sv.iteminfo.ITEMINFO_2418",
-   "a set of chair that be ideal for picnic their design be inspire by the academy tablecloth〈item〉",
-   0.82
+   "xy.script.389.34",
+   "since you choose squirtle〈pokémon〉 i will give you this mega-stone",
+   "xy.script.389.32",
+   "since you choose bulbasaur〈pokémon〉 i will give you this mega-stone",
+   0.89
   ],
   [
-   "dp.286.0",
-   "please find a partner from the trainer that be gather here",
-   "e.script.BattleFrontier_BattleTowerMultiPartnerRoom.BattleFrontier_BattleTowerMultiPartnerRoom_Text_PleaseFindPartner",
-   "please find a partner from out of the trainer gather here",
-   0.82
+   "sv.wazainfo.WAZAINFO_399",
+   "the user release a horrible aura imbue with ill intent this may also make the target flinch",
+   "za.wazainfo.WAZAINFO_399",
+   "the user attack by release a horrible aura rife with ill intent this may also make target flinch",
+   0.83
   ],
   [
-   "home.nx.zukan_comment_violet.ZKN_VIOLET_0235_000",
-   "the color of the mysterious fluid secrete from the tip of the tail be predetermine for each smeargle〈pokémon〉",
-   "c.dex_entries.SmearglePokedexEntry",
-   "the color of the mysterious fluid secrete from its tail be predetermine for each smeargle〈pokémon〉",
-   0.93
-  ],
-  [
-   "swsh.wazainfo.WAZAINFO_118",
-   "the user waggle a finger and stimulate its brain into randomly use nearly any move",
-   "dp.587.118",
-   "the user waggle a finger and stimulate the brain into randomly use nearly any move",
-   0.93
-  ],
-  [
-   "sm.common.35.194",
-   "if hold by a pokémon this berry will lessen the damage take from one supereffective bug-type move〈type〉",
-   "xy.common.99.184",
-   "if hold by a pokémon this berry will lessen the damage take from one supereffective fire-type move〈type〉",
-   0.94
-  ],
-  [
-   "home.nx.wazainfo_SV.WAZAINFO_SV_596",
-   "in addition to protect the user from attack this move also damage any attacker that make direct contact",
-   "xy.common.15.596",
-   "in addition to protect the user from attack this move also damage any attacker who make direct contact",
-   0.94
-  ],
-  [
-   "bank.7.742",
-   "a suit make with the collective technological know how of team aqua it can withstand any impact",
-   "oras.common.117.741",
-   "a suit make with the collective technological know how of team magma it can withstand any impact",
-   0.94
-  ],
-  [
-   "bdsp.ss_wazainfo.WAZAINFO_285",
-   "the user employ its psychic power to exchange ability with the target",
-   "frlg.common.move_descriptions.gMoveDescription_SkillSwap",
-   "the user employ its psychic power to swap ability with the foe",
-   0.82
-  ],
-  [
-   "usum.common.62.1",
-   "thank for come to see the pokémon movie please pick up your gift from the deliveryman in any pokémon center",
-   "bw.common.80.157",
-   "thank you for come to see the pokémon movie please pick up your gift from the deliveryman in any pokémon center",
-   0.95
-  ],
-  [
-   "dp.587.92",
-   "a move that leave the target badly poison its poison damage worsen every turn",
-   "frlg.common.items.gItemDescription_ITEM_TM06",
-   "a move that leave the foe badly poison its poison damage worsen every turn",
-   0.92
-  ],
-  [
-   "home.nx.ZA_iteminfo.ITEMINFO_884",
-   "a item to be hold by a pokémon if the terrain become grassy terrain〈move〉 the holder will use this seed to boost its own defense stat",
-   "sv.iteminfo.ITEMINFO_881",
-   "a item to be hold by a pokémon if the terrain become electric terrain〈move〉 the holder will use this seed to boost its own defense stat",
-   0.95
-  ],
-  [
-   "home.nx.SV_iteminfo.ITEMINFO_310",
-   "a item to be hold by a pokémon this stone tablet be imbue with the essence of ghost and boost the power of the holder s ghost-type move〈type〉",
-   "sv.iteminfo.ITEMINFO_298",
-   "a item to be hold by a pokémon this stone tablet be imbue with the essence of fire and boost the power of the holder s fire-type move〈type〉",
+   "sv.class_e_05.class_e_05_battle_23",
+   "class be over for now take care you little rascal",
+   "sv.class_e_01.class_e_01_battle_21",
+   "but class be over for now take care you little rascal",
    0.91
+  ],
+  [
+   "za.iteminfo.ITEMINFO_568",
+   "a item to be use on a pokémon this feather slightly increase base point for a pokémon s special attack〈term〉 stat",
+   "sv.iteminfo.ITEMINFO_565",
+   "a item to be use on a pokémon this feather slightly increase base point for a pokémon s hp stat",
+   0.94
+  ],
+  [
+   "za.trainermemo.trmemo_02_01_02",
+   "it seem it be first meet on location from what i can tell the pokémon be level at the time",
+   "swsh.trainermemo.trmemo_02_01_02",
+   "it seem it be first meet on from from what i can tell the pokémon be level at the time",
+   0.94
+  ],
+  [
+   "dp.343.60",
+   "a item that raise the accuracy of a pokémon in battle it wear off if the pokémon be withdraw",
+   "dp.343.57",
+   "a item that raise the attack stat of a pokémon in battle it wear off if the pokémon be withdraw",
+   0.88
+  ],
+  [
+   "home.nx.zukan_comment_shiningpearl.ZKN_PEARL_092_000",
+   "it s a pokémon born from poison gas it defeat even the large foe by envelop they in gas",
+   "dp.616.92",
+   "a pokémon born from poison gas it defeat even the large foe by envelop they in gas",
+   0.94
+  ],
+  [
+   "swsh.wazainfo.WAZAINFO_420",
+   "the user flash freeze chunk of ice and hurl they at the target this move always go first",
+   "dp.587.420",
+   "the user flash freeze chunk of ice and hurl they this move always go first",
+   0.88
+  ],
+  [
+   "sm.common.35.372",
+   "if it be the opposite gender of the user the target become infatuate and less likely to attack",
+   "dp.343.372",
+   "if it be the opposite gender of the user the foe become infatuate and less likely to attack",
+   0.94
+  ],
+  [
+   "home.nx.ZA_iteminfo.ITEMINFO_035",
+   "a very bitter medicinal root it can be use to restore hp to a pokémon",
+   "swsh.iteminfo.ITEMINFO_034",
+   "a very bitter medicinal powder it can be use to restore hp to a single pokémon",
+   0.86
+  ],
+  [
+   "bank.51.125",
+   "the user club the target with a bone this may also make the target flinch",
+   "dp.587.125",
+   "the user club the foe with a bone it may also make the target flinch",
+   0.85
+  ],
+  [
+   "la.iteminfo.ITEMINFO_061",
+   "a item that sharply boost the special attack〈term〉 stat of a pokémon during a battle it wear off once the pokémon be withdraw",
+   "xy.common.99.58",
+   "a item that boost the defense stat of a pokémon during a battle it wear off once the pokémon be withdraw",
+   0.89
   ]
  ]
 }

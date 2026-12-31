@@ -1,15 +1,15 @@
 characteristic	group	word	units_of_group	log2_MH_ratio	chance	count_in_group_text	L1	everyday_level
 all	genderless	link	5	5.204	5.26e-06	22	cannot tell	common
-all	genderless	float	7	2.729	1.21e-04	21	cannot tell	core
+all	genderless	float	7	2.756	1.12e-04	21	cannot tell	core
 all	genderless	discover	5	3.115	3.48e-04	13	cannot tell	core
 all	genderless	outer	3	6.257	4.10e-04	4	cannot tell	common
 all	genderless	unknown	5	3.006	7.03e-04	8	cannot tell	core
 all	genderless	bizarre	3	5.663	8.10e-04	5	cannot tell	neither
 all	genderless	space	6	2.45	9.68e-04	15	cannot tell	core
-all	others	enemy	161	inf	1.90e-04	288	spread	core
+all	others	enemy	161	inf	2.20e-04	289	spread	core
 all but legendary	genderless	link	5	5.601	1.31e-05	22	cannot tell	common
 all but legendary	genderless	discover	5	4.025	1.31e-04	13	cannot tell	core
-all but legendary	genderless	float	7	2.852	2.48e-04	21	cannot tell	core
+all but legendary	genderless	float	7	2.972	1.70e-04	21	cannot tell	core
 all but legendary	genderless	space	6	3.039	3.24e-04	15	cannot tell	core
 all but legendary	genderless	outer	3	6.872	5.37e-04	4	cannot tell	common
-all but legendary	others	enemy	147	inf	3.56e-04	271	spread	core
+all but legendary	others	enemy	147	inf	3.56e-04	272	spread	core

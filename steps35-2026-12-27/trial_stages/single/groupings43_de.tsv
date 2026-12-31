@@ -1,44 +1,48 @@
 characteristic	group	word	units_of_group	log2_MH_ratio	chance	count_in_group_text	L1	everyday_level
-stages first, all	one stage	welt	30	2.645	6.77e-08	48	spread	core
-stages first, all	one stage	legendär	14	4.331	4.76e-06	47	spread	neither
-stages first, all	one stage	gewaltig	14	2.991	5.25e-05	16	cannot tell	common
+stages first, all	one stage	welt	29	2.578	1.48e-07	47	spread	core
+stages first, all	one stage	legendär	14	4.441	5.97e-06	47	spread	neither
+stages first, all	one stage	gewaltig	14	2.965	5.52e-05	16	cannot tell	common
 stages first, all	one stage	zeitschrift	20	inf	1.40e-04	20	cannot tell	common
-stages first, all	one stage	legende	16	2.834	2.37e-04	28	cannot tell	common
-stages first, all	one stage	macht	10	3.637	4.02e-04	11	cannot tell	core
-stages first, all	one stage	feder	9	3.231	5.15e-04	24	cannot tell	common
-stages first, all	one stage	form	25	1.346	7.41e-04	70	not spread	core
-stages first, all	one stage	hervor	7	3.601	9.73e-04	11	cannot tell	core
-stages first, all	two stages	gebiet	23	2.356	4.83e-05	38	spread	core
-stages first, all	two stages	entwickeln	25	1.667	7.44e-04	40	spread	core
-1v2 first, all	one stage	welt	30	2.497	4.49e-06	48	spread	core
-1v2 first, all	one stage	legendär	14	4.537	3.29e-05	47	spread	neither
-1v2 first, all	one stage	gewaltig	14	3.564	7.08e-05	16	cannot tell	common
+stages first, all	one stage	legende	16	2.802	2.88e-04	28	cannot tell	common
+stages first, all	one stage	macht	10	3.629	4.42e-04	11	cannot tell	core
+stages first, all	one stage	feder	9	3.254	6.24e-04	24	cannot tell	common
+stages first, all	one stage	form	25	1.329	8.21e-04	70	not spread	core
+stages first, all	two stages	gebiet	24	2.453	1.73e-05	39	spread	core
+stages first, all	two stages	entwickeln	25	1.677	6.57e-04	40	spread	core
+stages first, all	two stages	flüssigkeit	16	2.176	9.43e-04	39	spread	common
+1v2 first, all	one stage	welt	29	2.456	6.72e-06	47	spread	core
+1v2 first, all	one stage	legendär	14	4.635	3.75e-05	47	spread	neither
+1v2 first, all	one stage	gewaltig	14	3.51	7.69e-05	16	cannot tell	common
 1v2 first, all	one stage	zeitschrift	20	inf	1.93e-04	20	cannot tell	common
-1v2 first, all	two stages	entwicklung	16	3.418	3.33e-04	36	spread	common
-1v2 first, all	two stages	gebiet	23	2.8	6.15e-04	38	spread	core
-1v2 first, all	two stages	entwickeln	25	2.292	7.99e-04	40	spread	core
-1v3 first, all	one stage	welt	30	2.801	3.77e-05	48	spread	core
-1v3 first, all	three stages	klein	32	1.32	9.06e-04	68	spread	core
+1v2 first, all	two stages	gebiet	24	2.862	3.09e-04	39	spread	core
+1v2 first, all	two stages	entwicklung	16	3.465	3.34e-04	36	spread	common
+1v2 first, all	two stages	entwickeln	25	2.3	6.69e-04	40	spread	core
+1v2 first, all	two stages	wachsen	33	1.761	9.42e-04	80	spread	core
+1v2 first, all	two stages	ergreifen	12	inf	9.71e-04	16	cannot tell	common
+1v3 first, all	one stage	welt	29	2.758	5.62e-05	47	spread	core
+1v3 first, all	three stages	klein	32	1.341	8.10e-04	68	spread	core
 2v3 first, all	two stages	beute	61	1.218	5.06e-04	172	spread	common
-stages last, all	one stage	legendär	14	4.338	1.25e-05	47	spread	neither
+stages last, all	one stage	legendär	14	4.267	1.49e-05	47	spread	neither
 stages last, all	one stage	zeitschrift	20	inf	6.12e-05	20	cannot tell	common
-stages last, all	one stage	welt	30	1.628	9.90e-05	48	spread	core
-stages last, all	two stages	jagen	26	1.973	2.30e-04	43	spread	common
-stages last, all	two stages	giftig	21	2.015	8.16e-04	40	spread	common
-1v2 last, all	one stage	legendär	14	3.706	1.94e-04	47	spread	neither
-1v2 last, all	one stage	welt	30	1.871	2.14e-04	48	spread	core
+stages last, all	one stage	welt	29	1.603	1.41e-04	47	spread	core
+stages last, all	one stage	gewiss	11	inf	8.74e-04	12	cannot tell	core
+stages last, all	two stages	jagen	26	1.977	2.36e-04	43	spread	common
+stages last, all	two stages	giftig	21	2.034	6.45e-04	40	spread	common
 1v2 last, all	one stage	zeitschrift	20	inf	2.20e-04	20	cannot tell	common
-1v2 last, all	two stages	beute	76	1.166	3.10e-05	273	spread	common
-1v2 last, all	two stages	giftig	21	3.935	1.72e-04	40	spread	common
-1v2 last, all	two stages	brutal	17	3.719	5.28e-04	24	cannot tell	common
-1v2 last, all	two stages	hart	40	1.583	5.43e-04	88	spread	core
-1v3 last, all	one stage	legendär	14	inf	4.61e-04	47	spread	neither
-1v3 last, all	three stages	entwickeln	18	2.712	7.29e-05	28	cannot tell	core
-1v3 last, all	three stages	schießen	14	3.205	1.21e-04	26	cannot tell	core
-1v3 last, all	three stages	arm	18	2.331	5.43e-04	64	spread	core
-2v3 last, all	two stages	jagen	26	2.78	4.38e-04	43	spread	common
-stages first, ordinary	two stages	gebiet	23	2.012	4.65e-04	38	spread	core
-2v3 first, ordinary	two stages	beute	61	1.243	3.39e-04	172	spread	common
-stages last, ordinary	two stages	jagen	26	2.278	1.19e-04	43	spread	common
-1v3 last, ordinary	three stages	arm	18	3.078	8.81e-04	64	spread	core
-2v3 last, ordinary	two stages	jagen	26	2.84	3.95e-04	43	spread	common
+1v2 last, all	one stage	legendär	14	3.633	2.52e-04	47	spread	neither
+1v2 last, all	one stage	welt	29	1.782	4.07e-04	47	spread	core
+1v2 last, all	two stages	beute	76	1.163	3.22e-05	273	spread	common
+1v2 last, all	two stages	giftig	21	3.921	1.94e-04	40	spread	common
+1v2 last, all	two stages	brutal	17	3.709	5.78e-04	24	cannot tell	common
+1v2 last, all	two stages	hart	40	1.569	6.25e-04	88	spread	core
+1v3 last, all	one stage	legendär	14	inf	7.57e-04	47	spread	neither
+1v3 last, all	three stages	entwickeln	18	2.707	7.76e-05	28	cannot tell	core
+1v3 last, all	three stages	schießen	14	3.205	1.17e-04	26	cannot tell	core
+1v3 last, all	three stages	arm	18	2.308	5.55e-04	64	spread	core
+2v3 last, all	two stages	jagen	26	2.775	4.57e-04	43	spread	common
+stages first, ordinary	one stage	hieb	5	inf	9.32e-04	6	cannot tell	neither
+stages first, ordinary	three stages	spucken	7	4.336	9.95e-04	12	cannot tell	neither
+stages first, ordinary	two stages	gebiet	24	2.082	2.28e-04	39	spread	core
+2v3 first, ordinary	two stages	beute	61	1.235	3.37e-04	172	spread	common
+stages last, ordinary	two stages	jagen	26	2.279	1.03e-04	43	spread	common
+2v3 last, ordinary	two stages	jagen	26	2.835	4.15e-04	43	spread	common

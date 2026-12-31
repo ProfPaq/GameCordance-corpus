@@ -2,9 +2,9 @@
 
 This branch holds data only. It is the output of step 1 of the GameCordance method (`drafts/proposed-method.md` in the project: clean the text and align the languages), run once on the whole of PokéCorpus so that later steps start from these tables and do not tokenize, correct or align the game text again. It is not meant to be merged into `main`.
 
-It replaces the first build (branch `pokecorpus-base-data`, `build-2026-12-26/`), which counted many spellings and forms of one word apart. What the second build puts right is in the scripts' `README.md`, "Words written in more than one way". The tables were written again on the evening of 12-27, after a last round of corrections (spellings of two words told apart by the line, abbreviations with full stops, °C, printed sounds); the earlier state is in this branch's history. On 12-28 a few word forms were corrected (French *sucrée, sucrés* under *sucré* and *rusés* under *rusé*; German *verdächtigen* under *verdächtig*, *verbündeten* under *verbündeter*), and function words that are ordinary words in some lines got a form of their own there (*mine/noun*, *will/noun*, *like/verb*, French *son/noun*, German *gen/noun*).
+It replaces the first build (branch `pokecorpus-base-data`, `build-2026-12-26/`), which counted many spellings and forms of one word apart. What the second build puts right is in the scripts' `README.md`, "Words written in more than one way". The tables were written again on the evening of 12-27, after a last round of corrections (spellings of two words told apart by the line, abbreviations with full stops, °C, printed sounds); the earlier state is in this branch's history. On 12-28 a few word forms were corrected (French *sucrée, sucrés* under *sucré* and *rusés* under *rusé*; German *verdächtigen* under *verdächtig*, *verbündeten* under *verbündeter*), and function words that are ordinary words in some lines got a form of their own there (*mine/noun*, *will/noun*, *like/verb*, French *son/noun*, German *gen/noun*). On 12-31 the kinds of text were corrected (21,641 lines; see `kinds.tsv.gz` below), the numbers of three moves, and a few word forms (short forms such as BTL and *résist.*, four Japanese misreadings).
 
-- Scripts: branch `pokecorpus-base`, folder `tools/pokecorpus_base/` (tables: commit `f4db7e9`; steps 3-5: commit `30c5cd7`). Its `README.md` sets out every rule and where it comes from.
+- Scripts: branch `pokecorpus-base`, folder `tools/pokecorpus_base/` (commit `3bf8054`). Its `README.md` sets out every rule and where it comes from.
 - Built 2026-12-26 to 12-27 from PokéCorpus (abcboy101/poke-corpus) commit `454bdc303e0b10f24035c36fe6b489b53b1f8513` (37 games, 1,180,628 messages) and PokeAPI commit `b5b860c21d16c158c53cf5a26bc576fac17ea1e9`.
 - To fetch this branch alone: `git clone --branch pokecorpus-base-data-2 --single-branch https://github.com/ProfPaq/GameCordance-corpus.git`.
 
@@ -49,7 +49,7 @@ Text is UTF-8, tab-separated, without quoting; a tab or line break inside a fiel
 
 **corrections.tsv.gz**: `game`, `uid`, `lang`, `i`, `raw`, `form`, `fix`.
 
-**kinds.tsv.gz** (`tools/pokecorpus_base/kinds.py`): `uid`, `game`, `kind` (`dex`, `move`, `item`, `ability`, `dialogue`, `description`, `names`, `system`, `battle`; empty for messages with no text), `story_lore` (1 for the kinds rulebook 5.9a counts as story and lore: Pokédex, item, dialogue, description). The kinds are made by Claude: known lines, file names, a line classifier trained on the files named, and some files read by hand; of 1,598 text units held out of training, 1,547 (96.8 %) got the right kind.
+**kinds.tsv.gz** (`tools/pokecorpus_base/kinds.py`): `uid`, `game`, `kind` (`dex`, `move`, `item`, `ability`, `dialogue`, `description`, `names`, `system`, `battle`; empty for messages with no text), `story_lore` (1 for the kinds rulebook 5.9a counts as story and lore: Pokédex, item, dialogue, description). The kinds are made by Claude: lists of the lines whose Pokémon, move or item the games themselves give, lines that repeat one of these with at least 80 % of their words, file names, a line classifier trained on the files named (its decisions are kept in the scripts' `inputs/unit_kinds.tsv`), and some files read by hand; of 1,598 text units held out of training, 1,547 (96.8 %) got the right kind. Known gap: 6,569 sentences of five words or more stand in files taken as lists of names; most are system text, some are story text.
 
 ## Counting from the tables
 
@@ -65,13 +65,13 @@ Text is UTF-8, tab-separated, without quoting; a tab or line break inside a fiel
 |---|---|
 | messages | 1,180,628 |
 | tokens ja | 7,655,549 |
-| corrections ja | 356,587 |
+| corrections ja | 358,811 |
 | tokens en | 7,708,093 |
-| corrections en | 189,217 |
+| corrections en | 190,303 |
 | tokens fr | 7,589,348 |
-| corrections fr | 757,670 |
+| corrections fr | 757,842 |
 | tokens de | 6,997,688 |
-| corrections de | 204,830 |
+| corrections de | 208,397 |
 | aligned ja-en | 815,792 |
 | aligned ja-fr | 818,602 |
 | aligned ja-de | 818,651 |

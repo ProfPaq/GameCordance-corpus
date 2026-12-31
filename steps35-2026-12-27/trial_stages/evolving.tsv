@@ -1,6 +1,7 @@
 stages_of_line	position	species	national_number	waits_or_prepares	ordinary	message
 3	2	Metapod	11	yes	yes	b2w2.common.442.11
 3	2	Metapod	11	yes	yes	b2w2.common.443.11
+3	2	Metapod	11	yes	yes	b2w2.common.444.11
 3	2	Metapod	11	yes	yes	bank.57.11
 3	2	Metapod	11	yes	yes	bank.59.11
 3	2	Metapod	11	yes	yes	bank.62.11
@@ -9,6 +10,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Metapod	11	yes	yes	bdsp.dp_pokedex_pearl.DP_pokedex_pearl_011
 3	2	Metapod	11	yes	yes	bw.common.235.11
 3	2	Metapod	11	yes	yes	bw.common.236.11
+3	2	Metapod	11	yes	yes	bw.common.237.11
 3	2	Metapod	11	yes	yes	c.dex_entries.MetapodPokedexEntry
 3	2	Metapod	11	yes	yes	dp.615.11
 3	2	Metapod	11	yes	yes	dp.616.11
@@ -17,6 +19,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Metapod	11	yes	yes	gs.dex_entries_silver.MetapodPokedexEntry
 3	2	Metapod	11	yes	yes	hgss.803.11
 3	2	Metapod	11	yes	yes	hgss.804.11
+3	2	Metapod	11	yes	yes	hgss.805.11
 3	2	Metapod	11	yes	yes	hgss.811.11
 3	2	Metapod	11	yes	yes	home.nx.zukan_comment_alpha.ZKN_ALPHA_011_000
 3	2	Metapod	11	yes	yes	home.nx.zukan_comment_brilliantdiamond.ZKN_DIAMOND_011_000
@@ -29,6 +32,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Metapod	11	yes	yes	oras.common.7.11
 3	2	Metapod	11	yes	yes	pt.698.11
 3	2	Metapod	11	yes	yes	pt.699.11
+3	2	Metapod	11	yes	yes	pt.700.11
 3	2	Metapod	11	yes	yes	pt.706.11
 3	2	Metapod	11	yes	yes	ranch.zkn_comment_diamond.12
 3	2	Metapod	11	yes	yes	ranch.zkn_comment_pearl.12
@@ -45,6 +49,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Metapod	11	yes	yes	xy.common.7.11
 3	2	Kakuna	14	yes	yes	b2w2.common.442.14
 3	2	Kakuna	14	yes	yes	b2w2.common.443.14
+3	2	Kakuna	14	yes	yes	b2w2.common.444.14
 3	2	Kakuna	14	yes	yes	bank.57.14
 3	2	Kakuna	14	yes	yes	bank.59.14
 3	2	Kakuna	14	yes	yes	bank.64.14
@@ -52,10 +57,12 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Kakuna	14	yes	yes	bdsp.dp_pokedex_pearl.DP_pokedex_pearl_014
 3	2	Kakuna	14	yes	yes	bw.common.235.14
 3	2	Kakuna	14	yes	yes	bw.common.236.14
+3	2	Kakuna	14	yes	yes	bw.common.237.14
 3	2	Kakuna	14	yes	yes	c.dex_entries.KakunaPokedexEntry
 3	2	Kakuna	14	yes	yes	dp.615.14
 3	2	Kakuna	14	yes	yes	dp.616.14
 3	2	Kakuna	14	yes	yes	e.common.pokedex_text.gKakunaPokedexText
+3	2	Kakuna	14	yes	yes	hgss.805.14
 3	2	Kakuna	14	yes	yes	hgss.811.14
 3	2	Kakuna	14	yes	yes	home.nx.zukan_comment_alpha.ZKN_ALPHA_014_000
 3	2	Kakuna	14	yes	yes	home.nx.zukan_comment_brilliantdiamond.ZKN_DIAMOND_014_000
@@ -66,6 +73,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Kakuna	14	yes	yes	oras.common.7.14
 3	2	Kakuna	14	yes	yes	pt.698.14
 3	2	Kakuna	14	yes	yes	pt.699.14
+3	2	Kakuna	14	yes	yes	pt.700.14
 3	2	Kakuna	14	yes	yes	pt.706.14
 3	2	Kakuna	14	yes	yes	ranch.zkn_comment_diamond.15
 3	2	Kakuna	14	yes	yes	ranch.zkn_comment_pearl.15
@@ -112,17 +120,21 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Magneton	82		yes	la.zukan_comment_A.ZKN_COMMENT_A_082_000
 2	2	Dodrio	85		yes	b2w2.common.442.85
 2	2	Dodrio	85		yes	b2w2.common.443.85
+2	2	Dodrio	85		yes	b2w2.common.444.85
 2	2	Dodrio	85		yes	bdsp.dp_pokedex_diamond.DP_pokedex_diamond_085
 2	2	Dodrio	85		yes	bdsp.dp_pokedex_pearl.DP_pokedex_pearl_085
 2	2	Dodrio	85		yes	bw.common.235.85
 2	2	Dodrio	85		yes	bw.common.236.85
+2	2	Dodrio	85		yes	bw.common.237.85
 2	2	Dodrio	85		yes	dp.615.85
 2	2	Dodrio	85		yes	dp.616.85
+2	2	Dodrio	85		yes	hgss.805.85
 2	2	Dodrio	85		yes	hgss.811.85
 2	2	Dodrio	85		yes	home.nx.zukan_comment_brilliantdiamond.ZKN_DIAMOND_085_000
 2	2	Dodrio	85		yes	home.nx.zukan_comment_shiningpearl.ZKN_PEARL_085_000
 2	2	Dodrio	85		yes	pt.698.85
 2	2	Dodrio	85		yes	pt.699.85
+2	2	Dodrio	85		yes	pt.700.85
 2	2	Dodrio	85		yes	pt.706.85
 2	2	Dodrio	85		yes	ranch.zkn_comment_diamond.86
 2	2	Dodrio	85		yes	ranch.zkn_comment_pearl.86
@@ -240,12 +252,14 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 2	2	Vaporeon	134		yes	bdsp.dp_pokedex_pearl.DP_pokedex_pearl_134
 2	2	Vaporeon	134		yes	dp.615.134
 2	2	Vaporeon	134		yes	dp.616.134
+2	2	Vaporeon	134		yes	hgss.805.134
 2	2	Vaporeon	134		yes	home.nx.zukan_comment_brilliantdiamond.ZKN_DIAMOND_134_000
 2	2	Vaporeon	134		yes	home.nx.zukan_comment_shiningpearl.ZKN_PEARL_134_000
 2	2	Vaporeon	134		yes	home.nx.zukan_comment_y.ZKN_Y_134_000
 2	2	Vaporeon	134		yes	home.nx.zukan_comment_za.ZKN_ZA_0134_000
 2	2	Vaporeon	134		yes	pt.698.134
 2	2	Vaporeon	134		yes	pt.699.134
+2	2	Vaporeon	134		yes	pt.700.134
 2	2	Vaporeon	134		yes	ranch.zkn_comment_diamond.135
 2	2	Vaporeon	134		yes	ranch.zkn_comment_pearl.135
 2	2	Vaporeon	134		yes	xy.common.6.134
@@ -337,6 +351,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	1	Wurmple	265		yes	la.zukan_comment_A.ZKN_COMMENT_A_265_000
 3	2	Silcoon	266	yes	yes	b2w2.common.442.266
 3	2	Silcoon	266	yes	yes	b2w2.common.443.266
+3	2	Silcoon	266	yes	yes	b2w2.common.444.266
 3	2	Silcoon	266	yes	yes	bank.57.266
 3	2	Silcoon	266	yes	yes	bank.59.266
 3	2	Silcoon	266	yes	yes	bank.63.266
@@ -345,6 +360,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Silcoon	266	yes	yes	bdsp.dp_pokedex_pearl.DP_pokedex_pearl_266
 3	2	Silcoon	266	yes	yes	bw.common.235.266
 3	2	Silcoon	266	yes	yes	bw.common.236.266
+3	2	Silcoon	266	yes	yes	bw.common.237.266
 3	2	Silcoon	266	yes	yes	dp.615.266
 3	2	Silcoon	266	yes	yes	dp.616.266
 3	2	Silcoon	266	yes	yes	e.common.pokedex_text.gSilcoonPokedexText
@@ -352,6 +368,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Silcoon	266	yes	yes	frlg.common.pokedex_text_lg.gSilcoonPokedexText
 3	2	Silcoon	266	yes	yes	hgss.803.266
 3	2	Silcoon	266	yes	yes	hgss.804.266
+3	2	Silcoon	266	yes	yes	hgss.805.266
 3	2	Silcoon	266	yes	yes	hgss.811.266
 3	2	Silcoon	266	yes	yes	home.nx.zukan_comment_alpha.ZKN_ALPHA_266_000
 3	2	Silcoon	266	yes	yes	home.nx.zukan_comment_arceus.ZKN_ARCEUS_266_000
@@ -367,6 +384,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Silcoon	266	yes	yes	oras.common.7.266
 3	2	Silcoon	266	yes	yes	pt.698.266
 3	2	Silcoon	266	yes	yes	pt.699.266
+3	2	Silcoon	266	yes	yes	pt.700.266
 3	2	Silcoon	266	yes	yes	pt.706.266
 3	2	Silcoon	266	yes	yes	ranch.zkn_comment_diamond.267
 3	2	Silcoon	266	yes	yes	ranch.zkn_comment_pearl.267
@@ -379,6 +397,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Silcoon	266	yes	yes	xy.common.7.266
 3	2	Cascoon	268	yes	yes	b2w2.common.442.268
 3	2	Cascoon	268	yes	yes	b2w2.common.443.268
+3	2	Cascoon	268	yes	yes	b2w2.common.444.268
 3	2	Cascoon	268	yes	yes	bank.57.268
 3	2	Cascoon	268	yes	yes	bank.59.268
 3	2	Cascoon	268	yes	yes	bank.63.268
@@ -386,11 +405,13 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Cascoon	268	yes	yes	bdsp.dp_pokedex_diamond.DP_pokedex_diamond_268
 3	2	Cascoon	268	yes	yes	bw.common.235.268
 3	2	Cascoon	268	yes	yes	bw.common.236.268
+3	2	Cascoon	268	yes	yes	bw.common.237.268
 3	2	Cascoon	268	yes	yes	dp.615.268
 3	2	Cascoon	268	yes	yes	frlg.common.pokedex_text_fr.gCascoonPokedexText
 3	2	Cascoon	268	yes	yes	frlg.common.pokedex_text_lg.gCascoonPokedexText
 3	2	Cascoon	268	yes	yes	hgss.803.268
 3	2	Cascoon	268	yes	yes	hgss.804.268
+3	2	Cascoon	268	yes	yes	hgss.805.268
 3	2	Cascoon	268	yes	yes	hgss.811.268
 3	2	Cascoon	268	yes	yes	home.nx.zukan_comment_alpha.ZKN_ALPHA_268_000
 3	2	Cascoon	268	yes	yes	home.nx.zukan_comment_brilliantdiamond.ZKN_DIAMOND_268_000
@@ -402,6 +423,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Cascoon	268	yes	yes	oras.common.6.268
 3	2	Cascoon	268	yes	yes	oras.common.7.268
 3	2	Cascoon	268	yes	yes	pt.698.268
+3	2	Cascoon	268	yes	yes	pt.700.268
 3	2	Cascoon	268	yes	yes	pt.706.268
 3	2	Cascoon	268	yes	yes	ranch.zkn_comment_diamond.269
 3	2	Cascoon	268	yes	yes	ranch.zkn_comment_platinum.269
@@ -447,18 +469,22 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	1	Aron	304		yes	za.zukan_comment_A.ZKN_COMMENT_A_304_000
 2	2	Armaldo	348		yes	b2w2.common.442.348
 2	2	Armaldo	348		yes	b2w2.common.443.348
+2	2	Armaldo	348		yes	b2w2.common.444.348
 2	2	Armaldo	348		yes	bdsp.dp_pokedex_diamond.DP_pokedex_diamond_348
 2	2	Armaldo	348		yes	bdsp.dp_pokedex_pearl.DP_pokedex_pearl_348
 2	2	Armaldo	348		yes	bw.common.235.348
 2	2	Armaldo	348		yes	bw.common.236.348
+2	2	Armaldo	348		yes	bw.common.237.348
 2	2	Armaldo	348		yes	dp.615.348
 2	2	Armaldo	348		yes	dp.616.348
+2	2	Armaldo	348		yes	hgss.805.348
 2	2	Armaldo	348		yes	hgss.811.348
 2	2	Armaldo	348		yes	home.nx.zukan_comment_brilliantdiamond.ZKN_DIAMOND_348_000
 2	2	Armaldo	348		yes	home.nx.zukan_comment_shiningpearl.ZKN_PEARL_348_000
 2	2	Armaldo	348		yes	home.nx.zukan_comment_sword.ZKN_SWORD_348_000
 2	2	Armaldo	348		yes	pt.698.348
 2	2	Armaldo	348		yes	pt.699.348
+2	2	Armaldo	348		yes	pt.700.348
 2	2	Armaldo	348		yes	pt.706.348
 2	2	Armaldo	348		yes	ranch.zkn_comment_diamond.349
 2	2	Armaldo	348		yes	ranch.zkn_comment_pearl.349
@@ -480,6 +506,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	1	Bagon	371		yes	usum.common.125.371
 3	2	Shelgon	372	yes	yes	b2w2.common.442.372
 3	2	Shelgon	372	yes	yes	b2w2.common.443.372
+3	2	Shelgon	372	yes	yes	b2w2.common.444.372
 3	2	Shelgon	372	yes	yes	bank.57.372
 3	2	Shelgon	372	yes	yes	bank.60.372
 3	2	Shelgon	372	yes	yes	bank.63.372
@@ -487,11 +514,13 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Shelgon	372	yes	yes	bdsp.dp_pokedex_pearl.DP_pokedex_pearl_372
 3	2	Shelgon	372	yes	yes	bw.common.235.372
 3	2	Shelgon	372	yes	yes	bw.common.236.372
+3	2	Shelgon	372	yes	yes	bw.common.237.372
 3	2	Shelgon	372	yes	yes	dp.615.372
 3	2	Shelgon	372	yes	yes	dp.616.372
 3	2	Shelgon	372	yes	yes	e.common.pokedex_text.gShelgonPokedexText
 3	2	Shelgon	372	yes	yes	hgss.803.372
 3	2	Shelgon	372	yes	yes	hgss.804.372
+3	2	Shelgon	372	yes	yes	hgss.805.372
 3	2	Shelgon	372	yes	yes	hgss.811.372
 3	2	Shelgon	372	yes	yes	home.nx.zukan_comment_alpha.ZKN_ALPHA_372_000
 3	2	Shelgon	372	yes	yes	home.nx.zukan_comment_brilliantdiamond.ZKN_DIAMOND_372_000
@@ -505,6 +534,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	2	Shelgon	372	yes	yes	oras.common.6.372
 3	2	Shelgon	372	yes	yes	pt.698.372
 3	2	Shelgon	372	yes	yes	pt.699.372
+3	2	Shelgon	372	yes	yes	pt.700.372
 3	2	Shelgon	372	yes	yes	pt.706.372
 3	2	Shelgon	372	yes	yes	ranch.zkn_comment_diamond.373
 3	2	Shelgon	372	yes	yes	ranch.zkn_comment_pearl.373
@@ -545,6 +575,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 2	2	Wormadam	413		yes	b2w2.common.443.413
 2	2	Wormadam	413		yes	b2w2.common.443.686
 2	2	Wormadam	413		yes	b2w2.common.443.687
+2	2	Wormadam	413		yes	b2w2.common.444.413
 2	2	Wormadam	413		yes	bank.57.413
 2	2	Wormadam	413		yes	bank.59.413
 2	2	Wormadam	413		yes	bank.63.413
@@ -553,10 +584,12 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 2	2	Wormadam	413		yes	bdsp.dp_pokedex_pearl.DP_pokedex_pearl_413
 2	2	Wormadam	413		yes	bw.common.235.413
 2	2	Wormadam	413		yes	bw.common.236.413
+2	2	Wormadam	413		yes	bw.common.237.413
 2	2	Wormadam	413		yes	dp.615.413
 2	2	Wormadam	413		yes	dp.616.413
 2	2	Wormadam	413		yes	hgss.803.413
 2	2	Wormadam	413		yes	hgss.804.413
+2	2	Wormadam	413		yes	hgss.805.413
 2	2	Wormadam	413		yes	hgss.811.413
 2	2	Wormadam	413		yes	home.nx.zukan_comment_alpha.ZKN_ALPHA_413_000
 2	2	Wormadam	413		yes	home.nx.zukan_comment_alpha.ZKN_ALPHA_413_001
@@ -582,6 +615,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 2	2	Wormadam	413		yes	oras.common.7.413
 2	2	Wormadam	413		yes	pt.698.413
 2	2	Wormadam	413		yes	pt.699.413
+2	2	Wormadam	413		yes	pt.700.413
 2	2	Wormadam	413		yes	pt.706.413
 2	2	Wormadam	413		yes	ranch.zkn_comment_diamond.414
 2	2	Wormadam	413		yes	ranch.zkn_comment_pearl.414
@@ -601,6 +635,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 2	1	Cherubi	420	yes	yes	dp.616.420
 2	1	Cherubi	420	yes	yes	hgss.803.420
 2	1	Cherubi	420	yes	yes	hgss.804.420
+2	1	Cherubi	420	yes	yes	hgss.805.420
 2	1	Cherubi	420	yes	yes	home.nx.zukan_comment_alpha.ZKN_ALPHA_420_000
 2	1	Cherubi	420	yes	yes	home.nx.zukan_comment_arceus.ZKN_ARCEUS_420_000
 2	1	Cherubi	420	yes	yes	home.nx.zukan_comment_brilliantdiamond.ZKN_DIAMOND_420_000
@@ -613,6 +648,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 2	1	Cherubi	420	yes	yes	oras.common.7.420
 2	1	Cherubi	420	yes	yes	pt.698.420
 2	1	Cherubi	420	yes	yes	pt.699.420
+2	1	Cherubi	420	yes	yes	pt.700.420
 2	1	Cherubi	420	yes	yes	ranch.zkn_comment_diamond.421
 2	1	Cherubi	420	yes	yes	ranch.zkn_comment_pearl.421
 2	1	Cherubi	420	yes	yes	xy.common.6.420
@@ -620,8 +656,10 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 2	1	Riolu	447	yes	yes	sleep.MD_pokedex_data.md_pokedex_data_desc_447
 2	1	Mantyke	458		yes	home.nx.zukan_comment_arceus.ZKN_ARCEUS_458_000
 2	1	Mantyke	458		yes	la.zukan_comment_A.ZKN_COMMENT_A_458_000
+2	2	Weavile	461		yes	b2w2.common.444.461
 2	2	Weavile	461		yes	bw.common.235.461
 2	2	Weavile	461		yes	bw.common.236.461
+2	2	Weavile	461		yes	bw.common.237.461
 2	2	Weavile	461		yes	hgss.811.461
 2	2	Weavile	461		yes	home.nx.zukan_comment_arceus.ZKN_ARCEUS_461_000
 2	2	Weavile	461		yes	home.nx.zukan_comment_scarlet.ZKN_SCARLET_0461_000
@@ -630,16 +668,19 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 2	2	Weavile	461		yes	ranch.zkn_comment_platinum.462
 2	2	Weavile	461		yes	sv.zukan_comment_A.ZKN_COMMENT_A_461_000
 2	2	Weavile	461		yes	tcgp.Master.FLAVOR_632
+3	3	Magnezone	462		yes	b2w2.common.444.462
 3	3	Magnezone	462		yes	bank.57.462
 3	3	Magnezone	462		yes	bank.64.462
 3	3	Magnezone	462		yes	bdsp.dp_pokedex_diamond.DP_pokedex_diamond_462
 3	3	Magnezone	462		yes	bdsp.dp_pokedex_pearl.DP_pokedex_pearl_462
 3	3	Magnezone	462		yes	bw.common.235.462
 3	3	Magnezone	462		yes	bw.common.236.462
+3	3	Magnezone	462		yes	bw.common.237.462
 3	3	Magnezone	462		yes	dp.615.462
 3	3	Magnezone	462		yes	dp.616.462
 3	3	Magnezone	462		yes	hgss.803.462
 3	3	Magnezone	462		yes	hgss.804.462
+3	3	Magnezone	462		yes	hgss.805.462
 3	3	Magnezone	462		yes	hgss.811.462
 3	3	Magnezone	462		yes	home.nx.zukan_comment_alpha.ZKN_ALPHA_462_000
 3	3	Magnezone	462		yes	home.nx.zukan_comment_arceus.ZKN_ARCEUS_462_000
@@ -652,6 +693,7 @@ stages_of_line	position	species	national_number	waits_or_prepares	ordinary	messa
 3	3	Magnezone	462		yes	oras.common.6.462
 3	3	Magnezone	462		yes	pt.698.462
 3	3	Magnezone	462		yes	pt.699.462
+3	3	Magnezone	462		yes	pt.700.462
 3	3	Magnezone	462		yes	pt.706.462
 3	3	Magnezone	462		yes	ranch.zkn_comment_diamond.463
 3	3	Magnezone	462		yes	ranch.zkn_comment_pearl.463

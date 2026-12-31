@@ -1,45 +1,47 @@
 characteristic	group	word	units_of_group	log2_MH_ratio	chance	count_in_group_text	L1	everyday_level
-stages, all	one stage	姿	71	1.251	3.54e-06	181	spread	core
-stages, all	one stage	能力	20	3.074	2.66e-04	28	cannot tell	common
-stages, all	one stage	伝説	21	4.5	7.78e-04	54	spread	common
-stages, all	three stages	飛行	11	3.825	6.85e-04	16	cannot tell	common
-stages, all	two stages	毒液	10	inf	1.88e-05	20	cannot tell	absent
-1v2, all	one stage	姿	71	1.093	4.66e-05	181	spread	core
-1v2, all	one stage	能力	20	3.364	1.78e-04	28	cannot tell	common
-1v2, all	two stages	進化	43	inf	7.78e-05	92	spread	common
-1v2, all	two stages	食べる	78	1.597	1.56e-04	167	spread	core
-1v2, all	two stages	頭	64	1.361	7.06e-04	195	spread	core
-2v3, all	three stages	飛行	11	7.57	2.74e-04	16	cannot tell	common
-2v3, all	three stages	擦り合わせる	6	inf	3.92e-04	6	cannot tell	neither
-2v3, all	three stages	焼く	12	3.402	4.38e-04	17	cannot tell	common
-2v3, all	three stages	叩きのめす	10	3.851	5.08e-04	14	cannot tell	cannot tell
-2v3, all	two stages	アローラ	30	1.862	2.06e-04	46	not spread	absent
-2v3, all	two stages	地方	30	1.694	8.35e-04	35	not spread	core
-stages, set aside	one stage	姿	65	1.218	4.11e-06	174	spread	core
-stages, set aside	one stage	能力	20	3.109	1.19e-04	28	cannot tell	common
-stages, set aside	one stage	伝説	21	4.16	7.49e-04	54	spread	common
-stages, set aside	three stages	飛行	11	3.677	8.81e-04	16	cannot tell	common
-stages, set aside	two stages	毒液	9	inf	6.38e-04	17	cannot tell	absent
-1v2, set aside	one stage	姿	65	1.051	4.58e-05	174	spread	core
-1v2, set aside	one stage	能力	20	3.344	1.65e-04	28	cannot tell	common
-1v2, set aside	two stages	食べる	78	1.807	3.66e-05	167	spread	core
-1v2, set aside	two stages	進化	43	inf	9.99e-05	92	spread	common
+stages, all	one stage	姿	71	1.221	6.74e-06	181	spread	core
+stages, all	one stage	能力	20	2.972	3.00e-04	28	cannot tell	common
+stages, all	one stage	伝説	21	4.174	9.65e-04	54	spread	common
+stages, all	three stages	飛行	11	3.768	7.97e-04	16	cannot tell	common
+stages, all	two stages	毒液	10	inf	1.59e-05	20	cannot tell	absent
+1v2, all	one stage	姿	71	1.097	3.62e-05	181	spread	core
+1v2, all	one stage	能力	20	3.377	1.68e-04	28	cannot tell	common
+1v2, all	two stages	進化	43	inf	2.91e-05	92	spread	common
+1v2, all	two stages	食べる	78	1.583	2.02e-04	168	spread	core
+1v2, all	two stages	頭	64	1.395	5.10e-04	195	spread	core
+2v3, all	three stages	飛行	11	7.651	1.19e-04	16	cannot tell	common
+2v3, all	three stages	擦り合わせる	6	inf	3.38e-04	6	cannot tell	neither
+2v3, all	three stages	焼く	12	3.421	3.77e-04	17	cannot tell	common
+2v3, all	three stages	叩きのめす	10	3.651	7.01e-04	14	cannot tell	cannot tell
+2v3, all	two stages	アローラ	30	1.862	1.81e-04	46	not spread	absent
+2v3, all	two stages	地方	30	1.7	7.53e-04	35	not spread	core
+stages, set aside	one stage	姿	65	1.219	4.32e-06	174	spread	core
+stages, set aside	one stage	能力	20	3.112	7.67e-05	28	cannot tell	common
+stages, set aside	one stage	伝説	21	4.027	8.08e-04	54	spread	common
+stages, set aside	three stages	飛行	11	3.74	8.24e-04	16	cannot tell	common
+stages, set aside	two stages	毒液	9	inf	4.84e-04	17	cannot tell	absent
+1v2, set aside	one stage	姿	65	1.03	5.61e-05	174	spread	core
+1v2, set aside	one stage	能力	20	3.289	1.27e-04	28	cannot tell	common
+1v2, set aside	two stages	食べる	78	1.773	5.10e-05	168	spread	core
+1v2, set aside	two stages	進化	43	inf	8.37e-05	92	spread	common
 1v3, set aside	three stages	進化	29	inf	7.02e-04	83	spread	common
 1v3, set aside	three stages	周囲	13	inf	9.31e-04	15	cannot tell	core
-2v3, set aside	three stages	飛行	11	7.654	1.16e-04	16	cannot tell	common
-2v3, set aside	three stages	擦り合わせる	6	inf	3.92e-04	6	cannot tell	neither
-2v3, set aside	three stages	焼く	12	3.361	4.68e-04	17	cannot tell	common
-2v3, set aside	three stages	穏やか	20	1.746	5.89e-04	22	cannot tell	common
-2v3, set aside	three stages	叩きのめす	10	3.745	6.40e-04	14	cannot tell	cannot tell
-2v3, set aside	two stages	アローラ	30	2.126	4.25e-05	46	not spread	absent
+2v3, set aside	three stages	飛行	11	7.654	1.26e-04	16	cannot tell	common
+2v3, set aside	three stages	擦り合わせる	6	inf	3.34e-04	6	cannot tell	neither
+2v3, set aside	three stages	焼く	12	3.381	3.98e-04	17	cannot tell	common
+2v3, set aside	three stages	穏やか	20	1.716	6.42e-04	22	cannot tell	common
+2v3, set aside	three stages	叩きのめす	10	3.557	8.56e-04	14	cannot tell	cannot tell
+2v3, set aside	two stages	アローラ	30	2.1	5.61e-05	46	not spread	absent
 2v3, set aside	two stages	地方	30	1.734	6.83e-04	35	not spread	core
-stages, ordinary	three stages	飛行	11	4.398	3.11e-04	16	cannot tell	common
-stages, ordinary	three stages	気持ち	31	1.349	7.88e-04	55	spread	core
-stages, ordinary	three stages	穏やか	20	1.591	9.72e-04	22	cannot tell	common
-1v3, ordinary	one stage	アローラ	7	4.772	7.98e-04	10	cannot tell	absent
-2v3, ordinary	three stages	飛行	11	7.648	1.29e-04	16	cannot tell	common
-2v3, ordinary	three stages	擦り合わせる	6	inf	4.13e-04	6	cannot tell	neither
-2v3, ordinary	three stages	焼く	12	3.37	4.22e-04	17	cannot tell	common
-2v3, ordinary	three stages	穏やか	20	1.805	4.22e-04	22	cannot tell	common
-2v3, ordinary	three stages	叩きのめす	10	3.691	7.45e-04	14	cannot tell	cannot tell
-2v3, ordinary	two stages	アローラ	30	2.132	4.28e-05	46	not spread	absent
+stages, ordinary	three stages	飛行	11	4.524	2.91e-04	16	cannot tell	common
+stages, ordinary	three stages	気持ち	31	1.352	7.86e-04	55	spread	core
+stages, ordinary	three stages	穏やか	20	1.597	9.00e-04	22	cannot tell	common
+1v3, ordinary	one stage	アローラ	7	4.789	4.34e-04	10	cannot tell	absent
+1v3, ordinary	three stages	周囲	13	inf	8.17e-04	15	cannot tell	core
+1v3, ordinary	three stages	進化	29	inf	9.44e-04	83	spread	common
+2v3, ordinary	three stages	飛行	11	7.647	1.34e-04	16	cannot tell	common
+2v3, ordinary	three stages	擦り合わせる	6	inf	3.78e-04	6	cannot tell	neither
+2v3, ordinary	three stages	穏やか	20	1.813	3.89e-04	22	cannot tell	common
+2v3, ordinary	three stages	焼く	12	3.37	4.34e-04	17	cannot tell	common
+2v3, ordinary	three stages	叩きのめす	10	3.598	8.42e-04	14	cannot tell	cannot tell
+2v3, ordinary	two stages	アローラ	30	2.13	3.48e-05	46	not spread	absent
